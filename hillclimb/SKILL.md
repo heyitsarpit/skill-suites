@@ -32,7 +32,9 @@ Identify each measured code state by commit, plus a saved patch for uncommitted 
    Record a baseline and passing regression tests, then freeze the harness and sampling method.
 
 The script calculates and prints sample count, median, min/max, errors, work counts, and deltas.
-Provide a per-run option to append detailed TSV records.  The TSV can retain detailed samples and run metadata. It may be ignored or deleted later.Task evidence must survive TSV deletion.
+Provide a per-run option to append detailed TSV records.
+The TSV can retain detailed samples and run metadata. It may be ignored or deleted later.
+Task evidence must survive TSV deletion.
 
 If measurement conditions change, repeat sensitivity checks and establish a new baseline.
 Preserve earlier evidence and explain the change; do not compare incompatible runs.
