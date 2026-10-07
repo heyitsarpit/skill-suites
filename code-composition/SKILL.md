@@ -10,15 +10,30 @@ metadata:
 
 # Code Composition
 
-Decide how operations and transformers are built from parts.
+Decide how functions, classes, and modules are built from coherent parts.
 Start from existing boundaries and established contracts. Prefer reuse or extension before new code.
-Composition is recursive; revisit correctness when it discovers another authority or lifetime.
+Composition is recursive: each part may itself be composed under the same rules.
 
-A **concern** is one unit of decomposition: one coherent piece of knowledge or authority.
-A **level** is its altitude in the flow; avoid overloading an implementation target's term
-for dependency provision.
+- **Concern:** a conceptual responsibility used to decompose the system before choosing code.
+- **Boundary:** a function, class, or module implementing a concern through a public contract.
+- **Protocol:** a data shape with agreed meaning and established facts, shared across boundaries.
+- **Level:** a depth of decomposition; a concern can be decomposed into smaller concerns.
 
-Concern, protocol, and boundary are the mental model.
+```text
+Concerns: Notification = Validation + Submission
+
+Boundaries implementing those concerns:
+Notification module {
+  validateRecipient() --ValidRecipient--> Sender.submit()
+  [validation]          [protocol]        [submission]
+}
+```
+
+Decompose by concerns, translate them into code boundaries, and compose those boundaries.
+Each boundary may itself compose smaller boundaries under the same rules.
+ValidRecipient carries the fact that recipient format was checked.
+Levels do not prescribe folders or code constructs.
+
 Identify the protocol and established facts at each boundary.
 Refactor mechanisms while preserving binding guarantees; a required protocol fact or policy
 is part of the contract, wherever it is recorded.
@@ -35,16 +50,15 @@ A meaningful change in what a value *means* is a candidate boundary.
 
 ## 2. Name the concerns
 
-```text
-transformer   input A; returns B; may name an expected failure
-              owns knowledge about how data is transformed
+Implement a concern as a function, class, or module boundary.
+Several operations belong together when they serve the concern under the same authority.
+State each operation's input, result, failures, and dependencies; do not force a module into
+one input-to-output relationship.
 
-capability    input A; returns B; fails with named errors; needs capabilities
-              owns authority — state, I/O, an external resource
-```
-
-If a concern's contract can't be stated as one clear input-to-output relationship,
-it probably owns more than one concern.
+| Concern     | Owns                                     |
+|-------------|------------------------------------------|
+| Transformer | Knowledge about how data is transformed  |
+| Capability  | Authority over state, I/O, or a resource |
 
 ## 3. Define protocols
 
@@ -62,10 +76,10 @@ rediscover the same facts.
 ## 4. Compose the whole contract, not just the output
 
 ```text
-input A
-returns B          success value: the protocol
-fails Failures     translate into the next level's vocabulary
-needs Capabilities union requirements across composed concerns
+input    A
+returns  B             success value: the protocol
+fails    Failures      translate into the next level's vocabulary
+needs    Capabilities  union requirements across composed concerns
 ```
 
 ```text
@@ -78,13 +92,23 @@ the detail. Preserve the underlying cause for diagnosis.
 ## 5. Preserve closure
 
 ```text
-composite { input A; returns C; fails Failures; needs Capabilities }
-     same four channels as a primitive concern?
+composite
+  input    A
+  returns  C
+  fails    Failures
+  needs    Capabilities
+same contract channels as its parts?
         │ yes                    │ no
         ▼                        ▼
-  usable as one concern     something is still leaking —
-  by a higher composition    fix the boundary
+usable as one concern      obligations still leak —
+in the level above         fix the boundary
 ```
+
+Expose the same contract channels at each level. A function has an operation contract;
+a class or module may expose several, including relevant state and lifetime obligations.
+Its consumer should not need to inspect the contracts of its internal parts.
+
+See [composition examples](references/examples.md) for recursive boundaries and shared protocols.
 
 ## 6. Keep policy at the composition site
 
@@ -99,8 +123,6 @@ Each concern hides *how* its own step works.
 The caller keeps ordering, branching, and retry/fallback policy visible.
 Don't add a helper only to remove repeated syntax.
 
-Make that ordering and branching explicit at the composition site.
-
 ## 7. Put each fact in exactly one place
 
 ```text
@@ -112,25 +134,29 @@ UI dialog state       → UI
 Nothing above the concern that owns a fact should need its hidden implementation knowledge.
 Expose established facts through the protocol when callers need them.
 
-## 8. Respect protocol altitude
+## 8. Preserve protocol meaning
+
+A protocol can be shared across modules and composition levels. Define it authoritatively once;
+do not invent equivalent local shapes merely because boundaries sit at different levels.
 
 ```text
-UI → DomainCommand → Plan → ChainAction → CallData     correct
-UI ─────────────────────────────────────→ CallData     wrong — skips two levels
+shared Receipt        -> used unchanged by submission, workflow, and audit boundaries
+provider wire format  -> confined to the provider integration
 ```
 
-A value appearing far above the level where it means something usually marks a missing boundary.
-These levels describe the example; do not add layers merely to reproduce its shape.
+Introduce another shape when meaning, established facts, or representation changes.
+Sharing a protocol is useful; exposing hidden encoding or storage details is a boundary leak.
 
 ## 9. Promote deliberately
 
-```text
-promote only if:  reused | enforces a binding claim | independently
-                   testable | must seal off implementation
-                   knowledge
+Promote a concern when it:
 
-not a reason:      "these lines repeat"
-```
+- Is reused.
+- Enforces a binding claim.
+- Has a meaningful public boundary that can be verified independently.
+- Seals off implementation knowledge.
+
+Repeated lines alone are not a reason.
 
 ## 10. Plan vs. execute
 
@@ -157,9 +183,9 @@ replacement  can the implementation change without changing callers?
 knowledge    does the caller know anything only the implementation needs?
 control      did the boundary take away ordering/branching the caller needed?
 protocol     can the consumer understand the value without knowing how it was made?
-closure      can the composite be a primitive one level up?
+closure      can this composite be used as one concern at the level above?
 facts        what does the protocol carry — can a caller construct an invalid one?
-altitude     is this value above or below the level where it means something?
+sharing      can boundaries share this shape without leaking implementation knowledge?
 ```
 
 ## When composition discovers another owner
