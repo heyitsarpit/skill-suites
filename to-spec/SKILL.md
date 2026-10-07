@@ -269,9 +269,7 @@ Use `proven_by [@T1]` only when a corresponding executable check is identified.
 A test declaration or successful `workflow check` does not establish execution or passing results.
 Keep missing implementation or verification explicit under `open_by`.
 Define observable checks and diagnostic observations, including conditions that invalidate evidence.
-Test through public boundaries: module integration across real components, mock-free E2E,
-and fuzz properties with reviewable examples where warranted. Do not request unit tests.
-Keep the exercised boundary and dependencies explicit; do not invent a test taxonomy.
+Apply [testing-policy](../testing-policy/SKILL.md) when selecting or describing checks.
 Record workload, state observations, reproduction inputs, and harness needs in supported prose.
 Attack double use, races, bounds, overflow, stale evidence, interruption,
 and partial external effects when they apply.
