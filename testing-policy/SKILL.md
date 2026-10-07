@@ -17,14 +17,15 @@ Apply [design-for-verification](../design-for-verification/SKILL.md) to targets 
 ## Choose the boundary
 
 Name the production interface, behavior under test, and dependencies actually exercised.
-A public boundary is an interface used by real consumers; a test-only export does not qualify.
+Exercise a boundary through its public interface used by real consumers; a test-only export
+does not qualify.
 Trace existing callers when the boundary is unclear.
 For example, exercise save/load through the public API with real serialization and storage,
 rather than testing a private serializer with mocked collaborators.
 
-| Boundary             | Exercise                                | Protect                       |
+| Test scope           | Exercise                                | Protect                       |
 |----------------------|-----------------------------------------|-------------------------------|
-| Module integration   | Public API with real module components  | Cross-owner behavior          |
+| Module integration   | Public API with real module components  | Behavior across boundaries    |
 | Data/API integration | Real producers, adapters, and consumers | Schema and protocol agreement |
 | Full E2E             | Full flow; real dependencies; no mocks  | Assembled system behavior     |
 
@@ -38,7 +39,7 @@ That check does not prove the substituted adapter or full E2E integration.
 
 ## Choose inputs and expected results
 
-Fuzz and golden tests complement the chosen boundary; they are not separate integration levels.
+Fuzz and golden tests describe inputs and expectations; they complement the chosen test scope.
 
 - **Golden examples:** use realistic inputs and independently reviewed expected outputs.
   Include meaningful edge cases and regressions. Do not regenerate expected output merely to pass.

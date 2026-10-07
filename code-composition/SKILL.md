@@ -16,33 +16,33 @@ Composition is recursive: each part may itself be composed under the same rules.
 
 - **Concern:** a conceptual responsibility used to decompose the system before choosing code.
 - **Boundary:** a function, class, or module implementing a concern through a public contract.
-- **Protocol:** a data shape with agreed meaning and established facts, shared across boundaries.
-- **Level:** a depth of decomposition; a concern can be decomposed into smaller concerns.
+- **Protocol:** a data shape with agreed meaning and declared facts, shared across boundaries.
+  A protocol value is one instance; its established facts depend on construction or validation.
+- **Composition level:** a depth of decomposition into smaller concerns.
 
 ```text
 Concerns: Notification = Validation + Submission
 
 Boundaries implementing those concerns:
 Notification module {
-  validateRecipient() --ValidRecipient--> Sender.submit()
+  validateRecipient() --ValidatedRecipient--> Sender.submit()
   [validation]          [protocol]        [submission]
 }
 ```
 
 Decompose by concerns, translate them into code boundaries, and compose those boundaries.
 Each boundary may itself compose smaller boundaries under the same rules.
-ValidRecipient carries the fact that recipient format was checked.
+ValidatedRecipient carries the fact that recipient format was checked.
 Levels do not prescribe folders or code constructs.
 
 Identify the protocol and established facts at each boundary.
-Refactor mechanisms while preserving binding guarantees; a required protocol fact or policy
-is part of the contract, wherever it is recorded.
-Artifact-writing procedures record these conclusions using the current format.
+Refactor mechanisms while preserving contract guarantees. Required facts and workflow policy
+belong in the contract. The to-spec procedure records these conclusions in the Spec.
 
 ## 1. Trace the flow
 
 ```text
-Request → ValidatedRequest → Plan → (OperationA, OperationB) → Result
+Request → ValidatedRequest → ExecutionDescription → (OperationA, OperationB) → Result
 ```
 
 Start from the slice's highest-level input, follow it to each effect or result.
@@ -51,43 +51,46 @@ A meaningful change in what a value *means* is a candidate boundary.
 ## 2. Name the concerns
 
 Implement a concern as a function, class, or module boundary.
-Several operations belong together when they serve the concern under the same authority.
+Several operations belong together when they serve one coherent concern.
+State or resource authority requires an owner; encapsulating stateless knowledge alone does not.
 State each operation's input, result, failures, and dependencies; do not force a module into
 one input-to-output relationship.
 
-| Concern     | Owns                                     |
+| Concern     | Responsibility                           |
 |-------------|------------------------------------------|
 | Transformer | Knowledge about how data is transformed  |
-| Capability  | Authority over state, I/O, or a resource |
+| Capability  | Authority over state, I/O, or a resource  |
 
 ## 3. Define protocols
 
 ```text
 good protocol:
   has meaning independent of its producer
-  carries facts already established upstream
-  is immutable
-  can't normally be constructed invalid
+  declares which facts its values establish
+  distinguishes raw input, validated values, and runtime state
 ```
 
-Don't reduce a strong protocol value back to a primitive and make a downstream concern
-rediscover the same facts.
+Don't reduce a validated protocol value to a primitive and make a downstream boundary
+rediscover the same facts. Preserve declared facts through transformation; keep runtime state
+behind its owner's boundary. Apply code-correctness to enforcement.
 
 ## 4. Compose the whole contract, not just the output
 
 ```text
 input    A
-returns  B             success value: the protocol
+returns  B             success value conforming to the result protocol
 fails    Failures      translate into the next level's vocabulary
-needs    Capabilities  union requirements across composed concerns
+needs    Dependencies  requirements not supplied inside the composite
 ```
 
 ```text
 Provider429 | SocketFailure   →   SendFailed   →   NotificationFailed
 ```
 
-Don't let a lower concern's failure leak upward untranslated when the caller doesn't need
+Don't let a lower boundary's failure leak upward untranslated when the caller doesn't need
 the detail. Preserve the underlying cause for diagnosis.
+A dependency is anything the operation requires; a capability dependency grants authority over
+state, I/O, or a resource. Dependencies supplied internally remain the composite's responsibility.
 
 ## 5. Preserve closure
 
@@ -96,11 +99,11 @@ composite
   input    A
   returns  C
   fails    Failures
-  needs    Capabilities
+  needs    Dependencies
 same contract channels as its parts?
         │ yes                    │ no
         ▼                        ▼
-usable as one concern      obligations still leak —
+usable as one boundary     obligations still leak —
 in the level above         fix the boundary
 ```
 
@@ -119,7 +122,7 @@ gas     = estimateGas(message)
 step    = buildStep(call, gas)
 ```
 
-Each concern hides *how* its own step works.
+Each boundary hides *how* it implements its concern.
 The caller keeps ordering, branching, and retry/fallback policy visible.
 Don't add a helper only to remove repeated syntax.
 
@@ -131,7 +134,7 @@ storage schema        → repository
 UI dialog state       → UI
 ```
 
-Nothing above the concern that owns a fact should need its hidden implementation knowledge.
+A caller should not need the hidden knowledge encapsulated by a boundary.
 Expose established facts through the protocol when callers need them.
 
 ## 8. Preserve protocol meaning
@@ -149,23 +152,24 @@ Sharing a protocol is useful; exposing hidden encoding or storage details is a b
 
 ## 9. Promote deliberately
 
-Promote a concern when it:
+Introduce a separate reusable boundary when it:
 
 - Is reused.
-- Enforces a binding claim.
-- Has a meaningful public boundary that can be verified independently.
+- Enforces an invariant or contract guarantee.
+- Exposes a meaningful public interface that can be verified independently.
 - Seals off implementation knowledge.
 
 Repeated lines alone are not a reason.
 
-## 10. Plan vs. execute
+## 10. Describe vs. execute
 
 ```text
-Command → Planner → Plan → Runner → Execution
+Command → DescribeWork → ExecutionDescription → Runner → Execution
 ```
 
 Only when representing work as data gives real value: inspection, testing without side effects,
 simulation, retry, reordering, an alternate runtime. Otherwise perform the effect directly.
+ExecutionDescription is runtime data, not a workflow .plan artifact.
 
 ## 11. Description vs. runtime state
 
@@ -176,22 +180,22 @@ StepState   { id, status, result }           mutable — what has happened
 
 Split a protocol when its parts have independent responsibilities or lifetimes.
 
-## 12. Test each boundary
+## 12. Review each boundary
 
 ```text
 replacement  can the implementation change without changing callers?
 knowledge    does the caller know anything only the implementation needs?
 control      did the boundary take away ordering/branching the caller needed?
 protocol     can the consumer understand the value without knowing how it was made?
-closure      can this composite be used as one concern at the level above?
-facts        what does the protocol carry — can a caller construct an invalid one?
+closure      can this composite be used as one boundary at the composition level above?
+facts        which facts does this protocol value establish, and what enforces them?
 sharing      can boundaries share this shape without leaking implementation knowledge?
 ```
 
 ## When composition discovers another owner
 
 ```text
-naming a capability concern
+implementing a state or resource concern
         │
         ▼
 new state authority or independent resource lifetime?

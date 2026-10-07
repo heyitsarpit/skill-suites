@@ -32,11 +32,11 @@ submitNotification
 ```
 
 - **Policy:** validate before submission; decide how the workflow handles failure.
-- **Validation:** declare incoming data constraints in a schema (e.g. Schema or Zod).
+- **Validation:** declare incoming data constraints in a schema (e.g. Effect Schema or Zod).
   validateRecipient checks raw input at entry and produces ValidatedRecipient or InvalidRecipient.
   buildMessage then transforms validated data; it does not repeat those input checks.
-- **Protocols:** NotificationRequest enters; SubmissionReceipt leaves. ValidatedRecipient carries
-  checked format into message construction; PreparedMessage crosses into the sender.
+- **Protocols:** values follow NotificationRequest → SubmissionReceipt. ValidatedRecipient values
+  carry checked format into message construction; PreparedMessage values cross into the sender.
 - **Hidden knowledge:** provider headers, status codes, and wire encoding.
 
 ### Submission level: NotificationSender class
@@ -49,8 +49,8 @@ submit
   needs    ProviderTransport
 ```
 
-- **Protocols:** PreparedMessage enters; SubmissionReceipt leaves unchanged through both the
-  sender and notification module. Composition does not require a new protocol at each level.
+- **Protocols:** PreparedMessage → SubmissionReceipt. The receipt value passes unchanged through
+  sender and notification module; composition does not require a new protocol at each level.
 - **Composition:** encode → post → decode; translate failures, preserving causes and uncertainty.
 - **Policy:** this example keeps retries in the workflow. Sender and transport do not also retry.
   Retrying requires provider idempotency or an explicit duplicate-submission risk.
@@ -58,7 +58,8 @@ submit
 
 ### Encoding and transport level
 
-- **Encoding concern:** owns wire-format knowledge. **Protocol:** PreparedMessage → ProviderRequest.
+- **Encoding boundary:** encapsulates wire-format knowledge.
+  **Protocols:** PreparedMessage → ProviderRequest.
 
 ```text
 encodeRequest
@@ -68,7 +69,8 @@ encodeRequest
   needs    none
 ```
 
-- **Transport:** owns authenticated exchange. **Protocol:** ProviderRequest → ProviderResponse.
+- **Transport boundary:** controls authenticated exchange.
+  **Protocols:** ProviderRequest → ProviderResponse.
 
 ```text
 post
@@ -78,7 +80,8 @@ post
   needs    ProviderCredentials, HttpClient
 ```
 
-- **Decoding:** owns response format. **Protocol:** ProviderResponse → SubmissionReceipt.
+- **Decoding boundary:** encapsulates response-format knowledge.
+  **Protocols:** ProviderResponse → SubmissionReceipt.
 
 ```text
 decodeReceipt

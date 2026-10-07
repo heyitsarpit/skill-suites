@@ -10,62 +10,51 @@ metadata:
 
 # Code Correctness
 
-Start from agreed requirements and the affected code's existing owners and contracts.
-Decide who is authoritative for each invariant, what algorithm makes it hold,
-and what operational discipline shared state needs.
-Artifact-writing procedures record these conclusions.
-This principle does not prescribe a file format.
+Start from agreed requirements and existing contracts. Establish invariant ownership,
+correctness-preserving algorithms, and the operational rules shared state needs.
+The to-spec procedure records these conclusions in the relevant Spec sections.
 
-## Cut
+- **Invariant:** a property that must hold at the states or observation points the contract names.
+- **Owner:** the authority responsible for preserving an invariant or managing a resource lifetime.
+- **Contract:** accepted inputs, required facts, results, failures, and state/lifetime obligations.
+  An operation contract states these for one public operation.
+- **Established fact:** a property supported at a stated point; changing state may invalidate it.
+- **Publication:** the point at which a state change becomes visible as one consistent decision.
 
-```text
-group entity / state / invariant / operation
-by: shared mutable state, or must-change-atomically-together
-      │
-      ▼
-at most one primary owner ──► already found by Survey?
-                              │ yes            │ no
-                              ▼                ▼
-                          reuse/extend      new owner,
-                          that owner        new slice
-```
-
-A stateless slice may have no owner. Two independent primary owners suggest another slice boundary.
-When composition discovers another authority or lifetime, establish its contract before continuing
-against its public operations.
-
-Before naming a new owner, cite the relevant survey findings and explain why no existing owner
-can enforce this invariant without weakening its boundary.
-
-## When a concern becomes an owner
+## Establish ownership
 
 ```text
-op A ──┐
-       ├──► could this leave the invariant false in between?
-op B ──┘         │ yes                    │ no
-                  ▼                       ▼
-          one owner, one          invariant belongs on
-          publication rule        the value, not an owner
+Group entities, state, invariants, and operations
+  by shared state or changes that must publish together.
+
+Can an existing owner enforce the invariant?
+  +-- Yes: reuse or extend that owner.
+  `-- No:  justify a new owner.
 ```
 
-This test identifies a shared-state owner.
-A capability with an independent resource lifetime also needs an owner for that lifetime.
+- **Value validity:** construction and transformation preserve it; no state owner is needed.
+- **Shared-state rules:** coordinate operations under one owner and consistent publication,
+  even when only one operation depends on that state.
+- **Resource lifetime:** name the owner responsible for acquisition, use, and cleanup.
+
+Group each slice around at most one primary owner; a stateless slice may have none.
+Two independent primary owners suggest another decomposition cut.
+Justify a new owner by explaining why existing owners cannot enforce the invariant without
+weakening their boundaries. Establish its contract before using its public operations.
+
+## Validate before transforming
+
+Declare input constraints in schemas or validated constructors at untrusted entry boundaries.
+Transform established values internally without repeating those same input checks.
 
 ## Choosing the algorithm
 
 Pick the representation whose properties keep the invariant true with the least ongoing work,
 and write *why*, not just *what*:
 
-```text
-weak argument    "uses a heap"
-strong argument  "popMax returns the maximum because the heap holds
-                  exactly the Queued jobs — every transition that
-                  removes one from Queued removes it from the heap
-                  in the same atomic publication"
-```
-
-If an operation's correctness depends on an invariant the owner doesn't actually enforce,
-the argument is false, even if the code works today.
+- **Weak:** "uses a heap."
+- **Strong:** "popMax returns the maximum because the heap holds exactly the Queued jobs.
+  Every transition removing a job from Queued removes it from the heap in the same publication."
 
 Record complexity when scale or a requirement makes it observable.
 
@@ -73,40 +62,25 @@ Record complexity when scale or a requirement makes it observable.
 
 Define operational rules where sharing, growth, or asynchronous lifetime needs them.
 
-```text
-publication  the smallest indivisible decision and state publication:
-             re-check stale facts, decide, and expose the new state together;
-             names what observers cannot see half-applied, not the primitive used
-locks        held only for atomic publication — no I/O or callback inside
-bounds       every queue/retry/list that can grow needs a limit and a
-             stated behavior at that limit
-monotonic    a value that must never go backward — checked before it
-             increments, with a story near its numeric limit
-tasks        every background task belongs to a named owner that can
-             stop it
-```
+- **Publication:** recheck facts that depend on changing state, decide, and expose new state
+  as one indivisible change.
+  Name what observers cannot see half-applied, not just the primitive used.
+- **Locks:** hold only for atomic publication; no I/O or callbacks inside.
+- **Bounds:** every growing queue, retry sequence, or list needs a limit and behavior at that limit.
+- **Monotonic values:** check before incrementing; define behavior near the numeric limit.
+- **Background tasks:** name the owner responsible for stopping each task.
 
-## Placing each binding claim at the strongest layer
+## Choose enforcement for each required property
 
-```text
-strongest ────────────────────────────────────────────────► weakest
-type → construction → operation signature → owner boundary
-    → algorithm invariant → atomic publication → typed error
-```
-
-Move down this list only when a stronger layer genuinely can't express the property — usually
-because the fact depends on something outside the process.
-Tests and correctness arguments check these mechanisms; they do not replace enforcement.
+Prefer preventing violations through representation or construction where possible.
+Use state ownership and runtime checks for facts those mechanisms cannot establish.
+A typed error reports rejection; the check and controlled transition enforce the rule.
+Tests and correctness arguments check enforcement; they do not replace it.
 
 ## Attacking the design
 
-```text
-escape hatches                stale evidence
-casts, deserialization,     a token/handle proves a fact only as
-direct storage writes,      of when it was issued — re-check the
-FFI, reflection              current state inside the same publication
-                              that uses it
-```
+- **Escape hatches:** casts, deserialization, direct storage writes, FFI, and reflection.
+- **Stale evidence:** tokens or handles whose established facts no longer hold at use.
 
 Also attack interruption and partial external effects between publications.
 A local atomic update cannot make an external side effect atomic; require idempotency,
@@ -118,11 +92,11 @@ Resolve honestly. An attack is blocked only when a named mechanism prevents it �
 ## Deriving verification
 
 ```text
-invariant              → random-sequence model test
-temporal eventually    → fairness / progress argument, tested the same way
-construction-only fact → a construction-time or compile-time check
+invariant              -> random-sequence model test
+eventual completion    -> fairness / progress argument, tested the same way
+construction-only fact -> a construction-time or compile-time check
 ```
 
-Exercise these claims through observable public boundaries in accordance with
+Design targets and diagnostic evidence in accordance with
 [design-for-verification](../design-for-verification/SKILL.md).
 Keep liveness assumptions explicit; sampled executions alone do not prove eventual completion.
