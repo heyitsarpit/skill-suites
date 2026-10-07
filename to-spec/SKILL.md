@@ -152,8 +152,8 @@ because it crosses a line count.
 
 ## Phase: Survey
 
-Read [the survey reference](references/survey.md). Before designing anything new, walk outward from
-what the new requirements actually touch and record what already exists.
+Apply [survey](../survey/SKILL.md) to find existing boundaries, owners, protocols, and contracts.
+Record only the dependencies this slice uses:
 
 ```spec
 composition
@@ -165,7 +165,16 @@ composition
             reuse     reuse-as-is | extend | supersede | new because <reason>
 ```
 
-Correctness and Composition consume every `uses` entry — never silently rebuild it.
+- Record only the part this slice depends on; do not repeat the existing contract.
+- Correctness and Composition consume each uses entry; do not silently rebuild the same boundary.
+- Keep unestablished behavior or ownership explicit under open.
+
+For replacements:
+
+Mark the uses entry supersede when existing behavior contradicts an agreed requirement.
+Source conflicts concern incompatible requirements; resolve them in Intake before affected design.
+Only local requirements have a typed supersedes field. Record owner or invariant replacement in
+supported prose and reconcile affected contracts using to-spec's lifecycle guidance.
 
 ## Phase: Correctness
 
