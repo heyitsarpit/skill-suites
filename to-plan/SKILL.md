@@ -4,6 +4,8 @@ description: >-
   Read and maintain spec-lang Plans as understanding develops. Use to place outcomes,
   decisions, constraints, and questions in their owning Plans and detect conflicts before writing.
 disable-model-invocation: true
+metadata:
+  kind: procedure
 ---
 
 # To Plan

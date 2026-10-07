@@ -1,5 +1,11 @@
 # Suite conventions
 
+## Skill classification
+
+- Set `metadata.kind` to `principle` or `procedure` in each skill's frontmatter.
+- Principles guide judgment across phases. Procedures describe a bounded method or workflow.
+- Procedures load relevant principles by path; keep each rule in its owning skill.
+
 ## Skill loading
 
 - Ship supporting skills with `disable-model-invocation: true` in `SKILL.md`.
@@ -12,6 +18,12 @@ We ship both so users do not need to adapt the files for their harness.
 
 ## Writing and edits
 
-- Read `writing/SKILL.md` before authoring or revising suite prose.
+- Write fact-first prose with short sentences and useful bullets.
 - Make surgical changes for small requests. Preserve unrelated content.
 - Keep authored Markdown source lines at most 100 characters.
+
+## Skill development
+
+- Maintain the suite outline before implementation.
+- Write, review, and finish one skill at a time before starting another.
+- Separate agreed requirements from proposals. Do not invent project conventions.

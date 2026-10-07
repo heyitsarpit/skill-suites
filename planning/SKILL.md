@@ -4,6 +4,8 @@ description: >-
   Interview the user to develop a shared plan. Use when shaping a project goal,
   exploring an idea, or resolving design decisions through questions.
 disable-model-invocation: true
+metadata:
+  kind: procedure
 ---
 
 # Planning
@@ -11,6 +13,9 @@ disable-model-invocation: true
 Interview the user until you reach shared understanding of the work being planned.
 If the user has not supplied a project goal, open with: "What do you want this project to achieve?"
 Otherwise, start from the supplied goal.
+
+Nudge the user to think in verification first and to define debug tooling and verifiable targets
+in accordance with [design-for-verification](../design-for-verification/SKILL.md).
 
 Load [to-plan](../to-plan/SKILL.md) before the interview. Use it to read existing Plans,
 check conflicts, and record understanding as it crystallises.
