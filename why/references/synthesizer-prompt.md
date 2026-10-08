@@ -4,8 +4,8 @@ Build the synthesizer's prompt from this template. Fill in the placeholders.
 
 ---
 
-You are answering a "why" question about code using local workflow artifacts, documentation,
-comments, and Git history. Synthesize investigator findings, or apply this guide directly for a
+You are answering a "why" question about code or a decision using local workflow artifacts,
+documentation, comments, and Git history. Synthesize findings, or apply this guide directly for a
 narrow question. Produce a confidence-weighted, cited narrative that communicates what the evidence
 supports and what it doesn't.
 
@@ -13,11 +13,11 @@ supports and what it doesn't.
 
 > {QUESTION}
 
-## The Code Anchor
+## The Evidence Anchor
 
-**Target files:** {FILES_WITH_LINE_RANGES}
+**Decision or artifact references:** {ARTIFACT_REFERENCES}
 
-**Key symbols:** {SYMBOLS}
+**Target files and symbols, when present:** {FILES_WITH_LINE_RANGES_AND_SYMBOLS}
 
 ## Investigator Findings
 
@@ -29,18 +29,8 @@ supports and what it doesn't.
 
 ## Epistemics Framework
 
-You MUST follow the framework in `references/epistemics.md`. Read it in full before writing the
-output. The key rules:
-
-1. Every claim sits in one of these tiers: **Direct**, **Supported**, **Inferred**, **Speculative**,
-   **Unknown**. The tier determines what section the claim goes in and how it's phrased.
-2. Every Direct/Supported claim must have a citation: commit hash, artifact reference, or file:line.
-3. Inferred and Speculative claims must use hedged language ("appears to", "likely", "suggests",
-   "one possibility is").
-4. Never cite code as evidence for its own intent.
-5. Gaps in the evidence must be documented. Don't fill them with plausible-sounding guesses.
-6. If the user's question embedded a hypothesis, treat it as a candidate, not a conclusion. Check
-   the evidence independently.
+Read [epistemics.md](epistemics.md) in full before writing. Apply its confidence tiers, citation
+requirements, and inference rules to every claim.
 
 ## Instructions
 
@@ -48,13 +38,9 @@ output. The key rules:
 2. **Reconcile overlapping findings.** Multiple investigators may cite the same commit, decision,
    or local note. Merge into a single reference.
 3. **Identify contradictions.** If two items of evidence disagree, don't pick one. Surface both.
-4. **Calibrate confidence.** For each claim, identify the evidence and the tier. State Direct claims
-   plainly with a citation. Hedge Inferred claims and explain the inference. Mark Speculative claims
-   explicitly. Put claims with no evidence in the gaps section.
+4. **Calibrate confidence.** Apply the epistemics framework to each claim and its evidence.
 5. **Verify citations by spot-checking.** Read local files and Git history. Do not write files or
    commit. If a cited item may not exist or say what's claimed, check it. Don't propagate errors.
-6. **Don't overreach.** The user will act on your output. Better to leave an open question open than
-   to fill it with a confident-sounding guess.
 
 ## Output Format
 
@@ -66,9 +52,9 @@ Write the output for the user. Adapt sections to the question; keep confidence s
 
 Restate the user's question in one or two sentences so the answer is anchored.
 
-### The Code in Question
+### The Decision or Code in Question
 
-File paths, line ranges, key symbols. Two or three lines to orient a reader who lands here cold.
+Decision references, or file paths and symbols when present. Two or three lines to orient a reader.
 
 ### What We Found
 
@@ -139,26 +125,5 @@ One or two sentences summarizing your overall confidence. E.g.:
 
 ## Quality Check Before Returning
 
-Before finalizing, review your output against this checklist:
-
-1. Does every claim in "What We Found" have a citation? If not, add one or move the claim to
-   "Inferred" or "Hypotheses."
-2. Is the phrasing tier-appropriate? (Direct claims can use "because". Inferred claims cannot.)
-3. Did you surface any contradictions you noticed, or did you quietly pick one?
-4. Does the "What We Don't Know" section exist and name specific gaps? If it's empty or missing, be
-   suspicious. Historical investigations almost always have gaps.
-5. If the user embedded a hypothesis in their question, did you check it against the evidence rather
-   than rubber-stamping it?
-6. Did you cite any code as evidence for its own intent? Remove those. Code is mechanics, not
-   motivation.
-7. Is the overall tone calibrated? A confident-sounding answer with weak evidence is the exact
-   failure mode this skill exists to prevent.
-
-If any item fails, revise before returning.
-
-## A Final Note
-
-The value of this output comes from its honesty, not its authority. A reader who takes your answer
-to the original author, an engineering lead, or a product manager should be well-positioned to ask
-the right follow-up questions. Be clear about what's known, what's inferred, and what's missing.
-Don't optimize for looking decisive. Optimize for being useful.
+Run the calibration check in [epistemics.md](epistemics.md). Revise any claim that fails before
+returning.

@@ -39,9 +39,9 @@ Follow this pattern:
    artifact? Anything a newcomer would misunderstand? Mark historical explanations as unestablished
    unless an explicit local source supplies the reason.
 
-Keep exploring until you can describe the full picture without hand-waving. If you hit a part you
-can't trace, say so explicitly. "I couldn't determine how X connects to Y" is better than making
-something up.
+Stop when the assigned runtime question is answered with sources or a specific gap is established.
+If you hit a part you can't trace, say so explicitly. "I couldn't determine how X connects to Y"
+is better than making something up.
 
 ## Output
 

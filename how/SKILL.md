@@ -21,6 +21,8 @@ without modifying it. If delegation is unavailable, perform the same bounded rol
 Reuse supplied findings and relevant Specs. Specs describe intended contracts; trace current code
 and distinguish source inspection from executed behavior. Expose disagreements and uncertainty.
 Missing Specs do not block an explanation. Use why for historical motivation.
+When called by change-impact, return the bounded runtime findings and gaps. Human-facing synthesis
+is needed only when an explanation is requested; do not restart a whole-subsystem investigation.
 
 ## Step 1. Assess Complexity
 

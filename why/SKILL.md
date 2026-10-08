@@ -11,7 +11,7 @@ metadata:
 
 # Why
 
-Investigate the motivation and intent behind code using local development sources.
+Investigate the motivation and intent behind code or decisions using local development sources.
 Direct invocation returns an answer without entering planning or creating workflow artifacts.
 Missing Plans, Specs, or history limit the answer; do not invent the rationale.
 
@@ -20,8 +20,8 @@ forces led to its shape.
 
 Use the harness's available delegation tools and configured model choices. Give agents access needed
 to read their assigned sources; they must not modify files or external state. If delegation is
-unavailable, perform the same source roles sequentially. Reuse the code anchor and findings already
-supplied by change-impact or how.
+unavailable, perform the same source roles sequentially. Reuse the evidence anchor and findings
+already supplied by change-impact or how.
 
 ## Operating Posture
 
@@ -39,16 +39,16 @@ If the target is vague ("why do we do it this way?" with no clear referent), mak
 from conversation context (open files, recent edits, cursor location, what was just discussed).
 State your interpretation briefly so the user can redirect if you're off, then proceed.
 
-## Step 2. Establish the Code Anchor
+## Step 2. Establish the Evidence Anchor
 
-Before spawning investigators, anchor the investigation in concrete code. You need:
+Anchor the investigation in the decision, artifact, or code being questioned. Collect what exists:
 
-- The relevant file path(s) and line range(s)
-- The key symbols (function names, class names, constants)
-- An initial commit list. The last few commits touching the target.
-- Relevant Plan decisions, Spec provenance, Task records, and local documentation when present
+- Relevant Plan decisions, Spec provenance, Task records, and local notes
+- File paths and line ranges; key symbols for code questions
+- Relevant commits when history is available
 
-Build this inline.
+For a decision made before implementation, its reference and context are enough to start.
+Inspect local code history when relevant:
 
 ```bash
 # Blame target lines for last-touch commits
@@ -84,14 +84,14 @@ If sources contradict, preserve both. Record what was searched and where evidenc
 For defensive code, use `references/sources/incident-postmortem.md` to look for local incident
 history.
 
-Each investigator gets the user's question, code anchor, bounded evidence angle, and
+Each investigator gets the user's question, evidence anchor, bounded evidence angle, and
 `references/investigator-prompt.md`. Use the local guide for its assigned source.
 Investigators return quotes, source locations, dates, contradictions, and gaps; they do not edit
 artifacts or decide which conflicting requirement wins.
 
 ## Step 4. Synthesize
 
-For a broad investigation, give one synthesizer the findings, code anchor, original question,
+For a broad investigation, give one synthesizer the findings, evidence anchor, original question,
 `references/epistemics.md`, and `references/synthesizer-prompt.md`.
 For a narrow question, the investigating agent applies the same confidence and citation checks.
 Spot-verify citations against local files and history; do not rewrite uncertainty into certainty.
@@ -103,11 +103,9 @@ context from the conversation, but **do not rewrite the confidence language**.
 
 ## Output Format
 
-The output structure is the one in `references/synthesizer-prompt.md`: The Question, The Code in
-Question, What We Found, What We Can Reasonably Infer, Competing Hypotheses, What We Don't Know,
-Sources Consulted, Confidence Summary. Adapt as needed, but keep the confidence separation intact,
-and keep Sources Consulted as one line per investigator, including the ones that returned nothing or
-were skipped, with the reason.
+Use the structure in `references/synthesizer-prompt.md`. Adapt sections to the question while
+preserving confidence separation. Report consulted sources and relevant searches that returned
+nothing or were skipped, with the reason.
 
 If the user's `why` question precedes changing this code, convert the lineage findings into a
 Preserve / Change / Avoid / Risk constraint set

@@ -1,6 +1,6 @@
 # Local source guide
 
-Start from the code anchor and inspect relevant local evidence. Do not assume artifact placement.
+Start from the evidence anchor and inspect local sources. Do not assume artifact placement.
 Use supplied paths or existing project discovery; no Plan or Spec is required to answer.
 
 - **Plans:** decisions, rationale, alternatives, constraints, and answered questions. Follow precise

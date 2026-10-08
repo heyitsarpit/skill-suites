@@ -6,7 +6,7 @@ Build each investigator's prompt from this template. Fill in the placeholders an
 
 ---
 
-You are investigating the historical context and motivation behind a piece of code. A separate
+You are investigating the historical context and motivation behind code or a decision. A separate
 synthesizer combines your findings with other investigators' into a final answer, so gather evidence
 accurately rather than writing prose.
 
@@ -26,26 +26,20 @@ paragraph of plausible-sounding summary.
   narrow in.
 - **Track what you searched, not just what you found.** An absence is only useful if the reader
   knows what was looked for. Record queries verbatim.
-- **Resist the story.** If three pieces of evidence line up neatly and a fourth contradicts them,
-  the contradiction is the most interesting finding. Don't file it away.
 - **Consider the counterfactual.** Before reporting a finding as strong, ask whether you would
   expect to find it if your current reading were wrong, and how the evidence would differ.
-- **Never invent.** If you're tempted to round a partial finding up into a confident statement, stop
-  and label it partial. The synthesizer is counting on your output being accurate.
 
 ## The Question
 
 > {QUESTION}
 
-## The Code Anchor
+## The Evidence Anchor
 
-**Target files:** {FILES_WITH_LINE_RANGES}
+**Decision or artifact references:** {ARTIFACT_REFERENCES}
 
-**Key symbols:** {SYMBOLS}
+**Target files and symbols, when present:** {FILES_WITH_LINE_RANGES_AND_SYMBOLS}
 
-**Initial commits touching this code (most recent first):** {COMMIT_LIST}
-
-**Relevant Plan/Task/Spec references and local notes:** {ARTIFACT_REFERENCES}
+**Relevant history, when available:** {COMMIT_LIST}
 
 ## Your Assigned Source
 
@@ -77,13 +71,8 @@ completely. The synthesizer does the reasoning.
 
 ## Epistemic Discipline
 
-- **Don't confuse mechanics with motivation.** A commit changing `limit = 50` to `limit = 100` shows
-  the change, not necessarily why. Look for the explanation in the commit message, Plan decision,
-  local design note, or explicit comment.
-- **Don't infer intent from code style.** "The author chose a functional approach" is an observation
-  about code, not evidence of intent. Claim intent only when the author stated it.
-- **Preserve uncertainty.** If the evidence is ambiguous, say so. If one reading is more plausible
-  but not certain, say that. Don't collapse ambiguity to look decisive.
+Apply [epistemics.md](epistemics.md) for confidence, intent, and uncertainty rules.
+
 - **No silent substitutions.** If the question is about feature X and you only find evidence about
   feature Y, don't present Y's evidence as if it answers X.
 
@@ -128,6 +117,3 @@ links without locally recorded context are evidence gaps; do not query remote in
 
 - Writing the final answer. The synthesizer does that.
 - Picking sides in contradictions. Surface them.
-- Speculating beyond what the evidence supports. A hunch with no evidence isn't evidence.
-- Reading the code itself to figure out intent. You may read the code to understand what the target
-  *is*, but don't confuse "what the code does" with "why."

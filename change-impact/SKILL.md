@@ -24,8 +24,9 @@ grep won't show you.
 ## Don't trust your own writeup
 
 A change-impact writeup that sounds right is worthless. It reads as convincing whether or not it's
-true. So don't hand back the writeup. Find the one or two facts the whole thing depends on and prove
-them by running code.
+true. Find the one or two facts the assessment depends on and prove them by running existing code
+where possible. Before implementation exists, separate established facts from future obligations;
+do not build speculative code merely to make the assessment look proven.
 
 ### How sure are you
 
@@ -60,21 +61,21 @@ function you're worried about.
    the risks you confirmed. List the ones you checked and cleared separately. Same rules as `why`.
    Cite a real `file:line`, a search that finds nothing is still an answer, and never make up a
    caller or an API.
-5. Prove the one fact. Write a script or test that runs the real code, run it, and paste what
-   happened. Apply [testing-policy](../testing-policy/SKILL.md) to checks. For a proposal, prove
-   current semantics and mark what still needs proof from the implementation. Revisit exploration
-   when a risk changes scope or reuse. Scale checks to consequential claims.
+5. Prove the pivotal facts where existing code can establish them. Run a real check and show what
+   happened, applying [testing-policy](../testing-policy/SKILL.md). If the implementation or needed
+   harness does not exist, state the obligation and required check; do not claim passing evidence.
+   Revisit exploration when a risk changes scope or reuse. Scale checks to consequential claims.
 
 ## What to hand back
 
 - **What it does.** The request or change, affected boundaries, and justified reuse recommendation.
-- **The one fact it's safe because of.** State it, say which step you got it to, and show the proof.
-  If you couldn't prove it, write unproven.
+- **Pivotal facts.** State the safety assumptions, evidence level, and proof. Separate current facts
+  from future implementation obligations; mark unproven claims explicitly.
 - **Risks.** Each names how it breaks, the `file:line`, how likely and how bad, and how to check.
   Paste the proof for the ones that matter.
 - **Cleared.** What you checked and why it's fine.
-- **Before you merge.** The cheapest test or repro that catches the real bug, including the script
-  you wrote.
+- **Remaining checks.** The cheapest check for each consequential unproven claim, including an
+  existing script or the harness work needed.
 
 Tie proof to its revision and conditions. Recheck when the implementation or those conditions
 change. The caller records durable findings in the relevant Task or Spec; no separate report file is
@@ -83,4 +84,4 @@ To-plan owns agreed decision changes; to-spec owns contract changes; Task record
 evidence.
 Cite real code. The calling workflow owns subsequent design, review, and delivery.
 
-**Reply:** the writeup above, with the one safety fact either proven or marked unproven.
+**Reply:** the assessment above, with pivotal facts proven or marked unproven.
