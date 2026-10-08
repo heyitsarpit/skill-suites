@@ -130,6 +130,17 @@ workflow check
   When a design changes a project decision, use [to-plan](../to-plan/SKILL.md) to reconcile it.
   Do not silently reinterpret agreed requirements.
 
+## Select what matters
+
+- Keep the Spec a concise module-level contract and implementation guide. Select by consequence:
+  performance-critical paths, highly reused abstractions, important services or functions,
+  and sensitive correctness guarantees can warrant contracts even when internal.
+- Record a detail only when omitting it risks materially different behavior, incompatible
+  integration, or a violated guarantee. Internal implementation must not bleed into the contract;
+  include a mechanism only when needed to explain enforcement or verification.
+- Omit routine helpers, local control flow, framework wiring, and exhaustive call sequences.
+  Use pseudocode only when a consequential algorithm or ordering cannot be stated clearly otherwise.
+
 ## Intake
 
 - Record independently verifiable requirements in must, with their precise provenance in source.
@@ -168,14 +179,15 @@ Owner or invariant replacement belongs in supported prose; reconcile affected co
 
 ## Phase: Correctness
 
-The Correctness agent applies [code-correctness](../code-correctness/SKILL.md). Record:
+The Correctness agent applies [code-correctness](../code-correctness/SKILL.md).
+Record only contract-relevant conclusions:
 
 - **model:** values, shared protocols, validation constraints, states, errors, and transitions.
 - **owner:** each authority's lifetime, state, derived values, and requirement-linked invariants.
   Record who enforces each invariant and how owners coordinate within this Spec.
 - **operations:** signatures, failures, required facts, promised results, publication, completion,
   correctness arguments, and interruption behavior where relevant.
-- **algorithm:** semantic steps and why they preserve the invariants.
+- **algorithm:** consequential steps needed to explain a guarantee; omit routine implementation.
 - **rules:** publication, locks, bounds, monotonicity, and background-task lifetime where relevant.
 
 ## Phase: Composition
@@ -184,8 +196,8 @@ The Composition agent applies [code-composition](../code-composition/SKILL.md).
 Record in composition:
 
 - **flow:** meaningful stages from input to outcome.
-- **uses:** implementing boundaries and shared protocols; record role, reuse, operation contracts,
-  required dependencies, and policy where relevant. Keep protocols shared across composition levels.
+- **uses:** contract-relevant boundaries and shared protocols; record role, reuse, operation
+  contracts, required dependencies, and policy. Keep protocols shared across composition levels.
 - **boundaries:** producer/consumer relationships, exchanged protocols, established facts, and
   hidden implementation knowledge. This field describes exchanges between implementing boundaries.
 
@@ -252,5 +264,7 @@ For whole-Spec replacement, record the successor in existing prose; do not inven
 ## Review
 
 The independent review agent checks the proposed Spec against sourced requirements, contracts,
-and recorded evidence. Return findings to the coordinator for another design iteration.
+and recorded evidence. Apply "Select what matters": flag missing contracts for consequential code
+and unnecessary implementation detail. Internal visibility alone is not grounds for exclusion.
+Return findings to the coordinator for another design iteration.
 Implementation review remains a separate read-only workflow against the Spec's contract guarantees.
