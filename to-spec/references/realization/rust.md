@@ -4,21 +4,21 @@ Read after the target-neutral Spec is implementation-ready and Rust is the chose
 
 ## Mapping
 
-| Spec content             | Rust realization                                                                                              |
-|--------------------------|---------------------------------------------------------------------------------------------------------------|
-| `model` value            | a private-field newtype or struct with a smart constructor that checks admission invariants                   |
+| Spec content             | Rust realization                                                                                             |
+|--------------------------|--------------------------------------------------------------------------------------------------------------|
+| `model` value            | a private-field newtype or struct with a smart constructor that checks admission invariants                  |
 | `model` state            | an enum for closed variants; structs hold facts shared by those variants                                     |
-| `model` transition       | a pure function for a pure change; an owner method when owned state changes                                   |
-| `operations` entry       | a function or method; return `Result<Output, DomainError>` for expected failure                               |
-| `concern` (transformer)  | a function that takes data and returns transformed data                                                       |
+| `model` transition       | a pure function for a pure change; an owner method when owned state changes                                  |
+| `operations` entry       | a function or method; return `Result<Output, DomainError>` for expected failure                              |
+| `concern` (transformer)  | a function that takes data and returns transformed data                                                      |
 | `concern` (capability)   | a concrete dependency for one implementation; a trait when substitution or a boundary needs it               |
 | `protocol`               | an owned value when retained or sent; borrow immutable data when its lifetime safely stays within the call   |
-| `owner`                  | a private struct with private state and narrow methods; construct it at its declared lifetime boundary        |
+| `owner`                  | a private struct with private state and narrow methods; construct it at its declared lifetime boundary       |
 | `composition.boundaries` | a function or method signature carrying the named protocol and established facts                             |
-| `rules.publication`      | the indivisible state change or event visibility promised by the Spec, not a prescribed synchronization type  |
-| `model` error            | a named error enum in `Result`; keep cancellation and panics distinct from domain failures                     |
-| `composition.uses`       | pass data as arguments; pass local dependencies concretely and use trait bounds or trait objects when needed  |
-| `tests`                  | test constructors, transitions, owner invariants, failure paths, concurrency, and composition as applicable |
+| `rules.publication`      | the indivisible state change or event visibility promised by the Spec, not a prescribed synchronization type |
+| `model` error            | a named error enum in `Result`; keep cancellation and panics distinct from domain failures                   |
+| `composition.uses`       | pass data as arguments; pass local dependencies concretely and use trait bounds or trait objects when needed |
+| `tests`                  | test constructors, transitions, owner invariants, failure paths, concurrency, and composition as applicable  |
 
 Keep fields private when callers must not bypass a value or owner invariant. Use a smart constructor at the admission boundary; a type alone does not prove data that arrived from an untrusted source is valid. Model closed alternatives with enums and avoid encoding illegal states as unrelated optional fields.
 

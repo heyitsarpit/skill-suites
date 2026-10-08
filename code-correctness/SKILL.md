@@ -37,8 +37,8 @@ Can an existing owner enforce the invariant?
   even when only one operation depends on that state.
 - **Resource lifetime:** name the owner responsible for acquisition, use, and cleanup.
 
-Group each slice around at most one primary owner; a stateless slice may have none.
-Two independent primary owners suggest another decomposition cut.
+A slice may have zero, one, or multiple owners. Name the authority for each invariant and
+the coordination required when changes affect a guarantee spanning owners.
 Justify a new owner by explaining why existing owners cannot enforce the invariant without
 weakening their boundaries. Establish its contract before using its public operations.
 

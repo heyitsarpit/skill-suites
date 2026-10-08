@@ -1,7 +1,7 @@
 ---
 name: to-spec
 description: >-
-  Develop and record technical contracts for non-trivial slices through Survey, Correctness,
+  Coordinate phase agents to develop and record technical contracts through Survey, Correctness,
   Composition, and Verify. Use to propose, update, or supersede a Spec from a request and agreed
   Plans.
 disable-model-invocation: true
@@ -17,99 +17,122 @@ Minimize new code through better architecture. Reuse or extend existing owners b
 ones, so each change strengthens one system instead of adding parallel paths, duplicate authority,
 or speculative abstractions. Fewer lines are an outcome, never a reason to skip correctness.
 
-```text
-request / Plans / Tasks   existing codebase
-        │                         │
-        ▼                         ▼
-      INTAKE                   SURVEY
-   sourced claims          existing owner / dependency,
-        │                    recorded under `composition.uses`
-        └────────────┬────────────┘
-                      ▼
-               CORRECTNESS          model, cut, owner,
-                                    operations, algorithm, rules
-                      │
-                      ▼
-               COMPOSITION  ◄────┐  concern, protocol, boundary
-           (recursive)           │  loops back into Correctness
-                      │──────────┘  when a new owner is found
-                      ▼
-                   VERIFY           coverage, attacks, tests
-                      │
-                      ▼
-          Spec stays proposed
-                      │
-                DESIGN REVIEW        acceptance is explicit; implementation review is separate
+## Phase agents and iteration
+
+The coordinator delegates phases to agents and integrates their findings into one shared Spec.
+Phases name responsibilities; reuse agents across iterations rather than launching a fresh agent
+for each pass. Correctness and Composition can remain persistent coworkers.
+The human maintains objective alignment; agents do not silently change agreed goals or constraints.
+
+| Phase         | Agent                     | Returns                                       |
+|---------------|---------------------------|-----------------------------------------------|
+| Intake        | Coordinator               | Sourced requirements and unresolved conflicts |
+| Survey        | Survey agent              | Existing boundaries and reuse evidence        |
+| Correctness   | Correctness agent         | Model, owners, operations, algorithm, rules   |
+| Composition   | Composition agent         | Flow, dependencies, protocols, boundaries     |
+| Realize       | Correctness + Composition | Selected target mappings and limitations      |
+| Verify        | Verification agent        | Checks, attacks, coverage, diagnostic needs   |
+| Design review | Independent review agent  | Findings against requirements and contracts   |
+
+```mermaid
+flowchart LR
+    A[Intake] --> B[Survey]
+    B --> C[Correctness]
+    C --> D[Composition]
+    D --> C
+    D --> E[Verification]
+    E --> F[Design review]
 ```
 
-One artifact per slice, the **Spec**. Intake supplies semantic claims; every phase grows the same
-uninterrupted, section-oriented `spec` block.
-Read [the compiled example](references/example.spec) for all supported sections and field shapes.
+The coordinator routes verification and review findings back to the affected phase.
+Realization happens within design when a target is chosen.
+
+- Give each agent the request, relevant artifacts, latest Spec revision, and bounded phase scope.
+- Agents return proposed field updates, evidence, and unresolved issues. The coordinator applies
+  changes and gives affected agents the updated Spec; do not concurrently edit the same artifact.
+- Correctness and Composition iterate until their contracts agree. Reuse gaps return to Survey;
+  impossible target mappings return to contract design.
+- Keep actionable design gaps in the loop and implementation/verification work in Tasks or open.
+  Leave acceptance explicit; address review findings or record the remaining risk.
+
+Grow one Spec through these phases. Read [the complete example](references/example.spec)
+for supported syntax and the final shape. Its paths and evidence descriptions are illustrative.
+Use only sections with something to record.
 
 Use [writing](../writing/SKILL.md) for prose and [workflow-cli](../workflow-cli/SKILL.md)
-for mechanics. Read existing artifacts before selecting an owning Spec or creating one.
-The example's paths, decisions, and test descriptions are illustrative, not current evidence.
-The templates below require concrete values.
+for discovery, creation, metadata edits, relationships, formatting, and validation.
 
-## Compiled shape
+## Read, create, or update
 
-Use only sections that have something to say, in this order:
+Commands below use illustrative IDs and paths. Run from the repository root.
 
-```spec
-spec <Name>
-status       proposed
-basis        <source requirements | inferred from existing behavior>
-location     <code-adjacent spec path>
-realized_by  <current or intended owner files>
-derives_from [@plan.Example.D1, @plan.Example.O1, @task.Example.T1]
-provides     <public operations>
+### Read
 
-requirements
-    R1
-        source  <provenance or quoted intent>
-        must    <one testable behavior>
+- Read the request, relevant Plans, Tasks, Specs, and affected code directly.
+- Inspect existing Specs and relationships before selecting an owning Spec.
+- If diagnostics block queries, inspect the source and resolve them before relying on CLI results.
 
-open
-    Q1 <unresolved question>
-        assume  <smallest reversible default, only when unblocked>
-    FB1 <existing behavior that contradicts the proposed contract>
-    RK1 <known risk intentionally left unresolved, with reason>
-
-model
-owner <Name>
-operations
-algorithm
-composition
-rules
-realization <target>  -- optional
-coverage
-attacks
-tests
+```sh
+workflow list spec
+workflow show @spec.Slice
+workflow refs @spec.Slice
 ```
+
+### Create
+
+- Justify the new Spec's scope and placement.
+- Supply required metadata; optionally include a drafted body file. Creation updates spec.index.
+
+```sh
+workflow create spec --id Slice --path path/to/Slice.spec \
+  --set status=proposed --set basis=contract --set location=path/to/code \
+  --file body=path/to/body.txt
+```
+
+### Update metadata and provenance
+
+- Read existing values first. Edit supported metadata; link existing Plan or Task references.
+
+```sh
+workflow edit @spec.Slice --set location=path/to/code
+workflow link @spec.Slice @plan.Project.O1 --type spec-trace
+```
+
+### Update the body
+
+- Edit sections directly; the CLI does not set individual invariants, operations, or coverage.
+- Preserve stable IDs, nesting, unrelated content, and formatter-produced continuation whitespace.
+
+```sh
+workflow format path/to/Slice.spec --write
+workflow check
+```
+
+## Metadata
+
+- New Specs start with status proposed. Record requirement sources or inferred behavior in basis.
+- Set location to the code scope described; use realized_by for current or intended implementation.
+- Use derives_from for relevant Plan outcomes, decisions, constraints, questions, and Tasks.
+  Record precise requirement provenance in source; do not repeat the Plan's full narrative.
+- Record public operations in provides.
 
 ## Placement and granularity
 
-- Follow existing Spec placement. When none exists, propose a code-adjacent location.
-  Use a `.spec` file or a Markdown file with one fenced `spec` block; CLI creation takes `.spec`.
-- One Spec covers one independently evolvable semantic slice. It may have no state owner.
-  Prefer one primary state or lifetime authority; multiple independent authorities suggest a split.
-- A dependency with its own authority or acceptance boundary gets a separate Spec.
-  Record its location and role in `composition.uses`; do not embed or repeat its contract.
-  There is no typed Spec dependency field. `derives_from` accepts Plan and Task references only.
-- A bug or extension that preserves the slice boundary updates the existing Spec. Create another
-  only for a genuinely independent boundary.
-
-## Where the Spec comes from
-
-Read the request, relevant Plans, Tasks, existing Specs, and affected code.
-Derive sourced, independently verifiable requirements; do not repeat the Plan's full narrative.
-Use `derives_from` for owning Plan outcomes, decisions, constraints, questions, and relevant Tasks.
-Record precise requirement provenance in `source`; distinguish inferred behavior from agreed intent.
-When a design changes a project decision, use [to-plan](../to-plan/SKILL.md) to reconcile it.
-Do not silently reinterpret an agreed requirement.
+- Follow existing Spec placement. If none exists, propose a code-adjacent location.
+  CLI creation produces .spec files; preserve existing Markdown Specs with one fenced spec block.
+- One Spec covers a coherent contract or outcome. It may have zero, one, or multiple owners.
+  Keep owners together when their interactions are part of that contract; split when contracts
+  evolve independently, not because another owner or lifetime appears.
+- Reference dependencies with their own Specs through composition.uses; do not repeat contracts.
+  A separate authority alone does not require a separate Spec. There is no typed Spec dependency
+  field; derives_from accepts Plan and Task references only.
+- Update an existing Spec when a bug or extension preserves its scope.
+  When a design changes a project decision, use [to-plan](../to-plan/SKILL.md) to reconcile it.
+  Do not silently reinterpret agreed requirements.
 
 ## Intake
 
+- Record independently verifiable requirements in must, with their precise provenance in source.
 - Surface unresolved conflicts between the request, Plans, Tasks, and existing Spec contracts.
   Pause affected design until authority is resolved; continue independent work.
 - Ask one question when an `unknown` or `ambiguous` blocks the model; otherwise record the smallest
@@ -123,153 +146,67 @@ Once the goal and direction are clear, apply
 [design-for-verification](../design-for-verification/SKILL.md) throughout design.
 Define verification and diagnostic needs alongside contracts, before substantial implementation.
 
-## HARD and SOFT
+## Guarantees, mechanisms, and evidence
 
-```text
-HARD    requirements; model values, states, transitions, and errors;
-        owner invariants; observable operation contracts
-        authoritative — changing one is a real design decision
-
-SOFT    algorithm · composition · rules · realization
-        working mechanisms — refactor while preserving binding claims;
-        update the recorded mechanism and reassess affected evidence
-
-EVIDENCE basis · source · realized_by · open · coverage · attacks · tests
-         records provenance, uncertainty, enforcement, and proof
-```
-
-This is why the Spec doesn't try to be the final source of truth for the code's *shape* — only for
-what the code must guarantee. A protocol fact or workflow policy needed for correctness must also
-appear as a HARD claim.
-
-## Right-size
-
-A small slice needs about half a page. Skip any section with nothing to say. Length is only a
-warning: split when the Spec contains another owner, lifetime, or acceptance boundary, not merely
-because it crosses a line count.
-
----
+- **Guarantees:** required behavior, invariants, protocol facts, and binding workflow policy.
+  Changing one is a design decision, regardless of the section where it appears.
+- **Mechanisms:** representations, algorithms, composition, and realization implementing guarantees.
+  Refactor them while preserving the contract; update the recorded mechanism and reassess evidence.
+- **Evidence:** provenance, enforcement, checks, observations, and unresolved obligations.
+  Distinguish planned verification from checks actually executed.
 
 ## Phase: Survey
 
-Apply [survey](../survey/SKILL.md) to find existing boundaries, owners, protocols, and contracts.
-Record only the dependencies this slice uses:
+The Survey agent applies [survey](../survey/SKILL.md). Record findings in composition.uses:
 
-```spec
-composition
-    uses
-        <name>
-            kind      owner | protocol | transformer | capability
-            found_in  <module, file, or nearby Spec>
-            role      <what this slice needs from it>
-            reuse     reuse-as-is | extend | supersede | new because <reason>
-```
+- Identify each dependency's kind, found_in location, and role in this Spec.
+- Record reuse-as-is, extend, supersede, or justified new in reuse.
+- Keep uncertain behavior or ownership under open. Later phases consume the findings.
 
-- Record only the part this slice depends on; do not repeat the existing contract.
-- Correctness and Composition consume each uses entry; do not silently rebuild the same boundary.
-- Keep unestablished behavior or ownership explicit under open.
-
-For replacements:
-
-Mark the uses entry supersede when existing behavior contradicts an agreed requirement.
-Source conflicts concern incompatible requirements; resolve them in Intake before affected design.
-Only local requirements have a typed supersedes field. Record owner or invariant replacement in
-supported prose and reconcile affected contracts using to-spec's lifecycle guidance.
+Use supersede when existing behavior contradicts an agreed requirement.
+Owner or invariant replacement belongs in supported prose; reconcile affected contracts.
 
 ## Phase: Correctness
 
-Apply [code-correctness](../code-correctness/SKILL.md).
-Group the slice, choose invariant authority, and establish operation and algorithm contracts.
-Record those conclusions using the supported fields below.
+The Correctness agent applies [code-correctness](../code-correctness/SKILL.md). Record:
 
-```spec
-model
-    <values, closed variants, errors, and legal transitions>
-
-owner <Name>
-    lifetime  <where its authority begins and ends>
-    state     <what it holds>
-    derived   <name> = <expression>, updated <when>
-    invariants
-        I1 <hard truth> [@R1]
-
-operations
-    submit(job: NewJob) -> JobId
-        fails      QueueFull
-        requires   job passed admission
-        ensures    the returned id identifies one queued job
-        publishes  Queued{id}
-        completes  after insertion or typed rejection
-
-algorithm
-    submit
-        1. <ordered semantic step>
-    argument
-        <why the steps preserve I1>
-
-rules
-    publication  <facts observers must see together>
-    bounds       <what is bounded and the outcome at the bound>
-```
+- **model:** values, shared protocols, validation constraints, states, errors, and transitions.
+- **owner:** each authority's lifetime, state, derived values, and requirement-linked invariants.
+  Record who enforces each invariant and how owners coordinate within this Spec.
+- **operations:** signatures, failures, required facts, promised results, publication, completion,
+  correctness arguments, and interruption behavior where relevant.
+- **algorithm:** semantic steps and why they preserve the invariants.
+- **rules:** publication, locks, bounds, monotonicity, and background-task lifetime where relevant.
 
 ## Phase: Composition
 
-Apply [code-composition](../code-composition/SKILL.md).
-Record its flow, concerns, and boundaries. If composition discovers another authority or lifetime,
-return to Correctness for that boundary, then resume against its public contract.
+The Composition agent applies [code-composition](../code-composition/SKILL.md).
+Record in composition:
 
-```spec
-composition
-    flow
-        <input -> meaningful stages -> outcome>
+- **flow:** meaningful stages from input to outcome.
+- **uses:** implementing boundaries and shared protocols; record role, reuse, operation contracts,
+  required dependencies, and policy where relevant. Keep protocols shared across composition levels.
+- **boundaries:** producer/consumer relationships, exchanged protocols, established facts, and
+  hidden implementation knowledge. This field describes exchanges between implementing boundaries.
 
-    uses
-        <name>
-            kind     owner | protocol | transformer | capability
-            role     <one coherent responsibility>
-            input    <input>
-            returns  <output>
-            fails    <expected failures>       -- omit when none
-            needs    <capabilities>            -- omit when none
-            policy   <ordering or branching>   -- composite only
-            reuse    reuse-as-is | extend | supersede | new because <reason>
-
-    boundaries
-        <producer> -> <consumer>
-            protocol  <named value crossing the boundary>
-            facts     <what upstream already established about it>
-            hides     <what the consumer never needs to know>
-```
+If composition discovers another authority or lifetime, establish it through Correctness and
+resume against its contract. Add its owner here when it belongs to the same Spec scope.
 
 ## Realize
 
 The core Spec is target-neutral and is not imported or interpreted at runtime.
 When a target is chosen, add an optional `realization <target>` section before coverage.
-Read only the selected guide: [Effect](references/realization/effect.md) or
-[Rust](references/realization/rust.md). Verify concrete APIs against the installed version.
+Read only the selected guide: [TypeScript](references/realization/typescript.md),
+[Effect](references/realization/effect.md), or [Rust](references/realization/rust.md).
+Verify concrete APIs against the installed version.
 If realization exposes an impossible guarantee or missing failure case, revisit the contract.
 Do not invent a runtime or dependency choice for the project.
 
 ## Phase: Verify
 
-```spec
-coverage
-    @R1
-        enforced_by  [@I1], <operations, algorithm steps, or rules>
-        proven_by    [@T1]
-    @R2
-        enforced_by  <intended mechanism>
-        open_by      [@Q1]
-
-attacks
-    A1 <misuse or failure scenario>
-        blocked_by  <mechanism>
-    A2 <scenario not prevented>
-        outcome     <typed rejection, cancellation, convergence, or recorded risk>
-
-tests
-    T1 <deterministic observable proof>
-```
+The Verification agent applies [testing-policy](../testing-policy/SKILL.md) to select checks.
+Record check descriptions under tests and attack scenarios with blocked_by or outcome under attacks.
+Record workloads, state observations, reproduction inputs, and harness needs in supported prose.
 
 Every requirement gets a `coverage` row with exactly one evidence lane:
 `proven_by` local test declarations, or `open_by` local Q/FB/RK obligations while proposed.
@@ -278,10 +215,6 @@ Use `proven_by [@T1]` only when a corresponding executable check is identified.
 A test declaration or successful `workflow check` does not establish execution or passing results.
 Keep missing implementation or verification explicit under `open_by`.
 Define observable checks and diagnostic observations, including conditions that invalidate evidence.
-Apply [testing-policy](../testing-policy/SKILL.md) when selecting or describing checks.
-Record workload, state observations, reproduction inputs, and harness needs in supported prose.
-Attack double use, races, bounds, overflow, stale evidence, interruption,
-and partial external effects when they apply.
 An unblocked attack stays visible in `open`; do not hide it behind a confidence label.
 Implementation order belongs in task tracking, not the Spec.
 
@@ -295,24 +228,15 @@ proposed    design or verification obligations remain visible
    ▼
 accepted    explicitly reviewed and accepted; no open_by coverage obligations
    │
-   ▼  (a later decision changes a HARD claim)
+   ▼  (a later decision changes a contract guarantee)
 superseded  → link forward, never delete
-```
-
-```spec
-requirements
-    R6
-        source      <source of the changed contract>
-        supersedes  [@R3]
-        reason      R3 assumed single-region; a later slice changed the concurrency rule
-        must        <replacement behavior>
 ```
 
 The status belongs to the whole Spec, not individual sections. An accepted Spec stays maintained
 beside its code; merging code does not freeze it. Update mechanisms as implementation changes;
 reassess evidence when mechanisms change.
 `supersedes` targets local requirements only. Keep replaced requirements and historical coverage;
-the validator still requires a coverage row for every declaration.
+the validator still requires a coverage row for every requirement.
 For whole-Spec replacement, record the successor in existing prose; do not invent a metadata field.
 
 ## Finalize before handing off
@@ -327,5 +251,6 @@ For whole-Spec replacement, record the successor in existing prose; do not inven
 
 ## Review
 
-Implementation review is outside this skill. Use a dedicated read-only review workflow against the
-Spec's HARD claims.
+The independent review agent checks the proposed Spec against sourced requirements, contracts,
+and recorded evidence. Return findings to the coordinator for another design iteration.
+Implementation review remains a separate read-only workflow against the Spec's contract guarantees.

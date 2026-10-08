@@ -4,21 +4,21 @@ Read after the target-neutral Spec is implementation-ready and Effect is the cho
 
 ## Mapping
 
-| Spec content             | Effect realization                                                                                               |
-|--------------------------|------------------------------------------------------------------------------------------------------------------|
-| `model` value            | `Schema` owns admission; brand only when the value must remain distinct downstream                              |
-| `model` state            | plain data; `Data.TaggedEnum` + `Data.taggedEnum` for trusted, mutually exclusive variants                      |
-| `model` transition       | a plain function or `Result` when pure; an owner operation when it changes owned state                          |
-| `operations` entry       | plain when pure; otherwise `(Input) => Effect.Effect<Output, DomainError, Requirements>`                         |
-| `concern` (transformer)  | a plain function or `Data.taggedEnum<>().$match`                                                                 |
-| `concern` (capability)   | an argument when local; `Context.Service` when a substitutable capability crosses call levels                   |
-| `protocol`               | immutable data; use `Schema` at an untrusted boundary and brand only when nominal distinction helps downstream  |
-| `owner`                  | a private **owner factory**: constructs the state or lifetime authority and returns narrow operations           |
+| Spec content             | Effect realization                                                                                             |
+|--------------------------|----------------------------------------------------------------------------------------------------------------|
+| `model` value            | `Schema` owns admission; brand only when the value must remain distinct downstream                             |
+| `model` state            | plain data; `Data.TaggedEnum` + `Data.taggedEnum` for trusted, mutually exclusive variants                     |
+| `model` transition       | a plain function or `Result` when pure; an owner operation when it changes owned state                         |
+| `operations` entry       | plain when pure; otherwise `(Input) => Effect.Effect<Output, DomainError, Requirements>`                       |
+| `concern` (transformer)  | a plain function or `Data.taggedEnum<>().$match`                                                               |
+| `concern` (capability)   | an argument when local; `Context.Service` when a substitutable capability crosses call levels                  |
+| `protocol`               | immutable data; use `Schema` at an untrusted boundary and brand only when nominal distinction helps downstream |
+| `owner`                  | a private **owner factory**: constructs the state or lifetime authority and returns narrow operations          |
 | `composition.boundaries` | the operation signature and named protocol; a service method only for a contextual capability                  |
 | `rules.publication`      | the indivisible decision and state publication promised by the Spec — not a prescribed Effect primitive        |
-| `model` error            | expected recoverable failure in `E`; interruption and defects remain outside the domain-error channel           |
-| `composition.uses`       | data stays in arguments; contextual capabilities stay in `R`; `Layer` constructs, provides, and releases them   |
-| `tests`                  | Schema, transition, service, property, concurrency, and Layer integration tests as coverage requires            |
+| `model` error            | expected recoverable failure in `E`; interruption and defects remain outside the domain-error channel          |
+| `composition.uses`       | data stays in arguments; contextual capabilities stay in `R`; `Layer` constructs, provides, and releases them  |
+| `tests`                  | Schema, transition, service, property, concurrency, and Layer integration tests as coverage requires           |
 
 An owner factory is ordinary TypeScript or Effect construction, not another framework type. It may close over a `Ref`, queue, scope, repository, or actor and is called at the boundary that owns its lifetime. `Context.Service` is narrower: it keeps a replaceable capability visible in `R` without threading it through intermediate calls; its `Layer` owns construction and release.
 
