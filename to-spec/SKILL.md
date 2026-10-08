@@ -1,9 +1,9 @@
 ---
 name: to-spec
 description: >-
-  Coordinate phase agents to develop and record technical contracts through Survey, Correctness,
-  Composition, and Verify. Use to propose, update, or supersede a Spec from a request and agreed
-  Plans.
+  Coordinate phase agents to develop and record technical contracts through Change Impact,
+  Correctness, Composition, and Verify. Use to propose, update, or supersede a Spec from a request
+  and agreed Plans.
 disable-model-invocation: true
 metadata:
   kind: procedure
@@ -27,7 +27,7 @@ The human maintains objective alignment; agents do not silently change agreed go
 | Phase         | Agent                     | Returns                                       |
 |---------------|---------------------------|-----------------------------------------------|
 | Intake        | Coordinator               | Sourced requirements and unresolved conflicts |
-| Survey        | Survey agent              | Existing boundaries and reuse evidence        |
+| Change impact | Investigation agent       | Boundaries, reuse, risks, and evidence         |
 | Correctness   | Correctness agent         | Model, owners, operations, algorithm, rules   |
 | Composition   | Composition agent         | Flow, dependencies, protocols, boundaries     |
 | Realize       | Correctness + Composition | Selected target mappings and limitations      |
@@ -36,7 +36,7 @@ The human maintains objective alignment; agents do not silently change agreed go
 
 ```mermaid
 flowchart LR
-    A[Intake] --> B[Survey]
+    A[Intake] --> B[Change impact]
     B --> C[Correctness]
     C --> D[Composition]
     D --> C
@@ -50,10 +50,14 @@ Realization happens within design when a target is chosen.
 - Give each agent the request, relevant artifacts, latest Spec revision, and bounded phase scope.
 - Agents return proposed field updates, evidence, and unresolved issues. The coordinator applies
   changes and gives affected agents the updated Spec; do not concurrently edit the same artifact.
-- Correctness and Composition iterate until their contracts agree. Reuse gaps return to Survey;
-  impossible target mappings return to contract design.
+- Correctness and Composition iterate until contracts agree. Reuse gaps return to Change Impact.
+  Impossible target mappings return to contract design.
 - Keep actionable design gaps in the loop and implementation/verification work in Tasks or open.
   Leave acceptance explicit; address review findings or record the remaining risk.
+
+During implementation, a design agent assesses coder-proposed contract changes against evidence
+and agreed intent. Revisit affected phases, reconcile the Spec, and return it to the coder;
+a recommendation is not itself an approved change to the contract.
 
 Grow one Spec through these phases. Read [the complete example](references/example.spec)
 for supported syntax and the final shape. Its paths and evidence descriptions are illustrative.
@@ -150,7 +154,7 @@ workflow check
   reversible `assumption`.
 - Record missing terms or relationships under `open` as questions, brownfield mismatches, or risks.
   `spec-feedback` is a reasoning label, not a supported section.
-- Existing behavior that disagrees with a new requirement is a Survey supersession, not a source
+- Existing behavior that disagrees with a new requirement is a reuse supersession, not a source
   conflict.
 
 Once the goal and direction are clear, apply
@@ -166,9 +170,10 @@ Define verification and diagnostic needs alongside contracts, before substantial
 - **Evidence:** provenance, enforcement, checks, observations, and unresolved obligations.
   Distinguish planned verification from checks actually executed.
 
-## Phase: Survey
+## Phase: Change Impact
 
-The Survey agent applies [survey](../survey/SKILL.md). Record findings in composition.uses:
+The investigation agent applies [change-impact](../change-impact/SKILL.md).
+Record exploration findings in composition.uses and unresolved consequential risks under open:
 
 - Identify each dependency's kind, found_in location, and role in this Spec.
 - Record reuse-as-is, extend, supersede, or justified new in reuse.
