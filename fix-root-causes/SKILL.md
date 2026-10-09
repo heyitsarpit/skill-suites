@@ -12,6 +12,9 @@ metadata:
 # Fix Root Causes
 
 When debugging, trace the problem to its root cause and fix it there.
+For material diagnosis findings in the spec workflow, apply
+[keep-intent-aligned](../keep-intent-aligned/SKILL.md): compare the cause with recorded commitments,
+keep reproduction and causal evidence in the Task, and route missing guarantees to design.
 
 **Why:** Symptom fixes accumulate. Each workaround makes the system harder to reason about,
 and the real bug remains. Root-cause fixes can cost more upfront but reduce total debugging work.
@@ -37,7 +40,8 @@ as a hypothesis. Do not delete the user's state or treat a reset alone as proof 
 
 ## Verify the repair
 
-Apply [testing-policy](../testing-policy/SKILL.md) to regression evidence: show the intended
-pre-fix failure and success after repair. Preserve the original reproduction and evidence limits.
-The caller records the cause and evidence in the owning Task. Proposed invariant or contract
-changes return to the design workflow; do not silently redefine intended behavior to pass a check.
+Apply [testing-policy](../testing-policy/SKILL.md) to regression evidence.
+Return the reproduction, demonstrated cause, affected guarantee, and proposed repair to the caller.
+For a missing guarantee, propose the property that prevents the relevant failure family and
+who would enforce it; the design workflow evaluates it before treating it as a contract.
+Preserve the causal evidence and limits even when the repair needs no Spec change.

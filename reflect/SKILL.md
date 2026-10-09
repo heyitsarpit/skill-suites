@@ -28,8 +28,9 @@ Check that the transcript belongs to this conversation. Do not search unrelated 
 If the active transcript is unavailable, pass a tight session digest with decisions, corrections,
 tool evidence, and source locations. Mark missing evidence; do not reconstruct tool use from memory.
 
-Project decisions and contracts belong in Plans and Specs; work evidence belongs in Tasks.
-Those facts may inform a lesson, but do not turn project-specific choices into suite-wide rules.
+For material project-record gaps or contract findings, use
+[keep-intent-aligned](../keep-intent-aligned/SKILL.md) to identify the owning workflow.
+Only reusable working-method lessons become skill proposals.
 
 ### 2. Review through three lenses
 
@@ -38,10 +39,10 @@ model choices. Give them read access to the transcript and referenced local cont
 permission to edit files or external state. If delegation is unavailable, apply the same lenses
 sequentially and state that the review was not independent.
 
-| Lens | Prompt template |
-|---|---|
-| Judgment | [judgment-reviewer.md](references/judgment-reviewer.md) |
-| Tooling | [tooling-reviewer.md](references/tooling-reviewer.md) |
+| Lens      | Prompt template                                           |
+|-----------|-----------------------------------------------------------|
+| Judgment  | [judgment-reviewer.md](references/judgment-reviewer.md)   |
+| Tooling   | [tooling-reviewer.md](references/tooling-reviewer.md)     |
 | Divergent | [divergent-reviewer.md](references/divergent-reviewer.md) |
 
 Pass each template verbatim, substituting the transcript path or digest where marked.
@@ -52,6 +53,8 @@ Reviewers return findings; they do not apply them.
 Give one synthesizer [synthesizer.md](references/synthesizer.md), the full reviewer outputs,
 and read access needed to spot-check citations and target skills. It returns Accepted / Rejected /
 Backlog. Without delegation, perform the same checks in the parent.
+Project findings in Backlog name the affected record and unresolved implication, without being
+treated as accepted skill edits or automatically written to that record.
 
 ### 4. Check structural enforcement
 

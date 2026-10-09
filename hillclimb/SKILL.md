@@ -12,6 +12,9 @@ metadata:
 
 ## Establish the run
 
+If an attempt requires changing an agreed guarantee, use
+[keep-intent-aligned](../keep-intent-aligned/SKILL.md) to route the finding and proposal to the
+calling design workflow before continuing that attempt. Keep run evidence in the ledger below.
 Read the owning Task and its Plan references. Confirm the target, units, stopping condition,
 workload, environment, selected diagnostic tools, regression tests, invariants, and run budget.
 Surface missing commitments before tuning. Do not substitute another metric or relax the target.
@@ -71,6 +74,8 @@ Use the fields below; add the numeric summary only when an accepted slice is com
 
 1. **Observe.** Read the ledger, then use diagnostics to locate the performance bottleneck.
    Name the mechanism the change should improve. Revisit rejected ideas only with new evidence.
+   If repeated attempts share a failed premise, apply
+   [attack-the-premise](../attack-the-premise/SKILL.md) before trying another compensation.
 2. **Change.** Make one bounded attempt. Do not stack unmeasured changes.
 3. **Compare.** Run the frozen harness against baseline and candidate, then run regression tests.
 4. **Keep or reject.** Keep only gains meeting the agreed measurement criterion.

@@ -13,6 +13,10 @@ metadata:
 
 When two or more fixes sharing one premise fail the same gate, suspect the premise, not just
 the fixes. Each failure under a shared premise is evidence about that premise.
+When the challenged premise affects recorded intent, apply
+[keep-intent-aligned](../keep-intent-aligned/SKILL.md): identify its Plan decision, Spec guarantee,
+or Task approach; retain the failed attempts and discriminating evidence in the Task before routing
+a proposed reversal. An unrecorded hypothesis is not an agreed commitment.
 
 **Pattern:**
 
@@ -40,5 +44,5 @@ the fixes. Each failure under a shared premise is evidence about that premise.
   return that decision to the human rather than silently relaxing the gate.
 
 This principle questions a fact the current design assumes. It does not require rebuilding
-the whole design. The caller records the premise, observation, and resulting decision in the
-owning Task, with material decision changes reconciled through the Plan workflow.
+the whole design. Return the premise's source, failed attempts, discriminating observation,
+and proposed implication to the calling workflow; failure alone does not authorize a reversal.

@@ -14,6 +14,10 @@ metadata:
 Encode recurring fixes in mechanisms instead of textual instructions. Every error, human
 correction, and unexpected outcome is a learning signal; decide whether it is a one-off or a
 pattern before generalizing it.
+When stronger enforcement changes a recorded mechanism or exposes a missing rule, apply
+[keep-intent-aligned](../keep-intent-aligned/SKILL.md): name the owning requirement, retain the
+correction and enforcement evidence in the Task, and route contract implications to design.
+Reusable skill guidance goes through reflect rather than becoming a project rule automatically.
 
 **Why:** Textual instructions require the reader to notice, remember, and comply. Structural
 mechanisms enforce a rule without relying on that cooperation.
@@ -38,11 +42,11 @@ actually establishes, not by the tool's name.
 
 ## Close the loop
 
-- Capture the correction and its evidence in the owning Task; do not rely on "I'll remember."
+- Return the correction, violated requirement, proposed mechanism, and rejection/acceptance evidence
+  to the caller; name the existing authority or expose that it is missing.
 - Apply enforcement within agreed scope or record bounded work to build it. A recurring failure
   does not authorize repository-wide policy changes or a rewrite of existing tests.
-- Reconcile material decision and contract changes through their owning Plan and Spec workflows.
-  Keep one authority for the rule rather than adding competing copies.
+- Keep enforcement tied to the agreed rule; changing the mechanism does not change its authority.
 
 Avoid acknowledging without recording, recording without routing, and repairing one instance
 while leaving a demonstrated recurring pattern unexplained.

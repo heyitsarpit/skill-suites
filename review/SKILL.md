@@ -12,6 +12,9 @@ metadata:
 # Review
 
 Status: draft. Specialist review skills and their routing are not finalized.
+For findings requiring commitment or evidence reconciliation, apply
+[keep-intent-aligned](../keep-intent-aligned/SKILL.md): cite the Plan object, Spec contract,
+or Task acceptance and return the finding to its owning workflow. Review remains read-only.
 
 Review the integrated result, not just worker receipts. Challenge the implementation against
 the agreed objective; the human retains objective alignment. No findings is a valid outcome.
@@ -85,7 +88,6 @@ Give a verdict for this snapshot: **changes required**, **no blocking findings**
 A clean review is not a merge authorization.
 
 Return repairs to [execute-task](../execute-task/SKILL.md) and contract gaps to
-[to-spec](../to-spec/SKILL.md). Objective conflicts return to the human. The caller records durable
-findings and limitations in the owning Task; no separate report convention is required.
+[to-spec](../to-spec/SKILL.md). Objective conflicts return to the human.
 After repairs, review the changed snapshot and invalidate affected evidence. Retrospective learning
 and merging happen downstream.

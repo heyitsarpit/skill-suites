@@ -27,8 +27,8 @@ know what you measured.
   suspects are errors, skipped or cached work, an untuned side, noise, and a piece too small to
   matter end to end.
 - **Keep the evidence with the number.** Include the run count, spread, limiter, code revision,
-  workload, and measurement conditions so a reader can check the claim. Durable Task evidence
-  must survive deletion of scratch samples.
+  workload, and measurement conditions so a reader can check the claim. Follow the calling
+  workflow's recording rules, including hillclimb's accepted-commit summaries.
 
 For an evaluation result, ask the same of the trials: did every run do the task, does the gap hold
 across trials and relevant models, and does the scenario matter?

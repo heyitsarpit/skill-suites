@@ -20,6 +20,9 @@ Reviewer outputs:
 
 Apply each criterion to every finding:
 
+- Record ownership: project facts,
+  causal evidence, and contract gaps go to Backlog with their affected record and proposed handoff,
+  not Accepted skill edits. Reusable workflow lessons still need the checks below.
 - Durability: still true in 6 months once paths, SHAs, tool versions, and code shapes have changed.
 - Specificity: broad enough to apply across tasks, precise enough that a future agent recognizes
   when to use it. Reject vague platitudes ("write good code") and hyper-specific facts
@@ -59,11 +62,11 @@ read each Problem/Proposal pair in 5 seconds.
 
 ## Accepted
 
-| Problem | Proposal | Routing |
-|---|---|---|
-| <failure mode> | <body edit> | <skill path + section> |
-| <missed call> | <description or caller edit> | tune routing: <skill path> |
-| <recurring pattern, no home> | <draft a new skill> | new skill: <kebab-name> |
+| Problem                      | Proposal                     | Routing                    |
+|------------------------------|------------------------------|----------------------------|
+| <failure mode>               | <body edit>                  | <skill path + section>     |
+| <missed call>                | <description or caller edit> | tune routing: <skill path> |
+| <recurring pattern, no home> | <draft a new skill>          | new skill: <kebab-name>    |
 
 One row per finding. The user approves row by row.
 
@@ -76,5 +79,5 @@ For each rejected finding:
 
 ## Backlog
 
-For each item, describe the pattern, what was hit, and the suggested mechanism. The parent presents
-proposals; filing requires an authorized destination.
+For each item, describe the pattern, what was hit, and the suggested mechanism or project-record
+handoff. The parent presents proposals; filing requires an authorized destination.

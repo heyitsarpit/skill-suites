@@ -78,10 +78,10 @@ function you're worried about.
   existing script or the harness work needed.
 
 Tie proof to its revision and conditions. Recheck when the implementation or those conditions
-change. The caller records durable findings in the relevant Task or Spec; no separate report file is
-required. A direct request returns the assessment without creating workflow artifacts.
-To-plan owns agreed decision changes; to-spec owns contract changes; Task records retain run
-evidence.
+change. When risks change recorded scope, constraints, or guarantees, apply
+[keep-intent-aligned](../keep-intent-aligned/SKILL.md): return affected references and proof
+obligations to the caller, with proposed Plan or Spec implications separate from Task evidence.
+A direct request returns the assessment without creating workflow artifacts.
 Cite real code. The calling workflow owns subsequent design, review, and delivery.
 
 **Reply:** the assessment above, with pivotal facts proven or marked unproven.

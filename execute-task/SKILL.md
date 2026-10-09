@@ -14,6 +14,8 @@ Use the supplied environment, write scope, and integration base. The orchestrato
 worker assignment, and integration strategy. Use [workflow-cli](../workflow-cli/SKILL.md) for
 artifact mechanics. Sustained performance tuning belongs to [hillclimb](../hillclimb/SKILL.md);
 this procedure can deliver its functional prerequisites.
+Use [keep-intent-aligned](../keep-intent-aligned/SKILL.md) when material findings affect
+recorded intent, contracts, or work; routine implementation steps do not need separate notes.
 
 ## Phase agents and iteration
 
@@ -26,9 +28,14 @@ The human retains objective alignment.
 | Pre-code planning | Design agent | Assessed impact and settled contracts  |
 | Implementation    | Coder        | Mergeable code and acceptance evidence |
 
-The coder returns evidenced contract gaps or changed assumptions to the design agent.
-That agent reassesses through to-spec when needed and returns reconciled contracts to the coder.
-The coordinator records evidence and limitations in the Task; avoid concurrent artifact writes.
+The coder returns the finding, reproduction or evidence, affected commitment, and proposed repair.
+The design agent distinguishes implementation defects from contract gaps or changed assumptions.
+Existing guarantees need enforcement repaired; missing guarantees or stale mechanisms go through
+to-spec when consequential. Changed project decisions go through [to-plan](../to-plan/SKILL.md).
+Return reconciled contracts to the coder; new verification findings re-enter this loop.
+The coordinator maintains the Task's causal findings, evidence, and next work.
+If repeated repairs share a failed premise, apply
+[attack-the-premise](../attack-the-premise/SKILL.md) before another attempt.
 
 ## 1. Pre-code planning
 
@@ -51,6 +58,8 @@ pause only affected work.
 
 ## 2. Implement to a mergeable state
 
+For a bug or regression, apply [fix-root-causes](../fix-root-causes/SKILL.md) before choosing
+a repair.
 The coder delivers code ready to merge: acceptance demonstrated, required checks passing,
 and material blockers resolved. Apply [testing-policy](../testing-policy/SKILL.md) to the tests.
 Code review and merging happen downstream.

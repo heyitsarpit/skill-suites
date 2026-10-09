@@ -147,6 +147,10 @@ workflow check
 
 ## Intake
 
+- For a finding from implementation, diagnosis, or review, compare it with the existing contract.
+  If code violates a guarantee, return an enforcement repair; do not invent another invariant.
+  Reconcile stale mechanisms and their evidence. For a missing consequential guarantee, establish
+  its sourced requirement, required property, and authority before recording it.
 - Record independently verifiable requirements in must, with their precise provenance in source.
 - Surface unresolved conflicts between the request, Plans, Tasks, and existing Spec contracts.
   Pause affected design until authority is resolved; continue independent work.

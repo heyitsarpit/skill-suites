@@ -16,11 +16,11 @@ capsule of where things stand now and what to do next.
 
 Keep it tight and on-topic. Read only what the in-scope threads need, then stop.
 
-Your context lives in two records. Chat history holds what you did and decided. The shared local
-record holds what happened around the same work: Plan decisions, Task evidence, Spec contracts,
-prior fixes, reversions, and incident notes. [Why](../why/SKILL.md) searches that record and Git
-history. A feature with a long bug tail keeps much of its story there; do not reconstruct it from
-transcripts alone.
+Search chat history alongside the shared local record;
+[why](../why/SKILL.md) searches artifact rationale, Git history, prior fixes, and
+incident notes. A feature with a long bug tail cannot be reconstructed from transcripts alone.
+For material stale claims or conflicts, use [keep-intent-aligned](../keep-intent-aligned/SKILL.md)
+to identify the affected record and return the finding to the continuing workflow.
 
 Use the harness's available history interface or explicitly supplied transcript location.
 Do not assume a platform's transcript path or search other projects' private chats.
