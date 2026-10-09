@@ -48,7 +48,7 @@ function you're worried about.
    Locate boundaries, protocols, owners, and reuse options while tracing possible consequences.
    For a diff, inspect added, changed, and deleted symbols, including implicit behavior changes.
    Read relevant Plans, Tasks, and Specs; distinguish intended guarantees from current behavior.
-   Use why's code-anchor step for local history and rationale when needed.
+   Use why's evidence-anchor step for local history and rationale when needed.
 2. Find the one fact it's safe because of. Most changes that look risky are safe because of a single
    fact, like "this call only drops already-dead cache entries and does nothing else". Find that
    fact. If it holds, most risky cases are cleared at once. Spend your time here, not on a long list

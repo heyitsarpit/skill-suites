@@ -38,9 +38,8 @@ Use this structure, adapted to what makes sense for the question. Not every sect
 every question.
 
 ### Overview
-1-2 paragraphs. What is this thing, what does it do, what role does it serve. Someone should be able
-to
-read just this and decide whether to keep reading.
+1-2 paragraphs. What is this thing, what does it do, what role does it serve.
+Someone should be able to read just this and decide whether to keep reading.
 
 ### Key Concepts
 The important types, services, or abstractions needed to follow the rest. Brief definitions, not

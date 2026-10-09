@@ -21,6 +21,9 @@ Identify each measured code state by commit, plus a saved patch for uncommitted 
 
 ## Build and validate the benchmark harness
 
+Apply [benchmark-checklist](../benchmark-checklist/SKILL.md) before freezing the harness and when
+reporting a comparison. Keep the agreed target and run budget; this checklist audits the evidence.
+
 1. Build or adapt one repeatable command for the workload and metric.
    Verify correct outputs and completed work inside the timed region. Report errors and work counts.
    Match builds, settings, and warmup conditions between baseline and candidate.

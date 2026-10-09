@@ -1,0 +1,91 @@
+---
+name: review
+description: >-
+  Independently review an implemented change against agreed intent, contracts, and documented
+  project standards. Use for a branch, diff, or work in progress; return evidenced findings
+  and a revision-bound verdict without applying fixes or merging.
+disable-model-invocation: true
+metadata:
+  kind: procedure
+---
+
+# Review
+
+Status: draft. Specialist review skills and their routing are not finalized.
+
+Review the integrated result, not just worker receipts. Challenge the implementation against
+the agreed objective; the human retains objective alignment. No findings is a valid outcome.
+
+## Phase agents
+
+| Phase     | Agent                 | Returns                                      |
+|-----------|-----------------------|----------------------------------------------|
+| Scope     | Coordinator           | Fixed review target, intent, sources, rubric |
+| Challenge | Independent reviewers | Findings and unverified claims by lens       |
+| Judgment  | Lead reviewer         | Verified findings, disagreements, verdict    |
+
+Use the harness's delegation tools and configured models. Reviewers work independently of the
+implementer and one another; give them the same review packet and rubric before sharing findings.
+For consequential changes, use available model diversity without inventing a model roster.
+If delegation is unavailable, review the lenses sequentially and disclose the independence limit.
+Reviewers do not edit source or workflow artifacts; isolated checks may produce temporary outputs.
+
+## 1. Fix the review target
+
+- Resolve the comparison base and target revision. For work in progress, include staged, unstaged,
+  and relevant untracked changes; capture the reviewed snapshot so later edits are distinguishable.
+  Use a supplied base or one established by repository state; ask if materially ambiguous.
+- State intent from the request, relevant Plan references, Task acceptance, and Spec guarantees.
+  Read actual code alongside those sources. Missing Specs limit contract evidence; do not create
+  one merely to review. Surface conflicting requirements rather than choosing silently.
+- Supply the diff, relevant surrounding code, existing impact findings, checks and their conditions,
+  and documented project standards. Keep discovery bounded to consequential claims.
+
+## 2. Challenge through two lenses
+
+Every reviewer applies the same relevant lenses and returns them separately:
+
+- **Intent and contracts:** missing or partial outcomes, violated invariants, unintended behavior,
+  integration failures, and unsupported acceptance claims. Follow real consumers beyond the diff.
+- **Project standards:** cite the documented rule and violating code. Distinguish hard violations
+  from design judgments; a preferred style or an invented convention is not a violation.
+
+Trace the execution path behind a suspected bug. Examine root causes, state and resource lifetimes,
+shared protocols, failure behavior, and security where relevant; do not force every lens on a small
+change. A structural concern needs a concrete consequence, not "I would do it differently."
+
+Apply [testing-policy](../testing-policy/SKILL.md) to the checks. Assess whether evidence exercises
+the real claimed boundary at this revision and whether failures can be reproduced and explained.
+Passing checks do not settle untested guarantees. Reuse existing impact evidence; apply
+[change-impact](../change-impact/SKILL.md) only where consequential downstream questions remain.
+
+Each finding names its lens, code location, requirement or rule, triggering conditions,
+consequence, and evidence. Separate demonstrated defects from unverified risks; suggest a bounded
+repair only when supported. Do not pad the review with praise, generic advice, or forced findings.
+
+## 3. Apply lead judgment
+
+Deduplicate within each lens and retain both labels when one issue affects both. Investigate lone
+findings and disagreements against sources and real execution where useful; votes are not proof.
+Do not discard a credible defect because only one reviewer found it.
+
+Classify findings as **Act on**, **Consider**, or **Dismissed**, with the reason. Act on concrete
+defects, binding-rule violations, and missing evidence needed for acceptance. Consider evidenced
+tradeoffs; dismiss preferences, impossible paths, and claims contradicted by the actual context.
+Do not dismiss a defect merely because it existed before if this change exposes or relies on it.
+
+## 4. Return the review
+
+Report the target and intent, reviewer coverage, and findings under **Intent and contracts** and
+**Project standards**. Keep each lens's conclusion visible; success in one does not cancel failure
+in the other. Include material dismissals, unresolved disagreements, checks run, and evidence gaps.
+
+Give a verdict for this snapshot: **changes required**, **no blocking findings**, or
+**inconclusive** when evidence cannot settle acceptance.
+A clean review is not a merge authorization.
+
+Return repairs to [execute-task](../execute-task/SKILL.md) and contract gaps to
+[to-spec](../to-spec/SKILL.md). Objective conflicts return to the human. The caller records durable
+findings and limitations in the owning Task; no separate report convention is required.
+After repairs, review the changed snapshot and invalidate affected evidence. Retrospective learning
+and merging happen downstream.

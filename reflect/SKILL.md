@@ -1,0 +1,91 @@
+---
+name: reflect
+description: >-
+  Review the active session through Judgment, Tooling, and Divergent lenses. Surface durable
+  lessons and propose targeted existing-skill edits or structural enforcement. Use when the
+  user says "reflect", or requests lessons from meaningful work or corrections.
+disable-model-invocation: true
+metadata:
+  kind: procedure
+---
+
+# Reflect
+
+Mine the current conversation for durable learnings, then route them into skill edits.
+
+## When to invoke
+
+Invoke when the user says "reflect" or requests a retrospective on meaningful work.
+Skip trivial, off-topic, or already-covered conversations where the agent followed the guidance.
+One-offs are not learnings.
+
+## Process
+
+### 1. Locate the active transcript
+
+Use the harness's available history interface or explicitly supplied transcript location.
+Check that the transcript belongs to this conversation. Do not search unrelated projects' chats.
+If the active transcript is unavailable, pass a tight session digest with decisions, corrections,
+tool evidence, and source locations. Mark missing evidence; do not reconstruct tool use from memory.
+
+Project decisions and contracts belong in Plans and Specs; work evidence belongs in Tasks.
+Those facts may inform a lesson, but do not turn project-specific choices into suite-wide rules.
+
+### 2. Review through three lenses
+
+Spawn three independent reviewers using the harness's available delegation tools and configured
+model choices. Give them read access to the transcript and referenced local context, without
+permission to edit files or external state. If delegation is unavailable, apply the same lenses
+sequentially and state that the review was not independent.
+
+| Lens | Prompt template |
+|---|---|
+| Judgment | [judgment-reviewer.md](references/judgment-reviewer.md) |
+| Tooling | [tooling-reviewer.md](references/tooling-reviewer.md) |
+| Divergent | [divergent-reviewer.md](references/divergent-reviewer.md) |
+
+Pass each template verbatim, substituting the transcript path or digest where marked.
+Reviewers return findings; they do not apply them.
+
+### 3. Synthesize
+
+Give one synthesizer [synthesizer.md](references/synthesizer.md), the full reviewer outputs,
+and read access needed to spot-check citations and target skills. It returns Accepted / Rejected /
+Backlog. Without delegation, perform the same checks in the parent.
+
+### 4. Check structural enforcement
+
+Sanity-check Accepted. Move an item to Backlog when a lint rule, script, metadata flag, or runtime
+check would enforce it more reliably. Use
+[encode-lessons-in-structure](../encode-lessons-in-structure/SKILL.md).
+
+### 5. Apply approved changes
+
+Before applying Accepted edits, present the full Accepted / Rejected / Backlog output and wait
+for explicit approval unless the user already authorized those concrete changes.
+The user picks the subset and may redirect routing. Do not auto-apply retrospective proposals.
+Keep Backlog in the response; file it only when the user authorizes a destination.
+
+For each approved item, follow its Routing:
+
+- **Trivial existing-skill edit:** the parent tightens the sentence or corrects the stale fact.
+- **Substantive existing-skill edit:** use the available skill-creation workflow to draft,
+  review, test, and iterate the targeted change.
+- **`tune routing: <skill path>`:** improve its description or the invoking procedure's routing.
+  Preserve explicit-only invocation policy; a missed call does not authorize automatic loading.
+- **`new skill: <kebab-name>`:** use the skill-creation workflow. New skills are rare;
+  prefer an existing home and agree on purpose, trigger, sources, and dependencies first.
+
+Run the environment's skill validator on every touched skill when available.
+Check references and invocation policy; behavioral changes need a realistic case, not just
+frontmatter validation.
+
+### 6. Report
+
+Short list, no preamble:
+
+- Edits applied: skill path and what changed, one line each.
+- New skills created: skill path, one line each (rare).
+- Backlog: suggested mechanisms, distinguishing proposals from any authorized filed items.
+- Dropped: each rejected finding and the synthesizer's reason.
+- Verification: checks performed and their limits.
