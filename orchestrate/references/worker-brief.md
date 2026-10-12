@@ -13,5 +13,8 @@ Use a short paragraph for a small assignment; retain the same obligations.
 
 Include material human constraints explicitly. A remote worker needs accessible copies or inline
 context; local-only paths are insufficient. Relay changed contracts before dependent work resumes.
-Read-only assignments forbid code and artifact edits. Measurement assignments name both revisions,
-workload, sampling method, and environment. Do not infer measurement conditions from a result alone.
+Read-only assignments forbid code and artifact edits. Use exact commit SHAs or captured working
+snapshots for revision identity. Measurement assignments name both revisions, workload, sample
+count,
+what one sample measures, run order, and environment.
+Require those conditions in the worker's result; do not infer them from the number.

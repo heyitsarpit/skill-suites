@@ -1,22 +1,52 @@
-# Bounded run design
 
-When no narrower procedure fits, design one run around existing suite responsibilities.
-This adapts figure-it-out; it does not create another orchestration store or decision ledger.
+# Design a bounded run
 
-1. Frame the outcome, observable acceptance, scope, uncertain assumptions, and run budget.
-   Present material tradeoffs before a long run. Reversible preparation can continue within intent.
-2. Compose phases around the riskiest unknowns. Establish needed observation and a current baseline
-   before implementation. Use existing verification tools or create a scoped verifier when needed.
-   Consequential contract design belongs to to-spec; work decomposition belongs to to-task.
-3. Execute independently verifiable slices. Use execute-task for functional work and hillclimb
-   for sustained metric tuning. Orchestrate owns parallel environments, dispatch, and integration.
-   A failed check returns to diagnosis or design; do not silently change the acceptance criterion.
-4. Preserve material decisions, findings, and evidence in the owning Plan, Spec, or Task.
-   Link substantial supporting material in workflow/docs/ or its existing location.
-   Apply keep-intent-aligned for changes discovered mid-run. Routine activity needs no durable log.
-5. Verify the assembled result against the original outcome. Report demonstrated success, failure,
-   or inconclusive evidence with conditions and remaining work. A worker's self-report is not proof.
+For a large or cross-cutting run that needs coordinated phases, design the workflow before
+implementing.
+Use this method when no narrower procedure fits; reuse a settled phase outline when one exists.
+State the phases, their
+checks, and the evidence a coworker will need to review the result.
 
-Record a durable phase outline only when it helps continuation; use existing Task organization.
-Do not treat every functional slice as an optimization experiment or require commits per phase.
-If the run cannot continue, leave the actual revision, useful findings, and one bounded next action.
+## 1. Frame
+
+State the done predicate, scope, rough work units and effort, blockers, and run budget. Choose
+checks and review depth from the consequences and uncertainty; use
+[design-for-verification](../../design-for-verification/SKILL.md) for observable targets. Present
+material tradeoffs before a long run. Continue authorized reversible preparation while waiting for
+decisions that block only part of the work.
+
+## 2. Design the workflow
+
+Divide work into independently verifiable units. Resolve the riskiest unknowns first. Establish
+observation tools and a pre-change baseline before relying on implementation results. Use an
+existing verifier or [create-verification](../../create-verification/SKILL.md) when needed. Use
+[to-spec](../../to-spec/SKILL.md) for consequential contracts and [to-task](../../to-task/SKILL.md)
+for work decomposition. Use arena when competing designs merit comparison.
+
+Write a reviewable phase outline before a long run. Keep a durable outline in existing Task prose
+when continuation needs it. Give parallel workers separate write scopes through
+[orchestrate](../../orchestrate/SKILL.md).
+
+## 3. Run the loop
+
+Use [execute-task](../../execute-task/SKILL.md) for functional slices and
+[hillclimb](../../hillclimb/SKILL.md) for sustained metric tuning. For an empirical unknown, state a
+hypothesis, make the smallest discriminating change, inspect the real result, and keep or reject the
+approach. Verify each unit before its consumers proceed. Inspect the artifact, not a worker's
+self-report. A failed or inconclusive check is not a pass. Return failures to diagnosis or design;
+do not silently change the acceptance criterion.
+
+## 4. Keep the review trail
+
+Record material decisions, findings, and evidence in their owning Plan, Spec, or Task. Link
+substantial supporting material in workflow/docs/ or existing locations. Apply
+[keep-intent-aligned](../../keep-intent-aligned/SKILL.md) when findings change recorded intent.
+Routine activity needs no durable log; the run creates no competing ledger or commit requirement.
+
+## 5. Verify and hand back
+
+Check the assembled product or artifact against the original done predicate. Report success,
+failure, or inconclusive evidence with the conditions and remaining work. Use
+[encode-lessons-in-structure](../../encode-lessons-in-structure/SKILL.md) for recurring corrections.
+Return the designed phases, why their rigor fits the task, evidence locations, and what remains
+open. If blocked, leave the actual revision, useful findings, and one bounded next action.

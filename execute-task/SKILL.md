@@ -2,13 +2,16 @@
 name: execute-task
 description: >-
   Deliver one bounded workflow Task as mergeable code with acceptance evidence.
-  Use for features, integration changes, and repairs; establish or revise Specs when needed.
+  Use for features, behavior-preserving refactors, integration changes, and repairs.
+  Establish or revise Specs when needed.
 disable-model-invocation: true
 metadata:
   kind: procedure
 ---
 
 # Execute Task
+
+Plan the slice, delegate implementation, and verify acceptance. Stay responsible for the result.
 
 Use the supplied environment, write scope, and integration base. The orchestrator owns setup,
 worker assignment, and integration strategy. Use [workflow-cli](../workflow-cli/SKILL.md) for
@@ -22,6 +25,7 @@ recorded intent, contracts, or work; routine implementation steps do not need se
 The coordinator delegates the two phases and maintains the shared Task. Reuse coworkers across
 iterations; give each the current artifacts, agreed acceptance criteria, and bounded write scope.
 If delegation is unavailable, perform the phase responsibilities serially and disclose that limit.
+The coordinator leads planning, reconciles contracts, and verifies acceptance.
 The human retains objective alignment.
 
 | Phase             | Agent        | Returns                                |
@@ -58,6 +62,10 @@ rather than choosing silently. Objective-level conflicts return to the human;
 pause only affected work.
 
 ## 2. Implement to a mergeable state
+
+Implement in bounded slices. Verify each against acceptance criteria before expanding the change.
+For behavior-preserving refactoring, use existing behavior checks or capture a baseline before
+moving structure. Verify preserved behavior after each move; a type check alone does not prove it.
 
 For a bug or regression, apply [fix-root-causes](../fix-root-causes/SKILL.md) before choosing
 a repair.

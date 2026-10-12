@@ -11,57 +11,62 @@ metadata:
 
 # Orchestrate
 
-Assign ready slices to bounded workers. Read their evidence, integrate verified outputs, and check
-the assembled result. The coordinator owns assignment and integration; workers own deliverables.
-Use the harness's available delegation and configured models; do not invent tools or model rosters.
-If delegation is unavailable, execute serially and disclose the missing independence or coverage.
+Fan out N workers over separate slices or a declared race. Read every result, integrate verified
+outputs, and return one report. The coordinator owns assignment, shared resources, and integration.
+Use available agent tools and configured models. If delegation is unavailable, work serially and
+report the lost independence or coverage.
 
-## Frame and prepare
+## 1. Frame
 
-1. State the outcome, acceptance evidence, run budget, and stopping condition.
-   Read current Plans, Tasks, Specs, Git state, and useful prior evidence. Follow linked supporting
-   documents in workflow/docs/ or their existing locations.
-   Use [to-task](../to-task/SKILL.md) when agreed work needs decomposition.
-2. Choose coverage slices, a race, or both. Declare the race rule before dispatch:
-   first verified pass or rank all. Candidate synthesis belongs to arena's calling workflow.
-   First pass applies only when one result can satisfy the entire assigned outcome.
-3. Select ready work with no unresolved prerequisites. Resolve shared write and resource conflicts.
-   Supply separate checkouts or disjoint write scopes as needed; one writer owns each artifact.
-   Preserve existing dirty work. Read-only workers can share source, but shared runtimes need an
-   owner.
-4. Give every worker the [brief](references/worker-brief.md), including current upstream findings.
-   Choose concurrency from independent work, available resources, and budget; no fixed worker count.
+1. State the done predicate, returned artifact or report, scope, run budget, and stopping condition.
+   Read current Plans, Tasks, Specs, Git state, and linked supporting evidence. Use
+   [to-task](../to-task/SKILL.md) when agreed work needs decomposition.
+2. Choose slices, a race, or both. For a race, declare first verified pass or rank all before
+   dispatch. First pass fits only when one worker can satisfy the whole outcome. Arena's calling
+   workflow owns candidate synthesis.
+3. Set total workers N from the request or work shape. Choose models from configured assignments.
+   Set concurrency separately from available resources and the run budget.
+4. Select ready slices with resolved prerequisites. Assign separate checkouts or disjoint write
+   paths and name the integration base. Preserve dirty work. One owner controls shared runtimes and
+   writes.
+5. Give each worker the [standalone brief](references/worker-brief.md), including upstream findings.
    For a novel workflow, verify one representative slice before expanding dispatch.
 
-## Dispatch and integrate
+## 2. Fan out
 
-- Dispatch through available agent tools. Recompute ready work as prerequisites actually finish.
-  Keep a bounded rolling window; add sub-coordinators only when one coordinator cannot manage it.
-- Inspect each worker's output, changed files, and check results against its acceptance criteria
-  and revision.
-  Missing work, failed workers, and uncovered slices remain explicit; do not count them as passes.
-- Inspect and integrate verified outputs through the declared integration base and strategy.
-  Serialize shared artifact writes and Git mutations. Workers do not rebase shared branches.
-  Recheck assembled behavior; invalidate affected evidence after integration or contract changes.
-- Before retrying, name why the worker failed and what the next attempt changes.
-  Stop when the run budget is exhausted. A failed prerequisite blocks its consumers.
-  Stop dispatch that would repeat invalid assumptions; continue independent useful work.
+Dispatch ready workers concurrently within the chosen limit. Recompute readiness as prerequisites
+finish. A failed prerequisite blocks its consumers. Add sub-coordinators only when needed to manage
+the work. Continue independent work when another branch is blocked.
 
-Use [execute-task](../execute-task/SKILL.md) for implementation and
-[review](../review/SKILL.md) for independent implementation review.
-Review remains draft; state specialist coverage limits rather than claiming a complete review
-family.
-An existing cheap executable check may suffice for a small slice; do not force a reviewer per
-command.
+Use [execute-task](../execute-task/SKILL.md) for implementation and [review](../review/SKILL.md) for
+independent implementation review. Review remains draft; state specialist coverage limits. A small
+slice may use an adequate executable check.
 
-## Keep the shared state usable
+Require PASS, ISSUES, or BLOCKED with evidence. Workers report every defect they can prove, changed
+paths, revision, checks and conditions, and unresolved work. Record dropouts as coverage gaps.
 
-Apply [keep-intent-aligned](../keep-intent-aligned/SKILL.md) when findings change recorded intent
-or leave material work unresolved. The coordinator routes changes to their owners and records
-material execution findings and check results in the owning Task.
-Use [workflow-cli](../workflow-cli/SKILL.md) for mechanics. Do not create a competing status ledger.
-On continuation, verify current revisions and worker status before accepting delayed results.
+## 3. Aggregate and integrate
 
-Return the outcome, integrated revision, slice results, checks, dropouts, and remaining work.
-For a race, include the declared rule and selection evidence. Clean up only resources this run owns.
-Merge, deploy, publish, or create persistent monitoring only when the user authorized those actions.
+Inspect every worker's output and check results against its acceptance criteria and revision. For
+measurements, check the revisions and sampling conditions named in the brief. Request one corrected
+report when required evidence is missing; a second miss remains a gap. Every required slice needs a
+result. Apply the declared race rule; a gap never counts as a pass.
+
+Integrate verified outputs through the declared base and strategy. Serialize shared artifact and Git
+writes; workers do not rebase shared branches. Recheck assembled behavior and invalidate evidence
+changed by integration or contract revisions.
+
+Before retrying failed work, name the cause and what the next attempt changes. Stay within the run
+budget. Stop dispatch that would repeat a failed assumption.
+
+## 4. Report
+
+Return a compact result table, evidenced issues, checks, integrated revision, gaps, and dropouts.
+For a race, include the selection rule and why the chosen result satisfies it. Do not paste raw
+dumps.
+
+Apply [keep-intent-aligned](../keep-intent-aligned/SKILL.md) when findings change recorded intent or
+leave material work unresolved. Route changes to their owners; keep material execution findings and
+evidence in the owning Task. Use [workflow-cli](../workflow-cli/SKILL.md) for mechanics. On
+continuation, check revisions and worker status before accepting delayed results. Clean up only
+owned resources. Merge, deploy, publish, or start persistent monitoring only when authorized.

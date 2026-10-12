@@ -11,6 +11,10 @@ metadata:
 
 # To Spec
 
+Design before implementing. Ground the design in the request, existing Specs, and affected code.
+Sketch types, owners, operation contracts, and boundaries in one shared Spec.
+Revise the affected sections when verification, review, or implementation exposes a design gap.
+
 ## Goal
 
 Minimize new code through better architecture. Reuse or extend existing owners before creating new

@@ -10,20 +10,25 @@ metadata:
 
 # Auto mode
 
-Select the narrowest procedure that produces the requested result. Load its instructions by path
-when native skill invocation is unavailable. Do not load the whole suite or turn every request into
-planning, artifact creation, delegation, or implementation.
+Match the request to a procedure. Read its steps, run them, and verify the real result. Load files
+by path when native skill invocation is unavailable. Casual conversation needs no workflow.
 
-## Establish the route
+## 1. Match the request
 
 - Read the request and supplied context. Recover missing continuation state through
   [recall](../recall/SKILL.md) only when prior work matters.
-- Investigate discoverable facts; ask the human about consequential objective choices the
-  request has not settled.
+- Investigate discoverable facts; ask the human about consequential objective choices the request
+  has not settled.
 - Use [design-for-verification](../design-for-verification/SKILL.md) when outcomes need measurable
   targets or diagnostics. Scale the workflow to consequences and unresolved uncertainty.
 - Treat authorization as part of scope. Selecting a procedure does not authorize external actions,
   global configuration, persistent monitoring, commits, or merges.
+
+For a large migration or cross-cutting change that needs coordinated phases, use
+[bounded run design](references/run-design.md), even when a narrower procedure owns each slice.
+Reuse an existing phase outline instead of replanning settled work. Use the same reference when no
+route fits. A standing multi-task program belongs to orchestrate; candidate comparison stays
+conditional.
 
 | Requested result                               | Route                                                |
 |------------------------------------------------|------------------------------------------------------|
@@ -34,6 +39,7 @@ planning, artifact creation, delegation, or implementation.
 | Task decomposition and recording               | [to-task](../to-task/SKILL.md)                       |
 | Technical contract proposal or revision        | [to-spec](../to-spec/SKILL.md)                       |
 | Implement or repair a bounded slice            | [execute-task](../execute-task/SKILL.md)             |
+| Behavior-preserving refactoring | [execute-task](../execute-task/SKILL.md) |
 | Sustained tuning against a target              | [hillclimb](../hillclimb/SKILL.md)                   |
 | Parallel slices or a multi-task program        | [orchestrate](../orchestrate/SKILL.md)               |
 | Compare independent candidate artifacts        | [arena](../arena/SKILL.md)                           |
@@ -46,31 +52,35 @@ planning, artifact creation, delegation, or implementation.
 | Suite usage questions                          | [usage guide](references/usage.md)                   |
 
 Writers are [to-plan](../to-plan/SKILL.md), [to-task](../to-task/SKILL.md), and
-[to-spec](../to-spec/SKILL.md). Use [workflow-cli](../workflow-cli/SKILL.md) for mechanics only.
-Use [create-verification](../create-verification/SKILL.md) to create a missing verifier or audit an
+[to-spec](../to-spec/SKILL.md). Use [workflow-cli](../workflow-cli/SKILL.md) for mechanics only. Use
+[create-verification](../create-verification/SKILL.md) to create a missing verifier or audit an
 existing one. Load its [audit checklist](../create-verification/references/audit.md) for a requested
 audit, recipe-invalidating changes, or failures indicating stale instructions. Declare the audit
-scope; ordinary checks stay limited to affected behavior.
-Pure diagnosis uses change-impact's investigation and relevant diagnostic principles; return
-evidence without applying a repair unless requested. A defect repair enters execute-task's
-root-cause loop.
+scope; ordinary checks stay limited to affected behavior. Pure diagnosis uses change-impact's
+investigation and relevant diagnostic principles; return evidence without applying a repair unless
+requested. A defect repair enters execute-task's root-cause loop.
 
 For recurring defects, load the investigation reference and route agreed implementation to
-execute-task; mechanism selection remains with encode-lessons-in-structure.
-For usage questions, load the usage guide and answer without starting work or configuration.
+execute-task; mechanism selection remains with encode-lessons-in-structure. For usage questions,
+load the usage guide and answer without starting work or configuration.
 
-## Continue and reroute
+## 2. Run the selected procedure
 
-Follow the selected procedure's ownership, evidence, and handoff rules.
-Reassess when findings change scope, invalidate evidence, or expose missing contracts.
-Apply [keep-intent-aligned](../keep-intent-aligned/SKILL.md) only for material reconciliation;
-agent proposals remain distinguishable from human decisions while authorized work continues.
-Continue independent work when a human choice blocks another branch.
+Read the procedure and relevant linked principles before using them. Follow its steps and handoffs.
+Use an existing harness checklist when available; durable progress belongs in the owning Task.
+Mark an intentionally skipped step with its reason. Choose
+models from configured assignments. Give each worker a standalone scope and accessible sources.
+Inspect the worker's artifact and evidence yourself; you own the result.
 
-If no route fits, use [bounded run design](references/run-design.md) to compose existing procedures.
-A cross-cutting request may need that composition; size alone does not require candidate comparison.
+## 3. Verify, reconcile, and reply
+
+Reassess when findings change scope, invalidate evidence, or expose missing contracts. Apply
+[keep-intent-aligned](../keep-intent-aligned/SKILL.md) only for material reconciliation; agent
+proposals remain distinguishable from human decisions while authorized work continues. Continue
+independent work when a human choice blocks another branch.
+
 Link supporting project material in workflow/docs/ or existing locations. Keep decisions, contracts,
-and acceptance judgments in their owning Plan, Spec, or Task.
-Report the requested result, actual verification, and remaining limits.
-Unavailable capabilities and procedures marked draft limit claims. Report those limits even
-when a build succeeds.
+and acceptance judgments in their owning Plan, Spec, or Task. Verify the requested behavior or
+artifact on its real surface. Report the result, evidence, material choices, and remaining limits. A
+successful build alone does not prove the outcome. Unavailable capabilities and procedures marked
+draft limit claims. Report those limits even when a build succeeds.

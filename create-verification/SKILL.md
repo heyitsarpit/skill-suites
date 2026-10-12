@@ -11,77 +11,92 @@ metadata:
 
 # Create verification skill
 
-Create and exercise a verifier when none exists. Audit an existing verifier when its coverage or
-instructions need checking. Reuse the project's harness and write exact launch, drive, observation,
-and cleanup instructions that a fresh coworker can execute.
+Create and exercise a project-local verifier when none exists. Audit an existing verifier when
+requested or when product changes or failed runs make its recipes stale.
 
-## Choose the operation
+For an audit, load the [audit checklist](references/audit.md) and declare its scope before driving.
+An ordinary feature check does not require a complete-map audit.
 
-For an existing verifier, load the [audit checklist](references/audit.md) when the user requests an
-audit, relevant product changes invalidate recipes, or failures indicate stale instructions.
-Declare the audit scope before running it. Ordinary feature checks do not trigger a whole-map audit.
-For a missing verifier, follow the creation steps below.
-
-Use [design-for-verification](../design-for-verification/SKILL.md) for targets and diagnostics,
+Use [design-for-verification](../design-for-verification/SKILL.md) to choose targets and evidence,
 [testing-policy](../testing-policy/SKILL.md) for checks, and [writing](../writing/SKILL.md) for
 prose.
 
-## 1. Discover from the repository
+## 1. Interview the repository, not the user
 
-- Identify actual user or consumer surfaces: UI, CLI, service API, or library boundary.
-  Read relevant Plan outcomes, Task acceptance, and Spec guarantees alongside code and
-  documentation.
-- Find documented build/start commands, readiness signals, authentication, seed state, and cleanup.
-  Prefer existing interaction tools and stable handles over coordinates or internal state setters.
-- Identify observable results and side effects: responses, exit codes, stored state, logs, or
-  traces.
-  Establish revision, build, environment, and fixture identity so evidence names what was exercised.
-- Check isolation: ports, data directories, profiles, and shared dependencies.
-  Use owned instances or an explicitly designated test instance; do not mutate a user's live
-  session.
-- Locate the project's skill and evidence conventions. Reuse them or obtain an explicit destination.
-  Do not invent an installation path, model configuration, or new workflow artifact schema.
+Read relevant Plan outcomes, Task acceptance, and Spec guarantees alongside the code and docs. Keep
+product intent in those artifacts; link to it instead of copying its narrative.
 
-If the project cannot build or start, report the failed command and cause.
-Fix startup only within the assigned scope; otherwise return blocked findings or a clearly marked
-draft.
+Answer these questions from the repository. Ask the user only for information the repository cannot
+answer.
 
-## 2. Write the procedure and feature map
+- **Surface:** Which user-facing surfaces exist: UI, CLI, service API, or library boundary? Choose
+  the primary surface and note other surfaces that matter.
+- **Run:** Which documented commands build and start it? Record ports, environment, seed state,
+  authentication, readiness signals, and cleanup.
+- **Drive:** Which existing harness or interaction tool can reach the real user path? Prefer project
+  harnesses; otherwise choose a browser driver, PTY, HTTP client, or public API that fits the
+  surface. Use stable handles such as accessible names, prompt text, and route paths.
+- **Observe:** Which outputs and side effects prove behavior, such as responses, exit codes, stored
+  state, logs, or traces? Record revision, build, environment, and fixture identity.
+- **Isolate:** Which ports, data directories, profiles, and shared services can overlap? Use
+  resources owned by this run or an explicitly designated test instance.
 
-Give the generated skill valid frontmatter and the suite's explicit-only invocation settings.
-Use these responsibilities, with commands and handles discovered in this project:
+Do not mutate a user's live session. If the project cannot build or start, report the failed command
+and cause. Fix startup only when the request authorizes that repair. For an irrelevant missing
+asset, use temporary verification scaffolding only within scope. Mark it as scaffolding and remove
+it in cleanup. Unresolved startup leaves the verifier a draft.
 
-| Section  | Required content                                                               |
-|----------|--------------------------------------------------------------------------------|
-| Launch   | Build/start commands, isolated state, readiness, and ownership.                |
-| Doctor   | Read-only checks of instance identity, health, build, and prerequisites.       |
-| Drive    | Real entry points, exact actions, expected results, and reset conditions.      |
-| Evidence | Action and resulting state, side effects, conditions, and durable destination. |
-| Cleanup  | Owned process/resource teardown; preserve captured evidence.                   |
+## 2. Generate the verifier
 
-For each in-scope feature, write a [recipe](references/feature-recipe.md): entry points, actions,
-expected results, evidence to capture, and cleanup.
-Reuse an existing feature index or place recipes beside the generated skill.
-Start with representative requested features; identify unmapped scope rather than claiming
-completeness.
-Reference authoritative contracts; the map owns interaction recipes, not another copy of the Spec.
-Document shipped helpers and make executable scripts runnable through their stated invocation.
-Observe what dry-run or test modes actually skip; their names do not prove isolation.
+Use the project's established skill location or an explicit destination. Do not invent an
+installation path, model configuration, or workflow artifact schema.
 
-## 3. Exercise before handoff
+Give the generated `SKILL.md` a name and a description naming the app, surface, and invocation
+trigger.
+Set `metadata.kind: procedure`. Keep it explicit-only: set
+`disable-model-invocation: true` and set `policy.allow_implicit_invocation: false` in
+`agents/openai.yaml`. Keep both settings in sync.
 
-Run the generated instructions: launch, doctor, drive a mapped behavior, capture results, and clean
-up.
-Run cleanup after failed attempts too. Kill only owned processes; preserve the user's state.
-Confirm evidence survives cleanup and supports the claimed result.
-One exercised feature validates that recipe, not the whole map; name remaining coverage.
-A procedure that was not executed remains a draft. Do not report generated instructions as proof.
+Write exact instructions grounded in the project for these sections:
 
-Keep acceptance judgments and evidence links in the owning Task when one exists. Place substantial
-reports and supporting files in workflow/docs/ or their existing location; retain run conditions.
+- **Launch:** build and start commands, isolated state, readiness, and resource ownership.
+- **Doctor:** read-only checks for instance identity, health, build, and prerequisites.
+- **Drive:** real entry points, exact actions, stable handles, expected results, and reset
+  conditions.
+- **Evidence:** actions and resulting state, side effects, conditions, and durable destination.
+- **Cleanup:** teardown of owned processes and resources while preserving captured evidence.
+- **Helpers:** shipped scripts, executable permissions, and their exact invocation.
+
+Prove the real user path. Capture the action and resulting state, then verify important side
+effects. Apply testing-policy to the boundary exercised; substituted dependencies cannot establish
+full E2E. When using dry-run or test modes, inspect files, network activity, or Git refs to learn
+what they skip.
+
+## 3. Seed the feature map
+
+Reuse the existing feature index and recipes. Otherwise create `features/README.md` and one file per
+mapped feature beside the generated skill. Find features through routes, commands, menus, and docs.
+Start with requested features; for broad scope, aim for the top 3–5. List the unmapped scope.
+
+Follow the [feature recipe](references/feature-recipe.md). Give each entry point a concrete action
+and observable result. A convenient route does not prove the feature's other entry points. Reference
+authoritative contracts; the map owns interaction recipes, not another copy of the Spec.
+
+## 4. Prove the generated verifier before handoff
+
+Run the generated instructions once: launch, doctor, drive one mapped feature, capture evidence, and
+clean up. One exercised feature validates that recipe, not the full map; name remaining coverage.
+
+Run cleanup after failed attempts too. Kill only resources this run owns. After cleanup, confirm the
+captured evidence still exists and supports the claimed result. A procedure you did not execute is a
+draft, not proof.
+
+Keep acceptance judgments and evidence links in the owning Task when one exists. Put substantial
+reports and supporting files in `workflow/docs/` or their existing location, with run conditions.
 For contract gaps, apply [keep-intent-aligned](../keep-intent-aligned/SKILL.md) and return them to
-design.
-Report locations, exercised scope, evidence, limits, and cleanup.
-Include the audit trigger and a link to this audit checklist in the generated verifier so a later
-coworker can find it. Do not start a broad audit or schedule upkeep merely because creation
-finished.
+design. Report locations, exercised scope, evidence, limits, and cleanup.
+
+## 5. Offer the audit
+
+Include the audit trigger and a link to [the audit checklist](references/audit.md) in the generated
+verifier. Do not start a broad audit or schedule upkeep just because creation finished.

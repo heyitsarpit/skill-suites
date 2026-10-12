@@ -1,17 +1,25 @@
-# Feature recipe
 
-Maintain one index of mapped features and entry points. Follow existing project organization.
-Each recipe contains:
+# Feature map and recipes
 
-- Feature and relevant Plan, Task, or Spec references, when available.
-- Entry points and prerequisites: build, authentication, seeded state, and required dependencies.
-- Exact driver actions paired with observable results; include important alternate entry points.
-- Proof to capture, including side effects and a second read after mutation when relevant.
-- Reset, cleanup, known limitations, and conditions that invalidate the evidence.
+Reuse the project's feature index. For a new map, create features/README.md with shared
+prerequisites, driving conventions, proof rules, and links to each feature file.
 
-Use real selectors, commands, endpoints, and file paths discovered in the project.
-Keep product requirements in their owning artifacts; link them rather than copying their narrative.
-Map IDs identify recipes; they do not introduce a new spec-lang reference type.
-Record skipped or unreachable entry points with the attempted action and unmet prerequisite.
-A successful route does not prove other entry points. Screenshots alone do not prove persistence.
-Do not use the recipe to weaken a guarantee or replace real behavior with a test-only shortcut.
+Write one recipe per mapped user-facing feature. Use the existing format or these four sections:
+
+| Section | Required content |
+|---|---|
+| Sub-features | User-visible behaviors and relevant Plan, Task, or Spec references. |
+| How to get to it (user POV) | Every mapped entry point and its prerequisites. |
+| Driving it with <harness> | Exact actions, commands or selectors, expected results, and proof. |
+| Gotchas | Reset, cleanup, traps, limits, and evidence-invalidating conditions. |
+
+Put build, instance identity, health, authentication, seeded state, and dependency prerequisites
+before the drive steps. Pair each action with its observable result. Use real handles found in the
+project; leave no placeholders in a generated recipe.
+
+Capture side effects and a second read after mutation when relevant. Record skipped or unreachable
+entry points with the attempted action and unmet prerequisite. One route does not prove other
+routes; a screenshot alone does not prove persistence.
+
+Link product requirements from their owners. The map owns recipes, not another copy of the Spec. Map
+IDs do not create a new workflow reference type. Keep expected behavior intact when a run fails.

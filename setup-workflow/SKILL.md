@@ -12,58 +12,59 @@ metadata:
 
 # Setup workflow
 
-Configure which model performs each task and at what reasoning setting. Discover available models,
-show the assignments, and save them through the harness's supported configuration.
-Check that the suite can load and use its required tools in the selected project.
+Configure which model performs each task and at what reasoning setting. Detect available choices,
+map the roles, validate the assignments, and save them through supported harness settings.
 
-## 1. Inspect the harness and project
+## 1. Detect capabilities and models
 
-Identify the harness, project, installation scope, and existing skill location and settings.
-Read project instructions. Discover supported skill loading, CLI invocation, delegation, model
-selection, and runtime tooling through advertised capabilities or installed command help.
-Use [workflow-cli](../workflow-cli/SKILL.md)'s discovery command and check existing artifacts.
-Report missing tools separately from broken project artifacts; inspection does not repair either.
+Identify the harness, project, installation scope, and skill location. Discover supported skill
+loading, CLI invocation, delegation, model selection, reasoning options, and verification tools. Use
+advertised capabilities or installed command help. If model inventory is unavailable, ask for the
+exact available names needed for the assignment. Keep unverified names unresolved; do not invent
+models or configuration aliases.
 
-## 2. Show task and model assignments
+## 2. Load current state
 
-Discover the exact model names and reasoning options available in this harness.
-Read current assignments and defaults. Show the tasks and roles used by the selected workflow,
-including coordination, design, implementation, investigation, candidate generation, and review
-where used. Include synthesis roles and worker assignments when those procedures use them.
+Read project instructions, existing settings, model assignments, and configured defaults. Check
+whether the CLI can run [workflow-cli](../workflow-cli/SKILL.md)'s discovery command and validate
+existing artifacts. Report missing tools separately from broken project records.
 
-Show a table: task or role, exact available model name, and supported reasoning setting. Where the
-harness inherits its parent or default, state that explicitly and identify the
-resolved model when exposed. Mark an unknown resolved model or unsupported setting as unresolved;
-do not invent a model name, reasoning value, or configuration alias.
+## 3. Budget, map, and confirm
 
-Preserve existing choices. Ask only for unresolved budget or assignment preferences that affect
-configuration. Show proposed changes before saving; a setup request does not imply a model override.
+Ask only for unresolved budget or assignment preferences. Preserve existing choices. Show a table of
+task or role, exact model name, and supported reasoning setting. Include coordinator, design,
+implementation, investigation, candidate, judge, and synthesis roles used by the chosen workflow.
+Show worker counts or panel sizes when they affect the budget. Mark inherited defaults and identify
+the resolved model when exposed. Show proposed changes before saving.
 
-## 3. Configure through supported mechanisms
+## 4. Validate assignments
 
-Apply the authorized assignments and setup changes through the harness's existing settings.
-Keep supporting skills explicit-only and auto-mode eligible for automatic discovery.
-Preserve unrelated configuration. If the harness cannot persist assignments, return the supported
-session configuration or an unresolved proposal; do not write a substitute settings format.
+Check every explicit model name and reasoning setting against the available choices. Resolve
+unavailable assignments before saving. Keep an unknown inherited model marked unresolved. A setup
+request does not authorize replacing existing choices without an agreed change.
 
-Establish workflow/docs/ as the project's home for useful supporting documents and files outside
-Plan, Spec, and Task ownership. Use it for research, references, diagrams, investigation reports,
-and substantial evidence. Create it when placing material there; leave existing documents in place
-and link them. Decisions, contracts, and acceptance judgments stay in their owning artifacts.
-This project folder is separate from the suite's packaged skill references/ directories.
+## 5. Write supported settings
 
-## 4. Check discovery and loading
+Apply authorized assignments through the harness's existing configuration mechanism. Keep supporting
+skills explicit-only and auto-mode eligible for automatic discovery. Preserve unrelated settings. If
+persistence is unavailable, return session settings or a proposal; do not write a substitute
+configuration format.
 
-Test the selected harness's discovery and loading when available. Validate changed settings and
-run harmless capability checks. File presence does not prove activation; do not trigger paid
-fan-out merely to test setup. Report configuration that could not be exercised.
+Use workflow/docs/ for supporting project documents, research, diagrams, reports, and substantial
+evidence. Create it when placing material there; link existing documents without moving them. Plans,
+Specs, and Tasks retain decisions, contracts, and acceptance judgments. Project docs are separate
+from packaged skill references/ directories.
 
-## 5. Identify verification support
+## 6. Confirm loading
 
-Locate an existing real-behavior verifier. If absent, explain
-[create-verification](../create-verification/SKILL.md) and offer to build one for an agreed scope.
-Setup alone does not authorize verifier generation, package installation, or global changes.
+Check discovery and loading through the selected harness when available. Validate changed settings
+and run harmless capability checks. Report when the settings take effect if the harness exposes it.
+File presence does not prove activation; do not launch paid workers just to test setup. Return the
+assignment table, saved locations, actual checks, unresolved choices, and next usable action.
+Distinguish saved configuration from session-only choices.
 
-Return the task/model/reasoning assignments, saved configuration locations, capability checks,
-unresolved choices, and one next usable action. Distinguish saved settings from session-only
-choices.
+## 7. Offer verification support
+
+Find the project's real-behavior verifier. If none exists, offer once to build one with
+[create-verification](../create-verification/SKILL.md) for an agreed scope. Setup does not silently
+generate a verifier, install packages, or change global settings.
