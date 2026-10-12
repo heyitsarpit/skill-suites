@@ -21,6 +21,7 @@ recorded intent, contracts, or work; routine implementation steps do not need se
 
 The coordinator delegates the two phases and maintains the shared Task. Reuse coworkers across
 iterations; give each the current artifacts, agreed acceptance criteria, and bounded write scope.
+If delegation is unavailable, perform the phase responsibilities serially and disclose that limit.
 The human retains objective alignment.
 
 | Phase             | Agent        | Returns                                |

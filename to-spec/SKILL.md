@@ -22,6 +22,8 @@ or speculative abstractions. Fewer lines are an outcome, never a reason to skip 
 The coordinator delegates phases to agents and integrates their findings into one shared Spec.
 Phases name responsibilities; reuse agents across iterations rather than launching a fresh agent
 for each pass. Correctness and Composition can remain persistent coworkers.
+If delegation is unavailable, perform the phase responsibilities serially.
+Disclose that design review was not independent; do not claim separate reviewers.
 The human maintains objective alignment; agents do not silently change agreed goals or constraints.
 
 | Phase         | Agent                     | Returns                                       |
