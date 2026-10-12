@@ -32,7 +32,7 @@ invocation where applicable. A spelling ban or suppression does not prove enforc
 must preserve the rule or return to its authority.
 
 Keep the requirement, mechanism, rationale, exceptions, and proof in the owning Spec or Task. Link
-substantial reports in workflow/docs/ or existing locations. Remove redundant instructions only
+substantial reports in workflow/reference/ or existing locations. Remove redundant instructions only
 after enforcement covers their obligation. Reusable skill lessons belong to
 [reflect](../../reflect/SKILL.md).
 

@@ -50,7 +50,8 @@ skills explicit-only and auto-mode eligible for automatic discovery. Preserve un
 persistence is unavailable, return session settings or a proposal; do not write a substitute
 configuration format.
 
-Use workflow/docs/ for supporting project documents, research, diagrams, reports, and substantial
+Use workflow/reference/ for supporting project documents, research, diagrams, reports, and
+substantial
 evidence. Create it when placing material there; link existing documents without moving them. Plans,
 Specs, and Tasks retain decisions, contracts, and acceptance judgments. Project docs are separate
 from packaged skill references/ directories.
@@ -63,8 +64,8 @@ File presence does not prove activation; do not launch paid workers just to test
 assignment table, saved locations, actual checks, unresolved choices, and next usable action.
 Distinguish saved configuration from session-only choices.
 
-## 7. Offer verification support
+## 7. Locate verification support
 
-Find the project's real-behavior verifier. If none exists, offer once to build one with
-[create-verification](../create-verification/SKILL.md) for an agreed scope. Setup does not silently
-generate a verifier, install packages, or change global settings.
+Find project checks and runtime instructions. Report missing tooling and the scoped work needed.
+Use [build-the-lever](../build-the-lever/SKILL.md) for agreed tooling work.
+Setup does not silently generate a verifier, install packages, or change global settings.

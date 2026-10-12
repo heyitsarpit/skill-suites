@@ -14,7 +14,7 @@ Use for an explicit pause or required handoff. A request to keep going does not 
 3. Apply [keep-intent-aligned](../../keep-intent-aligned/SKILL.md) to material outstanding work.
    Update the owning Task through its procedure, or use an existing supporting note when no Task
    exists.
-   Keep substantial supporting notes in workflow/docs/ or the project's existing location.
+   Keep substantial supporting notes in workflow/reference/ or the project's existing location.
 4. Record intent, decisions, exact state, completed checks and conditions, unresolved issues,
    resource ownership, evidence paths, and the first resume action. Link prior records instead of
    copying them.

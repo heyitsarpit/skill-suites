@@ -34,3 +34,6 @@ When conditions or goals change, revisit the target and evidence before relying 
 For skill development, define realistic user requests, observable success and failure cases, and
 diagnostic evidence before drafting.
 Valid Markdown does not prove agent behavior.
+
+[Runtime verification](../runtime-verification/SKILL.md) owns setup, driving, and cleanup when
+executing runtime checks or auditing recipes. This principle defines their targets and evidence.

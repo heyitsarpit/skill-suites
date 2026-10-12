@@ -63,4 +63,4 @@ implementation defect. Rerun affected checks.
 
 Return one combined artifact and one short synthesis note: rubric scores, base and reasons, judge's
 recommendation, adopted ideas and sources, rejections, dropouts, checks, and remaining gaps. Keep
-material decisions in the owning Task or Spec; link substantial reports in workflow/docs/.
+material decisions in the owning Task or Spec; link substantial reports in workflow/reference/.

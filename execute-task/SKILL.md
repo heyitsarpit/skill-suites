@@ -79,4 +79,9 @@ a repair. If the cause remains unresolved, use [diagnose](../diagnose/SKILL.md).
 Reuse supplied reproduction and causal evidence; do not repeat a settled investigation.
 The coder delivers code ready to merge: acceptance demonstrated, required checks passing,
 and material blockers resolved. Apply [testing-policy](../testing-policy/SKILL.md) to the tests.
-Code review and merging happen downstream.
+
+## 3. Verify acceptance
+
+Use existing project checks. Apply [runtime verification](../runtime-verification/SKILL.md) to
+runtime acceptance. Keep evidence in the Task; return product defects and contract gaps to the loop
+above. Code review and merging happen downstream.

@@ -40,5 +40,7 @@ If existing guidance was sufficient, explain the application failure instead of 
 ## 4. State the proposal
 
 Use [writing](../writing/SKILL.md). Make the prescription explicit, simple and short.
+For procedures, name inputs, permitted writes, output locations, actions, and completion criteria.
+Resolve paths and commands from project files. Report missing prerequisites; do not invent them.
 Return the thinking gap, corrected mental model, supporting evidence, and proposed guidance.
 Name its owner and trigger. Keep the proposal distinct from an accepted rule.

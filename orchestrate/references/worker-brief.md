@@ -6,7 +6,7 @@ Use a short paragraph for a small assignment; retain the same obligations.
 - **Goal:** requested result and its relation to the project objective.
 - **Scope:** assigned slice, write paths, forbidden changes, environment, and integration base.
 - **Context:** relevant Plan, Task, and Spec references; current source and upstream findings.
-  Link useful supporting project files in workflow/docs/ or their existing locations.
+  Link useful supporting project files in workflow/reference/ or their existing locations.
 - **Acceptance:** observable criteria, verification commands or recipes, and required conditions.
 - **Budget:** time or attempt limit, stopping condition, and what to return if blocked.
 - **Report:** result, changed paths and revision, actual checks and conditions, findings, and gaps.

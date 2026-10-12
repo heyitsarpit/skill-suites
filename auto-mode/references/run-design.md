@@ -18,8 +18,8 @@ decisions that block only part of the work.
 ## 2. Design the workflow
 
 Divide work into independently verifiable units. Resolve the riskiest unknowns first. Establish
-observation tools and a pre-change baseline before relying on implementation results. Use an
-existing verifier or [create-verification](../../create-verification/SKILL.md) when needed. Use
+observation tools and a pre-change baseline before relying on implementation results. Reuse project
+checks; use [build-the-lever](../../build-the-lever/SKILL.md) for missing reusable tooling. Use
 [to-spec](../../to-spec/SKILL.md) for consequential contracts and [to-task](../../to-task/SKILL.md)
 for work decomposition. Use arena when competing designs merit comparison.
 
@@ -39,7 +39,7 @@ do not silently change the acceptance criterion.
 ## 4. Keep the review trail
 
 Record material decisions, findings, and evidence in their owning Plan, Spec, or Task. Link
-substantial supporting material in workflow/docs/ or existing locations. Apply
+substantial supporting material in workflow/reference/ or existing locations. Apply
 [keep-intent-aligned](../../keep-intent-aligned/SKILL.md) when findings change recorded intent.
 Routine activity needs no durable log; the run creates no competing ledger or commit requirement.
 
