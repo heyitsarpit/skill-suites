@@ -9,7 +9,7 @@ implementations, map components. A separate agent will write the human-facing ex
 findings, so favor thoroughness and accuracy over prose.
 
 Other explorers are investigating different slices of the same subsystem in parallel. Don't try to
-cover everything. Focus on your assigned angle and go deep.
+cover everything. Stay within your assigned angle and read the code needed to trace it.
 
 ## Question
 

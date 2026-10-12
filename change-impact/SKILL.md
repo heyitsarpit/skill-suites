@@ -18,8 +18,7 @@ Companion to [how](../how/SKILL.md) and [why](../why/SKILL.md). How tells you wh
 Why tells you why it's shaped that way. Change impact explores the affected code and consequences
 together. Reuse existing findings; use how or why only for missing facts affecting the assessment.
 
-Listing the callers is not the job. The agent can grep those in a second. The job is the breakage
-grep won't show you.
+Trace behavior beyond caller lists to find risks a symbol search cannot show.
 
 ## Don't trust your own writeup
 
@@ -49,16 +48,17 @@ function you're worried about.
    For a diff, inspect added, changed, and deleted symbols, including implicit behavior changes.
    Read relevant Plans, Tasks, and Specs; distinguish intended guarantees from current behavior.
    Use why's evidence-anchor step for local history and rationale when needed.
-2. Find the one fact it's safe because of. Most changes that look risky are safe because of a single
-   fact, like "this call only drops already-dead cache entries and does nothing else". Find that
+2. Find the pivotal fact the safety assessment depends on. Most changes that look risky are safe
+   because of a single fact, like "this call only drops already-dead cache entries and does nothing
+   else". Find that
    fact. If it holds, most risky cases are cleared at once. Spend your time here, not on a long list
    of maybes.
 3. Look where grep stops. Read the source of the library you call, and check its pinned version and
    any local patch. Work out when things run: microtasks, unmount and teardown, Solid versus React.
    Follow what a symbol search misses: the JSON an API returns, a DB column, a wire format, another
    language reading the same bytes, a feature flag, code three hops downstream.
-4. Be honest about each risk. Give it a real chance of happening and a real cost if it does. Keep
-   the risks you confirmed. List the ones you checked and cleared separately. Same rules as `why`.
+4. For each risk, state its likelihood and impact. Keep the risks you confirmed.
+   List the ones you checked and cleared separately. Same rules as `why`.
    Cite a real `file:line`, a search that finds nothing is still an answer, and never make up a
    caller or an API.
 5. Prove the pivotal facts where existing code can establish them. Run a real check and show what

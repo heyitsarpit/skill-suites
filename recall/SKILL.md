@@ -57,7 +57,7 @@ Do not assume a platform's transcript path or search other projects' private cha
 ## Output contract
 
 Lead with the capsule, then thread status, then problems, then the next move.
-Deeper detail goes below or gets cut.
+Put supporting detail after the required brief or omit it.
 
 - **Capsule:** at most 5 bullets explaining the work and where it stands overall.
 - **Threads:** one line each, with an evidence-backed status such as `[merged #N]`,

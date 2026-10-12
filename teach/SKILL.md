@@ -20,16 +20,16 @@ Reword freely for teaching, except for why's confidence language: its hedges are
 not style. Reuse supplied findings; missing rationale is a gap, not permission to invent intent.
 
 1. **Choose what they need to understand.** Read why they are asking and what they already know
-   from the conversation, rather than quizzing them. Someone changing, reviewing, debugging, or
-   learning a subsystem needs different depth. Skip what they plainly already know.
+   from the conversation, rather than quizzing them. Adjust depth to whether the reader is changing,
+   reviewing, debugging, or learning the subsystem. Skip what they plainly already know.
 2. **Let how and why do the work.** Read code to orient yourself, then apply the relevant skill.
    For a subsystem, use both; one may suffice for a small question. Independent investigations can
    run in parallel with the harness's available delegation tools and configured models.
-   Keep the question and source scope bounded; reuse evidence rather than restarting exploration.
+   Limit the investigation to the question and relevant sources; reuse existing evidence.
    If delegation is unavailable, perform the same roles sequentially. Distinguish intended Spec
    contracts from current code and preserve unresolved conflicts.
 3. **Start with a plain definition.** Name the thing and what it does, then tie it to this case.
-   Build from the problem it solves to its mechanism, reasons, and relevant edge cases.
+   Explain the problem it solves, then its mechanism, rationale, and relevant edge cases.
    Walk through what happens as the consumer uses it when that makes the mechanism clearer.
    Listing functions and constants is reference, not teaching. Give the smallest complete answer
    first, a sentence or two, then let the reader ask for another layer. For a requested walkthrough

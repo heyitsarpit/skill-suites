@@ -36,7 +36,8 @@ batch.
 
 Record shared decisions once at their owner. Other Plans cite that owner and record local
 implications.
-Make placement visible. Ask only when uncertainty changes scope, ownership, or an agreed commitment.
+State which Plan owns each change. Ask only when uncertainty changes scope, ownership, or an agreed
+commitment.
 If no goal is known, surface that gap rather than inventing one.
 
 ## Record in the implemented format

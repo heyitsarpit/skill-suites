@@ -31,6 +31,6 @@ Scale the apparatus to the claim and its consequences. Reuse valid instruments.
 Keep instruments representative and maintained as behavior changes.
 When conditions or goals change, revisit the target and evidence before relying on comparisons.
 
-This principle also governs skill development: define realistic requests, observable success,
-failure cases, and diagnostic evidence before drafting.
+For skill development, define realistic user requests, observable success and failure cases, and
+diagnostic evidence before drafting.
 Valid Markdown does not prove agent behavior.

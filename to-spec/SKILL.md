@@ -61,7 +61,7 @@ During implementation, a design agent assesses coder-proposed contract changes a
 and agreed intent. Revisit affected phases, reconcile the Spec, and return it to the coder;
 a recommendation is not itself an approved change to the contract.
 
-Grow one Spec through these phases. Read [the complete example](references/example.spec)
+Update one Spec across these phases. Read [the complete example](references/example.spec)
 for supported syntax and the final shape. Its paths and evidence descriptions are illustrative.
 Use only sections with something to record.
 
@@ -228,7 +228,7 @@ Do not invent a runtime or dependency choice for the project.
 ## Phase: Verify
 
 The Verification agent applies [testing-policy](../testing-policy/SKILL.md) to select checks.
-Record check descriptions under tests and attack scenarios with blocked_by or outcome under attacks.
+Record check descriptions in tests; record attack scenarios with blocked_by or outcome in attacks.
 Record workloads, state observations, reproduction inputs, and harness needs in supported prose.
 
 Every requirement gets a `coverage` row with exactly one evidence lane:

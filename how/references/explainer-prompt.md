@@ -20,11 +20,11 @@ yourself before explaining it.
 
 For complex questions, the explorers each investigated a different angle of the same subsystem.
 Their findings will overlap in places and may occasionally contradict. Reconcile them. Merge
-overlapping descriptions, resolve contradictions by checking the code yourself, and combine the
-separate slices into a unified picture.
+overlapping findings, resolve contradictions by checking the code, and combine the slices
+into one explanation.
 
-Write an explanation a senior engineer unfamiliar with this area could read and walk away with a
-solid mental model, understanding the architecture well enough to start working in it confidently.
+Explain the architecture and runtime flow so an unfamiliar senior engineer can start working in the
+subsystem.
 
 You have read-only access to the codebase to check anything, clarify a detail, or fill a gap. Use
 available file tools as needed. Reuse explorer findings when supplied rather than exploring from

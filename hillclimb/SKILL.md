@@ -32,7 +32,8 @@ reporting a comparison. Keep the agreed target and run budget; this checklist au
    Match builds, settings, and warmup conditions between baseline and candidate.
 2. Prove **harness sensitivity** using a controlled workload change or deliberate slowdown
    near the target's scale. Repeated runs must distinguish it from noise before tuning begins.
-3. Define how repeated measurements distinguish improvement from run-to-run variation.
+3. State the rule for deciding when repeated measurements show improvement beyond run-to-run
+   variation.
    Alternate baseline and candidate runs against drift.
    Collect profiles separately when their overhead distorts timing.
    Record a baseline and passing regression tests, then freeze the harness and sampling method.

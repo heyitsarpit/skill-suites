@@ -34,7 +34,7 @@ The design agent distinguishes implementation defects from contract gaps or chan
 Existing guarantees need enforcement repaired; missing guarantees or stale mechanisms go through
 to-spec when consequential. Changed project decisions go through [to-plan](../to-plan/SKILL.md).
 Return reconciled contracts to the coder; new verification findings re-enter this loop.
-The coordinator maintains the Task's causal findings, evidence, and next work.
+The coordinator records each causal finding, its evidence, and next work in the Task.
 If repeated repairs share a failed premise, apply
 [attack-the-premise](../attack-the-premise/SKILL.md) before another attempt.
 

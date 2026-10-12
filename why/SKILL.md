@@ -25,9 +25,8 @@ already supplied by change-impact or how.
 
 ## Operating Posture
 
-Operate as a **careful, cautious, and precise investigator**. Be honest about what you know vs what
-you're inferring. Read `references/epistemics.md` for the full confidence framework and phrasing
-guide. The synthesizer must follow it.
+Distinguish facts from inferences. Apply `references/epistemics.md` for confidence and phrasing;
+the synthesizer must follow it.
 
 ## Step 1. Understand the Target and the Question
 
@@ -104,8 +103,8 @@ context from the conversation, but **do not rewrite the confidence language**.
 ## Output Format
 
 Use the structure in `references/synthesizer-prompt.md`. Adapt sections to the question while
-preserving confidence separation. Report consulted sources and relevant searches that returned
-nothing or were skipped, with the reason.
+preserving confidence separation.
+Report consulted sources, searches that found nothing, and skipped sources with reasons.
 
 If the user's `why` question precedes changing this code, convert the lineage findings into a
 Preserve / Change / Avoid / Risk constraint set

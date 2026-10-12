@@ -11,14 +11,16 @@ metadata:
 
 # Orchestrate
 
-The coordinator owns assignment and integration. Workers own bounded deliverables.
+Assign ready slices to bounded workers. Read their evidence, integrate verified outputs, and check
+the assembled result. The coordinator owns assignment and integration; workers own deliverables.
 Use the harness's available delegation and configured models; do not invent tools or model rosters.
 If delegation is unavailable, execute serially and disclose the missing independence or coverage.
 
 ## Frame and prepare
 
 1. State the outcome, acceptance evidence, run budget, and stopping condition.
-   Read current Plans, Tasks, Specs, Git state, and useful prior evidence.
+   Read current Plans, Tasks, Specs, Git state, and useful prior evidence. Follow linked supporting
+   documents in workflow/docs/ or their existing locations.
    Use [to-task](../to-task/SKILL.md) when agreed work needs decomposition.
 2. Choose coverage slices, a race, or both. Declare the race rule before dispatch:
    first verified pass or rank all. Candidate synthesis belongs to arena's calling workflow.
@@ -35,12 +37,14 @@ If delegation is unavailable, execute serially and disclose the missing independ
 
 - Dispatch through available agent tools. Recompute ready work as prerequisites actually finish.
   Keep a bounded rolling window; add sub-coordinators only when one coordinator cannot manage it.
-- Read completion evidence against the assigned scope and revision. A receipt is not acceptance.
+- Inspect each worker's output, changed files, and check results against its acceptance criteria
+  and revision.
   Missing work, failed workers, and uncovered slices remain explicit; do not count them as passes.
 - Inspect and integrate verified outputs through the declared integration base and strategy.
   Serialize shared artifact writes and Git mutations. Workers do not rebase shared branches.
   Recheck assembled behavior; invalidate affected evidence after integration or contract changes.
-- Retry only with a named cause and remaining budget. A failed prerequisite blocks its consumers.
+- Before retrying, name why the worker failed and what the next attempt changes.
+  Stop when the run budget is exhausted. A failed prerequisite blocks its consumers.
   Stop dispatch that would repeat invalid assumptions; continue independent useful work.
 
 Use [execute-task](../execute-task/SKILL.md) for implementation and
@@ -53,8 +57,8 @@ command.
 ## Keep the shared state usable
 
 Apply [keep-intent-aligned](../keep-intent-aligned/SKILL.md) when findings change recorded intent
-or leave material work unresolved. The coordinator routes changes and maintains owning Task
-evidence.
+or leave material work unresolved. The coordinator routes changes to their owners and records
+material execution findings and check results in the owning Task.
 Use [workflow-cli](../workflow-cli/SKILL.md) for mechanics. Do not create a competing status ledger.
 On continuation, verify current revisions and worker status before accepting delayed results.
 

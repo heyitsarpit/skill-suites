@@ -37,12 +37,12 @@ The marker does not override explicit human commitments.
 Later agents must not treat marked proposals as human-approved or beyond reconsideration.
 Remove the marker when the human accepts the proposal.
 
-1. **Read what governs the change.** Find relevant commitments and prior evidence. Check material
-   historical claims against current code and conditions; the records may be stale or incomplete.
+1. **Read the relevant commitments and prior evidence.** Verify material historical claims
+   against current code and conditions; records may be stale or incomplete.
 2. **Compare before recording.** Separate an implementation defect from a missing contract,
    stale mechanism, or changed decision. Separate facts, hypotheses, proposals, and agreed changes.
    Surface conflicts; objective-level choices remain with the human.
-3. **Route to the owner.** Use the table, preserve stable IDs, and reference shared commitments
+3. **Route each change to its owner.** Use the table, preserve stable IDs, and reference commitments
    rather than copying them. The coordinator integrates findings; serialize shared writes.
 4. **Keep the useful remainder.** Record only material reasoning, evidence and its limits, or open
    work that belongs in that file. Preserve reasons for reversals and invalidate affected evidence.

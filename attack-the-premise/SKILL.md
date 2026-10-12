@@ -40,7 +40,8 @@ a proposed reversal. An unrecorded hypothesis is not an agreed commitment.
   discriminating observation. If observation is blocked, report what is needed.
 - An even census does not support the persistent-skew hypothesis. Look elsewhere and retain
   the census as evidence; it does not prove every assumption correct.
-- Keep the next experiment bounded. If evidence changes the objective or an agreed constraint,
+- Keep the next experiment bounded in scope and resources. If evidence changes the objective or an
+  agreed constraint,
   return that decision to the human rather than silently relaxing the gate.
 
 This principle questions a fact the current design assumes. It does not require rebuilding

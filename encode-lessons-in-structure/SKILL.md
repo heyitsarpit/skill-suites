@@ -11,13 +11,9 @@ metadata:
 
 # Encode Lessons in Structure
 
-Encode recurring fixes in mechanisms instead of textual instructions. Every error, human
-correction, and unexpected outcome is a learning signal; decide whether it is a one-off or a
-pattern before generalizing it.
-When stronger enforcement changes a recorded mechanism or exposes a missing rule, apply
-[keep-intent-aligned](../keep-intent-aligned/SKILL.md): name the owning requirement, retain the
-correction and enforcement evidence in the Task, and route contract implications to design.
-Reusable skill guidance goes through reflect rather than becoming a project rule automatically.
+Replace repeated instructions with structural enforcement. Prefer removing the failure path;
+otherwise use types, checks, or tests. Keep prose for judgments the mechanism cannot enforce.
+Decide whether a correction is a one-off or a pattern before generalizing it.
 
 **Why:** Textual instructions require the reader to notice, remember, and comply. Structural
 mechanisms enforce a rule without relying on that cooperation.
@@ -41,6 +37,11 @@ it; a canonical owner can remove a coordination rule entirely. Choose by what th
 actually establishes, not by the tool's name.
 
 ## Close the loop
+
+When stronger enforcement changes a recorded mechanism or exposes a missing rule, apply
+[keep-intent-aligned](../keep-intent-aligned/SKILL.md): name the owning requirement, retain the
+correction and enforcement evidence in the Task, and route contract implications to design.
+Reusable skill guidance goes through reflect rather than becoming a project rule automatically.
 
 - Return the correction, violated requirement, proposed mechanism, and rejection/acceptance evidence
   to the caller; name the existing authority or expose that it is missing.

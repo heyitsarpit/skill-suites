@@ -64,7 +64,8 @@ Run from the repository root. Replace example IDs and paths with the files being
 1. Run `workflow format workflow/tasks/Example/P1.task --write` for each changed Task file.
 2. Run `workflow check`. Fix invalid references and graph cycles before continuing.
 3. Inspect grouping with `workflow show @epic.Example --tree` and dependency edges with
-   `workflow list task --epic Example --json`. Check unnecessary blockers and outcome coverage.
+   `workflow list task --epic Example --json`. Check for unnecessary blockers and in-scope Plan
+   outcomes missing a Task's `satisfies` reference.
 4. Run `workflow list task --epic Example --ready` to identify independent ready Tasks.
    Use `workflow show @task.Example.T3 --why` when readiness needs explanation.
 5. Run `workflow next --epic Example`.

@@ -10,8 +10,8 @@ metadata:
 
 # Code Correctness
 
-Start from agreed requirements and existing contracts. Establish invariant ownership,
-correctness-preserving algorithms, and the operational rules shared state needs.
+Start from agreed requirements and existing contracts. Name invariant owners, choose algorithms
+that preserve invariants, and define the rules governing shared state.
 The to-spec procedure records these conclusions in the relevant Spec sections.
 
 - **Invariant:** a property that must hold at the states or observation points the contract names.

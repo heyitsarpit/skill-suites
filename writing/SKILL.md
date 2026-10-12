@@ -11,8 +11,9 @@ metadata:
 # Writing
 
 Write so a reader can understand the point and act on it on the first read.
+Keep the content explicit, simple and short.
 
-## Lead with the point
+## Lead with a point
 
 - Put the fact, requirement, decision, or action first.
 - Name the actor and use concrete verbs. Prefer active voice.
@@ -20,6 +21,18 @@ Write so a reader can understand the point and act on it on the first read.
 - Write instructions as direct commands. Use one action and at most 20 words per sentence.
 - Put a condition before the instruction it limits.
 - Preserve uncertainty. Distinguish facts, assumptions, proposals, and decisions.
+
+## Make the work explicit
+
+- Say exactly what to do, how much to cover, and what to return.
+- State how to judge the result. Keep limits beside the actions they constrain.
+- When adapting a source, preserve its steps and obligations. Shorten repetition, not the method.
+
+| Detail | Vague | Explicit |
+|---|---|---|
+| Action | Compare independent candidates | Spawn N parallel candidates |
+| Reading | Read every candidate | Read every candidate end to end |
+| Rubric | Derive concrete criteria; compare | 3–6 gradeable criteria; score each criterion |
 
 ## Make the structure useful
 

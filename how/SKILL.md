@@ -11,9 +11,8 @@ metadata:
 
 # How
 
-Explore the codebase to answer "how does X work?" questions. Produce architectural explanations at
-the level of a senior engineer onboarding onto a subsystem, enough to build a working mental model,
-not so much that it reads like annotated source code.
+Explain how existing software works. Trace architecture and runtime flow to build a mental model
+for a senior engineer joining the subsystem. Skip line-by-line source narration.
 Direct invocation returns an explanation; it does not start planning or create workflow artifacts.
 
 Use the harness's available delegation tools and configured model choices. Agents inspect code
@@ -21,8 +20,9 @@ without modifying it. If delegation is unavailable, perform the same bounded rol
 Reuse supplied findings and relevant Specs. Specs describe intended contracts; trace current code
 and distinguish source inspection from executed behavior. Expose disagreements and uncertainty.
 Missing Specs do not block an explanation. Use why for historical motivation.
-When called by change-impact, return the bounded runtime findings and gaps. Human-facing synthesis
-is needed only when an explanation is requested; do not restart a whole-subsystem investigation.
+When called by change-impact, return runtime findings and gaps relevant to its question.
+Human-facing synthesis is needed only when an explanation is requested; do not restart a
+whole-subsystem investigation.
 
 ## Step 1. Assess Complexity
 

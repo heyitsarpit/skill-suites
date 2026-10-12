@@ -79,9 +79,10 @@ Do not dismiss a defect merely because it existed before if this change exposes 
 
 ## 4. Return the review
 
-Report the target and intent, reviewer coverage, and findings under **Intent and contracts** and
-**Project standards**. Keep each lens's conclusion visible; success in one does not cancel failure
-in the other. Include material dismissals, unresolved disagreements, checks run, and evidence gaps.
+Report the target and intent, which reviewers covered each lens, and findings under
+**Intent and contracts** and **Project standards**. Keep each lens's conclusion visible; success in
+one does not cancel failure in the other. Include material dismissals, unresolved disagreements,
+checks run, and evidence gaps.
 
 Give a verdict for this snapshot: **changes required**, **no blocking findings**, or
 **inconclusive** when evidence cannot settle acceptance.

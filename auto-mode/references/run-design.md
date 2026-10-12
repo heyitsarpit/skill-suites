@@ -12,6 +12,7 @@ This adapts figure-it-out; it does not create another orchestration store or dec
    for sustained metric tuning. Orchestrate owns parallel environments, dispatch, and integration.
    A failed check returns to diagnosis or design; do not silently change the acceptance criterion.
 4. Preserve material decisions, findings, and evidence in the owning Plan, Spec, or Task.
+   Link substantial supporting material in workflow/docs/ or its existing location.
    Apply keep-intent-aligned for changes discovered mid-run. Routine activity needs no durable log.
 5. Verify the assembled result against the original outcome. Report demonstrated success, failure,
    or inconclusive evidence with conditions and remaining work. A worker's self-report is not proof.

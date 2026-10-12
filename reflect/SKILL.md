@@ -11,7 +11,7 @@ metadata:
 
 # Reflect
 
-Mine the current conversation for durable learnings, then route them into skill edits.
+Find durable lessons in this conversation; route them to skill edits or structural enforcement.
 
 ## When to invoke
 
@@ -56,6 +56,9 @@ Backlog. Without delegation, perform the same checks in the parent.
 Project findings in Backlog name the affected record and unresolved implication, without being
 treated as accepted skill edits or automatically written to that record.
 
+For substantive learning proposals, pass the evidence, attempted approach, correction, and scope
+to [create-skill](../create-skill/SKILL.md). It identifies the thinking gap and proposes guidance.
+
 ### 4. Check structural enforcement
 
 Sanity-check Accepted. Move an item to Backlog when a lint rule, script, metadata flag, or runtime
@@ -68,16 +71,13 @@ Before applying Accepted edits, present the full Accepted / Rejected / Backlog o
 for explicit approval unless the user already authorized those concrete changes.
 The user picks the subset and may redirect routing. Do not auto-apply retrospective proposals.
 Keep Backlog in the response; file it only when the user authorizes a destination.
-
-For each approved item, follow its Routing:
+Follow the item's Routing:
 
 - **Trivial existing-skill edit:** the parent tightens the sentence or corrects the stale fact.
-- **Substantive existing-skill edit:** use the available skill-creation workflow to draft,
-  review, test, and iterate the targeted change.
+- **Substantive existing-skill edit:** apply the approved model and guidance to the owning skill.
 - **`tune routing: <skill path>`:** improve its description or the invoking procedure's routing.
   Preserve explicit-only invocation policy; a missed call does not authorize automatic loading.
-- **`new skill: <kebab-name>`:** use the skill-creation workflow. New skills are rare;
-  prefer an existing home and agree on purpose, trigger, sources, and dependencies first.
+- **`new skill: <kebab-name>`:** write the approved model, prescription, and trigger as a skill.
 
 Run the environment's skill validator on every touched skill when available.
 Check references and invocation policy; behavioral changes need a realistic case, not just

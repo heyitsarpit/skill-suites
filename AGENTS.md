@@ -22,6 +22,18 @@ We ship both so users do not need to adapt the files for their harness.
 - Make surgical changes for small requests. Preserve unrelated content.
 - Keep authored Markdown source lines at most 100 characters.
 
+## Author cohesive skills
+
+- Use [writing](writing/SKILL.md) for prose. Keep instructions explicit, simple and short.
+- Give each procedure a distinct trigger, responsibility, and result. Reuse existing owners before
+  adding a skill or duplicating a method.
+- Check relevant core principles before writing or revising a procedure. Resolve conflicts with
+  their owning guidance; do not silently introduce a competing rule.
+- Reference each needed principle or procedure where it applies. State when to load it and what
+  to apply or return. Keep its full rules in the owner; do not load unrelated principles by default.
+- When shortening, preserve necessary references and handoffs. Check that inputs, decisions,
+  outputs, and ownership still agree with the linked skills.
+
 ## Skill development
 
 - Maintain the suite outline before implementation.

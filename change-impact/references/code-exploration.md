@@ -23,8 +23,8 @@ authority could change the reuse decision or safety assessment.
 
 Use [how](../../how/SKILL.md) when runtime flow or layering is unclear.
 Use [why](../../why/SKILL.md) when historical constraints could change reuse.
-Follow only the question
-that blocks discovery; reuse the answer rather than writing a second runtime explanation.
+Investigate only the missing runtime or historical fact that blocks discovery; reuse its answer
+instead of writing a second runtime explanation.
 These are not mandatory full investigations. Reachability identifies possible impact, not proof.
 
 Attach concrete locations and evidence to findings. Mark uncertainty where behavior or ownership

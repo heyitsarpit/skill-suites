@@ -14,8 +14,8 @@ metadata:
 When tooling makes non-trivial work checkable or repeatable, build the tool that does it instead
 of doing it by hand. Reuse an adequate existing tool before adding one.
 
-**Why:** Two payoffs. Throughput: a codemod, generator, or script does the work the same way every
-time and reruns cheaply. Confidence: the tool is an artifact a reviewer can read and rerun.
+**Why:** Codemods, generators, and scripts repeat work consistently and rerun cheaply.
+Reviewers can inspect and rerun each tool.
 Hand-done changes can only be re-verified by redoing them. A deterministic script turns
 "trust me" into "run this."
 
@@ -25,16 +25,17 @@ Hand-done changes can only be re-verified by redoing them. A deterministic scrip
   that unit and diffing against the hand-done version. Make the lever safe to rerun.
 - Use a codemod or script for edits, a generator for repetitive files, a queryable dump for
   analysis, or a rerunnable check for verification. Define scope and the expected result first.
-- A deterministic lever beats fan-out. If the tool can process every unit in one pass, run it
-  rather than delegating hand application of the same recipe.
+- If a deterministic tool can process every unit in one pass, use it instead of delegating that
+  recipe by hand.
 - When delegating, put the recipe, verification contract, and do-not-touch boundaries in one
   procedure all workers can read. Keep it outside their write scope.
-- Applying this principle produces or reuses a concrete tool or procedure. Name its invocation
-  and evidence. Retain it with the work when later agents or reviewers will need it.
+- Applying this principle produces or reuses a concrete tool or procedure. State how to run it and
+  what evidence it produces. Keep the tool or procedure with the work when later agents or reviewers
+  need it.
 
-**Balance:** Build the smallest tool that does or proves the job, never a framework. A one-off
-earns a lever when that is what makes it checkable. Skip new tooling for a few obvious edits
-or when construction and maintenance cost exceed the verification value.
+**Balance:** Build the smallest tool that does or proves the job, never a framework. Build a
+one-off tool when it makes the work checkable. Skip new tooling for a few obvious edits or
+when its construction and maintenance cost exceed its verification value.
 
 Design targets and evidence in accordance with
 [design-for-verification](../design-for-verification/SKILL.md). Respect the supplied write scope
