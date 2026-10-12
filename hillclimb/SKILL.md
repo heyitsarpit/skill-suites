@@ -75,6 +75,9 @@ Use the fields below; add the numeric summary only when an accepted slice is com
 
 1. **Observe.** Read the ledger, then use diagnostics to locate the performance bottleneck.
    Name the mechanism the change should improve. Revisit rejected ideas only with new evidence.
+   Use [optimize-software](../optimize-software/SKILL.md) when candidate selection needs a cost
+   model
+   or technique guidance. Return its candidates to this loop; keep the established run contract.
    If repeated attempts share a failed premise, apply
    [attack-the-premise](../attack-the-premise/SKILL.md) before trying another compensation.
 2. **Change.** Make one bounded attempt. Do not stack unmeasured changes.

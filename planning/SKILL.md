@@ -13,6 +13,8 @@ metadata:
 Interview the user until you reach shared understanding of the work being planned.
 If the user has not supplied a project goal, open with: "What do you want this project to achieve?"
 Otherwise, start from the supplied goal.
+Name the consumer and their core workflow, including maintainers when relevant.
+Judge scope and tradeoffs from their experience, not implementation convenience.
 
 Guide the user to define verifiable targets and diagnostic tools.
 Apply [design-for-verification](../design-for-verification/SKILL.md).
@@ -25,6 +27,9 @@ The **frontier** contains decisions whose prerequisites are settled. Work it in 
 
 1. Investigate facts needed by the frontier. Finding facts is your job, not the user's.
    Pending investigation blocks only the questions that depend on it.
+   Use [prototype](../prototype/SKILL.md) for empirical choices inspection cannot settle.
+   Keep product preferences with the human; return observed results before asking dependent
+   questions.
 2. Ask independent frontier questions together. Number them and give your recommended answers.
    Explain material tradeoffs. Keep each round readable; split a large frontier across rounds.
    Questions that depend on unanswered choices belong to a later round.

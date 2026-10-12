@@ -67,8 +67,16 @@ Implement in bounded slices. Verify each against acceptance criteria before expa
 For behavior-preserving refactoring, use existing behavior checks or capture a baseline before
 moving structure. Verify preserved behavior after each move; a type check alone does not prove it.
 
+For an agreed internal API replacement, inventory callers, migrate them, and remove the old path
+within the declared migration boundary. Preserve external compatibility commitments.
+Give exceptional adapters a removal condition and include cleanup in acceptance checks.
+Declare permitted intermediate failures before starting a coordinated migration.
+Keep affected behavior checks running. Require all final static and runtime checks
+at the migration boundary.
+
 For a bug or regression, apply [fix-root-causes](../fix-root-causes/SKILL.md) before choosing
-a repair.
+a repair. If the cause remains unresolved, use [diagnose](../diagnose/SKILL.md).
+Reuse supplied reproduction and causal evidence; do not repeat a settled investigation.
 The coder delivers code ready to merge: acceptance demonstrated, required checks passing,
 and material blockers resolved. Apply [testing-policy](../testing-policy/SKILL.md) to the tests.
 Code review and merging happen downstream.

@@ -36,6 +36,8 @@ Keep the content explicit, simple and short.
 
 ## Make the structure useful
 
+- Choose the purpose: tutorial for guided learning, how-to for a task, reference for lookup,
+  or explanation for understanding. Separate and link material that serves a different purpose.
 - Use bullets for parallel facts. Number ordered steps.
 - Give each paragraph one topic and at most four sentences. Connect related sentences clearly.
 - Use descriptive headings and tables for comparisons. Keep table cells short.

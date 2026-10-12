@@ -29,7 +29,8 @@ mechanics.
 3. Add **blocking edges** only for genuine prerequisites and explain why each is needed.
    List order, phases, shared Plan context, and parent grouping do not imply execution order.
    Preserve independent branches; add an integration Task when assembled behavior needs its own
-   check.
+   check. Sequence necessary shared types, checks, and infrastructure before dependent features.
+   Put safe removals before additions when they simplify the base; preserve live consumer contracts.
 
 Independent ready Tasks can be parallelized when they do not contend for shared interfaces or
 resources.

@@ -33,7 +33,8 @@ Can an existing owner enforce the invariant?
 ```
 
 - **Value validity:** construction and transformation preserve it; no state owner is needed.
-- **Shared-state rules:** coordinate operations under one owner and consistent publication,
+- **Shared-state rules:** first check whether separate ownership eliminates shared mutation.
+  When sharing is required, coordinate operations under one owner and consistent publication,
   even when only one operation depends on that state.
 - **Resource lifetime:** name the owner responsible for acquisition, use, and cleanup.
 
@@ -49,6 +50,13 @@ Transform established values internally without repeating those same input check
 
 ## Choosing the algorithm
 
+Trace reads, writes, and dominant access patterns before choosing the representation.
+Replace synchronized flags or repeated branches when a state machine, union, or registry removes
+them.
+Build valid values by construction: a nonempty sequence has a head and rest.
+An ordered range has a start and nonnegative duration.
+Strengthen types where an operation would otherwise be partial; keep simpler types for total
+operations.
 Pick the representation whose properties keep the invariant true with the least ongoing work,
 and write *why*, not just *what*:
 
@@ -82,6 +90,8 @@ Tests and correctness arguments check enforcement; they do not replace it.
 - **Escape hatches:** casts, deserialization, direct storage writes, FFI, and reflection.
 - **Stale evidence:** tokens or handles whose established facts no longer hold at use.
 
+For retryable operations, check repeated execution and interruption after each consequential effect.
+Name how re-execution reconciles partial state and converges without duplicating completed effects.
 Also attack interruption and partial external effects between publications.
 A local atomic update cannot make an external side effect atomic; require idempotency,
 durable convergence, an outbox, or an explicit visible risk.

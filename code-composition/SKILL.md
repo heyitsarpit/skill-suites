@@ -125,6 +125,7 @@ step    = buildStep(call, gas)
 Each boundary hides *how* it implements its concern.
 The caller keeps ordering, branching, and retry/fallback policy visible.
 Don't add a helper only to remove repeated syntax.
+Keep framework wiring mechanical; put domain transformations in framework-independent functions.
 
 ## 7. Put each fact in exactly one place
 
@@ -191,6 +192,17 @@ closure      can this composite be used as one boundary at the composition level
 facts        which facts does this protocol value establish, and what enforces them?
 sharing      can boundaries share this shape without leaking implementation knowledge?
 ```
+
+Assess reader effort along two axes: layers to trace and mutable state to remember.
+Remove pass-through layers that add no policy, adaptation, or hidden knowledge.
+Keep mutable state in the smallest scope that owns its lifetime; derive values instead of syncing
+copies.
+
+Keep comments explaining rationale or external constraints. Remove narration and stale claims.
+Use [encode-lessons-in-structure](../encode-lessons-in-structure/SKILL.md) for enforceable
+constraints.
+Remove constraint warnings only after enforcement covers them; retain necessary rationale and
+exceptions.
 
 ## When composition discovers another owner
 

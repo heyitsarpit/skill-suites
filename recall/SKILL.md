@@ -3,7 +3,7 @@ name: recall
 description: >-
   Reconstruct recent working context from available chat history, local Plans, Tasks, Specs,
   and live repository state. Return a tight current-state brief. Use for "recall my work on X",
-  "catch me up", "where did I leave off", or before starting or resuming work.
+  "catch me up", current-chat briefings, "where did I leave off", or before resuming work.
 disable-model-invocation: true
 metadata:
   kind: procedure
@@ -15,6 +15,8 @@ Before starting or resuming work, rebuild the user's recent working context and 
 capsule of where things stand now and what to do next.
 
 Keep it tight and on-topic. Read only what the in-scope threads need, then stop.
+For this chat or run, use [current-chat briefing](references/current-chat-brief.md).
+Follow that mode instead of the history procedure and output contract below.
 
 Search chat history alongside the shared local record;
 [why](../why/SKILL.md) searches artifact rationale, Git history, prior fixes, and

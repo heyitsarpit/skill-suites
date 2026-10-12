@@ -12,8 +12,16 @@ metadata:
 # To Spec
 
 Design before implementing. Ground the design in the request, existing Specs, and affected code.
-Sketch types, owners, operation contracts, and boundaries in one shared Spec.
-Revise the affected sections when verification, review, or implementation exposes a design gap.
+Sketch realistic caller usage first. Derive types, operation contracts, owners, and boundaries
+in one shared Spec. For an unresolved consequential choice, compare at least two viable, distinct
+shapes.
+Use [arena](../arena/SKILL.md) when independent candidates would help.
+Use [prototype](../prototype/SKILL.md) to settle uncertain behavior through an isolated experiment.
+Record the chosen shape and why alternatives lost in existing Spec prose.
+Revise affected sections when verification, review, or implementation exposes a design gap.
+When the same workaround recurs, reconsider the shape as if the new requirement existed from the
+start.
+Deliver the revised design incrementally; preserve agreed guarantees.
 
 ## Goal
 
@@ -170,6 +178,9 @@ workflow check
 Once the goal and direction are clear, apply
 [design-for-verification](../design-for-verification/SKILL.md) throughout design.
 Define verification and diagnostic needs alongside contracts, before substantial implementation.
+When scale or performance budgets affect the design, apply
+[design-for-performance](../design-for-performance/SKILL.md) to costs, resources, and domain
+choices.
 
 ## Guarantees, mechanisms, and evidence
 

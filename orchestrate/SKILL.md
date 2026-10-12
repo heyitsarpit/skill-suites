@@ -16,6 +16,8 @@ outputs, and return one report. The coordinator owns assignment, shared resource
 Use available agent tools and configured models. If delegation is unavailable, work serially and
 report the lost independence or coverage.
 
+For an explicit pause or required handoff, use [the checkpoint procedure](references/pause.md).
+
 ## 1. Frame
 
 1. State the done predicate, returned artifact or report, scope, run budget, and stopping condition.
@@ -41,6 +43,11 @@ the work. Continue independent work when another branch is blocked.
 Use [execute-task](../execute-task/SKILL.md) for implementation and [review](../review/SKILL.md) for
 independent implementation review. Review remains draft; state specialist coverage limits. A small
 slice may use an adequate executable check.
+
+Keep bulk logs, captures, and large documents in accessible artifacts.
+Assign bounded inspection when useful; require cited findings and evidence paths rather than raw
+dumps.
+Inspect consequential evidence directly before accepting a summary.
 
 Require PASS, ISSUES, or BLOCKED with evidence. Workers report every defect they can prove, changed
 paths, revision, checks and conditions, and unresolved work. Record dropouts as coverage gaps.

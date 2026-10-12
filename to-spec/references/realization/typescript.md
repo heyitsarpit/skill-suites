@@ -50,6 +50,17 @@ Keep logging context and causes useful for diagnosis; protect sensitive fields a
 - Add explicit return types for measured inference or declaration-emission bottlenecks;
   an interface is not automatically faster. See [TypeScript performance guidance][compiler].
 
+## Construct and narrow valid values
+
+- Use `[T, ...T[]]` where an operation requires a nonempty sequence. Keep `T[]` for total
+operations.
+  Represent an ordered range as a start and nonnegative duration, validated at construction.
+- Narrow by discriminant before using custom guards; a guard must actually verify its claimed shape.
+  Do not assert away missing evidence.
+- Use `satisfies` to check a value against a contract while preserving its inferred type.
+- Make variant handling exhaustive. For a switch, assign the remaining value to `never` in its
+  default branch so a new unhandled variant fails compilation.
+
 ## Rules the types cannot enforce
 
 - Accept unknown input; declare admission constraints in schemas and derive types from them.
