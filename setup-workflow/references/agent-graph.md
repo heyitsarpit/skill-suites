@@ -20,7 +20,8 @@ Distinguish report labels, supported runtime names, and persistent agent definit
 One agent can hold multiple phase assignments only when the scope and independence remain valid.
 Name that reuse explicitly. Five responsibility groups do not imply five managers or a headcount
 cap.
-Use a method lead when integration or synthesis needs its own owner, not for every helper call.
+Assign integration/synthesis owners when needed; keep their artifact work separate from
+coordination.
 
 ## 2. Draw two kinds of edges
 
@@ -31,7 +32,8 @@ Draw a Mermaid delegation tree and list gated handoffs separately. Repair loops 
 the affected owner; they do not create a new hierarchy. Resolve depth limits before assigning nested
 spawns. When nesting is unavailable, the root dispatches those same roles with their declared
 scopes.
-Each parent receives the worker's result; the coordinator retains the final acceptance decision.
+Each parent receives results. A checker supplies the substantive verdict; the coordinator releases
+the next phase only on current passing gates.
 
 ## 3. Expand the selected methods
 
@@ -42,7 +44,7 @@ label conditional branches and resolve their cardinality when a concrete run nee
 | Responsibility family | Assign when the selected playbook needs it |
 |---|---|
 | Investigation | Evidence angles, causal probes, cited synthesis |
-| Planning | Plan/Task writer; Spec lead and its phase specialists when needed |
+| Planning | Plan/Task writer; Spec author and phase specialists when needed |
 | Implementation | Design feedback, coders per slice, integration, runtime proof, review |
 | Performance | Workload/harness, bounded attempts, measurement validation, review |
 | Verification | Surface operators; independent reviewers for judgment claims |
@@ -50,18 +52,20 @@ label conditional branches and resolve their cardinality when a concrete run nee
 | Delivery | PR lifecycle owner, current independent verdict, topology/landing owner |
 | Skills | Learning analyst, author, trials/judge; reflection roles when requested |
 | Session | Recovery or checkpoint owner; source readers for large histories |
-| Integrations | Requested intake investigators; caller owns external writes |
+| Integrations | Requested intake investigators; authorized delivery owner writes |
 
 Preserve explicit method requirements:
 
-- To-spec: Spec lead, impact, correctness, composition, verification design, independent review.
+- To-spec: Spec author, impact, correctness, composition, verification design, and Spec checker.
   Realization belongs to correctness/composition. Phases may consolidate only as to-spec permits.
 - Execute-task: slice coordination, design, implementation, evidence, and Task state.
-  Assign downstream runtime/review gates explicitly; do not assume the coder's checks cover them.
+  Assign checker and record duties explicitly; do not make the coordinator their fallback.
 - How: a narrow explainer, or 2–4 explorers followed by an explainer for a complex question.
 - Reflect: three independent lens reviewers and a synthesizer, plus its calling owner.
-- Arena: N candidates and a separate cross-judge; its owner selects, grafts, and verifies.
-- Eval: declared trial owners and an independent judge, plus the experiment owner.
+- Arena: N candidates, a cross-judge, integrator, and final checker; reuse compatible duties
+  explicitly.
+- Eval: experiment designer, declared trial owners, independent judge/outcome checker, record
+  writer.
 - Review: lead and declared reviewers; retain both required lenses for every reviewer.
 - Orchestrate: declared worker count and concurrency; add tracks only for actual coordination load.
 
@@ -98,7 +102,10 @@ The document describes assignments; it is not a second task database or a new ex
 
 Check model/effort support, reachable nodes, declared parents, role cardinalities, independent
 gates,
-write conflicts, dependency readiness, and aggregate limits. Use an acyclic delegation tree;
+write conflicts, dependency readiness, aggregate limits, and established method inputs.
+Ensure every artifact/gate names its author, checker, and integration/record owner when needed.
+A root-coordinator node has no substantive authoring, integration, or acceptance-check assignment.
+Use an acyclic delegation tree;
 dependency repair loops may iterate. Ensure every dispatch has a parent and result destination.
 Unsupported nesting, persistence, or settings must have an explicit supported alternative or gap.
 Return the graph path, actual checks, unresolved choices, and saved versus session-only assignments.

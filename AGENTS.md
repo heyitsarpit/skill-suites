@@ -19,6 +19,13 @@ The first setting controls automatic selection in Claude Code, Pi, and Cursor.
 The second provides Codex's corresponding invocation policy.
 We ship both so users do not need to adapt the files for their harness.
 
+## Architecture
+
+Read [outline.md](outline.md) before suite changes. Apply
+[coordination-policy](coordination-policy/SKILL.md) to routing and delegation.
+Write for the assigned reader; keep discovery upstream and operational invariants local.
+Obvious top-level conversational skills need no role declaration or artificial hierarchy.
+
 ## Writing and edits
 
 - Write fact-first prose with short sentences and useful bullets.

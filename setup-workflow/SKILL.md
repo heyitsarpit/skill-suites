@@ -29,12 +29,17 @@ models or configuration aliases.
 ## 2. Load current state
 
 Read project instructions, existing settings, model assignments, and configured defaults.
-Follow [workflow-cli](../workflow-cli/SKILL.md)'s executable discovery and help steps.
-Validate artifacts with its documented check command. Separate missing tools from broken records.
+Resolve the installed executable or project-documented CLI invocation. Run its `--help`.
+Inspect an unfamiliar launcher before choosing its runtime. Validate its harmless query/check path.
+Install or configure missing tooling only within the setup grant; otherwise return the prerequisite.
+Record the exact invocation and project root for downstream assignments. Use
+[workflow-cli](../workflow-cli/SKILL.md) afterward for artifact mechanics.
+Separate missing tools from broken records.
 
 ## 3. Build the staffing graph
 
-Read the configured playbooks and their method owners. Follow
+For a direct method, establish only its missing prerequisites; no full graph is required.
+For workflow staffing, read the configured playbooks and their method owners. Follow
 [the graph procedure](references/agent-graph.md) to assign nodes, models, reasoning, delegation,
 dependencies, activation conditions, write scopes, and returned evidence.
 Preserve required phase duties and independence; omit roles whose triggers do not apply.
@@ -78,7 +83,13 @@ File presence does not prove activation; do not launch paid workers just to test
 graph and assignment table, saved locations, checks, unresolved choices, and next usable action.
 Distinguish saved configuration from session-only choices.
 
-## 7. Locate verification support
+## 7. Return established prerequisites
+
+Supply tools/invocation, project root, accessible methods, capabilities, role assignments, limits,
+and evidence of the setup performed. Link durable facts from existing graph/setup documentation.
+Keep unresolved fields explicit. Installation does not prove a runtime journey or activate a run.
+
+## Locate verification support
 
 Find project checks and runtime instructions. Report missing tooling and the scoped work needed.
 Use [build-the-lever](../build-the-lever/SKILL.md) for agreed tooling work.

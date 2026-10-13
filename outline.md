@@ -1,16 +1,17 @@
 # Suite architecture and authoring outline
 
-Status: proposed architecture, 2026-10-13. Internal guidance for agents modifying the suite.
-Existing skill bodies, playbooks, settings, and graphs have not been migrated to this model.
+Status: adopted architecture, 2026-10-13. Internal guidance for agents modifying the suite.
+The suite is being migrated to these contracts. Behavior claims require current trial evidence.
 
 Read this outline before proposing hierarchy or ownership changes. Read the affected owning files
-before editing. Treat the proposed reader map below as the target, not proof of current behavior.
+before editing. Use the reader map below for ownership; inspect actual files and receipts before
+claiming behavior.
 Follow [AGENTS.md](AGENTS.md) and the [writing policy](writing/SKILL.md) when implementing changes.
 
 ## Building principles
 
-1. **Write for a known role.** Every instruction addresses the role responsible for that action.
-   Identify the reader before drafting. Do not switch from coordinator to author or checker
+1. **Write for a known reader.** Every instruction addresses its intended actor. Identify the reader
+   before drafting. Do not switch from coordinator to author or checker
 silently.
 2. **Disclose the minimum complete context.** Pass the information needed for the assignment and
    its proof. Keep unrelated workflows, references, and bulk evidence outside the worker's context.
@@ -107,8 +108,7 @@ future skills. Apply progressive disclosure only where there is meaningful detai
 
 ## Target readers for the current procedures
 
-This covers all 31 procedure packages. Mixed procedures need role-specific sections during
-migration.
+This covers all 31 procedure packages. Mixed procedures use explicit role handoffs.
 No new frontmatter fields or role-permission framework is proposed.
 
 ### Mode, setup, and coordination
@@ -130,8 +130,7 @@ No new frontmatter fields or role-permission framework is proposed.
 | reflect | Coordinator dispatches; reviewers analyze; synthesizer proposes; assigned author edits |
 | hillclimb | Author builds harness/proposes; executor changes; checker judges; writer records |
 
-These packages currently blend some responsibilities. The migration must make those handoffs
-explicit.
+These packages separate coordination from substantive work through explicit handoffs.
 Do not add another coordinator solely because a method calls a helper.
 Hillclimb assigns harness construction and sensitivity proof to the experiment author/executor.
 Its record writer records every attempt; name compatible reuse rather than leaving either duty
@@ -169,13 +168,14 @@ with the coordinator.
 The eight principle packages guide relevant authors and checkers: attack-the-premise,
 build-the-lever, design-for-verification, encode-lessons-in-structure, explain-the-number,
 fix-root-causes, keep-intent-aligned, and work-reduction.
-Writing and testing-policy apply to their relevant surfaces. They do not select another workflow.
+Writing, testing-policy, and coordination-policy apply to their relevant surfaces. They do not
+select another workflow.
 Type System Discipline remains a short root instruction with distributed supporting guidance.
 
 ### References also have readers
 
 Phase selection and the worker-brief template serve coordinators. Run-design combines workflow
-design and execution guidance and needs explicit role handoffs during migration. Pause/checkpoint
+design and execution guidance with explicit role handoffs. Pause/checkpoint
 guidance includes coordinator control and assigned resource/record owners. Investigation templates
 serve investigators or synthesizers. Realization and performance guides serve domain specialists.
 Reference location does not imply a specialist reader; classify its actual responsibility.
@@ -339,7 +339,7 @@ Do not import fixed verification lanes, platform-specific tools, or another task
 ## Peer review changes incorporated
 
 The GPT-6.1 Sol medium review identified four missing contracts: direct invocation, bounded planning
-interviews, coordinator-facing references, and Hillclimb harness/record ownership. This draft now
+interviews, coordinator-facing references, and Hillclimb harness/record ownership. This outline now
 names those readers and duties. The second review compared Poteto's actual instructions and warned
 against treating it as a uniform disclosure or role-separation system.
 The user's top-level-skill exception is explicit: obvious conversational readers need no owner
@@ -376,11 +376,14 @@ artifacts and activity. Do not import another suite's platform mechanics or univ
 
 ## Audit scope and limits
 
-The current inventory has 41 packages: 31 procedures, 8 principles, and 2 policies.
+The pre-migration inventory had 41 packages: 31 procedures, 8 principles, and 2 policies.
 The disclosure/ownership survey screened those entrypoints, all 23 playbooks, and 49
 reference documents for role, bootstrap, fallback, and handoff instructions.
 Technical reference content was inspected where it affects these boundaries; this is not a fresh
 review of every algorithm, API, or language recommendation.
 Two read-only peer audits were requested after the initial draft: outline architecture and Poteto
 comparison. No live integration actions or new behavior trials ran.
-Only this outline was written. Existing suite files and configuration remain unchanged.
+This section records the pre-migration audit. The migration adds coordination-policy, bringing the
+inventory to 42 packages.
+See the migration report in skill-inventory/evaluations/ownership-disclosure-migration.md for
+current checks and trial limits. Historical audits do not establish the new behavior.

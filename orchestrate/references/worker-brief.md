@@ -7,6 +7,7 @@ Use a short paragraph for a small assignment; retain the same obligations.
 - **Scope:** assigned slice, write paths, forbidden changes, environment, and integration base.
   Carry applicable standing instructions and delivery authority into every spawn or resumed brief.
 - **Context:** relevant Plan, Task, and Spec references; current source and upstream findings.
+  Include established invocation/root, capabilities, selected conditions, and evidence validity.
   Link useful supporting project files in workflow/reference/ or their existing locations.
 - **Assignment:** graph node, parent, model, reasoning, and permitted child/attempt limits.
 - **Workflow:** assigned playbook, phase, and return boundary.
@@ -17,8 +18,9 @@ Use a short paragraph for a small assignment; retain the same obligations.
 - **Budget:** time or attempt limit, stopping condition, and what to return if blocked.
 - **Report:** result, changed paths and revision, actual checks and conditions, findings, and gaps.
 
-Workflow owners read the assigned playbook. Bounded specialists read their method and supplied
+Workflow coordinators read the assigned playbook. Bounded specialists read their method and supplied
 phase guidance. Neither takes over later phases without assignment.
+Assign substantive checking, integration, and record writes explicitly; the coordinator routes them.
 
 Include material human constraints explicitly. A remote worker needs accessible copies or inline
 context; local-only paths are insufficient. Relay changed contracts before dependent work resumes.
