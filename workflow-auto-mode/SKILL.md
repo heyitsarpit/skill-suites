@@ -19,8 +19,6 @@ Read linked methods by path when native invocation is unavailable. Resolve links
 
 The selected playbook owns phase order. Reuse settled decisions and valid evidence.
 Run only needed phases. Apply [coordination-policy](../coordination-policy/SKILL.md).
-For direct use outside this mode, the conversation agent binds the requested specialist role and
-uses narrow setup for missing prerequisites. Obvious conversational skills need no pipeline.
 
 1. Infer intent from the conversation and project state. Explain material interpretations and
    recommend the fitting workflow.
@@ -75,7 +73,7 @@ Keep supporting project material in workflow/reference/.
   Commit the trail when requested or required for review; otherwise preserve it locally.
   Leaving the conversation is not a pause when continued execution was requested.
 - A large migration or no fitting playbook → [bounded run design](references/run-design.md).
-  Design phases and executable gates. A standing queue belongs to
+  Assign a workflow designer to define phases and executable gates. A standing queue belongs to
   [Orchestrate](playbooks/orchestrate.md).
 - "Stop", "hold", or "pause here" → [Pause safely](playbooks/pause-safely.md).
   Propagate the boundary to all owned workers before starting further work.
@@ -237,34 +235,16 @@ state.
 
 ## Subagents and phase composition
 
-You remain accountable for delegated work. Assign a bounded artifact, scope, upstream evidence,
-method, gate, and return shape. Assign substantive artifact/evidence assessment to checkers.
-Advance only on their current verdicts. Give downstream workers the actual upstream result.
+Use the selected playbook's phase owners; consult [phase composition](references/agents.md) as
+needed.
 Use the [worker brief](../orchestrate/references/worker-brief.md) for every delegation.
-Assign a playbook phase and pass relevant principles, including inlined instructions.
-
-Use the graph produced by [setup-workflow](../setup-workflow/SKILL.md) for role, model, reasoning,
-parent, concurrency, and attempt assignments. Resolve supported tools; do not invent model aliases.
-A role catalogue is not a launch list. Select needed, reused, inline, not-applicable, or blocked
-phases
-through [phase selection](references/phase-selection.md), then count the active team.
-
-Assign implementation and required checking separately from coordination. A low-impact author
-may hold compatible design/code duties; the coordinator does not become that author. A specialist
-forbidden to spawn performs its assigned work and returns additional needs.
-Leaf methods own specialized panels and phase responsibilities. Do not wrap every helper in another
-coordinator or recursively reload this mode from a leaf.
-Fan out independent artifacts or write scopes. Resolve shared interfaces and prerequisites first.
-Give concurrent writers separate worktrees or disjoint files. An assigned integrator controls shared
-state.
-
-Use fresh workers for unrelated scope or stale directives. Reuse a coherent design coworker or
-resident runtime when moving its state costs more than retaining it. Consolidate current constraints
-for every spawn, resume, and replacement. Isolate the previous writer before replacing its scope.
-Use setup-selected execution mode. Preserve required independent reviewers; unresolved
-capability or independence blocks the affected gate.
-Choose models from configured assignments, including any explicit user override, rather than a fixed
-roster.
+Pass the assigned phase, relevant principles, and applicable inlined instructions.
+Use [phase selection](references/phase-selection.md) to select needed, reused, omitted, or blocked
+phases from [setup's resolved routing table and graph](../setup-workflow/SKILL.md); count the active
+team.
+Use [orchestrate](../orchestrate/SKILL.md) for dispatch, worker reuse/replacement, and write
+isolation.
+Give downstream workers the actual upstream result.
 
 ## Write the reply
 
