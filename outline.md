@@ -66,6 +66,14 @@ flowchart TD
 The return edge carries a result. It does not tell a leaf to reload the root or select a new
 program.
 
+## Phase ownership and naming
+
+Playbooks use names from [setup's routing defaults](setup-workflow/SKILL.md#agent-routing-defaults).
+Each owner receives bounded inputs, permitted work, outputs, and gates. Setup binds owners to
+workers and models using setup's default routing table; it creates no universal launch roster.
+Specialist skills describe methods without agent
+names or staffing decisions. One phase may use several skills; compatible phases may reuse a worker.
+
 ## Role ownership and voice
 
 | Role | Owns | Does not silently perform |

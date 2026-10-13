@@ -25,6 +25,8 @@ Read [outline.md](outline.md) before suite changes. Apply
 [coordination-policy](coordination-policy/SKILL.md) to routing and delegation.
 Write for the assigned reader; keep discovery upstream and operational invariants local.
 Obvious top-level conversational skills need no role declaration or artificial hierarchy.
+Keep `agent:` phase assignments in playbooks; define role/model defaults in setup-workflow.
+Setup graphs hold resolved routing tables. Specialist skills define reusable methods.
 
 ## Writing and edits
 

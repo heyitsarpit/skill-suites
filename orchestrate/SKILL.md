@@ -15,8 +15,7 @@ metadata:
 Fan out N workers over separate slices or a declared race. Assign authors, checkers, integration,
 and record duties; consume their current results. The coordinator owns dispatch, dependencies,
 limits, worker lifecycle, and gate progression. Apply
-[coordination-policy](../coordination-policy/SKILL.md). Receive established tools and assignments;
-return missing prerequisites to setup before dispatch.
+[coordination-policy](../coordination-policy/SKILL.md).
 
 For an explicit pause or required handoff, use [the checkpoint procedure](references/pause.md).
 For a standing program, use the [Orchestrate
@@ -35,14 +34,12 @@ A worker following a bounded assignment returns to its caller instead of selecti
 2. Choose slices, a race, or both. For a race, declare first verified pass or rank all before
    dispatch. First pass fits only when one worker can satisfy the whole outcome. Arena's calling
    workflow owns candidate synthesis.
-3. Read the project agent graph produced by [setup-workflow](../setup-workflow/SKILL.md) when
-   present.
-   Evaluate node activation conditions against the request, scope, and valid evidence.
-   Instantiate only needed roles; handle inline duties and preserve reused receipts.
-   Use each selected node's model, reasoning, parent, scope, and returned evidence.
-   Set workers N and concurrency from the request, graph, and available resources.
-   Resolve unagreed limits before dispatch; include nested teams in the same program allowance.
-   A helper call does not authorize another worker. Recheck explicit role reuse and independence.
+3. Read setup's resolved routing table and graph. Request narrow
+   [setup](../setup-workflow/SKILL.md) for missing assignments. Route the selected playbook's
+   phase-owner name to its exact model and reasoning effort; preserve explicit overrides.
+   Instantiate only needed phases; preserve valid evidence and declared worker reuse.
+   Use the row's parent, scope, limits, and return boundary. Resolve budgets before dispatch;
+   include nested teams in the same allowance. Recheck required independence.
 4. Select ready slices with resolved prerequisites. Assign separate checkouts or disjoint write
    paths and name the integration base. Preserve dirty work. One owner controls shared runtimes and
    writes.

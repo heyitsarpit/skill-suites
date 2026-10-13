@@ -9,7 +9,8 @@ Use a short paragraph for a small assignment; retain the same obligations.
 - **Context:** relevant Plan, Task, and Spec references; current source and upstream findings.
   Include established invocation/root, capabilities, selected conditions, and evidence validity.
   Link useful supporting project files in workflow/reference/ or their existing locations.
-- **Assignment:** graph node, parent, model, reasoning, and permitted child/attempt limits.
+- **Assignment:** copy phase-owner name, scoped assignment, parent, exact model, reasoning effort,
+  and limits from setup's resolved routing table. Record the runtime worker ID separately.
 - **Workflow:** assigned playbook, phase, and return boundary.
 - **Guidance:** relevant principles, policies, and their source paths. Include applicable inlined
   instructions; names alone are insufficient.
