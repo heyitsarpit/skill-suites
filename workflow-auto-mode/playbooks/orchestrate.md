@@ -13,9 +13,10 @@ run](autonomous-run.md).
    standalone briefs, dispatch, liveness, replacements, and integration. It owns those mechanics;
    this playbook owns program flow. Give downstream workers actual upstream findings, not just a
    dependency label.
-4. `agent:workflow-coordinator`: Push a representative novel unit through build, proof, review, and
-   its delivery boundary before multiplying that shape. For cheap equivalent units, the first normal
-   checked unit is sufficient.
+4. `agent:workflow-coordinator`: Run one representative unit through build, checking, review, and
+   its delivery boundary. If the pilot exposes a broken brief, verification recipe, or unit scope,
+   assign its owner to correct it before scaling. For cheap equivalent units, use the first normally
+   checked unit as the pilot.
 5. `agent:workflow-coordinator`: Refill ready work as prerequisites complete within the global
    limit. Treat completions as queue events; wait for the `agent:integrator`'s atomic shared writes
    before processing new arrivals. Missing results remain gaps.

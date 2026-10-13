@@ -1,6 +1,8 @@
 # Perf issue
 
-This is a bounded performance problem. Continued tuning belongs to [Hillclimb](hillclimb.md).
+Measure the bottleneck, make one justified change, then check correctness and the complete-path
+gain.
+Continued tuning belongs to [Hillclimb](hillclimb.md).
 
 1. `agent:experiment-author`: Fix the workload, symptom, metric, required behavior, and target from
    the conversation or Task. Capture a representative baseline. Apply
@@ -11,11 +13,14 @@ This is a bounded performance problem. Continued tuning belongs to [Hillclimb](h
    before cheapening remaining work: remove unused work, narrow it, reuse valid results, then
    consider deferral, concurrency, or kernels.
 3. `agent:performance-designer`: Choose one justified attempt. State removed work, added costs,
-   correctness, freshness, and memory. Hand consequential contract changes to `agent:spec-author`
-   through [to-spec](../../to-spec/SKILL.md).
+   correctness, freshness, and memory. Return consequential contract changes to the coordinator for
+   [to-spec](../../to-spec/SKILL.md).
+   `agent:spec-author` receives [author guidance](../../to-spec/references/spec-author.md).
 4. `agent:workflow-coordinator`: Delegate the bounded change through
-   [execute-task](../../execute-task/SKILL.md), or use the permitted inline path. Do not stack
-   unmeasured changes. Preserve unrelated edits.
+   [execute-task](../../execute-task/SKILL.md). Give `agent:implementer`
+   [its method](../../execute-task/references/implementer.md); declare compatible worker reuse.
+   The coordinator does no implementation. Do not stack unmeasured changes; preserve unrelated
+   edits.
 5. `agent:measurement-checker`: Compare the complete path at baseline and final revisions under
    comparable conditions. Check all promised results, ordering, persistence, and regressions. Keep
    only justified gains.

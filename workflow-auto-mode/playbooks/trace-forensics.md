@@ -9,7 +9,7 @@ The supplied artifact is a fixed dataset; live reproduction is a different phase
    diagnosis](../../diagnose/references/captured-artifacts.md). Convert large data into a queryable
    shape using existing tools. Keep originals and location maps.
 3. `agent:evidence-synthesizer`: Narrow to the costly path, retained object, wait chain, or observed
-   transition. Delegate bounded partitions when useful; inspect the decisive evidence.
+   transition. Return useful partition boundaries to the coordinator; inspect decisive evidence.
 4. `agent:source-investigator`: Map evidence through the capture's symbols and matching revision.
    Resolve missing symbols where possible. A frame without attribution remains an explicit gap.
 5. `agent:acceptance-checker`: Compare paired captures only under comparable conditions. State

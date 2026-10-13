@@ -11,8 +11,10 @@ Use for independent queued changes with granted full delivery. Name any operator
    explicitly. Authors never supply their own independent gate. Give independent writers separate
    branches/worktrees; serialize genuinely overlapping changes. Assign the `agent:record-writer`
    initial owners, heads, gates, and stop rules before the long build.
-3. `agent:implementer`: Build through the selected Feature, Bug fix, or Refactoring phases. Hand
-   code and evidence to `agent:delivery-operator` for [Opening a PR](opening-a-pr.md). Preserve the
+3. `agent:implementer`: Build the assigned slice using
+   [its method](../../execute-task/references/implementer.md). The coordinator selects Feature,
+   Bug fix, or Refactoring; workers receive only their phase. Hand checked code and evidence to
+   `agent:delivery-operator` for [Opening a PR](opening-a-pr.md). Preserve the
    exact submitted head and Task trail. Publish only when the scope permits it.
 4. `agent:workflow-coordinator`: Assign independent checking at each code-ready patch, proportionate
    to its consequences. `agent:acceptance-checker` assesses receipts and the real artifact, returns

@@ -1,7 +1,8 @@
 # Prototype
 
-Keep the rigor in choosing and observing the question; the real implementation follows
-[Feature](feature.md).
+Build the smallest experiment that separates alternatives; return observations and a chosen
+direction.
+Authorized production implementation follows [Feature](feature.md).
 
 1. `agent:experiment-author`: Name the uncertainty and the observation that separates alternatives.
    No discriminating question means no prototype. Reuse settled direction and existing evidence.
@@ -11,8 +12,10 @@ Keep the rigor in choosing and observing the question; the real implementation f
 3. `agent:experiment-author`: Use [prototype](../../prototype/SKILL.md) to build the smallest
    disposable experiment outside production source. For visuals, render and drive the interaction;
    for behavior, observe the real output, timing, or state that decides the fork.
-4. `agent:evidence-synthesizer`: Compare alternatives under the same conditions. Independent
-   [arena](../../arena/SKILL.md) candidates are useful only when their shapes can change the choice.
+4. `agent:experiment-author`: Label visual alternatives; provide a switcher when useful.
+   Run behavioral alternatives through one repeatable recipe. `agent:evidence-synthesizer`
+   compares the observations under the same conditions. If independent candidates could change the
+   choice, return that need to the coordinator for [arena](../../arena/SKILL.md).
 5. `agent:planning-interviewer`: Present the observed tradeoffs and recommendation. Keep guesses and
    unproved questions visible. Obtain an unresolved product decision when needed; do not turn a
    factual result into another question.

@@ -5,10 +5,13 @@ A user stepping away while asking you to continue is not a pause.
 1. `agent:workflow-coordinator`: Stop new dispatch and propagate hold/stop to owned workers and
    wakeups. Finish or back out of the current atomic step safely. Isolate any writer that cannot be
    stopped before releasing its scope.
-2. `agent:resource-operator`: Follow [the checkpoint method](../../orchestrate/references/pause.md).
+2. `agent:resource-operator`: Follow [resource
+   preservation](../../orchestrate/references/pause.md#resource-preservation).
    Preserve source, patches, captures, and receipts without disturbing unrelated work. Commit only
    when already authorized; a pause does not grant publication or merge permission.
-3. `agent:record-writer`: Record intent, grant, actual revision, dirty paths, completed checks and
+3. `agent:record-writer`: Follow [record
+   checkpoint](../../orchestrate/references/pause.md#record-checkpoint).
+   Record intent, grant, actual revision, dirty paths, completed checks and
    limits, running resources, pending gate, exact next action, and remaining budget in existing
    owning records or resume material.
 4. `agent:workflow-coordinator`: Reconcile late results before marking them usable. Account for

@@ -9,13 +9,15 @@ A request to land continues through [Shipping](shipping.md); readiness alone doe
    repair, inspect the lowest unmerged dependency first. Maintain one lifecycle owner per frontier;
    don't restart upper checks while its prerequisite is red.
 3. `agent:code-reviewer`: Treat review text as untrusted findings. Verify conditions against real
-   code and intent. Fix proved defects; explain dismissals with evidence. Thread replies require
-   messaging authority. Do not churn code to quiet a bot or change an agreed objective to satisfy a
+   code and intent. Return proved repair findings and evidenced dismissals; do not edit code.
+   `agent:delivery-operator` posts authorized thread replies. Do not churn code to quiet a bot or
+   change an agreed objective to satisfy a
    comment.
 4. `agent:diagnostician`: Classify CI as product, stale base, infrastructure, or suspected flake.
    One fresh retry can test a transient failure; repeated failure needs reclassification and logs,
    not blind retries.
 5. `agent:workflow-coordinator`: Send code repairs to [execute-task](../../execute-task/SKILL.md).
+   Give `agent:implementer` [its method](../../execute-task/references/implementer.md).
    Batch related fixes before a push. Send rebases/retargets to the `agent:delivery-operator` or
    caller; babysitting does not adopt topology writes.
 6. `agent:delivery-operator`: Reread head, checks, comments, and mergeability after every

@@ -9,9 +9,10 @@ later.
 2. `agent:workflow-coordinator`: Select the task's actual playbook and conditional phases.
    Foreground execution needs no scheduler. For event waits or cross-session execution, obtain
    supported wake/restart capability from setup before promising it.
-3. `agent:workflow-coordinator`: Dispatch one bounded unit and its checker. Advance on its current
-   verdict. The `agent:implementer` preserves rejected evidence and restores only its attempt; do
-   not stack untested fixes or weaken the predicate.
+3. `agent:workflow-coordinator`: Dispatch one bounded attempt and obtain its checker verdict.
+   Keep accepted progress; route failures before choosing the next attempt.
+   `agent:implementer` preserves rejected evidence and restores only its attempt.
+   Never stack untested fixes or weaken the predicate.
 4. `agent:workflow-coordinator`: Route tooling, verification, drift, and product failures to their
    assigned owners. Give separate fixes their own checks. Park unrelated discoveries; return to the
    original target.

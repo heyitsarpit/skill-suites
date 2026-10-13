@@ -22,8 +22,8 @@ owners](../references/agents.md#conditional-method-phases).
    unrelated metadata. Follow the suite's kind and invocation conventions; do not invent a platform
    configuration format.
 5. `agent:acceptance-checker`: Check frontmatter, name, links, policy, and the full diff. Run the
-   available validator and every new executable helper. Use [Eval](eval.md) when routing or behavior
-   needs realistic evidence.
+   available validator and every new executable helper. Return needed behavioral trials to the
+   coordinator for [Eval](eval.md).
 6. `agent:workflow-coordinator`: Return files and checks. Publication uses [Opening a
    PR](opening-a-pr.md) when requested; structural validity alone proves no behavior.
 

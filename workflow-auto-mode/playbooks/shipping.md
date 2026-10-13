@@ -1,13 +1,15 @@
 # Shipping
 
-Use only within the granted merge ceiling. A green check or armed queue is not a completed delivery.
+Check the current landing frontier, merge within the grant, then verify the landed revision.
+A green check or armed queue is not a completed delivery.
 
 1. `agent:delivery-operator`: Resolve the requested PRs, configured forge, repository rules, and
    dependency order from trunk. Fix conflicts or missing topology through its declared owner before
    landing.
 2. `agent:acceptance-checker`: Inspect independent behavioral/review evidence for each current
-   base/head where required. Use [review](../../review/SKILL.md) and the relevant runtime gates when
-   evidence is missing. A worker's self-proof or CI green alone does not settle consequential
+   base/head where required. Return missing review or runtime coverage to the coordinator; it uses
+   [review](../../review/SKILL.md) and assigns the required methods. A worker's self-proof or CI
+   green alone does not settle consequential
    acceptance.
 3. `agent:acceptance-checker`: Bind verdicts to actual patches, bases, dependencies, and runtime
    conditions. Recheck affected gates after drift. An unchanged patch does not prove behavior on a

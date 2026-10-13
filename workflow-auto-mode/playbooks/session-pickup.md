@@ -1,6 +1,7 @@
 # Session pickup
 
-Use when prior work matters and its state is not already in the current conversation.
+Recover prior intent, reconcile live state and evidence, then resume the first incomplete gate.
+Use when relevant prior state is missing from the conversation.
 
 1. `agent:source-investigator`: Use [recall](../../recall/SKILL.md) with the supplied trail,
    workspace-scoped history, or branch. Read recent state first, then decision anchors. Do not

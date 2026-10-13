@@ -1,5 +1,7 @@
 # Visual parity
 
+Fix the visual baseline, compare matching states, repair differences, then recheck the actual
+surface.
 A missing baseline blocks the parity claim.
 
 1. `agent:verification-designer`: Read the agreed source appearance, components, and states. Fix
@@ -10,8 +12,9 @@ A missing baseline blocks the parity claim.
    merely to make a patch pass.
 3. `agent:workflow-coordinator`: For a migration, assign shared primitives first. Give
    `agent:implementer` isolated write scopes or worktrees, with exact states and capture gates. Use
-   [execute-task](../../execute-task/SKILL.md) for implementation; do not add behavioral changes
-   under a visual migration. For assessment alone, capture the existing target without assigning
+   [execute-task](../../execute-task/SKILL.md); give the implementer
+   [its method](../../execute-task/references/implementer.md). Keep behavioral changes outside the
+   visual migration. For assessment alone, capture the existing target without assigning
    repairs.
 4. `agent:runtime-operator`: Drive each state through [runtime
    verification](../../runtime-verification/SKILL.md). Compare matched captures by image diff,

@@ -1,6 +1,7 @@
 # Runtime forensics
 
-The deliverable is causal evidence, not an unrequested production patch.
+Capture the live symptom, narrow the causes, then test the strongest mechanism with a probe.
+Return a cited diagnosis or the next observation. Production repair is a separate authorized phase.
 
 1. `agent:diagnostician`: Name the symptom, revision, running instance, workload, and observation
    that matters. Resolve the matching UI, CLI, service, or library surface and owned test state.
@@ -8,12 +9,14 @@ The deliverable is causal evidence, not an unrequested production patch.
    heap, trace, or blocked state appropriate to the symptom. Label instrumentation overhead and
    incomplete access.
 3. `agent:evidence-synthesizer`: Reduce large artifacts through bounded inspection. Keep pivotal
-   evidence and source attribution in the `agent:acceptance-checker`'s context; preserve original
-   captures.
+   evidence, source attribution, and original captures.
 4. `agent:diagnostician`: Test the strongest mechanism with a discriminating probe in an owned
    disposable environment. Distinguish a hot frame, retaining path, or temporal correlation from a
    demonstrated cause.
-5. `agent:diagnostician`: Return the diagnosis and next observation if inconclusive.
+5. `agent:diagnostician`: Return the diagnosis, probe evidence, and next observation if
+   inconclusive.
+   When independent checking is selected, `agent:acceptance-checker` assesses the final causal claim
+   and evidence before handback.
    `agent:resource-operator` cleans up owned instrumentation and processes. Preserve revision-bound
    evidence before removing temporary state.
 6. `agent:workflow-coordinator`: For an already-authorized repair, carry evidence to [Bug
