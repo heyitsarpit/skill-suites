@@ -6,9 +6,10 @@ run](autonomous-run.md).
 1. `agent:workflow-coordinator`: Frame the counted outcome, units, tracks if needed, effort, budget,
    delivery ceiling, and reserved human gates. Read current commitments and actual project state.
    Use [Multi-phase plan](multi-phase-plan.md) when the executable decomposition is missing.
-2. `agent:workflow-coordinator`: Select the setup-generated graph and active nodes. Keep
-   role/model/reasoning assignments explicit. Add a track `agent:workflow-coordinator` only when a
-   track's coordination load needs one. Scale ceremony to the unit.
+2. `agent:workflow-coordinator`: Derive active roles from the program; use setup's model
+   preferences.
+   Keep assignments explicit. Use [graph design](../../setup-workflow/references/agent-graph.md)
+   when complexity warrants it. Add a track coordinator only when its coordination load needs one.
 3. `agent:workflow-coordinator`: Run [orchestrate](../../orchestrate/SKILL.md) for isolation,
    standalone briefs, dispatch, liveness, replacements, and integration. It owns those mechanics;
    this playbook owns program flow. Give downstream workers actual upstream findings, not just a

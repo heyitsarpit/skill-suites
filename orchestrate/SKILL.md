@@ -34,11 +34,12 @@ A worker following a bounded assignment returns to its caller instead of selecti
 2. Choose slices, a race, or both. For a race, declare first verified pass or rank all before
    dispatch. First pass fits only when one worker can satisfy the whole outcome. Arena's calling
    workflow owns candidate synthesis.
-3. Read setup's resolved routing table and graph. Request narrow
-   [setup](../setup-workflow/SKILL.md) for missing assignments. Route the selected playbook's
+3. Read [setup's routing table](../setup-workflow/SKILL.md#agent-routing-defaults).
+   Request narrow setup for missing model/tool configuration. Route the selected playbook's
    phase-owner name to its exact model and reasoning effort; preserve explicit overrides.
    Instantiate only needed phases; preserve valid evidence and declared worker reuse.
-   Use the row's parent, scope, limits, and return boundary. Resolve budgets before dispatch;
+   Derive parent, scope, limits, and return boundary from the selected work. Resolve budgets before
+   dispatch;
    include nested teams in the same allowance. Recheck required independence.
 4. Select ready slices with resolved prerequisites. Assign separate checkouts or disjoint write
    paths and name the integration base. Preserve dirty work. One owner controls shared runtimes and

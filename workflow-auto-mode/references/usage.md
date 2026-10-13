@@ -19,9 +19,9 @@ Status questions update the conversation; "stop" or "pause" propagates a hold to
 ## Configure only what the run needs
 
 Use [setup-workflow](../../setup-workflow/SKILL.md) when capabilities or assignments need setup.
-It writes the project agent graph: roles, models, reasoning, activation conditions, handoffs, and
-limits.
-A current graph needs no rebuild. Its role catalogue is not a mandatory launch list.
+It confirms project intent, model preferences, and tool commands, then stops.
+The coordinator infers the playbook and staffing from the conversation when work begins.
+Ordinary setup needs no project graph.
 Supporting skills remain explicit-only; the mode loads their methods where the workflow needs them.
 
 For a usage question, explain the route and link its owner. Do not begin the described work.

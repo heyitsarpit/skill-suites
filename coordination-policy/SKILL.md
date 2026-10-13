@@ -25,8 +25,9 @@ metadata:
   assigned methods and references; never hand them a coordination entrypoint.
 - Brief each role with its objective, phase, inputs, decisions, rationale, scope, checks, budget,
   and return shape. Include relevant principles, dependencies, and unresolved questions.
-- Setup supplies tooling, invocation, project root, capabilities, assignments, and limits.
-  Planning/design supplies commitments and checks. Leaves use these facts; retain local guards.
+- Setup supplies project tools, invocation, and model preferences. The selected playbook supplies
+  assignments and limits. Planning/design supplies commitments and checks. Leaves retain local
+  guards.
 
 ## Advance on checked evidence
 

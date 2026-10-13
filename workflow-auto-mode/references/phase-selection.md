@@ -13,7 +13,7 @@ For each material candidate phase, choose one disposition:
 |----------------|----------------------------------------------|----------------------------------------|
 | Needed         | A relevant obligation is unresolved          | Run its owning method                  |
 | Reused         | Current evidence already satisfies it        | Cite the evidence; omit duplicate work |
-| Combined | Compatible duties fit one substantive owner | Reuse worker; preserve independence |
+| Combined       | Compatible duties fit one substantive owner  | Reuse worker; preserve independence    |
 | Not applicable | Its trigger is absent or beyond the endpoint | Omit phase and workers                 |
 | Blocked        | Required prerequisite or authority is absent | Resolve within scope or report the gap |
 
@@ -35,7 +35,7 @@ This map does not authorize skipping a method's required steps after its trigger
 | Owner                      | Work is needed for                              | Work can be omitted or reduced when             |
 |----------------------------|-------------------------------------------------|-------------------------------------------------|
 | workflow-auto-mode         | Choosing and driving the outcome                | A leaf follows its declared next phase          |
-| setup-workflow             | Missing or changed capabilities/assignments     | Current setup covers the run                    |
+| setup-workflow             | Missing tools or model preferences              | Current configuration covers the run            |
 | planning                   | Unsettled intent or product tradeoffs           | Commitments already settle them                 |
 | restate-goals              | Requested understanding check                   | Intent is clear; product choices go to planning |
 | to-plan                    | Material decisions to record/reconcile          | Existing Plan already covers them               |

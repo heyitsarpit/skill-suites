@@ -69,8 +69,8 @@ program.
 ## Phase ownership and naming
 
 Playbooks use names from [setup's routing defaults](setup-workflow/SKILL.md#agent-routing-defaults).
-Each owner receives bounded inputs, permitted work, outputs, and gates. Setup binds owners to
-workers and models using setup's default routing table; it creates no universal launch roster.
+Each owner receives bounded inputs, permitted work, outputs, and gates. Setup defines role/model
+preferences. The coordinator binds needed phases to workers after the work is known.
 Specialist methods contain no named staffing decisions. A coordinator reads the scenario playbook
 and composite procedures; workers receive exact substantive references or sections.
 Keep the 23 scenario playbooks. One phase may use several skills; compatible phases may reuse a
@@ -126,7 +126,7 @@ No new frontmatter fields or role-permission framework is proposed.
 | Skill | Intended reader and result |
 |---|---|
 | workflow-auto-mode | Root coordinator; interpret conversation and select the pipeline |
-| setup-workflow | Setup owner; establish tools, assignments, limits, and supported configuration |
+| setup-workflow | Setup owner; confirm intent, model preferences, and project tools |
 | orchestrate | Coordinator; dispatch, monitor, route verdicts, and manage resource ownership |
 
 ### Procedures composing specialist work
@@ -216,13 +216,17 @@ Setup writes project lint/formatter commands into the installed suite's
 [lint reference](setup-workflow/references/lint.md). It owns commands and pass conditions; other
 methods reference it.
 
-Setup owns capability discovery, CLI bootstrap, supported models/effort, delegation support, and
-configuration. Find and validate existing installations first. Install or configure missing tooling
-only within the setup grant; report unresolved prerequisites otherwise.
+Setup begins with known intent or one upfront question. It configures available project tools and
+model preferences; it does not choose playbooks or generate a staffing graph.
+Keep discovery inside the project unless the user supplies an external source. Install only
+requested tooling. Return unavailable prerequisites instead of searching neighboring repositories.
 
 Before a dependent phase starts, supply the exact CLI invocation, project root, relevant commands,
 accessible methods, model assignments, scope/authority, runtime capabilities, and applicable limits.
-Put durable facts in existing setup/graph documentation. Link it from assignments; do not introduce
+Keep model preferences in the installed routing table and lint commands in its reference.
+The selected playbook determines run-specific assignments and limits. Use a graph only when
+requested
+or program complexity warrants it. Link established facts from assignments; do not introduce
 another manifest, task database, universal configuration schema, or unsupported harness setting.
 A setup document states facts; it does not itself activate tools or workers.
 

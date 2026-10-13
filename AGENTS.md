@@ -26,7 +26,8 @@ Read [outline.md](outline.md) before suite changes. Apply
 Write for the assigned reader; keep discovery upstream and operational invariants local.
 Obvious top-level conversational skills need no role declaration or artificial hierarchy.
 Keep `agent:` phase assignments in playbooks; define role/model defaults in setup-workflow.
-Setup graphs hold resolved routing tables. Specialist skills define reusable methods.
+Setup holds role/model preferences. Playbooks select staffing after the work is known.
+Specialist skills define reusable methods.
 Give composite procedures to coordinators; give workers exact substantive references or sections.
 
 ## Writing and edits

@@ -29,7 +29,7 @@ Root `AGENTS.md`, `outline.md`, and development scripts are not installed.
 ## Set up and start
 
 1. Invoke `setup-workflow` in your agent. In Claude Code, use `/setup-workflow`.
-   Setup establishes the workflow CLI, available models, assignments, tools, and limits.
+   Setup asks for missing intent, confirms model preferences, and records available tool commands.
    Missing prerequisites remain visible; installing these skills does not install the workflow CLI.
 2. Define the project's lint and formatter commands during setup. Setup writes the installed
    `setup-workflow/references/lint.md`; implementation must clear errors and warnings.

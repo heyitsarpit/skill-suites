@@ -8,8 +8,8 @@ staffing in this layer.
 
 - Owner name: `agent:spec-checker`. Scoped assignment: `agent:spec-checker#payments`.
 - Keep the owner name stable. Add a scope suffix only to distinguish multiple assignments.
-- Setup binds selected phase owners to workers, models, reasoning, and limits. Record runtime IDs
-  separately; these names are not registered harness agent types or custom agent prompts.
+- Setup configures role/model preferences. The coordinator binds needed phases to workers and
+  limits when work is known. Record runtime IDs separately; names are not custom agent prompts.
 - Reuse a worker across compatible phases explicitly. Required independent checking uses a worker
   different from the artifact's authors. An owner may use several skills within its assigned slice.
 - The root owns `agent:workflow-coordinator`. Add another only for a track needing its own dispatch.
@@ -19,7 +19,7 @@ contract and relevant methods.
 
 Setup owns the [agent names, roles, and model
 defaults](../../setup-workflow/SKILL.md#agent-routing-defaults).
-Use its resolved project routing table for execution. Keep phase composition here and in playbooks;
+Read the installed routing table for model choices. Keep phase composition here and in playbooks;
 pass workers only their assigned phase and relevant methods.
 
 ## Conditional method phases

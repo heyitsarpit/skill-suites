@@ -20,8 +20,8 @@ A planning-only request ends at the plan.
    remaining prerequisite. Do not turn every layer or helper into another Task or manager.
 5. `agent:workflow-coordinator`: Name the execution playbook and ceiling: Autonomous run for one
    target, Orchestrate for a standing program, Autopilot-full for independent landing, or
-   Autopilot-stack for an ordered chain. Use the setup graph to derive active roles and limits; the
-   full catalogue is not a launch list.
+   Autopilot-stack for an ordered chain. Derive active roles and limits from the settled phases;
+   use setup's model preferences. The catalogue is not a launch list.
 6. `agent:verification-designer`: Design proof on the actual surface. Include regression and
    failure/recovery where the contract needs them, performance budgets where relevant, and explicit
    independent/human review gates. Unknown tooling is a prerequisite, not a passing checkbox or

@@ -240,8 +240,8 @@ needed.
 Use the [worker brief](../orchestrate/references/worker-brief.md) for every delegation.
 Pass the assigned phase, relevant principles, and applicable inlined instructions.
 Use [phase selection](references/phase-selection.md) to select needed, reused, omitted, or blocked
-phases from [setup's resolved routing table and graph](../setup-workflow/SKILL.md); count the active
-team.
+phases. Bind only selected roles using [setup defaults and confirmed
+preferences](../setup-workflow/SKILL.md#agent-routing-defaults); count the active team.
 Use [orchestrate](../orchestrate/SKILL.md) for dispatch, worker reuse/replacement, and write
 isolation.
 Give downstream workers the actual upstream result.

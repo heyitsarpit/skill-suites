@@ -1,12 +1,9 @@
 ---
 name: setup-workflow
 description: >-
-  Inspect and configure this suite for the current project and agent harness. Map tasks and roles
-  to available model names and reasoning settings. Produce a project agent graph with bounded
-  roles, delegation, handoffs, and execution budgets. Check skill loading, CLI, delegation,
-  and verification tools.
-  Use for setup requests or missing assignments/capabilities in a selected workflow.
-  Preserve existing settings and supported configuration formats.
+  Configure this repository's installed workflow suite. Establish project intent, confirm model
+  preferences, and record available CLI, lint, and formatter commands. Use for initial setup or
+  configuration changes; execution playbooks select staffing when actual work is known.
 disable-model-invocation: true
 metadata:
   kind: procedure
@@ -14,88 +11,49 @@ metadata:
 
 # Setup workflow
 
-Build the project agent graph: who does each job, who delegates it, and which model and reasoning
-setting it uses. Validate its handoffs and budgets; save supported assignments and the graph
-document.
+Configure the installed suite for this project. Reuse defaults and keep setup a short conversation.
 
-## 1. Detect capabilities and models
+## 1. Start with intent
 
-Identify the harness, project, installation scope, and skill location. Discover supported skill
-loading, CLI invocation, delegation, model selection, reasoning options, and verification tools. Use
-advertised capabilities or installed command help. If model inventory is unavailable, ask for the
-exact available names needed for the assignment. Keep unverified names unresolved; do not invent
-models or configuration aliases.
+Reuse the request and conversation. If the project's purpose is unclear, ask:
+"What are you building here, and do you have a preferred stack?"
+Wait for the answer before searching for tools or writing files.
+The user describes the outcome; infer technical scope. All installed playbooks are available.
 
-## 2. Load current state
+## 2. Read existing setup
 
-Read project instructions, existing settings, model assignments, and configured defaults. Resolve
-the installed executable or project-documented CLI invocation. Run its `--help`. Inspect an
-unfamiliar launcher before choosing its runtime. Validate its harmless query/check path. Install or
-configure missing tooling only within the setup grant; otherwise return the prerequisite. Record the
-exact invocation and project root for downstream assignments. Use
-[workflow-cli](../workflow-cli/SKILL.md) afterward for artifact mechanics. Separate missing tools
-from broken records.
+Identify the project root, harness, and installed suite. Read project instructions, package scripts,
+and existing model/lint settings. Stay within the repository unless the user supplies an external
+path.
+Do not audit every installed skill or search neighboring projects for missing tools.
 
-## Configure lint and formatting
+## 3. Confirm model preferences
 
-Ask the user to define or confirm lint and formatter commands; offer existing project scripts.
-Edit [lint.md](references/lint.md) in this repository's installed suite. Replace its Commands
-section
-with working directory, file scope, exact commands, and whether each command writes or only checks.
-Preserve its procedure. Reuse confirmed settings; retain the unconfigured message when tools are
-missing.
-Other skills reference this file; do not copy its commands or rules.
+Keep existing choices, then use [the defaults below](#agent-routing-defaults).
+Offer different models or reasoning effort when the user wants a change; show only changed choices.
+Validate unique model/effort choices against the session's advertised options. Ask about unavailable
+choices instead of searching the filesystem. Apply confirmed changes to the installed routing table.
+Keep the current root's model. Preserve names, invocation policies, and unrelated settings.
 
-## 3. Build the staffing graph
+## 4. Record project tools
 
-For a direct method, establish only its missing prerequisites; no full graph is required. For
-workflow staffing, bind the selected playbooks' phase owners using [the graph
-procedure](references/agent-graph.md). Preserve configured choices. Ask only for unresolved model,
-scope, or budget preferences. Define completion gates, delivery ceiling, stop signals, and
-escalation.
+Recommend lint and formatter commands from project scripts or the chosen stack; let the user
+confirm.
+Infer file scope. Write available commands and their write/check behavior into
+[lint.md](references/lint.md); preserve its procedure. Leave missing tools unconfigured.
+Install only requested tooling; setup does not start application implementation.
 
-Resolve selected owners using explicit user overrides, then existing project assignments, then
-[the defaults below](#agent-routing-defaults). Preserve every unchanged assignment. Required
-unavailable model/effort choices remain unresolved; do not silently substitute.
+Find the workflow CLI through PATH or project instructions. If found, run `--help` and record its
+invocation. Query records only when project-owned workflow records exist. Report missing tools or
+record diagnostics; do not expand setup into an unrelated repository investigation.
 
-## 4. Validate graph and assignments
+## 5. Return and stop
 
-Check every explicit model name and reasoning setting against the available choices. Resolve
-unavailable assignments before saving. Keep an unknown inherited model marked unresolved. A setup
-request does not authorize replacing existing choices without an agreed change.
-
-## 5. Write supported settings
-
-Apply authorized assignments through the harness's existing configuration mechanism. Keep supporting
-skills explicit-only and workflow-auto-mode eligible for automatic discovery. Preserve unrelated
-settings. If persistence is unavailable, return session settings or a proposal; do not write a
-substitute configuration format.
-
-Use workflow/reference/ for supporting project documents, research, diagrams, reports, and evidence.
-Create it when placing material there; link existing documents without moving them. Plans, Specs,
-and Tasks retain decisions, contracts, and acceptance judgments. Project docs are separate from
-packaged skill references/ directories.
-
-## 6. Confirm loading
-
-Check discovery and loading through the selected harness when available. Validate changed settings
-and run harmless capability checks. Report when the settings take effect if the harness exposes it.
-File presence does not prove activation; do not launch paid workers just to test setup.
-
-## 7. Return established prerequisites
-
-Return the resolved routing table in the project graph: agent name, role, model name, reasoning
-effort, scoped assignment, parent, and limits. Supply tools/invocation, project root, capabilities,
-and evidence of the setup performed. For selected operational roles, supply the verified command
-and applicable project/adapter recipe; name unavailable checks as unresolved.
-Return the installed [lint reference](references/lint.md) path and its configuration status.
-Link durable facts from existing graph/setup documentation.
-Return saved/session-only locations, setup checks, unresolved choices, and the next usable action.
-
-## Locate verification support
-
-Find project checks and runtime instructions. Report missing tooling and the scoped work needed. Use
-[build-the-lever](../build-the-lever/SKILL.md) for agreed tooling work.
+Return changed settings, lint reference, available commands, and missing prerequisites.
+Name one next action, then stop. Setup does not select a task, launch workers, or generate a graph.
+The coordinator selects a playbook and derives staffing and limits once execution work is known.
+Use [graph design](references/agent-graph.md) only for an explicit graph request or a complex
+program.
 
 ## Agent routing defaults
 

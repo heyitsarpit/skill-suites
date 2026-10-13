@@ -1,5 +1,8 @@
 # Build the project agent graph
 
+Coordinator: use after the work is known, for an explicit graph request or a complex program.
+Ordinary setup does not load this method. Select a playbook first; do not map all installed roles.
+
 Bind selected playbook phases to [setup's routing defaults](../SKILL.md#agent-routing-defaults).
 Use [phase composition](../../workflow-auto-mode/references/agents.md) for conditional method
 phases. Read the selected methods for coverage
@@ -66,9 +69,10 @@ unmet gate.
 ## 5. Save and validate
 
 Write the graph to an established project document, or workflow/reference/agent-graph.md when none
-exists. Include role assignments, delegation tree, gated handoffs, reuse, budgets, and capability
-gaps. Include activation conditions and material phase dispositions; show catalogue and active
-counts. Link the owning Plan/Task for binding commitments and the supported settings location when
+exists. Include selected assignments, delegation tree, gated handoffs, reuse, budgets, and
+capability gaps. Reference defaults instead of copying the role catalogue. Include activation
+conditions and material phase dispositions; count the selected team. Link the owning Plan/Task for
+binding commitments and the supported settings location when
 present. The document describes assignments; it is not a second task database or a new executable
 config.
 
