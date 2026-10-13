@@ -82,10 +82,11 @@ they do not make the claim irrelevant or passed. A substituted surface narrows t
 
 Select roles after phase selection; count only selected identities and declared nested workers.
 A narrow explanation needs no exploration panel. A helper invocation needs no separate agent.
-A cheap deterministic check can stay with its worker; the coordinator inspects the receipt.
+A cheap deterministic check can run with its author; the assigned checker assesses its receipt.
+The coordinator checks gate identity/status, not substantive evidence.
 Add a dedicated verifier for substantial surface coverage, judgment, or consequential risk.
 Keep a separate reviewer when independence is required or requested.
-Add a method lead or track only when synthesis/integration is itself bounded work.
+Assign a specialist lead for bounded synthesis/integration; do not call it a pipeline coordinator.
 A single writer may handle a coherent feature; parallelize independent artifacts or write scopes.
 
 State explicit role reuse; do not call an author's check independent review.

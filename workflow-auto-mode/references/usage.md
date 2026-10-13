@@ -30,9 +30,10 @@ Read the selected [playbook](../SKILL.md#playbooks) before describing its obliga
 ## Keep the owners distinct
 
 - Plans own decisions; Specs own contracts; Tasks own bounded work and execution evidence.
-- Playbooks own complete workflows. Skills own reusable methods and principles.
+- Playbooks own complete workflows. Skills own reusable methods, principles, and policies.
 - Runtime verification proves observed behavior. Review judges the current artifact independently.
-- Orchestrate dispatches and integrates workers. Arena compares independent candidate artifacts.
+- Orchestrate dispatches workers and assigns integration. Arena compares independent candidate
+  artifacts.
 - The graph assigns responsibilities; the current request decides which phases are needed.
 
 ## Recover or adapt
