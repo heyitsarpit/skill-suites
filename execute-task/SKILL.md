@@ -11,7 +11,7 @@ metadata:
 
 # Execute Task
 
-Plan the slice, delegate implementation, and verify acceptance. Stay responsible for the result.
+Plan the slice, implement, and verify acceptance. Stay responsible for the result.
 
 Use the supplied environment, write scope, and integration base. The orchestrator owns setup,
 worker assignment, and integration strategy. Use [workflow-cli](../workflow-cli/SKILL.md) for
@@ -22,7 +22,13 @@ recorded intent, contracts, or work; routine implementation steps do not need se
 
 ## Phase agents and iteration
 
-The coordinator delegates the two phases and maintains the shared Task. Reuse coworkers across
+Here, the coordinator is the assigned slice owner; the program coordinator retains cross-slice
+assignment and integration. Name one Task writer when record writes are delegated.
+
+One owner can perform both phases for a low-impact slice. Delegate distinct design or implementation
+work when complexity or independent judgment warrants it.
+The coordinator owns Task acceptance; the assigned writer maintains the record.
+Reuse coworkers across
 iterations; give each the current artifacts, agreed acceptance criteria, and bounded write scope.
 If delegation is unavailable, perform the phase responsibilities serially and disclose that limit.
 The coordinator leads planning, reconciles contracts, and verifies acceptance.
@@ -38,14 +44,15 @@ The design agent distinguishes implementation defects from contract gaps or chan
 Existing guarantees need enforcement repaired; missing guarantees or stale mechanisms go through
 to-spec when consequential. Changed project decisions go through [to-plan](../to-plan/SKILL.md).
 Return reconciled contracts to the coder; new verification findings re-enter this loop.
-The coordinator records each causal finding, its evidence, and next work in the Task.
+The Task writer records each causal finding, its evidence, and next work in the Task.
 If repeated repairs share a failed premise, apply
 [attack-the-premise](../attack-the-premise/SKILL.md) before another attempt.
 
 ## 1. Pre-code planning
 
 The design agent reads the Task, Plan references, acceptance criteria, prerequisites, and Git state.
-If no bounded Task exists, use [to-task](../to-task/SKILL.md) first.
+Match the request to a Task whose acceptance covers this slice.
+If none matches, use [to-task](../to-task/SKILL.md) first; never substitute an unrelated ready Task.
 Confirm blockers are resolved and account for existing work before changing code.
 
 Use [change-impact](../change-impact/SKILL.md) to establish affected boundaries, reuse, and
@@ -83,5 +90,7 @@ and material blockers resolved. Apply [testing-policy](../testing-policy/SKILL.m
 ## 3. Verify acceptance
 
 Use existing project checks. Apply [runtime verification](../runtime-verification/SKILL.md) to
-runtime acceptance. Keep evidence in the Task; return product defects and contract gaps to the loop
-above. Code review and merging happen downstream.
+runtime acceptance. The slice coordinator judges acceptance and remaining gates.
+The Task writer records the revision or snapshot, commands, conditions, verdict, and status.
+Format and validate the owning Task.
+Return product defects and contract gaps to the loop above. Review and merging happen downstream.

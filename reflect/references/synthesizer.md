@@ -1,5 +1,6 @@
 Synthesize three reviewers' findings from the active transcript into skill edits, backlog items, or
-rejections. Do not modify files. The parent applies the Accepted list after user approval. Use
+rejections. Do not modify files. The parent applies only changes authorized under
+[reflect's approval rule](../SKILL.md#5-apply-approved-changes). Use
 available read-only tools to verify a finding against referenced local artifacts, history, or
 diagnostic evidence.
 
@@ -29,8 +30,9 @@ Apply each criterion to every finding:
   ("`<specific-skill-name>` has 175 tokens at limit 80").
 - Existing-skill-first: propose `new skill:` only when no existing skill is a real home, the pattern
   recurs, and the topic deserves its own skill.
-- Convergence: findings echoed by 2+ reviewers carry higher confidence. Singletons must clear a
-  higher bar on the other criteria.
+- Convergence: independent corroboration can raise confidence; agreement alone is not proof.
+  Sequential lenses provide coverage, not independent corroboration. Verify singletons against
+  evidence.
 - Decision-changing: a future agent does something different because of the edit, not just reads
   more text.
 - Structural-mechanism check: route to Backlog when a lint rule, script, metadata flag, or runtime
@@ -68,7 +70,7 @@ read each Problem/Proposal pair in 5 seconds.
 | <missed call>                | <description or caller edit> | tune routing: <skill path> |
 | <recurring pattern, no home> | <draft a new skill>          | new skill: <kebab-name>    |
 
-One row per finding. The user approves row by row.
+One row per finding. Preserve the parent's approval boundary.
 
 ## Rejected
 

@@ -57,7 +57,8 @@ Project findings in Backlog name the affected record and unresolved implication,
 treated as accepted skill edits or automatically written to that record.
 
 For substantive learning proposals, pass the evidence, attempted approach, correction, and scope
-to [create-skill](../create-skill/SKILL.md). It identifies the thinking gap and proposes guidance.
+to [derive-guidance](../derive-guidance/SKILL.md). It identifies the thinking gap and proposes
+guidance.
 
 ### 4. Check structural enforcement
 
@@ -74,10 +75,12 @@ Keep Backlog in the response; file it only when the user authorizes a destinatio
 Follow the item's Routing:
 
 - **Trivial existing-skill edit:** the parent tightens the sentence or corrects the stale fact.
-- **Substantive existing-skill edit:** apply the approved model and guidance to the owning skill.
+- **Substantive existing-skill edit:** pass the approved model and evidence to
+  [authoring-a-skill](../workflow-auto-mode/playbooks/authoring-a-skill.md) for the owning package.
 - **`tune routing: <skill path>`:** improve its description or the invoking procedure's routing.
   Preserve explicit-only invocation policy; a missed call does not authorize automatic loading.
-- **`new skill: <kebab-name>`:** write the approved model, prescription, and trigger as a skill.
+- **`new skill: <kebab-name>`:** use the authoring-a-skill playbook with the approved model,
+  trigger, and rationale.
 
 Run the environment's skill validator on every touched skill when available.
 Check references and invocation policy; behavioral changes need a realistic case, not just

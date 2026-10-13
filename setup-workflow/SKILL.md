@@ -2,9 +2,11 @@
 name: setup-workflow
 description: >-
   Inspect and configure this suite for the current project and agent harness. Map tasks and roles
-  to available model names and reasoning settings. Check skill loading, CLI, delegation,
+  to available model names and reasoning settings. Produce a project agent graph with bounded
+  roles, delegation, handoffs, and execution budgets. Check skill loading, CLI, delegation,
   and verification tools.
-  Use for explicit setup requests; preserve existing settings and supported configuration formats.
+  Use for setup requests or missing assignments/capabilities in a selected workflow.
+  Preserve existing settings and supported configuration formats.
 disable-model-invocation: true
 metadata:
   kind: procedure
@@ -12,8 +14,9 @@ metadata:
 
 # Setup workflow
 
-Configure which model performs each task and at what reasoning setting. Detect available choices,
-map the roles, validate the assignments, and save them through supported harness settings.
+Build the project agent graph: who does each job, who delegates it, and which model and reasoning
+setting it uses. Validate its handoffs and budgets; save supported assignments and the graph
+document.
 
 ## 1. Detect capabilities and models
 
@@ -25,43 +28,54 @@ models or configuration aliases.
 
 ## 2. Load current state
 
-Read project instructions, existing settings, model assignments, and configured defaults. Check
-whether the CLI can run [workflow-cli](../workflow-cli/SKILL.md)'s discovery command and validate
-existing artifacts. Report missing tools separately from broken project records.
+Read project instructions, existing settings, model assignments, and configured defaults.
+Follow [workflow-cli](../workflow-cli/SKILL.md)'s executable discovery and help steps.
+Validate artifacts with its documented check command. Separate missing tools from broken records.
 
-## 3. Budget, map, and confirm
+## 3. Build the staffing graph
 
-Ask only for unresolved budget or assignment preferences. Preserve existing choices. Show a table of
-task or role, exact model name, and supported reasoning setting. Include coordinator, design,
-implementation, investigation, candidate, judge, and synthesis roles used by the chosen workflow.
-Show worker counts or panel sizes when they affect the budget. Mark inherited defaults and identify
-the resolved model when exposed. Show proposed changes before saving.
+Read the configured playbooks and their method owners. Follow
+[the graph procedure](references/agent-graph.md) to assign nodes, models, reasoning, delegation,
+dependencies, activation conditions, write scopes, and returned evidence.
+Preserve required phase duties and independence; omit roles whose triggers do not apply.
+Show every nested team; name explicit reuse instead of counting helper calls as new agents.
 
-## 4. Validate assignments
+Preserve configured choices. Ask only for unresolved model, scope, or budget preferences.
+Define standing boundaries: completion gates, delivery ceiling, stop signals, and escalation.
+Show unique agents, concurrency, attempts, time, and supported cost limits for the selected graph.
+Keep unagreed limits unresolved and distinguish a proposed graph from a dispatch-ready route.
+Show changed assignments before saving; reuse existing authorization for agreed changes.
+
+## 4. Validate graph and assignments
 
 Check every explicit model name and reasoning setting against the available choices. Resolve
 unavailable assignments before saving. Keep an unknown inherited model marked unresolved. A setup
 request does not authorize replacing existing choices without an agreed change.
+Check graph reachability, parent/child limits, gated handoffs, independent review, and write
+conflicts.
+Resolve supported nesting and persistence before marking the corresponding route ready.
 
 ## 5. Write supported settings
 
 Apply authorized assignments through the harness's existing configuration mechanism. Keep supporting
-skills explicit-only and auto-mode eligible for automatic discovery. Preserve unrelated settings. If
+skills explicit-only and workflow-auto-mode eligible for automatic discovery. Preserve unrelated
+settings. If
 persistence is unavailable, return session settings or a proposal; do not write a substitute
 configuration format.
+Save the graph at its established project location or workflow/reference/agent-graph.md.
+Link supported settings; label assignments session-only when they cannot be persisted.
 
-Use workflow/reference/ for supporting project documents, research, diagrams, reports, and
-substantial
-evidence. Create it when placing material there; link existing documents without moving them. Plans,
-Specs, and Tasks retain decisions, contracts, and acceptance judgments. Project docs are separate
-from packaged skill references/ directories.
+Use workflow/reference/ for supporting project documents, research, diagrams, reports, and evidence.
+Create it when placing material there; link existing documents without moving them.
+Plans, Specs, and Tasks retain decisions, contracts, and acceptance judgments.
+Project docs are separate from packaged skill references/ directories.
 
 ## 6. Confirm loading
 
 Check discovery and loading through the selected harness when available. Validate changed settings
 and run harmless capability checks. Report when the settings take effect if the harness exposes it.
 File presence does not prove activation; do not launch paid workers just to test setup. Return the
-assignment table, saved locations, actual checks, unresolved choices, and next usable action.
+graph and assignment table, saved locations, checks, unresolved choices, and next usable action.
 Distinguish saved configuration from session-only choices.
 
 ## 7. Locate verification support

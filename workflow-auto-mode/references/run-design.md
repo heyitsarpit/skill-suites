@@ -4,8 +4,7 @@
 For a large or cross-cutting run that needs coordinated phases, design the workflow before
 implementing.
 Use this method when no narrower procedure fits; reuse a settled phase outline when one exists.
-State the phases, their
-checks, and the evidence a coworker will need to review the result.
+State the phases, checks, and evidence needed to review the result.
 
 ## 1. Frame
 
@@ -23,6 +22,8 @@ checks; use [build-the-lever](../../build-the-lever/SKILL.md) for missing reusab
 [to-spec](../../to-spec/SKILL.md) for consequential contracts and [to-task](../../to-task/SKILL.md)
 for work decomposition. Use arena when competing designs merit comparison.
 
+For each phase, name inputs, write scope, executable steps, expected results, and returned evidence.
+Resolve commands and paths from project tooling; report missing prerequisites.
 Write a reviewable phase outline before a long run. Keep a durable outline in existing Task prose
 when continuation needs it. Give parallel workers separate write scopes through
 [orchestrate](../../orchestrate/SKILL.md).
@@ -32,8 +33,11 @@ when continuation needs it. Give parallel workers separate write scopes through
 Use [execute-task](../../execute-task/SKILL.md) for functional slices and
 [hillclimb](../../hillclimb/SKILL.md) for sustained metric tuning. For an empirical unknown, state a
 hypothesis, make the smallest discriminating change, inspect the real result, and keep or reject the
-approach. Verify each unit before its consumers proceed. Inspect the artifact, not a worker's
-self-report. A failed or inconclusive check is not a pass. Return failures to diagnosis or design;
+approach. Remove rejected experiment changes without overwriting unrelated work.
+Verify each unit before its consumers proceed. Inspect the artifact, not a worker's
+self-report. Investigate suspiciously easy passes: confirm the gate exercised the intended behavior.
+Use [review](../../review/SKILL.md) for consequential delegated results before accepting them.
+A failed or inconclusive check is not a pass. Return failures to diagnosis or design;
 do not silently change the acceptance criterion.
 
 ## 4. Keep the review trail

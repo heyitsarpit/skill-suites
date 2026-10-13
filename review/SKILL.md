@@ -11,7 +11,8 @@ metadata:
 
 # Review
 
-Status: draft. Specialist review skills and their routing are not finalized.
+For consequential specialist questions, use [the lens guide](references/specialist-lenses.md)
+to assign focused coverage. Keep the same review packet and lead judgment.
 For findings requiring commitment or evidence reconciliation, apply
 [keep-intent-aligned](../keep-intent-aligned/SKILL.md): cite the Plan object, Spec contract,
 or Task acceptance and return the finding to its owning workflow. Review remains read-only.
@@ -28,7 +29,8 @@ the agreed objective; the human retains objective alignment. No findings is a va
 | Judgment  | Lead reviewer         | Verified findings, disagreements, verdict    |
 
 Use the harness's delegation tools and configured models. Reviewers work independently of the
-implementer and one another; give them the same review packet and rubric before sharing findings.
+implementer and one another; give them this method's path, the same packet, and the rubric.
+Require reviewers to read the method before sharing findings.
 For consequential changes, use available model diversity without inventing a model roster.
 If delegation is unavailable, review the lenses sequentially and disclose the independence limit.
 Reviewers do not edit source or workflow artifacts; isolated checks may produce temporary outputs.
@@ -43,6 +45,7 @@ Reviewers do not edit source or workflow artifacts; isolated checks may produce 
   one merely to review. Surface conflicting requirements rather than choosing silently.
 - Supply the diff, relevant surrounding code, existing impact findings, checks and their conditions,
   and documented project standards. Keep discovery bounded to consequential claims.
+  Separate assignment write limits from code standards; a forbidden edit is not a forbidden module.
 
 ## 2. Challenge through two lenses
 
@@ -88,7 +91,7 @@ Give a verdict for this snapshot: **changes required**, **no blocking findings**
 **inconclusive** when evidence cannot settle acceptance.
 A clean review is not a merge authorization.
 
-Return repairs to [execute-task](../execute-task/SKILL.md) and contract gaps to
-[to-spec](../to-spec/SKILL.md). Objective conflicts return to the human.
+Return repair findings and contract gaps to the caller for its next authorized phase.
+Objective conflicts return to the human.
 After repairs, review the changed snapshot and invalidate affected evidence. Retrospective learning
 and merging happen downstream.

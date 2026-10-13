@@ -1,5 +1,5 @@
 ---
-name: create-skill
+name: derive-guidance
 description: >-
   Find the missing understanding behind a learning and propose a principle or procedure through
   a mental model. Use when learning evidence needs to become reusable guidance.
@@ -8,7 +8,7 @@ metadata:
   kind: procedure
 ---
 
-# Create a skill from a learning
+# Derive guidance from learning
 
 Find what was missing in our thinking. Build the mental model that explains it.
 Propose the principle or procedure that makes the improved thinking reusable.
@@ -44,3 +44,7 @@ For procedures, name inputs, permitted writes, output locations, actions, and co
 Resolve paths and commands from project files. Report missing prerequisites; do not invent them.
 Return the thinking gap, corrected mental model, supporting evidence, and proposed guidance.
 Name its owner and trigger. Keep the proposal distinct from an accepted rule.
+
+For an agreed package to write or revise, hand the proposal to
+[authoring-a-skill](../workflow-auto-mode/playbooks/authoring-a-skill.md), carrying the learning
+rationale.
