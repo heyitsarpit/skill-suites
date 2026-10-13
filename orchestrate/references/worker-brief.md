@@ -11,11 +11,15 @@ Use a short paragraph for a small assignment; retain the same obligations.
   Link useful supporting project files in workflow/reference/ or their existing locations.
 - **Assignment:** copy phase-owner name, scoped assignment, parent, exact model, reasoning effort,
   and limits from setup's resolved routing table. Record the runtime worker ID separately.
-- **Workflow:** assigned playbook, phase, and return boundary.
+- **Workflow:** scenario name, assigned phase, and return boundary.
+  Coordinators read the playbook; specialists receive only their phase instructions.
 - **Guidance:** relevant principles, policies, and their source paths. Include applicable inlined
   instructions; names alone are insufficient.
-- **Method:** owning skill path and triggered references; read them before starting the assignment.
+- **Method:** exact assigned reference or skill section; read it before starting.
+  Give composite procedures to coordinators. Give specialists only their substantive methods.
+  Fill prompt-template placeholders with the assigned question, source angle, and actual inputs.
 - **Acceptance:** observable criteria, verification commands or recipes, and required conditions.
+  Operational assignments include the established invocation, recipe path, and relevant arguments.
 - **Budget:** time or attempt limit, stopping condition, and what to return if blocked.
 - **Report:** result, changed paths and revision, actual checks and conditions, findings, and gaps.
 
@@ -30,3 +34,26 @@ snapshots for revision identity. Measurement assignments name both revisions, wo
 count,
 what one sample measures, run order, and environment.
 Require those conditions in the worker's result; do not infer them from the number.
+
+## Example: implementation handoff
+
+Illustrative assignment; replace these paths, revisions, commands, and limits with established
+facts.
+
+```text
+Assignment: agent:implementer, gpt-6-luna/xhigh, parent workflow coordinator.
+Goal: Make repeated cancellation safe under the accepted request contract.
+Context: /repo/workflow/cancel.task, /repo/workflow/request.spec, and supplied impact findings.
+Base: supplied commit SHA and dirty-path inventory. Root: /repo.
+Phase: Feature implementation. Stop after the patch and self-checks; acceptance follows separately.
+Method: /suite/execute-task/references/implementer.md. Read it before editing.
+Guidance: /suite/testing-policy/SKILL.md; preserve the Spec's terminal-state invariant.
+Scope: /repo/src/request.ts and /repo/test/request.test.ts. Preserve unrelated changes.
+Checks: npm test -- request.test.ts, established by setup; recipe: /repo/docs/testing.md.
+Acceptance: cancel twice without repeated side effects; completed requests remain unchanged.
+Budget: 30 minutes. Return blockers or contract gaps to the coordinator.
+Return: patch, base/snapshot identity, actual checks, conditions, and unresolved gaps.
+```
+
+The coordinator retains Feature and Execute Task. It sends their applicable phase constraints in
+the brief, not the composite procedures. The acceptance checker receives its own method and packet.

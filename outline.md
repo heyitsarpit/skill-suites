@@ -71,8 +71,10 @@ program.
 Playbooks use names from [setup's routing defaults](setup-workflow/SKILL.md#agent-routing-defaults).
 Each owner receives bounded inputs, permitted work, outputs, and gates. Setup binds owners to
 workers and models using setup's default routing table; it creates no universal launch roster.
-Specialist skills describe methods without agent
-names or staffing decisions. One phase may use several skills; compatible phases may reuse a worker.
+Specialist methods contain no named staffing decisions. A coordinator reads the scenario playbook
+and composite procedures; workers receive exact substantive references or sections.
+Keep the 23 scenario playbooks. One phase may use several skills; compatible phases may reuse a
+worker.
 
 ## Role ownership and voice
 
@@ -137,6 +139,8 @@ No new frontmatter fields or role-permission framework is proposed.
 | eval | Designer defines trials; coordinator dispatches; judge/checker evaluates |
 | reflect | Coordinator dispatches; reviewers analyze; synthesizer proposes; assigned author edits |
 | hillclimb | Author builds harness/proposes; executor changes; checker judges; writer records |
+| how | Coordinator scopes; investigators trace; explainer synthesizes |
+| why | Coordinator scopes; investigators collect rationale; synthesizer separates confidence |
 
 These packages separate coordination from substantive work through explicit handoffs.
 Do not add another coordinator solely because a method calls a helper.
@@ -156,7 +160,6 @@ with the coordinator.
 | derive-guidance | Learning analyst; missing understanding, mental model, proposed guidance |
 | design-for-performance | Performance designer; workload, cost model, strategy, and budgets |
 | diagnose | Investigator; reproduction and causal evidence or a next discriminating observation |
-| how | Investigator/explainer; current behavior facts and a requested explanation |
 | issue-intake | Intake investigator triages; authorized delivery owner writes outcomes |
 | optimize-software | Performance analyst; justified candidates for the requested next phase |
 | planning | Assigned interviewer; bounded discussion and decisions/open choices |
@@ -168,7 +171,6 @@ with the coordinator.
 | teach | Explainer; coherent understanding from established findings |
 | to-plan | Plan writer; reconcile and record material decisions |
 | to-task | Work designer/Task writer; bounded acceptance and genuine dependency graph |
-| why | Investigator/synthesizer; cited rationale, uncertainty, and constraints |
 | workflow-cli | Artifact writer; mechanical operations using supplied invocation |
 
 ### Principles and policies
@@ -182,8 +184,8 @@ Type System Discipline remains a short root instruction with distributed support
 
 ### References also have readers
 
-Phase selection and the worker-brief template serve coordinators. Run-design combines workflow
-design and execution guidance with explicit role handoffs. Pause/checkpoint
+Phase selection and the worker-brief template serve coordinators. Run-design serves a workflow
+designer proposing phases to the coordinator. Pause/checkpoint
 guidance includes coordinator control and assigned resource/record owners. Investigation templates
 serve investigators or synthesizers. Realization and performance guides serve domain specialists.
 Reference location does not imply a specialist reader; classify its actual responsibility.

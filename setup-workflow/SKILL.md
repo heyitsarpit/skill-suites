@@ -76,7 +76,9 @@ File presence does not prove activation; do not launch paid workers just to test
 
 Return the resolved routing table in the project graph: agent name, role, model name, reasoning
 effort, scoped assignment, parent, and limits. Supply tools/invocation, project root, capabilities,
-and evidence of the setup performed. Link durable facts from existing graph/setup documentation.
+and evidence of the setup performed. For selected operational roles, supply the verified command
+and applicable project/adapter recipe; name unavailable checks as unresolved.
+Link durable facts from existing graph/setup documentation.
 Return saved/session-only locations, setup checks, unresolved choices, and the next usable action.
 
 ## Locate verification support

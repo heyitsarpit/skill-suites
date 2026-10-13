@@ -13,10 +13,11 @@ For each material candidate phase, choose one disposition:
 |----------------|----------------------------------------------|----------------------------------------|
 | Needed         | A relevant obligation is unresolved          | Run its owning method                  |
 | Reused         | Current evidence already satisfies it        | Cite the evidence; omit duplicate work |
-| Inline         | Current owner can safely perform it          | Keep the duty; omit an extra agent     |
+| Combined | Compatible duties fit one substantive owner | Reuse worker; preserve independence |
 | Not applicable | Its trigger is absent or beyond the endpoint | Omit phase and workers                 |
 | Blocked        | Required prerequisite or authority is absent | Resolve within scope or report the gap |
 
+Combined assignments reuse an assigned substantive worker. The coordinator does no specialist work.
 Reused evidence must cover the claim, revision, dependencies, workload, and conditions that matter.
 Apply the owning method's evidence-validity rules, including any justified carry-forward after
 rebase.

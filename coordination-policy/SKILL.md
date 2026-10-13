@@ -21,7 +21,8 @@ metadata:
 
 ## Disclose only what the role needs
 
-- Coordinator reads the selected playbook. Specialists read their method and applicable references.
+- Coordinator reads the scenario playbook and composite procedures. Specialists read only their
+  assigned methods and references; never hand them a coordination entrypoint.
 - Brief each role with its objective, phase, inputs, decisions, rationale, scope, checks, budget,
   and return shape. Include relevant principles, dependencies, and unresolved questions.
 - Setup supplies tooling, invocation, project root, capabilities, assignments, and limits.

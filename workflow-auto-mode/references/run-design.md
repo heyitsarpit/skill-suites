@@ -15,20 +15,21 @@ Choose checks and review depth from consequences and uncertainty. Apply
 - Divide work into independently verifiable units; resolve the riskiest unknowns first.
 - Establish observation tools and a pre-change baseline. Reuse project checks; use
   [build-the-lever](../../build-the-lever/SKILL.md) for missing reusable tooling.
-- Use [to-spec](../../to-spec/SKILL.md) for consequential contracts and
-  [to-task](../../to-task/SKILL.md) for work decomposition. Use
-  [arena](../../arena/SKILL.md) for competing designs worth comparing.
+- Propose [to-spec](../../to-spec/SKILL.md) for consequential contracts and
+  [arena](../../arena/SKILL.md) for competing designs worth comparing. The coordinator runs them.
+- Use [to-task](../../to-task/SKILL.md) for assigned work decomposition.
 - Name each phase's inputs, write scope, executable steps, expected results, evidence, and checker.
 - Record a durable phase outline in existing Task prose when continuation needs it. Use
-  [orchestrate](../../orchestrate/SKILL.md) for parallel assignments and write boundaries.
+  the phase outline to specify parallel assignments and write boundaries for the coordinator.
 
 ## 3. Assign execution and checks
 
-Use [execute-task](../../execute-task/SKILL.md) for functional slices and
+Propose [execute-task](../../execute-task/SKILL.md) for functional slices and
 [hillclimb](../../hillclimb/SKILL.md) for sustained tuning.
-For empirical unknowns, assign the smallest discriminating experiment and its keep/reject check.
-Assign unit gates before consumers proceed; use [review](../../review/SKILL.md) for consequential
-results. Assign final checking against the original predicate on the assembled artifact.
+For empirical unknowns, specify the smallest discriminating experiment and its keep/reject check.
+Require unit gates before consumers proceed and [review](../../review/SKILL.md) for consequential
+results. Specify final checking against the original predicate on the assembled artifact.
+Return the phase design to the coordinator; do not dispatch workers or execute composite procedures.
 
 ## 4. Assign records and hand back
 
