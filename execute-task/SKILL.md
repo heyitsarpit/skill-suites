@@ -32,7 +32,8 @@ Resolve objective conflicts through the conversation owner; continue unaffected 
 ## 2. Implement to a mergeable state
 
 Give the implementer [its method](references/implementer.md), the matching Task, current contracts,
-cause/repro findings, write paths, exact base, and checks. Give consumers actual upstream results.
+cause/repro findings, write paths, exact base, and checks. Include the installed
+[lint reference](../setup-workflow/references/lint.md). Give consumers actual upstream results.
 The implementer writes the patch and self-checks; an integration owner handles substantive shared
 assembly when needed. One writer owns each shared artifact or Git topology operation.
 Repeated failed premises use

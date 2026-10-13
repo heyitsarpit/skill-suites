@@ -12,5 +12,8 @@ Return unresolved blockers or conflicting live state; preserve unrelated work.
    final static/runtime checks at the boundary.
 4. For repairs, apply [fix-root-causes](../../fix-root-causes/SKILL.md). Use
    [diagnose](../../diagnose/SKILL.md) only for unresolved causes; reuse settled reproduction.
-5. Apply [testing-policy](../../testing-policy/SKILL.md). Return the patch/snapshot, checks,
-   conditions, proved defects, contract gaps, and remaining blockers.
+5. Apply [testing-policy](../../testing-policy/SKILL.md).
+
+Run [lint and formatting](../../setup-workflow/references/lint.md); repair diagnostics within scope.
+
+Return the patch/snapshot, actual commands and results, conditions, defects, and remaining blockers.

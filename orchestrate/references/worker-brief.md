@@ -20,6 +20,8 @@ Use a short paragraph for a small assignment; retain the same obligations.
   Fill prompt-template placeholders with the assigned question, source angle, and actual inputs.
 - **Acceptance:** observable criteria, verification commands or recipes, and required conditions.
   Operational assignments include the established invocation, recipe path, and relevant arguments.
+  Implementation assignments include the installed
+  [lint reference](../../setup-workflow/references/lint.md) and final lint/formatting receipts.
 - **Budget:** time or attempt limit, stopping condition, and what to return if blocked.
 - **Report:** result, changed paths and revision, actual checks and conditions, findings, and gaps.
 

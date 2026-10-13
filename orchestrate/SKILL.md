@@ -44,6 +44,7 @@ A worker following a bounded assignment returns to its caller instead of selecti
    paths and name the integration base. Preserve dirty work. One owner controls shared runtimes and
    writes.
 5. Give each worker the [standalone brief](references/worker-brief.md), including upstream findings.
+   Give implementation workers the installed [lint reference](../setup-workflow/references/lint.md).
    For a novel workflow, assign one representative slice and its checker before expanding dispatch.
 
 ## 2. Fan out

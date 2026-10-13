@@ -212,6 +212,10 @@ another interview or renegotiate settled choices.
 
 ## What setup must establish
 
+Setup writes project lint/formatter commands into the installed suite's
+[lint reference](setup-workflow/references/lint.md). It owns commands and pass conditions; other
+methods reference it.
+
 Setup owns capability discovery, CLI bootstrap, supported models/effort, delegation support, and
 configuration. Find and validate existing installations first. Install or configure missing tooling
 only within the setup grant; report unresolved prerequisites otherwise.

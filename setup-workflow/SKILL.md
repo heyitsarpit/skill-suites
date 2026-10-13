@@ -36,6 +36,16 @@ exact invocation and project root for downstream assignments. Use
 [workflow-cli](../workflow-cli/SKILL.md) afterward for artifact mechanics. Separate missing tools
 from broken records.
 
+## Configure lint and formatting
+
+Ask the user to define or confirm lint and formatter commands; offer existing project scripts.
+Edit [lint.md](references/lint.md) in this repository's installed suite. Replace its Commands
+section
+with working directory, file scope, exact commands, and whether each command writes or only checks.
+Preserve its procedure. Reuse confirmed settings; retain the unconfigured message when tools are
+missing.
+Other skills reference this file; do not copy its commands or rules.
+
 ## 3. Build the staffing graph
 
 For a direct method, establish only its missing prerequisites; no full graph is required. For
@@ -78,6 +88,7 @@ Return the resolved routing table in the project graph: agent name, role, model 
 effort, scoped assignment, parent, and limits. Supply tools/invocation, project root, capabilities,
 and evidence of the setup performed. For selected operational roles, supply the verified command
 and applicable project/adapter recipe; name unavailable checks as unresolved.
+Return the installed [lint reference](references/lint.md) path and its configuration status.
 Link durable facts from existing graph/setup documentation.
 Return saved/session-only locations, setup checks, unresolved choices, and the next usable action.
 

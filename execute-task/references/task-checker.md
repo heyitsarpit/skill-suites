@@ -8,4 +8,6 @@ Use owned temporary outputs for checks; return defects to the author.
 2. Check each acceptance claim against actual behavior. Reuse valid evidence; run missing checks.
    Use [runtime-verification](../../runtime-verification/SKILL.md) for runtime claims and
    [testing-policy](../../testing-policy/SKILL.md) for public-boundary checks.
-3. Return PASS, ISSUES, or BLOCKED per claim with snapshot, conditions, evidence, and missing gates.
+3. For implementation acceptance, assess final receipts against
+   [lint and formatting](../../setup-workflow/references/lint.md).
+4. Return PASS, ISSUES, or BLOCKED per claim with snapshot, conditions, evidence, and missing gates.
