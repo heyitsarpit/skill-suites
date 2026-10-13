@@ -9,7 +9,7 @@ The mode follows the conversation; the user need not select a playbook or comple
 1. Explain the desired outcome, current difficulty, or idea. Supply relevant project artifacts.
 2. Discuss the agent's understanding and recommended workflow. Correct material interpretations.
 3. Settle product choices and proof of success. The agent investigates discoverable facts.
-4. Ask for a Plan, Spec, or Tasks when durable decisions and execution gates help.
+4. Review the recorded Plan. The agent records material decisions as you settle them.
 5. Say "build this" or give a direct action request when ready. Existing grants remain effective.
 
 Exploration remains exploration. A plan-only request ends at the plan.

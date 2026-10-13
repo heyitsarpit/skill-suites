@@ -3,8 +3,10 @@
 Settle intent and needed contracts, implement bounded Tasks, then check and deliver the result.
 
 1. `agent:planning-interviewer`: State what the consumer will be able to do and what proves it.
-   Reuse settled Plan decisions. Resolve product choices with the user; investigate technical facts
-   yourself.
+   Use [planning](../../planning/SKILL.md) for unsettled choices.
+   Investigate technical facts yourself.
+   `agent:plan-writer` records material answers through [to-plan](../../to-plan/SKILL.md).
+   Reuse settled Plan decisions. Planning-only work returns requested artifacts, then stops.
 2. `agent:impact-investigator`: Explore affected boundaries through
    [change-impact](../../change-impact/SKILL.md). For consequential contracts, the coordinator uses
    [to-spec](../../to-spec/SKILL.md) and gives `agent:spec-author`

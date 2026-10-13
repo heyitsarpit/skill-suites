@@ -17,6 +17,7 @@ Use [workflow-cli](../workflow-cli/SKILL.md) for mechanics and
 
 ## Find the owner and check conflicts
 
+Inspect `workflow/plans/` and `spec.index` first. If either is missing, run `workflow init`.
 Read existing Plans before recording. Match each proposed change to the goal and scope it governs.
 That Plan is its **owner**. Update it; create another only for a distinct, independently useful
 scope.

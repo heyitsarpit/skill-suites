@@ -35,8 +35,7 @@ The **frontier** contains decisions whose prerequisites are settled. Work it in 
 2. Ask independent frontier questions together. Number them and give your recommended answers.
    Explain material tradeoffs. Keep each round readable; split a large frontier across rounds.
    Questions that depend on unanswered choices belong to a later round.
-3. Wait for answers before advancing dependent questions.
-   Continue independent investigation while waiting.
+3. Ask in the chat, end the turn, and wait for answers. Do not use background Q&A tools.
 4. Use `to-plan` to record material answers before the next round.
    Recompute the frontier as answers and findings reshape the design tree.
 
@@ -61,5 +60,6 @@ Ask the human for objective-level choices and acceptable tradeoffs.
 
 Finish when the planned scope is understood and no consequential assumption remains hidden.
 Leave explicitly deferred branches visible. Present any remaining disagreement for resolution.
+Return the recorded Plan path and validation result, then ask whether it captures the shared intent.
 This interview adds no implementation authority. Preserve existing grants, but execute only when
 the current request includes execution.

@@ -24,6 +24,8 @@ Run only needed phases. Apply [coordination-policy](../coordination-policy/SKILL
    recommend the fitting workflow.
 2. Assign investigation of discoverable facts. Use a planning specialist for recommendations and
    question rounds; keep one human conversation owner.
+   For planning requests, use [planning](../planning/SKILL.md).
+   Require a recorded, validated Plan.
 3. Before dependent implementation, obtain agreed behavior, needed contracts, and proof gates from
    the assigned designers/checkers. Reuse settled designs and valid evidence. Offer Plan, Spec, and
    Task work where durable decisions or bounded assignments are needed.
@@ -45,8 +47,7 @@ Keep supporting project material in workflow/reference/.
 - "How does this work?", "why this shape?", "are we sure?", or "should we do X?" →
   [Investigation](playbooks/investigation.md).
 - Unsettled goals or product tradeoffs → [planning](../planning/SKILL.md).
-  Offer a Plan when decisions need a durable home. Reuse settled direction instead of interviewing
-  again.
+  Record material answers through [to-plan](../to-plan/SKILL.md). Reuse settled direction.
 - A logic gap, new state authority, consequential protocol, or contract change →
   [to-spec](../to-spec/SKILL.md). Resolve it before affected implementation.
 - "Try this", "mock it up", or a factual design fork inspection cannot settle →
@@ -225,6 +226,7 @@ Interrupt only for missing authority/access, reserved human gates, consequential
 or a demonstrated dead end that survived a bounded replan. Continue unaffected work.
 
 Respect explicit planning-only, read-only, commit, PR, merge, message, and deployment boundaries.
+A readiness question does not authorize implementation or lift a planning-only boundary.
 The chosen playbook and a clean review add no authority. Full-delivery grants carry through all
 included phases; a PR-only request stops at its PR.
 Foreground autonomy needs no scheduler. For waiting or cross-session continuation, verify a
