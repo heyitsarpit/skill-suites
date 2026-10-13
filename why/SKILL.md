@@ -11,6 +11,9 @@ metadata:
 
 # Why
 
+Coordinator: scope the evidence search and route investigator/synthesizer prompts below.
+Workers receive their prompt and inputs, not this coordination procedure.
+
 Investigate the motivation and intent behind code or decisions using development evidence.
 Start with local sources. For requested or directly linked connected evidence, use
 [the remote source guide](references/remote-sources.md) and return cited findings to this workflow.

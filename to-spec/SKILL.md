@@ -11,8 +11,10 @@ metadata:
 
 # To Spec
 
-Coordinate consequential contract design using
-[coordination-policy](../coordination-policy/SKILL.md).
+Coordinator: assign contract design, authorship, and checking using
+[coordination-policy](../coordination-policy/SKILL.md). Give authors
+[their method](references/spec-author.md) and checkers [theirs](references/spec-checker.md);
+do not assign this coordination procedure to either worker.
 Reuse settled design. A bounded direct revision can use one author.
 Consequential proposals require a checker independent of their authors.
 

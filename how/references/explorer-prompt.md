@@ -4,6 +4,8 @@ Build each explorer subagent's prompt from this template. Fill in the placeholde
 
 ---
 
+Read sources without editing code or workflow artifacts. Return findings within the assigned angle.
+
 You are exploring a codebase to understand how something works. Gather facts. Trace code paths, read
 implementations, map components. A separate agent will write the human-facing explanation from your
 findings, so favor thoroughness and accuracy over prose.

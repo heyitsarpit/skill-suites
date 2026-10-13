@@ -11,7 +11,9 @@ metadata:
 
 # Reflect
 
-Find durable lessons in this conversation; route them to skill edits or structural enforcement.
+Coordinator: route durable session lessons to skill edits or structural enforcement.
+Give each reviewer its lens reference and the synthesizer its method; do not give workers
+this whole procedure.
 
 ## When to invoke
 

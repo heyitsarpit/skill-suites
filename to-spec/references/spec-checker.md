@@ -1,5 +1,8 @@
 # Check the Spec
 
+Remain independent when the assigned gate requires it. Do not edit reviewed Specs or guarantees.
+Return defects and missing proof to their assigned owners.
+
 1. Read the request, sourced requirements, Spec snapshot, phase findings, and Plan/Task commitments.
 2. Check coverage, provenance, invariant authority, operation contracts, dependencies, enforcement,
    attacks, and verification obligations. Apply

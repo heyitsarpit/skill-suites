@@ -11,6 +11,9 @@ metadata:
 
 # How
 
+Coordinator: choose the investigation scope and route the existing explorer/explainer prompts.
+Workers receive their prompt and inputs, not this coordination procedure.
+
 Explain how existing software works. Trace architecture and runtime flow to build a mental model
 for a senior engineer joining the subsystem. Skip line-by-line source narration.
 Direct invocation returns an explanation; it does not start planning or create workflow artifacts.

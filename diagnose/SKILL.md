@@ -41,8 +41,9 @@ A screenshot, build, or source explanation alone does not establish reproduction
 ## 3. Distinguish causes
 
 Apply [fix-root-causes](../fix-root-causes/SKILL.md) to causal judgment.
-Use [how](../how/SKILL.md) for missing execution facts and [why](../why/SKILL.md) for relevant
-history.
+Use [runtime exploration](../how/references/explorer-prompt.md) for missing execution facts and
+[local rationale sources](../why/references/source-playbook.md) for relevant history.
+Return additional staffing needs to the coordinator.
 Reuse supplied findings instead of repeating settled investigations.
 
 For performance failures, apply [design-for-performance](../design-for-performance/SKILL.md)

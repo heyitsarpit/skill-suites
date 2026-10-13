@@ -60,6 +60,7 @@ Pass architectural findings to [design-for-performance](../design-for-performanc
 Pass measured-attempt proposals to [optimize-software](../optimize-software/SKILL.md).
 If a workflow called this skill, return findings to it instead of starting another procedure.
 Reconcile material findings through [keep-intent-aligned](../keep-intent-aligned/SKILL.md).
-Use [to-spec](../to-spec/SKILL.md) for changed contracts before implementation.
+Return changed-contract proposals to the coordinator for
+[to-spec](../to-spec/SKILL.md) before dependent implementation.
 
 For an optional worked example, read [FSearch](references/fsearch.md).

@@ -11,7 +11,9 @@ metadata:
 
 # Execute Task
 
-Coordinate one bounded Task using [coordination-policy](../coordination-policy/SKILL.md).
+Coordinator: deliver one bounded Task using [coordination-policy](../coordination-policy/SKILL.md).
+Give implementers [their method](references/implementer.md) and acceptance checkers
+[theirs](references/task-checker.md); do not assign this coordination procedure to either worker.
 
 ## 1. Establish readiness
 

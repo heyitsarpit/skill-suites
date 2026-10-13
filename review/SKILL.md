@@ -11,6 +11,11 @@ metadata:
 
 # Review
 
+Coordinator: bind the review target and panel. Give reviewers
+[the challenge method](#2-challenge-through-two-lenses) and the lead
+[its judgment](#3-apply-lead-judgment) and [report method](#4-return-the-review).
+Workers read only their assigned methods, not the whole coordination procedure.
+
 For consequential specialist questions, use [the lens guide](references/specialist-lenses.md)
 to assign focused coverage. Keep the same review packet and lead judgment.
 For findings requiring commitment or evidence reconciliation, apply
@@ -29,8 +34,7 @@ the agreed objective; the human retains objective alignment. No findings is a va
 | Judgment  | Lead reviewer         | Verified findings, disagreements, verdict    |
 
 Use the harness's delegation tools and configured models. Reviewers work independently of the
-implementer and one another; give them this method's path, the same packet, and the rubric.
-Require reviewers to read the method before sharing findings.
+implementer and one another; give them the challenge method, the same packet, and the rubric.
 For consequential changes, use available model diversity without inventing a model roster.
 Use the supplied execution mode. Missing required independent review returns BLOCKED to the caller.
 Reviewers do not edit source or workflow artifacts; isolated checks may produce temporary outputs.
@@ -49,7 +53,9 @@ Reviewers do not edit source or workflow artifacts; isolated checks may produce 
 
 ## 2. Challenge through two lenses
 
-Every reviewer applies the same relevant lenses and returns them separately:
+Reviewer: read the supplied snapshot/diff, intent, contracts, project standards, and check evidence.
+Remain independent of authors and other reviewers. Do not edit source or workflow artifacts;
+isolated checks may produce temporary outputs. Apply both lenses and return findings separately:
 
 - **Intent and contracts:** missing or partial outcomes, violated invariants, unintended behavior,
   integration failures, and unsupported acceptance claims. Follow real consumers beyond the diff.
@@ -71,8 +77,9 @@ repair only when supported. Do not pad the review with praise, generic advice, o
 
 ## 3. Apply lead judgment
 
-Deduplicate within each lens and retain both labels when one issue affects both. Investigate lone
-findings and disagreements against sources and real execution where useful; votes are not proof.
+Lead: read the supplied review packet and all findings. Deduplicate within each lens and retain
+both labels when one issue affects both. Remain read-only. Investigate lone findings and
+disagreements against sources and real execution where useful; votes are not proof.
 Do not discard a credible defect because only one reviewer found it.
 
 Classify findings as **Act on**, **Consider**, or **Dismissed**, with the reason. Act on concrete
@@ -82,7 +89,7 @@ Do not dismiss a defect merely because it existed before if this change exposes 
 
 ## 4. Return the review
 
-Report the target and intent, which reviewers covered each lens, and findings under
+Lead: report the target and intent, which reviewers covered each lens, and findings under
 **Intent and contracts** and **Project standards**. Keep each lens's conclusion visible; success in
 one does not cancel failure in the other. Include material dismissals, unresolved disagreements,
 checks run, and evidence gaps.

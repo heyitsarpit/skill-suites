@@ -49,14 +49,16 @@ Follow measured limits; do not apply every technique.
 
 For each candidate, state trigger, work removed, work added, invariant, and validation metric.
 Rank by expected impact, evidence, and implementation cost. Choose one bounded next attempt.
-Use [to-spec](../to-spec/SKILL.md) for consequential contract changes before implementation.
+Return consequential contract proposals to the coordinator for
+[to-spec](../to-spec/SKILL.md) before dependent implementation.
 Verify version-specific techniques against [relevant sources](references/sources.md).
 
 ## 4. Execute the requested work
 
 For a review or plan, return ranked candidates and unresolved evidence; stop before implementation.
-For one bounded change, use [execute-task](../execute-task/SKILL.md).
-For sustained tuning, use [hillclimb](../hillclimb/SKILL.md).
+Return a bounded implementation proposal to the coordinator for
+[execute-task](../execute-task/SKILL.md).
+Return sustained tuning needs to the coordinator for [hillclimb](../hillclimb/SKILL.md).
 If hillclimb called this procedure, return candidates to its current loop.
 Apply work-reduction's composition checks when combining candidates.
 Apply [testing-policy](../testing-policy/SKILL.md)

@@ -6,6 +6,8 @@ Build each investigator's prompt from this template. Fill in the placeholders an
 
 ---
 
+Read assigned sources without editing artifacts or external state. Return evidence and gaps.
+
 You are investigating the historical context and motivation behind code or a decision. A separate
 synthesizer combines your findings with other investigators' into a final answer, so gather evidence
 accurately rather than writing prose.

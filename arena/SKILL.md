@@ -11,8 +11,11 @@ metadata:
 
 # Arena
 
-Coordinate N independent candidates, a judge, an integrator, and final checking.
-Apply [coordination-policy](../coordination-policy/SKILL.md).
+Coordinator: compare N independent candidates using
+[coordination-policy](../coordination-policy/SKILL.md).
+Give the judge [its method](#2-judge) and the integrator [its method](#3-integrate).
+Supply both with the rubric and all candidates; supply the integrator with judge findings.
+Give candidates the task brief; workers read only their assigned method, not this whole procedure.
 
 ## 1. Frame and dispatch
 
@@ -25,20 +28,20 @@ attempts. Fewer than two completed candidates means no completed comparison.
 
 ## 2. Judge
 
-Give one read-only judge the rubric and every candidate. The judge reads each candidate end to end,
-scores every criterion, and recommends a base with evidence. Prefer cleaner boundaries or a smaller
+Judge: read the supplied rubric and every candidate end to end. Score each criterion and recommend
+a base with evidence. Remain read-only. Prefer cleaner boundaries or a smaller
 API when otherwise comparable. Use maintainability and invariant preservation to resolve ties.
 
 ## 3. Integrate
 
-Give the assigned integrator all candidates and the judge's findings. Read every candidate end to
-end. Score each candidate against every criterion independently of the judge. Compare scores and
-resolve disagreements against artifacts and evidence before selecting the base. Select ideas worth
+Integrator: read every supplied candidate end to end. Score each candidate against every criterion
+independently of the judge. Compare scores and resolve disagreements against artifacts and evidence
+before selecting the base. Select ideas worth
 porting, usually one or two per other candidate, and graft them into that base. Read each source
 again before porting; keep one coherent design.
 Record sources, adopted ideas, and rejections. Preserve the base when candidates offer no better
 idea. Return incompatible requirements to framing; disagreements about a base go to the judge.
-Consequential contracts use [to-spec](../to-spec/SKILL.md) through the assigned design owner.
+Return consequential contract gaps to the coordinator for [to-spec](../to-spec/SKILL.md).
 
 ## 4. Check and return
 

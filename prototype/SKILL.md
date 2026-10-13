@@ -30,7 +30,8 @@ Do not add production abstractions, change project configuration, or install pac
 For competing viable shapes, build at least two distinct alternatives under comparable conditions.
 Label visual variants and provide a switcher when useful; gather prior art only when direction is
 open.
-Use [arena](../arena/SKILL.md) when independent candidate designs would improve the comparison.
+If independent designs could improve the comparison, return that need to the coordinator for
+[arena](../arena/SKILL.md).
 
 ## 3. Observe
 
@@ -50,7 +51,8 @@ State which production assumptions remain unverified. Prototype results do not p
 behavior.
 Apply [keep-intent-aligned](../keep-intent-aligned/SKILL.md) when findings affect recorded
 commitments.
-Consequential design returns to [to-spec](../to-spec/SKILL.md); requested production work enters
-[execute-task](../execute-task/SKILL.md). Human objective choices return to the human.
+Return consequential contract or production needs to the coordinator for
+[to-spec](../to-spec/SKILL.md) or [execute-task](../execute-task/SKILL.md).
+Return unresolved objective choices through the conversation owner.
 Clean up owned runtime resources; preserve useful artifacts for review or remove them when no longer
 needed.

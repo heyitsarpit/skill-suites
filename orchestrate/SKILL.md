@@ -29,8 +29,8 @@ A worker following a bounded assignment returns to its caller instead of selecti
 ## 1. Frame
 
 1. State the done predicate, returned artifact or report, scope, run budget, and stopping condition.
-   Read current Plans, Tasks, Specs, Git state, and linked supporting evidence. Use
-   [to-task](../to-task/SKILL.md) when agreed work needs decomposition.
+   Read current Plans, Tasks, Specs, Git state, and linked supporting evidence. Assign
+   the task designer with [to-task](../to-task/SKILL.md) for missing decomposition.
 2. Choose slices, a race, or both. For a race, declare first verified pass or rank all before
    dispatch. First pass fits only when one worker can satisfy the whole outcome. Arena's calling
    workflow owns candidate synthesis.
@@ -88,8 +88,7 @@ After restart, recover Tasks, branches, receipts, and actual worker state before
 Never assume a saved agent identifier still names a live worker.
 
 Before retrying failed work, obtain the diagnosed cause and what the next attempt changes. Stay
-within the run
-budget. Stop dispatch that would repeat a failed assumption.
+within the run budget. Stop dispatch that would repeat a failed assumption.
 
 ## 4. Report
 
@@ -101,8 +100,8 @@ dumps.
 
 Apply [keep-intent-aligned](../keep-intent-aligned/SKILL.md) when findings change recorded intent or
 leave material work unresolved. Route changes to their owners; assign material execution findings
-and
-evidence to the owning Task writer. It uses [workflow-cli](../workflow-cli/SKILL.md) for mechanics.
-On
-continuation, check revisions and worker status before accepting delayed results. Clean up only
-owned resources. Merge, deploy, publish, or start persistent monitoring only when authorized.
+and evidence to the owning Task writer. It uses
+[workflow-cli](../workflow-cli/SKILL.md) for mechanics.
+On continuation, check revisions and worker status before accepting delayed results.
+Clean up only owned resources. Merge, deploy, publish, or start persistent monitoring only when
+authorized.

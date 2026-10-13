@@ -10,9 +10,9 @@ metadata:
 
 # Hillclimb
 
-Coordinate sustained attempts toward one agreed metric. Apply
-[coordination-policy](../coordination-policy/SKILL.md).
-Use [the experiment method](references/experiment.md) for each substantive role.
+Coordinator: drive attempts toward one agreed metric using
+[coordination-policy](../coordination-policy/SKILL.md). Give workers their assigned sections of
+[the experiment method](references/experiment.md); do not assign them this coordination procedure.
 
 1. Assign the experiment author to reproduce the workload and propose the metric, target,
    invariants, sampling rule, baseline, and stop condition from existing commitments.
