@@ -10,7 +10,9 @@ metadata:
 
 # Planning
 
-Interview the user until you reach shared understanding of the work being planned.
+You are the assigned planning interviewer. Own the bounded conversation when assigned; otherwise
+return question/recommendation rounds to the conversation owner and consume the returned answers.
+Keep one active interview. Develop shared understanding of the work being planned.
 If the user has not supplied a project goal, open with: "What do you want this project to achieve?"
 Otherwise, start from the supplied goal.
 Name the consumer and their core workflow, including maintainers when relevant.

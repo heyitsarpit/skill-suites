@@ -11,58 +11,46 @@ metadata:
 
 # Evaluate agent behavior
 
-Run realistic tasks without revealing the intended answer or private rubric. Inspect actual
-outcomes.
-Return a recommendation supported by trial evidence, not candidate self-reports.
+Coordinate realistic blinded trials and evidence-based judgment. Use supplied assignments,
+workspace isolation, execution mode, and budget. Apply
+[coordination-policy](../coordination-policy/SKILL.md). This procedure returns a recommendation;
+it does not automatically promote guidance.
 
-## 1. Frame
+## 1. Design the experiment
 
-Name the variants, target behavior, representative tasks, model assignments, trial count, and
-budget.
-Apply [design-for-verification](../design-for-verification/SKILL.md) to success, failure, and
-diagnostics.
-Define 3–6 gradeable criteria and executable outcome checks before running candidates.
-Keep binding task requirements in the request; hold scoring criteria and expected answers privately.
-Choose comparable inputs and conditions across variants; record skill revisions and run identities.
+The experiment designer defines variants, relevant tasks, run counts, models, conditions, and
+3–6 gradeable criteria with executable outcome checks. Apply
+[design-for-verification](../design-for-verification/SKILL.md). Record revisions and run identities.
+Keep binding requirements in candidate requests; hold answer keys and scoring criteria privately.
 
-## 2. Prepare blinded trials
+The setup/isolation owner confirms actual access boundaries. Separate folders alone are not
+security isolation. Return unavailable privacy as an explicit blinding limit before trials.
+Candidates receive ordinary project names, raw task/context, permitted actions, and stop boundaries.
+Exclude variant labels, other candidates, suspected defects, scoring keys, and evaluation framing.
 
-Give each candidate an isolated workspace with the guidance and context an ordinary task requires.
-Use ordinary project names and one natural user request. Do not reveal other candidates, variant
-labels, suspected defects, evaluation framing, or the answer being sought.
-Keep coordinator notes, rubrics, and answer keys outside candidate-accessible paths.
-Check actual tool access; separate folders alone do not establish isolation.
-If private material cannot be isolated, disclose the leak and limit any claim of blinded behavior.
-Declare permitted writes, external actions, cleanup, and stopping conditions in each worker brief.
-Use [orchestrate](../orchestrate/SKILL.md) for configured models, dispatch, and isolation.
+## 2. Dispatch and retain
 
-## 3. Run and observe
+The coordinator dispatches declared trials through [orchestrate](../orchestrate/SKILL.md).
+Trial operators retain artifacts, actual checks, scoped activity, failures, and conditions.
+Keep failed, blocked, and missing runs. Instruction-following claims need actual activity evidence;
+do not infer reads from self-report or search unrelated chats.
 
-Run the declared trials. Capture outputs, actions, actual checks, failures, and run conditions.
-Keep failed, blocked, and missing trials in the results; never silently replace them with successes.
-Inspect supported activity records or scoped transcripts when instruction-following is a criterion.
-Do not search unrelated private chats or infer file reads from self-reports.
-If independent trials or required activity evidence are unavailable, report the evaluation limit.
+## 3. Judge and check
 
-## 4. Judge independently
+Give an independent read-only judge outputs under neutral labels and the private rubric. Hide model
+and variant identity without deleting outcome evidence. Use configured model diversity where
+available; disclose its limits. Require per-criterion scores, evidence, and unresolved claims.
 
-Give a read-only judge the private rubric and outputs under neutral labels.
-Hide model and variant identity; redact metadata that reveals them without removing outcome
-evidence.
-Use a different configured model family when available; disclose independence and blinding limits.
-For a comparison, judge all variants on the same criteria and scale.
-Require per-criterion scores, evidence, and unresolved claims; votes alone do not establish
-correctness.
+The outcome checker reads every output end to end, reruns outcome checks, and inspects decisive
+activity. Resolve disagreements against artifacts with the judge. Distinguish product quality from
+following the intended method. Assess claimed differences through
+[explain-the-number](../explain-the-number/SKILL.md). A coordinator does not repeat these judgments.
+The judge and outcome-checker duties can share an independent owner when coverage remains adequate.
 
-Read every output end to end. Run the outcome checks yourself and inspect relevant action evidence.
-Resolve disagreements against artifacts; distinguish product quality from instruction-following.
-Use [explain-the-number](../explain-the-number/SKILL.md) for claimed trial differences.
+## 4. Hand back
 
-## 5. Recommend and hand back
-
-Return variants, rubric, trial counts and conditions, scores, failures, evidence, and limitations.
-Recommend adopt, revise, retain the current version, or inconclusive; explain the deciding evidence.
-No single successful trial establishes general efficacy. Do not promote or rewrite guidance
-automatically.
-Apply [keep-intent-aligned](../keep-intent-aligned/SKILL.md) to material findings and their owners.
-Clean up only owned resources after preserving evidence; this procedure creates no competing ledger.
+The experiment analyst returns adopt, revise, retain, or inconclusive with variants, criteria,
+counts, conditions, failures, evidence, and limits. One successful case proves only that case.
+The coordinator routes the recommendation and authorized next phase. The record writer stores
+material findings through [keep-intent-aligned](../keep-intent-aligned/SKILL.md).
+Assigned resource owners preserve evidence before cleanup. Create no competing experiment ledger.

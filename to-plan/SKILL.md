@@ -24,8 +24,8 @@ Several Plans may be needed. Do not invent a hierarchy or duplicate shared decis
 
 Before writing, compare the proposed understanding against relevant goals, outcomes, decisions,
 and constraints across affected Plans. Check meaning, not just matching words or IDs.
-If they contradict, show the user the existing statement, its location, and the conflicting
-proposal.
+If they contradict, return the existing statement, location, and conflicting proposal to the
+conversation owner.
 Do not record the proposal as settled or silently overwrite the existing commitment.
 An unresolved conflict can be recorded as a question. Continue with unrelated settled material.
 
@@ -36,8 +36,8 @@ batch.
 
 Record shared decisions once at their owner. Other Plans cite that owner and record local
 implications.
-State which Plan owns each change. Ask only when uncertainty changes scope, ownership, or an agreed
-commitment.
+State which Plan owns each change. Return uncertainty changing scope, ownership, or agreed
+commitment to the conversation owner.
 If no goal is known, surface that gap rather than inventing one.
 
 ## Record in the implemented format

@@ -16,7 +16,8 @@ for a senior engineer joining the subsystem. Skip line-by-line source narration.
 Direct invocation returns an explanation; it does not start planning or create workflow artifacts.
 
 Use the harness's available delegation tools and configured model choices. Agents inspect code
-without modifying it. If delegation is unavailable, perform the same bounded roles sequentially.
+without modifying it. Use the supplied execution mode and assignments; return missing delegation to
+the caller.
 Reuse supplied findings and relevant Specs. Specs describe intended contracts; trace current code
 and distinguish source inspection from executed behavior. Expose disagreements and uncertainty.
 Missing Specs do not block an explanation. Use why for historical motivation.

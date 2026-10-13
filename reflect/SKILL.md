@@ -36,8 +36,8 @@ Only reusable working-method lessons become skill proposals.
 
 Spawn three independent reviewers using the harness's available delegation tools and configured
 model choices. Give them read access to the transcript and referenced local context, without
-permission to edit files or external state. If delegation is unavailable, apply the same lenses
-sequentially and state that the review was not independent.
+permission to edit files or external state. Use the supplied execution mode; report unavailable
+independent coverage to the caller.
 
 | Lens      | Prompt template                                           |
 |-----------|-----------------------------------------------------------|
@@ -52,7 +52,7 @@ Reviewers return findings; they do not apply them.
 
 Give one synthesizer [synthesizer.md](references/synthesizer.md), the full reviewer outputs,
 and read access needed to spot-check citations and target skills. It returns Accepted / Rejected /
-Backlog. Without delegation, perform the same checks in the parent.
+Backlog. Use the supplied execution mode; do not return synthesis work to a coordinator.
 Project findings in Backlog name the affected record and unresolved implication, without being
 treated as accepted skill edits or automatically written to that record.
 
@@ -62,7 +62,8 @@ guidance.
 
 ### 4. Check structural enforcement
 
-Sanity-check Accepted. Move an item to Backlog when a lint rule, script, metadata flag, or runtime
+The assigned learning checker assesses Accepted. Move an item to Backlog when a lint, script, flag,
+or runtime
 check would enforce it more reliably. Use
 [encode-lessons-in-structure](../encode-lessons-in-structure/SKILL.md).
 
@@ -74,7 +75,8 @@ The user picks the subset and may redirect routing. Do not auto-apply retrospect
 Keep Backlog in the response; file it only when the user authorizes a destination.
 Follow the item's Routing:
 
-- **Trivial existing-skill edit:** the parent tightens the sentence or corrects the stale fact.
+- **Trivial existing-skill edit:** the assigned skill author tightens the sentence or corrects the
+  stale fact.
 - **Substantive existing-skill edit:** pass the approved model and evidence to
   [authoring-a-skill](../workflow-auto-mode/playbooks/authoring-a-skill.md) for the owning package.
 - **`tune routing: <skill path>`:** improve its description or the invoking procedure's routing.

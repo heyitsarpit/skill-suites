@@ -11,56 +11,43 @@ metadata:
 
 # Arena
 
-Spawn N parallel candidates for one task. Pick a base, graft the best ideas from the others, and
-verify it.
+Coordinate N independent candidates, a judge, an integrator, and final checking.
+Use supplied scope, assignments, execution mode, and budget. Apply
+[coordination-policy](../coordination-policy/SKILL.md). Keep binding requirements in every brief.
 
-## 1. Frame
+## 1. Frame and dispatch
 
-1. Write one prompt naming the artifact, requirements, constraints, and shared source material.
-2. Define 3–6 gradeable criteria. Keep the scoring rubric for the coordinator and judge; include
-   every binding requirement in the candidate prompt.
-3. Choose N candidates and their configured models within the run budget.
-4. Assign separate paths. Use [orchestrate](../orchestrate/SKILL.md) for dispatch and isolation.
+The task designer defines one prompt and 3–6 gradeable criteria from the agreed requirements.
+Keep the rubric with the judge/integrator; candidates receive all binding requirements.
+The coordinator assigns separate outputs and configured models through
+[orchestrate](../orchestrate/SKILL.md).
+Candidates return artifacts, checks, assumptions, and rejected alternatives. Retain failed/missing
+attempts. Fewer than two completed candidates means no completed comparison.
 
-## 2. Fan out
+## 2. Judge
 
-Dispatch the N candidates within the orchestrator's concurrency limit.
-Give each the same prompt, source material, and assigned output path.
-Require an artifact, checks, and a short rationale naming rejected alternatives and assumptions.
-Record dropouts. If fewer than two candidates finish, report that comparison could not be completed.
-If delegation is unavailable, work serially and disclose the lack of independence.
+Give one read-only judge the rubric and every candidate. The judge reads each candidate end to end,
+scores every criterion, and recommends a base with evidence. Prefer cleaner boundaries or a smaller
+API when otherwise comparable. Use maintainability and invariant preservation to resolve ties.
+The coordinator routes missing evidence or disputes back to the judge; it does not score artifacts.
 
-## 3. Cross-judge
+## 3. Integrate
 
-After candidates finish writing, spawn one read-only judge on the configured model. Give it the
-rubric and every candidate. Require per-criterion scores and a reasoned base choice. Run the judge
-alongside your reading. If unavailable, score yourself and report the limit.
+Give the assigned integrator all candidates and the judge's findings. Read every candidate end to
+end. Score each candidate against every criterion independently of the judge. Compare scores and
+resolve disagreements against artifacts and evidence before selecting the base. Select ideas worth
+porting, usually one or two per other candidate, and graft them into that base. Read each source
+again before porting; keep one coherent design.
+Record sources, adopted ideas, and rejections. Preserve the base when candidates offer no better
+idea. Return incompatible requirements to framing; disagreements about a base go to the judge.
+Consequential contracts use [to-spec](../to-spec/SKILL.md) through the assigned design owner.
 
-## 4. Pick a base
+## 4. Check and return
 
-Read every candidate end to end. Score each against every criterion. Compare your scores with the
-judge's. Resolve disagreements against the artifacts and evidence. Pick the strongest base. Break
-ties by which design a future maintainer can extend without breaking invariants. Prefer the cleaner
-boundary or smaller API when otherwise comparable.
-
-## 5. Graft
-
-Read each other candidate again. Select the ideas worth porting, usually one or two per candidate.
-Graft each selected idea into the base by hand. Keep one coherent design. Record each adopted idea's
-source and why others were rejected. If candidates converge, retain the base when no improvement is
-needed. If ambiguity caused incompatible designs, reframe and rerun.
-
-Use [to-spec](../to-spec/SKILL.md) for consequential contract changes. Use
-[keep-intent-aligned](../keep-intent-aligned/SKILL.md) when selection changes recorded intent.
-
-## 6. Verify
-
-Run the required checks on the combined artifact against the original requirements and rubric. If
-checks fail, return to framing for wrong requirements, grafting for a missed idea, or repair for an
-implementation defect. Rerun affected checks.
-
-## Output
-
-Return one combined artifact and one short synthesis note: rubric scores, base and reasons, judge's
-recommendation, adopted ideas and sources, rejections, dropouts, checks, and remaining gaps. Keep
-material decisions in the owning Task or Spec; link substantial reports in workflow/reference/.
+The checker runs required checks on the combined artifact against the original brief and rubric.
+Return PASS, ISSUES, or BLOCKED with revision, conditions, and evidence. Route wrong requirements
+upstream, missed ideas to integration, and defects to their author. Recheck affected gates.
+The coordinator advances only on a current verdict. The record writer stores material selection
+and proof in the owning Task/Spec, applying [keep-intent-aligned](../keep-intent-aligned/SKILL.md).
+Return combined artifact, judge scores, base rationale, graft sources, rejections, dropouts, and
+proof.

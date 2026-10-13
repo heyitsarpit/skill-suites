@@ -45,7 +45,8 @@ Remove the marker when the human accepts the proposal.
    stale mechanism, or changed decision. Separate facts, hypotheses, proposals, and agreed changes.
    Surface conflicts; objective-level choices remain with the human.
 3. **Route each change to its owner.** Use the table, preserve stable IDs, and reference commitments
-   rather than copying them. The coordinator integrates findings; serialize shared writes.
+   rather than copying them. The assigned record writer reconciles findings; the coordinator routes
+   updates. Serialize writes to the same shared artifact.
 4. **Keep the useful remainder.** Record only material reasoning, evidence and its limits, or open
    work that belongs in that file. Preserve reasons for reversals and invalidate affected evidence.
    Do not repeat the conversation, routine steps, or another record's contents.

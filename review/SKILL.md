@@ -32,7 +32,7 @@ Use the harness's delegation tools and configured models. Reviewers work indepen
 implementer and one another; give them this method's path, the same packet, and the rubric.
 Require reviewers to read the method before sharing findings.
 For consequential changes, use available model diversity without inventing a model roster.
-If delegation is unavailable, review the lenses sequentially and disclose the independence limit.
+Use the supplied execution mode. Missing required independent review returns BLOCKED to the caller.
 Reviewers do not edit source or workflow artifacts; isolated checks may produce temporary outputs.
 
 ## 1. Fix the review target

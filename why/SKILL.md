@@ -21,8 +21,8 @@ Companion to the `how` skill. `how` answers what the code does and how it works.
 forces led to its shape.
 
 Use the harness's available delegation tools and configured model choices. Give agents access needed
-to read their assigned sources; they must not modify files or external state. If delegation is
-unavailable, perform the same source roles sequentially. Reuse the evidence anchor and findings
+to read their assigned sources; they must not modify files or external state. Use the supplied
+execution mode; return missing delegation to the caller. Reuse the evidence anchor and findings
 already supplied by change-impact or how.
 
 ## Operating Posture

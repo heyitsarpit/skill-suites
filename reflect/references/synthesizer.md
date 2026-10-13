@@ -1,5 +1,5 @@
 Synthesize three reviewers' findings from the active transcript into skill edits, backlog items, or
-rejections. Do not modify files. The parent applies only changes authorized under
+rejections. Do not modify files. The assigned skill author applies only changes authorized under
 [reflect's approval rule](../SKILL.md#5-apply-approved-changes). Use
 available read-only tools to verify a finding against referenced local artifacts, history, or
 diagnostic evidence.
