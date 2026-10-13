@@ -375,6 +375,14 @@ need a canonical rule; this outline remains the internal authoring reference.
 Keep existing kinds, explicit invocation settings, supported model assignments, and source paths
 unless an agreed migration requires changing them.
 
+## Distribution
+
+Ship the full suite through the Skills CLI as editable project-local skills.
+Keep sibling directories intact. Both agents use one project copy so setup edits remain shared.
+Exclude root authoring instructions and development files from installed skills.
+Run `scripts/check-install.py` before shipping; preserve project configuration when updating.
+Installation checks do not prove agent execution. Keep real workflow trials separate.
+
 ## Review every suite change
 
 - Can a fresh reader identify its role, settled inputs, allowed decisions, and returned result?
