@@ -5,7 +5,7 @@ description: >-
   Apply when designing, writing, changing, or reviewing integration, E2E, fuzz, or golden tests.
 disable-model-invocation: true
 metadata:
-  kind: principle
+  kind: policy
 ---
 
 # Testing Policy

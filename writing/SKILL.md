@@ -5,7 +5,7 @@ description: >-
   Use for writing style and clarity. Does not define artifact schemas or CLI operations.
 disable-model-invocation: true
 metadata:
-  kind: principle
+  kind: policy
 ---
 
 # Writing

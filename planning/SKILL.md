@@ -59,4 +59,5 @@ Ask the human for objective-level choices and acceptable tradeoffs.
 
 Finish when the planned scope is understood and no consequential assumption remains hidden.
 Leave explicitly deferred branches visible. Present any remaining disagreement for resolution.
-This interview does not authorize implementation.
+This interview adds no implementation authority. Preserve existing grants, but execute only when
+the current request includes execution.

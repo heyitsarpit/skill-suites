@@ -55,6 +55,8 @@ it is one run. Skip the rest unless it looks wrong. A choice between options is 
    Treat a gap smaller than run-to-run variation as no measurable difference. When close, use the
    harness's statistics or a suitable rank-sum comparison. If the run budget prevents adequate
    sampling, report the limitation instead of silently expanding it.
+   Set sampling and the decision rule before comparing. Retain earlier inconclusive batches
+   when changing the measurement method; do not report only a favorable rerun.
 6. **Does it matter?** Next to a micro result, measure the end-to-end path a consumer waits on,
    with realistic data sizes and concurrency. Report the micro result as a share of the whole.
    A helper taking 1% of a request can save at most 1% of its original duration.

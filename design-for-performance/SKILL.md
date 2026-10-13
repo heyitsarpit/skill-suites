@@ -5,7 +5,7 @@ description: >-
   Apply when scale or performance requirements affect representation and execution boundaries.
 disable-model-invocation: true
 metadata:
-  kind: principle
+  kind: procedure
 ---
 
 # Design for Performance
@@ -27,6 +27,8 @@ boundary crossings, and waits. State growth with input size and concurrency.
 For existing paths, measure queueing, locks, saturation, I/O, and dependency latency alongside
 computation. Separate successful and failed operations; identify the limiting cost.
 Label predicted costs as assumptions; use [prototype](../prototype/SKILL.md) for risky choices.
+Move nonessential work off the critical path only within freshness, deadline, and resource bounds.
+Report shifted latency separately from reduced total work.
 
 ## 3. Exploit workload structure
 
@@ -36,8 +38,7 @@ Use [work reduction](../work-reduction/SKILL.md) to discover and compose reducti
 Compare lifetime costs and retained resources against the workload and budgets.
 
 Read relevant domain guides below; follow the whole path when it spans domains.
-Return design constraints to [optimize-software](../optimize-software/SKILL.md) for optimization
-requests. When another workflow owns the work, return findings to that caller.
+Return design constraints to the calling workflow; resume its current phase.
 State why the strategy meets the workload and budgets; identify preconditions and alternatives.
 Review persistent formats, APIs, and deployment constraints early; they are costly to reverse.
 
@@ -74,5 +75,5 @@ Verify version-specific APIs and defaults before applying techniques.
 Return workload, budget, cost model, strategy, alternatives, guarantees, and verification.
 Separate results from hypotheses; keep small findings brief.
 Reconcile material commitments through [keep-intent-aligned](../keep-intent-aligned/SKILL.md).
-Use [to-spec](../to-spec/SKILL.md) for changed contracts; revisit them when workload or
-implementation changes.
+Return changed-contract proposals to the caller for Spec reconciliation.
+Revisit contracts when workload or implementation changes.

@@ -37,6 +37,8 @@ The marker does not override explicit human commitments.
 Later agents must not treat marked proposals as human-approved or beyond reconsideration.
 Remove the marker when the human accepts the proposal.
 
+## Reconcile records
+
 1. **Read the relevant commitments and prior evidence.** Verify material historical claims
    against current code and conditions; records may be stale or incomplete.
 2. **Compare before recording.** Separate an implementation defect from a missing contract,

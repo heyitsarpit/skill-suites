@@ -36,6 +36,7 @@ reporting a comparison. Keep the agreed target and run budget; this checklist au
    variation.
    Alternate baseline and candidate runs against drift.
    Collect profiles separately when their overhead distorts timing.
+   For reported failures, reproduce the target symptom and check relevant control workloads.
    Record a baseline and passing regression tests, then freeze the harness and sampling method.
 
 The script calculates and prints sample count, median, min/max, errors, work counts, and deltas.
@@ -54,7 +55,8 @@ Include the baseline revision, measurement commands, harness revision, and sensi
 Use supported `derives_from` and `satisfies` fields for Plan links.
 
 Append a dated `comment` after every attempt, including rejects and inconclusive results.
-Use the fields below; add the numeric summary only when an accepted slice is committed.
+Record numeric summaries for measured attempts, including uncommitted candidates.
+Identify an uncommitted snapshot by its base commit and saved patch.
 
 ```text
         comment 2026-10-07T12:00:00+05:30
@@ -84,12 +86,14 @@ Use the fields below; add the numeric summary only when an accepted slice is com
 3. **Compare.** Run the frozen harness against baseline and candidate, then run regression tests.
 4. **Keep or reject.** Keep only gains meeting the agreed measurement criterion.
    The change must preserve invariants and pass regression tests.
-   Review the diff and commit only the accepted change's files.
-   Otherwise preserve candidate evidence and remove only the attempt's changes.
-   Mark uncertain results inconclusive.
+   Review the diff. For an accepted result, commit only accepted files when authorized;
+   otherwise preserve the tested working state and patch without committing.
+   For rejected or inconclusive results, save evidence and the candidate patch, then remove only
+   this attempt's changes. An inconclusive result does not become the next baseline.
 5. **Record and repeat.** Append the ledger entry and validate the Task edits.
    Use the accepted result as the next baseline. Stop at the target or run limit.
 
 If progress is blocked, report the blocker and next useful observation.
-Report the scoped original baseline, final result, delta, attempt verdict counts, accepted commits,
+Report the scoped original baseline, final result, delta, attempt verdict counts, accepted
+revisions,
 remaining gap, and Task ledger location.

@@ -15,6 +15,8 @@ Begin once the goal and initial direction are clear, including when taking over 
 Design verification and diagnostics before substantial implementation.
 Explicit targets remove ambiguity and let an agent hillclimb toward the goal.
 
+## Apply during design
+
 1. **Define the target.** Translate goals into observable outcomes, invariants, failure conditions,
    and relevant resource budgets.
    Distinguish success, regression, failure, and inconclusive results.

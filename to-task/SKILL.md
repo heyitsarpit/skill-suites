@@ -12,8 +12,8 @@ metadata:
 
 Read the request, relevant Plans, and existing Epics and Tasks. Inspect code when needed.
 Reuse existing work and surface conflicting commitments. Leave technical planning to `to-spec`.
-Use [writing](../writing/SKILL.md) for prose and [workflow-cli](../workflow-cli/SKILL.md) for
-mechanics.
+Use [writing](../writing/SKILL.md) for prose. Before the first Task edit, read
+[workflow-cli](../workflow-cli/SKILL.md) for supported mechanics and reference syntax.
 
 ## Decompose and connect
 
@@ -21,7 +21,9 @@ mechanics.
    Each slice must be verifiable in its own right, in accordance with
    [design-for-verification](../design-for-verification/SKILL.md).
    Define its behavior, conditions, and acceptance evidence. Include missing diagnostic or check
-   tools.
+   tools. Name permitted write paths, executable checks, expected results, and evidence locations.
+   Resolve commands from project tooling; keep unavailable prerequisites explicit.
+   State independent review and delivery gates only where the agreed outcome requires them.
 2. Bound each slice for a fresh agent. Split broad deliverables without arbitrary layer-by-layer
    Tasks.
    Keep design gaps explicit and affected Tasks draft; do not invent implementation decisions.

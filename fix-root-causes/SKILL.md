@@ -11,7 +11,8 @@ metadata:
 
 # Fix Root Causes
 
-When debugging, trace the problem to its root cause and fix it there.
+When debugging, trace the problem to its demonstrated failure mechanism.
+For an authorized repair, fix that cause at its responsible owner or boundary.
 For material diagnosis findings in the spec workflow, apply
 [keep-intent-aligned](../keep-intent-aligned/SKILL.md): compare the cause with recorded commitments,
 keep reproduction and causal evidence in the Task, and route missing guarantees to design.

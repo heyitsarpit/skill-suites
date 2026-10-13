@@ -18,7 +18,7 @@ Read after the target-neutral Spec is implementation-ready and Effect is the cho
 | `rules.publication`      | the indivisible decision and state publication promised by the Spec — not a prescribed Effect primitive        |
 | `model` error            | expected recoverable failure in `E`; interruption and defects remain outside the domain-error channel          |
 | `composition.uses`       | data stays in arguments; contextual capabilities stay in `R`; `Layer` constructs, provides, and releases them  |
-| `tests`                  | Schema, transition, service, property, concurrency, and Layer integration tests as coverage requires           |
+| `tests`                  | Public-boundary checks for relevant contract outcomes under testing-policy                                     |
 
 An owner factory is ordinary TypeScript or Effect construction, not another framework type. It may close over a `Ref`, queue, scope, repository, or actor and is called at the boundary that owns its lifetime. `Context.Service` is narrower: it keeps a replaceable capability visible in `R` without threading it through intermediate calls; its `Layer` owns construction and release.
 

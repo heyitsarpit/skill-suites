@@ -3,7 +3,7 @@ name: to-spec
 description: >-
   Coordinate phase agents to develop and record technical contracts through Change Impact,
   Correctness, Composition, and Verify. Use to propose, update, or supersede a Spec from a request
-  and agreed Plans.
+  or implementation, diagnosis, and review findings, grounded in agreed intent.
 disable-model-invocation: true
 metadata:
   kind: procedure
@@ -19,19 +19,23 @@ Use [arena](../arena/SKILL.md) when independent candidates would help.
 Use [prototype](../prototype/SKILL.md) to settle uncertain behavior through an isolated experiment.
 Record the chosen shape and why alternatives lost in existing Spec prose.
 Revise affected sections when verification, review, or implementation exposes a design gap.
-When the same workaround recurs, reconsider the shape as if the new requirement existed from the
-start.
-Deliver the revised design incrementally; preserve agreed guarantees.
+When a requirement changes ownership, states, or contracts, reconsider the shape as if it existed
+from the start. Compare that shape with extending the current design. Reconsider recurring
+workarounds too. Preserve agreed guarantees; deliver the chosen shape incrementally.
 
 ## Goal
 
 Minimize new code through better architecture. Reuse or extend existing owners before creating new
 ones, so each change strengthens one system instead of adding parallel paths, duplicate authority,
-or speculative abstractions. Fewer lines are an outcome, never a reason to skip correctness.
+or speculative abstractions. Compare extending an existing owner with introducing another
+boundary. Prefer less coordination and ongoing complexity. Fewer lines never justify skipping
+correctness.
 
 ## Phase agents and iteration
 
-The coordinator delegates phases to agents and integrates their findings into one shared Spec.
+The coordinator integrates phase findings into one shared Spec.
+One owner may cover bounded revisions; delegate phase work when complexity warrants it.
+Obtain independent design review for consequential proposals before claiming their review complete.
 Phases name responsibilities; reuse agents across iterations rather than launching a fresh agent
 for each pass. Correctness and Composition can remain persistent coworkers.
 If delegation is unavailable, perform the phase responsibilities serially.
@@ -77,8 +81,9 @@ Update one Spec across these phases. Read [the complete example](references/exam
 for supported syntax and the final shape. Its paths and evidence descriptions are illustrative.
 Use only sections with something to record.
 
-Use [writing](../writing/SKILL.md) for prose and [workflow-cli](../workflow-cli/SKILL.md)
-for discovery, creation, metadata edits, relationships, formatting, and validation.
+Use [writing](../writing/SKILL.md) for prose. Before the first artifact edit, read
+[workflow-cli](../workflow-cli/SKILL.md) and the supported syntax example above.
+Keep discovery, creation, metadata edits, relationships, formatting, and validation in that owner.
 
 ## Read, create, or update
 
@@ -168,8 +173,9 @@ workflow check
 - Record independently verifiable requirements in must, with their precise provenance in source.
 - Surface unresolved conflicts between the request, Plans, Tasks, and existing Spec contracts.
   Pause affected design until authority is resolved; continue independent work.
-- Ask one question when an `unknown` or `ambiguous` blocks the model; otherwise record the smallest
-  reversible `assumption`.
+- Resolve technical unknowns with evidence or a prototype; keep unresolved obligations explicit.
+  Ask the human only for an unsettled objective-level choice or missing authority.
+  Record the smallest reversible `assumption` when safe.
 - Record missing terms or relationships under `open` as questions, brownfield mismatches, or risks.
   `spec-feedback` is a reasoning label, not a supported section.
 - Existing behavior that disagrees with a new requirement is a reuse supersession, not a source
@@ -270,6 +276,8 @@ accepted    explicitly reviewed and accepted; no open_by coverage obligations
 superseded  → link forward, never delete
 ```
 
+Record acceptance under the request's authority after required review and coverage resolution.
+Accepted status does not establish runtime proof or human approval of agent-proposed changes.
 The status belongs to the whole Spec, not individual sections. An accepted Spec stays maintained
 beside its code; merging code does not freeze it. Update mechanisms as implementation changes;
 reassess evidence when mechanisms change.
@@ -289,8 +297,9 @@ For whole-Spec replacement, record the successor in existing prose; do not inven
 
 ## Review
 
-The independent review agent checks the proposed Spec against sourced requirements, contracts,
-and recorded evidence. Apply "Select what matters": flag missing contracts for consequential code
-and unnecessary implementation detail. Internal visibility alone is not grounds for exclusion.
+The coordinator checks completeness and integrates findings. For consequential proposals, an
+independent reviewer satisfies the review gate; the authoring coordinator's own check does not.
+Check sourced requirements, contracts, and evidence. Apply "Select what matters": flag missing
+consequential contracts and unnecessary detail. Internal visibility is not grounds for exclusion.
 Return findings to the coordinator for another design iteration.
 Implementation review remains a separate read-only workflow against the Spec's contract guarantees.

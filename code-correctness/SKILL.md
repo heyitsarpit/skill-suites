@@ -5,7 +5,7 @@ description: >-
   Apply when designing or changing algorithms, shared state, failures, or resource lifetimes.
 disable-model-invocation: true
 metadata:
-  kind: principle
+  kind: procedure
 ---
 
 # Code Correctness
@@ -102,11 +102,15 @@ Resolve honestly. An attack is blocked only when a named mechanism prevents it â
 ## Deriving verification
 
 ```text
-invariant              -> random-sequence model test
-eventual completion    -> fairness / progress argument, tested the same way
+invariant              -> public-boundary sequence/property check
+eventual completion    -> fairness/progress argument; observe through the production boundary
 construction-only fact -> a construction-time or compile-time check
 ```
 
 Design targets and diagnostic evidence in accordance with
 [design-for-verification](../design-for-verification/SKILL.md).
+Apply [testing-policy](../testing-policy/SKILL.md) to executable checks.
 Keep liveness assumptions explicit; sampled executions alone do not prove eventual completion.
+
+Return owners, invariants, representation, contracts, enforcement, and verification targets
+to the calling phase.

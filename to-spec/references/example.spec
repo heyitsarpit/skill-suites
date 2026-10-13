@@ -1,7 +1,8 @@
 spec TransactionExecution
 status        proposed
 basis         illustrative adaptation of historical transaction execution behavior;
-              paths, budgets, and test declarations are examples, not observed evidence
+              paths, budgets, and test declarations are examples, not observed evidence;
+              executable checks use production public boundaries under testing-policy
 location      src/transactions/TransactionExecution.spec
 realized_by   EVM/executeTransaction.ts
               SVM/executeTransaction.ts

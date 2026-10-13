@@ -2,15 +2,18 @@
 
 ## Skill classification
 
-- Set `metadata.kind` to `principle` or `procedure` in each skill's frontmatter.
+- Set `metadata.kind` to `principle`, `procedure`, or `policy` in each skill's frontmatter.
 - Principles guide judgment across phases. Procedures describe a bounded method or workflow.
-- Procedures load relevant principles by path; keep each rule in its owning skill.
+- Policies define working standards and constraints. Apply them on relevant surfaces.
+- Procedures load relevant principles and policies by path; keep full rules in their owning skills.
+- The mode can name inlined or diffused principles without creating a skill for each one.
 
 ## Skill loading
 
 - Ship supporting skills with `disable-model-invocation: true` in `SKILL.md`.
 - Also set `policy.allow_implicit_invocation: false` in `agents/openai.yaml`.
-- Keep both settings in sync. Leave these restrictions off the future auto-mode router.
+- Keep both settings in sync. Leave these restrictions off the workflow-auto-mode conversational
+  mode.
 
 The first setting controls automatic selection in Claude Code, Pi, and Cursor.
 The second provides Codex's corresponding invocation policy.

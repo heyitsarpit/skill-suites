@@ -5,7 +5,7 @@ description: >-
   Apply when designing or changing module boundaries, interfaces, composition, or abstractions.
 disable-model-invocation: true
 metadata:
-  kind: principle
+  kind: procedure
 ---
 
 # Code Composition
@@ -125,6 +125,8 @@ step    = buildStep(call, gas)
 Each boundary hides *how* it implements its concern.
 The caller keeps ordering, branching, and retry/fallback policy visible.
 Don't add a helper only to remove repeated syntax.
+Before threading a signal through several boundaries, check whether existing ownership or another
+representation removes the need.
 Keep framework wiring mechanical; put domain transformations in framework-independent functions.
 
 ## 7. Put each fact in exactly one place
@@ -184,6 +186,7 @@ Split a protocol when its parts have independent responsibilities or lifetimes.
 ## 12. Review each boundary
 
 ```text
+depth        does the surface hide a coherent capability, or expose stages callers must coordinate?
 replacement  can the implementation change without changing callers?
 knowledge    does the caller know anything only the implementation needs?
 control      did the boundary take away ordering/branching the caller needed?
@@ -219,3 +222,6 @@ then resume against the owner's public operations.
 
 Apply [code-correctness](../code-correctness/SKILL.md) to establish the new owner's invariants,
 operations, and lifetime before composition resumes.
+
+Return boundaries, protocols, contracts, dependencies, and unresolved ownership
+to the calling phase.
