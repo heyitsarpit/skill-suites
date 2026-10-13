@@ -10,8 +10,8 @@ metadata:
 
 # Hillclimb
 
-Coordinate sustained attempts toward one agreed metric. Receive the run contract, graph, tooling,
-owned state, and limits. Apply [coordination-policy](../coordination-policy/SKILL.md).
+Coordinate sustained attempts toward one agreed metric. Apply
+[coordination-policy](../coordination-policy/SKILL.md).
 Use [the experiment method](references/experiment.md) for each substantive role.
 
 1. Assign the experiment author to reproduce the workload and propose the metric, target,
@@ -33,6 +33,5 @@ Use [the experiment method](references/experiment.md) for each substantive role.
 Reuse compatible experiment/executor/record duties explicitly. Assign required checking
 independently.
 Return contract changes through [keep-intent-aligned](../keep-intent-aligned/SKILL.md). Repeated
-failed
-premises go to the investigator using [attack-the-premise](../attack-the-premise/SKILL.md).
+failed premises go to the investigator using [attack-the-premise](../attack-the-premise/SKILL.md).
 Return original/final metric, attempt counts, current verdict, revisions, ledger, and remaining gap.

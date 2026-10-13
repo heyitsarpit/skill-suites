@@ -11,10 +11,10 @@ metadata:
 
 # To Spec
 
-Coordinate a consequential contract design. Use the supplied scope, commitments, graph, tool
-invocation, and project root. Apply [coordination-policy](../coordination-policy/SKILL.md).
-Reuse settled design and valid evidence. A bounded direct revision can use one assigned author;
-required independent review still needs another actor.
+Coordinate consequential contract design using
+[coordination-policy](../coordination-policy/SKILL.md).
+Reuse settled design. A bounded direct revision can use one author.
+Consequential proposals require a checker independent of their authors.
 
 ## 1. Assign needed roles
 
@@ -27,9 +27,7 @@ required independent review still needs another actor.
 | Verification designer | Observable checks, attacks, diagnostics, coverage |
 | Spec checker | Completeness and current design verdict |
 
-The calling coordinator routes these assignments; it does not author or check the Spec.
-Reuse compatible specialist/author duties explicitly. Give each assignment its relevant inputs,
-method, write scope, and return boundary. One Spec author controls shared writes.
+One Spec author controls shared writes; reuse compatible specialist duties explicitly.
 
 ## 2. Develop and reconcile
 
@@ -58,7 +56,6 @@ Changed project decisions go to the conversation/Plan owner through
 
 Assign [Spec checking](references/spec-checker.md) on the finalized snapshot. Route issues to their
 named author/designer. Recheck affected gates after edits. Required unresolved review remains open.
-The coordinator advances on a current passing verdict, not its own completeness judgment.
 The assigned Task writer records implementation/verification work through
 [to-task](../to-task/SKILL.md).
 Return Spec locations, snapshot, provenance, current verdict, unresolved obligations, and next work.
@@ -66,5 +63,3 @@ Return Spec locations, snapshot, provenance, current verdict, unresolved obligat
 ## Goal
 
 Minimize new code through coherent architecture. Fewer lines never justify weaker correctness.
-The full field/format method and example remain with the Spec author; coordinators do not load them
-merely to dispatch a phase.

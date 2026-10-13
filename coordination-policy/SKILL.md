@@ -10,52 +10,46 @@ metadata:
 
 # Coordination policy
 
-Coordinators run the pipeline. Authors produce artifacts; checkers judge them; integrators combine
-outputs; record writers maintain assigned records. Assign each needed duty before dispatch.
-A role is a responsibility, not another mandatory agent. Reuse compatible duties explicitly.
-Preserve required independence from the artifact's authors. A coordinator does not become a missing
-specialist, writer, integrator, or checker by default.
+## Assign work
 
-## Disclose by assignment
+- Coordinator: dispatch, monitor, route failures, advance gates.
+- Author/executor: produce artifacts. Integrator: combine outputs. Record writer: update records.
+- Checker: judge artifacts and evidence; return findings. Authors repair artifacts.
+  Checkers do not edit reviewed artifacts or weaken expectations.
+  Keep required checking independent of authors.
+- Assign each needed duty; reuse compatible roles explicitly. Coordinators do no specialist work.
 
-The coordinator reads the selected playbook and its phase contracts. A specialist receives its
-role, phase, objective, relevant decisions, method, inputs, scope, acceptance, budget, and return
-boundary. Pass applicable principles and policies, including inlined rules. Do not pass the whole
-mode or unrelated workflows by default. Preserve rationale, dependencies, and uncertainty needed
-for judgment; a narrow instruction without those facts is an incomplete brief.
+## Disclose only what the role needs
 
-Setup establishes missing tools, invocation, project root, capabilities, assignments, and limits.
-Planning/design owners establish applicable commitments and checks. Leaves use these supplied
-facts. Read conditional references only when their subject applies.
+- Coordinator reads the selected playbook. Specialists read their method and applicable references.
+- Brief each role with its objective, phase, inputs, decisions, rationale, scope, checks, budget,
+  and return shape. Include relevant principles, dependencies, and unresolved questions.
+- Setup supplies tooling, invocation, project root, capabilities, assignments, and limits.
+  Planning/design supplies commitments and checks. Leaves use these facts; retain local guards.
 
-## Operate gates
+## Advance on checked evidence
 
-Checkers inspect the real artifact and relevant evidence, not only worker summaries. Their verdict
-names scope, revision, conditions, passed/failed claims, remaining gaps, and evidence locations.
-The coordinator checks receipt presence, assignment identity, and current gate status. Release
-consumers only after required current verdicts pass. Route substantive disputes to the checker or
-specialist; do not replace a failed gate with the coordinator's confidence.
-Assign integration when outputs need combining, then check the combined artifact. An author's
-self-check is evidence, not an independent verdict. Required independence cannot be simulated by
-switching role names in one agent.
+- Checker inspects artifacts and evidence; returns scope, revision, conditions, verdict, gaps,
+  and evidence locations.
+- Coordinator checks receipt identity and currency; advances only on required passing verdicts.
+- Check combined artifacts after integration. Self-checks do not satisfy required independent gates.
 
 ## Route failures
 
-Tool/model/delegation failures return to setup or the coordinator. Product defects return to the
-executor. Contract gaps return to design. Evidence gaps return to the checker/runtime operator.
-Missing authority or unresolved objective choices return to the conversation owner.
-Leaves retain local operational invariants: input boundaries, stable IDs, unrelated-work
-preservation, real assertions, partial-write reconciliation, and owned-resource cleanup.
-A leaf reports a broken prerequisite; it does not bootstrap tools, widen authority, or reload the
-root workflow. Reopen only decisions invalidated by actual findings.
+| Failure | Return to |
+|---|---|
+| Tool, model, delegation | Setup/coordinator |
+| Product defect | Executor |
+| Contract gap | Designer |
+| Evidence gap | Checker/runtime operator |
+| Authority or objective conflict | Conversation owner |
+
+Leaves report broken prerequisites. Reopen only decisions invalidated by findings.
 
 ## Direct entry and small work
 
-An explicitly invoked method can run without auto-mode. The conversation agent binds its role,
-scope, inputs, and endpoint; use narrow setup for missing prerequisites before entering the method.
-A direct specialist can do its assigned work. A pipeline coordinator delegates substantive work.
-Obvious conversational skills need no role table, bootstrap, or artificial hierarchy.
-
-Select serial execution or reduced staffing upstream when needed and permitted. Keep duties and
-report lost independence; a required independent gate remains blocked. Do not repeat fallback
-policy in every leaf. Omit phases without relevant obligations; reuse valid evidence.
+- Direct invocation binds a specialist role, scope, inputs, and endpoint; establish missing
+  prerequisites through narrow setup. Conversational skills need no role declaration.
+- Select permitted serial execution or reduced staffing upstream. Report lost independence;
+  required independent gates remain blocked.
+- Omit irrelevant phases; reuse valid evidence. Keep fallback policy here, not in every leaf.

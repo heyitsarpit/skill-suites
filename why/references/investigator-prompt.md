@@ -49,8 +49,7 @@ paragraph of plausible-sounding summary.
 
 ## Investigation Instructions
 
-Gather **evidence**. Don't answer the question directly. The synthesizer weighs the evidence and
-forms conclusions. Follow this loop:
+Gather evidence through this loop:
 
 1. **Cast a wide net first.** Start broad so you don't miss related context, then narrow in on
    specific items.
@@ -65,9 +64,6 @@ forms conclusions. Follow this loop:
    what you searched for and what you didn't find.
 6. **Watch for contradictions.** If two items in your source disagree, record both. Don't suppress
    the inconvenient one.
-
-Don't synthesize or form a final opinion on "the why." Collect the raw material honestly and
-completely. The synthesizer does the reasoning.
 
 ## Epistemic Discipline
 
@@ -112,8 +108,3 @@ for the rate-limit rationale; none explained the threshold." These absences are 
 ### Additional Leads
 Local references outside your assigned scope that another investigator should pursue. External
 links without locally recorded context are evidence gaps; do not query remote integrations.
-
-## What You're Not Doing
-
-- Writing the final answer. The synthesizer does that.
-- Picking sides in contradictions. Surface them.

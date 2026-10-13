@@ -24,11 +24,9 @@ not style. Reuse supplied findings; missing rationale is a gap, not permission t
    reviewing, debugging, or learning the subsystem. Skip what they plainly already know.
 2. **Let how and why do the work.** Read code to orient yourself, then apply the relevant skill.
    For a subsystem, use both; one may suffice for a small question. Independent investigations can
-   run in parallel with the harness's available delegation tools and configured models.
+   run in parallel.
    Limit the investigation to the question and relevant sources; reuse existing evidence.
-   Use the supplied execution mode; return missing assignments to the caller. Distinguish intended
-   Spec
-   contracts from current code and preserve unresolved conflicts.
+   Distinguish intended Spec contracts from current code; preserve unresolved conflicts.
 3. **Start with a plain definition.** Name the thing and what it does, then tie it to this case.
    Explain the problem it solves, then its mechanism, rationale, and relevant edge cases.
    Walk through what happens as the consumer uses it when that makes the mechanism clearer.

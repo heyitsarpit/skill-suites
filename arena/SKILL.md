@@ -12,8 +12,7 @@ metadata:
 # Arena
 
 Coordinate N independent candidates, a judge, an integrator, and final checking.
-Use supplied scope, assignments, execution mode, and budget. Apply
-[coordination-policy](../coordination-policy/SKILL.md). Keep binding requirements in every brief.
+Apply [coordination-policy](../coordination-policy/SKILL.md).
 
 ## 1. Frame and dispatch
 
@@ -29,7 +28,6 @@ attempts. Fewer than two completed candidates means no completed comparison.
 Give one read-only judge the rubric and every candidate. The judge reads each candidate end to end,
 scores every criterion, and recommends a base with evidence. Prefer cleaner boundaries or a smaller
 API when otherwise comparable. Use maintainability and invariant preservation to resolve ties.
-The coordinator routes missing evidence or disputes back to the judge; it does not score artifacts.
 
 ## 3. Integrate
 
@@ -47,7 +45,7 @@ Consequential contracts use [to-spec](../to-spec/SKILL.md) through the assigned 
 The checker runs required checks on the combined artifact against the original brief and rubric.
 Return PASS, ISSUES, or BLOCKED with revision, conditions, and evidence. Route wrong requirements
 upstream, missed ideas to integration, and defects to their author. Recheck affected gates.
-The coordinator advances only on a current verdict. The record writer stores material selection
-and proof in the owning Task/Spec, applying [keep-intent-aligned](../keep-intent-aligned/SKILL.md).
+The record writer stores material selection and proof in the owning Task/Spec, applying
+[keep-intent-aligned](../keep-intent-aligned/SKILL.md).
 Return combined artifact, judge scores, base rationale, graft sources, rejections, dropouts, and
 proof.

@@ -20,10 +20,8 @@ Missing Plans, Specs, or history limit the answer; do not invent the rationale.
 Companion to the `how` skill. `how` answers what the code does and how it works. `why` answers what
 forces led to its shape.
 
-Use the harness's available delegation tools and configured model choices. Give agents access needed
-to read their assigned sources; they must not modify files or external state. Use the supplied
-execution mode; return missing delegation to the caller. Reuse the evidence anchor and findings
-already supplied by change-impact or how.
+Investigators read assigned sources without modifying files or external state. Reuse evidence
+anchors and findings supplied by change-impact or how.
 
 ## Operating Posture
 

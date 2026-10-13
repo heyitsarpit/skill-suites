@@ -11,10 +11,7 @@ metadata:
 
 # Execute Task
 
-Coordinate one bounded Task using supplied scope, environment, graph, tool invocation, and base.
-Apply [coordination-policy](../coordination-policy/SKILL.md). The coordinator routes work; assigned
-specialists design, build, check, and record it. No extra manager is required for one coherent
-slice.
+Coordinate one bounded Task using [coordination-policy](../coordination-policy/SKILL.md).
 
 ## 1. Establish readiness
 
@@ -22,8 +19,8 @@ The assigned designer matches the request to a Task and its relevant Plan/Spec c
 Inspect Task blockers and current Git/base/dirty state. Resolve required prerequisites and account
 for existing work before implementation dispatch; a matching Task alone is not ready work.
 If none matches, ask the Task writer to use [to-task](../to-task/SKILL.md); never substitute
-unrelated
-ready work. The designer uses [change-impact](../change-impact/SKILL.md) for unresolved boundaries.
+unrelated ready work. The designer uses [change-impact](../change-impact/SKILL.md) for unresolved
+boundaries.
 
 For small impact with unchanged contracts and settled assumptions, reuse design and proceed.
 Otherwise route consequential gaps through [to-spec](../to-spec/SKILL.md) before affected code.
@@ -36,14 +33,12 @@ Give the implementer [its method](references/implementer.md), the matching Task,
 cause/repro findings, write paths, exact base, and checks. Give consumers actual upstream results.
 The implementer writes the patch and self-checks; an integration owner handles substantive shared
 assembly when needed. One writer owns each shared artifact or Git topology operation.
-Return defects to implementation and contract gaps to design. Repeated failed premises use
+Repeated failed premises use
 [attack-the-premise](../attack-the-premise/SKILL.md) through the assigned investigator.
 
 ## 3. Check and record
 
 Assign [Task acceptance checking](references/task-checker.md), reusing current scoped evidence.
-Declare independence where required. The coordinator releases consumers only on current passing
-verdicts and accounts for outstanding gates; it does not judge the artifact itself.
 The assigned record writer stores findings, snapshot, commands, conditions, verdict, and status in
 that Task using [workflow-cli](../workflow-cli/SKILL.md). Format and validate the record.
 Apply [keep-intent-aligned](../keep-intent-aligned/SKILL.md) to material commitment/evidence

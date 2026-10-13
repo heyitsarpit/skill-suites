@@ -20,12 +20,11 @@ together. Reuse existing findings; use how or why only for missing facts affecti
 
 Trace behavior beyond caller lists to find risks a symbol search cannot show.
 
-## Don't trust your own writeup
+## Prove pivotal facts
 
-A change-impact writeup that sounds right is worthless. It reads as convincing whether or not it's
-true. Find the one or two facts the assessment depends on and prove them by running existing code
-where possible. Before implementation exists, separate established facts from future obligations;
-do not build speculative code merely to make the assessment look proven.
+Prove the one or two facts the safety assessment depends on by running existing code where possible.
+Before implementation exists, separate established facts from future obligations.
+Do not build speculative code merely to claim proof.
 
 ### How sure are you
 

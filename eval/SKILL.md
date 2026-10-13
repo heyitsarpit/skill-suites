@@ -11,10 +11,8 @@ metadata:
 
 # Evaluate agent behavior
 
-Coordinate realistic blinded trials and evidence-based judgment. Use supplied assignments,
-workspace isolation, execution mode, and budget. Apply
-[coordination-policy](../coordination-policy/SKILL.md). This procedure returns a recommendation;
-it does not automatically promote guidance.
+Coordinate blinded trials using [coordination-policy](../coordination-policy/SKILL.md).
+Return a recommendation; do not automatically promote guidance.
 
 ## 1. Design the experiment
 
@@ -44,7 +42,7 @@ available; disclose its limits. Require per-criterion scores, evidence, and unre
 The outcome checker reads every output end to end, reruns outcome checks, and inspects decisive
 activity. Resolve disagreements against artifacts with the judge. Distinguish product quality from
 following the intended method. Assess claimed differences through
-[explain-the-number](../explain-the-number/SKILL.md). A coordinator does not repeat these judgments.
+[explain-the-number](../explain-the-number/SKILL.md).
 The judge and outcome-checker duties can share an independent owner when coverage remains adequate.
 
 ## 4. Hand back

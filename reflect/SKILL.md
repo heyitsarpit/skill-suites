@@ -34,10 +34,7 @@ Only reusable working-method lessons become skill proposals.
 
 ### 2. Review through three lenses
 
-Spawn three independent reviewers using the harness's available delegation tools and configured
-model choices. Give them read access to the transcript and referenced local context, without
-permission to edit files or external state. Use the supplied execution mode; report unavailable
-independent coverage to the caller.
+Spawn three independent read-only reviewers with the transcript and referenced local context.
 
 | Lens      | Prompt template                                           |
 |-----------|-----------------------------------------------------------|
@@ -52,7 +49,7 @@ Reviewers return findings; they do not apply them.
 
 Give one synthesizer [synthesizer.md](references/synthesizer.md), the full reviewer outputs,
 and read access needed to spot-check citations and target skills. It returns Accepted / Rejected /
-Backlog. Use the supplied execution mode; do not return synthesis work to a coordinator.
+Backlog.
 Project findings in Backlog name the affected record and unresolved implication, without being
 treated as accepted skill edits or automatically written to that record.
 
@@ -63,8 +60,7 @@ guidance.
 ### 4. Check structural enforcement
 
 The assigned learning checker assesses Accepted. Move an item to Backlog when a lint, script, flag,
-or runtime
-check would enforce it more reliably. Use
+or runtime check would enforce it more reliably. Use
 [encode-lessons-in-structure](../encode-lessons-in-structure/SKILL.md).
 
 ### 5. Apply approved changes

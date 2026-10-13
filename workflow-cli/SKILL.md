@@ -6,10 +6,8 @@ metadata:
   kind: procedure
 ---
 
-Use the supplied CLI invocation and project root. Substitute that invocation for `workflow` below.
-Use operation help for syntax. Return missing invocation/root or execution failures to the caller;
-setup owns installation and launcher discovery.
-Run from the supplied root, or pass `--root DIR`.
+Run `workflow --help` first. Use command help for syntax.
+Run from the repository root, or pass `--root DIR`.
 
 Read files for prose and surrounding syntax. Query the CLI for readiness and relationships.
 Read Plans directly. Plan objects and Spec bodies require direct edits.

@@ -1,13 +1,10 @@
 # Author the Spec
 
-You are the assigned Spec author. Use supplied requirements, phase findings, target revision,
-write scope, and CLI invocation. Own intake, shared Spec edits, and source reconciliation.
-Return conflicts to the assigned design specialist or conversation owner; do not invent decisions.
+Own intake, shared Spec edits, and source reconciliation.
 
 Use [writing](../../writing/SKILL.md) for prose. Before the first artifact edit, read
 [workflow-cli](../../workflow-cli/SKILL.md) and the [complete syntax example](example.spec).
 The example covers full fields and their supported order; its paths and evidence are illustrative.
-Keep discovery, creation, metadata edits, relationships, formatting, and validation in that owner.
 
 ## Read, create, or update
 

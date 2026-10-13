@@ -1,8 +1,6 @@
 # Run the assigned experiment
 
-Receive the run contract, assignments, tooling, owned resources, and current revision. Read only
-your role sections and their shared run/measurement contract. Required independent checking cannot
-be supplied by the attempt author. Return missing prerequisites to the coordinator.
+Read your role sections and the shared run/measurement contract.
 
 ## Establish the run: experiment author
 
@@ -87,5 +85,4 @@ Identify an uncommitted snapshot by its base commit and saved patch.
 
 If progress is blocked, report the blocker and next useful observation.
 Report the scoped original baseline, final result, delta, attempt verdict counts, accepted
-revisions,
-remaining gap, and Task ledger location.
+revisions, remaining gap, and Task ledger location.
