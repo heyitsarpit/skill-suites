@@ -48,21 +48,22 @@ to Step 3.
 
 ## Step 2b. Direct Explain (simple questions)
 
-Use one explainer agent that explores and explains in one pass.
+The current owner may explore and explain in one pass; no separate explainer is required.
 
-Build its prompt from `references/explainer-prompt.md` without the explorer-findings section. Go to
-Step 4.
+For a requested explanation, use `references/explainer-prompt.md` without explorer findings.
+For bounded internal findings, return relevant facts to the caller and stop.
+Otherwise go to Step 4.
 
 ## Step 3. Synthesize (complex questions only)
 
-Once all explorers have returned, give one explainer agent their findings to synthesize.
-
-Build its prompt from `references/explainer-prompt.md` with every explorer's findings filled in.
+For a requested explanation, give one explainer the completed findings and
+`references/explainer-prompt.md`. Include every explorer's findings.
+For bounded internal findings, return them to the caller and stop without an explainer.
 
 ## Step 4. Present
 
-Present the explainer's output to the user. Light edits for clarity or context from the conversation
-are fine. Do not substantially rewrite it.
+For direct invocation, present the explanation with light edits for clarity or context.
+For a caller-requested explanation, return it to that caller; the caller owns the combined answer.
 
 ## Output Format
 

@@ -22,6 +22,7 @@ Apply [testing-policy](../testing-policy/SKILL.md) to the boundary exercised.
    List entry points, actions, expected results, and prerequisites.
    Limit ordinary checks to affected behavior; declare broader audit coverage explicitly.
    For audits, also read the feature index and relevant source; identify missing or stale recipes.
+   Whole-index audits cover every indexed feature; targeted audits name the uncovered remainder.
 2. **Establish readiness.** Name owned scratch directories for test state and captured evidence.
    Run documented setup commands against owned test resources.
    Verify identity, build, environment, authentication, migrations, and seeds required by each path.
@@ -42,7 +43,8 @@ Apply [testing-policy](../testing-policy/SKILL.md) to the boundary exercised.
    Remove only owned processes, temporary state, and scaffolding, including after failures.
    Confirm evidence survives. Report pass, fail, blocked, or unexercised for each path.
    Include revision, run conditions, and evidence file links.
-   Record acceptance and evidence links in the existing Task; otherwise return them to the caller.
+   Update an existing Task only within the assigned write scope and record ownership.
+   Otherwise return acceptance evidence to the caller or assigned Task writer.
 
 | Discrepancy                                 | Action                                        |
 |---------------------------------------------|-----------------------------------------------|

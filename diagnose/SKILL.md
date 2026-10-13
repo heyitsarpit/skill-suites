@@ -24,12 +24,14 @@ Skip live reproduction and follow that method; return its findings through step 
 State expected behavior, observed behavior, the consumer's action path, and their discriminating
 final states. Read relevant contracts, Git state, existing fixes, and supplied evidence.
 Name the revision, build, environment, input data, scope, and investigation budget.
-If a plausible fix already exists, compare its behavior with the failing baseline before proposing
-another repair.
+In live mode, compare a plausible existing fix with the failing baseline before proposing a repair.
+Artifact-only mode compares supplied captures; missing live evidence remains a named limitation.
 
 ## 2. Reproduce
 
-Use the project's verifier or real consumer interface. Confirm the setup before driving the path.
+Use the project's verifier or real consumer interface. Confirm setup before driving the path.
+Use owned or explicitly authorized targets for side effects; otherwise observe read-only or report
+blocked.
 Retain exact inputs, commands or actions, and the observed final state.
 Reset only owned test state when repeatability matters; never reset the user's state to force a
 repro.
@@ -47,6 +49,7 @@ For performance failures, apply [design-for-performance](../design-for-performan
 to workload costs and waiting; verify measured comparisons through
 [benchmark-checklist](../benchmark-checklist/SKILL.md).
 
+For artifact-only diagnosis, use capture queries; propose live probes without running them.
 List plausible causes and an observation that would distinguish them.
 Choose the cheapest discriminating probe; state predicted observations before running it.
 Use isolated probes, state inspection, or temporary instrumentation in a disposable copy.
@@ -60,13 +63,13 @@ Stop at a demonstrated cause or the investigation budget; an inconclusive probe 
 
 Return reproduction status, expected and observed states, revision and conditions, causal evidence,
 refuted alternatives, remaining uncertainty, and one bounded repair direction or next probe.
-For an existing fix, replay the same path under comparable conditions and observe the expected
-state.
+In live mode, replay an existing fix on the same path under comparable conditions.
+In artifact-only mode, report what the capture establishes and any live check still needed; do not
+run that check.
 Report material setup differences; do not treat an unrelated passing check as proof.
 Clean up only owned processes, instrumentation, and test state; preserve useful evidence.
 
 For material findings, apply [keep-intent-aligned](../keep-intent-aligned/SKILL.md).
 Return evidence to the owning Task's procedure; direct questions need no new workflow artifacts.
-Requested repairs enter [execute-task](../execute-task/SKILL.md) with this evidence.
-Consequential contract gaps enter [to-spec](../to-spec/SKILL.md); objective conflicts return to the
-human.
+Return repair evidence and contract gaps to the caller for its next authorized phase.
+For a standalone diagnosis, return findings only; objective conflicts remain with the human.

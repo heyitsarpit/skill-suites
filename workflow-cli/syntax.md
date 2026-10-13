@@ -4,6 +4,7 @@ These examples demonstrate syntax, not project decisions or completed verificati
 Use spaces for indentation. Preserve existing IDs when editing.
 Plans live at `workflow/plans/ID.plan`. Tasks live inside `workflow/tasks/EPIC/PHASE.task`.
 An ID mentioned in another file can be a citation. Read the owning record before editing.
+Task references use `@task.Epic.Task`; omit the phase ID even when the file lives in a phase folder.
 
 ## Plan
 
@@ -23,7 +24,9 @@ Link a Task to an existing outcome with `satisfies`: `@task.Example.T1` to `@pla
 ## Proposed Spec
 
 For `create spec --file body=PATH`, supply only sections below the metadata header.
-Edit body sections directly after creation.
+Edit body sections directly after creation. Preserve the supported example's section order.
+Use each operation field once; put multiple guarantees in its indented text block.
+Every coverage row needs `enforced_by`, including proposed mechanisms; retain unresolved `open_by`.
 
 ```text
 spec Example

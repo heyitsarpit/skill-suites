@@ -13,5 +13,6 @@ Use supplied paths or existing project discovery; no Plan or Spec is required to
   [code archaeology](sources/code-archaeology.md) for commands and pitfalls.
 
 Read only the evidence needed for the question. For defensive code, also use
-[incident context](sources/incident-postmortem.md). Report missing local evidence without searching
-external integrations or creating replacement documents.
+[incident context](sources/incident-postmortem.md). Report missing local evidence without creating
+replacement documents.
+For requested or directly linked connected sources, use [the remote guide](remote-sources.md).

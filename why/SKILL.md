@@ -1,7 +1,7 @@
 ---
 name: why
 description: >-
-  Investigate why existing software or a decision took its current shape using local Plans,
+  Investigate why existing software or a decision took its current shape using Plans,
   Specs, Task records, documentation, comments, and Git history. Return cited rationale,
   inferences, and gaps. Use how for runtime behavior.
 disable-model-invocation: true
@@ -11,7 +11,9 @@ metadata:
 
 # Why
 
-Investigate the motivation and intent behind code or decisions using local development sources.
+Investigate the motivation and intent behind code or decisions using development evidence.
+Start with local sources. For requested or directly linked connected evidence, use
+[the remote source guide](references/remote-sources.md) and return cited findings to this workflow.
 Direct invocation returns an answer without entering planning or creating workflow artifacts.
 Missing Plans, Specs, or history limit the answer; do not invent the rationale.
 
@@ -97,8 +99,9 @@ Spot-verify citations against local files and history; do not rewrite uncertaint
 
 ## Step 5. Present
 
-Take the synthesizer's output and present it to the user. You may lightly edit for clarity or add
-context from the conversation, but **do not rewrite the confidence language**.
+For direct invocation, present the answer with light edits for clarity or context.
+For another skill, return cited findings and confidence analysis to that caller.
+The caller owns the combined answer. Preserve confidence language in both cases.
 
 ## Output Format
 

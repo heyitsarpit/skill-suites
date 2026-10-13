@@ -44,7 +44,9 @@ requirements, and inference rules to every claim.
 
 ## Output Format
 
-Write the output for the user. Adapt sections to the question; keep confidence separation intact:
+For a user-facing answer, use the sections below as applicable.
+For bounded caller evidence, return relevant cited findings and confidence analysis.
+Preserve confidence separation in both cases:
 
 ---
 
