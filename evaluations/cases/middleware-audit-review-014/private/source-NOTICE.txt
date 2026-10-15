@@ -1,3 +1,0 @@
-Private inspiration: Hono, Yusuke Wada and Hono contributors, 2021-present.
-https://github.com/honojs/hono at 588ec13fa68ea44fed1b5e1b503341db2bf09d70.
-MIT license retained in source-LICENSE.txt. Public artifacts are independently authored adaptations.

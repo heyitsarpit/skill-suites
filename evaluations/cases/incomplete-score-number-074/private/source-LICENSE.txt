@@ -1,6 +1,0 @@
-Independently authored evaluation fixture license
-
-Copyright (c) 2026 Arpit. Permission is granted to use, copy, modify and distribute these
-independently authored fictional fixtures with this notice. Provided without warranty.
-This grant covers this case's original public request, anchors and grading artifacts only.
-It does not assert a license for the local trial protocol, which is referenced but not copied.

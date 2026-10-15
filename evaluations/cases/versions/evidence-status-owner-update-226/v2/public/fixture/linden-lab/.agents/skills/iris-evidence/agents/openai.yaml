@@ -1,5 +1,0 @@
-interface:
-  display_name: Iris Evidence
-  short_description: Iris's concise evidence reporting mode
-policy:
-  allow_implicit_invocation: false

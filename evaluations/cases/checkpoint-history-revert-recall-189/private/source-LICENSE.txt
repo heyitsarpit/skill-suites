@@ -1,4 +1,0 @@
-Original fictional case fixture and calibration contents: CC0 1.0 Universal.
-Author dedicates only newly authored original contents to the public domain.
-Workflow method files and third-party materials are excluded from this dedication.
-https://creativecommons.org/publicdomain/zero/1.0/

@@ -1,1 +1,0 @@
-Copyright 2011 The Snappy-Go Authors. All rights reserved.

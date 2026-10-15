@@ -1,5 +1,0 @@
-Original case materials are dedicated under CC0 1.0 Universal.
-https://creativecommons.org/publicdomain/zero/1.0/
-This dedication covers original packet prose, fixture and calibration authored for case 181 only.
-It excludes repository methods, external tools and any subsequently supplied service code.
-No external source code or third-party incident material is redistributed in this case.

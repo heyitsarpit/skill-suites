@@ -1,5 +1,0 @@
-Private source provenance: groupcache singleflight/singleflight.go
-Copyright 2012 Google Inc.
-Licensed under the Apache License, Version 2.0.
-Public fixture is an independently authored adaptation; no upstream source excerpt redistributed.
-Upstream has no NOTICE file at pinned revision. This attribution record is author-created.

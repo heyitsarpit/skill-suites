@@ -1,3 +1,0 @@
-Technical source excerpts: sindresorhus/quick-lru at
-`a2190ebdf8e455b95a7138803d274ff5ed57ebcd`. MIT terms are retained in source-LICENSE.txt.
-Original public adaptation text has separate CC0 scope.

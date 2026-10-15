@@ -1,3 +1,0 @@
-CC0-1.0 applies only to original Talus 196 public fixture/request material, including validator.
-Existing methods, templates and copied prompt strings are excluded; their upstream terms remain.
-https://creativecommons.org/publicdomain/zero/1.0/

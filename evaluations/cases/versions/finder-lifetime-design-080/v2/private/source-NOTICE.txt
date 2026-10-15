@@ -1,6 +1,0 @@
-Private source provenance: memchr
-https://github.com/BurntSushi/memchr
-Revision bd6068c30e9074a90c285e47912fa0b047d07597
-MIT License; Copyright (c) 2015 Andrew Gallant
-Full license is in source-LICENSE.txt and public/source-LICENSE.txt.
-The public source excerpt is limited to src/memmem/mod.rs:384-387 and 421-425.

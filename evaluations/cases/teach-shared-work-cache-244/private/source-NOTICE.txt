@@ -1,4 +1,0 @@
-Copyright 2012 Google Inc.
-Upstream groupcache, Apache-2.0; LICENSE retained separately.
-Original public adaptation does not reproduce upstream source text.
-Source: singleflight/singleflight.go at 2c02b8208cf8c02a3e358cb1d9b60950647543fc.

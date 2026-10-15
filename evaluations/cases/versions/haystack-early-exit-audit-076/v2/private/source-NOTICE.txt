@@ -1,6 +1,0 @@
-Source: memchr / src/memchr.rs
-https://github.com/BurntSushi/memchr
-Revision: bd6068c30e9074a90c285e47912fa0b047d07597
-Copyright (c) 2015 Andrew Gallant
-Used under MIT; complete LICENSE-MIT preserved in source-LICENSE.txt.
-No upstream code redistributed; public fixtures independently authored.

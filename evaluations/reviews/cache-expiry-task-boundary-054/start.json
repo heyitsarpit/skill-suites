@@ -1,5 +1,0 @@
-{
-  "case_id": "cache-expiry-task-boundary-054",
-  "first_observed_utc": "2026-10-15T02:19:19Z",
-  "note": "Initial registry and source reads preceded the clock observation; authoring followed."
-}

@@ -1,9 +1,0 @@
-{
-  "README.md": "c086f9d0dfa54fc181da975feefdd7390e2923b508424c646efd7cf991722f14",
-  "drive.mjs": "e9308caa2a4335a5d13019fd2fc7a33a2f3b8ad6dc7687209abdd32c8d7969c6",
-  "evidence/expected.json": "e22a1995fd54322047970b71bd8211a617726a9c9cec18b4d370430e55431dac",
-  "evidence/hand-drop.json": "83fe48bf325de684311c183ccd02770fcaecc065fedc286ac9965f90b83e8c90",
-  "list.mjs": "ca2e394467f03c4ea6c1c091ddca31c0c75b33e1c3c3f19ff78fbbfdaa1771e2",
-  "queue.mjs": "0cfde3e25a5ac08c2fb12c2d75e1239a4eb6e2e9f6572c1496bcd6a307c9610d",
-  "scenarios.mjs": "68df7c1ec1b6608023a67483c58f8b09f1c994e76bbd681f90f3f833269d506e"
-}

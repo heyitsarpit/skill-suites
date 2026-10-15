@@ -1,7 +1,0 @@
-S1: https://github.com/golang/snappy
-Revision 9ae09f520e93143c782aa6088d18a5e300c69dd0.
-Copyright 2011 The Snappy-Go Authors. All rights reserved. BSD-3-Clause retained separately.
-public/decoder.mjs is an original narrow JS literal adapter of Decode ownership branching;
-it adds explicit overlap rejection and fresh policy, omits full format/error implementation.
-Driver/request/rubric and fictional calibration are original evaluation material.
-No license grant asserted for repository method files.

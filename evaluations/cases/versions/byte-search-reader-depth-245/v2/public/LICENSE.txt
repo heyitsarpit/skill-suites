@@ -1,5 +1,0 @@
-Original public conversation, helper and examples are dedicated under CC0-1.0:
-https://creativecommons.org/publicdomain/zero/1.0/
-
-The upstream source excerpt is not covered by that dedication. Its MIT license and attribution
-are in third-party-MIT-license.txt.

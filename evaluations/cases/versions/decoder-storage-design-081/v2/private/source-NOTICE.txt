@@ -1,6 +1,0 @@
-Copyright (c) 2011 The Snappy-Go Authors. All rights reserved.
-
-Private static adaptation of Decode storage and non-overlap contracts from golang/snappy
-decode.go. Full BSD-3-Clause terms are preserved in source-LICENSE.txt. No source implementation
-is copied into the public packet. Public workload/model/costs are independently authored fictional
-design inputs;  no upstream defect or measured speedup claimed.

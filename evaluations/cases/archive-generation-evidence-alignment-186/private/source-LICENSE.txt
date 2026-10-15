@@ -1,4 +1,0 @@
-SPDX-License-Identifier: CC0-1.0
-Original synthetic artifacts dedicated under CC0 1.0 Universal.
-https://creativecommons.org/publicdomain/zero/1.0/
-Referenced method skills and repository guidance excluded.

@@ -1,4 +1,0 @@
-All public files in this case are original synthetic evaluation material.
-To the extent possible under law, the author dedicates them to the public domain under CC0 1.0.
-https://creativecommons.org/publicdomain/zero/1.0/
-No upstream source code or reviewer output is reproduced in public files.

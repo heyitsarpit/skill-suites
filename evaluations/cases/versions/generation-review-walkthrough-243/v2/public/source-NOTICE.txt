@@ -1,3 +1,0 @@
-Adapted source excerpts: sindresorhus/quick-lru at
-`a2190ebdf8e455b95a7138803d274ff5ed57ebcd`. See `third-party-MIT-license.txt` for its terms.
-The fictional ThumbnailShelf setup is an authored adaptation, not upstream code.

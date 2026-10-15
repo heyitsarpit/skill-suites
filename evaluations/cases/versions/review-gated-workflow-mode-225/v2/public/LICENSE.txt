@@ -1,6 +1,0 @@
-CC0-1.0 public-domain dedication
-
-The author dedicates the original synthetic public/request.md and public/fixture material in
-review-gated-workflow-mode-225 to the public domain under CC0 1.0 Universal.
-https://creativecommons.org/publicdomain/zero/1.0/legalcode
-This scope excludes private files and all method/source materials outside public/.

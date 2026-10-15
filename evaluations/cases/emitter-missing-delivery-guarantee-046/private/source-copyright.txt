@@ -1,2 +1,0 @@
-Copyright (c) 2021 Jason Miller
-Source file has no additional copyright header; project MIT notice retained.

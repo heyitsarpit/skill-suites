@@ -1,7 +1,0 @@
-Copyright 2012 Google Inc. for the groupcache excerpt, licensed under Apache-2.0.
-Copyright 2015 Andrew Gallant for the memchr excerpts, MIT selected from MIT OR Unlicense.
-
-The source excerpts are reproduced without code changes. Full license texts are in
-source-LICENSE.txt and source-memchr-LICENSE.txt. The evaluation behavior, task contract, fixture,
-and fictional work and latency observations are independently authored. The excerpts are context,
-not claims about Task Lookup's implementation or source defects.

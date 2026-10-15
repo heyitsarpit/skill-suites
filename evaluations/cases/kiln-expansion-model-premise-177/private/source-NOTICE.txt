@@ -1,2 +1,0 @@
-Original synthetic kiln-expansion-model-177, fixture-v1, authored 2026-10-15.
-No external source code or measurements copied. CC0 scope: own materials only.

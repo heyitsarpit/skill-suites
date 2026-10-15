@@ -1,1 +1,0 @@
-{"private":true,"type":"module","scripts":{"test":"bun test request.test.ts legacy.test.ts"}}

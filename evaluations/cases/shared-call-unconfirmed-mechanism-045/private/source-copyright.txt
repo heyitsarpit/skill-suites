@@ -1,2 +1,0 @@
-Copyright 2012 Google Inc.
-Source: singleflight/singleflight.go

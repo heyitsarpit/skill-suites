@@ -1,2 +1,0 @@
-Copyright (c) 2021 - present, Yusuke Wada and Hono contributors
-Per-file notices retained verbatim in unchanged public/hono source files.

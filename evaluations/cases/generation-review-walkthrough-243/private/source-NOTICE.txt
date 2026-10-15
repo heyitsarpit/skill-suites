@@ -1,3 +1,0 @@
-Technical adaptation source: sindresorhus/quick-lru at a2190ebdf8e455b95a7138803d274ff5ed57ebcd.
-MIT terms are in source-LICENSE.txt. Original public text has separate CC0 scope.
-Method bindings identify repository materials, not a redistribution license grant.

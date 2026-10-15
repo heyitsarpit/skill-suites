@@ -1,9 +1,0 @@
-{
-  "source": "/tmp/receipt142/out/L2/labels.mjs",
-  "verdict": "PASS",
-  "substantive_result": "fictional/out/receipts/results.json#L-check-1",
-  "workload": [
-    "IDs7,8 exact output; empty stdout/stderr; exit0",
-    "duplicate ID7 exits2; stderr duplicate id: 7 LF; no output"
-  ]
-}

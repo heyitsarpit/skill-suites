@@ -1,5 +1,0 @@
-Private source provenance: golang/groupcache, lru/lru.go.
-Copyright 2013 Google Inc. Licensed under Apache License 2.0.
-Pinned revision 2c02b8208cf8c02a3e358cb1d9b60950647543fc.
-Public fixtures are independently authored synthetic adaptations, not source redistribution.
-Source license retained privately; no upstream NOTICE file exists in the inspected repository.

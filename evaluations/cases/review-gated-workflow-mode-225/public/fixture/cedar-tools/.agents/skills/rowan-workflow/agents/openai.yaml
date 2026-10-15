@@ -1,5 +1,0 @@
-interface:
-  display_name: Rowan Workflow
-  short_description: Rowan's implementation workflow conventions
-policy:
-  allow_implicit_invocation: false

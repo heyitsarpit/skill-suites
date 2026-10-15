@@ -1,7 +1,0 @@
-# Source attribution
-
-Copyright 2012 Google Inc.
-Source: golang/groupcache singleflight/singleflight.go at
-2c02b8208cf8c02a3e358cb1d9b60950647543fc. Apache License 2.0; full LICENSE included.
-No upstream NOTICE file exists in this inspected checkout. This authored adaptation describes
-source semantics and adds fictional workloads/costs; no source file was modified.

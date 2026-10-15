@@ -1,5 +1,0 @@
-CC0 1.0 Universal
-
-The original synthetic public request and fixture files are dedicated to the public domain
-under CC0-1.0: https://creativecommons.org/publicdomain/zero/1.0/
-This dedication excludes private reference material and separately pinned method/source files.

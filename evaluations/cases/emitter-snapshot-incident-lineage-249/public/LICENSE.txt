@@ -1,3 +1,0 @@
-Original synthetic public packet: CC0-1.0.
-The code, dates, people, incident and Git-like records are independently authored fiction.
-No real repository history is asserted. Private upstream notices and method files are excluded.

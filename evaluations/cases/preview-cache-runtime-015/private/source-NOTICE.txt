@@ -1,3 +1,0 @@
-Source-informed requirements: QuickLRU by Sindre Sorhus, MIT.
-Pinned revision a2190ebdf8e455b95a7138803d274ff5ed57ebcd.
-Original notice retained in source-LICENSE.txt. Fixture independently authored; no code copied.

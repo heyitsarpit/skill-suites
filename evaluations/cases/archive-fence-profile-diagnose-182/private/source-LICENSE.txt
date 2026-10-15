@@ -1,5 +1,0 @@
-Original case fixtures and calibration materials: CC0 1.0 Universal.
-To the extent possible under law, the author has waived all copyright and related or neighboring
-rights to the original materials in this case. https://creativecommons.org/publicdomain/zero/1.0/
-This dedication excludes referenced repository methods and independently owned external material.
-No copied upstream implementation, benchmark, historical receipt or method text is redistributed.

@@ -1,4 +1,0 @@
-epic         Audit
-title        Typed document audit delivery
-status       active
-derives_from [@plan.Audit.O1, @plan.Audit.O2, @plan.Audit.O3, @plan.Audit.O4]

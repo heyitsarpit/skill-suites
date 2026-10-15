@@ -1,3 +1,0 @@
-CC0-1.0 applies only to the original authored public conversation and findings in this folder.
-Private upstream notices and repository method materials are excluded.
-https://creativecommons.org/publicdomain/zero/1.0/

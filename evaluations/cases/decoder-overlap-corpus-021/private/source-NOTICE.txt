@@ -1,5 +1,0 @@
-Private source: golang/snappy at 9ae09f520e93143c782aa6088d18a5e300c69dd0.
-Copyright (c) 2011 The Snappy-Go Authors. All rights reserved.
-decode_other.go: Copyright 2016 The Snappy-Go Authors. All rights reserved.
-BSD-3-Clause license retained in source-LICENSE.txt. Public fictional format/code is independently
-authored; no upstream implementation or test vector is redistributed.

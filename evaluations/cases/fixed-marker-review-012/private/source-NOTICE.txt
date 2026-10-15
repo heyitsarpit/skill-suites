@@ -1,5 +1,0 @@
-Source inspiration: BurntSushi/memchr at bd6068c30e9074a90c285e47912fa0b047d07597.
-Source files: src/memmem/mod.rs and src/tests/substring/prop.rs.
-Copyright (c) 2015 Andrew Gallant. MIT selected from MIT OR Unlicense.
-Full MIT notice retained in source-LICENSE.txt. Public fixtures and calibration are independently
-authored; source semantics and narrow adaptations are described in provenance.md.

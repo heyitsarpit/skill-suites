@@ -1,7 +1,0 @@
-{
-  "name": "@amber/service",
-  "scripts": {
-    "verify": "node scripts/verify.mjs",
-    "test": "node scripts/test.mjs"
-  }
-}

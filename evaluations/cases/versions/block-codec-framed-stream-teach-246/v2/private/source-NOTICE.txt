@@ -1,3 +1,0 @@
-Technical source excerpt: `golang/snappy/decode.go` at
-`9ae09f520e93143c782aa6088d18a5e300c69dd0`. BSD-3-Clause terms are retained in
-source-LICENSE.txt. Original public authored context has separate CC0 scope.

@@ -1,4 +1,0 @@
-Semantic source: mitt, src/index.ts, revision 6b41670516ed8e8b738612f60491995470aa63b3.
-Copyright (c) 2021 Jason Miller. MIT License retained verbatim in source-LICENSE.txt.
-Public fixture and verifier independently authored; delivery semantics adapted from retained
-source.

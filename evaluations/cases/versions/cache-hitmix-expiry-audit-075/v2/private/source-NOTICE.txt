@@ -1,5 +1,0 @@
-Source: quick-lru by Sindre Sorhus
-https://github.com/sindresorhus/quick-lru
-Revision: a2190ebdf8e455b95a7138803d274ff5ed57ebcd
-Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
-MIT license reproduced verbatim in source-LICENSE.txt. No upstream measurements are included.

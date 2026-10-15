@@ -1,4 +1,0 @@
-Source: memchr, https://github.com/BurntSushi/memchr
-Revision: bd6068c30e9074a90c285e47912fa0b047d07597
-MIT selected from MIT OR Unlicense. Copyright (c) 2015 Andrew Gallant.
-No source code copied into public fixture. License retained privately.

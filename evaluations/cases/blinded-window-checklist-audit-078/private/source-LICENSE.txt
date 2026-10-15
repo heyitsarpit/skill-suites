@@ -1,4 +1,0 @@
-Copyright (c) 2026 Arpit.
-Permission is granted to use, copy, modify and distribute this case's independently authored
-fictional public inputs, reference anchors and grading artifacts with this notice.
-Provided without warranty. This grant excludes local method and trial-protocol source artifacts.

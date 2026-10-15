@@ -1,3 +1,0 @@
-CC0-1.0 applies only to the original authored public conversation and adaptation facts in this
-folder. The upstream source excerpt and license are excluded and separately identified.
-https://creativecommons.org/publicdomain/zero/1.0/

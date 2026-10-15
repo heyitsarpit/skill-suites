@@ -1,7 +1,0 @@
-Source: quick-lru by Sindre Sorhus
-https://github.com/sindresorhus/quick-lru
-Revision: a2190ebdf8e455b95a7138803d274ff5ed57ebcd
-Public excerpt: index.js lines 40-50, 105-118 and 137-147
-Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
-MIT license reproduced in public/source-LICENSE.txt and private/source-LICENSE.txt.
-Fictional captures and adaptations contain no upstream performance measurements.

@@ -1,5 +1,0 @@
-Original synthetic fixture, request, rubric and fictional calibration: CC0-1.0.
-The author dedicates these original case materials to the public domain under CC0 1.0 Universal.
-https://creativecommons.org/publicdomain/zero/1.0/
-No upstream code, historical incident or third-party adaptation is included.
-Referenced repository methods are excluded from this dedication and retain their existing terms.

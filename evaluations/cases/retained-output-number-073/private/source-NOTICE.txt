@@ -1,6 +1,0 @@
-Source inspiration: https://github.com/golang/snappy
-Revision: 9ae09f520e93143c782aa6088d18a5e300c69dd0.
-Copyright (c) 2011 The Snappy-Go Authors. All rights reserved.
-decode.go file notice: Copyright 2011 The Snappy-Go Authors. All rights reserved.
-BSD-3-Clause terms retained verbatim in source-LICENSE.txt.
-No implementation redistributed. Public contract and measurements independently authored.

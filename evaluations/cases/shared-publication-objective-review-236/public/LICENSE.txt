@@ -1,3 +1,0 @@
-Original fictional task, code, records and standards dedicated to CC0-1.0.
-https://creativecommons.org/publicdomain/zero/1.0/
-No upstream source text is included in public inputs.

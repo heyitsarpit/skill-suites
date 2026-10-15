@@ -1,3 +1,0 @@
-Technical source excerpt: `golang/groupcache/singleflight/singleflight.go` at
-`2c02b8208cf8c02a3e358cb1d9b60950647543fc`. Apache-2.0 terms are retained in source-LICENSE.txt.
-Original public fictional inputs have separate CC0 scope.

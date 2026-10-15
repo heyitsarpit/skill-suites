@@ -1,5 +1,0 @@
-interface:
-  display_name: Mira Docs
-  short_description: Mira's concise document work mode
-policy:
-  allow_implicit_invocation: false

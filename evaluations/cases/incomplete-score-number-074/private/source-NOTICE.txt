@@ -1,5 +1,0 @@
-F2 inspiration: evaluations/docs/trial-protocol.md in the local skills working tree.
-No protocol excerpts or external implementation are redistributed in this case.
-Fictional records, clocks, ledger and output contract are independently authored for this case.
-Original fixture ownership: Arpit, workflow skills evaluation collection, 2026.
-License grant applies only to original case fixtures; upstream/local source licensing is separate.

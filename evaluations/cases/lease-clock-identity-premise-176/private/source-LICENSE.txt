@@ -1,5 +1,0 @@
-CC0 1.0 Universal (CC0-1.0)
-To the extent permitted by law, the author waives all copyright and related rights in the
-original case-specific request, fixture, and calibration materials in this case folder.
-https://creativecommons.org/publicdomain/zero/1.0/
-This dedication excludes repository methods, authoring tools and any third-party materials.

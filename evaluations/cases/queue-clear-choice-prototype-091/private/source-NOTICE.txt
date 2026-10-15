@@ -1,3 +1,0 @@
-Source inspiration: p-limit, MIT.
-Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
-Original queue/driver fixture is independently authored; not copied upstream implementation.
