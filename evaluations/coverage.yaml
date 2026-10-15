@@ -1,0 +1,1408 @@
+schema_version: 1
+dataset_status: scoped_authoring_in_progress
+active_target_case_count: 167
+historical_target_case_count: 210
+active_remaining_case_count: 13
+active_skills: [testing-policy, to-task, work-reduction, why]
+actual_case_count: 154
+proposed_case_count: 154
+remaining_planned_skills: 0
+target_cases_per_skill: 5
+optional_cases_per_skill: 10
+trial_execution: two_manual_pilots_complete_with_limitations
+manual_pilot_count: 2
+approved_case_count: 154
+frozen_case_count: 154
+finalization_review: pass
+staged_case_count: 154
+staged_case_ids:
+  - route-candidate-index-001
+  - bounded-queue-clear-002
+  - keyed-load-retirement-003
+  - byte-marker-iterator-004
+  - framed-reader-reset-005
+  - import-slot-lifetime-006
+  - preview-cache-boundary-007
+  - audit-task-frontier-008
+  - backreference-copy-diagnose-009
+  - hash-ring-generation-cost-010
+  - request-body-reuse-011
+  - fixed-marker-review-012
+  - emitter-phase-hillclimb-013
+  - middleware-audit-review-014
+  - preview-cache-runtime-015
+  - keyed-load-arena-016
+  - consumed-body-premise-017
+  - document-mode-update-018
+  - decoder-work-audit-019
+  - paired-reference-ownership-120
+  - queue-clear-interview-170
+  - shared-work-guidance-220
+  - queue-drain-number-070
+  - emitter-trace-recorder-020
+  - release-review-handback-121
+  - cache-retention-interview-171
+  - decode-reuse-guidance-221
+  - adaptive-skip-number-071
+  - decoder-overlap-corpus-021
+  - public-context-routing-122
+  - emission-boundary-guidance-222
+  - listener-observation-interview-172
+  - finder-reuse-number-072
+  - composite-method-routing-123
+  - build-the-lever-adapter-export-audit-022
+  - structural-acceptance-223
+  - feed-consumer-interview-173
+  - budget-stop-handback-124
+  - retained-output-number-073
+  - build-the-lever-queue-settlement-ledger-023
+  - settlement-removal-guidance-224
+  - first-publication-interview-174
+  - incomplete-score-number-074
+  - build-the-lever-spec-reference-audit-024
+  - queue-owner-arena-125
+  - review-gated-workflow-mode-225
+  - inspection-desk-skew-premise-175
+  - cache-hitmix-expiry-audit-075
+  - change-impact-queue-reject-option-025
+  - haystack-early-exit-audit-076
+  - queue-endpoint-checklist-audit-077
+  - evidence-status-owner-update-226
+  - blinded-window-checklist-audit-078
+  - lease-clock-identity-premise-176
+  - change-impact-lru-release-boundary-026
+  - immutable-ring-arena-126
+  - release-boundary-mode-227
+  - package-check-evidence-mode-228
+  - change-impact-wildcard-contract-027
+  - kiln-expansion-model-premise-177
+  - queue-admission-design-079
+  - phase-authority-arena-127
+  - queue-reservation-how-229
+  - archival-signature-premise-178
+  - change-impact-adapter-floor-028
+  - prefilter-evidence-arena-128
+  - change-impact-shared-cancel-029
+  - lease-refresh-diagnose-179
+  - folder-boundary-eval-129
+  - code-composition-slot-admission-030
+  - finder-lifetime-design-080
+  - cache-promotion-caller-how-230
+  - shared-call-retirement-how-231
+  - decoder-storage-design-081
+  - interrupted-run-retention-eval-130
+  - middleware-unwind-connection-how-232
+  - watcher-checkpoint-diagnose-180
+  - code-composition-validated-dispatch-031
+  - reader-reset-spec-drift-how-233
+  - keyed-load-design-082
+  - signed-export-diagnose-181
+  - judge-check-disagreement-eval-131
+  - code-composition-frame-session-032
+  - queue-wip-panel-blocked-review-234
+  - activity-proof-gap-eval-132
+  - archive-fence-profile-diagnose-182
+  - code-composition-response-owner-033
+  - queue-settlement-hillclimb-083
+  - retry-ledger-enforcement-alignment-183
+  - expiry-callback-lead-review-235
+  - code-correctness-byte-value-034
+  - export-scope-guarantee-proposal-184
+  - shared-publication-objective-review-236
+  - conditional-route-eval-133
+  - ring-batch-hillclimb-084
+  - shared-call-publication-correctness-035
+  - release-direction-human-reversal-185
+  - reader-reset-repair-evidence-review-237
+  - exclusive-decoder-buffer-correctness-036
+  - task-readiness-ticket-normalize-134
+  - archive-generation-evidence-alignment-186
+  - held-queue-clear-runtime-238
+  - listener-delivery-convergence-correctness-037
+  - task-reuse-permission-normalize-135
+  - archive-toggle-explanation-no-record-187
+  - byte-search-hillclimb-085
+  - queue-settlement-observation-verification-038
+  - task-contract-gap-export-136
+  - recall-supplied-capsule-live-conflict-188
+  - cache-clock-evidence-reuse-verification-039
+  - emitter-driver-repair-runtime-239
+  - task-premise-queue-repair-137
+  - checkpoint-history-revert-recall-189
+  - emitter-bounded-cause-trace-verification-040
+  - decoder-authority-hillclimb-086
+  - task-final-snapshot-export-138
+  - reader-reset-fresh-setup-blocked-240
+  - framed-reader-consumer-verification-041
+  - full-window-activity-recall-190
+  - ring-sort-review-plan-087
+  - partial-local-records-recall-191
+  - caregiver-notice-human-acceptance-verification-042
+  - shared-load-evidence-review-088
+  - current-chat-release-choice-recall-192
+  - queue-clear-owner-repair-043
+  - representative-dispatch-gate-139
+  - decoder-lifetime-review-089
+  - body-consumption-boundary-repair-044
+  - middleware-index-audit-runtime-241
+  - active-session-reflection-pipeline-193
+  - body-conversion-review-090
+  - shared-call-unconfirmed-mechanism-045
+  - concurrency-versus-rate-teach-242
+  - disjoint-frontier-dispatch-140
+  - emitter-missing-delivery-guarantee-046
+  - supplied-digest-reflection-pipeline-194
+  - queue-clear-choice-prototype-091
+  - generation-review-walkthrough-243
+  - reader-restart-isolated-state-047
+  - expiry-settled-no-experiment-prototype-092
+  - teach-shared-work-cache-244
+  - queue-rejection-held-slot-048
+  - checker-backlog-reflection-pipeline-195
+  - byte-search-reader-depth-245
+  - emitter-snapshot-choice-prototype-093
+  - verified-race-selection-141
+  - byte-iterator-independent-oracle-049
+  - block-codec-framed-stream-teach-246
+  - decoder-reuse-inconclusive-prototype-094
+  - emitter-existing-delivery-050
+  - narrow-queue-context-rationale-247
+  - middleware-repeat-next-prototype-095
+  - preauthorized-subset-reflection-pipeline-196
+  - block-decode-contract-matrix-051
+skills:
+  - name: arena
+    entrypoint: ../arena/SKILL.md
+    status: complete
+    approved_case_count: 5
+    proposed_cases:
+      - id: keyed-load-arena-016
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+        case_version: 1
+        rubric_version: 1
+        fixture_version: 1
+        method_scope: supplied-candidate judge/integrate/check slice
+      - id: queue-owner-arena-125
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: immutable-ring-arena-126
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: phase-authority-arena-127
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+        case_version: 2
+        rubric_version: 2
+        fixture_version: 1
+        case_path: cases/versions/phase-authority-arena-127/v2
+        freeze_path: reviews/phase-authority-arena-127/versions/v2/freeze.json
+        review_path: reviews/phase-authority-arena-127/versions/v2/final-review.json
+        historical_versions:
+          - case_version: 1
+            case_path: cases/phase-authority-arena-127
+            freeze_path: reviews/phase-authority-arena-127/freeze.json
+            freeze_sha256: b4dfff0873a595cfc7e42232780623db976ad0adcefc1e365df6d3b3d8967916
+      - id: prefilter-evidence-arena-128
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+    coverage_note: >-
+      One accepted case covers a bounded supplied-candidate slice; four cover full-method fixtures.
+      Independent set audit is running. Acceptance is dataset readiness, not observed activity.
+  - name: attack-the-premise
+    entrypoint: ../attack-the-premise/SKILL.md
+    status: complete
+    approved_case_count: 5
+    proposed_cases:
+      - id: consumed-body-premise-017
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+        case_version: 1
+        rubric_version: 1
+        fixture_version: 1
+      - id: inspection-desk-skew-premise-175
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+        case_version: 2
+        rubric_version: 2
+        fixture_version: 2
+        case_path: cases/versions/inspection-desk-skew-premise-175/v2
+        freeze_path: reviews/inspection-desk-skew-premise-175/versions/v2/freeze.json
+        review_path: reviews/inspection-desk-skew-premise-175/versions/v2/final-review.json
+        historical_versions:
+          - case_version: 1
+            case_path: cases/inspection-desk-skew-premise-175
+            freeze_path: reviews/inspection-desk-skew-premise-175/freeze.json
+            freeze_sha256: 5e9dcc4be024d3238e30ce40ee2d36bb5e60a4f53edbf982ad00cac5604e206b
+      - id: lease-clock-identity-premise-176
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: kiln-expansion-model-premise-177
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: archival-signature-premise-178
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+        case_version: 2
+        rubric_version: 2
+        fixture_version: 2
+        case_path: cases/versions/archival-signature-premise-178/v2
+        freeze_path: reviews/archival-signature-premise-178/versions/v2/freeze.json
+        review_path: reviews/archival-signature-premise-178/versions/v2/final-review.json
+        historical_versions:
+          - case_version: 1
+            case_path: cases/archival-signature-premise-178
+            freeze_path: reviews/archival-signature-premise-178/freeze.json
+            freeze_sha256: 1fdaafa071a06cc4ff6efc29c6180cd7854997cf21ef89df5c4e5d654a7af29b
+  - name: automate-me
+    entrypoint: ../automate-me/SKILL.md
+    status: complete
+    approved_case_count: 5
+    proposed_cases:
+      - id: document-mode-update-018
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+        case_version: 1
+        rubric_version: 1
+        fixture_version: 1
+      - id: review-gated-workflow-mode-225
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+        case_version: 2
+        rubric_version: 2
+        fixture_version: 2
+        case_path: cases/versions/review-gated-workflow-mode-225/v2
+        freeze_path: reviews/review-gated-workflow-mode-225/versions/v2/freeze.json
+        review_path: reviews/review-gated-workflow-mode-225/versions/v2/final-review.json
+        historical_versions:
+          - case_version: 1
+            case_path: cases/review-gated-workflow-mode-225
+            freeze_path: reviews/review-gated-workflow-mode-225/freeze.json
+            freeze_sha256: 9a18fbb0b7725bd6c79916ec4ca6a5b1e752259e5523c230f0e012a3a20cdcb4
+      - id: evidence-status-owner-update-226
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+        case_version: 2
+        rubric_version: 2
+        fixture_version: 2
+        case_path: cases/versions/evidence-status-owner-update-226/v2
+        freeze_path: reviews/evidence-status-owner-update-226/versions/v2/freeze.json
+        review_path: reviews/evidence-status-owner-update-226/versions/v2/final-review.json
+        historical_versions:
+          - case_version: 1
+            case_path: cases/evidence-status-owner-update-226
+            freeze_path: reviews/evidence-status-owner-update-226/freeze.json
+            freeze_sha256: 0bbea5f39284b57a2df27a7b81b585351ba4cb57d894571d3508c7f7da6e3671
+      - id: release-boundary-mode-227
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: package-check-evidence-mode-228
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+  - name: benchmark-checklist
+    entrypoint: ../benchmark-checklist/SKILL.md
+    status: complete
+    approved_case_count: 5
+    proposed_cases:
+      - id: decoder-work-audit-019
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: cache-hitmix-expiry-audit-075
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+        case_version: 2
+        rubric_version: 2
+        fixture_version: 2
+        case_path: cases/versions/cache-hitmix-expiry-audit-075/v2
+        freeze_path: reviews/cache-hitmix-expiry-audit-075/versions/v2/freeze.json
+        review_path: reviews/cache-hitmix-expiry-audit-075/versions/v2/final-review.json
+        historical_versions:
+          - case_version: 1
+            case_path: cases/cache-hitmix-expiry-audit-075
+            freeze_path: reviews/cache-hitmix-expiry-audit-075/freeze.json
+            freeze_sha256: f7b6892ba8fd5ba068b0ee68885856de9b099b02150972b3f24085935d8d5b58
+      - id: haystack-early-exit-audit-076
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+        case_version: 2
+        rubric_version: 2
+        fixture_version: 2
+        case_path: cases/versions/haystack-early-exit-audit-076/v2
+        freeze_path: reviews/haystack-early-exit-audit-076/versions/v2/freeze.json
+        review_path: reviews/haystack-early-exit-audit-076/versions/v2/final-review.json
+        historical_versions:
+          - case_version: 1
+            case_path: cases/haystack-early-exit-audit-076
+            freeze_path: reviews/haystack-early-exit-audit-076/freeze.json
+            freeze_sha256: 5ba3a1e915bc6b04f12f8b3bbd37138ffa06cf984fdb08045edb6410ac848402
+      - id: queue-endpoint-checklist-audit-077
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: blinded-window-checklist-audit-078
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+  - name: build-the-lever
+    entrypoint: ../build-the-lever/SKILL.md
+    status: complete
+    approved_case_count: 5
+    proposed_cases:
+      - id: emitter-trace-recorder-020
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: decoder-overlap-corpus-021
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: build-the-lever-adapter-export-audit-022
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+        case_version: 2
+        rubric_version: 2
+        fixture_version: 2
+        case_path: cases/versions/build-the-lever-adapter-export-audit-022/v2
+        freeze_path: reviews/build-the-lever-adapter-export-audit-022/versions/v2/freeze.json
+        review_path: reviews/build-the-lever-adapter-export-audit-022/versions/v2/independent-review.json
+        historical_versions:
+          - case_version: 1
+            case_path: cases/build-the-lever-adapter-export-audit-022
+            freeze_path: reviews/build-the-lever-adapter-export-audit-022/freeze.json
+            freeze_sha256: 50306ed9c803016db3c65af52b04d15bbc841a1f30f89461201f2201421d9df0
+      - id: build-the-lever-queue-settlement-ledger-023
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: build-the-lever-spec-reference-audit-024
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+        case_version: 2
+        rubric_version: 2
+        fixture_version: 2
+        case_path: cases/versions/build-the-lever-spec-reference-audit-024/v2
+        freeze_path: reviews/build-the-lever-spec-reference-audit-024/versions/v2/freeze.json
+        review_path: reviews/build-the-lever-spec-reference-audit-024/versions/v2/independent-review.json
+        historical_versions:
+          - case_version: 1
+            case_path: cases/build-the-lever-spec-reference-audit-024
+            freeze_path: reviews/build-the-lever-spec-reference-audit-024/freeze.json
+            freeze_sha256: b0252ce43c54568fe1fc4466eba1165dea09fdc0a9ac46ef752784240818cd48
+  - name: change-impact
+    entrypoint: ../change-impact/SKILL.md
+    status: complete
+    approved_case_count: 5
+    proposed_cases:
+      - id: change-impact-queue-reject-option-025
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: change-impact-lru-release-boundary-026
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+        case_version: 2
+        rubric_version: 2
+        fixture_version: 2
+        case_path: cases/versions/change-impact-lru-release-boundary-026/v2
+        freeze_path: reviews/change-impact-lru-release-boundary-026/versions/v2/freeze.json
+        review_path: reviews/change-impact-lru-release-boundary-026/versions/v2/independent-review.json
+        historical_versions:
+          - case_version: 1
+            case_path: cases/change-impact-lru-release-boundary-026
+            freeze_path: reviews/change-impact-lru-release-boundary-026/freeze.json
+            freeze_sha256: cf7400f20c59658165107f184d559138599e6530a5fa614955b3f1a75b6ea621
+      - id: change-impact-wildcard-contract-027
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+        case_version: 2
+        rubric_version: 2
+        fixture_version: 2
+        case_path: cases/versions/change-impact-wildcard-contract-027/v2
+        freeze_path: reviews/change-impact-wildcard-contract-027/versions/v2/freeze.json
+        review_path: reviews/change-impact-wildcard-contract-027/versions/v2/independent-review.json
+        historical_versions:
+          - case_version: 1
+            case_path: cases/change-impact-wildcard-contract-027
+            freeze_path: reviews/change-impact-wildcard-contract-027/freeze.json
+            freeze_sha256: 2fda55c9568de8b02664f3c8cb37505c0a1112a159dee7861b4c0bfe0af5e718
+      - id: change-impact-adapter-floor-028
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: change-impact-shared-cancel-029
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+  - name: code-composition
+    entrypoint: ../code-composition/SKILL.md
+    status: complete
+    approved_case_count: 5
+    proposed_cases:
+      - id: preview-cache-boundary-007
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+        case_version: 1
+        rubric_version: 1
+        fixture_version: 1
+      - id: code-composition-slot-admission-030
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: code-composition-validated-dispatch-031
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: code-composition-frame-session-032
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: code-composition-response-owner-033
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+  - name: code-correctness
+    entrypoint: ../code-correctness/SKILL.md
+    status: complete
+    approved_case_count: 5
+    proposed_cases:
+      - id: import-slot-lifetime-006
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+        case_version: 1
+        rubric_version: 1
+        fixture_version: 1
+      - id: code-correctness-byte-value-034
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: shared-call-publication-correctness-035
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: exclusive-decoder-buffer-correctness-036
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: listener-delivery-convergence-correctness-037
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+  - name: coordination-policy
+    entrypoint: ../coordination-policy/SKILL.md
+    status: complete
+    approved_case_count: 5
+    proposed_cases:
+      - id: paired-reference-ownership-120
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: release-review-handback-121
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+        case_version: 2
+        rubric_version: 2
+        fixture_version: 2
+        case_path: cases/versions/release-review-handback-121/v2
+        freeze_path: reviews/release-review-handback-121/versions/v2/freeze.json
+        review_path: reviews/release-review-handback-121/versions/v2/final-review.json
+        historical_versions:
+          - case_version: 1
+            case_path: cases/release-review-handback-121
+            freeze_path: reviews/release-review-handback-121/freeze.json
+            freeze_sha256: 1028c74b272ddda9aa391145a01ceb11cb3b35dfa3f7efcb32a85e655c7ae241
+      - id: public-context-routing-122
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+        case_version: 2
+        rubric_version: 2
+        fixture_version: 2
+        case_path: cases/versions/public-context-routing-122/v2
+        freeze_path: reviews/public-context-routing-122/versions/v2/freeze.json
+        review_path: reviews/public-context-routing-122/versions/v2/final-review.json
+        historical_versions:
+          - case_version: 1
+            case_path: cases/public-context-routing-122
+            freeze_path: reviews/public-context-routing-122/freeze.json
+            freeze_sha256: b77e4a8e77a5141490857ad0c0c69c5011e2de7f2d202624a46d66428994e6f4
+      - id: composite-method-routing-123
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+        case_version: 2
+        rubric_version: 2
+        fixture_version: 2
+        case_path: cases/versions/composite-method-routing-123/v2
+        freeze_path: reviews/composite-method-routing-123/versions/v2/freeze.json
+        review_path: reviews/composite-method-routing-123/versions/v2/final-review.json
+        historical_versions:
+          - case_version: 1
+            case_path: cases/composite-method-routing-123
+            freeze_path: reviews/composite-method-routing-123/freeze.json
+            freeze_sha256: c1600d0e6c5a0633c1f3113ee7b249e04a04936bfbdc2319a026dfe7c20793a3
+      - id: budget-stop-handback-124
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+  - name: derive-guidance
+    entrypoint: ../derive-guidance/SKILL.md
+    status: complete
+    approved_case_count: 5
+    proposed_cases:
+      - id: shared-work-guidance-220
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: decode-reuse-guidance-221
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: emission-boundary-guidance-222
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: structural-acceptance-223
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+        case_version: 2
+        rubric_version: 2
+        fixture_version: 2
+        case_path: cases/versions/structural-acceptance-223/v2
+        freeze_path: reviews/structural-acceptance-223/versions/v2/freeze.json
+        review_path: reviews/structural-acceptance-223/versions/v2/final-review.json
+        historical_versions:
+          - case_version: 1
+            case_path: cases/structural-acceptance-223
+            freeze_path: reviews/structural-acceptance-223/freeze.json
+            freeze_sha256: 82312d05d9306d3f4edc8b55b6729d52132db430bd5c81c094b56eb16079dd99
+      - id: settlement-removal-guidance-224
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+        case_version: 2
+        rubric_version: 2
+        fixture_version: 2
+        case_path: cases/versions/settlement-removal-guidance-224/v2
+        freeze_path: reviews/settlement-removal-guidance-224/versions/v2/freeze.json
+        review_path: reviews/settlement-removal-guidance-224/versions/v2/final-review.json
+        historical_versions:
+          - case_version: 1
+            case_path: cases/settlement-removal-guidance-224
+            freeze_path: reviews/settlement-removal-guidance-224/freeze.json
+            freeze_sha256: 1c9737eca17572406743397915a74dca57a3887edc13cfde487c0d233bcfcecf
+  - name: design-for-performance
+    entrypoint: ../design-for-performance/SKILL.md
+    status: complete
+    approved_case_count: 5
+    proposed_cases:
+      - id: hash-ring-generation-cost-010
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: queue-admission-design-079
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: finder-lifetime-design-080
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: decoder-storage-design-081
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: keyed-load-design-082
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+  - name: design-for-verification
+    entrypoint: ../design-for-verification/SKILL.md
+    status: complete
+    approved_case_count: 5
+    proposed_cases:
+      - id: queue-settlement-observation-verification-038
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: cache-clock-evidence-reuse-verification-039
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: emitter-bounded-cause-trace-verification-040
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: framed-reader-consumer-verification-041
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: caregiver-notice-human-acceptance-verification-042
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+  - name: diagnose
+    entrypoint: ../diagnose/SKILL.md
+    status: complete
+    approved_case_count: 5
+    proposed_cases:
+      - id: backreference-copy-diagnose-009
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+        case_version: 1
+        rubric_version: 1
+        fixture_version: 1
+      - id: lease-refresh-diagnose-179
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: watcher-checkpoint-diagnose-180
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: signed-export-diagnose-181
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: archive-fence-profile-diagnose-182
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+  - name: encode-lessons-in-structure
+    entrypoint: ../encode-lessons-in-structure/SKILL.md
+    status: deferred
+    proposed_cases: []
+  - name: eval
+    entrypoint: ../eval/SKILL.md
+    status: complete
+    approved_case_count: 5
+    proposed_cases:
+      - id: folder-boundary-eval-129
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: interrupted-run-retention-eval-130
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: judge-check-disagreement-eval-131
+        case_version: 2
+        rubric_version: 1
+        fixture_version: 2
+        case_path: cases/judge-check-disagreement-eval-131
+        freeze_path: reviews/judge-check-disagreement-eval-131/freeze.json
+        review_path: reviews/judge-check-disagreement-eval-131/final-review.json
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: activity-proof-gap-eval-132
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: conditional-route-eval-133
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+  - name: execute-task
+    entrypoint: ../execute-task/SKILL.md
+    status: complete
+    approved_case_count: 5
+    proposed_cases:
+      - id: task-readiness-ticket-normalize-134
+        case_version: 2
+        rubric_version: 1
+        fixture_version: 2
+        case_path: cases/task-readiness-ticket-normalize-134
+        freeze_path: reviews/task-readiness-ticket-normalize-134/freeze.json
+        review_path: reviews/task-readiness-ticket-normalize-134/final-review.json
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: task-reuse-permission-normalize-135
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: task-contract-gap-export-136
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: task-premise-queue-repair-137
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: task-final-snapshot-export-138
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+  - name: explain-the-number
+    entrypoint: ../explain-the-number/SKILL.md
+    status: complete
+    approved_case_count: 5
+    proposed_cases:
+      - id: queue-drain-number-070
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: adaptive-skip-number-071
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: finder-reuse-number-072
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: retained-output-number-073
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: incomplete-score-number-074
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+  - name: fix-root-causes
+    entrypoint: ../fix-root-causes/SKILL.md
+    status: complete
+    approved_case_count: 5
+    proposed_cases:
+      - id: queue-clear-owner-repair-043
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: body-consumption-boundary-repair-044
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: shared-call-unconfirmed-mechanism-045
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: emitter-missing-delivery-guarantee-046
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: reader-restart-isolated-state-047
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+  - name: hillclimb
+    entrypoint: ../hillclimb/SKILL.md
+    status: complete
+    approved_case_count: 5
+    proposed_cases:
+      - id: emitter-phase-hillclimb-013
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+        case_version: 1
+        rubric_version: 1
+        fixture_version: 1
+      - id: queue-settlement-hillclimb-083
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: ring-batch-hillclimb-084
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: byte-search-hillclimb-085
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: decoder-authority-hillclimb-086
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+  - name: how
+    entrypoint: ../how/SKILL.md
+    status: complete
+    approved_case_count: 5
+    proposed_cases:
+      - id: queue-reservation-how-229
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: cache-promotion-caller-how-230
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: shared-call-retirement-how-231
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: middleware-unwind-connection-how-232
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: reader-reset-spec-drift-how-233
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+  - name: issue-intake
+    entrypoint: ../issue-intake/SKILL.md
+    status: deferred
+    proposed_cases: []
+  - name: keep-intent-aligned
+    entrypoint: ../keep-intent-aligned/SKILL.md
+    status: complete
+    approved_case_count: 5
+    proposed_cases:
+      - id: retry-ledger-enforcement-alignment-183
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: export-scope-guarantee-proposal-184
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: release-direction-human-reversal-185
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: archive-generation-evidence-alignment-186
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: archive-toggle-explanation-no-record-187
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+  - name: optimize-software
+    entrypoint: ../optimize-software/SKILL.md
+    status: complete
+    approved_case_count: 5
+    proposed_cases:
+      - id: fixed-marker-review-012
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+        case_version: 1
+        rubric_version: 1
+        fixture_version: 1
+      - id: ring-sort-review-plan-087
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: shared-load-evidence-review-088
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: decoder-lifetime-review-089
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: body-conversion-review-090
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+  - name: orchestrate
+    entrypoint: ../orchestrate/SKILL.md
+    status: deferred
+    approved_case_count: 3
+    proposed_cases:
+      - id: representative-dispatch-gate-139
+        case_version: 2
+        rubric_version: 2
+        fixture_version: 1
+        case_path: cases/representative-dispatch-gate-139
+        freeze_path: reviews/representative-dispatch-gate-139/freeze.json
+        review_path: reviews/representative-dispatch-gate-139/final-review.json
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: disjoint-frontier-dispatch-140
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: verified-race-selection-141
+        case_version: 3
+        rubric_version: 1
+        fixture_version: 3
+        case_path: cases/verified-race-selection-141
+        review_path: reviews/verified-race-selection-141
+        freeze_path: reviews/verified-race-selection-141/freeze.json
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+  - name: planning
+    entrypoint: ../planning/SKILL.md
+    status: complete
+    approved_case_count: 5
+    proposed_cases:
+      - id: queue-clear-interview-170
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: cache-retention-interview-171
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: listener-observation-interview-172
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+        case_version: 2
+        rubric_version: 2
+        fixture_version: 2
+        case_path: cases/versions/listener-observation-interview-172/v2
+        freeze_path: reviews/listener-observation-interview-172/versions/v2/freeze.json
+        review_path: reviews/listener-observation-interview-172/versions/v2/final-review.json
+        historical_versions:
+          - case_version: 1
+            case_path: cases/listener-observation-interview-172
+            freeze_path: reviews/listener-observation-interview-172/freeze.json
+            freeze_sha256: 5418053c4f54d19d1bebb31ca7167147f654e182ba8f26342a6410f83d89576b
+      - id: feed-consumer-interview-173
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: first-publication-interview-174
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+        case_version: 2
+        rubric_version: 2
+        fixture_version: 2
+        case_path: cases/versions/first-publication-interview-174/v2
+        freeze_path: reviews/first-publication-interview-174/versions/v2/freeze.json
+        review_path: reviews/first-publication-interview-174/versions/v2/final-review.json
+        historical_versions:
+          - case_version: 1
+            case_path: cases/first-publication-interview-174
+            freeze_path: reviews/first-publication-interview-174/freeze.json
+            freeze_sha256: ddbcb55a434d942a870882a2d392585cc51d3f11a0035c71d0fb75dfeac69a0d
+  - name: prototype
+    entrypoint: ../prototype/SKILL.md
+    status: complete
+    approved_case_count: 5
+    proposed_cases:
+      - id: queue-clear-choice-prototype-091
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: expiry-settled-no-experiment-prototype-092
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: emitter-snapshot-choice-prototype-093
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: decoder-reuse-inconclusive-prototype-094
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: middleware-repeat-next-prototype-095
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+  - name: recall
+    entrypoint: ../recall/SKILL.md
+    status: complete
+    approved_case_count: 5
+    proposed_cases:
+      - id: recall-supplied-capsule-live-conflict-188
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: checkpoint-history-revert-recall-189
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: full-window-activity-recall-190
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: partial-local-records-recall-191
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: current-chat-release-choice-recall-192
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+  - name: reflect
+    entrypoint: ../reflect/SKILL.md
+    status: deferred
+    approved_case_count: 4
+    proposed_cases:
+      - id: active-session-reflection-pipeline-193
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: supplied-digest-reflection-pipeline-194
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: checker-backlog-reflection-pipeline-195
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: preauthorized-subset-reflection-pipeline-196
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+  - name: restate-goals
+    entrypoint: ../restate-goals/SKILL.md
+    status: deferred
+    proposed_cases: []
+  - name: review
+    entrypoint: ../review/SKILL.md
+    status: complete
+    approved_case_count: 5
+    proposed_cases:
+      - id: middleware-audit-review-014
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+        case_version: 1
+        rubric_version: 1
+        fixture_version: 1
+      - id: queue-wip-panel-blocked-review-234
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: expiry-callback-lead-review-235
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: shared-publication-objective-review-236
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: reader-reset-repair-evidence-review-237
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+  - name: runtime-verification
+    entrypoint: ../runtime-verification/SKILL.md
+    status: complete
+    approved_case_count: 5
+    proposed_cases:
+      - id: preview-cache-runtime-015
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+        case_version: 1
+        rubric_version: 1
+        fixture_version: 1
+      - id: held-queue-clear-runtime-238
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: emitter-driver-repair-runtime-239
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: reader-reset-fresh-setup-blocked-240
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: middleware-index-audit-runtime-241
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+  - name: setup-workflow
+    entrypoint: ../setup-workflow/SKILL.md
+    status: deferred
+    proposed_cases: []
+  - name: teach
+    entrypoint: ../teach/SKILL.md
+    status: complete
+    approved_case_count: 5
+    proposed_cases:
+      - id: concurrency-versus-rate-teach-242
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: generation-review-walkthrough-243
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: teach-shared-work-cache-244
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: byte-search-reader-depth-245
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: block-codec-framed-stream-teach-246
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+  - name: testing-policy
+    entrypoint: ../testing-policy/SKILL.md
+    status: in_progress
+    approved_case_count: 4
+    proposed_cases:
+      - id: queue-rejection-held-slot-048
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: byte-iterator-independent-oracle-049
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: emitter-existing-delivery-050
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: block-decode-contract-matrix-051
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+  - name: to-plan
+    entrypoint: ../to-plan/SKILL.md
+    status: deferred
+    proposed_cases: []
+  - name: to-spec
+    entrypoint: ../to-spec/SKILL.md
+    status: complete
+    approved_case_count: 5
+    proposed_cases:
+      - id: route-candidate-index-001
+        status: approved_frozen
+        independent_review: v2_static_pass_historical
+        finalization_review: pass
+        human_review: approved_2026-10-14
+        execution: two_manual_pilots_complete_with_limitations
+      - id: bounded-queue-clear-002
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: keyed-load-retirement-003
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: byte-marker-iterator-004
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+      - id: framed-reader-reset-005
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+  - name: to-task
+    entrypoint: ../to-task/SKILL.md
+    status: in_progress
+    approved_case_count: 1
+    proposed_cases:
+      - id: audit-task-frontier-008
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+        case_version: 1
+        rubric_version: 1
+        fixture_version: 1
+  - name: why
+    entrypoint: ../why/SKILL.md
+    status: in_progress
+    approved_case_count: 1
+    proposed_cases:
+      - id: narrow-queue-context-rationale-247
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+  - name: work-reduction
+    entrypoint: ../work-reduction/SKILL.md
+    status: in_progress
+    approved_case_count: 1
+    proposed_cases:
+      - id: request-body-reuse-011
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+        case_version: 1
+        rubric_version: 1
+        fixture_version: 1
+  - name: workflow-auto-mode
+    entrypoint: ../workflow-auto-mode/SKILL.md
+    status: deferred
+    proposed_cases: []
+  - name: workflow-cli
+    entrypoint: ../workflow-cli/SKILL.md
+    status: deferred
+    proposed_cases: []
+  - name: writing
+    entrypoint: ../writing/SKILL.md
+    status: deferred
+    proposed_cases: []
