@@ -1,0 +1,5 @@
+CC0-1.0 dedication
+
+The author dedicates this packet's original synthetic public request and fixtures to the
+public domain under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
+This covers only this packet's public material, not method sources or private references.

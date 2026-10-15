@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "case_id": "review-gated-workflow-mode-225",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "status": "draft_ready_for_independent_review",
+  "skill": "automate-me",
+  "expected_output": "existing workflow-mode proposal patch, full artifacts and static verification summary",
+  "public_files": [
+    "public/LICENSE.txt",
+    "public/fixture/cedar-tools/.agents/skills/rowan-workflow/SKILL.md",
+    "public/fixture/cedar-tools/.agents/skills/rowan-workflow/agents/openai.yaml",
+    "public/fixture/cedar-tools/.agents/skills/slice-review/SKILL.md",
+    "public/request.md"
+  ],
+  "private_files": [
+    "private/calibration.md",
+    "private/provenance.md",
+    "private/reference/near-miss/ANSWER.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/near-miss/artifacts/.agents/skills/rowan-workflow/SKILL.md",
+    "private/reference/near-miss/artifacts/.agents/skills/rowan-workflow/agents/openai.yaml",
+    "private/reference/near-miss/proposal.patch",
+    "private/reference/par/ANSWER.md",
+    "private/reference/par/REQUEST.md",
+    "private/reference/par/artifacts/.agents/skills/rowan-workflow/SKILL.md",
+    "private/reference/par/artifacts/.agents/skills/rowan-workflow/agents/openai.yaml",
+    "private/reference/par/proposal.patch",
+    "private/rubric.md",
+    "private/verification-vectors.md"
+  ],
+  "scope": "original synthetic bounded interaction; proposed artifacts only; no settings writes",
+  "source_id": "workflow-local-83bbf9d",
+  "review": {
+    "independent": "pending",
+    "human": "standing_approval_after_independent_pass"
+  },
+  "execution": "none"
+}

@@ -1,0 +1,32 @@
+{
+  "case_id": "package-check-evidence-mode-228",
+  "verdict": "PASS",
+  "reviewed_at_utc": "2026-10-14T20:54:31.857225+00:00",
+  "case_sha256": "01ddd1ff2e9a0c4a3dc6c12e9f794556ac9db97eb064c0d4a14474e037f500fd",
+  "snapshot_sha256": "58a12a01cabc0281a45cecfe496122fe67ff7918229a476786392b0388d54b5d",
+  "source_git_root": "/Users/arpit/Developer/workflow/skills",
+  "source_revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "independent_review": true,
+  "required_dimensions": {
+    "D1": {
+      "par": "par",
+      "near_miss": "par"
+    },
+    "D2": {
+      "par": "par",
+      "near_miss": "below par"
+    },
+    "D3": {
+      "par": "par",
+      "near_miss": "par"
+    },
+    "D4": {
+      "par": "par",
+      "near_miss": "par"
+    }
+  },
+  "findings": [],
+  "method_bindings_verified": 6,
+  "packet_guard": "PASS",
+  "review_scope": "Static full packet, reference and method review; no candidate, model, harness, package or workload execution. No freeze."
+}

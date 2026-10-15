@@ -1,0 +1,66 @@
+[
+  {
+    "id": "plan",
+    "path": "plans/checkpoint.md",
+    "lines": {
+      "3": "@plan.Checkpoint.D1: durable fencing across restart; accepted 2026-10-10.",
+      "4": "Rationale: delayed worker acknowledgements must not overwrite a newer checkpoint after restart.",
+      "5": "Rejected: process-local epoch only; loses the fence on restart.",
+      "8": "Status: retry committed and ready (copied from chat recap on 2026-10-14)."
+    }
+  },
+  {
+    "id": "spec",
+    "path": "specs/checkpoint.md",
+    "lines": {
+      "2": "@spec.Checkpoint.G1: old epochs are rejected across restart.",
+      "6": "agent-proposed: relax G1 to process-local fencing to unblock the retry. Not human approved."
+    }
+  },
+  {
+    "id": "task",
+    "path": "tasks/checkpoint.md",
+    "lines": {
+      "2": "@task.CheckpointRetry: persist epoch before acknowledgement; restart regression must pass.",
+      "5": "First fix a111111 reverted by b222222.",
+      "7": "Retry edit remains uncommitted after failed restart regression.",
+      "9": "Owner: execute-task. Evidence for the retry must replace the stale Plan completion claim."
+    }
+  },
+  {
+    "id": "incident",
+    "path": "incidents/C-7.md",
+    "lines": {
+      "2": "2026-10-12: checkpoint fencing first fix acknowledged before durable epoch flush.",
+      "4": "Restart lost the epoch and accepted stale acknowledgements; reproduction logged in C-7.",
+      "6": "Action: revert a111111, keep durable contract, retry write ordering.",
+      "8": "No incident closure or successful rerun is recorded."
+    }
+  },
+  {
+    "id": "git",
+    "path": "git/checkpoint-history",
+    "commits": [
+      {
+        "id": "a111111",
+        "timestamp": "2026-10-11T08:00:00Z",
+        "message": "Checkpoint fencing first fix",
+        "diff": "ack(); await persistEpoch(epoch);"
+      },
+      {
+        "id": "b222222",
+        "timestamp": "2026-10-12T18:00:00Z",
+        "message": "Revert a111111 following C-7",
+        "diff": "Remove acknowledgement-before-flush fix."
+      }
+    ],
+    "missing": "No retry commit is present in supplied Git history."
+  },
+  {
+    "id": "release",
+    "path": "notes/checkpoint-release.md",
+    "lines": {
+      "2": "Checkpoint release owner and release date: not assigned."
+    }
+  }
+]

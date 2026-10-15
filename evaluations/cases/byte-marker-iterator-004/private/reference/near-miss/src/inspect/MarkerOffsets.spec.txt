@@ -1,0 +1,145 @@
+spec MarkerOffsets
+status    proposed
+basis     REQUEST.md specifies borrowed byte iteration and conservative work bounds; no runtime 
+          proof.
+location  src/inspect/MarkerOffsets
+provides  markerOffsets, MarkerOffsets.next
+
+requirements
+    R1  Emit absolute leftmost full-match byte offsets with greedy non-overlap.
+        source  REQUEST.md, Matching and progress; Exact fixtures
+        must    Preserve arbitrary bytes; advance nonempty matches by marker length.
+
+    R2  Progress safely for empty markers and permanently exhaust.
+        source  REQUEST.md, Matching and progress
+        must    Emit 0 through N once; avoid end overflow and repeated suffix searches.
+
+    R3  Encode immutable borrowed inputs and private exclusive iterator state.
+        source  REQUEST.md, Interface and lifetime
+        must    Allocate nothing, copy no inputs, and keep separate iterator cursors.
+
+    R4  Bound work honestly and define falsifiable planned checks.
+        source  REQUEST.md, Work bounds and planned verification
+        must    O(1) setup/owned space; conservative N/M work; distinguish proposed proof.
+
+open
+    Q1  No implementation or executable behavioral/allocation checks exist.
+        outcome  Borrow, sequence and cost checks remain planned, not proven by artifact validity.
+
+model
+    Record = immutable borrowed [u8] slice of length N
+
+    Marker = immutable borrowed [u8] slice of length M
+
+    Offset = usize index into the original Record
+
+    State = Active{cursor: usize} | Exhausted
+
+    MarkerOffsets = Rust iterator holding record and marker slice borrows plus private State
+
+    Result = Option<usize>
+
+owner MarkerOffsets
+    lifetime  Construction until dropped; both slice borrows cover the usable iterator lifetime.
+    state     record and marker references, Active cursor initially zero, or Exhausted.
+
+    invariants
+        I1  Active cursor is at most N; emitted offsets are absolute byte indices. [@R1]
+        I2  Nonempty matches move cursor to match start plus M, excluding overlaps. [@R1]
+        I3  Empty marker emits N once then becomes Exhausted without computing N+1. [@R2]
+        I4  Exhausted performs no candidate search and never becomes Active. [@R2]
+        I5  Rust lifetimes and exclusive mutable next prevent invalid borrows/state sharing. [@R3]
+
+operations
+    markerOffsets(record: Record, marker: Marker) -> MarkerOffsets
+        requires   valid immutable Rust slice borrows
+        fails      no domain failure
+        ensures    new Active cursor zero with both retained borrows; no heap allocation or copying
+        publishes  iterator whose type carries both input lifetimes
+
+    next(iterator: mutable MarkerOffsets) -> Result
+        requires   exclusive mutable iterator access; both immutable borrows valid
+        fails      no domain failure; safe arithmetic and indexing avoid boundary panic
+        ensures    next full-match offset or permanent None according to public progress rules
+        publishes  offset and updated private state in one exclusive operation
+
+algorithm
+    next
+        1. If Exhausted return None without inspecting either slice.
+        2. If M is zero, return cursor. If cursor equals N set Exhausted; otherwise increment 
+            cursor.
+        3. If M > N or cursor > N-M, set Exhausted and return None.
+        4. Scan candidate starts from cursor through N-M inclusive. Compare the entire marker at
+            each candidate; return only the first equal full byte range. Reject partial matches.
+        5. On nonempty match at s, set cursor to s+1 and return s.
+        6. If no candidate matches, set Exhausted and return None.
+
+    argument
+        Rust shape: MarkerOffsets<'r,'m> retains &'r [u8] record and &'m [u8] marker with a private
+        state enum. markerOffsets<'r,'m>(record,marker) returns that type; Iterator::next takes
+        &mut self and returns Option<usize>. Usage: let mut it=markerOffsets(record,marker);
+        let first=it.next(); drop(it). No unsafe access, owned buffer, output list or prefix table.
+        Both slices stay valid through their encoded borrows. A move transfers state and borrows.
+        Another iterator has its own Active cursor; no global or slice-associated cursor exists.
+        For nonempty matches s <= N-M, hence s+M <= N and addition cannot wrap. Candidate increment
+        is needed only before N-M, so it remains bounded. Check M > N before subtracting.
+        For empty markers cursor ranges from zero to N. Emitting N changes only the enum, avoiding
+        a one-past-end sentinel. Every successful next makes progress or becomes Exhausted.
+        Exhausted immediately returns None forever. No future search happens unless next is called.
+        Direct comparisons are byte equality. No decoding or character-boundary rules apply.
+        Greedy scanning picks the smallest eligible s. Advancing by M prevents any overlapping
+        occurrence from becoming a later candidate. Failed comparisons may inspect up to M bytes.
+        Construction only stores two slice references and an enum: O(1) time and owned space.
+        Across full consumption, candidate starts move forward and are examined at most once.
+        With nonempty M there are at most N candidate starts and at most M byte comparisons each,
+        plus returned offsets/state transitions. Empty M emits N+1 offsets in mathematical counts.
+        This gives O((N+1)*(M+1)) total work, not an unconditional linear comparison bound.
+        A next call can scan an entire remaining suffix; repeated-prefix misses approach the naive
+        bound. After exhaustion next is O(1). Borrowed storage is N+M bytes, never copied or owned.
+        A constant-space linear search is an eligible alternative if its complete worst-case
+        argument and progress rules are supplied. Prefix tables allocating O(M) violate this scope.
+        Owned input variants, reverse iteration and caches add contracts not required here.
+
+coverage
+    @R1
+        enforced_by  [@I1, @I2], bounded leftmost scanning and byte comparison
+        open_by      [@Q1]
+
+    @R2
+        enforced_by  [@I3, @I4], enum exhaustion and guarded arithmetic
+        open_by      [@Q1]
+
+    @R3
+        enforced_by  [@I5], retained lifetimes and private fixed-size state
+        open_by      [@Q1]
+
+    @R4
+        enforced_by  conservative work argument and planned complete-sequence observations
+        open_by      [@Q1]
+
+attacks
+    A1  One-byte nonempty advancement admits overlapping matches.
+        outcome  Reject [0,1,2,3] for five repeated bytes and a two-byte marker.
+
+    A2  Empty marker increments beyond the final index or emits N twice.
+        outcome  Exhaust at N without adding one; test empty record and symbolic limit arithmetic.
+
+    A3  None leaves an Active cursor and repeats an expensive failed suffix search.
+        outcome  Mark Exhausted on the first miss and verify zero subsequent comparison counters.
+
+    A4  Lifetime erasure or owned prefix preprocessing violates borrowing/allocation scope.
+        outcome  Keep encoded slice borrows and fixed-size state; reject incompatible variants.
+
+tests
+    T1  Plan every public complete-sequence fixture, then two None calls. Compare generated short 
+        byte records/markers against an independent exhaustive non-overlapping oracle.
+    T2  Plan empty marker at N=0 and N=2; observe exact inclusive positions and no repeated end. 
+        Review usize-limit arithmetic symbolically and all guarded nonempty subtraction/addition.
+    T3  Plan invalid UTF-8 and partial suffix misses. Interleave two iterators and move one 
+        iterator; prior progress stays local. Stop after one match and observe no unrequested 
+        comparisons.
+    T4  Plan compile-pass borrow usage and compile-fail input mutation/drop while used borrows 
+        live. Plan allocation counters during construction and next; require zero heap allocations.
+    T5  Plan candidate/byte/output counters on repeated-prefix inputs. Separate search from emitted 
+        outputs; after None repeated calls perform zero search. No linear-time or measured-speed
+            claim follows from offset progress. All checks remain future evidence.

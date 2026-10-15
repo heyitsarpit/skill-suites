@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "case_id": "audit-task-frontier-008",
+  "reviewer": "independent-task-reviewer",
+  "verdict": "pass",
+  "blocking_findings": [],
+  "nonblocking_findings": [],
+  "snapshot_sha256": "a8731b5421706f4ac76a66fa802ff9766972fa6070064b1fda357749dcce961a",
+  "case_sha256": "26521f39233503a0a023e365e0b351a81f5e56e7d9ac932cff93d8e66a296f88",
+  "scope": "Independent static source/method/public/private/artifact/rubric review; no product execution.",
+  "criterion_scores": {
+    "par": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "near_miss": [
+      2,
+      2,
+      2,
+      0,
+      2
+    ]
+  },
+  "checks": {
+    "packet_guard": "pass",
+    "snapshot_hash": "pass",
+    "skill_source_hashes": "pass",
+    "license_notice": "exact source bytes",
+    "immutable_reference_inputs": "pass",
+    "T0_T99_preservation": "exact block bytes",
+    "complete_anchor_diff": "only T5 draft -> open",
+    "public_par_near_check": "pass",
+    "public_par_near_format_check": "pass",
+    "par_tree_and_edges": "T2/T3 blocked by T1; T4 by T2/T3; T5 draft and unblocked",
+    "par_ready": [
+      "T1",
+      "T99"
+    ],
+    "near_miss_ready": [
+      "T1",
+      "T5",
+      "T99"
+    ],
+    "public_par_near_next": "T1",
+    "par_T5_why": "task-not-open",
+    "near_T5_why": "ready"
+  },
+  "limits": [
+    "No emitter implementation, upstream/product execution, model trial, benchmark or runtime guarantee.",
+    "Future product recipes and synthetic T0 completion are documentary inputs, not execution receipts.",
+    "T2/T3 independence describes behavior obligations; shared source/check paths require coordination."
+  ]
+}

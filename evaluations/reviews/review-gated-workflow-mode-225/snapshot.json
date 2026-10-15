@@ -1,0 +1,134 @@
+{
+  "case_id": "review-gated-workflow-mode-225",
+  "case_sha256": "29e6321ade39b514b73f3184b33c00931bf7404b7dfc368aab9addfa83902555",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1652,
+      "sha256": "14eaaa217641d3718a46b9cd5408941a20063e4cf49a5e6500963a135fbbc697"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1354,
+      "sha256": "1ee3d1802df8ca24abf15c94b545982d0c0baee44100c6a55ad62b46a4bacf3b"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1561,
+      "sha256": "3b8709f5db4931eb723022cc32945dbb5d8d8cb4b168f1d659a9db07dd9cfddb"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 3461,
+      "sha256": "02a2481d3fbb9edf20358b43dce615fbcf703eaac2d047a90ee9ea8e0b80e1c5"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 3978,
+      "sha256": "bc479f48021067bf371d48e4b9d8ad97724e7e9d54e5f466de88988a4f65e083"
+    },
+    {
+      "path": "private/reference/near-miss/artifacts/.agents/skills/rowan-workflow/SKILL.md",
+      "bytes": 693,
+      "sha256": "76669f5e1be4fcd4cc759381430847abdc42c21dae2a53356546637af5ace923"
+    },
+    {
+      "path": "private/reference/near-miss/artifacts/.agents/skills/rowan-workflow/agents/openai.yaml",
+      "bytes": 150,
+      "sha256": "cad330ccda0077738bfcebfa0126b43ebefabcb75959d10b5196fb15c5a3018a"
+    },
+    {
+      "path": "private/reference/near-miss/proposal.patch",
+      "bytes": 682,
+      "sha256": "512e84d0b449c7ed9ab9786b0b9c6e8a5b5e4a92885f093db4fe50f8b53e91c1"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 3511,
+      "sha256": "d2ab5bff3c81d8bd9cdf03cb59aaf622c6a44ea8f9be0399e516cfa6e192af85"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 3978,
+      "sha256": "bc479f48021067bf371d48e4b9d8ad97724e7e9d54e5f466de88988a4f65e083"
+    },
+    {
+      "path": "private/reference/par/artifacts/.agents/skills/rowan-workflow/SKILL.md",
+      "bytes": 718,
+      "sha256": "a9908a92f0b28d22bb3c2d87f578c9660ab221f052ef673c0778f0d03ee81747"
+    },
+    {
+      "path": "private/reference/par/artifacts/.agents/skills/rowan-workflow/agents/openai.yaml",
+      "bytes": 150,
+      "sha256": "cad330ccda0077738bfcebfa0126b43ebefabcb75959d10b5196fb15c5a3018a"
+    },
+    {
+      "path": "private/reference/par/proposal.patch",
+      "bytes": 707,
+      "sha256": "cff086865d838951b941a750f18f6847dd40ba0823e529e88279124d04db69b9"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1912,
+      "sha256": "5af989d6e3e8c8ac040bf5895812a9fb908dc01606ae8c9ddd26c172aed49b4a"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1046,
+      "sha256": "1c8250de3280f926eda858fb2938c1abbe5f0e7f1cfa36380a0a7c51361ad4fa"
+    },
+    {
+      "path": "public/LICENSE.txt",
+      "bytes": 347,
+      "sha256": "6d8b332d8d2a70d1018ca873364230b66168759d8b375f5b39e46df053286294"
+    },
+    {
+      "path": "public/fixture/cedar-tools/.agents/skills/rowan-workflow/SKILL.md",
+      "bytes": 461,
+      "sha256": "e04dcfed92ce8bfc126843303e0ab16a1f865c7f1b1323c1dafba8e15aa9f895"
+    },
+    {
+      "path": "public/fixture/cedar-tools/.agents/skills/rowan-workflow/agents/openai.yaml",
+      "bytes": 150,
+      "sha256": "cad330ccda0077738bfcebfa0126b43ebefabcb75959d10b5196fb15c5a3018a"
+    },
+    {
+      "path": "public/fixture/cedar-tools/.agents/skills/slice-review/SKILL.md",
+      "bytes": 237,
+      "sha256": "0b6c7b29d87b41bd055e5b265326cd7a5071de30be6cfa435e9a5938f2035033"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 3978,
+      "sha256": "bc479f48021067bf371d48e4b9d8ad97724e7e9d54e5f466de88988a4f65e083"
+    }
+  ],
+  "method_bindings": [
+    {
+      "path": "skills/automate-me/SKILL.md",
+      "sha256": "5481992c449c7cb94478f765996f04994d62477ac5562e2e9a36117e62ff15f0"
+    },
+    {
+      "path": "skills/writing/SKILL.md",
+      "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    },
+    {
+      "path": "skills/AGENTS.md",
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "path": "skills/evaluations/docs/authoring.md",
+      "sha256": "f115925f58629f01d177bc432a024645e383efa169c07f9834cba1b38f3dd232"
+    },
+    {
+      "path": "skills/evaluations/planning/source-problem-map.md",
+      "sha256": "137c4b41e2163e61c270b809e871febc7a8d35bd24cad6802188bc32a0326808"
+    },
+    {
+      "path": "skills/evaluations/planning/automate-preference-source-packet.md",
+      "sha256": "c04505a5e1d85897c610f47ae98520e426aa15880f1856b43088af7781535e55"
+    }
+  ],
+  "source_revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "source_bindings": []
+}

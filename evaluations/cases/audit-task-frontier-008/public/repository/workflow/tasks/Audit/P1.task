@@ -1,0 +1,29 @@
+phase P1
+title Audit delivery
+tasks
+    T0
+        title        Publish the agreed EventRecord protocol
+        status       done
+        priority     high
+        derives_from [@plan.Audit.D1]
+        description
+            The protocol exists in src/events/records.ts. This is supplied completed state.
+        acceptance
+            Saved, heartbeat and symbol variants have correlated key and payload fields.
+    T1
+        title        Add fixture-local audit verification harness
+        status       open
+        priority     high
+        derives_from [@plan.Audit.C2]
+        description
+            Add missing type and runtime check entrypoints under checks/ and package.json.
+        acceptance
+            Check commands fail for wrong payloads and wrong fixed-listener delivery order.
+    T99
+        title       Refresh the office address
+        status      open
+        priority    low
+        description
+            Update docs/office.md after the office owner confirms the address.
+        acceptance
+            The office owner confirms the displayed address.

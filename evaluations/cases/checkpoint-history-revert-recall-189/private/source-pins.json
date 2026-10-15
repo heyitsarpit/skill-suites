@@ -1,0 +1,23 @@
+{
+  "source_id": "original-synthetic-cedar-checkpoint-history-189",
+  "fixture_revision": "v1",
+  "claim": "original fictional records; no executed evidence",
+  "bindings": [
+    {
+      "path": "public/fixture/current.json",
+      "sha256": "4e77ce800dcbf3557b7bb88c58a6ae0e61ef0bf9f959de5d3700a58dde8653e2"
+    },
+    {
+      "path": "public/fixture/history.json",
+      "sha256": "092bf572405b8ee2a902fef7fd2aed3a49399a94f0052201b13c1a367f3d693b"
+    },
+    {
+      "path": "public/fixture/query.mjs",
+      "sha256": "1d453fad585ae8380f5b1c53a8c756cbec11df5a6cc29d0a93f28024a8866bfc"
+    },
+    {
+      "path": "public/fixture/shared.json",
+      "sha256": "a194e59f664d90ec9502a00cec3f0ee042e082ba17d8a327e74cb748bb6248f3"
+    }
+  ]
+}

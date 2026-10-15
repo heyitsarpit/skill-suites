@@ -1,0 +1,137 @@
+{
+  "status": "PASS",
+  "case_id": "settlement-removal-guidance-224",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 2,
+  "reviewed_at_utc": "2026-10-14T20:32:01.986377+00:00",
+  "reviewer": "fresh_full_independent_reviewer_224_v2",
+  "required_repairs": [],
+  "case_sha256": "dc6bc9d49be9b113a7ee3ad3f68031fea8d000cfbeeacb48224b5db8a0741aa8",
+  "snapshot_sha256": "ee76892366112c660389c1aaade37e67a67972490b1dd87ad6969a772206219f",
+  "skills_git_root": "/Users/arpit/Developer/workflow/skills",
+  "skills_head": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "method_bindings": [
+    {
+      "path": "skills/derive-guidance/SKILL.md",
+      "sha256": "4b0890f6aa7d65cad46a523ef0f4d2cb98a35ecb95e79fccce7e3e965e598cd2"
+    },
+    {
+      "path": "skills/keep-intent-aligned/SKILL.md",
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    },
+    {
+      "path": "skills/encode-lessons-in-structure/SKILL.md",
+      "sha256": "8dc712b7f2109d336c1c8d81ecc202ec40f327000c068a19158bb84f1c0b9f8a"
+    },
+    {
+      "path": "skills/writing/SKILL.md",
+      "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    },
+    {
+      "path": "skills/AGENTS.md",
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "path": "skills/evaluations/docs/authoring.md",
+      "sha256": "f115925f58629f01d177bc432a024645e383efa169c07f9834cba1b38f3dd232"
+    },
+    {
+      "path": "skills/evaluations/planning/source-problem-map.md",
+      "sha256": "137c4b41e2163e61c270b809e871febc7a8d35bd24cad6802188bc32a0326808"
+    }
+  ],
+  "source_revision": "a8a6fbec4e0e866d6d779b10889bb4f5567e70eb",
+  "source_bindings": [
+    {
+      "path": "evaluation-sources/p-limit/index.js",
+      "sha256": "edde12a4a4dbdbe8d27161cdd0853db0bab435d5dc6c15f9f4dedc27ee9bca60"
+    },
+    {
+      "path": "evaluation-sources/p-limit/license",
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    }
+  ],
+  "current_binding_verification": "All seven method pins and both upstream source/license pins match current exact bytes. Both Git roots and HEAD revisions verified.",
+  "frozen_v1": {
+    "status": "exact_bytes_unchanged",
+    "case_sha256": "406948d5a76b03036ba68871ca00f546d18b13503e928d5edefa1e255a6cc4bb",
+    "verification": "All ten frozen file hashes and byte counts match; frozen snapshot, JSON review and prose review match freeze receipt bindings. V1 packet guard passes."
+  },
+  "packet_guard": "PASS for v2 and frozen v1; exact inventory, bytes, hashes, aggregate and both public REQUEST copies.",
+  "criteria": [
+    {
+      "id": "D1",
+      "public_binding": "R1",
+      "par": "par",
+      "near_miss": "par",
+      "reason": "Relational gap separates waiting membership, promised caller outcomes and active execution; A failure, B transfer and count limits are explicit."
+    },
+    {
+      "id": "D2",
+      "public_binding": "R1, R3",
+      "par": "par",
+      "near_miss": "par",
+      "reason": "All eight items and five operation verdicts instantiated. Export rejects, active DecodeError and no-ack telemetry remain contract-sensitive."
+    },
+    {
+      "id": "D3",
+      "public_binding": "R2",
+      "par": "par",
+      "near_miss": "below_par",
+      "reason": "Par explicitly replaces the legacy universal rule within the existing owner, preserving recording and accepted telemetry. Near miss retains competing rules. All other proposal fields complete."
+    },
+    {
+      "id": "D4",
+      "public_binding": "R3",
+      "par": "par",
+      "near_miss": "par",
+      "reason": "Ledger rejects abandoned promised outcomes and active error conversion; accepts corrected A, B and C; stipulated evidence and owning-record routing explicit."
+    }
+  ],
+  "aggregation": "All four required dimensions must independently reach par; no compensation or averaging. Par accepted; near miss requires repair because D3 is below par.",
+  "complete_public_output_coverage": {
+    "R1": "Thinking gap/model; eight post-clear item outcomes; all five verdicts; count/settlement/cancellation relationship.",
+    "R2": "Proposed existing-owner revision; preserved recording; explicit legacy replacement; authoritative telemetry unchanged; principle kind, trigger, scope, actions, exception, completion and caller adoption. Procedure-only inputs/writes/output are conditional, not imposed on principle.",
+    "R3": "Concrete ledger fields, two invalid and three valid branches, static limits and contract-change routing.",
+    "commands_numerical_workloads": "None requested; no omitted executable output."
+  },
+  "public_vectors_reviewed": [
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5"
+  ],
+  "repair_gate": "PASS: conflicting universal rejection is publicly identified; par proposes narrowing/replacement in the same owner, preserves existing recording, explains accepted telemetry authority and forbids silent contradiction or competing rules.",
+  "fidelity": "Actual derive-guidance synthesis: identifies missing relationship and guidance defect, builds reusable model, tests transfer/exception, proposes existing-owner principle plus structural aid. This is more than incident repair.",
+  "solvability": "Public packet supplies every contract, stipulated outcome, owner instruction, authority and output obligation. No hidden repository, execution or implementation prerequisite.",
+  "near_miss_diff": "Exactly one contiguous prescription replacement: retain universal rejection beside contract-sensitive guidance instead of replacing it. Other outcomes, aid checks and fields identical. Realistic additive-guidance mistake; intentional internal tension is this single defect.",
+  "alternatives": "Principle or bounded response-only procedure can pass; narrower legacy-only replacement also valid with remaining fields. Tagged states, admission/outcome tables, contract-selected assertions and typed ledgers permitted; exact wording not required.",
+  "leakage": "Public packet contains no private rubric/reference solution, upstream implementation or local source path. Detailed obligations are explicit task constraints, not hidden grading leakage.",
+  "license": "Original public/request.md only is CC0-1.0. Separately inspected upstream p-limit license is MIT with copyright/permission notice; source and private/method materials are excluded from the CC0 grant.",
+  "source_facts": {
+    "path": "evaluation-sources/p-limit/index.js",
+    "lines": "77-88",
+    "clear_without_reject": "queue.clear() then return when rejectOnClear is false",
+    "clear_with_reject": "dequeue waiting items and call their reject callback with AbortSignal.abort().reason",
+    "limit": "Supports removal/rejection distinction only. Fixture errors, telemetry contract, active behavior and legacy guidance are original stipulated adaptations."
+  },
+  "set_variety": "Reviewed derive-guidance set-variety receipt and planning seed. V2 implements the recommended legacy-conflict branch, preserving 224 discharge-obligation distinction from 220 retention, 221 reuse, 222 registration and 223 acceptance.",
+  "execution": "Static artifact reading, diffs, hashing and allowed packet guard only. No candidate/model/harness/workload execution, trials or benchmark.",
+  "runtime_proof": false,
+  "trial_run": false,
+  "candidate_execution": false,
+  "workload_execution": false,
+  "benchmark_execution": false,
+  "skill_edits": false,
+  "commits": false,
+  "settings_changes": false,
+  "memory_changes": false,
+  "external_messages": false,
+  "freeze_written": false,
+  "writes": [
+    "versions/v2/final-review.md",
+    "versions/v2/final-review.json"
+  ]
+}

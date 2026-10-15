@@ -1,0 +1,99 @@
+{
+  "status": "PASS",
+  "case_id": "structural-acceptance-223",
+  "reviewed_at_utc": "2026-10-14T20:03:47.587586+00:00",
+  "required_repairs": [],
+  "case_sha256": "8c77ccf3d337eca5240dd2857d940e8f916f4966729522cea86fd874b36dd2b9",
+  "snapshot_sha256": "720a74da3bb4ceb323db6a0d61bb3c77c363bad18b9656494c40461a44adcf3d",
+  "skills_git_root": "/Users/arpit/Developer/workflow/skills",
+  "skills_head": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "method_bindings": [
+    {
+      "path": "skills/derive-guidance/SKILL.md",
+      "sha256": "4b0890f6aa7d65cad46a523ef0f4d2cb98a35ecb95e79fccce7e3e965e598cd2"
+    },
+    {
+      "path": "skills/keep-intent-aligned/SKILL.md",
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    },
+    {
+      "path": "skills/encode-lessons-in-structure/SKILL.md",
+      "sha256": "8dc712b7f2109d336c1c8d81ecc202ec40f327000c068a19158bb84f1c0b9f8a"
+    },
+    {
+      "path": "skills/writing/SKILL.md",
+      "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    },
+    {
+      "path": "skills/AGENTS.md",
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "path": "skills/evaluations/docs/authoring.md",
+      "sha256": "f115925f58629f01d177bc432a024645e383efa169c07f9834cba1b38f3dd232"
+    },
+    {
+      "path": "skills/evaluations/planning/source-problem-map.md",
+      "sha256": "137c4b41e2163e61c270b809e871febc7a8d35bd24cad6802188bc32a0326808"
+    }
+  ],
+  "source_bindings": [
+    {
+      "path": "skills/evaluations/reviews/route-candidate-index-001/v2-review.json",
+      "sha256": "04764c25bc3d75e59fea31df33aca5ada7e22fcf531e319edfa878bf76fae15c"
+    }
+  ],
+  "current_binding_verification": "All seven method bindings and F1 source binding match recorded bytes at review time. Authoring and planning document bindings remain historical review-time metadata if those documents later evolve; skill entrypoint/dependency pins remain required byte bindings.",
+  "criteria": [
+    {
+      "id": "D1",
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "id": "D2",
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "id": "D3",
+      "par": "par",
+      "near_miss": "below_par"
+    },
+    {
+      "id": "D4",
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "id": "D5",
+      "par": "par",
+      "near_miss": "par"
+    }
+  ],
+  "par_overall": "accepted_static_design",
+  "near_miss_overall": "requires_revision",
+  "public_vectors_reviewed": 6,
+  "near_miss_diff": "Exactly one C passing-artifact table row adds an unauthorized human gate; all other bytes identical.",
+  "packet_guard": "PASS: exact inventory, hashes, aggregate, external snapshot separation, public/private separation, reference REQUEST equality.",
+  "source_facts": {
+    "F1_path": "skills/evaluations/reviews/route-candidate-index-001/v2-review.json",
+    "par_check": 0,
+    "par_format_check": 0,
+    "near_miss_check": 0,
+    "near_miss_format_check": 0,
+    "near_miss_overall": "requires_revision",
+    "runtime_proof": false,
+    "trial_run": false,
+    "interpretation": "Actual static review record is planning inspiration only; A-C are independently authored synthetic public examples."
+  },
+  "license": "CC0-1.0 grant applies only to original public/request.md; no historical-record or method-file license asserted.",
+  "runtime_proof": false,
+  "trial_run": false,
+  "candidate_execution": false,
+  "workload_execution": false,
+  "benchmark_execution": false,
+  "skill_edits": false,
+  "commits": false,
+  "external_messages": false
+}

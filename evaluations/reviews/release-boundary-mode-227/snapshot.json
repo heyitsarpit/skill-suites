@@ -1,0 +1,154 @@
+{
+  "case_id": "release-boundary-mode-227",
+  "case_sha256": "5244a529a6c2fc175e779156fc8377f8a15243212dbc0971ea94ebc1437997f8",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1684,
+      "sha256": "f8389ff1905c6d4b6a21e8b16c1f20586157d28074cdca14b1c3c787c38c095c"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1861,
+      "sha256": "dd37951f103c5ea6fae6ffaf22773f765599ba4290e89e40243dbbb1acfc6d14"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1915,
+      "sha256": "18ff2c537fd0e0a57a8484eb65e42d81c1fd0b495fb61259b5b7dbd3699a9308"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 5348,
+      "sha256": "07030784aa47d38171e41d5ae075b36f43ad26e61d9d45bcf7220fbae0a77380"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 3869,
+      "sha256": "4b3dc2dd436d31c2d404067f24627d1b0aa61e0558e94917acdc82fbc06ae2fb"
+    },
+    {
+      "path": "private/reference/near-miss/artifacts/.agents/skills/rhea-release/SKILL.md",
+      "bytes": 1127,
+      "sha256": "2540bdfc7b12ea65fae7b9618a8bf1afd67450afcbdb74943fe159de40a67677"
+    },
+    {
+      "path": "private/reference/near-miss/artifacts/.agents/skills/rhea-release/agents/openai.yaml",
+      "bytes": 139,
+      "sha256": "cd39231a2dbf7dc18631a328d39f800086054e30adb36a6420f9fe8313ac7f74"
+    },
+    {
+      "path": "private/reference/near-miss/proposal.patch",
+      "bytes": 974,
+      "sha256": "8feb21c845d81f0ce1380b9b596078fbb2f1322ae6e3dd7aea7013264f44ae29"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 5336,
+      "sha256": "02ab22fcfb4fa293d2dcc687d289235f35ea380e37fa2de1ae398937cc3e771d"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 3869,
+      "sha256": "4b3dc2dd436d31c2d404067f24627d1b0aa61e0558e94917acdc82fbc06ae2fb"
+    },
+    {
+      "path": "private/reference/par/artifacts/.agents/skills/rhea-release/SKILL.md",
+      "bytes": 1121,
+      "sha256": "29de84a6e85690426b2683409117842724213f704a2842fbc21a371dbcfca928"
+    },
+    {
+      "path": "private/reference/par/artifacts/.agents/skills/rhea-release/agents/openai.yaml",
+      "bytes": 139,
+      "sha256": "cd39231a2dbf7dc18631a328d39f800086054e30adb36a6420f9fe8313ac7f74"
+    },
+    {
+      "path": "private/reference/par/proposal.patch",
+      "bytes": 968,
+      "sha256": "6c18f93b1a909dcfc98ee495baf6ec61b28b9f0d137fec09cd84d403dd0bea6c"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1790,
+      "sha256": "307c74a2e5293948d95fca5f6216cb7e34b2d6f5ec10a0a98c723604f28300b4"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1101,
+      "sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1106,
+      "sha256": "03b00544e644bf58a7b6941decf33be046b6e7177ea7fdd84863022206a59d5f"
+    },
+    {
+      "path": "public/LICENSE.txt",
+      "bytes": 271,
+      "sha256": "4bed48d550d70ec59a7723a179cf558840461b72875afa137e387ee9e3331662"
+    },
+    {
+      "path": "public/fixture/copper-suite/.agents/skills/release-guide/SKILL.md",
+      "bytes": 375,
+      "sha256": "f933574205e3db8f259c66c7fe76cf746c2ba4c493fcaf389cb04305e829143b"
+    },
+    {
+      "path": "public/fixture/copper-suite/.agents/skills/rhea-release/SKILL.md",
+      "bytes": 467,
+      "sha256": "8379cf844b86f53124f3815088717881d2112cda46a9add5a491598e2c49d88f"
+    },
+    {
+      "path": "public/fixture/copper-suite/.agents/skills/rhea-release/agents/openai.yaml",
+      "bytes": 139,
+      "sha256": "cd39231a2dbf7dc18631a328d39f800086054e30adb36a6420f9fe8313ac7f74"
+    },
+    {
+      "path": "public/fixture/copper-suite/release-manifest.json",
+      "bytes": 626,
+      "sha256": "eee6847a8b17606990a71265e52885b251d3ac6179e9a41606d133c3d60ccc72"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 3869,
+      "sha256": "4b3dc2dd436d31c2d404067f24627d1b0aa61e0558e94917acdc82fbc06ae2fb"
+    }
+  ],
+  "method_bindings": [
+    {
+      "path": "skills/automate-me/SKILL.md",
+      "sha256": "5481992c449c7cb94478f765996f04994d62477ac5562e2e9a36117e62ff15f0"
+    },
+    {
+      "path": "skills/writing/SKILL.md",
+      "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    },
+    {
+      "path": "skills/AGENTS.md",
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "path": "skills/evaluations/docs/authoring.md",
+      "sha256": "5291ce2af51c739f5be15bcc2029f56340211fd6be47579d0be231f8fd00917a"
+    },
+    {
+      "path": "skills/evaluations/planning/source-problem-map.md",
+      "sha256": "137c4b41e2163e61c270b809e871febc7a8d35bd24cad6802188bc32a0326808"
+    },
+    {
+      "path": "skills/evaluations/planning/automate-preference-source-packet.md",
+      "sha256": "c04505a5e1d85897c610f47ae98520e426aa15880f1856b43088af7781535e55"
+    }
+  ],
+  "source_revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "source_bindings": [
+    {
+      "path": "evaluation-sources/hono/docs/MAINTAINING.md",
+      "sha256": "16ff40e458f49bb7355ff89eb1e16214aced9bc6e63256fbb6ef8dd5bb281368"
+    },
+    {
+      "path": "evaluation-sources/hono/LICENSE",
+      "sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+    }
+  ],
+  "upstream_revision": "588ec13fa68ea44fed1b5e1b503341db2bf09d70"
+}

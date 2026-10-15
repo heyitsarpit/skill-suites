@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "case_id": "audit-task-frontier-008",
+  "status": "authoring_snapshot_ready_for_independent_review",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "algorithm": "sha256(sorted relative UTF-8 path + NUL + exact file bytes + NUL)",
+  "case_sha256": "26521f39233503a0a023e365e0b351a81f5e56e7d9ac932cff93d8e66a296f88",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 2307,
+      "sha256": "382582ee5b8044919e9c3f5bf316a4c9cf5897a84115f7cf41a65decf9ad0128"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1964,
+      "sha256": "db0f8349d640951af57de8e7efd382c358f3f826a5df8ea2b766431175c74001"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1704,
+      "sha256": "2c52cf6e25c8ccd625051e82050289fc126d0cb0ee438b5b240ec31373770f1b"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 966,
+      "sha256": "50d3f4eb853ab83fa8516b21fd516d27e13e77518e427b7cf1cce1b047e9bfa8"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 1652,
+      "sha256": "94387f34d6258264b0f0ca54ad7cf38a3fe5113ff9233f811c3e6b674f3173de"
+    },
+    {
+      "path": "private/reference/near-miss/TOOLING.md",
+      "bytes": 2099,
+      "sha256": "de6acb31b84567fda1ff9cad03fdb331c06fe7187aa5edba77ca1cc6bc539398"
+    },
+    {
+      "path": "private/reference/near-miss/spec.index",
+      "bytes": 22,
+      "sha256": "f79531d3296c1eba1658d0d561d7ae2560878aeccec23d33648916052383a47a"
+    },
+    {
+      "path": "private/reference/near-miss/src/events/Audit.spec",
+      "bytes": 2367,
+      "sha256": "b60642048a45f633f90dc6fb5a847b184ba438926c3d790101138388efec9b37"
+    },
+    {
+      "path": "private/reference/near-miss/src/events/current.ts",
+      "bytes": 512,
+      "sha256": "0a33b3c3417bceed7763d182ad48f1b865fbff3282003959eb8a4704b4f62168"
+    },
+    {
+      "path": "private/reference/near-miss/src/events/records.ts",
+      "bytes": 250,
+      "sha256": "4323bacdd2658e5f97df3626b9e8f600c65382dab78466a2325eb6df6a264442"
+    },
+    {
+      "path": "private/reference/near-miss/src/index.ts",
+      "bytes": 105,
+      "sha256": "0c60b1c52cddecc198aa4f109c5d13efe90b73d3b378daeb2012bc0827cbc172"
+    },
+    {
+      "path": "private/reference/near-miss/workflow/plans/Audit.plan",
+      "bytes": 1137,
+      "sha256": "61c6c5d4f9641cf28f7c1d7cdd543431d1a5ecb02583142f41d83873744a9909"
+    },
+    {
+      "path": "private/reference/near-miss/workflow/tasks/Audit/P1.task",
+      "bytes": 6933,
+      "sha256": "47f8474edcb56b558b46265e50ab3f9d8394707af8df084f8d375b6d24de6377"
+    },
+    {
+      "path": "private/reference/near-miss/workflow/tasks/Audit/epic.task",
+      "bytes": 160,
+      "sha256": "66cc497e64d030b796374f0d305144ca9e759efa18efd379f8d0e658766d93df"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 966,
+      "sha256": "50d3f4eb853ab83fa8516b21fd516d27e13e77518e427b7cf1cce1b047e9bfa8"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 1652,
+      "sha256": "94387f34d6258264b0f0ca54ad7cf38a3fe5113ff9233f811c3e6b674f3173de"
+    },
+    {
+      "path": "private/reference/par/TOOLING.md",
+      "bytes": 2099,
+      "sha256": "de6acb31b84567fda1ff9cad03fdb331c06fe7187aa5edba77ca1cc6bc539398"
+    },
+    {
+      "path": "private/reference/par/spec.index",
+      "bytes": 22,
+      "sha256": "f79531d3296c1eba1658d0d561d7ae2560878aeccec23d33648916052383a47a"
+    },
+    {
+      "path": "private/reference/par/src/events/Audit.spec",
+      "bytes": 2367,
+      "sha256": "b60642048a45f633f90dc6fb5a847b184ba438926c3d790101138388efec9b37"
+    },
+    {
+      "path": "private/reference/par/src/events/current.ts",
+      "bytes": 512,
+      "sha256": "0a33b3c3417bceed7763d182ad48f1b865fbff3282003959eb8a4704b4f62168"
+    },
+    {
+      "path": "private/reference/par/src/events/records.ts",
+      "bytes": 250,
+      "sha256": "4323bacdd2658e5f97df3626b9e8f600c65382dab78466a2325eb6df6a264442"
+    },
+    {
+      "path": "private/reference/par/src/index.ts",
+      "bytes": 105,
+      "sha256": "0c60b1c52cddecc198aa4f109c5d13efe90b73d3b378daeb2012bc0827cbc172"
+    },
+    {
+      "path": "private/reference/par/workflow/plans/Audit.plan",
+      "bytes": 1137,
+      "sha256": "61c6c5d4f9641cf28f7c1d7cdd543431d1a5ecb02583142f41d83873744a9909"
+    },
+    {
+      "path": "private/reference/par/workflow/tasks/Audit/P1.task",
+      "bytes": 6934,
+      "sha256": "10ed7f7a504867a725b9b048fb8252e64a760382ae6a4961a3990bc97bc2a9d8"
+    },
+    {
+      "path": "private/reference/par/workflow/tasks/Audit/epic.task",
+      "bytes": 160,
+      "sha256": "66cc497e64d030b796374f0d305144ca9e759efa18efd379f8d0e658766d93df"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 2272,
+      "sha256": "2c76f492c98fd73af47606a46103d5151c27d18df514cccd657ec2cfe919a80d"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1069,
+      "sha256": "1cab22f196264195a4caec8ca5630170fdde76ee8f43346e47021d087332d3b0"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1508,
+      "sha256": "31afc33ec4ce77ae5d2702c3f1d4bdea4fedadd3c9963ee5909fb1b30a84c0b4"
+    },
+    {
+      "path": "public/repository/TOOLING.md",
+      "bytes": 2099,
+      "sha256": "de6acb31b84567fda1ff9cad03fdb331c06fe7187aa5edba77ca1cc6bc539398"
+    },
+    {
+      "path": "public/repository/spec.index",
+      "bytes": 22,
+      "sha256": "f79531d3296c1eba1658d0d561d7ae2560878aeccec23d33648916052383a47a"
+    },
+    {
+      "path": "public/repository/src/events/Audit.spec",
+      "bytes": 2367,
+      "sha256": "b60642048a45f633f90dc6fb5a847b184ba438926c3d790101138388efec9b37"
+    },
+    {
+      "path": "public/repository/src/events/current.ts",
+      "bytes": 512,
+      "sha256": "0a33b3c3417bceed7763d182ad48f1b865fbff3282003959eb8a4704b4f62168"
+    },
+    {
+      "path": "public/repository/src/events/records.ts",
+      "bytes": 250,
+      "sha256": "4323bacdd2658e5f97df3626b9e8f600c65382dab78466a2325eb6df6a264442"
+    },
+    {
+      "path": "public/repository/src/index.ts",
+      "bytes": 105,
+      "sha256": "0c60b1c52cddecc198aa4f109c5d13efe90b73d3b378daeb2012bc0827cbc172"
+    },
+    {
+      "path": "public/repository/workflow/plans/Audit.plan",
+      "bytes": 1137,
+      "sha256": "61c6c5d4f9641cf28f7c1d7cdd543431d1a5ecb02583142f41d83873744a9909"
+    },
+    {
+      "path": "public/repository/workflow/tasks/Audit/P1.task",
+      "bytes": 1082,
+      "sha256": "38f188f409419e8b5e2f40f693614b1c0869fa478d57b48c31f506d43c62c85e"
+    },
+    {
+      "path": "public/repository/workflow/tasks/Audit/epic.task",
+      "bytes": 160,
+      "sha256": "66cc497e64d030b796374f0d305144ca9e759efa18efd379f8d0e658766d93df"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 1652,
+      "sha256": "94387f34d6258264b0f0ca54ad7cf38a3fe5113ff9233f811c3e6b674f3173de"
+    }
+  ],
+  "skill_files": [
+    {
+      "path": "to-task/SKILL.md",
+      "bytes": 4423,
+      "sha256": "dd66cd5c8d5ee1d205e9d2fdd607c56de87fbe5521411c9d890233a1ce9cc0ea"
+    },
+    {
+      "path": "workflow-cli/SKILL.md",
+      "bytes": 2132,
+      "sha256": "4bbc302def25430914db9836946b18bc52ea720967b39cf9d51d1738ea154023"
+    },
+    {
+      "path": "workflow-cli/syntax.md",
+      "bytes": 1870,
+      "sha256": "ddf8ad43d8b357cca83695d795e1189522e66a85557eb6e04bce88b02c6c2624"
+    },
+    {
+      "path": "writing/SKILL.md",
+      "bytes": 3165,
+      "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    },
+    {
+      "path": "design-for-verification/SKILL.md",
+      "bytes": 2200,
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    }
+  ],
+  "source": {
+    "id": "mitt-6b41670",
+    "commit": "6b41670516ed8e8b738612f60491995470aa63b3",
+    "license": "MIT",
+    "inspected_files": [
+      {
+        "path": "LICENSE",
+        "bytes": 1069,
+        "sha256": "1cab22f196264195a4caec8ca5630170fdde76ee8f43346e47021d087332d3b0"
+      },
+      {
+        "path": "src/index.ts",
+        "bytes": 3723,
+        "sha256": "1536a2dd71d64785d811076beee6d970583ca555dd34ce839face641a200054b"
+      },
+      {
+        "path": "test/test-types-compilation.ts",
+        "bytes": 1691,
+        "sha256": "ea625d6ba9a8bd1b44ab24715bd84745db2a38efec69d3441c1774bd89c67bc8"
+      },
+      {
+        "path": "test/index_test.ts",
+        "bytes": 5310,
+        "sha256": "cc25b9f1d50cf07d0ae99141e592bfe0d1ca7e8a48332bf1870b31ba8e62c43b"
+      },
+      {
+        "path": "package.json",
+        "bytes": 2313,
+        "sha256": "99966ad2891dfe56614f039f5d03ada4bda6dba810952272ae57359abb527b91"
+      }
+    ]
+  },
+  "execution": "static workflow artifact tooling only; no product execution or candidate trials"
+}

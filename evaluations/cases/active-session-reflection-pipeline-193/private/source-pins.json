@@ -1,0 +1,30 @@
+{
+  "source_id": "original-synthetic-prism-reflect-193",
+  "revision": "v1",
+  "bindings": [
+    {
+      "path": "public/fixture/capabilities.json",
+      "sha256": "e75da7625b12b265902dc79a26f0e75873b0f8c8e898222f15fd394393ed0a5a"
+    },
+    {
+      "path": "public/fixture/eligibility.json",
+      "sha256": "2867b48bf40bffe499aa30b2ef74b426b08d7c0e7be0372d702ea5b2b54d4e31"
+    },
+    {
+      "path": "public/fixture/route-owner.md",
+      "sha256": "1a260f056a59fe1f443490d1c1cc56b09c6c63c2a57cdc3d2a83bdd272460ac5"
+    },
+    {
+      "path": "public/fixture/task-R4.md",
+      "sha256": "9d5b28c737c21a722ffbcc599fc0f6c8e9104cbbf4bab7eb36dbcb6044ac9bfc"
+    },
+    {
+      "path": "public/fixture/transcript.md",
+      "sha256": "746a78f9056aebab10cd98d8c4eeb38c438f97060a5d69477bc5e24cd697a175"
+    },
+    {
+      "path": "public/fixture/verification-owner.md",
+      "sha256": "5a93b86e19e13346e635efcebcd7b4152aa6c3d357265f350d3d567a4bc717cc"
+    }
+  ]
+}

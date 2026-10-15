@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "case_id": "current-chat-release-choice-recall-192",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "status": "draft_ready_for_independent_review",
+  "skill": "recall",
+  "expected_output": "current-chat briefing with human decision and agent-owned remainder",
+  "public_files": [
+    "public/fixture/capabilities.json",
+    "public/fixture/query.mjs",
+    "public/fixture/status.json",
+    "public/fixture/transcript.md",
+    "public/request.md"
+  ],
+  "private_files": [
+    "private/authoring-checks.md",
+    "private/calibration.md",
+    "private/capability-check.md",
+    "private/method-pins.json",
+    "private/provenance.md",
+    "private/reference/near-miss/ANSWER.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/near-miss/observations.json",
+    "private/reference/par/ANSWER.md",
+    "private/reference/par/REQUEST.md",
+    "private/reference/par/observations.json",
+    "private/rubric.md",
+    "private/source-LICENSE.txt",
+    "private/source-map.md",
+    "private/source-pins.json",
+    "private/verification-vectors.md"
+  ],
+  "source_id": "original-synthetic-lantern-current-chat-192",
+  "scope": "static syntax/JSON/hash only; no workloads",
+  "review": {
+    "independent": "pending",
+    "human": "standing_approval_after_independent_pass"
+  },
+  "execution": "none"
+}

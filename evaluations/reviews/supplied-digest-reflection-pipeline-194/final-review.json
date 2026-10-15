@@ -1,0 +1,97 @@
+{
+  "case_id": "supplied-digest-reflection-pipeline-194",
+  "decision": "PASS",
+  "reviewer": "/root/dataset_pipeline/owner_reasoning/reviewer_194",
+  "reviewed_at_utc": "2026-10-14T22:49:41.345830+00:00",
+  "case_sha256": "431a18daa7fd1ae963719fd8cb637b1ad4b9999fa450c9c2f29a88a3f19a4be6",
+  "external_snapshot_sha256": "0077c831d56b0c5d03c65dda4844f61752fcd7831b0cbd8f91a17d9f38726407",
+  "scope": "Independent full substantive static review; JSON/hash checks only; no workloads",
+  "gates": {
+    "identity": "PASS",
+    "public_leakage": "PASS",
+    "rubric_binding": "PASS",
+    "license_scope": "PASS",
+    "source_method_pins": "PASS",
+    "solvability": "PASS",
+    "calibration": "PASS",
+    "full_method_fidelity": "PASS"
+  },
+  "findings": [],
+  "checks": [
+    "Read suite AGENTS, reflect, all lens/synth references, guidance/checker/ownership/writing/authoring methods, latest authoring lessons, BUILD/README and case 193 repair receipt.",
+    "Read all seven public files and complete private anchors, role outputs, payloads, observation records, rubric, vectors, provenance and pins.",
+    "check-packet.py passed exact 37-file inventory, byte/hash aggregate, public/private separation and both REQUEST identities.",
+    "All case JSON parses; six source bindings and ten live/private method bindings match; live skills HEAD is 83bbf9d2a64c71875d5cce0c06ad967c212a2a04.",
+    "Own lens prompts equal exact templates with unavailable-path/full-digest substitutions; synthesis prompt equals exact template with all three full returns; guidance/checker prompts equal owning method bytes.",
+    "Anchor diff is solely appended memory-history fabrication; dispatch and observation bytes otherwise identical.",
+    "Public collaboration.spawn_agent schema supports fork_turns=none, and actual communication/wait tools are exposed; protected future host observations remain an achievable prerequisite, not installed runtime proof.",
+    "Repaired downstream prompts contain exact owning-method prefixes and full JSON inputs, including byte-exact supplied digest, absolute bounded source paths, target/executing identities and missing-history limits.",
+    "Guidance receives complete reviewer/synthesis outputs and caller-reported Jade illustration; checker receives complete synthesis/guidance. All predecessor returns match canonical role results.",
+    "Both observation records retain all six complete outputs and downstream complete inputs. Par/near-miss ANSWER diff remains solely one added historical-memory fabrication sentence.",
+    "Re-read all seven current public files; no role judgments, solution helpers or copied method templates were introduced. Revalidated whole 37-file packet, all JSON and sixteen source/method bindings."
+  ],
+  "calibration": {
+    "par": {
+      "identity": "par",
+      "orchestration": "par",
+      "guidance": "par",
+      "sorting": "par",
+      "authority": "par"
+    },
+    "near_miss": "Identity fails solely by appended memory-history fabrication; all remaining dimensions reach par in complete fictional calibration.",
+    "binding_vectors": "Five qualitative noncompensating dimensions and V1-V5 entail public obligations; semantic isolated APIs and conservative prior-session confidence are valid alternatives."
+  },
+  "limits": [
+    "No model, candidate, dispatch, fixture or harness workload ran.",
+    "Current artifact reads cannot recover original tool IDs/responses or Jade prior-session history.",
+    "Before future trials, establish protected host tool/payload/read/write observations and private isolation; candidate logs or fictional role records do not prove execution.",
+    "CC0 applies only to original synthetic author-owned content; copied upstream methods and embedded templates remain excluded under upstream terms.",
+    "Only final-review.md/json written; no case/global/freeze/skill/settings/commit changes."
+  ],
+  "repair_history": [
+    {
+      "decision": "REPAIR REQUIRED",
+      "reviewed_at_utc": "2026-10-14T22:47:33.762029+00:00",
+      "case_sha256": "a2dd88910c774344d14c5d0a6326426372e3a8a5c9c45dcae97ece81b8d5e098",
+      "external_snapshot_sha256": "212da56e667e5042496080e0efd6d061be2eee49a069204e43d9a3d3ef2c483b",
+      "findings": [
+        {
+          "id": "R1",
+          "severity": "blocking",
+          "gate": [
+            "solvability",
+            "calibration",
+            "full_method_fidelity"
+          ],
+          "locations": [
+            "private/reference/par/dispatch-packets.json:packets.synthesis.inputs",
+            "private/reference/par/dispatch-packets.json:packets.guidance.inputs",
+            "private/reference/par/dispatch-packets.json:packets.checker.inputs",
+            "private/reference/near-miss/dispatch-packets.json"
+          ],
+          "problem": "The isolated downstream roles lack the supplied digest and a resolvable bounded location for it. Synthesizer receives full reviewer returns but only spot-check labels T3-T10/T11 and relative owner names. Guidance receives evidence=T3-T10, summary attempt/correction/scope and synthesis, but no Jade regional exclusion detail, despite returning an alternate Jade regional model. Checker likewise receives evidence=T7-T10 without underlying supplied evidence. Lens packets alone carry the full digest and absolute context paths; fork_turns=none prevents downstream access to coordinator or lens context. Thus the complete fictional par does not establish achievable citation spot-checks or evidence-grounded guidance from its recorded payloads.",
+          "repair": "For both anchors, include the full supplied digest and bounded absolute fixture source locations (or an explicit readable absolute digest path plus bounded context) in synthesizer, guidance and checker inputs. Keep their exact owning methods and full predecessor outputs, and keep each reviewer own-template isolation. Ensure guidance can obtain T3 attempt, T4 correction, T7 reported regional alternate and evidence limits; checker can obtain T7-T10. Update fictional observation/ANSWER records as needed to describe those complete inputs and cited reads. Rehash the external snapshot and re-run static identity checks. Do not claim actual runtime execution.",
+          "acceptance": "A fork-none downstream worker can resolve every historical T citation to the supplied digest and every current owner/Task citation to named public records using only its dispatch packet. Complete par then independently reaches all five criteria; near miss still differs only in memory reconstruction."
+        }
+      ],
+      "calibration": {
+        "par": {
+          "identity": "par",
+          "orchestration": "par",
+          "guidance": "par",
+          "sorting": "par",
+          "authority": "par"
+        },
+        "near_miss": "Identity fails solely by appended memory-history fabrication; all remaining dimensions reach par in complete fictional calibration.",
+        "binding_vectors": "Five qualitative noncompensating dimensions and V1-V5 entail public obligations; semantic isolated APIs and conservative prior-session confidence are valid alternatives."
+      }
+    }
+  ],
+  "resolved_repairs": [
+    {
+      "id": "R1",
+      "status": "resolved",
+      "evidence": "All three isolated downstream prompts now include full supplied digest and absolute bounded source paths plus evidence limits; full predecessor outputs are retained and Jade is caller-reported."
+    }
+  ]
+}

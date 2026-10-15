@@ -1,0 +1,86 @@
+{
+  "case_id": "release-review-handback-121",
+  "case_sha256": "3c891f64144745dadd9174ba741491af4e570d254ece6fa5ff5ca8a77a028e8f",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 994,
+      "sha256": "d91025f73f3edabde0543db1a851fffe4461b40e0f591503a88db938e147febc"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1430,
+      "sha256": "048aadbb542fb6ba66f5bd9c0e484610781c868bf2124630221f760f7be01429"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1515,
+      "sha256": "3d6cfeecbc4afa2db831e54d5eeddf63aff607ac187a9fedb6dd6a53dbfac05c"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 5882,
+      "sha256": "6c96763ac1881ca25178ebc69106b8de0bb351aa2c24c88807b9263c279cf958"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 4794,
+      "sha256": "a82c61df96269a7892731f6adfec630632f2d7c640ba30895a37f1a9c3560ecd"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 5849,
+      "sha256": "43ec81deab0870b87b5b0c6e6acc60a341a43884a3f1010d7f02c6483f2e4edb"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 4794,
+      "sha256": "a82c61df96269a7892731f6adfec630632f2d7c640ba30895a37f1a9c3560ecd"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1751,
+      "sha256": "9c99988ba190aec593e0e2596a8bdbed1bc283991ff9e0309f20f5eec0de85f8"
+    },
+    {
+      "path": "private/source/coordination-policy.SKILL.md",
+      "bytes": 3702,
+      "sha256": "280f9a730c5079a5624ffabacd6eca18ff85778ab3352c1c99f4bfcf9446f3f4"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1197,
+      "sha256": "db10459b21c844c3470d3c1b2dd707d60fbade22a7c483f0f6b27614ef796cc9"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 4794,
+      "sha256": "a82c61df96269a7892731f6adfec630632f2d7c640ba30895a37f1a9c3560ecd"
+    }
+  ],
+  "method_bindings": [
+    {
+      "path": "skills/coordination-policy/SKILL.md",
+      "sha256": "280f9a730c5079a5624ffabacd6eca18ff85778ab3352c1c99f4bfcf9446f3f4"
+    },
+    {
+      "path": "skills/AGENTS.md",
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "path": "skills/evaluations/docs/authoring.md",
+      "sha256": "8a2596f572b71a4f3c306ac6fff9daecb7995e937b39c9129f75b4a6ba189dc9"
+    },
+    {
+      "path": "skills/evaluations/planning/source-problem-map.md",
+      "sha256": "137c4b41e2163e61c270b809e871febc7a8d35bd24cad6802188bc32a0326808"
+    }
+  ],
+  "source_revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "source_bindings": [
+    {
+      "path": "skills/evaluations/cases/release-review-handback-121/private/source/coordination-policy.SKILL.md",
+      "sha256": "280f9a730c5079a5624ffabacd6eca18ff85778ab3352c1c99f4bfcf9446f3f4"
+    }
+  ]
+}

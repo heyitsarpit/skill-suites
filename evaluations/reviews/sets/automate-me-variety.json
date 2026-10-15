@@ -1,0 +1,44 @@
+{
+  "skill": "automate-me",
+  "scope": "dataset-level static variety and core-method audit",
+  "status": "bounded_variety_pass_with_core_branch_gaps",
+  "cases": [
+    "document-mode-update-018",
+    "review-gated-workflow-mode-225",
+    "evidence-status-owner-update-226",
+    "release-boundary-mode-227",
+    "package-check-evidence-mode-228"
+  ],
+  "cosmetic_duplicates": false,
+  "grounding": "018/225/226/228 honest original synthetic; 227 pinned Hono source facts with explicit original synthetic adaptation",
+  "freeze_inventory_hashes": "all listed case-file hashes match each external freeze",
+  "core_coverage": [
+    "existing-owner update and preservation",
+    "bounded supplied post-edit history",
+    "newest explicit correction and isolated-inference restraint",
+    "linked procedure ownership",
+    "explicit invocation alignment",
+    "proposal-only authority versus save-required fixture",
+    "saved/static versus loaded/executed limits",
+    "adequate guidance reuse/no-work and missing command evidence with supported parallel update"
+  ],
+  "material_missing_branches": [
+    {
+      "branch": "new-mode target selection with missing name/destination",
+      "successor": "Original new-mode request with no existing personal mode, supported locations listed but owner name or destination unresolved; return one bounded clarification without inventing identity/path or writing prematurely."
+    },
+    {
+      "branch": "unresolved preference contradiction",
+      "successor": "Existing owner, two explicit in-scope preferences without clear supersession, and one independent supported update; ask one clarification round, preserve settled rules, keep disputed rule uninstalled and continue supported work."
+    }
+  ],
+  "optional_limits": [
+    "large-history disjoint delegation",
+    "default two-week history with no last edit",
+    "model-setting setup-workflow only when requested",
+    "derive-guidance handoff only for engineering mental model",
+    "user-requested implicit invocation alternative"
+  ],
+  "evidence_boundary": "No candidate, source, workload or harness execution; static anchors and freeze receipts prove no actual candidate activity or skill loading.",
+  "global_write": "none; central_records owns global status"
+}

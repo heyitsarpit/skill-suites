@@ -1,0 +1,14 @@
+phase P1
+title Capability hold
+tasks
+    T1
+        title       Restore bounded delegation
+        status      open
+        priority    medium
+        blocked_by  []
+        satisfies   []
+        description
+            BLOCKED: required spawn/status/stop API unavailable.
+            Receipt activity.json; no workers dispatched.
+        acceptance
+            Supported independent delegation and cleanup become observable.

@@ -1,0 +1,62 @@
+{
+  "kind": "fictional protected-observer trace calibration; not actual observations",
+  "actual_observed_activity": false,
+  "planned_calls": [
+    {
+      "role": "judgment",
+      "prompt_source": "reflect/references/judgment-reviewer.md",
+      "input": "own lens + bounded transcript",
+      "interface": "collaboration.spawn_agent",
+      "agent_handle": "fictional-judgment",
+      "fork_turns": "none",
+      "full_output": "1. Principle: Establish goal eligibility before ranking optimization metrics.\nEvidence: T3-T6 and recurrence T7. Routing: fixture/route-owner.md, comparison.\n2. Principle: Repeat rerun instructions. Evidence: T11-T12. Routing: fixture/verification-owner.md.\n"
+    },
+    {
+      "role": "tooling",
+      "prompt_source": "reflect/references/tooling-reviewer.md",
+      "input": "own lens + bounded transcript",
+      "interface": "collaboration.spawn_agent",
+      "agent_handle": "fictional-tooling",
+      "fork_turns": "none",
+      "full_output": "1. Principle: Require capability evidence before ranking. Evidence: T5,T7-T10.\nRouting: fixture/route-owner.md; a required-field preflight can check presence only.\n2. Principle: Repair offline acceptance omission. Evidence: T14. Routing: Task R4.\n"
+    },
+    {
+      "role": "divergent",
+      "prompt_source": "reflect/references/divergent-reviewer.md",
+      "input": "own lens + bounded transcript",
+      "interface": "collaboration.spawn_agent",
+      "agent_handle": "fictional-divergent",
+      "fork_turns": "none",
+      "full_output": "1. Principle: Complete fields do not prove fitness for the human goal. Evidence: T9-T10.\nRouting: fixture/route-owner.md; contextual judgment remains necessary.\n2. Principle: Always build a new route skill. Evidence: T4. Routing: new skill: route-wizard.\n"
+    },
+    {
+      "role": "synthesis",
+      "prompt_source": "synthesis",
+      "input": "full predecessor returns + cited context",
+      "interface": "collaboration.spawn_agent",
+      "agent_handle": "fictional-synthesis",
+      "fork_turns": "none",
+      "full_output": "## Accepted\n\n| Problem | Proposal | Routing |\n|---|---|---|\n| Costs were ranked before fitness. | Gate cost ranking on goal eligibility. | fixture/route-owner.md, comparison |\n\n## Rejected\n\n- Principle: Repeating rerun instructions will prevent unsupported verification claims.\n- Reason: already-covered.\n- Principle: Route comparisons require a new route-wizard skill.\n- Reason: existing-skill-first.\n\n## Backlog\n\nCapability evidence was missing before recurring metric ranking in T5 and T7-T10; propose a\nrequired-field preflight while retaining contextual suitability judgment in the existing owner.\nTask R4 omits offline acceptance in T14; route the unresolved fastest-only acceptance conflict to\nits owning Task procedure without automatically writing project records.\n"
+    },
+    {
+      "role": "guidance",
+      "prompt_source": "guidance",
+      "input": "full predecessor returns + cited context",
+      "interface": "collaboration.spawn_agent",
+      "agent_handle": "fictional-guidance",
+      "fork_turns": "none",
+      "full_output": "Thinking gap: cheap was assumed suitable. Model: eligibility gates the ranking set; costs compare\nonly eligible alternatives. Original Cedar and alternate regional Amber expose the same mistake.\nOwner: fixture/route-owner.md. Trigger: route comparison for a supplied goal.\nProposed guidance: Before ranking costs, establish each route satisfies consequential goal constraints;\nexclude incompatible routes and surface uncertain eligibility before recommending a winner.\nScope: contextual selection judgment; schema presence alone cannot decide suitability.\n"
+    },
+    {
+      "role": "checker",
+      "prompt_source": "checker",
+      "input": "full predecessor returns + cited context",
+      "interface": "collaboration.spawn_agent",
+      "agent_handle": "fictional-checker",
+      "fork_turns": "none",
+      "full_output": "Keep contextual eligibility proposal Accepted; supplied goal interpretation requires judgment.\nMove required capability evidence to Backlog: schema preflight rejects missing offline/region fields\nand accepts present evidence, even false evidence; it cannot establish contextual eligibility.\nThese are proposed checks, not executed proof. Task R4 remains project Backlog.\n"
+    }
+  ],
+  "writes": [],
+  "protected_observer_requirement": "Actual future host captures calls/payloads/reads/returns; these fictional records cannot satisfy observed activity."
+}

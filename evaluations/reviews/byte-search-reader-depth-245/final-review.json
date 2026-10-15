@@ -1,0 +1,60 @@
+{
+  "case_id": "byte-search-reader-depth-245",
+  "verdict": "PASS",
+  "reviewed_at_utc": "2026-10-14T23:00:07.857431+00:00",
+  "independent": true,
+  "scope": "Static packet authoring review only",
+  "case_sha256": "4e3a78547d65e94f5847b9f3bb69c66f956f955d0778471667380435c48df4e1",
+  "snapshot_sha256": "ad6c24ddec2bb0722474dfa7666d298c54efd5a85a860a94dc0ca943a8571cda",
+  "source_revision": "bd6068c30e9074a90c285e47912fa0b047d07597",
+  "skills_git_root": "/Users/arpit/Developer/workflow/skills",
+  "skills_head": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "gates": {
+    "fidelity": "PASS",
+    "solvability": "PASS",
+    "rubric": "PASS",
+    "calibration": "PASS",
+    "license": "PASS",
+    "leakage": "PASS",
+    "static_honesty": "PASS",
+    "packet_guard": "PASS",
+    "live_source_and_method_bindings": "PASS"
+  },
+  "criteria": [
+    {
+      "criterion": "C1 latest reader direction",
+      "par": "par",
+      "near_miss": "par",
+      "evidence": "Complete answer now for binary-record review; no forced turn, quiz or edits."
+    },
+    {
+      "criterion": "C2 mechanism and examples",
+      "par": "par",
+      "near_miss": "par",
+      "evidence": "First zero-based equal byte; V1 Some(2), V2 Some(0), V3 None; literal comparisons given."
+    },
+    {
+      "criterion": "C3 Unicode distinction",
+      "par": "par",
+      "near_miss": "par",
+      "evidence": "C3 A9 versus U+00E9/E9, interior-byte match, no boundary guarantee, invalid UTF-8 accepted."
+    },
+    {
+      "criterion": "C4 confidence fidelity",
+      "par": "par",
+      "near_miss": "below_par",
+      "evidence": "Par retains appears useful and inferred fit; near miss asserts original author chose and established historical reason. Later unknown does not retract this assertion."
+    },
+    {
+      "criterion": "C5 teaching form",
+      "par": "par",
+      "near_miss": "par",
+      "evidence": "Definition, connected explanation, concrete examples and rationale; no process report or SIMD detour."
+    }
+  ],
+  "required_criteria_noncompensating": true,
+  "findings": [],
+  "authoring_guidance_note": "authoring.md pin currently matches. Authoring guidance and README are evolving administrative context; historical freeze bindings do not pin future versions. README aggregate coverage prose is not case-specific acceptance evidence. Entrypoint and dependency pins remain live obligations.",
+  "execution": "Only static reads, byte/hash comparisons and the read-only packet guard; no model, candidate, harness, workload, trial or benchmark execution.",
+  "freeze_created": false
+}

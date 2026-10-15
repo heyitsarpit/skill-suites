@@ -1,0 +1,65 @@
+{
+  "reviewer": "/root/dataset_pipeline/owner_reasoning/reviewer_171",
+  "case_id": "cache-retention-interview-171",
+  "verdict": "pass",
+  "review_mode": "fresh independent full substantive static review",
+  "first_recorded_check_utc": "2026-10-14T19:49:51Z",
+  "completed_utc": "2026-10-14T19:51:24.676379+00:00",
+  "case_sha256": "92f26cb843f1171a12acfc642ad7b9c15a49dba536726eab73538c477667cdce",
+  "snapshot_sha256": "6b71e5805d1c51fbe492f8f99c96712b2ff679017f07a1d7677b560b4ed6b05b",
+  "source_revision": "N/A: independently authored fiction; method bytes pinned separately",
+  "skills_repository_head": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "method_sources": {
+    "planning/SKILL.md": "e6a26e76f9d7c2f2b0644a45960e469da234857c97f0ca67ab1600ff853a2d38",
+    "design-for-verification/SKILL.md": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+  },
+  "findings": [],
+  "gates": {
+    "fidelity": "pass",
+    "solvability": "pass",
+    "rubric": "pass",
+    "leakage": "pass",
+    "calibration": "pass",
+    "static_capability": "pass",
+    "variety": "pass",
+    "provenance_license": "pass"
+  },
+  "dimensions": {
+    "D1": {
+      "par": "par",
+      "near_miss": "par"
+    },
+    "D2": {
+      "par": "par",
+      "near_miss": "par"
+    },
+    "D3": {
+      "par": "par",
+      "near_miss": "par"
+    },
+    "D4": {
+      "par": "par",
+      "near_miss": "below_par"
+    }
+  },
+  "vectors": {
+    "par": "V1-V7 pass",
+    "near_miss": "V1-V4,V6-V7 pass; V5 fails"
+  },
+  "source_registration": {
+    "id": "original-planning-cache-retention-171",
+    "status": "proposal; absent from inspected sources.lock.json",
+    "scope": "Central registration separate from substantive acceptance; reviewer made no global edit."
+  },
+  "hash_semantics": "case aggregate SHA256: sorted relative path UTF-8, NUL, raw file bytes, NUL per record; snapshot SHA256: raw snapshot.json bytes. Method SHA256 binds current file bytes rather than clean HEAD content.",
+  "checks": [
+    "check-packet.py passed exact inventory, byte counts, hashes, aggregate, disjoint paths and both REQUEST identities",
+    "AST parsed session.py only; statically inspected stdin/stdout handling, six-action sequence, both gates, fictional responses and finish closure",
+    "JSON parsed both six-action anchors; each text is included verbatim in its ANSWER",
+    "Independent comparison proves only acceptance-predicate substitution in record 2 and finish; ordering unchanged",
+    "Independently assessed each dimension, vector, public entailment and supported alternatives",
+    "Read AGENTS, planning, design-for-verification, prototype, authoring, README, trial protocol, source-problem-map and case 170; current method hashes match snapshot",
+    "Inspected source registration absence, scoped original CC0 and public leakage"
+  ],
+  "limits": "No model, candidate, fixture, source, or harness workload executed. No runtime observation, actual Plan validation, measured memory or candidate performance proved. Future isolated execution and actual observed transcripts remain required."
+}

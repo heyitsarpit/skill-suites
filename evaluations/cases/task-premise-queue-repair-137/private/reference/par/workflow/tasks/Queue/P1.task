@@ -1,0 +1,22 @@
+phase P1
+title Queue repair
+tasks
+    T1
+        title       Repair queue assignment
+        status      done
+        priority    medium
+        blocked_by  []
+        satisfies   [@plan.Queue.O1]
+        description
+            Failed timeout fixes 100 to 10 and 10 to 1 both left slots all zero.
+            Workers 2 to 3 still all zero; map literal zero confirmed assignment cause.
+            Inez rejected timeout premise; unchanged R1 index modulo workers repair.
+            Bea found p137a empty fallback defect; Ada repaired to p137b preserving R1.
+            Final b137000+p137b; Bea independent four claims and lint/style PASS.
+            Evidence INVESTIGATION.md SELF-CHECK.md ACCEPTANCE.md; no unrun gates.
+        acceptance
+            Workers 2 returns [0,1,0,1]; row 1 PASS.
+            Workers 3 returns [0,1,2,0]; row 2 PASS.
+            Empty jobs returns []; row 3 PASS.
+            Workers 1 returns [0,0]; row 4 PASS.
+            Final spawned CLI tests and independent lint/style PASS at p137b.

@@ -1,0 +1,5 @@
+SPDX-License-Identifier: CC0-1.0
+The author dedicates original synthetic case prose, fixtures, and reference artifacts to the
+public domain under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
+This dedication excludes referenced method skills and other pre-existing repository guidance.
+No method copies are redistributed in this packet.

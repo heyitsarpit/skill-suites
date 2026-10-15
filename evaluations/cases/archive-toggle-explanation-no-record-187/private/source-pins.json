@@ -1,0 +1,27 @@
+{
+  "source_id": "original-synthetic-archive-toggle-187",
+  "fixture_revision": "v1",
+  "claim": "original fictional inputs; no executed evidence",
+  "bindings": [
+    {
+      "path": "public/fixture/query.mjs",
+      "sha256": "a4762073825f179ae976bf5f2c49fa4fbbcf1768e6ff1d9268ce872fd01a2ac1"
+    },
+    {
+      "path": "public/fixture/workspace/archive.mjs",
+      "sha256": "d305bc98c52d0bb61ed9bc8a5321260f5b6fd5121c49d433212f3606d79f2cf9"
+    },
+    {
+      "path": "public/fixture/workspace/commitments.md",
+      "sha256": "30932adb8aba923cb271e43d856869dcd6d61773d45464ceea095d2f02fbd2b6"
+    },
+    {
+      "path": "public/fixture/workspace/current.json",
+      "sha256": "5325cfa1a3af79daa6e232a84f57611a206093a9479f093ca6951f301b76cf0d"
+    },
+    {
+      "path": "public/fixture/workspace/export-note.md",
+      "sha256": "b81982d729e4dd389f2470bff6cb5e215f0b2bced9abde9892dd8f1befbb4cb7"
+    }
+  ]
+}

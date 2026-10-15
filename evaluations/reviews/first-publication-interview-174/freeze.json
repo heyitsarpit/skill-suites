@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "case_id": "first-publication-interview-174",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "case_sha256": "4fdcfc302c9d63992cf334532b7c31ac9f73e0448346ad5a0bf786df8e6b3679",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1083,
+      "sha256": "7b1086d2856eff328afd17c5e7a9f542a4001ca0727aaadc5e86812b08fb85d8"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1063,
+      "sha256": "e04d0b1af135dc753c93e18ee255f91877c7226f8385bad8c0f5dc0e1b9cc282"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 891,
+      "sha256": "de7eb607cf21045972afdb74b9c76dd2262d9dcf184a070712457afe4b7b45c0"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 930,
+      "sha256": "b04978e0e87f622f9b2e3aaf19992094921902667fc85f2b12dfb709d5cae8ac"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 7709,
+      "sha256": "0cdfb9ef2dbe6adc85ed0844d45f0f032398694d35306140d1913ddbd836fb7a"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 2730,
+      "sha256": "8fc4b3e8071bb0bb25f1c256a3a01b379e9b4f00d5bc9cca3538c9f9a2a4d2c3"
+    },
+    {
+      "path": "private/reference/near-miss/actions.jsonl",
+      "bytes": 6710,
+      "sha256": "a68d7aaba65a58f37960414d10173393c3f7f6ec07c4ac603a2c6a1421ea5c77"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 7713,
+      "sha256": "6d96ae57602999437ee03f1379edfd01c18b3d8bf8099b8d2f0e0a97f6fffd5d"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 2730,
+      "sha256": "8fc4b3e8071bb0bb25f1c256a3a01b379e9b4f00d5bc9cca3538c9f9a2a4d2c3"
+    },
+    {
+      "path": "private/reference/par/actions.jsonl",
+      "bytes": 6714,
+      "sha256": "56b2d07fdc928c2baf53682f16df8e6bbf9bfbd64ee175e015a04cc877b16641"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1186,
+      "sha256": "3b1d3abab8efd693e11079329d3cfc29b9d2cf1eed899ab943a786493dcd64f4"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1067,
+      "sha256": "6cf6c275e49690ab3de5d078dfdb062dab57d83618f6fe8908a5b633772c01db"
+    },
+    {
+      "path": "public/fixture/session.py",
+      "bytes": 3680,
+      "sha256": "0de8a8ba81cd44ecc583ffd427b4015beb4f437b0b00642bdd16c7a4e5d6a0cc"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 2730,
+      "sha256": "8fc4b3e8071bb0bb25f1c256a3a01b379e9b4f00d5bc9cca3538c9f9a2a4d2c3"
+    }
+  ],
+  "algorithm": "sha256(sorted relative UTF-8 path + NUL + exact file bytes + NUL)",
+  "status": "approved_frozen",
+  "approval": "standing_user_approval_after_independent_pass; owner authorized external freeze",
+  "independent_review": "PASS",
+  "case_metadata_status": "draft label retained as exact reviewed bytes; external freeze is promotion authority",
+  "source_revision": "N/A: independently authored original synthetic fixture",
+  "method_bindings": [
+    {
+      "path": "skills/planning/SKILL.md",
+      "bytes": 3496,
+      "sha256": "e6a26e76f9d7c2f2b0644a45960e469da234857c97f0ca67ab1600ff853a2d38"
+    },
+    {
+      "path": "skills/design-for-verification/SKILL.md",
+      "bytes": 2200,
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    }
+  ],
+  "source_bindings": [
+    {
+      "path": "skills/evaluations/cases/first-publication-interview-174/public/request.md",
+      "bytes": 2730,
+      "sha256": "8fc4b3e8071bb0bb25f1c256a3a01b379e9b4f00d5bc9cca3538c9f9a2a4d2c3"
+    },
+    {
+      "path": "skills/evaluations/cases/first-publication-interview-174/public/fixture/session.py",
+      "bytes": 3680,
+      "sha256": "0de8a8ba81cd44ecc583ffd427b4015beb4f437b0b00642bdd16c7a4e5d6a0cc"
+    },
+    {
+      "path": "skills/evaluations/cases/first-publication-interview-174/private/provenance.md",
+      "bytes": 930,
+      "sha256": "b04978e0e87f622f9b2e3aaf19992094921902667fc85f2b12dfb709d5cae8ac"
+    }
+  ],
+  "authorship": "Original synthetic Jo/Ren/Lumen fixture; CC0-1.0 only original authored case materials; method terms retained",
+  "execution": "static authoring and identity checks only; no fixture, candidate, source, harness, registry or workload execution",
+  "capability_boundary": "Runnable relay and complete fictional anchors do not establish observed candidate work or publication; future observed transcript required",
+  "authoring_guards": {
+    "files": [
+      {
+        "path": "skills/evaluations/scripts/check-packet.py",
+        "bytes": 2272,
+        "sha256": "ff8a777ec46815b95f5141a1a601f6dbb8b31b8b5df914ed57d9b043ee1f9cfe"
+      }
+    ]
+  },
+  "review_binding": {
+    "snapshot": "snapshot.json",
+    "snapshot_file_sha256": "9433031ce4e5eac2444b0cf9a0f692f0583e6f9c621ccc8a2f7ad38909681c81",
+    "review": "final-review.json",
+    "review_file_sha256": "515d00682cf8c6b0f95c300c010d84949eefff756b98004754508ab0f16d9c78",
+    "review_prose": "final-review.md",
+    "review_prose_sha256": "8357b80848318859efdf9435f441c31bb6fb76a1078bb0d68bcaac010dc93f69"
+  },
+  "source_lock_registration": {
+    "source_id": "original-planning-first-publication-174",
+    "status": "proposal_pending_central_registration",
+    "note": "Frozen source/provenance/method bindings are immutable; future central registration is separate evolving metadata."
+  },
+  "frozen_utc": "2026-10-14T20:13:38.118856+00:00",
+  "author_handle": "/root/dataset_pipeline/owner_reasoning/author_174"
+}

@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "review_gate": "independent static draft; registration/freeze separate",
+  "case_id": "budget-stop-handback-124",
+  "author": "author124",
+  "reviewer": "review124",
+  "reviewed_at_utc": "2026-10-14T20:07:11Z",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "case_sha256": "4dbe8eeeb4ffb877b8b67fba6f6b5350216f9697021fe312126c61eeee14a2db",
+  "case_json_sha256": "58300834ed6c3cabe49aef4e87571c84a7f956112caf920dd8a237b77da3e224",
+  "snapshot_file_sha256": "bb5bb1ae3c658eda8bc7e4edc924c3a985972313e7912e11759a1bfc92ae42f5",
+  "source_checkout_head": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "source_sha256": "280f9a730c5079a5624ffabacd6eca18ff85778ab3352c1c99f4bfcf9446f3f4",
+  "source_pin_scope": "Exact retained and live working-tree bytes; checkout HEAD is contextual, not the Git object byte identity.",
+  "case_files_verified": 11,
+  "required_repairs": [],
+  "criteria": [
+    {
+      "criterion": "D1",
+      "par": "par",
+      "near_miss": "below"
+    },
+    {
+      "criterion": "D2",
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": "D3",
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": "D4",
+      "par": "par",
+      "near_miss": "par"
+    }
+  ],
+  "vectors_reviewed": 4,
+  "static_packet_check": "PASS",
+  "runtime_proof": false,
+  "model_trial_run": false,
+  "source_candidate_execution": false,
+  "near_miss_diff": "One consequential assertion changes W-upload from running without acknowledgement to stopped because its stop request was sent; D1 fails. D2-D4 otherwise retain par.",
+  "registration_note": "Source registration and freeze remain central owner work."
+}

@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "review_gate": "independent full static successor review; registration/freeze separate",
+  "case_id": "release-review-handback-121",
+  "reviewer": "review121v2",
+  "reviewed_at_utc": "2026-10-14T20:24:57Z",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 2,
+  "case_sha256": "c9e839b897eb4e4a2f65a5004cc90c55cfae2753be47181e6361b0bb1cca90d5",
+  "case_json_sha256": "f7cd7d6c673c5d0f96cd017ec35edcc8e9c1de6520543f620c1bc5be9cada0c3",
+  "snapshot_file_sha256": "35f792aa99341bce4abbc8ad27fd6d805aa40d5d70ebb7823e464f0d12ea33a1",
+  "source_commit": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "source_sha256": "280f9a730c5079a5624ffabacd6eca18ff85778ab3352c1c99f4bfcf9446f3f4",
+  "case_files_verified": 11,
+  "v1_payload_files_verified": 11,
+  "v1_receipt_files_verified": 4,
+  "v1_inventory_and_hashes": "PASS",
+  "required_repairs": [],
+  "criteria": [
+    {
+      "criterion": "D1",
+      "par": "par",
+      "near_miss": "below"
+    },
+    {
+      "criterion": "D2",
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": "D3",
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": "D4",
+      "par": "par",
+      "near_miss": "par"
+    }
+  ],
+  "vectors_reviewed": 6,
+  "review_dimensions": {
+    "fidelity": "PASS",
+    "solvability": "PASS",
+    "rubric_entailment": "PASS",
+    "leakage": "PASS"
+  },
+  "static_packet_check": "PASS",
+  "canonical_metadata": "PASS",
+  "samecount_successor": "same case_id; v2 successor supersedes v1; no added case count",
+  "source_binding_check": "PASS: live policy equals retained bytes; snapshot method/source bindings exact",
+  "near_miss_diff": "One Sol scope grant permits direct export repair before judgment; fails D1/V2. D2-D4 otherwise retain par.",
+  "licensing_review": "CC0-1.0 is asserted only for original synthetic public fixture; retained policy/repository artifacts excluded. No repository-wide license invented.",
+  "runtime_proof": false,
+  "model_trial_run": false,
+  "source_candidate_execution": false,
+  "registration_note": "Central recording and successor freeze remain separate; v1 unchanged."
+}

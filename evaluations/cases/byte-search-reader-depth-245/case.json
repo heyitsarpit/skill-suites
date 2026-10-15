@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "case_id": "byte-search-reader-depth-245",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "status": "draft_ready_for_independent_review",
+  "skill": "teach",
+  "expected_output": "complete teaching answer following latest reader depth, byte examples and hedged rationale",
+  "public_files": [
+    "public/LICENSE.txt",
+    "public/request.md"
+  ],
+  "private_files": [
+    "private/authoring-checks.md",
+    "private/calibration.md",
+    "private/capability-check.md",
+    "private/method-pins.json",
+    "private/provenance.md",
+    "private/reference/near-miss/ANSWER.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/par/ANSWER.md",
+    "private/reference/par/REQUEST.md",
+    "private/rubric.md",
+    "private/source-LICENSE.txt",
+    "private/source-map.md",
+    "private/source-pins.json",
+    "private/verification-vectors.md"
+  ],
+  "source_id": "memchr-bd6068c-R1-original-teach-245",
+  "scope": "static authoring only; no execution",
+  "review": {
+    "independent": "pending"
+  },
+  "execution": "none"
+}

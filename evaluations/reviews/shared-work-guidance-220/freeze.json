@@ -1,0 +1,154 @@
+{
+  "case_id": "shared-work-guidance-220",
+  "case_sha256": "b94e4f3feab61ff7c7865541ee923e30219800bc097ebcebaec7743e0431b16a",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 941,
+      "sha256": "7dd328d7988727903c6e4849ba675953994c1780320a3ccfa20ac5fb0d7123bd"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1416,
+      "sha256": "d151de5e707fd0071fcbe87257ed3383291765617bf95a1512890a5da52bbd3b"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1464,
+      "sha256": "5e8cd1b68de74fd5dd4af56674c51b5aca82edba4d60bf92d70f888945dd99bc"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 3309,
+      "sha256": "0db52c508261d574bfd344cf69afff6383dc6b42276792b7f2b40d43166f3bbc"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 4002,
+      "sha256": "c45524865e512527e185137c7a99b7483c714cc3654bc571384386f7b98b790c"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 3318,
+      "sha256": "fc5d66b2249616b094405718ef2d4b3feb392ad2c0669e51b969b54ede422292"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 4002,
+      "sha256": "c45524865e512527e185137c7a99b7483c714cc3654bc571384386f7b98b790c"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 2390,
+      "sha256": "90421f2d50ceecc9e44126099965a23bdbd0f3a55ac8a5675a38b6067c435e1f"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 692,
+      "sha256": "d2b04129ff4d40c97e0721a6a0540cf2c638ad42dbe4997ee42181f3aa282557"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 4002,
+      "sha256": "c45524865e512527e185137c7a99b7483c714cc3654bc571384386f7b98b790c"
+    }
+  ],
+  "method_bindings": [
+    {
+      "path": "skills/derive-guidance/SKILL.md",
+      "sha256": "4b0890f6aa7d65cad46a523ef0f4d2cb98a35ecb95e79fccce7e3e965e598cd2"
+    },
+    {
+      "path": "skills/keep-intent-aligned/SKILL.md",
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    },
+    {
+      "path": "skills/encode-lessons-in-structure/SKILL.md",
+      "sha256": "8dc712b7f2109d336c1c8d81ecc202ec40f327000c068a19158bb84f1c0b9f8a"
+    },
+    {
+      "path": "skills/writing/SKILL.md",
+      "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    },
+    {
+      "path": "skills/AGENTS.md",
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "path": "skills/evaluations/docs/authoring.md",
+      "sha256": "8a2596f572b71a4f3c306ac6fff9daecb7995e937b39c9129f75b4a6ba189dc9"
+    }
+  ],
+  "source_revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "source_bindings": [],
+  "schema_version": 1,
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "source_commit": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "algorithm": "sha256(sorted relative UTF-8 path + NUL + exact file bytes + NUL)",
+  "status": "approved_frozen",
+  "approval": "standing_user_approval_after_independent_pass",
+  "independent_review": "PASS",
+  "frozen_at_utc": "2026-10-14T19:43:46.068711+00:00",
+  "case_metadata_status": "draft label retained as exact reviewed bytes; external freeze is promotion authority",
+  "execution": "static artifact and identity checks only; no workload, candidate, model or harness execution",
+  "capability_boundary": "Authored synthetic design traces calibrate guidance quality; proposed vectors are not executed results.",
+  "authorship": "Original independently composed public synthetic fixtures are offered under CC0-1.0; method pins confer no license.",
+  "method_snapshot": {
+    "files": [
+      {
+        "path": "skills/derive-guidance/SKILL.md",
+        "bytes": 2432,
+        "sha256": "4b0890f6aa7d65cad46a523ef0f4d2cb98a35ecb95e79fccce7e3e965e598cd2"
+      },
+      {
+        "path": "skills/keep-intent-aligned/SKILL.md",
+        "bytes": 3557,
+        "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+      },
+      {
+        "path": "skills/encode-lessons-in-structure/SKILL.md",
+        "bytes": 3005,
+        "sha256": "8dc712b7f2109d336c1c8d81ecc202ec40f327000c068a19158bb84f1c0b9f8a"
+      },
+      {
+        "path": "skills/writing/SKILL.md",
+        "bytes": 3165,
+        "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+      },
+      {
+        "path": "skills/AGENTS.md",
+        "bytes": 3073,
+        "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+      },
+      {
+        "path": "skills/evaluations/docs/authoring.md",
+        "bytes": 3485,
+        "sha256": "8a2596f572b71a4f3c306ac6fff9daecb7995e937b39c9129f75b4a6ba189dc9"
+      }
+    ]
+  },
+  "authoring_guards": {
+    "files": [
+      {
+        "path": "skills/evaluations/scripts/check-packet.py",
+        "bytes": 2272,
+        "sha256": "ff8a777ec46815b95f5141a1a601f6dbb8b31b8b5df914ed57d9b043ee1f9cfe"
+      }
+    ]
+  },
+  "review_binding": {
+    "snapshot": "snapshot.json",
+    "snapshot_file_sha256": "919c9531952d88ed31c272981a99801da63769c2347760b435ad81003fba3613",
+    "review": "final-review.json",
+    "review_file_sha256": "ec3d5bd7d2c2ca1a2541e8f481a909f57292fbbb527b7a910cb94d85e98105e4",
+    "review_prose": "final-review.md",
+    "review_prose_sha256": "81e29060a9c96b7cc8ff8e6fe032671306514730d5b8df03747dcc57b9832000"
+  },
+  "source_lock_registration": {
+    "status": "pending_central_registration",
+    "source_id": "synthetic-shared-work-guidance-220",
+    "note": "No sources.lock registration asserted. Original public fixture CC0 offer is separate from method hashes."
+  }
+}

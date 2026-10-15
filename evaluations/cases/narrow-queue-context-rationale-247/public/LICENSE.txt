@@ -1,0 +1,5 @@
+SPDX-License-Identifier: CC0-1.0
+
+The original public request and fictional fixture are dedicated to the public domain under
+CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
+This dedication excludes upstream source, its license notice, and local skill method text.

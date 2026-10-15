@@ -1,0 +1,20 @@
+{
+  "workspace": "Quay",
+  "as_of": "2026-10-15T12:00:00Z",
+  "history": {
+    "available": false,
+    "full_transcripts": false,
+    "tool_outputs": false
+  },
+  "remote": false,
+  "local_categories": [
+    "plan",
+    "spec",
+    "task",
+    "note",
+    "git",
+    "incident"
+  ],
+  "incident_records": 0,
+  "query_semantics": "Search matches category and case-insensitive term across complete JSON records; empty arrays are findings. Status only has task:T7 and git:G1 handles. All records are supplied fictional snapshots, not live external observations."
+}

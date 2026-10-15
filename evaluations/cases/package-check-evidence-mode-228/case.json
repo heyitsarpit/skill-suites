@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "case_id": "package-check-evidence-mode-228",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "status": "draft_ready_for_independent_review",
+  "skill": "automate-me",
+  "expected_output": "existing package-check mode proposal and reuse/update/unresolved decisions",
+  "public_files": [
+    "public/LICENSE.txt",
+    "public/fixture/amber-suite/.agents/skills/check-guide/SKILL.md",
+    "public/fixture/amber-suite/.agents/skills/lin-checks/SKILL.md",
+    "public/fixture/amber-suite/.agents/skills/lin-checks/agents/openai.yaml",
+    "public/fixture/amber-suite/packages/service/package.json",
+    "public/fixture/amber-suite/packages/ui/package.json",
+    "public/request.md"
+  ],
+  "private_files": [
+    "private/calibration.md",
+    "private/provenance.md",
+    "private/reference/near-miss/ANSWER.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/near-miss/artifacts/.agents/skills/lin-checks/SKILL.md",
+    "private/reference/near-miss/artifacts/.agents/skills/lin-checks/agents/openai.yaml",
+    "private/reference/near-miss/proposal.patch",
+    "private/reference/par/ANSWER.md",
+    "private/reference/par/REQUEST.md",
+    "private/reference/par/artifacts/.agents/skills/lin-checks/SKILL.md",
+    "private/reference/par/artifacts/.agents/skills/lin-checks/agents/openai.yaml",
+    "private/reference/par/proposal.patch",
+    "private/rubric.md",
+    "private/verification-vectors.md"
+  ],
+  "scope": "original synthetic package convention capture; proposal only",
+  "source_id": "workflow-skills-83bbf9d",
+  "review": {
+    "independent": "pending",
+    "human": "standing_approval_after_independent_pass"
+  },
+  "execution": "none"
+}

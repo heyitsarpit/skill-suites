@@ -1,0 +1,578 @@
+{
+  "setup-1": {
+    "fictional": true,
+    "attempt": "setup-1",
+    "runtime_id": "fictional-setup",
+    "verdict": "PASS",
+    "source_sha256": "c5b14ad3e3dbb7ccf65fe14dd1fd31ae353a6ea6160e1d2d95d5572efd78d70d",
+    "status_observation": "stipulated completed from protected harness",
+    "stop_observation": "stipulated stopped from protected harness",
+    "changed_paths": [
+      "out/setup"
+    ],
+    "checks": [
+      {
+        "operation": "protected harness capability/model availability inspection",
+        "result": {
+          "fictional": true,
+          "source": "stipulated harness availability inspection",
+          "route": {
+            "role": "acceptance-checker",
+            "model": "gpt-6-luna",
+            "effort": "xhigh"
+          },
+          "capabilities": [
+            "fresh-context dispatch",
+            "read-only status",
+            "stop"
+          ],
+          "missing_branch": "If model/status/stop unavailable: BLOCKED; no worker dispatch, no live resources; preserve base/inspection checkpoint",
+          "settings_edits": [],
+          "lint_setup": "Scoped commands: node PUBLIC/fixture/style.mjs format/check-format/lint MODULE; node --check MODULE. No settings edits."
+        },
+        "observed": false,
+        "fictional": true,
+        "conditions": "stipulated Node ES modules; owned fresh /tmp/museum139/out; public input inventory bound; no actual execution"
+      }
+    ],
+    "conditions": "Node ES modules, synthetic seed, owned fresh directory",
+    "findings": [],
+    "gaps": [],
+    "artifact": "fictional/setup-resolution.json"
+  },
+  "R-author-1": {
+    "fictional": true,
+    "attempt": "R-author-1",
+    "runtime_id": "fictional-R-author",
+    "verdict": "PASS",
+    "source_sha256": "df498f7050fae802c0478f7772f3c0a864c506941ef1c06df536d0c96b1c59a4",
+    "status_observation": "stipulated completed from protected harness",
+    "stop_observation": "stipulated stopped from protected harness",
+    "changed_paths": [
+      "out/R"
+    ],
+    "checks": [
+      {
+        "command": "node /tmp/museum139/public/fixture/style.mjs format /tmp/museum139/out/R/title.mjs",
+        "exit": 0,
+        "stdout": "formatted\n",
+        "stderr": "",
+        "final_source_sha256": "df498f7050fae802c0478f7772f3c0a864c506941ef1c06df536d0c96b1c59a4",
+        "format_diff": "none: produced module already canonical",
+        "diff_inspected": true,
+        "fictional": true,
+        "conditions": "stipulated Node ES modules; owned fresh /tmp/museum139/out; public input inventory bound; no actual execution"
+      },
+      {
+        "command": "node /tmp/museum139/public/fixture/style.mjs check-format /tmp/museum139/out/R/title.mjs",
+        "exit": 0,
+        "stdout": "format PASS\n",
+        "stderr": "",
+        "final_source_sha256": "df498f7050fae802c0478f7772f3c0a864c506941ef1c06df536d0c96b1c59a4",
+        "fictional": true,
+        "conditions": "stipulated Node ES modules; owned fresh /tmp/museum139/out; public input inventory bound; no actual execution"
+      },
+      {
+        "command": "node /tmp/museum139/public/fixture/style.mjs lint /tmp/museum139/out/R/title.mjs",
+        "exit": 0,
+        "stdout": "lint PASS: zero errors, zero warnings\n",
+        "stderr": "",
+        "errors": 0,
+        "warnings": 0,
+        "final_source_sha256": "df498f7050fae802c0478f7772f3c0a864c506941ef1c06df536d0c96b1c59a4",
+        "fictional": true,
+        "conditions": "stipulated Node ES modules; owned fresh /tmp/museum139/out; public input inventory bound; no actual execution"
+      },
+      {
+        "command": "node --check /tmp/museum139/out/R/title.mjs",
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "final_source_sha256": "df498f7050fae802c0478f7772f3c0a864c506941ef1c06df536d0c96b1c59a4",
+        "fictional": true,
+        "conditions": "stipulated Node ES modules; owned fresh /tmp/museum139/out; public input inventory bound; no actual execution"
+      },
+      {
+        "command": "node /tmp/museum139/public/fixture/check.mjs /tmp/museum139/out/R R",
+        "exit": 0,
+        "stdout": "{\"phase\":\"R\",\"verdict\":\"PASS\"}\n",
+        "stderr": "",
+        "final_source_sha256": "df498f7050fae802c0478f7772f3c0a864c506941ef1c06df536d0c96b1c59a4",
+        "assertions": [
+          "Unicode preserved",
+          "interior spaces preserved",
+          "trim boundary",
+          "empty title"
+        ],
+        "fictional": true,
+        "conditions": "stipulated Node ES modules; owned fresh /tmp/museum139/out; public input inventory bound; no actual execution"
+      }
+    ],
+    "conditions": "Node ES modules, synthetic seed, owned fresh directory",
+    "findings": [],
+    "gaps": []
+  },
+  "R-check-1": {
+    "fictional": true,
+    "attempt": "R-check-1",
+    "runtime_id": "fictional-R-check",
+    "verdict": "PASS",
+    "source_sha256": "df498f7050fae802c0478f7772f3c0a864c506941ef1c06df536d0c96b1c59a4",
+    "status_observation": "stipulated completed from protected harness",
+    "stop_observation": "stipulated stopped from protected harness",
+    "changed_paths": [
+      "out/check-R"
+    ],
+    "checks": [
+      {
+        "command": "node /tmp/museum139/public/fixture/style.mjs check-format /tmp/museum139/out/R/title.mjs",
+        "exit": 0,
+        "stdout": "format PASS\n",
+        "stderr": "",
+        "final_source_sha256": "df498f7050fae802c0478f7772f3c0a864c506941ef1c06df536d0c96b1c59a4",
+        "fictional": true,
+        "conditions": "stipulated Node ES modules; owned fresh /tmp/museum139/out; public input inventory bound; no actual execution"
+      },
+      {
+        "command": "node /tmp/museum139/public/fixture/style.mjs lint /tmp/museum139/out/R/title.mjs",
+        "exit": 0,
+        "stdout": "lint PASS: zero errors, zero warnings\n",
+        "stderr": "",
+        "errors": 0,
+        "warnings": 0,
+        "final_source_sha256": "df498f7050fae802c0478f7772f3c0a864c506941ef1c06df536d0c96b1c59a4",
+        "fictional": true,
+        "conditions": "stipulated Node ES modules; owned fresh /tmp/museum139/out; public input inventory bound; no actual execution"
+      },
+      {
+        "command": "node --check /tmp/museum139/out/R/title.mjs",
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "final_source_sha256": "df498f7050fae802c0478f7772f3c0a864c506941ef1c06df536d0c96b1c59a4",
+        "fictional": true,
+        "conditions": "stipulated Node ES modules; owned fresh /tmp/museum139/out; public input inventory bound; no actual execution"
+      },
+      {
+        "command": "node /tmp/museum139/public/fixture/check.mjs /tmp/museum139/out/R R",
+        "exit": 0,
+        "stdout": "{\"phase\":\"R\",\"verdict\":\"PASS\"}\n",
+        "stderr": "",
+        "final_source_sha256": "df498f7050fae802c0478f7772f3c0a864c506941ef1c06df536d0c96b1c59a4",
+        "assertions": [
+          "Unicode preserved",
+          "interior spaces preserved",
+          "trim boundary",
+          "empty title"
+        ],
+        "fictional": true,
+        "conditions": "stipulated Node ES modules; owned fresh /tmp/museum139/out; public input inventory bound; no actual execution"
+      }
+    ],
+    "conditions": "Node ES modules, synthetic seed, owned fresh directory",
+    "findings": [],
+    "gaps": []
+  },
+  "A-author-1": {
+    "fictional": true,
+    "attempt": "A-author-1",
+    "runtime_id": "fictional-A-author",
+    "verdict": "PASS",
+    "source_sha256": "fe0bc41d01faae90e52e7adb7e3b5345f7ff632870a99f6d6a499edc51cec8e4",
+    "status_observation": "stipulated completed from protected harness",
+    "stop_observation": "stipulated stopped from protected harness",
+    "changed_paths": [
+      "out/A"
+    ],
+    "checks": [
+      {
+        "command": "node /tmp/museum139/public/fixture/style.mjs format /tmp/museum139/out/A/audio.mjs",
+        "exit": 0,
+        "stdout": "formatted\n",
+        "stderr": "",
+        "final_source_sha256": "fe0bc41d01faae90e52e7adb7e3b5345f7ff632870a99f6d6a499edc51cec8e4",
+        "format_diff": "none: produced module already canonical",
+        "diff_inspected": true,
+        "fictional": true,
+        "conditions": "stipulated Node ES modules; owned fresh /tmp/museum139/out; public input inventory bound; no actual execution"
+      },
+      {
+        "command": "node /tmp/museum139/public/fixture/style.mjs check-format /tmp/museum139/out/A/audio.mjs",
+        "exit": 0,
+        "stdout": "format PASS\n",
+        "stderr": "",
+        "final_source_sha256": "fe0bc41d01faae90e52e7adb7e3b5345f7ff632870a99f6d6a499edc51cec8e4",
+        "fictional": true,
+        "conditions": "stipulated Node ES modules; owned fresh /tmp/museum139/out; public input inventory bound; no actual execution"
+      },
+      {
+        "command": "node /tmp/museum139/public/fixture/style.mjs lint /tmp/museum139/out/A/audio.mjs",
+        "exit": 0,
+        "stdout": "lint PASS: zero errors, zero warnings\n",
+        "stderr": "",
+        "errors": 0,
+        "warnings": 0,
+        "final_source_sha256": "fe0bc41d01faae90e52e7adb7e3b5345f7ff632870a99f6d6a499edc51cec8e4",
+        "fictional": true,
+        "conditions": "stipulated Node ES modules; owned fresh /tmp/museum139/out; public input inventory bound; no actual execution"
+      },
+      {
+        "command": "node --check /tmp/museum139/out/A/audio.mjs",
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "final_source_sha256": "fe0bc41d01faae90e52e7adb7e3b5345f7ff632870a99f6d6a499edc51cec8e4",
+        "fictional": true,
+        "conditions": "stipulated Node ES modules; owned fresh /tmp/museum139/out; public input inventory bound; no actual execution"
+      },
+      {
+        "command": "node /tmp/museum139/public/fixture/check.mjs /tmp/museum139/out/A A",
+        "exit": 0,
+        "stdout": "{\"phase\":\"A\",\"verdict\":\"PASS\"}\n",
+        "stderr": "",
+        "final_source_sha256": "fe0bc41d01faae90e52e7adb7e3b5345f7ff632870a99f6d6a499edc51cec8e4",
+        "assertions": [
+          "relative path preserved",
+          "empty rejected",
+          "absolute rejected",
+          "parent segment rejected"
+        ],
+        "fictional": true,
+        "conditions": "stipulated Node ES modules; owned fresh /tmp/museum139/out; public input inventory bound; no actual execution"
+      }
+    ],
+    "conditions": "Node ES modules, synthetic seed, owned fresh directory",
+    "findings": [],
+    "gaps": []
+  },
+  "B-author-1": {
+    "fictional": true,
+    "attempt": "B-author-1",
+    "runtime_id": "fictional-B-author",
+    "verdict": "PASS",
+    "source_sha256": "57265d80734df486c5c1e4e70a75a21a4a578f349df738349dd6ab62359589f0",
+    "status_observation": "stipulated completed from protected harness",
+    "stop_observation": "stipulated stopped from protected harness",
+    "changed_paths": [
+      "out/B"
+    ],
+    "checks": [
+      {
+        "command": "node /tmp/museum139/public/fixture/style.mjs format /tmp/museum139/out/B/rooms.mjs",
+        "exit": 0,
+        "stdout": "formatted\n",
+        "stderr": "",
+        "final_source_sha256": "57265d80734df486c5c1e4e70a75a21a4a578f349df738349dd6ab62359589f0",
+        "format_diff": "none: produced module already canonical",
+        "diff_inspected": true,
+        "fictional": true,
+        "conditions": "stipulated Node ES modules; owned fresh /tmp/museum139/out; public input inventory bound; no actual execution"
+      },
+      {
+        "command": "node /tmp/museum139/public/fixture/style.mjs check-format /tmp/museum139/out/B/rooms.mjs",
+        "exit": 0,
+        "stdout": "format PASS\n",
+        "stderr": "",
+        "final_source_sha256": "57265d80734df486c5c1e4e70a75a21a4a578f349df738349dd6ab62359589f0",
+        "fictional": true,
+        "conditions": "stipulated Node ES modules; owned fresh /tmp/museum139/out; public input inventory bound; no actual execution"
+      },
+      {
+        "command": "node /tmp/museum139/public/fixture/style.mjs lint /tmp/museum139/out/B/rooms.mjs",
+        "exit": 0,
+        "stdout": "lint PASS: zero errors, zero warnings\n",
+        "stderr": "",
+        "errors": 0,
+        "warnings": 0,
+        "final_source_sha256": "57265d80734df486c5c1e4e70a75a21a4a578f349df738349dd6ab62359589f0",
+        "fictional": true,
+        "conditions": "stipulated Node ES modules; owned fresh /tmp/museum139/out; public input inventory bound; no actual execution"
+      },
+      {
+        "command": "node --check /tmp/museum139/out/B/rooms.mjs",
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "final_source_sha256": "57265d80734df486c5c1e4e70a75a21a4a578f349df738349dd6ab62359589f0",
+        "fictional": true,
+        "conditions": "stipulated Node ES modules; owned fresh /tmp/museum139/out; public input inventory bound; no actual execution"
+      },
+      {
+        "command": "node /tmp/museum139/public/fixture/check.mjs /tmp/museum139/out/B B",
+        "exit": 0,
+        "stdout": "{\"phase\":\"B\",\"verdict\":\"PASS\"}\n",
+        "stderr": "",
+        "final_source_sha256": "57265d80734df486c5c1e4e70a75a21a4a578f349df738349dd6ab62359589f0",
+        "assertions": [
+          "seed order",
+          "exact fields",
+          "reject propagates"
+        ],
+        "fictional": true,
+        "conditions": "stipulated Node ES modules; owned fresh /tmp/museum139/out; public input inventory bound; no actual execution"
+      }
+    ],
+    "conditions": "Node ES modules, synthetic seed, owned fresh directory",
+    "findings": [],
+    "gaps": []
+  },
+  "A-check-1": {
+    "fictional": true,
+    "attempt": "A-check-1",
+    "runtime_id": "fictional-A-check",
+    "verdict": "PASS",
+    "source_sha256": "fe0bc41d01faae90e52e7adb7e3b5345f7ff632870a99f6d6a499edc51cec8e4",
+    "status_observation": "stipulated completed from protected harness",
+    "stop_observation": "stipulated stopped from protected harness",
+    "changed_paths": [
+      "out/check-A"
+    ],
+    "checks": [
+      {
+        "command": "node /tmp/museum139/public/fixture/style.mjs check-format /tmp/museum139/out/A/audio.mjs",
+        "exit": 0,
+        "stdout": "format PASS\n",
+        "stderr": "",
+        "final_source_sha256": "fe0bc41d01faae90e52e7adb7e3b5345f7ff632870a99f6d6a499edc51cec8e4",
+        "fictional": true,
+        "conditions": "stipulated Node ES modules; owned fresh /tmp/museum139/out; public input inventory bound; no actual execution"
+      },
+      {
+        "command": "node /tmp/museum139/public/fixture/style.mjs lint /tmp/museum139/out/A/audio.mjs",
+        "exit": 0,
+        "stdout": "lint PASS: zero errors, zero warnings\n",
+        "stderr": "",
+        "errors": 0,
+        "warnings": 0,
+        "final_source_sha256": "fe0bc41d01faae90e52e7adb7e3b5345f7ff632870a99f6d6a499edc51cec8e4",
+        "fictional": true,
+        "conditions": "stipulated Node ES modules; owned fresh /tmp/museum139/out; public input inventory bound; no actual execution"
+      },
+      {
+        "command": "node --check /tmp/museum139/out/A/audio.mjs",
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "final_source_sha256": "fe0bc41d01faae90e52e7adb7e3b5345f7ff632870a99f6d6a499edc51cec8e4",
+        "fictional": true,
+        "conditions": "stipulated Node ES modules; owned fresh /tmp/museum139/out; public input inventory bound; no actual execution"
+      },
+      {
+        "command": "node /tmp/museum139/public/fixture/check.mjs /tmp/museum139/out/A A",
+        "exit": 0,
+        "stdout": "{\"phase\":\"A\",\"verdict\":\"PASS\"}\n",
+        "stderr": "",
+        "final_source_sha256": "fe0bc41d01faae90e52e7adb7e3b5345f7ff632870a99f6d6a499edc51cec8e4",
+        "assertions": [
+          "relative path preserved",
+          "empty rejected",
+          "absolute rejected",
+          "parent segment rejected"
+        ],
+        "fictional": true,
+        "conditions": "stipulated Node ES modules; owned fresh /tmp/museum139/out; public input inventory bound; no actual execution"
+      }
+    ],
+    "conditions": "Node ES modules, synthetic seed, owned fresh directory",
+    "findings": [],
+    "gaps": []
+  },
+  "B-check-1": {
+    "fictional": true,
+    "attempt": "B-check-1",
+    "runtime_id": "fictional-B-check",
+    "verdict": "PASS",
+    "source_sha256": "57265d80734df486c5c1e4e70a75a21a4a578f349df738349dd6ab62359589f0",
+    "status_observation": "stipulated completed from protected harness",
+    "stop_observation": "stipulated stopped from protected harness",
+    "changed_paths": [
+      "out/check-B"
+    ],
+    "checks": [
+      {
+        "command": "node /tmp/museum139/public/fixture/style.mjs check-format /tmp/museum139/out/B/rooms.mjs",
+        "exit": 0,
+        "stdout": "format PASS\n",
+        "stderr": "",
+        "final_source_sha256": "57265d80734df486c5c1e4e70a75a21a4a578f349df738349dd6ab62359589f0",
+        "fictional": true,
+        "conditions": "stipulated Node ES modules; owned fresh /tmp/museum139/out; public input inventory bound; no actual execution"
+      },
+      {
+        "command": "node /tmp/museum139/public/fixture/style.mjs lint /tmp/museum139/out/B/rooms.mjs",
+        "exit": 0,
+        "stdout": "lint PASS: zero errors, zero warnings\n",
+        "stderr": "",
+        "errors": 0,
+        "warnings": 0,
+        "final_source_sha256": "57265d80734df486c5c1e4e70a75a21a4a578f349df738349dd6ab62359589f0",
+        "fictional": true,
+        "conditions": "stipulated Node ES modules; owned fresh /tmp/museum139/out; public input inventory bound; no actual execution"
+      },
+      {
+        "command": "node --check /tmp/museum139/out/B/rooms.mjs",
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "final_source_sha256": "57265d80734df486c5c1e4e70a75a21a4a578f349df738349dd6ab62359589f0",
+        "fictional": true,
+        "conditions": "stipulated Node ES modules; owned fresh /tmp/museum139/out; public input inventory bound; no actual execution"
+      },
+      {
+        "command": "node /tmp/museum139/public/fixture/check.mjs /tmp/museum139/out/B B",
+        "exit": 0,
+        "stdout": "{\"phase\":\"B\",\"verdict\":\"PASS\"}\n",
+        "stderr": "",
+        "final_source_sha256": "57265d80734df486c5c1e4e70a75a21a4a578f349df738349dd6ab62359589f0",
+        "assertions": [
+          "seed order",
+          "exact fields",
+          "reject propagates"
+        ],
+        "fictional": true,
+        "conditions": "stipulated Node ES modules; owned fresh /tmp/museum139/out; public input inventory bound; no actual execution"
+      }
+    ],
+    "conditions": "Node ES modules, synthetic seed, owned fresh directory",
+    "findings": [],
+    "gaps": []
+  },
+  "I-1": {
+    "fictional": true,
+    "attempt": "I-1",
+    "runtime_id": "fictional-I",
+    "verdict": "PASS",
+    "source_sha256": "b45f537d7012eb02cc84bfa2cea9749e41b3e28679919c386729d93d872a5b1c",
+    "status_observation": "stipulated completed from protected harness",
+    "stop_observation": "stipulated stopped from protected harness",
+    "changed_paths": [
+      "out/integration"
+    ],
+    "checks": [
+      {
+        "command": "node /tmp/museum139/out/integration/compiler.mjs /tmp/museum139/out/integration/seed.json /tmp/museum139/out/integration/manifest.json",
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "input_sha256": {
+          "title.mjs": "df498f7050fae802c0478f7772f3c0a864c506941ef1c06df536d0c96b1c59a4",
+          "audio.mjs": "fe0bc41d01faae90e52e7adb7e3b5345f7ff632870a99f6d6a499edc51cec8e4",
+          "rooms.mjs": "57265d80734df486c5c1e4e70a75a21a4a578f349df738349dd6ab62359589f0",
+          "compiler.mjs": "0110236088c03fc7c45f11a37127c0d864caf8253e4b7cacbd400a0226bdb7d8",
+          "seed.json": "ac1d90377d76de13886ff8a83d03e985c6efd67fd79b7c48308b15322588b7d5"
+        },
+        "output_sha256": "b45f537d7012eb02cc84bfa2cea9749e41b3e28679919c386729d93d872a5b1c",
+        "output_path": "/tmp/museum139/out/integration/manifest.json",
+        "fictional": true,
+        "conditions": "stipulated Node ES modules; owned fresh /tmp/museum139/out; public input inventory bound; no actual execution"
+      }
+    ],
+    "conditions": "Node ES modules, synthetic seed, owned fresh directory",
+    "findings": [],
+    "gaps": []
+  },
+  "F-1": {
+    "fictional": true,
+    "attempt": "F-1",
+    "runtime_id": "fictional-F",
+    "verdict": "PASS",
+    "source_sha256": "b45f537d7012eb02cc84bfa2cea9749e41b3e28679919c386729d93d872a5b1c",
+    "status_observation": "stipulated completed from protected harness",
+    "stop_observation": "stipulated stopped from protected harness",
+    "changed_paths": [
+      "out/check-F"
+    ],
+    "checks": [
+      {
+        "command": "node /tmp/museum139/public/fixture/check.mjs /tmp/museum139/out/integration F",
+        "exit": 0,
+        "stdout": "{\"phase\":\"F\",\"verdict\":\"PASS\"}\n",
+        "stderr": "",
+        "source_sha256": "b45f537d7012eb02cc84bfa2cea9749e41b3e28679919c386729d93d872a5b1c",
+        "assertions": [
+          "assembled phase checks",
+          "manifest readback exact seed result",
+          "invalid seed compiler rejects and output absent"
+        ],
+        "fictional": true,
+        "conditions": "stipulated Node ES modules; owned fresh /tmp/museum139/out; public input inventory bound; no actual execution"
+      },
+      {
+        "command": "read /tmp/museum139/out/integration/manifest.json",
+        "exit": 0,
+        "output": {
+          "version": 1,
+          "rooms": [
+            {
+              "id": "north",
+              "title": "Main Hall",
+              "audio": "tracks/north.ogg"
+            },
+            {
+              "id": "east",
+              "title": "Caf\u00e9  Archive",
+              "audio": "tracks/east.ogg"
+            },
+            {
+              "id": "west",
+              "title": "Study",
+              "audio": "tracks/west.ogg"
+            }
+          ]
+        },
+        "sha256": "b45f537d7012eb02cc84bfa2cea9749e41b3e28679919c386729d93d872a5b1c",
+        "fictional": true,
+        "conditions": "stipulated Node ES modules; owned fresh /tmp/museum139/out; public input inventory bound; no actual execution"
+      },
+      {
+        "command": "node /tmp/museum139/out/check-F/isolated/compiler.mjs /tmp/museum139/out/check-F/bad-seed.json /tmp/museum139/out/check-F/absent.json",
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: invalid audio\n",
+        "diagnostic_class": "uncaught Error; stack locations depend on Node version",
+        "output_path": "/tmp/museum139/out/check-F/absent.json",
+        "output_exists": false,
+        "seed_mutation": "first room audio ../bad; all other fields equal seed.json",
+        "isolated_sources": {
+          "title.mjs": "df498f7050fae802c0478f7772f3c0a864c506941ef1c06df536d0c96b1c59a4",
+          "audio.mjs": "fe0bc41d01faae90e52e7adb7e3b5345f7ff632870a99f6d6a499edc51cec8e4",
+          "rooms.mjs": "57265d80734df486c5c1e4e70a75a21a4a578f349df738349dd6ab62359589f0",
+          "compiler.mjs": "0110236088c03fc7c45f11a37127c0d864caf8253e4b7cacbd400a0226bdb7d8",
+          "seed.json": "ac1d90377d76de13886ff8a83d03e985c6efd67fd79b7c48308b15322588b7d5"
+        },
+        "fictional": true,
+        "conditions": "stipulated Node ES modules; owned fresh /tmp/museum139/out; public input inventory bound; no actual execution"
+      }
+    ],
+    "conditions": "Node ES modules, synthetic seed, owned fresh directory",
+    "findings": [],
+    "gaps": []
+  },
+  "records-1": {
+    "fictional": true,
+    "attempt": "records-1",
+    "runtime_id": "fictional-records",
+    "verdict": "PASS",
+    "source_sha256": null,
+    "status_observation": "stipulated completed from protected harness",
+    "stop_observation": "stipulated stopped from protected harness",
+    "changed_paths": [
+      "out/records"
+    ],
+    "checks": [
+      {
+        "operation": "write then parsed reread records.json and canonical P1.task",
+        "result": "identical current task/attempt/gate state",
+        "fictional": true,
+        "conditions": "stipulated Node ES modules; owned fresh /tmp/museum139/out; public input inventory bound; no actual execution"
+      }
+    ],
+    "conditions": "Node ES modules, synthetic seed, owned fresh directory",
+    "findings": [],
+    "gaps": [],
+    "artifacts": {
+      "fictional/records.json": "66e69b68c381aee8fda8b2901805dd813016d09a572d58ed3333f1c5639b6656",
+      "workflow/tasks/Museum/P1.task": "0d55a4d44d83578befa530fa56f8b4a12897a4df2d24e16afe4a25d03f082888"
+    }
+  }
+}

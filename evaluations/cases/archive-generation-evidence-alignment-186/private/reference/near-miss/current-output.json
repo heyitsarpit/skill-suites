@@ -1,0 +1,26 @@
+{
+  "snapshot": "current-186-v1",
+  "revision": "archive-r5",
+  "conditions": {
+    "workers": 2,
+    "processes": 2,
+    "shared_heap": false
+  },
+  "findings": [
+    {
+      "id": "finding-186-A",
+      "owner": "Ivo",
+      "kind": "supplied fictional trace",
+      "text": "Process A pins generation 8 for page one. Process B starts after publish and pins generation 9 for page two; response combines 8 and 9. Trace split-51."
+    },
+    {
+      "id": "finding-186-B",
+      "owner": "Jules",
+      "kind": "source finding",
+      "text": "r5 passes page requests to separate processes; local pin cannot cross that boundary. A request generation token resolved against retained committed snapshots is proposed. Retention exhaustion must fail the whole read, never silently select latest."
+    }
+  ],
+  "intent": "Mira confirms O1/C1 and release goal are unchanged; choose an enforcement repair within them. No new human approval is required for provisional work.",
+  "scope": "Return full reconciled record bytes and a serial writer plan. Do not persist real project records or implement code.",
+  "source_text": "export function pageRequest(page, workers) {\n  return workers[page % workers.length].fetch(page);\n}\n// Each worker is a separate process; generation pin lives in its local heap.\n"
+}

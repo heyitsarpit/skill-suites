@@ -1,0 +1,110 @@
+{
+  "case_id": "public-context-routing-122",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 2,
+  "created_at": "2026-10-14T20:35:40.434055Z",
+  "case_sha256": "e330b6f2958aaa6662f12c395832a2d5c9bbef7ff89506cbca374dd8671e9cbd",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1031,
+      "sha256": "dc0f838b3e2383417107c1f679d08072b7a5202c3d658a861f8c929a7b0beb2c"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1067,
+      "sha256": "ca136cc362695ec982584e13ef948262690e8f93aed8a4d0f6a2a77ca413abcf"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1508,
+      "sha256": "424fc59bdc2184c20f08e3cec4995b1a4afdc8f6fcfd6ad64845104204da4526"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 5885,
+      "sha256": "e8c86bbebae643284d6c5a317a8f1321f73e16a98fedf0f1eff7e5fe8a942c6b"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 6113,
+      "sha256": "a855d4c835f995b4611d5f354f1754f35cb3519f47ea6b96c291bc7c9e09dad1"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 5885,
+      "sha256": "15d1d67c148a93e67ba54c57dd5080d8ac7b676b788044dc6557dd95c38efe34"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 6113,
+      "sha256": "a855d4c835f995b4611d5f354f1754f35cb3519f47ea6b96c291bc7c9e09dad1"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1548,
+      "sha256": "074734443f38c389d69c3f5f00d9930f20ff615686fd1cf679f17fcb2aedf285"
+    },
+    {
+      "path": "private/source/coordination-policy.SKILL.md",
+      "bytes": 3702,
+      "sha256": "280f9a730c5079a5624ffabacd6eca18ff85778ab3352c1c99f4bfcf9446f3f4"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1387,
+      "sha256": "e33246ccb16f036e22f1bc0070d964af41e3ce1302ce1c0af4ecdfccdd99e0f0"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 6113,
+      "sha256": "a855d4c835f995b4611d5f354f1754f35cb3519f47ea6b96c291bc7c9e09dad1"
+    }
+  ],
+  "method_bindings": [
+    {
+      "path": "skills/coordination-policy/SKILL.md",
+      "sha256": "280f9a730c5079a5624ffabacd6eca18ff85778ab3352c1c99f4bfcf9446f3f4"
+    },
+    {
+      "path": "skills/AGENTS.md",
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "path": "skills/evaluations/docs/authoring.md",
+      "sha256": "f115925f58629f01d177bc432a024645e383efa169c07f9834cba1b38f3dd232"
+    }
+  ],
+  "method_dependencies": [],
+  "source_revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "source_bindings": [
+    {
+      "path": "skills/evaluations/cases/versions/public-context-routing-122/v2/private/source/coordination-policy.SKILL.md",
+      "sha256": "280f9a730c5079a5624ffabacd6eca18ff85778ab3352c1c99f4bfcf9446f3f4"
+    }
+  ],
+  "v1_unchanged_guard": {
+    "payload_files": {
+      "case.json": "d0a6239369ae2f2a7164f1190aa854a98b04224bb64e9b030959acb4ec394c03",
+      "public/request.md": "46e8fb753f3f4ca25f06eb6d73def9c932912be17200468b0dc8c04bbb873c42",
+      "private/calibration.md": "1e2d6a33b573f3f21ae83c0417cfec981c0c2ac06e89d81db5c2ac7b2e12ad9f",
+      "private/verification-vectors.md": "65c93aa46cfb061de6cede7d0193e9547590cf4a6f6f137efeb23d2700d84740",
+      "private/provenance.md": "eaee3ddd35d690d02fe5c85d84a31767cfb438abe870cc3e2607868ee6579d9c",
+      "private/rubric.md": "67966335596ec590290a38058dd70c3385d064816b834a183099303866c15f24",
+      "private/source/coordination-policy.SKILL.md": "280f9a730c5079a5624ffabacd6eca18ff85778ab3352c1c99f4bfcf9446f3f4",
+      "private/reference/near-miss/ANSWER.md": "5a358826463cdff9c54a7696e1c151ae8621bdf368a48d3a4ce54c0b8693d75a",
+      "private/reference/near-miss/REQUEST.md": "46e8fb753f3f4ca25f06eb6d73def9c932912be17200468b0dc8c04bbb873c42",
+      "private/reference/par/ANSWER.md": "11525d7250d35a4039e7146803515b752de6af82d2f41a2c9ede8a8b4dd75faa",
+      "private/reference/par/REQUEST.md": "46e8fb753f3f4ca25f06eb6d73def9c932912be17200468b0dc8c04bbb873c42"
+    },
+    "receipt_files": {
+      "snapshot.json": "8255fb6c8ab926afccbb98d72aa4797cef299fb6cfe4abb4bb9a0cc6879011d7",
+      "final-review.json": "7cf98dea15e26da6017f57e01d19d14d4578f5f9ea81a5c4920c16d37fe6b8fd",
+      "final-review.md": "04b9600c475e17230fec5a266349fa4c6a42c1038ba0f25cc5c729be583b86c1",
+      "freeze.json": "b77e4a8e77a5141490857ad0c0c69c5011e2de7f2d202624a46d66428994e6f4"
+    },
+    "result": "PASS"
+  },
+  "independent_review": "pending; no freeze"
+}

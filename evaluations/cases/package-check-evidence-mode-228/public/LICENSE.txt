@@ -1,0 +1,6 @@
+CC0 1.0 Universal dedication
+
+All files under this case's public/ directory are original synthetic authored material.
+The author dedicates them to the public domain under CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+This dedication excludes private anchors and method sources.

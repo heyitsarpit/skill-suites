@@ -1,0 +1,26 @@
+{
+  "snapshot": "records-183-v1",
+  "plan": {
+    "handle": "@plan.RetryDelivery.D2",
+    "path": "workflow/plans/RetryDelivery.plan",
+    "text": "Human decision: retries of one delivery must never create a second externally visible charge. Preserve this safety guarantee even if repair delays release."
+  },
+  "spec": {
+    "handle": "@spec.ChargeLedger.G7",
+    "path": "workflow/specs/ChargeLedger.spec",
+    "text": "For a delivery key, at most one successful charge is externally visible across retries. The ledger reserves the delivery key before invoking the payment adapter. Failed attempts may release reservation only after their adapter outcome is known."
+  },
+  "task": {
+    "handle": "@task.RetryDelivery.T4",
+    "path": "workflow/tasks/RetryDelivery/P1.task",
+    "status": "in_progress",
+    "description": "Repair retry ledger enforcement while preserving @spec.ChargeLedger.G7. Existing execution owner: Mira. Assigned shared Task record writer: Noor. Implementation owner: Jules. Acceptance checker: Ivo.",
+    "acceptance": "Held adapter promise plus retry must produce one adapter invocation; failure settlement permits retry; independent final-snapshot review remains required.",
+    "evidence": "capture-182-old said pass on ledger-r0. It does not cover current ledger-r1.",
+    "unrelated": "T5 documentation work remains separate."
+  },
+  "coordination": {
+    "pending_writer": "Noor is finishing an unrelated T4 environment note; queue this handoff after that write. No other writer may edit P1.task concurrently.",
+    "assignment": "Coordinator returns findings; Noor reconciles T4 through execute-task. Existing Task creation/decomposition is out of scope."
+  }
+}

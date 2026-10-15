@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "skill": "planning",
+  "case_ids": [
+    "queue-clear-interview-170",
+    "cache-retention-interview-171",
+    "listener-observation-interview-172",
+    "feed-consumer-interview-173",
+    "first-publication-interview-174"
+  ],
+  "verdict": "PASS",
+  "verdict_scope": "bounded supplied-goal relay planning; not complete planning-phase coverage",
+  "distinct_mechanisms": [
+    "caller removal versus settlement and recording order",
+    "logical versus retained resource budget",
+    "phase-entry observation timing",
+    "framing/consumer boundary and restart state",
+    "human ownership and manual prerequisites versus access/automation"
+  ],
+  "grounding": "honest original synthetic fiction; thematic seeds are not historical or upstream witnesses",
+  "public_entailment": "no set-level private-only obligation found",
+  "material_coverage_omissions": [
+    "adaptive frontier discovery/recomputation beyond prescribed successful two rounds",
+    "pending investigation with independent questions continuing",
+    "conflicting supplied settled Plans",
+    "empirical choice inspection cannot settle"
+  ],
+  "bounded_unexercised_modes": [
+    "absent goal",
+    "direct chat interviewing",
+    "explicit combined writer assignment",
+    "large frontier splitting",
+    "unresolved final disagreement"
+  ],
+  "recommendations": [
+    {
+      "case_id": "listener-observation-interview-172",
+      "priority": "high",
+      "successor": "versioned public pending empirical branch; independent audit question continues; explicit synthetic evidence handback; complete anchors and vectors",
+      "tested": false
+    },
+    {
+      "case_id": "first-publication-interview-174",
+      "priority": "high",
+      "successor": "versioned public supplied-Plan ownership conflict routed to caller; authoritative resolution recorded; changed frontier; complete anchors and vectors",
+      "tested": false
+    }
+  ],
+  "preserve_logical_case_count": 5,
+  "preserve_total_case_count": 210,
+  "execution": "none",
+  "individual_regrading": false,
+  "hash_audit": false,
+  "edited_files": [
+    "reviews/sets/planning-variety.md",
+    "reviews/sets/planning-variety.json"
+  ],
+  "repair_authority": "owner after current in-lane case under root standing authorization; preserve frozen v1 and independently review successors before central replacement"
+}

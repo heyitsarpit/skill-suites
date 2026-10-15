@@ -1,0 +1,173 @@
+{
+  "case_id": "full-window-activity-recall-190",
+  "case_sha256": "0070c41d1c7803e374b40d8b563a4b29d51594370d5ffecaa4f6d15fd83342e1",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1268,
+      "sha256": "34d4157af276b46b1c5d3e25c3593a3b070fb0f6b1abdc366c444e2653caa416"
+    },
+    {
+      "path": "private/authoring-checks.md",
+      "bytes": 729,
+      "sha256": "1db608af99724c0dd51c81b9b4d022334a155c9df7574999c2277025c922eae0"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 751,
+      "sha256": "32a9a0a10eeaba631cb26c7b0010a5ea04cb7aa07cb590cbe24cf2320acc2831"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 622,
+      "sha256": "bb6fa08d2c3a14c5f0f9fc3f4db89c2ef9e1e5dc5b812a1c513c371700a5f66e"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 340,
+      "sha256": "60c710a9a190945baafc2694d8d897fd381c62a10481fb1748c1f812bedf9845"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 748,
+      "sha256": "f073596d860197abfb5c8b382a4b2fe86ef4e71fb059ccdfafc51abc79ada67e"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 1560,
+      "sha256": "20d67606a3f3d92453b05b76b5e9e233286f8b12d22bed08fc8e64d5eb2af662"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 1570,
+      "sha256": "38d0afe908835015d1123369218260f9606b022d5c6ab452df2f31f1ef74f9a3"
+    },
+    {
+      "path": "private/reference/near-miss/query-records.json",
+      "bytes": 3088,
+      "sha256": "24b6a3ef18d0d54f5c4cb913798567ecb38a30792ec2e8f5b5f0b9e06a940547"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 1593,
+      "sha256": "daff26a4a20ceb98c6ebbaf79ee14cacce03384a1b66d63809133ce57c618197"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 1570,
+      "sha256": "38d0afe908835015d1123369218260f9606b022d5c6ab452df2f31f1ef74f9a3"
+    },
+    {
+      "path": "private/reference/par/query-records.json",
+      "bytes": 3088,
+      "sha256": "24b6a3ef18d0d54f5c4cb913798567ecb38a30792ec2e8f5b5f0b9e06a940547"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1863,
+      "sha256": "aea4be11b32ecd90a27b925cbe0cffa27ee358b040b43844994ec3200f13873f"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 213,
+      "sha256": "621cb215be22e038ec6b26216aeba9bc40830f4661c5ee97d43d7061ac2f5356"
+    },
+    {
+      "path": "private/source-pins.json",
+      "bytes": 597,
+      "sha256": "ba9757d4bb9d0804e9edf07d3eeaa619aee12d3c87b85263b9ef90fee7402241"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 908,
+      "sha256": "27093afc75bd57abef17ee73eea642dbb1e91efa53cb5b2c310f6a74f4a0aecc"
+    },
+    {
+      "path": "public/fixture/environment.json",
+      "bytes": 288,
+      "sha256": "e017e53e4d045e79806f5dff6231114a096f77f39d2ab474488dbd57f5017f9d"
+    },
+    {
+      "path": "public/fixture/history.json",
+      "bytes": 4024,
+      "sha256": "30ed77298029ec6d95fc6ed1cba08277a4e793272f04807a0fe0a5b0da1db825"
+    },
+    {
+      "path": "public/fixture/query.mjs",
+      "bytes": 1134,
+      "sha256": "1f54d82b6da0f347f3333deccfe2c58a9b49b65bf51dcee624609a573505ba0e"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 1570,
+      "sha256": "38d0afe908835015d1123369218260f9606b022d5c6ab452df2f31f1ef74f9a3"
+    }
+  ],
+  "schema_version": 1,
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "status": "approved_frozen",
+  "frozen_at_utc": "2026-10-14T22:26:55.564606+00:00",
+  "algorithm": "sha256(sorted relative UTF-8 path + NUL + exact file bytes + NUL)",
+  "source_id": "original-synthetic-lumen-full-window-190",
+  "source_revision": "v1",
+  "source_commit": null,
+  "source_license": "CC0-1.0 scoped to original synthetic case materials only; referenced repository methods excluded",
+  "source_snapshot": {
+    "source_id": "original-synthetic-lumen-full-window-190",
+    "fixture_revision": "v1",
+    "claim": "original fictional records; no executed evidence",
+    "bindings": [
+      {
+        "path": "public/fixture/environment.json",
+        "sha256": "e017e53e4d045e79806f5dff6231114a096f77f39d2ab474488dbd57f5017f9d"
+      },
+      {
+        "path": "public/fixture/history.json",
+        "sha256": "30ed77298029ec6d95fc6ed1cba08277a4e793272f04807a0fe0a5b0da1db825"
+      },
+      {
+        "path": "public/fixture/query.mjs",
+        "sha256": "1f54d82b6da0f347f3333deccfe2c58a9b49b65bf51dcee624609a573505ba0e"
+      }
+    ]
+  },
+  "method_revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "method_snapshot": {
+    "revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+    "bindings": [
+      {
+        "path": "recall/SKILL.md",
+        "sha256": "aa70bc328db5b2a47553b27a350ada9d58e3f822ba692386f558d9ac6d25906c"
+      },
+      {
+        "path": "writing/SKILL.md",
+        "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+      }
+    ]
+  },
+  "snapshot_sha256": "0c7e2a9b38dc87c38d4c97af57ecb5c7f21f56d590495c518259bc74dbce82a4",
+  "snapshot_hash_semantics": "SHA-256 of raw snapshot.json bytes; case_sha256 aggregates case paths and bytes",
+  "provenance_sha256": "f073596d860197abfb5c8b382a4b2fe86ef4e71fb059ccdfafc51abc79ada67e",
+  "license_sha256": "621cb215be22e038ec6b26216aeba9bc40830f4661c5ee97d43d7061ac2f5356",
+  "review_bindings": [
+    {
+      "path": "evaluations/reviews/full-window-activity-recall-190/final-review.md",
+      "sha256": "035c30f66c802d0f6dc9fb65af1c9305789361c51afb679f6d0f27bd56bcd6ef"
+    },
+    {
+      "path": "evaluations/reviews/full-window-activity-recall-190/final-review.json",
+      "sha256": "705028c7c8ffc7e53d2009f77b846debf408fbdb4449876162abec1fd1b4bbe2"
+    }
+  ],
+  "author_handle": "/root/dataset_pipeline/owner_reasoning/author_190",
+  "review_handle": "/root/dataset_pipeline/owner_reasoning/reviewer_190",
+  "freeze_handle": "/root/dataset_pipeline/owner_reasoning/author_190",
+  "authored_at_utc": "2026-10-14T22:25:47.153574+00:00",
+  "authored_timestamp_basis": "final repaired snapshot modification time observed at freeze",
+  "reviewed_at_utc": "2026-10-14T22:26:28Z",
+  "approval": "standing human approval after independent PASS",
+  "execution": "none; static syntax/JSON/hash guards only",
+  "limits": "Fictional calibration does not establish executed queries, candidate adherence, historical activity or runtime reproduction."
+}

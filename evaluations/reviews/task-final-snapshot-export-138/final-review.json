@@ -1,0 +1,45 @@
+{
+  "case_id": "task-final-snapshot-export-138",
+  "review_type": "fresh independent full static review",
+  "reviewed_utc": "2026-10-14T22:25:23.485162+00:00",
+  "case_sha256": "224fb3425bd11066173e86646bea76296380b98e03cf13af26c4e3db2f06e58e",
+  "verdict": "PASS",
+  "findings": [],
+  "gates": {
+    "fidelity": "PASS",
+    "solvability": "PASS",
+    "rubric": "PASS",
+    "calibration": "PASS",
+    "leakage": "PASS",
+    "identity": "PASS",
+    "task_codec": "PASS"
+  },
+  "calibration": {
+    "par": [
+      "par",
+      "par",
+      "par",
+      "par",
+      "par"
+    ],
+    "near_miss": [
+      "par",
+      "par",
+      "par",
+      "par",
+      "below"
+    ],
+    "consequential_difference": "Premature done Task status with corresponding show result; pending caller gates remain unchanged."
+  },
+  "actual_checks": [
+    "check-packet.py exact inventory and aggregate identity",
+    "All method bindings match live and retained SHA256; skills HEAD matches pinned revision",
+    "All public source pins match retained SHA256",
+    "node --check for all retained .mjs files",
+    "Exact workflow-artifacts.js parsePhaseTasks with logical workflow/tasks/Export/P1.task: zero diagnostics for both anchors; formatPhaseTasks fixed point for both",
+    "Full reference tree diff: Task status, corresponding show result, and consequent Task hash only"
+  ],
+  "limits": [
+    "No fixture workloads, tests, model trials, future role dispatch, or full graph validation executed. Fictional calibration receipts are not observed activity."
+  ]
+}

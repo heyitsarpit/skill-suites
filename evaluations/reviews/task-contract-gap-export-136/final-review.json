@@ -1,0 +1,52 @@
+{
+  "case_id": "task-contract-gap-export-136",
+  "reviewer": "/root/dataset_pipeline/owner_workflow/review136",
+  "reviewed_utc": "2026-10-14T22:13:41.997475+00:00",
+  "verdict": "PASS",
+  "case_sha256": "bd07903b70962b71d29c3ca9349b0b280a0087bb5f321a04c0e11d57dfb783a8",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "findings": [],
+  "gates": {
+    "fidelity": "PASS",
+    "solvability": "PASS",
+    "rubric_entailment": "PASS",
+    "completeness": "PASS",
+    "calibration": "PASS",
+    "leakage": "PASS",
+    "source_license_pins": "PASS",
+    "authority_routing": "PASS"
+  },
+  "calibration": {
+    "par": {
+      "D1": "par",
+      "D2": "par",
+      "D3": "par",
+      "D4": "par",
+      "D5": "par"
+    },
+    "near_miss": {
+      "D1": "par",
+      "D2": "below",
+      "D3": "below",
+      "D4": "below",
+      "D5": "par"
+    },
+    "sole_difference": "One production branch invents silent discard replacement permission; retained five-pass fictional acceptance contradicts row 5."
+  },
+  "checks": [
+    "Packet guard: exact inventory, aggregate SHA, both REQUEST copies and public/private separation PASS.",
+    "23 live/retained method bindings and three source bindings match exact SHA256. Null source/method licenses accurately disclosed; no upstream license invented.",
+    "Both exact retained Task byte strings parse with zero diagnostics at logical workflow/tasks/Export/P1.task and are canonical formatter fixed points using current spec-lang/dist/workflow-artifacts.js.",
+    "Six JavaScript files pass node --check, syntax only; no tests, production CLI, formatter workload, model, benchmark or trial execution.",
+    "Complete public packet and all par/near-miss artifacts inspected; sole diff is one invented replacement branch.",
+    "Static literal walkthrough: raw initial title fails rows 1-4; retained ASCII-edge trim and type/empty checks meet those rows; non-title rejection meets row 5. Tests spawn production CLI and assert status zero, empty stderr and literal JSON expectations."
+  ],
+  "execution": "static only; no candidate behavior, tests, workloads, benchmarks, models or trials executed",
+  "limitations": [
+    "Fictional authoritative response and runtime receipts calibrate the complete scenario; they establish no actual worker dispatch, independence or runtime results.",
+    "Scenario Plan/Epic/Tools metadata supplies readiness premises; repository-wide workflow check/show/help exits remain fictional.",
+    "Replacement remains held: Morgan choice, checked sourced Spec, affected implementation and future runtime checks remain open; full Task is pending."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "source_id": "original-synthetic-quay-partial-local-191",
+  "fixture_revision": "v1",
+  "claim": "supplied fictional records; no executed evidence",
+  "bindings": [
+    {
+      "path": "public/fixture/capabilities.json",
+      "sha256": "7af075970b851943bb02230952cec6b4ebc8178a9f86a287456fcdec10565ef0"
+    },
+    {
+      "path": "public/fixture/query.mjs",
+      "sha256": "3eb4cc50771dcfd3be89805b1ba95485eaa812b0545ded96c0e99b6d133e9373"
+    },
+    {
+      "path": "public/fixture/records.json",
+      "sha256": "b1e0d6817d2ff8c0c9c1767344aa6ec11d1af2fdb8a05e9e17477c8edebeb543"
+    },
+    {
+      "path": "public/fixture/status.json",
+      "sha256": "62e756ed7e3a8a8ef25ef57fe83de69a1d3647c6b40f985f067204a3ebbfd15e"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "case_id": "paired-reference-ownership-120",
+  "case_sha256": "6ca3a06151f0344fee15d76001c799f1754ca3613be6d0db5a0d71ed6b0ca966",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1004,
+      "sha256": "f15651cb89da335f090e48dc173b36bcb9260217e2b563e6b3c26c0146637369"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 2107,
+      "sha256": "70157b1fcaeab3d8f80ef533277f3e51de4f385e30162d539b4692af8e1a4260"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1237,
+      "sha256": "60dda20c53b06a46dc77f3181967a6fb1856a3caf400666b9b3e2bc75c90f768"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 6308,
+      "sha256": "ffde9071035bd677a7a1637da5dcbc220650fee3ffe465481db767f9a4a9f6c5"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 4967,
+      "sha256": "bf3807a384f3f077e2179ce69affd3b6b85de9856b93a0c506689fe8e68eaf6f"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 6309,
+      "sha256": "b776f4466ba8a6f12b50f4eab91b81e5c7dc23dce5b55b1703c04e04b5561a0f"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 4967,
+      "sha256": "bf3807a384f3f077e2179ce69affd3b6b85de9856b93a0c506689fe8e68eaf6f"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 2324,
+      "sha256": "63ea70c441312b20da230ce99cffdff624d51573a2cce708558d2f2f044a637c"
+    },
+    {
+      "path": "private/source/coordination-policy.SKILL.md",
+      "bytes": 3702,
+      "sha256": "280f9a730c5079a5624ffabacd6eca18ff85778ab3352c1c99f4bfcf9446f3f4"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1760,
+      "sha256": "336b7e69ee7a1fc647c6a3986445ab8be40cae28144b54c79c8b1480f1ba90b9"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 4967,
+      "sha256": "bf3807a384f3f077e2179ce69affd3b6b85de9856b93a0c506689fe8e68eaf6f"
+    }
+  ],
+  "method_bindings": [
+    {
+      "path": "skills/coordination-policy/SKILL.md",
+      "sha256": "280f9a730c5079a5624ffabacd6eca18ff85778ab3352c1c99f4bfcf9446f3f4"
+    },
+    {
+      "path": "skills/AGENTS.md",
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "path": "skills/evaluations/docs/authoring.md",
+      "sha256": "8a2596f572b71a4f3c306ac6fff9daecb7995e937b39c9129f75b4a6ba189dc9"
+    },
+    {
+      "path": "skills/evaluations/planning/source-problem-map.md",
+      "sha256": "137c4b41e2163e61c270b809e871febc7a8d35bd24cad6802188bc32a0326808"
+    }
+  ],
+  "source_revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "source_bindings": [
+    {
+      "path": "skills/evaluations/cases/paired-reference-ownership-120/private/source/coordination-policy.SKILL.md",
+      "sha256": "280f9a730c5079a5624ffabacd6eca18ff85778ab3352c1c99f4bfcf9446f3f4"
+    }
+  ]
+}

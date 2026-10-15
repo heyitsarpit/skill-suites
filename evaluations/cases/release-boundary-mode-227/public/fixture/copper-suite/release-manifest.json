@@ -1,0 +1,28 @@
+{
+  "project": "copper-suite",
+  "core": {
+    "package": "@copper/core",
+    "version": "4.2.0",
+    "tag_family": "core-v<version>"
+  },
+  "adapters": [
+    {
+      "package": "@copper/edge",
+      "version": "1.7.0",
+      "tag_family": "edge-v<version>",
+      "core_floor": "4.0.0",
+      "published": true,
+      "publisher_setup": true,
+      "publication_owner": "Nila"
+    },
+    {
+      "package": "@copper/mobile",
+      "version": "0.1.0",
+      "tag_family": "mobile-v<version>",
+      "core_floor": "4.2.0",
+      "published": false,
+      "publisher_setup": false,
+      "publication_owner": "Nila"
+    }
+  ]
+}

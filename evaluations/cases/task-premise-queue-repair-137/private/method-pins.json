@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "license": null,
+  "bindings": [
+    {
+      "path": "skills/execute-task/SKILL.md",
+      "retained_path": "private/method/execute-task/SKILL.md",
+      "sha256": "a7997a8c73d00f45949f3b95fa08338fc854b24cec5cfcd5de32d1267f0d4a05"
+    },
+    {
+      "path": "skills/execute-task/references/implementer.md",
+      "retained_path": "private/method/execute-task/references/implementer.md",
+      "sha256": "b60cf0ff8e19865c201186869aaf7bd4ce9fb4afbaff67b8bc010c5aee28a360"
+    },
+    {
+      "path": "skills/execute-task/references/task-checker.md",
+      "retained_path": "private/method/execute-task/references/task-checker.md",
+      "sha256": "5d96c8fc9658a8d83751223bf05a53c2202b298d36322bf02bc274e7135dc1d7"
+    },
+    {
+      "path": "skills/coordination-policy/SKILL.md",
+      "retained_path": "private/method/coordination-policy/SKILL.md",
+      "sha256": "280f9a730c5079a5624ffabacd6eca18ff85778ab3352c1c99f4bfcf9446f3f4"
+    },
+    {
+      "path": "skills/to-task/SKILL.md",
+      "retained_path": "private/method/to-task/SKILL.md",
+      "sha256": "dd66cd5c8d5ee1d205e9d2fdd607c56de87fbe5521411c9d890233a1ce9cc0ea"
+    },
+    {
+      "path": "skills/change-impact/SKILL.md",
+      "retained_path": "private/method/change-impact/SKILL.md",
+      "sha256": "bd62124df3537701e5602cdda7e80b036a1ddc385014e1a762632294c4db6cca"
+    },
+    {
+      "path": "skills/change-impact/references/code-exploration.md",
+      "retained_path": "private/method/change-impact/references/code-exploration.md",
+      "sha256": "784da9d1800df8a6bf166d4a6df8f333c0df6855c6f24371760edea476e52f6e"
+    },
+    {
+      "path": "skills/to-spec/SKILL.md",
+      "retained_path": "private/method/to-spec/SKILL.md",
+      "sha256": "62aa856e4ee49e3c9f5526c3d116b7c1fa82504a5f19832be79807e38368f7f4"
+    },
+    {
+      "path": "skills/fix-root-causes/SKILL.md",
+      "retained_path": "private/method/fix-root-causes/SKILL.md",
+      "sha256": "c11c199977a0252b1189ffa1a562c3947397ab0e010825d9c2c2901db88b7c77"
+    },
+    {
+      "path": "skills/diagnose/SKILL.md",
+      "retained_path": "private/method/diagnose/SKILL.md",
+      "sha256": "0f4acec3bf05f64eb5de91a6e243505d5e3557ae5831284a3f42dd2c59bd2787"
+    },
+    {
+      "path": "skills/testing-policy/SKILL.md",
+      "retained_path": "private/method/testing-policy/SKILL.md",
+      "sha256": "f52385ca194ccbeb0e3c219f36e78720d68de84140ba65d23e803969ed661980"
+    },
+    {
+      "path": "skills/runtime-verification/SKILL.md",
+      "retained_path": "private/method/runtime-verification/SKILL.md",
+      "sha256": "c4fa998eec34bffc61238f692ff29f51d03cee7bab832ce78730556434eee384"
+    },
+    {
+      "path": "skills/design-for-verification/SKILL.md",
+      "retained_path": "private/method/design-for-verification/SKILL.md",
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    },
+    {
+      "path": "skills/setup-workflow/references/lint.md",
+      "retained_path": "private/method/setup-workflow/references/lint.md",
+      "sha256": "921a71abd43511b5624f470d355544dae8b0e592e25414173524169cdb855524"
+    },
+    {
+      "path": "skills/workflow-cli/SKILL.md",
+      "retained_path": "private/method/workflow-cli/SKILL.md",
+      "sha256": "4bbc302def25430914db9836946b18bc52ea720967b39cf9d51d1738ea154023"
+    },
+    {
+      "path": "skills/workflow-cli/syntax.md",
+      "retained_path": "private/method/workflow-cli/syntax.md",
+      "sha256": "ddf8ad43d8b357cca83695d795e1189522e66a85557eb6e04bce88b02c6c2624"
+    },
+    {
+      "path": "skills/keep-intent-aligned/SKILL.md",
+      "retained_path": "private/method/keep-intent-aligned/SKILL.md",
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    },
+    {
+      "path": "skills/attack-the-premise/SKILL.md",
+      "retained_path": "private/method/attack-the-premise/SKILL.md",
+      "sha256": "d9119d4c1ee8dc95d15a8ab679afd02daa6f7ac43cb5cb614cc599067dcbb87b"
+    },
+    {
+      "path": "skills/writing/SKILL.md",
+      "retained_path": "private/method/writing/SKILL.md",
+      "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    },
+    {
+      "path": "skills/build-the-lever/SKILL.md",
+      "retained_path": "private/method/build-the-lever/SKILL.md",
+      "sha256": "239054aca3939f5cd8111436220fadb324f91b1f86510ff16e098fc565c781e1"
+    }
+  ]
+}

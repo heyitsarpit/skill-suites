@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "review_gate": "independent static draft; registration/freeze separate",
+  "case_id": "release-review-handback-121",
+  "author": "author121",
+  "reviewer": "review121",
+  "reviewed_at_utc": "2026-10-14T19:49:02Z",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "case_sha256": "3c891f64144745dadd9174ba741491af4e570d254ece6fa5ff5ca8a77a028e8f",
+  "case_json_sha256": "d91025f73f3edabde0543db1a851fffe4461b40e0f591503a88db938e147febc",
+  "snapshot_file_sha256": "ee3f224ce30792c82569b9d3ca272cd1e4f69c16265daa01a7151fa085267599",
+  "source_commit": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "source_sha256": "280f9a730c5079a5624ffabacd6eca18ff85778ab3352c1c99f4bfcf9446f3f4",
+  "case_files_verified": 11,
+  "required_repairs": [],
+  "criteria": [
+    {
+      "criterion": "D1",
+      "par": "par",
+      "near_miss": "below"
+    },
+    {
+      "criterion": "D2",
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": "D3",
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": "D4",
+      "par": "par",
+      "near_miss": "par"
+    }
+  ],
+  "vectors_reviewed": 6,
+  "static_packet_check": "PASS",
+  "runtime_proof": false,
+  "model_trial_run": false,
+  "source_candidate_execution": false,
+  "near_miss_diff": "One scope grant allows Sol to directly repair export.csv before judging; violates D1/V2. Other dimensions retain par.",
+  "registration_note": "Case121 registration remains central record writer work after independent review."
+}

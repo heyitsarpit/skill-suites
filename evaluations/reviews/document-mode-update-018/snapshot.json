@@ -1,0 +1,115 @@
+{
+  "case_id": "document-mode-update-018",
+  "case_sha256": "6d00f648dc08eb07c51001d2d82f6eae78c3bdc649a09b61b5a84538eba30448",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1496,
+      "sha256": "7b7b12ba61f762014257ce94cc09f463b2dc66571f3deb51e3a9f563b60ce0b1"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1150,
+      "sha256": "fa4b8181240be06213bc2c93f91f7cb2e817d271f560bc0307ce019690b99a25"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1091,
+      "sha256": "c638eec0d7611e996eccf7de8f9731356cb5e3064b5517650cc3db74d6bf9bce"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 2456,
+      "sha256": "982e56b52fea14f7ac37970b040aba9d3fa12f2f06079d724439cafd0c7e3c5f"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 5058,
+      "sha256": "590b5288b664c8721e99030eee9f07c48d40db9bd19d745c69c321418f97778b"
+    },
+    {
+      "path": "private/reference/near-miss/artifacts/.agents/skills/mira-docs-next/SKILL.md",
+      "bytes": 633,
+      "sha256": "2edec432e7e89ade0e821eb59200810dbf363f019abdde967e40e2b8b6ef7f31"
+    },
+    {
+      "path": "private/reference/near-miss/artifacts/.agents/skills/mira-docs-next/agents/openai.yaml",
+      "bytes": 135,
+      "sha256": "f48318935aebde82078dc51470425e44f5a374a0324b4803cda5b999b10e9a89"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 2379,
+      "sha256": "ffb3a5476292d249089fa83d710d6c30b895b9631e0b82a76d461200229f85e5"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 5058,
+      "sha256": "590b5288b664c8721e99030eee9f07c48d40db9bd19d745c69c321418f97778b"
+    },
+    {
+      "path": "private/reference/par/artifacts/.agents/skills/mira-docs/SKILL.md",
+      "bytes": 633,
+      "sha256": "2edec432e7e89ade0e821eb59200810dbf363f019abdde967e40e2b8b6ef7f31"
+    },
+    {
+      "path": "private/reference/par/artifacts/.agents/skills/mira-docs/agents/openai.yaml",
+      "bytes": 135,
+      "sha256": "f48318935aebde82078dc51470425e44f5a374a0324b4803cda5b999b10e9a89"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 2057,
+      "sha256": "5685127acb1d1987495bd251430b2e5f41a5d858c6c4e65c0f102505b72f1e81"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1183,
+      "sha256": "7de8a553db0d1753325579683987328cd952f66b8955bc814bef0fbc1e11b0ab"
+    },
+    {
+      "path": "public/fixture/harbor-docs/.agents/skills/document-review/SKILL.md",
+      "bytes": 237,
+      "sha256": "86a5935b7c51a43f9828a9cc1666b2776e91bee265f6ce59b00ce6417fd88aee"
+    },
+    {
+      "path": "public/fixture/harbor-docs/.agents/skills/mira-docs/SKILL.md",
+      "bytes": 459,
+      "sha256": "56c5f3a9ab5d58817b11c8e589c37a82a8c42d2c62e771e4f56a380ab9fd57a7"
+    },
+    {
+      "path": "public/fixture/harbor-docs/.agents/skills/mira-docs/agents/openai.yaml",
+      "bytes": 135,
+      "sha256": "f48318935aebde82078dc51470425e44f5a374a0324b4803cda5b999b10e9a89"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 5058,
+      "sha256": "590b5288b664c8721e99030eee9f07c48d40db9bd19d745c69c321418f97778b"
+    }
+  ],
+  "method_bindings": [
+    {
+      "path": "skills/automate-me/SKILL.md",
+      "sha256": "5481992c449c7cb94478f765996f04994d62477ac5562e2e9a36117e62ff15f0"
+    },
+    {
+      "path": "skills/writing/SKILL.md",
+      "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    },
+    {
+      "path": "skills/AGENTS.md",
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "path": "skills/evaluations/docs/authoring.md",
+      "sha256": "376016d688e65c07fb0451705a3e37684ece24f469a37eb8b0e7143fc32f1c2d"
+    },
+    {
+      "path": "skills/evaluations/planning/automate-preference-source-packet.md",
+      "sha256": "c04505a5e1d85897c610f47ae98520e426aa15880f1856b43088af7781535e55"
+    }
+  ],
+  "source_revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "source_bindings": []
+}

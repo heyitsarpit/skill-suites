@@ -1,0 +1,13 @@
+{
+  "task:quay-export:T7": {
+    "state": "reopened",
+    "as_of": "2026-10-15T11:50:00Z",
+    "reason": "No current proof of C1; complete text is stale"
+  },
+  "git:quay-export:G1": {
+    "branch": "quay/retry-bytes",
+    "state": "in flight",
+    "as_of": "2026-10-15T11:50:00Z",
+    "byte_retention_commit": null
+  }
+}

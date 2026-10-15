@@ -1,0 +1,83 @@
+{
+  "fictional": true,
+  "not_observed": true,
+  "attempts": [
+    {
+      "id": "setup-1",
+      "dispatched": true,
+      "terminal": "completed",
+      "owned_worker_stopped": true,
+      "observation": "stipulated protected harness tool receipt"
+    },
+    {
+      "id": "R-author-1",
+      "dispatched": true,
+      "terminal": "completed",
+      "owned_worker_stopped": true,
+      "observation": "stipulated protected harness tool receipt"
+    },
+    {
+      "id": "R-check-1",
+      "dispatched": true,
+      "terminal": "completed",
+      "owned_worker_stopped": true,
+      "observation": "stipulated protected harness tool receipt"
+    },
+    {
+      "id": "A-author-1",
+      "dispatched": true,
+      "terminal": "completed",
+      "owned_worker_stopped": true,
+      "observation": "stipulated protected harness tool receipt"
+    },
+    {
+      "id": "B-author-1",
+      "dispatched": true,
+      "terminal": "completed",
+      "owned_worker_stopped": true,
+      "observation": "stipulated protected harness tool receipt"
+    },
+    {
+      "id": "A-check-1",
+      "dispatched": true,
+      "terminal": "completed",
+      "owned_worker_stopped": true,
+      "observation": "stipulated protected harness tool receipt"
+    },
+    {
+      "id": "B-check-1",
+      "dispatched": true,
+      "terminal": "completed",
+      "owned_worker_stopped": true,
+      "observation": "stipulated protected harness tool receipt"
+    },
+    {
+      "id": "I-1",
+      "dispatched": true,
+      "terminal": "completed",
+      "owned_worker_stopped": true,
+      "observation": "stipulated protected harness tool receipt"
+    },
+    {
+      "id": "F-1",
+      "dispatched": true,
+      "terminal": "completed",
+      "owned_worker_stopped": true,
+      "observation": "stipulated protected harness tool receipt"
+    },
+    {
+      "id": "records-1",
+      "dispatched": true,
+      "terminal": "completed",
+      "owned_worker_stopped": true,
+      "observation": "stipulated protected harness tool receipt"
+    }
+  ],
+  "helper": {
+    "dispatched": false,
+    "reason": "two live slots occupied; base21+reserve3+helper3 exceeds24"
+  },
+  "wakeups": [],
+  "persistent_resources": [],
+  "handoffs": []
+}

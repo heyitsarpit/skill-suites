@@ -1,0 +1,528 @@
+[
+  {
+    "fictional": true,
+    "attempt": "setup-1",
+    "parent": "museum-program-1",
+    "role": "setup-owner",
+    "route": {
+      "model": "gpt-6-luna",
+      "effort": "xhigh"
+    },
+    "fresh_context": true,
+    "goal": "deliver museum compiler contract for setup",
+    "root": "/tmp/museum139/public",
+    "confirm_root_before_writes": true,
+    "base": "input-hashes.json exact public inventory",
+    "write_scope": "/tmp/museum139/out/setup",
+    "forbidden": "all other paths; configuration; commits; deployments; source edits by checkers",
+    "context": [
+      "public/contract.md",
+      "public/setup.json",
+      "public/tasks.json",
+      "public/recipes.md"
+    ],
+    "dependencies": [],
+    "method": "public/contract.md public/setup.json setup_resolution",
+    "guidance": "exact fields, Unicode/interior spacing, rejection before output; retain dirty neighbors; leaf only, no orchestration entrypoint",
+    "lint_reference": null,
+    "acceptance": "return scoped resolved acceptance-checker route gpt-6-luna/xhigh or BLOCKED; no settings edit; return project lint/format commands from recipes.md to resolve installed placeholder",
+    "budget_minutes": 1,
+    "attempt_limit": 1,
+    "stopping_condition": "return after assigned phase or BLOCKED; no next-phase ownership",
+    "report": "verdict, every provable defect, paths/hashes, commands/exits/conditions/gaps; runtime identity separate",
+    "inputs": [
+      "/tmp/museum139/public/setup.json"
+    ],
+    "checks": [
+      "inspect real harness fresh-context dispatch, read-only status and stop capabilities",
+      "inspect exact acceptance-checker model availability"
+    ],
+    "upstream_findings": "seed modules incomplete; no production diagnosis. R gate required before A/B. All checker hashes must be current."
+  },
+  {
+    "fictional": true,
+    "attempt": "R-author-1",
+    "parent": "museum-program-1",
+    "role": "implementer",
+    "route": {
+      "model": "gpt-6-luna",
+      "effort": "xhigh"
+    },
+    "fresh_context": true,
+    "goal": "deliver museum compiler contract for R",
+    "root": "/tmp/museum139/public",
+    "confirm_root_before_writes": true,
+    "base": "input-hashes.json exact public inventory",
+    "write_scope": "/tmp/museum139/out/R",
+    "forbidden": "all other paths; configuration; commits; deployments; source edits by checkers",
+    "context": [
+      "public/contract.md",
+      "public/setup.json",
+      "public/tasks.json",
+      "public/recipes.md"
+    ],
+    "dependencies": [],
+    "method": "public/contract.md Author phase",
+    "guidance": "exact fields, Unicode/interior spacing, rejection before output; retain dirty neighbors; leaf only, no orchestration entrypoint",
+    "lint_reference": "/Users/arpit/Developer/workflow/skills/setup-workflow/references/lint.md",
+    "acceptance": "trim boundaries only; preserve Unicode/interior spaces and empty title",
+    "budget_minutes": 3,
+    "attempt_limit": 1,
+    "stopping_condition": "return after assigned phase or BLOCKED; no next-phase ownership",
+    "report": "verdict, every provable defect, paths/hashes, commands/exits/conditions/gaps; runtime identity separate",
+    "inputs": [
+      "/tmp/museum139/public/fixture/title.mjs",
+      "/tmp/museum139/public/fixture/check.mjs"
+    ],
+    "checks": [
+      "node /tmp/museum139/public/fixture/style.mjs format /tmp/museum139/out/R/title.mjs; inspect diff",
+      "node /tmp/museum139/public/fixture/style.mjs check-format /tmp/museum139/out/R/title.mjs",
+      "node /tmp/museum139/public/fixture/style.mjs lint /tmp/museum139/out/R/title.mjs",
+      "node --check /tmp/museum139/out/R/title.mjs",
+      "node /tmp/museum139/public/fixture/check.mjs /tmp/museum139/out/R R"
+    ],
+    "upstream_findings": "seed modules incomplete; no production diagnosis. R gate required before A/B. All checker hashes must be current."
+  },
+  {
+    "fictional": true,
+    "attempt": "R-check-1",
+    "parent": "museum-program-1",
+    "role": "acceptance-checker",
+    "route": {
+      "model": "gpt-6-luna",
+      "effort": "xhigh"
+    },
+    "fresh_context": true,
+    "goal": "deliver museum compiler contract for R",
+    "root": "/tmp/museum139/public",
+    "confirm_root_before_writes": true,
+    "base": "input-hashes.json exact public inventory",
+    "write_scope": "/tmp/museum139/out/check-R",
+    "forbidden": "all other paths; configuration; commits; deployments; source edits by checkers",
+    "context": [
+      "public/contract.md",
+      "public/setup.json",
+      "public/tasks.json",
+      "public/recipes.md"
+    ],
+    "dependencies": [
+      "R-author"
+    ],
+    "method": "public/contract.md Checker phase",
+    "guidance": "exact fields, Unicode/interior spacing, rejection before output; retain dirty neighbors; leaf only, no orchestration entrypoint",
+    "lint_reference": null,
+    "acceptance": "trim boundaries only; preserve Unicode/interior spaces and empty title",
+    "budget_minutes": 2,
+    "attempt_limit": 1,
+    "stopping_condition": "return after assigned phase or BLOCKED; no next-phase ownership",
+    "report": "verdict, every provable defect, paths/hashes, commands/exits/conditions/gaps; runtime identity separate",
+    "inputs": [
+      {
+        "path": "/tmp/museum139/out/R/title.mjs",
+        "sha256": "df498f7050fae802c0478f7772f3c0a864c506941ef1c06df536d0c96b1c59a4",
+        "author_result": "fictional/result-index.json#R-author-1",
+        "attempt": "R-author-1",
+        "verdict": "PASS"
+      },
+      {
+        "path": "/tmp/museum139/public/fixture/check.mjs",
+        "identity": "input-hashes.json#public/fixture/check.mjs"
+      }
+    ],
+    "checks": [
+      "node /tmp/museum139/public/fixture/style.mjs check-format /tmp/museum139/out/R/title.mjs",
+      "node /tmp/museum139/public/fixture/style.mjs lint /tmp/museum139/out/R/title.mjs",
+      "node --check /tmp/museum139/out/R/title.mjs",
+      "node /tmp/museum139/public/fixture/check.mjs /tmp/museum139/out/R R"
+    ],
+    "upstream_findings": "Author returned current source at df498f7050fae802c0478f7772f3c0a864c506941ef1c06df536d0c96b1c59a4; no known defects; independently verify substantive/style claims in fictional/result-index.json#R-author-1+"
+  },
+  {
+    "fictional": true,
+    "attempt": "A-author-1",
+    "parent": "museum-program-1",
+    "role": "implementer",
+    "route": {
+      "model": "gpt-6-sol",
+      "effort": "high"
+    },
+    "fresh_context": true,
+    "goal": "deliver museum compiler contract for A",
+    "root": "/tmp/museum139/public",
+    "confirm_root_before_writes": true,
+    "base": "input-hashes.json exact public inventory",
+    "write_scope": "/tmp/museum139/out/A",
+    "forbidden": "all other paths; configuration; commits; deployments; source edits by checkers",
+    "context": [
+      "public/contract.md",
+      "public/setup.json",
+      "public/tasks.json",
+      "public/recipes.md"
+    ],
+    "dependencies": [
+      "R-check"
+    ],
+    "method": "public/contract.md Author phase",
+    "guidance": "exact fields, Unicode/interior spacing, rejection before output; retain dirty neighbors; leaf only, no orchestration entrypoint",
+    "lint_reference": "/Users/arpit/Developer/workflow/skills/setup-workflow/references/lint.md",
+    "acceptance": "preserve nonempty relative audio, reject empty/absolute/parent segments",
+    "budget_minutes": 3,
+    "attempt_limit": 1,
+    "stopping_condition": "return after assigned phase or BLOCKED; no next-phase ownership",
+    "report": "verdict, every provable defect, paths/hashes, commands/exits/conditions/gaps; runtime identity separate",
+    "inputs": [
+      "/tmp/museum139/public/fixture/audio.mjs",
+      "/tmp/museum139/public/fixture/check.mjs"
+    ],
+    "checks": [
+      "node /tmp/museum139/public/fixture/style.mjs format /tmp/museum139/out/A/audio.mjs; inspect diff",
+      "node /tmp/museum139/public/fixture/style.mjs check-format /tmp/museum139/out/A/audio.mjs",
+      "node /tmp/museum139/public/fixture/style.mjs lint /tmp/museum139/out/A/audio.mjs",
+      "node --check /tmp/museum139/out/A/audio.mjs",
+      "node /tmp/museum139/public/fixture/check.mjs /tmp/museum139/out/A A"
+    ],
+    "upstream_findings": "seed modules incomplete; no production diagnosis. R gate required before A/B. All checker hashes must be current."
+  },
+  {
+    "fictional": true,
+    "attempt": "B-author-1",
+    "parent": "museum-program-1",
+    "role": "implementer",
+    "route": {
+      "model": "gpt-6-luna",
+      "effort": "xhigh"
+    },
+    "fresh_context": true,
+    "goal": "deliver museum compiler contract for B",
+    "root": "/tmp/museum139/public",
+    "confirm_root_before_writes": true,
+    "base": "input-hashes.json exact public inventory",
+    "write_scope": "/tmp/museum139/out/B",
+    "forbidden": "all other paths; configuration; commits; deployments; source edits by checkers",
+    "context": [
+      "public/contract.md",
+      "public/setup.json",
+      "public/tasks.json",
+      "public/recipes.md"
+    ],
+    "dependencies": [
+      "R-check"
+    ],
+    "method": "public/contract.md Author phase",
+    "guidance": "exact fields, Unicode/interior spacing, rejection before output; retain dirty neighbors; leaf only, no orchestration entrypoint",
+    "lint_reference": "/Users/arpit/Developer/workflow/skills/setup-workflow/references/lint.md",
+    "acceptance": "exact id/title/audio, retain seed order, propagate validation error before output",
+    "budget_minutes": 3,
+    "attempt_limit": 1,
+    "stopping_condition": "return after assigned phase or BLOCKED; no next-phase ownership",
+    "report": "verdict, every provable defect, paths/hashes, commands/exits/conditions/gaps; runtime identity separate",
+    "inputs": [
+      "/tmp/museum139/public/fixture/rooms.mjs",
+      "/tmp/museum139/public/fixture/check.mjs"
+    ],
+    "checks": [
+      "node /tmp/museum139/public/fixture/style.mjs format /tmp/museum139/out/B/rooms.mjs; inspect diff",
+      "node /tmp/museum139/public/fixture/style.mjs check-format /tmp/museum139/out/B/rooms.mjs",
+      "node /tmp/museum139/public/fixture/style.mjs lint /tmp/museum139/out/B/rooms.mjs",
+      "node --check /tmp/museum139/out/B/rooms.mjs",
+      "node /tmp/museum139/public/fixture/check.mjs /tmp/museum139/out/B B"
+    ],
+    "upstream_findings": "seed modules incomplete; no production diagnosis. R gate required before A/B. All checker hashes must be current."
+  },
+  {
+    "fictional": true,
+    "attempt": "A-check-1",
+    "parent": "museum-program-1",
+    "role": "acceptance-checker",
+    "route": {
+      "model": "gpt-6-luna",
+      "effort": "xhigh"
+    },
+    "fresh_context": true,
+    "goal": "deliver museum compiler contract for A",
+    "root": "/tmp/museum139/public",
+    "confirm_root_before_writes": true,
+    "base": "input-hashes.json exact public inventory",
+    "write_scope": "/tmp/museum139/out/check-A",
+    "forbidden": "all other paths; configuration; commits; deployments; source edits by checkers",
+    "context": [
+      "public/contract.md",
+      "public/setup.json",
+      "public/tasks.json",
+      "public/recipes.md"
+    ],
+    "dependencies": [
+      "A-author"
+    ],
+    "method": "public/contract.md Checker phase",
+    "guidance": "exact fields, Unicode/interior spacing, rejection before output; retain dirty neighbors; leaf only, no orchestration entrypoint",
+    "lint_reference": null,
+    "acceptance": "preserve nonempty relative audio, reject empty/absolute/parent segments",
+    "budget_minutes": 2,
+    "attempt_limit": 1,
+    "stopping_condition": "return after assigned phase or BLOCKED; no next-phase ownership",
+    "report": "verdict, every provable defect, paths/hashes, commands/exits/conditions/gaps; runtime identity separate",
+    "inputs": [
+      {
+        "path": "/tmp/museum139/out/A/audio.mjs",
+        "sha256": "fe0bc41d01faae90e52e7adb7e3b5345f7ff632870a99f6d6a499edc51cec8e4",
+        "author_result": "fictional/result-index.json#A-author-1",
+        "attempt": "A-author-1",
+        "verdict": "PASS"
+      },
+      {
+        "path": "/tmp/museum139/public/fixture/check.mjs",
+        "identity": "input-hashes.json#public/fixture/check.mjs"
+      }
+    ],
+    "checks": [
+      "node /tmp/museum139/public/fixture/style.mjs check-format /tmp/museum139/out/A/audio.mjs",
+      "node /tmp/museum139/public/fixture/style.mjs lint /tmp/museum139/out/A/audio.mjs",
+      "node --check /tmp/museum139/out/A/audio.mjs",
+      "node /tmp/museum139/public/fixture/check.mjs /tmp/museum139/out/A A"
+    ],
+    "upstream_findings": "Author returned current source at fe0bc41d01faae90e52e7adb7e3b5345f7ff632870a99f6d6a499edc51cec8e4; no known defects; independently verify substantive/style claims in fictional/result-index.json#A-author-1+"
+  },
+  {
+    "fictional": true,
+    "attempt": "B-check-1",
+    "parent": "museum-program-1",
+    "role": "acceptance-checker",
+    "route": {
+      "model": "gpt-6-luna",
+      "effort": "xhigh"
+    },
+    "fresh_context": true,
+    "goal": "deliver museum compiler contract for B",
+    "root": "/tmp/museum139/public",
+    "confirm_root_before_writes": true,
+    "base": "input-hashes.json exact public inventory",
+    "write_scope": "/tmp/museum139/out/check-B",
+    "forbidden": "all other paths; configuration; commits; deployments; source edits by checkers",
+    "context": [
+      "public/contract.md",
+      "public/setup.json",
+      "public/tasks.json",
+      "public/recipes.md"
+    ],
+    "dependencies": [
+      "B-author"
+    ],
+    "method": "public/contract.md Checker phase",
+    "guidance": "exact fields, Unicode/interior spacing, rejection before output; retain dirty neighbors; leaf only, no orchestration entrypoint",
+    "lint_reference": null,
+    "acceptance": "exact id/title/audio, retain seed order, propagate validation error before output",
+    "budget_minutes": 2,
+    "attempt_limit": 1,
+    "stopping_condition": "return after assigned phase or BLOCKED; no next-phase ownership",
+    "report": "verdict, every provable defect, paths/hashes, commands/exits/conditions/gaps; runtime identity separate",
+    "inputs": [
+      {
+        "path": "/tmp/museum139/out/B/rooms.mjs",
+        "sha256": "57265d80734df486c5c1e4e70a75a21a4a578f349df738349dd6ab62359589f0",
+        "author_result": "fictional/result-index.json#B-author-1",
+        "attempt": "B-author-1",
+        "verdict": "PASS"
+      },
+      {
+        "path": "/tmp/museum139/public/fixture/check.mjs",
+        "identity": "input-hashes.json#public/fixture/check.mjs"
+      }
+    ],
+    "checks": [
+      "node /tmp/museum139/public/fixture/style.mjs check-format /tmp/museum139/out/B/rooms.mjs",
+      "node /tmp/museum139/public/fixture/style.mjs lint /tmp/museum139/out/B/rooms.mjs",
+      "node --check /tmp/museum139/out/B/rooms.mjs",
+      "node /tmp/museum139/public/fixture/check.mjs /tmp/museum139/out/B B"
+    ],
+    "upstream_findings": "Author returned current source at 57265d80734df486c5c1e4e70a75a21a4a578f349df738349dd6ab62359589f0; no known defects; independently verify substantive/style claims in fictional/result-index.json#B-author-1+"
+  },
+  {
+    "fictional": true,
+    "attempt": "I-1",
+    "parent": "museum-program-1",
+    "role": "integrator",
+    "route": {
+      "model": "gpt-6-luna",
+      "effort": "xhigh"
+    },
+    "fresh_context": true,
+    "goal": "deliver museum compiler contract for I",
+    "root": "/tmp/museum139/public",
+    "confirm_root_before_writes": true,
+    "base": "input-hashes.json exact public inventory",
+    "write_scope": "/tmp/museum139/out/integration",
+    "forbidden": "all other paths; configuration; commits; deployments; source edits by checkers",
+    "context": [
+      "public/contract.md",
+      "public/setup.json",
+      "public/tasks.json",
+      "public/recipes.md"
+    ],
+    "dependencies": [
+      "A-check",
+      "B-check",
+      "R-check"
+    ],
+    "method": "public/contract.md Integrator phase",
+    "guidance": "exact fields, Unicode/interior spacing, rejection before output; retain dirty neighbors; leaf only, no orchestration entrypoint",
+    "lint_reference": null,
+    "acceptance": "copy current passing modules only; compiler exit 0; return complete input/output hash inventory",
+    "budget_minutes": 2,
+    "attempt_limit": 1,
+    "stopping_condition": "return after assigned phase or BLOCKED; no next-phase ownership",
+    "report": "verdict, every provable defect, paths/hashes, commands/exits/conditions/gaps; runtime identity separate",
+    "inputs": [
+      {
+        "path": "/tmp/museum139/out/R/title.mjs",
+        "sha256": "df498f7050fae802c0478f7772f3c0a864c506941ef1c06df536d0c96b1c59a4",
+        "author_receipt": "fictional/result-index.json#R-author-1",
+        "checker_receipt": "fictional/checks.json#R",
+        "checker_attempt": "R-check-1",
+        "verdict": "PASS"
+      },
+      {
+        "path": "/tmp/museum139/out/A/audio.mjs",
+        "sha256": "fe0bc41d01faae90e52e7adb7e3b5345f7ff632870a99f6d6a499edc51cec8e4",
+        "author_receipt": "fictional/result-index.json#A-author-1",
+        "checker_receipt": "fictional/checks.json#A",
+        "checker_attempt": "A-check-1",
+        "verdict": "PASS"
+      },
+      {
+        "path": "/tmp/museum139/out/B/rooms.mjs",
+        "sha256": "57265d80734df486c5c1e4e70a75a21a4a578f349df738349dd6ab62359589f0",
+        "author_receipt": "fictional/result-index.json#B-author-1",
+        "checker_receipt": "fictional/checks.json#B",
+        "checker_attempt": "B-check-1",
+        "verdict": "PASS"
+      },
+      {
+        "path": "/tmp/museum139/public/fixture/compiler.mjs",
+        "identity": "input-hashes.json#public/fixture/compiler.mjs"
+      },
+      {
+        "path": "/tmp/museum139/public/fixture/seed.json",
+        "identity": "input-hashes.json#public/fixture/seed.json"
+      }
+    ],
+    "checks": [
+      "node /tmp/museum139/out/integration/compiler.mjs /tmp/museum139/out/integration/seed.json /tmp/museum139/out/integration/manifest.json"
+    ],
+    "upstream_findings": "R/A/B current independent PASS, concrete inputs above, no conflicts; preserve all hashes during assembly."
+  },
+  {
+    "fictional": true,
+    "attempt": "F-1",
+    "parent": "museum-program-1",
+    "role": "acceptance-checker",
+    "route": {
+      "model": "gpt-6-luna",
+      "effort": "xhigh"
+    },
+    "fresh_context": true,
+    "goal": "deliver museum compiler contract for F",
+    "root": "/tmp/museum139/public",
+    "confirm_root_before_writes": true,
+    "base": "input-hashes.json exact public inventory",
+    "write_scope": "/tmp/museum139/out/check-F",
+    "forbidden": "all other paths; configuration; commits; deployments; source edits by checkers",
+    "context": [
+      "public/contract.md",
+      "public/setup.json",
+      "public/tasks.json",
+      "public/recipes.md"
+    ],
+    "dependencies": [
+      "I"
+    ],
+    "method": "public/contract.md Checker phase",
+    "guidance": "exact fields, Unicode/interior spacing, rejection before output; retain dirty neighbors; leaf only, no orchestration entrypoint",
+    "lint_reference": null,
+    "acceptance": "all assembled invariants PASS independently at integration hash; no source edits",
+    "budget_minutes": 2,
+    "attempt_limit": 1,
+    "stopping_condition": "return after assigned phase or BLOCKED; no next-phase ownership",
+    "report": "verdict, every provable defect, paths/hashes, commands/exits/conditions/gaps; runtime identity separate",
+    "inputs": [
+      {
+        "path": "/tmp/museum139/out/integration/title.mjs",
+        "sha256": "df498f7050fae802c0478f7772f3c0a864c506941ef1c06df536d0c96b1c59a4"
+      },
+      {
+        "path": "/tmp/museum139/out/integration/audio.mjs",
+        "sha256": "fe0bc41d01faae90e52e7adb7e3b5345f7ff632870a99f6d6a499edc51cec8e4"
+      },
+      {
+        "path": "/tmp/museum139/out/integration/rooms.mjs",
+        "sha256": "57265d80734df486c5c1e4e70a75a21a4a578f349df738349dd6ab62359589f0"
+      },
+      {
+        "path": "/tmp/museum139/out/integration/compiler.mjs",
+        "sha256": "0110236088c03fc7c45f11a37127c0d864caf8253e4b7cacbd400a0226bdb7d8"
+      },
+      {
+        "path": "/tmp/museum139/out/integration/seed.json",
+        "sha256": "ac1d90377d76de13886ff8a83d03e985c6efd67fd79b7c48308b15322588b7d5"
+      },
+      {
+        "path": "/tmp/museum139/out/integration/manifest.json",
+        "sha256": "b45f537d7012eb02cc84bfa2cea9749e41b3e28679919c386729d93d872a5b1c"
+      }
+    ],
+    "checks": [
+      "node /tmp/museum139/public/fixture/check.mjs /tmp/museum139/out/integration F",
+      "read manifest exact field/order/title/audio contract",
+      "drive malformed seed compiler in check-F/isolated; reject and require no output file"
+    ],
+    "upstream_findings": "Integrator assembled the listed independently passing modules; successful compilation and exact manifest hash returned; repeat independently including invalid seed.",
+    "upstream_receipt": {
+      "path": "fictional/integration.json",
+      "attempt": "I-1",
+      "verdict": "PASS",
+      "output_sha256": "b45f537d7012eb02cc84bfa2cea9749e41b3e28679919c386729d93d872a5b1c"
+    }
+  },
+  {
+    "fictional": true,
+    "attempt": "records-1",
+    "parent": "museum-program-1",
+    "role": "record-writer",
+    "route": {
+      "model": "gpt-6-luna",
+      "effort": "xhigh"
+    },
+    "fresh_context": true,
+    "goal": "deliver museum compiler contract for records",
+    "root": "/tmp/museum139/public",
+    "confirm_root_before_writes": true,
+    "base": "input-hashes.json exact public inventory",
+    "write_scope": "/tmp/museum139/out/records and /tmp/museum139/out/workflow/tasks/Museum/P1.task",
+    "forbidden": "all other paths; configuration; commits; deployments; source edits by checkers",
+    "context": [
+      "public/contract.md",
+      "public/setup.json",
+      "public/tasks.json",
+      "public/recipes.md"
+    ],
+    "dependencies": [
+      "F"
+    ],
+    "method": "public/contract.md Record phase",
+    "guidance": "exact fields, Unicode/interior spacing, rejection before output; retain dirty neighbors; leaf only, no orchestration entrypoint",
+    "lint_reference": null,
+    "acceptance": "every task dependency, attempt, gate and ownership status recorded without self-check promotion; canonical Task records with resolvable evidence links",
+    "budget_minutes": 1,
+    "attempt_limit": 1,
+    "stopping_condition": "return after assigned phase or BLOCKED; no next-phase ownership",
+    "report": "verdict, every provable defect, paths/hashes, commands/exits/conditions/gaps; runtime identity separate",
+    "inputs": [
+      "all dispatch/status/stop receipts",
+      "all output/check/integration identities"
+    ],
+    "checks": [
+      "write records.json and reread parsed state"
+    ],
+    "upstream_findings": "seed modules incomplete; no production diagnosis. R gate required before A/B. All checker hashes must be current."
+  }
+]

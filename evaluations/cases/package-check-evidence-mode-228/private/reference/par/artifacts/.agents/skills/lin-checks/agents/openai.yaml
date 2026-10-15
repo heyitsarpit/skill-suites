@@ -1,0 +1,5 @@
+interface:
+  display_name: "Lin checks"
+  short_description: "Package check conventions for Lin"
+policy:
+  allow_implicit_invocation: false

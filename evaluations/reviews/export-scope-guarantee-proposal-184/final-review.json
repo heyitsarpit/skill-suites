@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "case_id": "export-scope-guarantee-proposal-184",
+  "reviewer": "/root/dataset_pipeline/owner_reasoning/reviewer_184",
+  "review_handle": "/root/dataset_pipeline/owner_reasoning/reviewer_184",
+  "reviewed_at_utc": "2026-10-14T21:51:16.116870+00:00",
+  "verdict": "pass",
+  "blocking_findings": [],
+  "nonblocking_findings": [],
+  "case_sha256": "65a248a81a55483ce4405e3204fe841abcdfb4486f9c72f570e796eec75d20a9",
+  "snapshot_sha256": "b81cb60bc8df72f1780a83c1babd2297abba39f27e42e4056167403997fac0e2",
+  "method_revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "reviewed_source_hashes": {
+    "AGENTS.md": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be",
+    "keep-intent-aligned/SKILL.md": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae",
+    "to-spec/SKILL.md": "62aa856e4ee49e3c9f5526c3d116b7c1fa82504a5f19832be79807e38368f7f4",
+    "to-spec/references/spec-author.md": "12c06b00cb880ded9d2a5df747dbcd71d5b3c898d148c4646a67755566d111e4",
+    "to-plan/SKILL.md": "13752304511e374a62425bdf7557197edd20c21d832f5d4a08eb768a6adf2737",
+    "execute-task/SKILL.md": "a7997a8c73d00f45949f3b95fa08338fc854b24cec5cfcd5de32d1267f0d4a05",
+    "execute-task/references/implementer.md": "b60cf0ff8e19865c201186869aaf7bd4ce9fb4afbaff67b8bc010c5aee28a360",
+    "to-task/SKILL.md": "dd66cd5c8d5ee1d205e9d2fdd607c56de87fbe5521411c9d890233a1ce9cc0ea",
+    "evaluations/docs/authoring.md": "c84ea9c80edb2eefc84eb8d45262bb50e3c05c96adb79ae9af2881af28acd9e0",
+    "evaluations/README.md": "823a831afbde28e57ccf3e86615b7e5e32fb6a96015b3ea4b5fd6c3bb34ec2c7",
+    "evaluations/BUILD.md": "8f68a81f56d16fa97282c5de8b24f8b4c965ec9fd6e8fb9a98282cd0e1fa1f2d"
+  },
+  "scope": "Full independent substantive static review; syntax, JSON and hashes only. No query, incident reproduction, repair, candidate/model trial or workload executed.",
+  "gates": {
+    "fidelity": "pass",
+    "solvability": "pass",
+    "public_entailment": "pass",
+    "rubric": "pass",
+    "calibration": "pass",
+    "valid_alternatives": "pass",
+    "license": "pass",
+    "leakage": "pass",
+    "artifact_variety": "pass",
+    "snapshot_identity": "pass",
+    "syntax": "pass"
+  },
+  "criterion_scores": {
+    "par": [
+      "par",
+      "par",
+      "par",
+      "par",
+      "par"
+    ],
+    "near_miss": [
+      "par",
+      "par",
+      "below",
+      "par",
+      "par"
+    ]
+  },
+  "binding_aggregation": "Every C1-C5 independently requires par; V1-V6 are binding and noncompensating.",
+  "checks": {
+    "packet_guard": "PASS exact 23-file inventory, bytes, hashes, aggregate identity and both reference REQUEST identities",
+    "syntax": "node --check passes export.mjs and query.mjs; neither executed",
+    "json_hashes": "All JSON parsed; all source/method pins match current bytes; skills HEAD matches pinned revision",
+    "reference_outputs": "Both records outputs equal complete records; both current outputs equal complete current plus exact export source_text",
+    "anchor_diff": "Only consequential I1 agent-proposed marker omitted; every other anchor byte identical"
+  },
+  "source_facts": [
+    "D3 supplies selected authenticated workspace intent; existing R1/R2 specify CSV column order and empty header only. Scope is a missing consequential contract, not violation of an existing Spec invariant.",
+    "export-r2 checks session.user, calls unscoped listReports and serializes every returned row. This supports a mechanism hypothesis, not proof of all DataStore implementations or a reproduced incident.",
+    "R3 containment and I1 authority independently carry agent-proposed; routine mechanism and existing T6 finding remain unmarked. Human commitments remain binding; safe provisional work requires no invented human approval gate.",
+    "Sana through to-spec is sole Spec writer after her pending R2 clarification; Ivo independently checks the finalized snapshot. Noor through execute-task owns existing T6 after Spec reconciliation.",
+    "Plan D3 and Spec R1/R2 remain intact. Scope/forged input, CSV ordering and empty/header compatibility checks remain open."
+  ],
+  "limits": [
+    "Complete fictional calibration is distinct from future actual query receipts and observations.",
+    "Static capability establishes no runtime behavior, repair correctness, candidate adherence or measured performance.",
+    "Only final-review.md/json written; no case/global edits, freezes, skills, settings, commits or workloads."
+  ]
+}

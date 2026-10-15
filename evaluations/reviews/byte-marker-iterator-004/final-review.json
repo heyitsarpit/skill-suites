@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "review_gate": "independent_static_draft; promotion and freeze separate",
+  "case_id": "byte-marker-iterator-004",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "case_sha256": "c82acb868eb9d80105b9656c0f073da1b2ba1298edfa6cd03da7229182c8c647",
+  "snapshot_file_sha256": "b61eaf36819fd5fc2b8031aac245173f627b8f7a8a590b65039d621297b21af3",
+  "source_commit": "bd6068c30e9074a90c285e47912fa0b047d07597",
+  "case_files_verified": 13,
+  "required_repairs": [],
+  "criteria": [
+    {
+      "criterion": 1,
+      "par": "par",
+      "near_miss": "below"
+    },
+    {
+      "criterion": 2,
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": 3,
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": 4,
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": 5,
+      "par": "par",
+      "near_miss": "par"
+    }
+  ],
+  "vectors_reviewed": 12,
+  "public_exact_fixtures_reviewed": 10,
+  "structural_checks": {
+    "par": {
+      "check": 0,
+      "format_check": 0
+    },
+    "near_miss": {
+      "check": 0,
+      "format_check": 0
+    }
+  },
+  "runtime_proof": false,
+  "model_trial_run": false,
+  "benchmark_run": false,
+  "near_miss_diff": "only s+M to s+1 nonempty advancement",
+  "source_adaptations": "Permanent exhaustion and O(1) repeated None; weaker conservative work ceiling; borrowing/no allocation restriction"
+}

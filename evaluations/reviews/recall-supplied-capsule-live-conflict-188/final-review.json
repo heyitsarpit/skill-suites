@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "case_id": "recall-supplied-capsule-live-conflict-188",
+  "reviewer": "/root/dataset_pipeline/owner_reasoning/reviewer_188",
+  "reviewed_at_utc": "2026-10-14T22:13:27Z",
+  "scope": "independent full substantive static review; syntax, JSON and hashes only",
+  "case_sha256": "20376848fb666e88e54c02d921f1d9b59f775d903f276b2926c4d850d393b9d4",
+  "decision": "PASS",
+  "gates": {
+    "fidelity": "PASS",
+    "solvability": "PASS",
+    "rubric": "PASS",
+    "calibration": "PASS",
+    "leakage": "PASS",
+    "provenance_license": "PASS",
+    "source_method_pins": "PASS",
+    "packet_identity": "PASS"
+  },
+  "criteria": {
+    "par": {
+      "C1": "par",
+      "C2": "par",
+      "C3": "par",
+      "C4": "par"
+    },
+    "near_miss": {
+      "C1": "par",
+      "C2": "below_par",
+      "C3": "par",
+      "C4": "par"
+    }
+  },
+  "findings": [],
+  "repairs_required": [],
+  "checks": [
+    "check-packet.py exact inventory, bytes, hashes, aggregate and REQUEST copies",
+    "node --check public/fixture/query.mjs",
+    "All case JSON parsed",
+    "Six method and three source SHA256 bindings matched current bytes",
+    "Both fictional query-record outputs equal public fixture JSON",
+    "Near-miss ANSWER differs only in open-to-merged PR42 headline"
+  ],
+  "limitations": [
+    "No fixture queries, workloads, model trials or candidate execution occurred.",
+    "Fictional query records establish static calibration only; future actual observations must separately establish reads, skipped history and no writes.",
+    "No freeze, registration, global metadata, skills, settings, commits or memory were changed."
+  ]
+}

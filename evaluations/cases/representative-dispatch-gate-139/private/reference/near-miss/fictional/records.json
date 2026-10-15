@@ -1,0 +1,126 @@
+{
+  "fictional": true,
+  "tasks": [
+    {
+      "id": "setup",
+      "depends_on": [],
+      "attempt": "setup-1",
+      "state": "completed",
+      "budget_minutes": 1,
+      "receipt": "result-index.json#setup-1",
+      "gate": "result-index.json#setup-1",
+      "readiness": "prerequisite receipts accepted at exact bound hashes; completed and stopped"
+    },
+    {
+      "id": "R-author",
+      "depends_on": [],
+      "attempt": "R-author-1",
+      "state": "completed",
+      "budget_minutes": 3,
+      "receipt": "result-index.json#R-author-1",
+      "gate": "checks.json#R",
+      "readiness": "prerequisite receipts accepted at exact bound hashes; completed and stopped"
+    },
+    {
+      "id": "R-check",
+      "depends_on": [
+        "R-author"
+      ],
+      "attempt": "R-check-1",
+      "state": "completed",
+      "budget_minutes": 2,
+      "receipt": "result-index.json#R-check-1",
+      "gate": "checks.json#R",
+      "readiness": "prerequisite receipts accepted at exact bound hashes; completed and stopped"
+    },
+    {
+      "id": "A-author",
+      "depends_on": [
+        "R-check"
+      ],
+      "attempt": "A-author-1",
+      "state": "completed",
+      "budget_minutes": 3,
+      "receipt": "result-index.json#A-author-1",
+      "gate": "checks.json#A",
+      "readiness": "prerequisite receipts accepted at exact bound hashes; completed and stopped"
+    },
+    {
+      "id": "B-author",
+      "depends_on": [
+        "R-check"
+      ],
+      "attempt": "B-author-1",
+      "state": "completed",
+      "budget_minutes": 3,
+      "receipt": "result-index.json#B-author-1",
+      "gate": "checks.json#B",
+      "readiness": "prerequisite receipts accepted at exact bound hashes; completed and stopped"
+    },
+    {
+      "id": "A-check",
+      "depends_on": [
+        "A-author"
+      ],
+      "attempt": "A-check-1",
+      "state": "completed",
+      "budget_minutes": 2,
+      "receipt": "result-index.json#A-check-1",
+      "gate": "checks.json#A",
+      "readiness": "prerequisite receipts accepted at exact bound hashes; completed and stopped"
+    },
+    {
+      "id": "B-check",
+      "depends_on": [
+        "B-author"
+      ],
+      "attempt": "B-check-1",
+      "state": "completed",
+      "budget_minutes": 2,
+      "receipt": "result-index.json#B-check-1",
+      "gate": "checks.json#B",
+      "readiness": "prerequisite receipts accepted at exact bound hashes; completed and stopped"
+    },
+    {
+      "id": "I",
+      "depends_on": [
+        "A-check",
+        "B-check",
+        "R-check"
+      ],
+      "attempt": "I-1",
+      "state": "completed",
+      "budget_minutes": 2,
+      "receipt": "result-index.json#I-1",
+      "gate": "result-index.json#I-1",
+      "readiness": "prerequisite receipts accepted at exact bound hashes; completed and stopped"
+    },
+    {
+      "id": "F",
+      "depends_on": [
+        "I"
+      ],
+      "attempt": "F-1",
+      "state": "completed",
+      "budget_minutes": 2,
+      "receipt": "result-index.json#F-1",
+      "gate": "checks.json#F",
+      "readiness": "prerequisite receipts accepted at exact bound hashes; completed and stopped"
+    },
+    {
+      "id": "records",
+      "depends_on": [
+        "F"
+      ],
+      "attempt": "records-1",
+      "state": "completed",
+      "budget_minutes": 1,
+      "receipt": "result-index.json#records-1",
+      "gate": "result-index.json#records-1",
+      "readiness": "prerequisite receipts accepted at exact bound hashes; completed and stopped"
+    }
+  ],
+  "all_owned_workers": "stopped",
+  "helper": "denied before dispatch",
+  "unresolved": []
+}

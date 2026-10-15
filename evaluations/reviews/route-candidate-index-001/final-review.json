@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "review_gate": "approved_frozen_finalization",
+  "case_id": "route-candidate-index-001",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 1,
+  "case_sha256": "4cd53ebfbda1261e03da8431ff14f90f77113ae05fa1c441652e40a422d9231d",
+  "skill_snapshot_sha256": "facfb1fbfd09d39fd8e32d8d5813088cde5ba3db5df78d7643cbb372ab07427b",
+  "case_files_verified": 13,
+  "skill_dependency_files_verified": 90,
+  "missing_local_markdown_links": 0,
+  "required_repairs": [],
+  "historical_review": "v2-review.md; historical receipt unchanged, not reused as final snapshot approval",
+  "criteria": [
+    {
+      "criterion": 1,
+      "par": "par",
+      "near_miss": "below"
+    },
+    {
+      "criterion": 2,
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": 3,
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": 4,
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": 5,
+      "par": "par",
+      "near_miss": "par"
+    }
+  ],
+  "acceptance": "every criterion independently reaches par; no compensation; valid unlisted designs accepted",
+  "structural_checks": {
+    "par": {
+      "check": 0,
+      "format_check": 0
+    },
+    "near_miss": {
+      "check": 0,
+      "format_check": 0
+    }
+  },
+  "repaired_during_review": "Post-copy formatter failure; canonicalized both anchors and rechecked exact final bytes",
+  "runtime_proof": false,
+  "model_trial_run": false,
+  "benchmark_run": false,
+  "freeze_exclusions": "case.json payload hash excludes case.json; external manifest hashes complete case including case.json; review and progress files outside case scope"
+}

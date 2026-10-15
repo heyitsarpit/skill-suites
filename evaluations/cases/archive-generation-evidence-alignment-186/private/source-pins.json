@@ -1,0 +1,23 @@
+{
+  "source_id": "original-synthetic-archive-generation-186",
+  "fixture_revision": "v1",
+  "claim": "Original fictional inputs; no executed evidence",
+  "bindings": [
+    {
+      "path": "public/fixture/current.json",
+      "sha256": "26ffaf1f12a881b0cb42a349d2119152864b2fbabeaedc0046b4767b635def6c"
+    },
+    {
+      "path": "public/fixture/query.mjs",
+      "sha256": "8b66f57fed7158941117e2682edb0185360c364d1c6052fc2bbb15e1625811d1"
+    },
+    {
+      "path": "public/fixture/reader.mjs",
+      "sha256": "3bc674f589f8caea01dcab7ccad144cc18b41ead79b35727917c004e6c59a530"
+    },
+    {
+      "path": "public/fixture/records.json",
+      "sha256": "c1c3f9a8c1dc28b707732abfe05ec511a8fce6bc5cd8d580de1566b5dbdd0656"
+    }
+  ]
+}

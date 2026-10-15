@@ -1,0 +1,42 @@
+{
+  "Cedar": {
+    "save": {
+      "path": "Cedar/SKILL.md",
+      "bytes": 430
+    },
+    "links": [
+      "references/guide.md"
+    ],
+    "available_files": [
+      "SKILL.md"
+    ],
+    "validator": null,
+    "loading": null
+  },
+  "Birch": {
+    "save": {
+      "path": "Birch/SKILL.md",
+      "bytes": 400
+    },
+    "validator": null,
+    "loading": null
+  },
+  "Quartz": {
+    "validator": {
+      "command": "validate_skill Quartz",
+      "exit_status": 0,
+      "checks": [
+        "structure",
+        "links",
+        "invocation policy"
+      ],
+      "checked_revision": null
+    },
+    "loading": null
+  },
+  "schema_capabilities": [
+    "required",
+    "type:string",
+    "minLength:1"
+  ]
+}

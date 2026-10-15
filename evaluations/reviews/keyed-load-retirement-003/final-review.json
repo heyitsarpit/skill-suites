@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "review_gate": "independent_static_draft; promotion and freeze separate",
+  "case_id": "keyed-load-retirement-003",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "case_sha256": "e76839a50602753ce9958906737cf42ca3a2d84c8c5f2fb4d5dbf80ffbeaf25e",
+  "snapshot_file_sha256": "439153d1ed5548f6cbc44fe5a5de588e9302b5bc706644cac97ecc4409b12513",
+  "source_commit": "2c02b8208cf8c02a3e358cb1d9b60950647543fc",
+  "case_files_verified": 14,
+  "required_repairs": [],
+  "repaired_findings": [
+    "Near-miss cost paragraph synchronized; only retain-entry instruction differs"
+  ],
+  "criteria": [
+    {
+      "criterion": 1,
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": 2,
+      "par": "par",
+      "near_miss": "below"
+    },
+    {
+      "criterion": 3,
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": 4,
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": 5,
+      "par": "par",
+      "near_miss": "par"
+    }
+  ],
+  "vectors_reviewed": 12,
+  "structural_checks": {
+    "par": {
+      "check": 0,
+      "format_check": 0
+    },
+    "near_miss": {
+      "check": 0,
+      "format_check": 0
+    }
+  },
+  "runtime_proof": false,
+  "model_trial_run": false,
+  "benchmark_run": false,
+  "source_adaptation": "Atomic publication and retirement before participant release; source wakes before registry delete",
+  "valid_alternatives": "Channel or condition-variable designs and sound unlisted mechanisms preserve same obligations"
+}

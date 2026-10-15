@@ -1,0 +1,171 @@
+{
+  "case_id": "package-check-evidence-mode-228",
+  "case_sha256": "01ddd1ff2e9a0c4a3dc6c12e9f794556ac9db97eb064c0d4a14474e037f500fd",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1718,
+      "sha256": "1d186194c4a0d86da6ac7bba3eb7a3cbd83dbc75d4a050e132029fd026dca93a"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1525,
+      "sha256": "b878844994287c140f8168b7d6af5adb3c03daac34798b7aa73c73d3cca0f837"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1632,
+      "sha256": "e21d874af9bbcf6a7173b1ee943c975485fa39b0c1706de9f7872f044442d63d"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 3898,
+      "sha256": "274479789d6052d35cfa9ba803bd172177229b20ad262037359ec6f47255fa8a"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 3250,
+      "sha256": "7a27f31323f86f31114eacdf4a3365e7624e7614d5be986d12f884ba86ddf663"
+    },
+    {
+      "path": "private/reference/near-miss/artifacts/.agents/skills/lin-checks/SKILL.md",
+      "bytes": 717,
+      "sha256": "07eb164d4ac92951f06e5581878cec1c0ae9e67fef292eb1ab14f324a1c8f104"
+    },
+    {
+      "path": "private/reference/near-miss/artifacts/.agents/skills/lin-checks/agents/openai.yaml",
+      "bytes": 140,
+      "sha256": "3483e6873e146ac280bcb2f44fc40f2d6d882aeb6bfe8c7e4c76dbc7b93c32b2"
+    },
+    {
+      "path": "private/reference/near-miss/proposal.patch",
+      "bytes": 639,
+      "sha256": "5b6af038a492e41b5a66da885bf0226c1ce2822cd4665b7a7c459fb6fd880c27"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 3877,
+      "sha256": "b2ddc641d6fcc4a4097b13c3d8cff91e600481e19c6c446710ef493f1bdbe9ba"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 3250,
+      "sha256": "7a27f31323f86f31114eacdf4a3365e7624e7614d5be986d12f884ba86ddf663"
+    },
+    {
+      "path": "private/reference/par/artifacts/.agents/skills/lin-checks/SKILL.md",
+      "bytes": 708,
+      "sha256": "dada38b074a55f3d8609e00cafb95b7edaf7b98b9f46937f1eb76cb52a91018d"
+    },
+    {
+      "path": "private/reference/par/artifacts/.agents/skills/lin-checks/agents/openai.yaml",
+      "bytes": 140,
+      "sha256": "3483e6873e146ac280bcb2f44fc40f2d6d882aeb6bfe8c7e4c76dbc7b93c32b2"
+    },
+    {
+      "path": "private/reference/par/proposal.patch",
+      "bytes": 630,
+      "sha256": "c9cdba9022ae3b380244007a94bdfb2841be45266b96a2a99215c0436e6a5e13"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1471,
+      "sha256": "cff00afb89b2247b706ca911ddbd04051a781b4fd3f60adf869acd5ab61ced8b"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 845,
+      "sha256": "274e6dc392c2b8e7c8d5f28e01ab5e584278dcec8e497abb72948e681bcdb9bb"
+    },
+    {
+      "path": "public/LICENSE.txt",
+      "bytes": 302,
+      "sha256": "ffe39eac2e9c064b1a3634a186cdec23164efc12cac788ca0853446620a411b1"
+    },
+    {
+      "path": "public/fixture/amber-suite/.agents/skills/check-guide/SKILL.md",
+      "bytes": 356,
+      "sha256": "82a48bc1caf139cbe1f92feabb2f60c0a805cbad1171dc5516790ce73ba70bd0"
+    },
+    {
+      "path": "public/fixture/amber-suite/.agents/skills/lin-checks/SKILL.md",
+      "bytes": 450,
+      "sha256": "cb94c49e896be6ca26e37543dfa8647e7497ee0b8e098a5e4f21051910264f18"
+    },
+    {
+      "path": "public/fixture/amber-suite/.agents/skills/lin-checks/agents/openai.yaml",
+      "bytes": 140,
+      "sha256": "3483e6873e146ac280bcb2f44fc40f2d6d882aeb6bfe8c7e4c76dbc7b93c32b2"
+    },
+    {
+      "path": "public/fixture/amber-suite/packages/service/package.json",
+      "bytes": 128,
+      "sha256": "9626e0700196ba8bf53d2d11f3443a0dfa159cc2daa5b6ebc6c4144930934493"
+    },
+    {
+      "path": "public/fixture/amber-suite/packages/ui/package.json",
+      "bytes": 74,
+      "sha256": "5e9accaaaa0700343b1384195263b9e69dc72c8f469b34667e97a657f38cf3c5"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 3250,
+      "sha256": "7a27f31323f86f31114eacdf4a3365e7624e7614d5be986d12f884ba86ddf663"
+    }
+  ],
+  "method_bindings": [
+    {
+      "path": "skills/automate-me/SKILL.md",
+      "sha256": "5481992c449c7cb94478f765996f04994d62477ac5562e2e9a36117e62ff15f0"
+    },
+    {
+      "path": "skills/writing/SKILL.md",
+      "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    },
+    {
+      "path": "skills/AGENTS.md",
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "path": "skills/evaluations/docs/authoring.md",
+      "sha256": "5291ce2af51c739f5be15bcc2029f56340211fd6be47579d0be231f8fd00917a"
+    },
+    {
+      "path": "skills/evaluations/planning/source-problem-map.md",
+      "sha256": "137c4b41e2163e61c270b809e871febc7a8d35bd24cad6802188bc32a0326808"
+    },
+    {
+      "path": "skills/evaluations/planning/automate-preference-source-packet.md",
+      "sha256": "c04505a5e1d85897c610f47ae98520e426aa15880f1856b43088af7781535e55"
+    }
+  ],
+  "source_revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "source_bindings": [],
+  "upstream_revision": null,
+  "schema_version": 1,
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "source_commit": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "source_id": "workflow-skills-83bbf9d",
+  "algorithm": "sha256(sorted relative UTF-8 path + NUL + exact file bytes + NUL)",
+  "status": "approved_frozen",
+  "approval": "standing_user_approval_after_independent_pass",
+  "independent_review": "PASS",
+  "case_metadata_status": "draft label retained as exact reviewed bytes; external freeze is promotion authority",
+  "execution": "static source, artifact and identity checks only; no candidate execution",
+  "capability_boundary": "Original proposal anchors establish no saved, loaded or package execution state.",
+  "authorship": "Original synthetic public material dedicated to CC0-1.0; method pins are separate.",
+  "frozen_at_utc": "2026-10-14T20:55:18.588854+00:00",
+  "review_binding": {
+    "snapshot": "snapshot.json",
+    "snapshot_file_sha256": "58a12a01cabc0281a45cecfe496122fe67ff7918229a476786392b0388d54b5d",
+    "review": "final-review.json",
+    "review_file_sha256": "79ac385705b67793b069eeadb7792e3f4fe2b59ce8d8f73c2acb29538cce39bc",
+    "review_prose": "final-review.md",
+    "review_prose_sha256": "52fb8cd37638d7d8036b026ff8c3cb443d369e99bfe03972fd5ed69d7f4c8726"
+  },
+  "source_lock_registration": {
+    "status": "pending_central_registration"
+  }
+}

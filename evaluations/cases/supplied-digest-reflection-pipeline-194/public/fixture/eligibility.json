@@ -1,0 +1,10 @@
+{
+  "Quartz": {
+    "offline": false,
+    "minutes": 7
+  },
+  "Opal": {
+    "offline": true,
+    "minutes": 11
+  }
+}

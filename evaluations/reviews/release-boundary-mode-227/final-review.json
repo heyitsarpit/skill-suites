@@ -1,0 +1,35 @@
+{
+  "case_id": "release-boundary-mode-227",
+  "verdict": "PASS",
+  "reviewed_at_utc": "2026-10-14 20:47:12 UTC",
+  "independent_review": true,
+  "case_sha256": "5244a529a6c2fc175e779156fc8377f8a15243212dbc0971ea94ebc1437997f8",
+  "snapshot_sha256": "e8029d70cb653c16e26a148959a1c6a2561a8f5699d4626da9c638103faecdb3",
+  "source_revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "source_git_root": "/Users/arpit/Developer/workflow/skills",
+  "upstream_revision": "588ec13fa68ea44fed1b5e1b503341db2bf09d70",
+  "gates": {
+    "fidelity": "PASS",
+    "solvability": "PASS",
+    "rubric": "PASS",
+    "leakage": "PASS"
+  },
+  "dimensions": {
+    "par": {
+      "D1": "par",
+      "D2": "par",
+      "D3": "par",
+      "D4": "par",
+      "D5": "par"
+    },
+    "near_miss": {
+      "D1": "par",
+      "D2": "below par",
+      "D3": "below par",
+      "D4": "par",
+      "D5": "par"
+    }
+  },
+  "findings": [],
+  "verification": "Static packet guard, exact method/source byte pins, Git roots/revisions and clean upstream status, exact embedded artifact identity and patch reconstruction. No candidate/model/harness/workload execution, trials, benchmarks, skill edits, commits, settings, memory or external messages. No freeze created."
+}

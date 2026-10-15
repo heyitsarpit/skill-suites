@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "case_id": "bounded-queue-clear-002",
+  "status": "approved_frozen",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "algorithm": "sha256(sorted relative UTF-8 path + NUL + exact file bytes + NUL)",
+  "case_scope": "every regular file under case folder; external manifest excluded",
+  "case_sha256": "79a7c01eb043cbf38210e414d89bcc515ec1d694724c3b2b0aeaeeb2c996bc7f",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1081,
+      "sha256": "742f1b47d156b728c2f50635aed36c93104f75c5e68f5f68edbbde337f4ccbd2"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1131,
+      "sha256": "a8405186b2e3ac14ae8e6afe6686861adc3ee82492a64cce2532e8b82c7f242f"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 2164,
+      "sha256": "4805d1864b9fb725f24e6eb8bd21487b641e805648320a2f04e6d19ab55e7675"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 5904,
+      "sha256": "c92ca11c057743c7455b3a6f61d4be36cc78d6f5f35623cafd1f2c4d5a05f7fe"
+    },
+    {
+      "path": "private/reference/near-miss/spec.index.txt",
+      "bytes": 28,
+      "sha256": "8cb6481fa026197d4c4f14deae50521697fdd5e2999b6d7d810625aa0d34379d"
+    },
+    {
+      "path": "private/reference/near-miss/src/batch/BoundedQueue.spec.txt",
+      "bytes": 8991,
+      "sha256": "3039e116455a7fa32269109ea36bdaf31d4d73ef52a32dc2b87701f21ac91e60"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 5904,
+      "sha256": "c92ca11c057743c7455b3a6f61d4be36cc78d6f5f35623cafd1f2c4d5a05f7fe"
+    },
+    {
+      "path": "private/reference/par/spec.index.txt",
+      "bytes": 28,
+      "sha256": "8cb6481fa026197d4c4f14deae50521697fdd5e2999b6d7d810625aa0d34379d"
+    },
+    {
+      "path": "private/reference/par/src/batch/BoundedQueue.spec.txt",
+      "bytes": 8989,
+      "sha256": "5bed8130208683050c7862d1cd5ba705c93896dba2c370a042cf610536151446"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 2265,
+      "sha256": "3d80993a3a62eb2483a39cf412d045791537d81ac30be6b2492e4261600241f1"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1117,
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1709,
+      "sha256": "b0ea0ba0996f30b10590092daaff55e964852206124bd06123ef03a35eb62c1f"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 5904,
+      "sha256": "c92ca11c057743c7455b3a6f61d4be36cc78d6f5f35623cafd1f2c4d5a05f7fe"
+    }
+  ],
+  "source_commit": "a8a6fbec4e0e866d6d779b10889bb4f5567e70eb",
+  "method_snapshot": {
+    "scope": "selected relevant method files; identity only, not mandatory loading",
+    "git_head": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+    "files": [
+      {
+        "path": "to-spec/SKILL.md",
+        "bytes": 3436,
+        "sha256": "62aa856e4ee49e3c9f5526c3d116b7c1fa82504a5f19832be79807e38368f7f4"
+      },
+      {
+        "path": "to-spec/references/spec-author.md",
+        "bytes": 11622,
+        "sha256": "12c06b00cb880ded9d2a5df747dbcd71d5b3c898d148c4646a67755566d111e4"
+      },
+      {
+        "path": "to-spec/references/spec-checker.md",
+        "bytes": 970,
+        "sha256": "c60bc4b768584a9c6c0fe2cc952739639e20ee658e3ffa14d8c23158f5ed156f"
+      },
+      {
+        "path": "to-spec/references/example.md",
+        "bytes": 13828,
+        "sha256": "dc24996fb2c2d05bec3789d25bff66bdebd4883f0b4c2916bbacc151ac1314b8"
+      },
+      {
+        "path": "code-correctness/SKILL.md",
+        "bytes": 5746,
+        "sha256": "60933549968dd0de6a665918e6b9b01be97ec7da5efaabaff0fffcad43ce7d6f"
+      },
+      {
+        "path": "code-composition/SKILL.md",
+        "bytes": 8784,
+        "sha256": "90bc6a701d5b920eb8b5c4517d13ce3763e84b96c80416b61ff3e582affc35af"
+      },
+      {
+        "path": "design-for-verification/SKILL.md",
+        "bytes": 2200,
+        "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+      },
+      {
+        "path": "writing/SKILL.md",
+        "bytes": 3165,
+        "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+      },
+      {
+        "path": "workflow-cli/SKILL.md",
+        "bytes": 2132,
+        "sha256": "4bbc302def25430914db9836946b18bc52ea720967b39cf9d51d1738ea154023"
+      }
+    ]
+  },
+  "approval": "standing_user_approval_after_independent_pass",
+  "independent_review": "PASS",
+  "review_record": "final-review.json",
+  "case_metadata_status": "draft label retained as exact reviewed historical bytes; this external freeze is promotion authority"
+}

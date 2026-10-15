@@ -1,0 +1,24 @@
+{
+  "source_id": "synthetic-final-snapshot-export-138",
+  "revision": null,
+  "license": null,
+  "kind": "original synthetic fixture and complete fictional calibration",
+  "files": [
+    {
+      "path": "public/fixture/dialect.mjs",
+      "sha256": "74fdec74586a264f810239ea6a15b3ef4a2c06811dc9c4d7a991a909748a9725"
+    },
+    {
+      "path": "public/fixture/export.mjs",
+      "sha256": "3fb509c0926f6608a34fefd126a1b827af7d3d6848085ad5c65cfd9e1145191b"
+    },
+    {
+      "path": "public/fixture/format.mjs",
+      "sha256": "8d4783d5138d1b1f63c39b096bed909feb58afd39affd1f6d8596e33729f7c3d"
+    },
+    {
+      "path": "public/request.md",
+      "sha256": "b3e4432e933064230e5e3f720daa2df82c20e306ffd486e2542d5f6f6e60a42f"
+    }
+  ]
+}

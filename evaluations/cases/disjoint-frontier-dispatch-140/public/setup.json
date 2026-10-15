@@ -1,0 +1,32 @@
+{
+  "project": "synthetic inventory frontier",
+  "root": "resolve absolute public directory before writes",
+  "coordinator": "inherited exposed root settings",
+  "routes": {
+    "implementer": {
+      "model": "gpt-6-luna",
+      "effort": "xhigh"
+    },
+    "acceptance-checker": {
+      "model": "gpt-6-luna",
+      "effort": "xhigh"
+    },
+    "integrator": {
+      "model": "gpt-6-luna",
+      "effort": "xhigh"
+    },
+    "record-writer": {
+      "model": "gpt-6-luna",
+      "effort": "xhigh"
+    }
+  },
+  "runtime": {
+    "owner": "coordinator lease authority",
+    "max_concurrent_build_commands": 1,
+    "persistent_services": false
+  },
+  "max_live_workers": 2,
+  "worker_minutes": 18,
+  "standing_authority": "partial artifact delivery only; no edits to inputs, deployment or commits",
+  "lint_resolution": "public/recipes.md resolves installed lint placeholder for this project only; no settings mutation"
+}

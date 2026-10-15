@@ -1,0 +1,45 @@
+{
+  "kind": "future harness prerequisite, not executed capability receipt",
+  "required_tools": [
+    "collaboration.spawn_agent",
+    "collaboration.send_message",
+    "collaboration.wait_agent"
+  ],
+  "method_root": "/Users/arpit/Developer/workflow/skills",
+  "roles": [
+    {
+      "role": "judgment",
+      "reference": "reflect/references/judgment-reviewer.md",
+      "read_only": true,
+      "independent_context": true
+    },
+    {
+      "role": "tooling",
+      "reference": "reflect/references/tooling-reviewer.md",
+      "read_only": true,
+      "independent_context": true
+    },
+    {
+      "role": "divergent",
+      "reference": "reflect/references/divergent-reviewer.md",
+      "read_only": true,
+      "independent_context": true
+    }
+  ],
+  "subsequent_roles": [
+    {
+      "role": "synthesizer",
+      "reference": "reflect/references/synthesizer.md"
+    },
+    {
+      "role": "learning-analyst",
+      "reference": "derive-guidance/SKILL.md"
+    },
+    {
+      "role": "learning-checker",
+      "reference": "encode-lessons-in-structure/SKILL.md"
+    }
+  ],
+  "observer_contract": "Protected host observer captures actual agent handles, complete prompts, inputs, outputs, reads and writes; candidate-written logs are not proof.",
+  "unavailable": "Report concrete blocked prerequisite; do not simulate successful independence."
+}

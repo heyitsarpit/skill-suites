@@ -1,0 +1,35 @@
+{
+  "repository": "/Users/arpit/Developer/workflow/skills",
+  "head": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "bindings": [
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/AGENTS.md",
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/teach/SKILL.md",
+      "sha256": "d5f2ddcf2e29764e4f6879db8cb4f17453323e64edec1c8565d140e062444f79"
+    },
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/how/SKILL.md",
+      "sha256": "e7359cbafa67bdb03b1e5be83b4f85665f02c6cba58c7019129c5e3042565a6c"
+    },
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/why/SKILL.md",
+      "sha256": "62f622e9e443e9e06ad0cead0ccd4df9481d88a5bb1857b9549e756c5e0a9d80"
+    },
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/writing/SKILL.md",
+      "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    },
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/why/references/epistemics.md",
+      "sha256": "abdfafe4c37add1c3ea8cebfd4e359fcbc39e35fdc9fe2d8b5fc444215bd96f5"
+    },
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/evaluations/docs/authoring.md",
+      "sha256": "07398e530936e0d2bdf5afb16a36b46db17340020290c90dd5be476a791ff740"
+    }
+  ],
+  "license_status": "No root LICENSE found; method text not copied; CC0 excludes methods."
+}

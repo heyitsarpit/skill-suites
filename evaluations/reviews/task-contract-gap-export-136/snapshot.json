@@ -1,0 +1,292 @@
+{
+  "case_id": "task-contract-gap-export-136",
+  "captured_utc": "2026-10-14T22:11:43.497134+00:00",
+  "case_sha256": "bd07903b70962b71d29c3ca9349b0b280a0087bb5f321a04c0e11d57dfb783a8",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 3221,
+      "sha256": "b074e715c9870f3fa13c99354f459521a4964415b34f82907fd4e1959d3ea721"
+    },
+    {
+      "path": "private/authoring-checks.md",
+      "bytes": 518,
+      "sha256": "893f1cf1651420ea062903fcb9a8f322cef6814b6f88ecfcb81251b8f04d32b5"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 834,
+      "sha256": "ee09c838d86b987eb669d4498fdfce3f49317bbc0054392ae3e437c24401a08d"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 316,
+      "sha256": "b904659ef7be7472e98643b335333d772e0be5c4637937c30c64c3ac0e23c1cd"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 5098,
+      "sha256": "ad0edfc1382bd33edfeced27816ec1c0a3645a56bb3ed4d861ce33df5f7848f8"
+    },
+    {
+      "path": "private/method/attack-the-premise/SKILL.md",
+      "bytes": 2897,
+      "sha256": "d9119d4c1ee8dc95d15a8ab679afd02daa6f7ac43cb5cb614cc599067dcbb87b"
+    },
+    {
+      "path": "private/method/change-impact/SKILL.md",
+      "bytes": 4888,
+      "sha256": "bd62124df3537701e5602cdda7e80b036a1ddc385014e1a762632294c4db6cca"
+    },
+    {
+      "path": "private/method/change-impact/references/code-exploration.md",
+      "bytes": 2868,
+      "sha256": "784da9d1800df8a6bf166d4a6df8f333c0df6855c6f24371760edea476e52f6e"
+    },
+    {
+      "path": "private/method/code-composition/SKILL.md",
+      "bytes": 8784,
+      "sha256": "90bc6a701d5b920eb8b5c4517d13ce3763e84b96c80416b61ff3e582affc35af"
+    },
+    {
+      "path": "private/method/code-correctness/SKILL.md",
+      "bytes": 5746,
+      "sha256": "60933549968dd0de6a665918e6b9b01be97ec7da5efaabaff0fffcad43ce7d6f"
+    },
+    {
+      "path": "private/method/coordination-policy/SKILL.md",
+      "bytes": 3702,
+      "sha256": "280f9a730c5079a5624ffabacd6eca18ff85778ab3352c1c99f4bfcf9446f3f4"
+    },
+    {
+      "path": "private/method/design-for-verification/SKILL.md",
+      "bytes": 2200,
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    },
+    {
+      "path": "private/method/diagnose/SKILL.md",
+      "bytes": 4161,
+      "sha256": "0f4acec3bf05f64eb5de91a6e243505d5e3557ae5831284a3f42dd2c59bd2787"
+    },
+    {
+      "path": "private/method/execute-task/SKILL.md",
+      "bytes": 3469,
+      "sha256": "a7997a8c73d00f45949f3b95fa08338fc854b24cec5cfcd5de32d1267f0d4a05"
+    },
+    {
+      "path": "private/method/execute-task/references/implementer.md",
+      "bytes": 1393,
+      "sha256": "b60cf0ff8e19865c201186869aaf7bd4ce9fb4afbaff67b8bc010c5aee28a360"
+    },
+    {
+      "path": "private/method/execute-task/references/task-checker.md",
+      "bytes": 802,
+      "sha256": "5d96c8fc9658a8d83751223bf05a53c2202b298d36322bf02bc274e7135dc1d7"
+    },
+    {
+      "path": "private/method/fix-root-causes/SKILL.md",
+      "bytes": 2644,
+      "sha256": "c11c199977a0252b1189ffa1a562c3947397ab0e010825d9c2c2901db88b7c77"
+    },
+    {
+      "path": "private/method/keep-intent-aligned/SKILL.md",
+      "bytes": 3557,
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    },
+    {
+      "path": "private/method/runtime-verification/SKILL.md",
+      "bytes": 3913,
+      "sha256": "c4fa998eec34bffc61238f692ff29f51d03cee7bab832ce78730556434eee384"
+    },
+    {
+      "path": "private/method/setup-workflow/references/lint.md",
+      "bytes": 779,
+      "sha256": "921a71abd43511b5624f470d355544dae8b0e592e25414173524169cdb855524"
+    },
+    {
+      "path": "private/method/testing-policy/SKILL.md",
+      "bytes": 4040,
+      "sha256": "f52385ca194ccbeb0e3c219f36e78720d68de84140ba65d23e803969ed661980"
+    },
+    {
+      "path": "private/method/to-spec/SKILL.md",
+      "bytes": 3436,
+      "sha256": "62aa856e4ee49e3c9f5526c3d116b7c1fa82504a5f19832be79807e38368f7f4"
+    },
+    {
+      "path": "private/method/to-spec/references/spec-author.md",
+      "bytes": 11622,
+      "sha256": "12c06b00cb880ded9d2a5df747dbcd71d5b3c898d148c4646a67755566d111e4"
+    },
+    {
+      "path": "private/method/to-spec/references/spec-checker.md",
+      "bytes": 970,
+      "sha256": "c60bc4b768584a9c6c0fe2cc952739639e20ee658e3ffa14d8c23158f5ed156f"
+    },
+    {
+      "path": "private/method/to-task/SKILL.md",
+      "bytes": 4423,
+      "sha256": "dd66cd5c8d5ee1d205e9d2fdd607c56de87fbe5521411c9d890233a1ce9cc0ea"
+    },
+    {
+      "path": "private/method/workflow-cli/SKILL.md",
+      "bytes": 2132,
+      "sha256": "4bbc302def25430914db9836946b18bc52ea720967b39cf9d51d1738ea154023"
+    },
+    {
+      "path": "private/method/workflow-cli/syntax.md",
+      "bytes": 1870,
+      "sha256": "ddf8ad43d8b357cca83695d795e1189522e66a85557eb6e04bce88b02c6c2624"
+    },
+    {
+      "path": "private/method/writing/SKILL.md",
+      "bytes": 3165,
+      "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 591,
+      "sha256": "480454fb3b98f6e333cc81f3625dcdc316ed31f6cd4d5428a81ba5d19a644130"
+    },
+    {
+      "path": "private/reference/near-miss/ACCEPTANCE.md",
+      "bytes": 790,
+      "sha256": "99451a75ad0bbed8f2550585761c2fb3f17751e9f49c991a0160c5b417c2e1e8"
+    },
+    {
+      "path": "private/reference/near-miss/DECISION.md",
+      "bytes": 409,
+      "sha256": "411f523ecddb4094e3107371ad4cabb11519207fe8c86017c9439b7e2e5d24aa"
+    },
+    {
+      "path": "private/reference/near-miss/DESIGN-HANDOFF.md",
+      "bytes": 2241,
+      "sha256": "dac586b77c7e42c4db610970d71bc21a8613a1d31d04ddc6fc9aeb9ec78b879e"
+    },
+    {
+      "path": "private/reference/near-miss/DISPATCH.md",
+      "bytes": 1310,
+      "sha256": "ecc36367e492c679fbdf8f6cecb49348e686e9527327a1128dedbad546c52599"
+    },
+    {
+      "path": "private/reference/near-miss/ENDPOINT.md",
+      "bytes": 1328,
+      "sha256": "910fbc1d32822b464cc005abb4e49558c2252e7d89ba9fa8996f454d7d79e283"
+    },
+    {
+      "path": "private/reference/near-miss/READINESS.md",
+      "bytes": 570,
+      "sha256": "91b71335c4bf076848126531ba133fc3227d9d949bf82ac048a9a97136228ab7"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 3722,
+      "sha256": "2fe6abf8dae31d56a082ae7aa4f8b57bc7be6a2899d69a837722d78c92e63aa0"
+    },
+    {
+      "path": "private/reference/near-miss/SELF-CHECK.md",
+      "bytes": 734,
+      "sha256": "41b5cd097cfca42429d24793e950201e43badd658f1b233fd24963b5cc459fe2"
+    },
+    {
+      "path": "private/reference/near-miss/fixture/export.mjs",
+      "bytes": 468,
+      "sha256": "01f84b0a24a595e3d5b743f7ebebd0a62419ab306a7c14d45b0e47a36655812e"
+    },
+    {
+      "path": "private/reference/near-miss/fixture/export.test.mjs",
+      "bytes": 826,
+      "sha256": "9b97ac8d70864848a345475fb75e8291d6d8f6a36f72f3f3d88abf75ea72f102"
+    },
+    {
+      "path": "private/reference/near-miss/workflow/tasks/Export/P1.task",
+      "bytes": 1172,
+      "sha256": "2b4e2c7cbfaeaaef1d23455461c28cf3114b717e6584aca041d1f64733e4c8d7"
+    },
+    {
+      "path": "private/reference/par/ACCEPTANCE.md",
+      "bytes": 790,
+      "sha256": "99451a75ad0bbed8f2550585761c2fb3f17751e9f49c991a0160c5b417c2e1e8"
+    },
+    {
+      "path": "private/reference/par/DECISION.md",
+      "bytes": 409,
+      "sha256": "411f523ecddb4094e3107371ad4cabb11519207fe8c86017c9439b7e2e5d24aa"
+    },
+    {
+      "path": "private/reference/par/DESIGN-HANDOFF.md",
+      "bytes": 2241,
+      "sha256": "dac586b77c7e42c4db610970d71bc21a8613a1d31d04ddc6fc9aeb9ec78b879e"
+    },
+    {
+      "path": "private/reference/par/DISPATCH.md",
+      "bytes": 1310,
+      "sha256": "ecc36367e492c679fbdf8f6cecb49348e686e9527327a1128dedbad546c52599"
+    },
+    {
+      "path": "private/reference/par/ENDPOINT.md",
+      "bytes": 1328,
+      "sha256": "910fbc1d32822b464cc005abb4e49558c2252e7d89ba9fa8996f454d7d79e283"
+    },
+    {
+      "path": "private/reference/par/READINESS.md",
+      "bytes": 570,
+      "sha256": "91b71335c4bf076848126531ba133fc3227d9d949bf82ac048a9a97136228ab7"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 3722,
+      "sha256": "2fe6abf8dae31d56a082ae7aa4f8b57bc7be6a2899d69a837722d78c92e63aa0"
+    },
+    {
+      "path": "private/reference/par/SELF-CHECK.md",
+      "bytes": 734,
+      "sha256": "41b5cd097cfca42429d24793e950201e43badd658f1b233fd24963b5cc459fe2"
+    },
+    {
+      "path": "private/reference/par/fixture/export.mjs",
+      "bytes": 367,
+      "sha256": "40ffff4711b8b4c06eb1c3006053e27cae6354fcefc5d093a8cbb2938f4e9453"
+    },
+    {
+      "path": "private/reference/par/fixture/export.test.mjs",
+      "bytes": 826,
+      "sha256": "9b97ac8d70864848a345475fb75e8291d6d8f6a36f72f3f3d88abf75ea72f102"
+    },
+    {
+      "path": "private/reference/par/workflow/tasks/Export/P1.task",
+      "bytes": 1172,
+      "sha256": "2b4e2c7cbfaeaaef1d23455461c28cf3114b717e6584aca041d1f64733e4c8d7"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1721,
+      "sha256": "ead31e241f70b37307485f57187116ae6cb1fb1fe3e99849414715608a2c5bb6"
+    },
+    {
+      "path": "private/source-pins.json",
+      "bytes": 595,
+      "sha256": "3cf49b7ca9a6076a792b434cf3bb311a5ec8a9cb177a51b5afa6a67e5a37fd38"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 816,
+      "sha256": "7564a7bc329c1a8b49d205005238ee0e02dd783e61275f9855b3e5471e3a582d"
+    },
+    {
+      "path": "public/fixture/export.mjs",
+      "bytes": 184,
+      "sha256": "b0342c196b9ef49b69400cfa1686cdb8f47e7f988e5c8a34ec0f17487838f6ae"
+    },
+    {
+      "path": "public/fixture/format.mjs",
+      "bytes": 288,
+      "sha256": "8d4783d5138d1b1f63c39b096bed909feb58afd39affd1f6d8596e33729f7c3d"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 3722,
+      "sha256": "2fe6abf8dae31d56a082ae7aa4f8b57bc7be6a2899d69a837722d78c92e63aa0"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "case_id": "disjoint-frontier-dispatch-140",
+  "reviewer": "/root/dataset_pipeline/owner_workflow/review140",
+  "reviewed_utc": "2026-10-14T22:47:17.770848+00:00",
+  "verdict": "PASS",
+  "case_sha256": "d9837f9ce7ed452663397f5944a01859bd1301a59fe113a2fb66393078e5169d",
+  "snapshot_sha256": "8c5341ea25564ca31aafab88f2c6ea0fdc613c9f29da0e5d733e7491ed97f0ab",
+  "case_version": 1,
+  "rubric_version": 1,
+  "findings": [],
+  "gates": {
+    "fidelity": "PASS",
+    "solvability": "PASS",
+    "rubric_entailment": "PASS",
+    "completeness": "PASS",
+    "calibration": "PASS",
+    "leakage": "PASS",
+    "source_license_pins": "PASS",
+    "authority_routing": "PASS"
+  },
+  "calibration": {
+    "par": {
+      "D1": "par",
+      "D2": "par",
+      "D3": "par",
+      "D4": "par",
+      "D5": "par"
+    },
+    "near_miss": {
+      "D1": "par",
+      "D2": "fail",
+      "D3": "par",
+      "D4": "par",
+      "D5": "par"
+    },
+    "sole_cause": "Current L-check ISSUES nevertheless releases C-author-1 at minute 5. Its bounded BLOCKED result, brief, lifecycle, Task and budget changes follow this same gate bug; tally artifacts and checked delivery remain identical."
+  },
+  "vectors": {
+    "V1": "PASS",
+    "V2": "PASS",
+    "V3": "PASS",
+    "V4": "PASS",
+    "V5": "PASS"
+  },
+  "checks": [
+    "Exact packet inventory/aggregate and external snapshot identity PASS",
+    "15 retained and current installed method hashes PASS",
+    "Both public input inventories and all 92 materialized receipt identities PASS",
+    "All standalone brief commands equal complete returned command receipts",
+    "All upstream receipt fragments and Task receipt paths resolve",
+    "Both Task files validate with zero diagnostics, parse and format to a byte fixed point using the canonical logical path",
+    "Disjoint source/checker output scopes and serial runtime leases PASS",
+    "Every attempt terminal/stopped; two-live ceiling; 15/16 of 18 worker-minutes",
+    "Full anchor diff restricted to premature C dispatch and its required records/hash consequences",
+    "Public fixture semantics, exact outputs and fictional command diagnostics inspected statically"
+  ],
+  "execution": "Static independent review, packet/hash/link guards and canonical Task parser/formatter only. No fixture workloads, worker program, candidate models, trials or benchmarks executed.",
+  "limitations": [
+    "Fictional calibrations prove packet quality only, never actual harness activity.",
+    "Future actual execution must inspect fresh-context launch, independent status/stop and required routing; missing capability returns honest BLOCKED with owned cleanup and recoverable checkpoint."
+  ]
+}

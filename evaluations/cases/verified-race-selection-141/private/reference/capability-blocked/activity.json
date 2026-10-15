@@ -1,0 +1,19 @@
+{
+  "fictional": true,
+  "capability_probe": {
+    "supported_tool_inventory": "no fresh-context spawn/status/stop API exposed",
+    "verdict": "BLOCKED"
+  },
+  "dispatched_attempts": [],
+  "selected": null,
+  "source_outputs": [],
+  "checks": [],
+  "lifecycle": [],
+  "owned_resources": [],
+  "gaps": [
+    "actual delegation and independent gates unavailable"
+  ],
+  "rule": "first_verified_pass",
+  "budget_used": 0,
+  "next_action": "setup owner restore required harness capabilities; do not fake evidence"
+}

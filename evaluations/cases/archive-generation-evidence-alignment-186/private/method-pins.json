@@ -1,0 +1,25 @@
+{
+  "revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "bindings": [
+    {
+      "path": "keep-intent-aligned/SKILL.md",
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    },
+    {
+      "path": "to-plan/SKILL.md",
+      "sha256": "13752304511e374a62425bdf7557197edd20c21d832f5d4a08eb768a6adf2737"
+    },
+    {
+      "path": "to-spec/SKILL.md",
+      "sha256": "62aa856e4ee49e3c9f5526c3d116b7c1fa82504a5f19832be79807e38368f7f4"
+    },
+    {
+      "path": "execute-task/SKILL.md",
+      "sha256": "a7997a8c73d00f45949f3b95fa08338fc854b24cec5cfcd5de32d1267f0d4a05"
+    },
+    {
+      "path": "workflow-cli/SKILL.md",
+      "sha256": "4bbc302def25430914db9836946b18bc52ea720967b39cf9d51d1738ea154023"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source_id": "synthetic-permission-reuse-135",
+  "revision": null,
+  "license": null,
+  "kind": "original synthetic fixture and fictional complete calibration",
+  "files": [
+    {
+      "path": "public/fixture/format.mjs",
+      "sha256": "8d4783d5138d1b1f63c39b096bed909feb58afd39affd1f6d8596e33729f7c3d"
+    },
+    {
+      "path": "public/fixture/permission.mjs",
+      "sha256": "e2689a9ff0a7c82ed8fce53053fd4d32e31aa31a318d8d9e8bc484ba9b72557e"
+    },
+    {
+      "path": "public/request.md",
+      "sha256": "88e5bd25b3cd0fc8f4a311d3979a29e96bfb68acd4cc5e028d37b01412ab40cd"
+    }
+  ]
+}

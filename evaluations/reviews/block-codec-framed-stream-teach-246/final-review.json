@@ -1,0 +1,60 @@
+{
+  "case_id": "block-codec-framed-stream-teach-246",
+  "verdict": "PASS",
+  "reviewed_at_utc": "2026-10-14T23:05:10.480854+00:00",
+  "independent": true,
+  "scope": "Static packet authoring review only",
+  "case_sha256": "bfec1bc2086a7f088d70d3fa752add53dd275ba3ccb15eaa0ea967e0cbdec32b",
+  "snapshot_sha256": "7f291573fbe8d4b6f1da8abe9fcd03db37d67a6a0c54c564952abf6a67292958",
+  "source_revision": "9ae09f520e93143c782aa6088d18a5e300c69dd0",
+  "skills_git_root": "/Users/arpit/Developer/workflow/skills",
+  "skills_head": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "gates": {
+    "fidelity": "PASS",
+    "solvability": "PASS",
+    "rubric": "PASS",
+    "calibration": "PASS",
+    "license": "PASS",
+    "leakage": "PASS",
+    "static_honesty": "PASS",
+    "packet_guard": "PASS",
+    "live_source_and_method_bindings": "PASS"
+  },
+  "criteria": [
+    {
+      "criterion": "C1 boundary and definition",
+      "par": "par",
+      "near_miss": "below_par",
+      "evidence": "Block-only Decode and framed Reader distinguished; near miss alone falsely accepts entire framed input."
+    },
+    {
+      "criterion": "C2 consumer mechanism",
+      "par": "par",
+      "near_miss": "par",
+      "evidence": "Three successive diagrams add framing and decoded-window return/delivery; T1 AB/CD/E with 2/2/1 nil reads; T2 XYZ raw bypass and checksum."
+    },
+    {
+      "criterion": "C3 lifetime and failures",
+      "par": "par",
+      "near_miss": "par",
+      "evidence": "T3 clean EOF; T4 truncated header/body corruption; T5 checksum/first identifier corruption; T6 both reset journeys return UV, discard DE/error, clear i/j/readHeader and retain buffers."
+    },
+    {
+      "criterion": "C4 rationale fidelity",
+      "par": "par",
+      "near_miss": "par",
+      "evidence": "W1/W2 direct comments; W3 structural inference; W4 shallow-history and speed gap; D1 illustrative only."
+    },
+    {
+      "criterion": "C5 teaching account",
+      "par": "par",
+      "near_miss": "par",
+      "evidence": "Complete connected one-shot account with definition, problem, mechanism, rationale, staged diagrams and every trace; no forced turn, quiz, inventory or implementation."
+    }
+  ],
+  "required_criteria_noncompensating": true,
+  "findings": [],
+  "authoring_guidance_note": "authoring.md pin matches live bytes. Authoring guidance, README and central registration evolve; historical administrative bindings do not pin future bytes. Skill entrypoint and dependency pins remain live obligations.",
+  "execution": "Static reads, byte/hash checks and read-only packet guard only; no model/candidate/harness/workload execution, trials or benchmarks. No skills edits, commits, settings, memory or external messages.",
+  "freeze_created": false
+}

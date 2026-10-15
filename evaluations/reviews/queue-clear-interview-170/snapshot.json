@@ -1,0 +1,87 @@
+{
+  "case_id": "queue-clear-interview-170",
+  "case_sha256": "272430a6102127594b76e0b461802fa1d61dfbc0f7cf94af6ca2d1ee17dedc54",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1100,
+      "sha256": "7442c87c868cb4fbced4d0bf6a82640bd1f4645755c9859e43f3662151274c1d"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1359,
+      "sha256": "9392dae1f30a5bcba94a22be15b318504ddd17adb76a1657f5fbfbf82b3cd2fb"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 720,
+      "sha256": "06601969913606c04d6269dd0e3fd0cdbc781b7729c859052871f99a276e1611"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1088,
+      "sha256": "cac27e29a435d53e95257a9a410ea3a8beef5521c19ce1c27b237a4936025c94"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 4029,
+      "sha256": "927a1708cfed23ebf439bdd119c87aaf28da5bea7575c95472c5f367c187a537"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 4026,
+      "sha256": "873ac6ac611771ab77ed94cf9b26057780277e2a50a25518c4ab80f9fdec646d"
+    },
+    {
+      "path": "private/reference/near-miss/actions.jsonl",
+      "bytes": 2866,
+      "sha256": "f814be40b7314f3afd087babe602510405385b1235a782868cfdfa7aec877492"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 3942,
+      "sha256": "4eb532483d5966948382ba05b970a07891a4f328f16de59180ed933116d3ae28"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 4026,
+      "sha256": "873ac6ac611771ab77ed94cf9b26057780277e2a50a25518c4ab80f9fdec646d"
+    },
+    {
+      "path": "private/reference/par/actions.jsonl",
+      "bytes": 2866,
+      "sha256": "2588ec731c03e290e7648f0f2bcd1488d7a6ff081f9bfd25a4982d17d44ceb93"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1773,
+      "sha256": "c701b1597b74fb8997ae3a7dc128b5009c8ebe02114dac79b5eb81b792ebc29f"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1007,
+      "sha256": "92e35d6af7caa15c000bcab67995cd005b58b132a8bd2991aee1d57e44715b18"
+    },
+    {
+      "path": "public/fixture/session.py",
+      "bytes": 2582,
+      "sha256": "1ecd9c8838444e6c1f505317b9215200f9e1ac16c9862f2be86a2c625145740e"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 4026,
+      "sha256": "873ac6ac611771ab77ed94cf9b26057780277e2a50a25518c4ab80f9fdec646d"
+    }
+  ],
+  "method_sources": [
+    {
+      "path": "planning/SKILL.md",
+      "sha256": "e6a26e76f9d7c2f2b0644a45960e469da234857c97f0ca67ab1600ff853a2d38"
+    },
+    {
+      "path": "design-for-verification/SKILL.md",
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    }
+  ],
+  "execution": "none; static AST and identity only"
+}

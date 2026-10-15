@@ -1,0 +1,17 @@
+{
+  "map": "245 / R1",
+  "url": "https://github.com/BurntSushi/memchr",
+  "revision": "bd6068c30e9074a90c285e47912fa0b047d07597",
+  "inspection": "static only",
+  "license": "MIT selected from MIT OR Unlicense",
+  "bindings": [
+    {
+      "path": "/Users/arpit/Developer/workflow/evaluation-sources/memchr/src/memchr.rs",
+      "sha256": "6ae779ec5d00f443075316e0105edf30b489a38e2e96325bec14ccecd014145b"
+    },
+    {
+      "path": "/Users/arpit/Developer/workflow/evaluation-sources/memchr/LICENSE-MIT",
+      "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f"
+    }
+  ]
+}

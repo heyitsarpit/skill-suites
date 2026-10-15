@@ -1,0 +1,13 @@
+{
+  "snapshot": "ledger-r1",
+  "source": "public/fixture/ledger.mjs",
+  "finding": {
+    "id": "finding-183-A",
+    "observer": "Ivo",
+    "capture": "capture-183-A",
+    "conditions": "fictional deterministic two-call test: same key K, first adapter promise held unresolved, second call before settlement",
+    "observed": "two adapter invocations before either promise settles",
+    "limits": "Supplied fictional observation, not executed in this authoring session; no production trace or final repair checks."
+  },
+  "hypothesis": "Reservation ordering allows both calls to pass the absent-key test. Current source supports this mechanism, not proof of every runtime path."
+}

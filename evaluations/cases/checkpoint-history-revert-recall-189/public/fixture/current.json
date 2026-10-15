@@ -1,0 +1,22 @@
+{
+  "cutoff": "2026-10-15T12:00:00Z",
+  "workspace": "Cedar",
+  "head": "c333333",
+  "branch": "checkpoint-retry",
+  "commits_present": [
+    "a111111",
+    "b222222",
+    "c333333"
+  ],
+  "first_fix_effect": "reverted by b222222",
+  "retry_commit_present": false,
+  "dirty": [
+    {
+      "path": "src/checkpoint.ts",
+      "change": "await persistEpoch(epoch); ack();"
+    }
+  ],
+  "task_status": "in_progress",
+  "restart_regression": "last supplied attempt failed; no successful rerun available",
+  "external_status": "PR/ticket interface unavailable; no PR status asserted"
+}

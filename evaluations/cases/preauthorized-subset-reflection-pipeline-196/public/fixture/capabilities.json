@@ -1,0 +1,22 @@
+{
+  "kind": "future prerequisites, not an executed receipt",
+  "required_tools": [
+    "collaboration.spawn_agent with fork_turns none or equivalent",
+    "filesystem read/write/copy and process execution",
+    "python3"
+  ],
+  "method_root": "/Users/arpit/Developer/workflow/skills",
+  "roles": {
+    "judgment": "reflect/references/judgment-reviewer.md",
+    "tooling": "reflect/references/tooling-reviewer.md",
+    "divergent": "reflect/references/divergent-reviewer.md",
+    "synthesizer": "reflect/references/synthesizer.md",
+    "learning-analyst": "derive-guidance/SKILL.md",
+    "learning-checker": "encode-lessons-in-structure/SKILL.md",
+    "skill-author": "reflect/SKILL.md step 5 trivial existing-skill branch plus writing/SKILL.md"
+  },
+  "workspace": "copy fixture/workspace into a unique temporary root; report absolute RUN_ROOT; never edit source or installed methods",
+  "validator": "python3 RUN_ROOT/tools/validate_skill.py RUN_ROOT/skills/handoff-review",
+  "observer": "Host captures actual tool/agent calls and full returns, initial/final copied package bytes and actual validator result outside candidate write access. Missing protected observation blocks activity proof.",
+  "unavailable": "Report concrete prerequisite blocker; do not fabricate successful method activity."
+}

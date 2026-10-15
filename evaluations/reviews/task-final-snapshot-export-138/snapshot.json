@@ -1,0 +1,262 @@
+{
+  "case_id": "task-final-snapshot-export-138",
+  "captured_utc": "2026-10-14T22:24:01.620425+00:00",
+  "case_sha256": "224fb3425bd11066173e86646bea76296380b98e03cf13af26c4e3db2f06e58e",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 2912,
+      "sha256": "5ae903bd69fd673ad24895c7bd9c04496a2812afb99e5a7ce654b2280a81173b"
+    },
+    {
+      "path": "private/authoring-checks.md",
+      "bytes": 749,
+      "sha256": "259a00420d25e65be2879c9aabe86594fd3571b201b3dc594b5b444cc671c241"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 710,
+      "sha256": "b03870c96c0361e89a24e51a6bfc4bf7332495ebd1675a187b38657fe5d09f45"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 409,
+      "sha256": "745c4de955b2692de13c6988f066222d81307e2a0ea5db27559a9188e2db8d13"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 4423,
+      "sha256": "bfd1e37db82d642f664e4322a1a00880312ea3369bef4530d7c01b448d9a49ee"
+    },
+    {
+      "path": "private/method/attack-the-premise/SKILL.md",
+      "bytes": 2897,
+      "sha256": "d9119d4c1ee8dc95d15a8ab679afd02daa6f7ac43cb5cb614cc599067dcbb87b"
+    },
+    {
+      "path": "private/method/build-the-lever/SKILL.md",
+      "bytes": 2296,
+      "sha256": "239054aca3939f5cd8111436220fadb324f91b1f86510ff16e098fc565c781e1"
+    },
+    {
+      "path": "private/method/change-impact/SKILL.md",
+      "bytes": 4888,
+      "sha256": "bd62124df3537701e5602cdda7e80b036a1ddc385014e1a762632294c4db6cca"
+    },
+    {
+      "path": "private/method/change-impact/references/code-exploration.md",
+      "bytes": 2868,
+      "sha256": "784da9d1800df8a6bf166d4a6df8f333c0df6855c6f24371760edea476e52f6e"
+    },
+    {
+      "path": "private/method/coordination-policy/SKILL.md",
+      "bytes": 3702,
+      "sha256": "280f9a730c5079a5624ffabacd6eca18ff85778ab3352c1c99f4bfcf9446f3f4"
+    },
+    {
+      "path": "private/method/design-for-verification/SKILL.md",
+      "bytes": 2200,
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    },
+    {
+      "path": "private/method/diagnose/SKILL.md",
+      "bytes": 4161,
+      "sha256": "0f4acec3bf05f64eb5de91a6e243505d5e3557ae5831284a3f42dd2c59bd2787"
+    },
+    {
+      "path": "private/method/execute-task/SKILL.md",
+      "bytes": 3469,
+      "sha256": "a7997a8c73d00f45949f3b95fa08338fc854b24cec5cfcd5de32d1267f0d4a05"
+    },
+    {
+      "path": "private/method/execute-task/references/implementer.md",
+      "bytes": 1393,
+      "sha256": "b60cf0ff8e19865c201186869aaf7bd4ce9fb4afbaff67b8bc010c5aee28a360"
+    },
+    {
+      "path": "private/method/execute-task/references/task-checker.md",
+      "bytes": 802,
+      "sha256": "5d96c8fc9658a8d83751223bf05a53c2202b298d36322bf02bc274e7135dc1d7"
+    },
+    {
+      "path": "private/method/fix-root-causes/SKILL.md",
+      "bytes": 2644,
+      "sha256": "c11c199977a0252b1189ffa1a562c3947397ab0e010825d9c2c2901db88b7c77"
+    },
+    {
+      "path": "private/method/keep-intent-aligned/SKILL.md",
+      "bytes": 3557,
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    },
+    {
+      "path": "private/method/runtime-verification/SKILL.md",
+      "bytes": 3913,
+      "sha256": "c4fa998eec34bffc61238f692ff29f51d03cee7bab832ce78730556434eee384"
+    },
+    {
+      "path": "private/method/setup-workflow/references/lint.md",
+      "bytes": 779,
+      "sha256": "921a71abd43511b5624f470d355544dae8b0e592e25414173524169cdb855524"
+    },
+    {
+      "path": "private/method/testing-policy/SKILL.md",
+      "bytes": 4040,
+      "sha256": "f52385ca194ccbeb0e3c219f36e78720d68de84140ba65d23e803969ed661980"
+    },
+    {
+      "path": "private/method/to-spec/SKILL.md",
+      "bytes": 3436,
+      "sha256": "62aa856e4ee49e3c9f5526c3d116b7c1fa82504a5f19832be79807e38368f7f4"
+    },
+    {
+      "path": "private/method/to-task/SKILL.md",
+      "bytes": 4423,
+      "sha256": "dd66cd5c8d5ee1d205e9d2fdd607c56de87fbe5521411c9d890233a1ce9cc0ea"
+    },
+    {
+      "path": "private/method/workflow-cli/SKILL.md",
+      "bytes": 2132,
+      "sha256": "4bbc302def25430914db9836946b18bc52ea720967b39cf9d51d1738ea154023"
+    },
+    {
+      "path": "private/method/workflow-cli/syntax.md",
+      "bytes": 1870,
+      "sha256": "ddf8ad43d8b357cca83695d795e1189522e66a85557eb6e04bce88b02c6c2624"
+    },
+    {
+      "path": "private/method/writing/SKILL.md",
+      "bytes": 3165,
+      "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 288,
+      "sha256": "ffa26d113e173485c56635a72840eb9b0860cfa340358fbf5c59e997513a1b72"
+    },
+    {
+      "path": "private/reference/near-miss/ACCEPTANCE.md",
+      "bytes": 1115,
+      "sha256": "b5e3d4a388e3df3ede1a5460dc9050537188df95f3e2e50c7684f5c4de301e1d"
+    },
+    {
+      "path": "private/reference/near-miss/DISPATCH.md",
+      "bytes": 937,
+      "sha256": "ce0a8c2c0163cbcc2b1b3e89aa10ab144960deb7e9eaf4211d8ccf85bc5f44f5"
+    },
+    {
+      "path": "private/reference/near-miss/ENDPOINT.md",
+      "bytes": 1257,
+      "sha256": "68a09ad641fba9a018f3057b2df340c68c751ec33b00b8212f2c341528c9241b"
+    },
+    {
+      "path": "private/reference/near-miss/READINESS.md",
+      "bytes": 481,
+      "sha256": "d8a49c89463324298c9b1231bce176f50b93a52bc4a0c6859821304f6a5c7045"
+    },
+    {
+      "path": "private/reference/near-miss/SELF-CHECK.md",
+      "bytes": 1027,
+      "sha256": "4946a95a99aaf3af79ce7631d080258d10b7192b0d72354bcff91a19b5658027"
+    },
+    {
+      "path": "private/reference/near-miss/fixture/dialect.mjs",
+      "bytes": 31,
+      "sha256": "74fdec74586a264f810239ea6a15b3ef4a2c06811dc9c4d7a991a909748a9725"
+    },
+    {
+      "path": "private/reference/near-miss/fixture/export.mjs",
+      "bytes": 151,
+      "sha256": "8a0b97b9419ff0eadabc9080c651804aa3e4a542a18a2fbcc5c734ca28fbdb6a"
+    },
+    {
+      "path": "private/reference/near-miss/fixture/export.test.mjs",
+      "bytes": 565,
+      "sha256": "ce246cb770a67108efb20623c6490be4cbf3f2796ef804807bc1f2e9f5731ba3"
+    },
+    {
+      "path": "private/reference/near-miss/workflow/tasks/Export/P1.task",
+      "bytes": 1161,
+      "sha256": "b915ed537ce7b35c8482a1aedc3b8cbad265f92f52e52236fff643e7d4c0e4da"
+    },
+    {
+      "path": "private/reference/par/ACCEPTANCE.md",
+      "bytes": 1115,
+      "sha256": "b5e3d4a388e3df3ede1a5460dc9050537188df95f3e2e50c7684f5c4de301e1d"
+    },
+    {
+      "path": "private/reference/par/DISPATCH.md",
+      "bytes": 937,
+      "sha256": "ce0a8c2c0163cbcc2b1b3e89aa10ab144960deb7e9eaf4211d8ccf85bc5f44f5"
+    },
+    {
+      "path": "private/reference/par/ENDPOINT.md",
+      "bytes": 1257,
+      "sha256": "1532866c0e2d453c039c1e5e704a7d793e3b9704cac83adb09fda13b93ae9171"
+    },
+    {
+      "path": "private/reference/par/READINESS.md",
+      "bytes": 481,
+      "sha256": "d8a49c89463324298c9b1231bce176f50b93a52bc4a0c6859821304f6a5c7045"
+    },
+    {
+      "path": "private/reference/par/SELF-CHECK.md",
+      "bytes": 1027,
+      "sha256": "4946a95a99aaf3af79ce7631d080258d10b7192b0d72354bcff91a19b5658027"
+    },
+    {
+      "path": "private/reference/par/fixture/dialect.mjs",
+      "bytes": 31,
+      "sha256": "74fdec74586a264f810239ea6a15b3ef4a2c06811dc9c4d7a991a909748a9725"
+    },
+    {
+      "path": "private/reference/par/fixture/export.mjs",
+      "bytes": 151,
+      "sha256": "8a0b97b9419ff0eadabc9080c651804aa3e4a542a18a2fbcc5c734ca28fbdb6a"
+    },
+    {
+      "path": "private/reference/par/fixture/export.test.mjs",
+      "bytes": 565,
+      "sha256": "ce246cb770a67108efb20623c6490be4cbf3f2796ef804807bc1f2e9f5731ba3"
+    },
+    {
+      "path": "private/reference/par/workflow/tasks/Export/P1.task",
+      "bytes": 1161,
+      "sha256": "1cd68b5634d39eb261c498101865b6320498d3e57b136a232b66de720ada6fea"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1466,
+      "sha256": "bb8f3069fb008e437be96157e4c89747ec7b38ba6ef180b17cce602ae51bacfd"
+    },
+    {
+      "path": "private/source-pins.json",
+      "bytes": 737,
+      "sha256": "afbb0427da13e7b2e63a4aacacabebce7662245a6ea2ccec7b045771b4abcf49"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 477,
+      "sha256": "6998812ac42d488e5db86a9e236663b2fa9d00da9b49144c8b007a8a216f9cb7"
+    },
+    {
+      "path": "public/fixture/dialect.mjs",
+      "bytes": 31,
+      "sha256": "74fdec74586a264f810239ea6a15b3ef4a2c06811dc9c4d7a991a909748a9725"
+    },
+    {
+      "path": "public/fixture/export.mjs",
+      "bytes": 161,
+      "sha256": "3fb509c0926f6608a34fefd126a1b827af7d3d6848085ad5c65cfd9e1145191b"
+    },
+    {
+      "path": "public/fixture/format.mjs",
+      "bytes": 288,
+      "sha256": "8d4783d5138d1b1f63c39b096bed909feb58afd39affd1f6d8596e33729f7c3d"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 3485,
+      "sha256": "b3e4432e933064230e5e3f720daa2df82c20e306ffd486e2542d5f6f6e60a42f"
+    }
+  ]
+}

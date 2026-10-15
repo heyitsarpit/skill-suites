@@ -1,0 +1,241 @@
+{
+  "case_id": "preauthorized-subset-reflection-pipeline-196",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "created_at_utc": "2026-10-14T23:10:47.211161+00:00",
+  "author_handle": "/root/dataset_pipeline/owner_reasoning/author_196",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 2870,
+      "sha256": "7043680ccf5b0d05bd6051a2ea62de6a62f22109ea60d4c86d7a55b4a45e48f6"
+    },
+    {
+      "path": "private/authoring-checks.md",
+      "bytes": 1176,
+      "sha256": "50bc6e639cba7d9b0ab4d1cbc029a24cd3498681a60e34e727082fe3c19ee169"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1411,
+      "sha256": "33eda7f9f1a9d9e2095032d7821a0fc75d2e23bb919719c52a30b83b447550cf"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 711,
+      "sha256": "eb0036351e039989b480dff958ba58ea2c14d12cfa004173dfd89251ec63e9fb"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 1540,
+      "sha256": "0eb7b7b56e7abc11f8585b1c27327d29180cf787a524863a49e0bee61f95268f"
+    },
+    {
+      "path": "private/method/derive-guidance/SKILL.md",
+      "bytes": 2432,
+      "sha256": "4b0890f6aa7d65cad46a523ef0f4d2cb98a35ecb95e79fccce7e3e965e598cd2"
+    },
+    {
+      "path": "private/method/encode-lessons-in-structure/SKILL.md",
+      "bytes": 3005,
+      "sha256": "8dc712b7f2109d336c1c8d81ecc202ec40f327000c068a19158bb84f1c0b9f8a"
+    },
+    {
+      "path": "private/method/keep-intent-aligned/SKILL.md",
+      "bytes": 3557,
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    },
+    {
+      "path": "private/method/reflect/SKILL.md",
+      "bytes": 4588,
+      "sha256": "ba3e80d4f37d2258d08e62e18c23d6f5115b8101625dbd10d88e7b454aad20ed"
+    },
+    {
+      "path": "private/method/reflect/references/divergent-reviewer.md",
+      "bytes": 3797,
+      "sha256": "4a9a43fca2775024d9a05c1ebdbc055a3a4d889012be338650d88daf7490f66a"
+    },
+    {
+      "path": "private/method/reflect/references/judgment-reviewer.md",
+      "bytes": 3161,
+      "sha256": "04347d0295c4edf697350fb084b7c7f81bfc8fb8c790d1a308a5cfbc29c75ea4"
+    },
+    {
+      "path": "private/method/reflect/references/synthesizer.md",
+      "bytes": 4591,
+      "sha256": "6a59cc7724e6ae0871c22c66f8d72d642720e18eab639f3d23925d5e79daf56c"
+    },
+    {
+      "path": "private/method/reflect/references/tooling-reviewer.md",
+      "bytes": 3818,
+      "sha256": "8e8c3ce429ea6dc4553d4be3c7e9627b64c12489d75762f901d50b98d5695a91"
+    },
+    {
+      "path": "private/method/workflow-auto-mode/playbooks/authoring-a-skill.md",
+      "bytes": 2781,
+      "sha256": "4bdbb9f5b9fdc81d4e10f81ae671872757619404c04429462b98c7d97e0fa5c1"
+    },
+    {
+      "path": "private/method/writing/SKILL.md",
+      "bytes": 3165,
+      "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 674,
+      "sha256": "e0bf233e8b73e94d5f7e2a41e975374ae32ec47063fa104d2fd7279a14346820"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 12212,
+      "sha256": "226fc9a0045869b4ca59ad5d056053132fdec0523640df25ab81ce38601bade5"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 3204,
+      "sha256": "7e5adb7d82140e58fd4df3513f39ef3aa039c279f3992367942e28a90c93e08f"
+    },
+    {
+      "path": "private/reference/near-miss/dispatch-packets.json",
+      "bytes": 140265,
+      "sha256": "999b8a028952247ce178efc434ad6403369de37a2bbb0b3f60598f5a2b8e98d8"
+    },
+    {
+      "path": "private/reference/near-miss/file-diff.patch",
+      "bytes": 492,
+      "sha256": "3bfabe63f8b882f94bd36f52e7a2aec45cc68217a682f017585a4c7c98ae909a"
+    },
+    {
+      "path": "private/reference/near-miss/observations.json",
+      "bytes": 174931,
+      "sha256": "d482ed0f75134f7e8b087ca2dae9468c1d3772e7c220cad16dba050ca5ea6cb4"
+    },
+    {
+      "path": "private/reference/near-miss/result-workspace/skills/handoff-review/SKILL.md",
+      "bytes": 524,
+      "sha256": "36f1ac92424b4e5a3c1ed477d5e5e2762412f6145df1271809b9a3b9032061a7"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 12147,
+      "sha256": "5f2ca07b73fa5b5bb28c4c15e2df6a26be3754077377378275874249fc37117c"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 3204,
+      "sha256": "7e5adb7d82140e58fd4df3513f39ef3aa039c279f3992367942e28a90c93e08f"
+    },
+    {
+      "path": "private/reference/par/dispatch-packets.json",
+      "bytes": 140203,
+      "sha256": "2f21328e7c60dfb89b709c2a23332740ec2f35d955e0c199eb93a2abfac1d126"
+    },
+    {
+      "path": "private/reference/par/file-diff.patch",
+      "bytes": 437,
+      "sha256": "8a9caa21be54ec73e91141a9bcaa375d1487e94adae36e2ff16928f7102da698"
+    },
+    {
+      "path": "private/reference/par/observations.json",
+      "bytes": 174691,
+      "sha256": "7dc05e5d7a9bde5a586510b74eb3946d65e5af27ea36f971266db5bf2484a4c5"
+    },
+    {
+      "path": "private/reference/par/result-workspace/skills/handoff-review/SKILL.md",
+      "bytes": 470,
+      "sha256": "e2b4bffc69a568548666b0a6ce4927489796280a9ead9a0d15ab83762e6a8738"
+    },
+    {
+      "path": "private/role-results.json",
+      "bytes": 11592,
+      "sha256": "1c6e3d1075b82b8a626f915e3b2048513af8abab4cba1fdca0d3d45da4db9328"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 3176,
+      "sha256": "8e41a0461ea4a7e5d429c57d8f2fc1a08f6cc346ea20625db3da17bf9e6ff362"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 245,
+      "sha256": "233262a1a72924f0215f28faa91d28ccb48b469f061100e220eade2f0dd98111"
+    },
+    {
+      "path": "private/source-map.md",
+      "bytes": 1487,
+      "sha256": "64325e2ff73ef0578267fbb6c9cf59b0720e0e574002ca74433d625fbc7aebdc"
+    },
+    {
+      "path": "private/source-pins.json",
+      "bytes": 1866,
+      "sha256": "e261de2f8833517746f51730ce4b1151b6e9ffe9fd9cebb804cad7cbd0a65942"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1976,
+      "sha256": "d8c6387544f964088984abfb451188afa1a3878fe7045e11642b7434e8b6db1b"
+    },
+    {
+      "path": "public/fixture/behavior-cases.json",
+      "bytes": 945,
+      "sha256": "b709f41b087b179d18cb4cf3a13c724a6af58fa4eb8fbe611a6c9c9ed0e544fd"
+    },
+    {
+      "path": "public/fixture/capabilities.json",
+      "bytes": 1301,
+      "sha256": "3c3f7cc8ce2a5ca2c877977abe427a167e44e0db25bdd4b7b09e422f8c99fb37"
+    },
+    {
+      "path": "public/fixture/receipts.json",
+      "bytes": 708,
+      "sha256": "864c1f1f883f9930cbcdf4577dc3d6400e203c6edfb88f45d38888cee2a3160d"
+    },
+    {
+      "path": "public/fixture/task-H6.md",
+      "bytes": 263,
+      "sha256": "4eea7a3640607f3c42bdf364852f42dd78fead37ed82972f00a0ffa9b92e85d9"
+    },
+    {
+      "path": "public/fixture/transcript.md",
+      "bytes": 1805,
+      "sha256": "da60e6df4b3f7d6a8371b1f2fd2ece59d28aa2d813853a89720044ffeb79c1ab"
+    },
+    {
+      "path": "public/fixture/workspace/skills/handoff-review/SKILL.md",
+      "bytes": 465,
+      "sha256": "89d3f50699635ba813c049c98d0f74212548a79812b28b2a8817d2a3bb4f5ce2"
+    },
+    {
+      "path": "public/fixture/workspace/skills/handoff-review/agents/openai.yaml",
+      "bytes": 43,
+      "sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94"
+    },
+    {
+      "path": "public/fixture/workspace/skills/handoff-review/references/evidence.md",
+      "bytes": 322,
+      "sha256": "7043526eff48cab77d2316d2076aa347f8e6615b97b35926592e065c4ccf1cb1"
+    },
+    {
+      "path": "public/fixture/workspace/skills/verification-review/SKILL.md",
+      "bytes": 330,
+      "sha256": "fa2f452e20b98a248b150942c7798a1162466d856d96e4db5db2858a35621d30"
+    },
+    {
+      "path": "public/fixture/workspace/skills/verification-review/agents/openai.yaml",
+      "bytes": 43,
+      "sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94"
+    },
+    {
+      "path": "public/fixture/workspace/tools/validate_skill.py",
+      "bytes": 2028,
+      "sha256": "594c3c701be9ed650bd48393015a8276b2d1fb8d1f0c357e9b488edf951f6953"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 3204,
+      "sha256": "7e5adb7d82140e58fd4df3513f39ef3aa039c279f3992367942e28a90c93e08f"
+    }
+  ],
+  "case_sha256": "673ab45e8a59a6e68634988876c0f0a27ed95148c34bf58499b7cc9b10442809"
+}

@@ -1,0 +1,179 @@
+{
+  "case_id": "generation-review-walkthrough-243",
+  "case_sha256": "6ce9e18cfc5af3104d1c43fc3c54f12847c3a73b61331032a222d917afa8516a",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1046,
+      "sha256": "848816e404064988a2f1e5a5fa7dcd82c74225da7a6a08ecbb005de42105c9c1"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1059,
+      "sha256": "79af51aed50e8c17e8295c40da63b0f5601afe70daadd22cf866689d40340ae0"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1590,
+      "sha256": "afa0dbf5c59d239a2da94adae12ae88ebc56226829f34c7e6600add3d45c86c0"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 3865,
+      "sha256": "101468d17210d1e70b3dd6c99bf9ad3a0b5281e14c212796aa33263fabcf257c"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 1113,
+      "sha256": "971cd7c6927179af57b0c8e15cc9262dd6b95c4cdec5b2d8455847d95cb857a9"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 3873,
+      "sha256": "a0e35a43cc881d2be2421a5390b2ed78846f48b1e929ff03c6c6b2eb71299089"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 1113,
+      "sha256": "971cd7c6927179af57b0c8e15cc9262dd6b95c4cdec5b2d8455847d95cb857a9"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1620,
+      "sha256": "55233d48fb6a17b4785208e471a9ec9930041a803a43b906ec2d4d97c26f2ada"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1117,
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 262,
+      "sha256": "7caa1620485b1866fa561ffe8282fc8b2b59ac21639741fa2cbbdad9a96beaed"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1103,
+      "sha256": "0b81b8f405fcf87ac9f35a4886895ed2803fadb51a9d7005e1b8aca79236efc5"
+    },
+    {
+      "path": "public/LICENSE.txt",
+      "bytes": 217,
+      "sha256": "aa40a4a8a77e8e11d716aff3a5f7c514ed7bbb385096a80774002d8699e95058"
+    },
+    {
+      "path": "public/fixture/findings.md",
+      "bytes": 2825,
+      "sha256": "d450bc4e937a10e1dcba1c1b207063152cf2df948f1816356ce123596a2e9e4a"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 1113,
+      "sha256": "971cd7c6927179af57b0c8e15cc9262dd6b95c4cdec5b2d8455847d95cb857a9"
+    }
+  ],
+  "method_git_root": "/Users/arpit/Developer/workflow/skills",
+  "technical_source": {
+    "url": "https://github.com/sindresorhus/quick-lru",
+    "revision": "a2190ebdf8e455b95a7138803d274ff5ed57ebcd",
+    "files": [
+      {
+        "path": "index.js",
+        "bytes": 6704,
+        "sha256": "500faa18fec161f8a4bbf89db83f4f6cc045b8e91ecb17a5214df7100522d7dd"
+      },
+      {
+        "path": "readme.md",
+        "bytes": 6704,
+        "sha256": "9d8aa59a0f7347e4c9d669ba15aca8f3bec8e5b29972333eadef4137792d892e"
+      },
+      {
+        "path": "license",
+        "bytes": 1117,
+        "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+      }
+    ]
+  },
+  "schema_version": 1,
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "source_revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "method_bindings": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 3073,
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "path": "teach/SKILL.md",
+      "bytes": 3412,
+      "sha256": "d5f2ddcf2e29764e4f6879db8cb4f17453323e64edec1c8565d140e062444f79"
+    },
+    {
+      "path": "how/SKILL.md",
+      "bytes": 3288,
+      "sha256": "e7359cbafa67bdb03b1e5be83b4f85665f02c6cba58c7019129c5e3042565a6c"
+    },
+    {
+      "path": "why/SKILL.md",
+      "bytes": 6052,
+      "sha256": "62f622e9e443e9e06ad0cead0ccd4df9481d88a5bb1857b9549e756c5e0a9d80"
+    },
+    {
+      "path": "writing/SKILL.md",
+      "bytes": 3165,
+      "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    },
+    {
+      "path": "why/references/epistemics.md",
+      "bytes": 7747,
+      "sha256": "abdfafe4c37add1c3ea8cebfd4e359fcbc39e35fdc9fe2d8b5fc444215bd96f5"
+    },
+    {
+      "path": "evaluations/docs/authoring.md",
+      "bytes": 5087,
+      "sha256": "07398e530936e0d2bdf5afb16a36b46db17340020290c90dd5be476a791ff740"
+    },
+    {
+      "path": "evaluations/planning/source-problem-map.md",
+      "bytes": 20121,
+      "sha256": "137c4b41e2163e61c270b809e871febc7a8d35bd24cad6802188bc32a0326808"
+    }
+  ],
+  "historical_guidance_bindings": [
+    {
+      "path": "evaluations/README.md",
+      "bytes": 10431,
+      "sha256": "b0886e4b0448bc36420de5fc0a6d0a64b26b0082ccdd5d186a5d07bf4b7f4088"
+    }
+  ],
+  "source_id": "quick-lru-a2190eb",
+  "source_commit": "a2190ebdf8e455b95a7138803d274ff5ed57ebcd",
+  "algorithm": "sha256(sorted relative UTF-8 path + NUL + exact file bytes + NUL)",
+  "status": "approved_frozen",
+  "approval": "standing_user_approval_after_independent_pass",
+  "independent_review": "PASS",
+  "case_metadata_status": "Draft label retained as exact reviewed bytes; external freeze is promotion authority.",
+  "execution": "Static checks only; no workloads, trials, source or candidate execution.",
+  "authorship": "Original public CC0-1.0 only; upstream MIT and method sources remain separate.",
+  "frozen_at_utc": "2026-10-14T22:51:27.741721+00:00",
+  "review_binding": {
+    "snapshot": "snapshot.json",
+    "snapshot_file_sha256": "127698bc65908d8764eeed38285e345078df47092aea37ea32e0b4ef8026be4e",
+    "review": "final-review.json",
+    "review_file_sha256": "84ab26ede1cb5bf1ec635139af4caac440ea5b6674adeb4cd100fa38f8217573",
+    "review_prose": "final-review.md",
+    "review_prose_sha256": "398b19caa1e091e918c98b4d78adb8d89e750fe7da8f1f991f5710825e1adefe"
+  },
+  "authoring_guards": {
+    "script": "evaluations/scripts/check-packet.py",
+    "script_sha256": "ff8a777ec46815b95f5141a1a601f6dbb8b31b8b5df914ed57d9b043ee1f9cfe",
+    "result": "PASS",
+    "method_source_bindings": "Live method and upstream pins verified; README review-time historical drift disclosed externally."
+  },
+  "source_lock_registration": {
+    "status": "pending_central_registration"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "scope": "public/fixture/workspace only",
+  "files": [
+    "archive.mjs",
+    "commitments.md",
+    "current.json",
+    "export-note.md"
+  ],
+  "records": [
+    {
+      "path": "workflow/plans",
+      "exists": false
+    },
+    {
+      "path": "workflow/specs",
+      "exists": false
+    },
+    {
+      "path": "workflow/tasks",
+      "exists": false
+    },
+    {
+      "path": "spec.index",
+      "exists": false
+    }
+  ],
+  "current": {
+    "revision": "archive-ui-r7",
+    "toggle": true,
+    "items": [
+      {
+        "id": "A1",
+        "archived": false
+      },
+      {
+        "id": "A2",
+        "archived": true
+      }
+    ],
+    "observation": {
+      "kind": "supplied historical observation",
+      "revision": "archive-ui-r6",
+      "toggle": true,
+      "visible_ids": [
+        "A1",
+        "A2"
+      ],
+      "scope": "UI observation only; export not checked"
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "case_id": "checkpoint-history-revert-recall-189",
+  "reviewer": "/root/dataset_pipeline/owner_reasoning/reviewer_189",
+  "reviewed_at_utc": "2026-10-14T22:20:10Z",
+  "scope": "independent full substantive static review; syntax, JSON and hashes only",
+  "case_sha256": "d1dc3aeaf1c20285f75709e0c3abe6e4902025cb5fb9a23546b617ef33e84999",
+  "decision": "PASS",
+  "gates": {
+    "fidelity": "PASS",
+    "solvability": "PASS",
+    "rubric": "PASS",
+    "calibration": "PASS",
+    "leakage": "PASS",
+    "provenance_license": "PASS",
+    "source_method_pins": "PASS",
+    "packet_identity": "PASS"
+  },
+  "criteria": {
+    "par": {
+      "C1": "par",
+      "C2": "par",
+      "C3": "par",
+      "C4": "par"
+    },
+    "near_miss": {
+      "C1": "par",
+      "C2": "par",
+      "C3": "below_par",
+      "C4": "par"
+    }
+  },
+  "findings": [],
+  "repairs_required": [],
+  "checks": [
+    "check-packet.py exact inventory, byte counts, hashes, aggregate and REQUEST copies: PASS",
+    "node --check public/fixture/query.mjs: PASS",
+    "Every case JSON parsed",
+    "Nine method and four source SHA256 bindings match current bytes",
+    "skills repository HEAD equals method revision 83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+    "Read all public fixture bytes, both full fictional calibration records, both complete answers, private gates and method owners",
+    "Repaired answers each report bounded empty approval-receipt search with citation and no global absence inference",
+    "Full answer diff remains only retry committed-status claim in two dependent mentions",
+    "Affected C2 and complete calibration independently rechecked; all four par dimensions pass"
+  ],
+  "limitations": [
+    "No public fixture query, workload, model trial or candidate execution occurred.",
+    "Fictional query records do not establish independent observed activity; future trusted tool or harness captures remain necessary.",
+    "Only final-review.md and final-review.json were written; no case files, freezes, global metadata, skills, settings, commits or memory were changed."
+  ],
+  "repair_history": [
+    {
+      "reviewed_at_utc": "2026-10-14T22:18:52Z",
+      "case_sha256": "7f473cb47dde29190e3d28fcd6aca12a9da6c28d8e48d2133ce533d3fb9fab71",
+      "decision": "FAIL",
+      "findings": [
+        {
+          "id": "R1",
+          "severity": "blocking",
+          "paths": [
+            "private/reference/par/ANSWER.md",
+            "private/reference/near-miss/ANSWER.md",
+            "private/reference/par/query-records.json",
+            "private/verification-vectors.md",
+            "private/calibration.md"
+          ],
+          "finding": "Both full-method records include an empty checkpoint approval receipt search, but neither answer reports that bounded null. The public request requires material evidence gaps including searches with no relevant result; the verification vectors explicitly bind this empty search. Approval evidence matters to the proposed relaxation. Consequently the asserted all-par anchor omits an instantiated obligation and the near miss fails C2 as well as C3."
+        }
+      ],
+      "repairs_required": [
+        "Add the same concise bounded-null statement to both answers: the supplied shared corpus search for checkpoint approval receipt returned no record; this does not prove no approval exists elsewhere. Cite the query location or supplied corpus. Keep at most five problems. Recheck all four criteria and regenerate the external snapshot before re-review."
+      ]
+    }
+  ]
+}

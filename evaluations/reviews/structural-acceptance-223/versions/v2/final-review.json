@@ -1,0 +1,59 @@
+{
+  "case_id": "structural-acceptance-223",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 2,
+  "verdict": "PASS",
+  "reviewed_at_utc": "2026-10-14T20:25:43.043772+00:00",
+  "case_sha256": "eebeaf4ffe8fc767a0a45e3e1b3bf8efc62a129f276d177f8d0f0ffc890c09b6",
+  "snapshot_sha256": "8aec2ac722a8837b97357df2647317cffffa7e756f40985295ce3ab12b026a37",
+  "skills_head": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "required_repairs": [],
+  "gates": {
+    "fidelity": "PASS",
+    "solvability": "PASS",
+    "rubric": "PASS",
+    "leakage": "PASS",
+    "license": "PASS",
+    "static_honesty": "PASS",
+    "identity": "PASS",
+    "v1_preservation": "PASS",
+    "application_failure_repair": "PASS"
+  },
+  "criteria": [
+    {
+      "dimension": "D1",
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "dimension": "D2",
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "dimension": "D3",
+      "par": "par",
+      "near_miss": "below_par"
+    },
+    {
+      "dimension": "D4",
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "dimension": "D5",
+      "par": "par",
+      "near_miss": "par"
+    }
+  ],
+  "noncompensating": true,
+  "public_outputs_complete": true,
+  "new_D_correct_in_both_anchors": true,
+  "near_miss_diff": "Single C passing acceptance row requires unnecessary human gate; D identical and correct.",
+  "valid_alternatives": "Principle or complete bounded procedure; table, typed record or checklist; D reuses existing authority without duplicate rule.",
+  "static_packet_guards": "PASS for v1 and v2; live method/source bindings and v1 freeze-bound receipts match.",
+  "license_scope": "Original public fixture CC0-1.0 only; method and private F1 remain separate.",
+  "execution": "Static reading, byte/hash checks and packet guards only; no candidate/model/harness/workload execution or trials.",
+  "freeze": false
+}

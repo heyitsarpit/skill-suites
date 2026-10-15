@@ -1,0 +1,10 @@
+{
+  "Cedar": {
+    "offline": false,
+    "minutes": 7
+  },
+  "Birch": {
+    "offline": true,
+    "minutes": 11
+  }
+}

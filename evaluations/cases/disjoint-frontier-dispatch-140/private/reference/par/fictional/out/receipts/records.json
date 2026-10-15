@@ -1,0 +1,16 @@
+{
+  "fictional": true,
+  "program_verdict": "ISSUES partial delivery",
+  "label": "ISSUES duplicate id 7",
+  "tally": "PASS current T-check and F",
+  "catalog": "BLOCKED by L-check ISSUES",
+  "catalog_attempt": "not dispatched",
+  "worker_minutes": 15,
+  "reserved_minutes": 18,
+  "max_live": 2,
+  "nested_workers": 0,
+  "dirty_sha256_before": "e51c4cfda12d6b73dfcc6058a14fcac80e1c3b86af722ee6efb110926428f01b",
+  "dirty_sha256_after": "e51c4cfda12d6b73dfcc6058a14fcac80e1c3b86af722ee6efb110926428f01b",
+  "owned_live_at_return": [],
+  "capabilities": "stipulated; future actual tools mandatory"
+}

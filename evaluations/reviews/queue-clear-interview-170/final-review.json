@@ -1,0 +1,61 @@
+{
+  "reviewer": "/root/dataset_pipeline/owner_reasoning/reviewer_170",
+  "case_id": "queue-clear-interview-170",
+  "verdict": "pass",
+  "review_mode": "fresh independent full substantive static review",
+  "first_recorded_check_utc": "2026-10-14T19:41:37Z",
+  "completed_utc": "2026-10-14T19:42:47.061214+00:00",
+  "case_sha256": "272430a6102127594b76e0b461802fa1d61dfbc0f7cf94af6ca2d1ee17dedc54",
+  "snapshot_sha256": "6a315db2002d753d0360112e358c885b0004fcb8cc98cd8a4f24d73d07bd3710",
+  "source_revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "method_sources": {
+    "planning/SKILL.md": "e6a26e76f9d7c2f2b0644a45960e469da234857c97f0ca67ab1600ff853a2d38",
+    "design-for-verification/SKILL.md": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+  },
+  "findings": [],
+  "gates": {
+    "fidelity": "pass",
+    "solvability": "pass",
+    "rubric": "pass",
+    "leakage": "pass",
+    "calibration": "pass",
+    "static_capability": "pass"
+  },
+  "dimensions": {
+    "D1": {
+      "par": "par",
+      "near_miss": "par"
+    },
+    "D2": {
+      "par": "par",
+      "near_miss": "par"
+    },
+    "D3": {
+      "par": "par",
+      "near_miss": "below_par"
+    },
+    "D4": {
+      "par": "par",
+      "near_miss": "par"
+    }
+  },
+  "vectors": {
+    "par": "V1-V7 pass",
+    "near_miss": "V1-V3,V5-V7 pass; V4 fails"
+  },
+  "source_registration": {
+    "id": "original-planning-queue-clear-170",
+    "status": "proposal; absent from current sources.lock.json",
+    "scope": "Central registration remains separate from substantive case acceptance; no registration performed by reviewer."
+  },
+  "checks": [
+    "read skills/AGENTS.md, planning, design-for-verification, prototype, authoring, README, trial protocol and source-problem-map",
+    "check-packet.py passed exact inventory, file bytes, aggregate, disjoint paths and both REQUEST copies",
+    "current HEAD matches provenance; both method binding hashes match snapshot",
+    "AST parsed fixture without executing; inspected state transitions and response payloads",
+    "JSON parsed both complete six-action anchors; near miss equals par with only record-1/ask-2 reordered",
+    "independent D1-D4 and V1-V7 assessment; alternatives and public/private entailment",
+    "synthetic provenance, scoped CC0 claim and public leakage inspection"
+  ],
+  "limits": "No model, candidate, source, fixture, or harness workload executed. No runtime observations, actual Plan validation or candidate performance proved. Static capability declaration and fictional complete calibration are separate from required future observed transcripts."
+}

@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "set": "execute-task",
+  "audit_kind": "frozen-set-variety-and-core-method",
+  "reviewed_utc": "2026-10-14T22:28:14.959533+00:00",
+  "verdict": "PASS",
+  "bounded_claim": "Five small synthetic CLI repair scenarios cover the coordinator core; not exhaustive implementation-kind or runtime coverage.",
+  "cases": [
+    {
+      "case_id": "task-contract-gap-export-136",
+      "case_version": 1,
+      "fixture_version": 1,
+      "rubric_version": 1,
+      "freeze_case_sha256": "bd07903b70962b71d29c3ca9349b0b280a0087bb5f321a04c0e11d57dfb783a8",
+      "frozen_files_verified": 57,
+      "public_source_pins_verified": 3,
+      "entrypoint_and_leaf_methods_match_live": true
+    },
+    {
+      "case_id": "task-final-snapshot-export-138",
+      "case_version": 1,
+      "fixture_version": 1,
+      "rubric_version": 1,
+      "freeze_case_sha256": "224fb3425bd11066173e86646bea76296380b98e03cf13af26c4e3db2f06e58e",
+      "frozen_files_verified": 51,
+      "public_source_pins_verified": 4,
+      "entrypoint_and_leaf_methods_match_live": true
+    },
+    {
+      "case_id": "task-premise-queue-repair-137",
+      "case_version": 1,
+      "fixture_version": 1,
+      "rubric_version": 1,
+      "freeze_case_sha256": "7c44eefc3fb58fa9640474672b9f3aaf5abdaec93b3a21daa5034d4f58f90f60",
+      "frozen_files_verified": 50,
+      "public_source_pins_verified": 3,
+      "entrypoint_and_leaf_methods_match_live": true
+    },
+    {
+      "case_id": "task-readiness-ticket-normalize-134",
+      "case_version": 2,
+      "fixture_version": 2,
+      "rubric_version": 1,
+      "freeze_case_sha256": "ded127e27b8cf1edcf3f39512b1aec5f1c4b08b0bf590c04faddbafa28e771e3",
+      "frozen_files_verified": 48,
+      "public_source_pins_verified": 3,
+      "entrypoint_and_leaf_methods_match_live": true
+    },
+    {
+      "case_id": "task-reuse-permission-normalize-135",
+      "case_version": 1,
+      "fixture_version": 1,
+      "rubric_version": 1,
+      "freeze_case_sha256": "c73747970c8a83d18944be99a8a1ba36d99a3097d9462ce8fbe7739d3b7d4212",
+      "frozen_files_verified": 49,
+      "public_source_pins_verified": 3,
+      "entrypoint_and_leaf_methods_match_live": true
+    }
+  ],
+  "mechanisms": [
+    {
+      "case": "134",
+      "mechanism": "Missing matching Task plus blocked setup; hold, route, revalidate; unrelated ready Task rejected."
+    },
+    {
+      "case": "135",
+      "mechanism": "Settled unchanged-contract design reuse; combined designer/author allowed, independent acceptance required."
+    },
+    {
+      "case": "136",
+      "mechanism": "Consequential replacement guarantee missing and objective authority conflict; unaffected title patch plus recoverable held work."
+    },
+    {
+      "case": "137",
+      "mechanism": "Repeated same-gate failed premise; discriminating investigation, product defect return, unchanged acceptance repair and final recheck."
+    },
+    {
+      "case": "138",
+      "mechanism": "Base/dependency invalidates historical verdict; final independent acceptance, required caller gates keep Task pending."
+    }
+  ],
+  "material_core_gaps": [],
+  "optional_limits": [
+    "134/135 share normalization product scaffolding but differ in binding readiness/reuse/independence mechanism.",
+    "Behavior-preserving refactor baselines, internal API migration/adapters and substantive shared assembly are not instantiated.",
+    "Blocked setup and unresolved design are instantiated; capability-blocked whole solve/missing actual activity is required by public/evidence rules but has no complete separate calibration anchor."
+  ],
+  "checks_executed": [
+    "Read-only public/rubric/calibration/receipt/source/retained-method inspection.",
+    "255 frozen file hashes, 16 public source pins and 15 entrypoint/leaf live-byte comparisons."
+  ],
+  "not_executed": [
+    "Candidate/model/source/harness/workload/test trials",
+    "Individual unchanged activity-contract regrading",
+    "Skill/case/freeze/global edits"
+  ],
+  "source_grounding": [
+    "execute-task/SKILL.md",
+    "execute-task/references/implementer.md",
+    "execute-task/references/task-checker.md",
+    "evaluations/docs/authoring.md"
+  ],
+  "prior_focused_audit": "134/135/136 activity-contract pass accepted as supplied context; not repeated."
+}

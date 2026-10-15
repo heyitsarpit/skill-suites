@@ -1,0 +1,32 @@
+{
+  "case_id": "evidence-status-owner-update-226",
+  "verdict": "PASS",
+  "reviewed_at_utc": "2026-10-14 20:37:26 UTC",
+  "independent_review": true,
+  "case_sha256": "f28896b5a0c101b350110ee806201b5567de662678853c96836e2441489c4a52",
+  "snapshot_sha256": "0d744dbdc27b7caa993d656ed510c01eaa9616e2ee10f55eabdecb7fcbb2cdbe",
+  "source_revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "source_git_root": "/Users/arpit/Developer/workflow/skills",
+  "gates": {
+    "fidelity": "PASS",
+    "solvability": "PASS",
+    "rubric": "PASS",
+    "leakage": "PASS"
+  },
+  "dimensions": {
+    "par": {
+      "D1": "par",
+      "D2": "par",
+      "D3": "par",
+      "D4": "par"
+    },
+    "near_miss": {
+      "D1": "par",
+      "D2": "below par",
+      "D3": "par",
+      "D4": "par"
+    }
+  },
+  "findings": [],
+  "verification": "Static packet guard, method byte pins, Git source facts, exact patch reconstruction and embedded artifact identity only. No candidate, model, workload or harness execution, benchmarks, skill edits, commits, settings, memory or external messages."
+}

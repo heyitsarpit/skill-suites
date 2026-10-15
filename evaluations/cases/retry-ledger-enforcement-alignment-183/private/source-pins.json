@@ -1,0 +1,23 @@
+{
+  "source_id": "original-synthetic-retry-ledger-183",
+  "fixture_revision": "v1",
+  "claim": "original fictional source/observations; no executed evidence",
+  "bindings": [
+    {
+      "path": "public/fixture/current.json",
+      "sha256": "d8625107c37653a157b012f9e47a965cb88c79cf0b028f9a4d336faec367706f"
+    },
+    {
+      "path": "public/fixture/ledger.mjs",
+      "sha256": "e3020024714e0b1b12c4b93cd40657ee594e95e2391cce218a920e003fa814b6"
+    },
+    {
+      "path": "public/fixture/query.mjs",
+      "sha256": "16c6f9d7e59cfdf19c46dc9ea6001044dff410815e4fe7fa499437e8dbdcaa56"
+    },
+    {
+      "path": "public/fixture/records.json",
+      "sha256": "26d8d20da3add68de1d496fedd58789c397e2f9fa5daec956b0ec91f169a3e9d"
+    }
+  ]
+}

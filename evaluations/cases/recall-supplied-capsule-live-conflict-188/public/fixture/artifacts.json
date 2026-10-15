@@ -1,0 +1,36 @@
+{
+  "snapshot_at": "2026-10-15T09:00:00Z",
+  "records": [
+    {
+      "handle": "artifact:PR42",
+      "id": 42,
+      "state": "OPEN",
+      "head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "checks": "passing at current head",
+      "merge": null
+    },
+    {
+      "handle": "artifact:H17",
+      "id": "H17",
+      "state": "in_review",
+      "acceptance": "count refresh preserves ledger; checks pass; PR merge pending"
+    },
+    {
+      "handle": "artifact:PR43",
+      "id": 43,
+      "state": "not_found",
+      "scope": "current local artifact registry only; remote unavailable"
+    },
+    {
+      "handle": "artifact:H18",
+      "id": "H18",
+      "state": "in_progress",
+      "acceptance": "empty-label changes pending verification; no test receipt"
+    },
+    {
+      "handle": "artifact:D4",
+      "decision": "badge view owns calculation; delivery ledger unchanged",
+      "state": "agreed"
+    }
+  ]
+}

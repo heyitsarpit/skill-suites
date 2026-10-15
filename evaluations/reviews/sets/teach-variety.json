@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "skill": "teach",
+  "review_kind": "static_set_variety_core_method_audit",
+  "verdict": "bounded_pass",
+  "scope": "Frozen 242-246; set variety and core method only, no individual regrading.",
+  "selected_cases": [
+    {
+      "case_id": "concurrency-versus-rate-teach-242",
+      "selected_path": "evaluations/cases/concurrency-versus-rate-teach-242",
+      "freeze_path": "evaluations/reviews/concurrency-versus-rate-teach-242/freeze.json",
+      "review_path": "evaluations/reviews/concurrency-versus-rate-teach-242/final-review.md",
+      "case_sha256": "501a4e9683567fa30d5dc329d0d73099113440a1683419f11202ae661d840a3f",
+      "matches_freeze": true,
+      "core_method_pins_match": true,
+      "mechanism": "Promise-held reservation versus time-based admission."
+    },
+    {
+      "case_id": "generation-review-walkthrough-243",
+      "selected_path": "evaluations/cases/generation-review-walkthrough-243",
+      "freeze_path": "evaluations/reviews/generation-review-walkthrough-243/freeze.json",
+      "review_path": "evaluations/reviews/generation-review-walkthrough-243/final-review.md",
+      "case_sha256": "6ce9e18cfc5af3104d1c43fc3c54f12847c3a73b61331032a222d917afa8516a",
+      "matches_freeze": true,
+      "core_method_pins_match": true,
+      "mechanism": "Generation rotation/promotion/shadowing versus strict LRU and physical retention."
+    },
+    {
+      "case_id": "teach-shared-work-cache-244",
+      "selected_path": "evaluations/cases/teach-shared-work-cache-244",
+      "freeze_path": "evaluations/reviews/teach-shared-work-cache-244/freeze.json",
+      "review_path": "evaluations/reviews/teach-shared-work-cache-244/final-review.md",
+      "case_sha256": "ae17d8dfcf9f2bc45c4289dda2ece0dd73d067c75e5e9ded99017d515ff8eacd",
+      "matches_freeze": true,
+      "core_method_pins_match": true,
+      "mechanism": "Shared owner/waiter work, ready window and intended retirement conflict."
+    },
+    {
+      "case_id": "byte-search-reader-depth-245",
+      "selected_path": "evaluations/cases/byte-search-reader-depth-245",
+      "freeze_path": "evaluations/reviews/byte-search-reader-depth-245/freeze.json",
+      "review_path": "evaluations/reviews/byte-search-reader-depth-245/final-review.md",
+      "case_sha256": "4e3a78547d65e94f5847b9f3bb69c66f956f955d0778471667380435c48df4e1",
+      "matches_freeze": true,
+      "core_method_pins_match": true,
+      "mechanism": "Numeric byte equality versus Unicode decoding and byte boundaries."
+    },
+    {
+      "case_id": "block-codec-framed-stream-teach-246",
+      "selected_path": "evaluations/cases/block-codec-framed-stream-teach-246",
+      "freeze_path": "evaluations/reviews/block-codec-framed-stream-teach-246/freeze.json",
+      "review_path": "evaluations/reviews/block-codec-framed-stream-teach-246/final-review.md",
+      "case_sha256": "bfec1bc2086a7f088d70d3fa752add53dd275ba3ccb15eaa0ea967e0cbdec32b",
+      "matches_freeze": true,
+      "core_method_pins_match": true,
+      "mechanism": "Block/frame boundary, incremental window, checksum failure and state reset."
+    }
+  ],
+  "coverage": {
+    "human_explanation": "All require explanation itself with plain definition, concrete mechanism and evidenced rationale.",
+    "pace": "242 smallest complete answer/natural stop; 243/244/246 one-shot walkthrough; 245 follows latest reader correction to deeper binary-caller account.",
+    "reuse": "All reuse bounded supplied how/why evidence; direct, inferred and unknown rationale remain distinct.",
+    "visuals": "242/245 need no figure; 243 optional staged diagrams; 244 overlap/later flow; 246 required three-stage block/framing/return diagrams. Functional text artifacts supplied.",
+    "conflict_gap": "244 preserves approved Spec/current code conflict without selecting redesign; 243-246 retain missing motive and unmeasured performance.",
+    "public_entailment": "Requests, fixtures, rubrics, par anchors, provenance and final reviews inspected. Core expectations are public, original synthetic adaptations explicit, upstream provenance separate. No material private-only obligation found."
+  },
+  "material_absent_core_branches": [],
+  "successor_targets": [],
+  "optional_limits": [
+    "Supplied findings do not prove fresh how/why exploration or actual agent activity.",
+    "245 continuation is a fixed transcript, not a live multi-turn trial.",
+    "Visuals statically inspected; no screenshot rendering or runtime accessibility proof.",
+    "No model, candidate, harness, source workload, fixture program, benchmark or trial ran; hashes establish identity only.",
+    "Software-only domains; broader teaching/independently chosen visuals extend coverage, not repair a demonstrated core gap."
+  ],
+  "writes": [
+    "evaluations/reviews/sets/teach-variety.md",
+    "evaluations/reviews/sets/teach-variety.json"
+  ],
+  "frozen_bytes_untouched": true,
+  "central_metadata_writer": "central_records",
+  "registration_limit": "246 exact freeze inspected; central registration belongs to central_records."
+}

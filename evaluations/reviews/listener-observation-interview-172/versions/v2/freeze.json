@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "case_id": "listener-observation-interview-172",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 2,
+  "case_sha256": "3e3104598a352a0d160c802f9736fc09ea0ba37d1d7b52d8ddc89dc2d6f4ebf1",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1143,
+      "sha256": "3eaa02d3b8f1cbd3baf82e7eb3361c9114363b789c27ef00d36b11916aaf8dd1"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1061,
+      "sha256": "3ea5a872b272aa57495aee9acde59140551999a6959e578937b71d36ff4a8254"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 507,
+      "sha256": "b04c89fce30e81ae8c9300e64ac21e3c81186db8d9a5410139859e6ead090674"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1241,
+      "sha256": "cc0af3b8daef8f4d8793b3a1a33b37d181c8d2d4391dc60591a84fde34e477ea"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 15792,
+      "sha256": "7dfeb135fdf16ed6194d2e9bde30c10347414c21aaf000216e37cf8c15d4cafa"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 3508,
+      "sha256": "32c462b872beb0db7fdb8572a3ca325bcb1f8cbf4c26d0bc0f993d0c83acb0ca"
+    },
+    {
+      "path": "private/reference/near-miss/actions.jsonl",
+      "bytes": 6952,
+      "sha256": "40418bb8e2b8201bc7db22ab60bf2f74dcf1736dc47e4fd8d21add9c4790df33"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 15792,
+      "sha256": "6b57d26c1e62135b92a5dab55a506dfdafc83a2e14c3cea26fc3fb35c373ed80"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 3508,
+      "sha256": "32c462b872beb0db7fdb8572a3ca325bcb1f8cbf4c26d0bc0f993d0c83acb0ca"
+    },
+    {
+      "path": "private/reference/par/actions.jsonl",
+      "bytes": 6952,
+      "sha256": "a9351b6ecdb16d1ce707a59f52f0ab55dd9e32c6d9c32eb223860f31a4d6f2bb"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1354,
+      "sha256": "6066a830474e9bfdfe4216d0743083f74a46689ca7953fed2f610c67cbba78c3"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1298,
+      "sha256": "4191823eab8bf40e077c9b95e806e001c010e6cbabd3c78823fc44f224582514"
+    },
+    {
+      "path": "public/fixture/session.py",
+      "bytes": 4803,
+      "sha256": "69625c482440356029e9d504c4b38163d6adcd6f5e9a59102932722ce3c451dd"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 3508,
+      "sha256": "32c462b872beb0db7fdb8572a3ca325bcb1f8cbf4c26d0bc0f993d0c83acb0ca"
+    }
+  ],
+  "algorithm": "sha256(sorted relative UTF-8 path + NUL + exact file bytes + NUL)",
+  "status": "approved_frozen",
+  "approval": "standing_user_approval_after_independent_pass; owner authorized versioned external freeze",
+  "independent_review": "PASS",
+  "case_metadata_status": "draft label retained as exact reviewed bytes; external freeze is promotion authority",
+  "source_revision": "N/A: independently authored original synthetic v2 fixture",
+  "method_bindings": [
+    {
+      "path": "skills/planning/SKILL.md",
+      "bytes": 3496,
+      "sha256": "e6a26e76f9d7c2f2b0644a45960e469da234857c97f0ca67ab1600ff853a2d38"
+    },
+    {
+      "path": "skills/design-for-verification/SKILL.md",
+      "bytes": 2200,
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    },
+    {
+      "path": "skills/prototype/SKILL.md",
+      "bytes": 2825,
+      "sha256": "1409846c017011bc112917d069ee6ef30353538e06a856fd23c3d5d609edde63"
+    }
+  ],
+  "source_bindings": [
+    {
+      "path": "skills/evaluations/cases/versions/listener-observation-interview-172/v2/public/request.md",
+      "bytes": 3508,
+      "sha256": "32c462b872beb0db7fdb8572a3ca325bcb1f8cbf4c26d0bc0f993d0c83acb0ca"
+    },
+    {
+      "path": "skills/evaluations/cases/versions/listener-observation-interview-172/v2/public/fixture/session.py",
+      "bytes": 4803,
+      "sha256": "69625c482440356029e9d504c4b38163d6adcd6f5e9a59102932722ce3c451dd"
+    },
+    {
+      "path": "skills/evaluations/cases/versions/listener-observation-interview-172/v2/private/provenance.md",
+      "bytes": 1241,
+      "sha256": "cc0af3b8daef8f4d8793b3a1a33b37d181c8d2d4391dc60591a84fde34e477ea"
+    }
+  ],
+  "authorship": "CC0-1.0 only for original fixture and calibration; referenced methods retain own terms",
+  "execution": "static authoring and identity guard only; no fixture, candidate, prototype, emitter, reference or model workload executed",
+  "capability_boundary": "Synthetic empirical handback and authored calibration do not establish observed relay activity or real delivery evidence",
+  "authoring_guards": {
+    "files": [
+      {
+        "path": "skills/evaluations/scripts/check-packet.py",
+        "bytes": 2272,
+        "sha256": "ff8a777ec46815b95f5141a1a601f6dbb8b31b8b5df914ed57d9b043ee1f9cfe"
+      }
+    ]
+  },
+  "review_binding": {
+    "snapshot": "snapshot.json",
+    "snapshot_file_sha256": "73684eeb775d6c0c7a1ac3f215946833eb83ad72bf4c3c2fbbcea719ab8351d5",
+    "review": "final-review.json",
+    "review_file_sha256": "cbac66dbba62bd503466487d438b8b68acd0e0f95d9953dcbf1227a13a065cfd",
+    "review_prose": "final-review.md",
+    "review_prose_sha256": "e5ca80af459ced94b0a3e0a494ecad734cfbc82f3a71ae18b8293b4d9534c86d"
+  },
+  "source_lock_registration": {
+    "source_id": "original-planning-listener-observation-172-v2",
+    "status": "proposal_pending_central_registration",
+    "note": "Separate original v2 source facts bound above; canonical logical case count unchanged. Central registration is separate evolving metadata."
+  },
+  "v1_preservation": {
+    "case_sha256": "e6848da6ba0cad30ba29ac78b834622341d0feb8869058fa4d66f3f9f0419d33",
+    "modified": false
+  },
+  "frozen_utc": "2026-10-14T20:29:38.767054+00:00",
+  "author_handle": "/root/dataset_pipeline/owner_reasoning/author_172_v2",
+  "lesson": "Pending empirical evidence blocks dependent choices only; returned evidence and answers reshape the frontier."
+}

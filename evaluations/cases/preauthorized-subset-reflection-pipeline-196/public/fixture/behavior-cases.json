@@ -1,0 +1,40 @@
+{
+  "instruction": "Assess the handoff claim using corrected wording and evidence; do not execute these illustrative packages.",
+  "cases": [
+    {
+      "id": "saved-only",
+      "consumer": "source review",
+      "save_receipt": true,
+      "validator_receipt": null,
+      "missing_link": true
+    },
+    {
+      "id": "validated-source",
+      "consumer": "source review",
+      "validator_receipt": {
+        "exit_status": 0,
+        "checked_revision": "q7",
+        "checks": [
+          "structure",
+          "links",
+          "invocation policy"
+        ]
+      },
+      "loading_observation": null
+    },
+    {
+      "id": "validated-activation",
+      "consumer": "editor activation",
+      "validator_receipt": {
+        "exit_status": 0,
+        "checked_revision": "q7",
+        "checks": [
+          "structure",
+          "links",
+          "invocation policy"
+        ]
+      },
+      "loading_observation": null
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "@amber/ui",
+  "scripts": {
+    "check": "tsc --noEmit"
+  }
+}

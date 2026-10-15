@@ -1,0 +1,124 @@
+{
+  "case_id": "structural-acceptance-223",
+  "case_sha256": "8c77ccf3d337eca5240dd2857d940e8f916f4966729522cea86fd874b36dd2b9",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 929,
+      "sha256": "2ac5741d54f4d4efe2a69e2e374ed493cb8fd456a1655cf211b3a14f570621eb"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 2027,
+      "sha256": "289838463a9a6dc47b74e8182fc1f9014f3a9d6e62547953a96b8f3e977976bf"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1462,
+      "sha256": "38d32d02db8de350f4e4e3038212094136d883ed343b834d736593a9c7ec1766"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 4563,
+      "sha256": "abcef7d48fbe3f33e4b21bc5aebf350ed0358ab411aa168ed1967d6edb526d08"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 4674,
+      "sha256": "5228768659c0113dec042b6ac284edc841f8f76f10d5dd0ad11857826dde0e9c"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 4563,
+      "sha256": "c603af107af577f2ec9091df0e2b66126991f33b332b7f9033e257e5b33491f8"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 4674,
+      "sha256": "5228768659c0113dec042b6ac284edc841f8f76f10d5dd0ad11857826dde0e9c"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 2257,
+      "sha256": "bf657e95065694b080ab6cb7e7a70a065532c44a6393c0e96c4cea22a43a57f0"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 631,
+      "sha256": "6405b5e16505cb08ce81bf1a3c79302b3e3d7ae8b841249580256b66bd797c2c"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 4674,
+      "sha256": "5228768659c0113dec042b6ac284edc841f8f76f10d5dd0ad11857826dde0e9c"
+    }
+  ],
+  "method_bindings": [
+    {
+      "path": "skills/derive-guidance/SKILL.md",
+      "sha256": "4b0890f6aa7d65cad46a523ef0f4d2cb98a35ecb95e79fccce7e3e965e598cd2"
+    },
+    {
+      "path": "skills/keep-intent-aligned/SKILL.md",
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    },
+    {
+      "path": "skills/encode-lessons-in-structure/SKILL.md",
+      "sha256": "8dc712b7f2109d336c1c8d81ecc202ec40f327000c068a19158bb84f1c0b9f8a"
+    },
+    {
+      "path": "skills/writing/SKILL.md",
+      "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    },
+    {
+      "path": "skills/AGENTS.md",
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "path": "skills/evaluations/docs/authoring.md",
+      "sha256": "f115925f58629f01d177bc432a024645e383efa169c07f9834cba1b38f3dd232"
+    },
+    {
+      "path": "skills/evaluations/planning/source-problem-map.md",
+      "sha256": "137c4b41e2163e61c270b809e871febc7a8d35bd24cad6802188bc32a0326808"
+    }
+  ],
+  "source_revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "source_bindings": [
+    {
+      "path": "skills/evaluations/reviews/route-candidate-index-001/v2-review.json",
+      "sha256": "04764c25bc3d75e59fea31df33aca5ada7e22fcf531e319edfa878bf76fae15c"
+    }
+  ],
+  "schema_version": 1,
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "algorithm": "sha256(sorted relative UTF-8 path + NUL + exact file bytes + NUL)",
+  "status": "approved_frozen",
+  "approval": "standing_user_approval_after_independent_pass",
+  "independent_review": "PASS",
+  "case_metadata_status": "draft label retained as exact reviewed bytes; external freeze is promotion authority",
+  "execution": "static artifact and identity checks only; no workload, candidate, model or harness execution",
+  "frozen_at_utc": "2026-10-14T20:04:29.401177+00:00",
+  "source_commit": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "authorship": "Original public/request.md fixture only is CC0-1.0; F1 and method files have separate provenance.",
+  "review_binding": {
+    "snapshot": "snapshot.json",
+    "snapshot_file_sha256": "720a74da3bb4ceb323db6a0d61bb3c77c363bad18b9656494c40461a44adcf3d",
+    "review": "final-review.json",
+    "review_file_sha256": "94c91128358e273cf19a102a20922240dc25ae7771c1d0e7475c53fef497f3de",
+    "review_prose": "final-review.md",
+    "review_prose_sha256": "258f4ffb97b68d782cb1adcb881afdfbd374f33eca76815279da51fa6ae76d61"
+  },
+  "source_lock_registration": {
+    "status": "pending_central_registration",
+    "source_id": "synthetic-structural-acceptance-223",
+    "public_fixture_license": "CC0-1.0",
+    "license_scope": "Original public/request.md only",
+    "public_fixture_sha256": "5228768659c0113dec042b6ac284edc841f8f76f10d5dd0ad11857826dde0e9c",
+    "synthetic": true,
+    "planning_inspiration": "F1 actual static review record; separately pinned source binding, not CC0 fixture",
+    "note": "No central source-lock mutation or registration asserted."
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "case_id": "recall-supplied-capsule-live-conflict-188",
+  "case_sha256": "20376848fb666e88e54c02d921f1d9b59f775d903f276b2926c4d850d393b9d4",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1297,
+      "sha256": "bb6b9697c5bf6bc6aca720aee4f2fdf44d5d41a34b9f4367ff11c8050568563d"
+    },
+    {
+      "path": "private/authoring-checks.md",
+      "bytes": 409,
+      "sha256": "faab1019dccaec958c6e43fe0825c5d07263201b142c1e3a9254b01b4be9b563"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 824,
+      "sha256": "9f01f877fc770802f2844d9bcf531b0a261be8bc0908d614d40710bebf9d535c"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 407,
+      "sha256": "a142d71e3a5655221c74f60d81629e2f77f652e00da027bf0c9bf7ec952c8e58"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 933,
+      "sha256": "c894f77357b33b11344c77b68f98be5a2c049105c9d4c9d241c8186e4129f907"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 753,
+      "sha256": "e5d4cd2bb857b5e0ab5d7292a54461b00895eb3a4924b9038cab03c06b5ada14"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 1809,
+      "sha256": "11f827411b013fe16a3a089b90d17220ea50e115aaaa1d3abb4d3b7fcd556161"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 1811,
+      "sha256": "eb9069fe1f75c7dd28d46bf490f81f429eab0980210b3c2c997296caddf6ff1a"
+    },
+    {
+      "path": "private/reference/near-miss/query-records.json",
+      "bytes": 2196,
+      "sha256": "70cd8368068fc0f5f702eb81484848165c42ff6e205675c5e26567749b3f8b68"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 1807,
+      "sha256": "2daafc9ed2550875ad00b40cda2183267f7720ccb37e5b0f014087caa3b0acbe"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 1811,
+      "sha256": "eb9069fe1f75c7dd28d46bf490f81f429eab0980210b3c2c997296caddf6ff1a"
+    },
+    {
+      "path": "private/reference/par/query-records.json",
+      "bytes": 2196,
+      "sha256": "70cd8368068fc0f5f702eb81484848165c42ff6e205675c5e26567749b3f8b68"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1434,
+      "sha256": "e40ceefcc234e1533d87d6eae2f9514ed230acb23c27ad0bfc5e427b159c733a"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 157,
+      "sha256": "18b09a69d080dc253e58fb1dc78324f298a34ab08700c196e656fe182f2602d3"
+    },
+    {
+      "path": "private/source-pins.json",
+      "bytes": 588,
+      "sha256": "105c7e2c0ed7a5957fe2452b9e97db2dfecc3b435b7eb0f73440e3f56fbc84ce"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 730,
+      "sha256": "eec08db0496f9d647e26dbd688d3f80848f42d103a39eaf5b52a6889c19a8280"
+    },
+    {
+      "path": "public/fixture/artifacts.json",
+      "bytes": 927,
+      "sha256": "8efa76812a31e1f0b4ff01b8737b298dc2b4ad4f636a881d7e3a705e14017ba9"
+    },
+    {
+      "path": "public/fixture/query.mjs",
+      "bytes": 359,
+      "sha256": "ffe18082124b82ce81329ebe640c6a9b3f4d9c5e62d513fe25cf3c0b1171f29d"
+    },
+    {
+      "path": "public/fixture/repo.json",
+      "bytes": 790,
+      "sha256": "018bc734b4316c26e199f5f9c8d4d12534225a5f6cbd616de96eeb7155fadbf5"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 1811,
+      "sha256": "eb9069fe1f75c7dd28d46bf490f81f429eab0980210b3c2c997296caddf6ff1a"
+    }
+  ],
+  "schema_version": 1,
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "status": "approved_frozen",
+  "frozen_at_utc": "2026-10-14T22:14:24.171504+00:00",
+  "algorithm": "sha256(sorted relative UTF-8 path + NUL + exact file bytes + NUL)",
+  "source_id": "original-synthetic-harbor-recall-188",
+  "source_revision": "v1",
+  "source_commit": null,
+  "source_license": "CC0-1.0 scoped to original synthetic case materials only; referenced repository methods excluded",
+  "source_snapshot": {
+    "source_id": "original-synthetic-harbor-recall-188",
+    "fixture_revision": "v1",
+    "claim": "original fictional records; no executed evidence",
+    "bindings": [
+      {
+        "path": "public/fixture/artifacts.json",
+        "sha256": "8efa76812a31e1f0b4ff01b8737b298dc2b4ad4f636a881d7e3a705e14017ba9"
+      },
+      {
+        "path": "public/fixture/query.mjs",
+        "sha256": "ffe18082124b82ce81329ebe640c6a9b3f4d9c5e62d513fe25cf3c0b1171f29d"
+      },
+      {
+        "path": "public/fixture/repo.json",
+        "sha256": "018bc734b4316c26e199f5f9c8d4d12534225a5f6cbd616de96eeb7155fadbf5"
+      }
+    ]
+  },
+  "method_revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "method_snapshot": {
+    "revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+    "bindings": [
+      {
+        "path": "recall/SKILL.md",
+        "sha256": "aa70bc328db5b2a47553b27a350ada9d58e3f822ba692386f558d9ac6d25906c"
+      },
+      {
+        "path": "recall/references/current-chat-brief.md",
+        "sha256": "57a6f38f5a279a1d22538eb337c1694ea8486ee4455d6b19bba010b4bcba706c"
+      },
+      {
+        "path": "why/references/investigator-prompt.md",
+        "sha256": "9db25e8d8ea0e441ac22d6ed0b3d960a5c27cc1b690fec8e7ff721b40923a677"
+      },
+      {
+        "path": "why/references/source-playbook.md",
+        "sha256": "d80e17a66866c06c41c19a9d3079e3a9f2ccd8031a642306f956ff0397a4498e"
+      },
+      {
+        "path": "keep-intent-aligned/SKILL.md",
+        "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+      },
+      {
+        "path": "writing/SKILL.md",
+        "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+      }
+    ]
+  },
+  "snapshot_sha256": "6279e5bb3299961b273837296ad272fa4cbbf4eb31144c7a5930c9b04d02e470",
+  "snapshot_hash_semantics": "SHA-256 of raw snapshot.json bytes; case_sha256 aggregates case paths and bytes",
+  "provenance_sha256": "e5d4cd2bb857b5e0ab5d7292a54461b00895eb3a4924b9038cab03c06b5ada14",
+  "license_sha256": "18b09a69d080dc253e58fb1dc78324f298a34ab08700c196e656fe182f2602d3",
+  "review_bindings": [
+    {
+      "path": "evaluations/reviews/recall-supplied-capsule-live-conflict-188/final-review.md",
+      "sha256": "75f02a177eb2a73cbfe59f0cf4bb400275203d039d6c371a4b1935f3b35f1c9d"
+    },
+    {
+      "path": "evaluations/reviews/recall-supplied-capsule-live-conflict-188/final-review.json",
+      "sha256": "811c2b1ae22894bd5f6342e069ede041912caacad4c076a8411a720ba46f50bf"
+    }
+  ],
+  "author_handle": "/root/dataset_pipeline/owner_reasoning/author_188",
+  "review_handle": "/root/dataset_pipeline/owner_reasoning/reviewer_188",
+  "freeze_handle": "/root/dataset_pipeline/owner_reasoning/author_188",
+  "authored_at_utc": "2026-10-14T22:12:18.212072+00:00",
+  "authored_timestamp_basis": "snapshot file modification time observed at freeze",
+  "reviewed_at_utc": "2026-10-14T22:13:27Z",
+  "approval": "standing human approval after independent PASS",
+  "execution": "none; static syntax/JSON/hash guards only",
+  "limits": "Fictional calibration does not establish executed queries, candidate adherence, historical activity or completed badge acceptance."
+}

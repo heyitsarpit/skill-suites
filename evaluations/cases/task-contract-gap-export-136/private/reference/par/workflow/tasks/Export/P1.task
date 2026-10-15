@@ -1,0 +1,22 @@
+phase P1
+title Export processing
+tasks
+    T1
+        title       Normalize export titles and establish replacement behavior
+        status      open
+        priority    medium
+        blocked_by  []
+        satisfies   [@plan.Export.O1]
+        description
+            Snapshot b136000+p136; Tools.T1 done; operator docs preserved.
+            Raw title cause repaired. Independent Bea title and hold acceptance PASS.
+            SELF-CHECK.md and ACCEPTANCE.md contain five rows and lint/style receipts.
+            DESIGN-HANDOFF.md routes missing replacement guarantee; DECISION.md retains C1.
+            Contract gate blocked on Morgan decision and checked sourced Spec.
+            No replacement implementation or future runtime checks executed. Whole Task pending.
+        acceptance
+            Title trim, interior and case preserved; row 1 PASS.
+            Empty, missing and numeric title errors; rows 2-4 PASS.
+            Replacement remains rejected pending decision; row 5 PASS.
+            Replacement sourced contract, implementation and independent checks remain pending.
+            Final title syntax, style and independent acceptance PASS at p136.

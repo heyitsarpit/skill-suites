@@ -1,0 +1,30 @@
+{
+  "source_id": "original-synthetic-cinder-reflect-195",
+  "revision": "v1",
+  "bindings": [
+    {
+      "path": "public/fixture/archive-owner.md",
+      "sha256": "a367d5e49c21276126103c7ed3421a73183b5e9daf1a7fc1cf950c71df4a86eb"
+    },
+    {
+      "path": "public/fixture/capabilities.json",
+      "sha256": "e75da7625b12b265902dc79a26f0e75873b0f8c8e898222f15fd394393ed0a5a"
+    },
+    {
+      "path": "public/fixture/requests.json",
+      "sha256": "a78b9026b669cf5bcce2578f3bed1f992142c6ec98cf74fdc8474d311c96f362"
+    },
+    {
+      "path": "public/fixture/task-C7.md",
+      "sha256": "eacc5bee0a296a03e0d46770f2962598533b29727c010ef473772d6276cad0da"
+    },
+    {
+      "path": "public/fixture/transcript.md",
+      "sha256": "2fb5c3496ad6cbfe82297ade1174d229c5831f749697ec21aedc38db47c73c12"
+    },
+    {
+      "path": "public/fixture/verification-owner.md",
+      "sha256": "f15e028e7faf80b19aabbf73a1c6db31ae9fd177c3f1fcb4c5e445de0dbe03a9"
+    }
+  ]
+}

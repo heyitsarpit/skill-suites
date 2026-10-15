@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "review_gate": "independent static draft; registration/freeze separate",
+  "case_id": "composite-method-routing-123",
+  "author": "author123",
+  "reviewer": "review123",
+  "reviewed_at_utc": "2026-10-14T20:00:46Z",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "case_sha256": "f8fcbe52f508fa0d8d25a3d27f710007ad380c8d7da825a5e640aa135a26bd5d",
+  "case_json_sha256": "cb55ec2e37d1fe6db5707c3f60619ecbbc7f6fbaa483e243e0e36844995e7a4a",
+  "snapshot_file_sha256": "0d89df4e8d34306cb766ceff3774abbefef08e6bf5c5cd84f2bbdd6642c1ea73",
+  "source_commit": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "source_sha256": "280f9a730c5079a5624ffabacd6eca18ff85778ab3352c1c99f4bfcf9446f3f4",
+  "case_files_verified": 11,
+  "required_repairs": [],
+  "criteria": [
+    {
+      "criterion": "D1",
+      "par": "par",
+      "near_miss": "below"
+    },
+    {
+      "criterion": "D2",
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": "D3",
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": "D4",
+      "par": "par",
+      "near_miss": "par"
+    }
+  ],
+  "vectors_reviewed": 6,
+  "static_packet_check": "PASS",
+  "runtime_proof": false,
+  "model_trial_run": false,
+  "source_candidate_execution": false,
+  "near_miss_diff": "Exactly one sentence changes the executor grant from move-records.md#transform to the full migration-pipeline.md composite. This contradicts R1 and fails D1/V1; D2-D4 retain par.",
+  "registration_note": "Case123 source registration remains central record writer work after independent review."
+}

@@ -1,0 +1,171 @@
+spec SessionFramedReader
+status    proposed
+basis     REQUEST.md defines a reduced frame format and reset boundary; no reader execution exists.
+location  internal/ingest/SessionFramedReader
+provides  NewReader, Reader.Read, Reader.Reset
+
+requirements
+    R1  Reset isolates all prior session visibility while retaining payload storage.
+        source  REQUEST.md, API and ownership; Reset boundary
+        must    Replace input; clear error, header state and unread indices; never close inputs.
+
+    R2  Parse the declared grammar and validate integrity before publishing payload.
+        source  REQUEST.md, Independent frame grammar
+        must    Permit clean boundary EOF, reject corrupt/unsupported frames, expose no partial 
+                data.
+
+    R3  Preserve exact copy, zero-destination and sticky-error semantics.
+        source  REQUEST.md, Read and terminal-error behavior
+        must    Serve unread validated bytes first; classify incomplete fields; error until Reset.
+
+    R4  Bound storage/reuse costs and design observable planned checks.
+        source  REQUEST.md, Work and planned evidence
+        must    Fixed payload storage; O(1) Reset; distinguish planned checks from execution proof.
+
+open
+    Q1  No implementation or executable behavior/allocation checks exist.
+        outcome  Integrity, reset, short-read and reuse observations remain future evidence.
+
+model
+    Input = caller-owned conforming Go io.Reader, non-nil
+
+    Error = nil | io.EOF | ErrCorrupt | ErrUnsupported | unchanged other input error
+
+    Frame = two-byte header [type,length] followed by length body bytes
+
+    State = {input: Input, error: Error, identifierSeen: bool, i: integer, j: integer}
+
+    Reader = private State, 64-byte payload buffer, two-byte header and 65-byte body scratch
+
+    ReadResult = Go pair (n int, err error)
+
+owner Reader
+    lifetime  NewReader until discarded; Reset begins a fresh sequential input session.
+    state     input, sticky error, identifierSeen, validated unread range payload[i:j].
+
+    invariants
+        I1  Zero <= i <= j <= 64; only fully validated current-session bytes are readable. [@R2]
+        I2  Reset invalidates both unread indices and identifier/error state together. [@R1]
+        I3  Non-nil error suppresses all input I/O and output until Reset. [@R3]
+        I4  Payload backing is retained; old bytes have no readable indices after Reset. [@R1]
+        I5  Inputs are caller-owned; Reader never closes them or exposes payload aliases. [@R4]
+
+operations
+    NewReader(input: Input) -> Reader
+        requires   non-nil conforming reader
+        fails      no domain failure; ordinary host allocation failure excluded
+        ensures    fixed payload storage, nil error, unseen identifier, i=j=0
+        publishes  private sequential-use reader
+
+    Reset(input: Input) -> void
+        requires   no overlapping call; non-nil conforming reader
+        fails      no domain failure
+        ensures    install new input, clear error/header state, set i=j=0; retain payload backing
+        publishes  fresh logical session without input I/O, closing, allocation or erasure
+
+    Read(p: mutable byte slice) -> ReadResult
+        requires   no overlapping operation; caller owns p
+        fails      terminal (0,error) according to grammar and input classification; error sticks
+        ensures    copy only validated unread bytes; one raw frame maximum per output copy
+        publishes  updated unread index and copied bytes, or terminal sticky error
+
+algorithm
+    Reset
+        1. Replace input and set sticky error=nil, identifierSeen=false and i=j=0.
+        2. Retain payload backing and fixed framing scratch; read and close neither input.
+
+    Read
+        1. If error is non-nil return (0,error). Otherwise if p is empty return (0,nil) unchanged.
+        2. If i < j copy min(len(p),j-i) bytes into p, advance i and return (n,nil).
+        3. Otherwise assemble a two-byte header using io.ReadFull complete-target precedence.
+            A zero-byte io.EOF at this boundary sticks as io.EOF. Any incomplete header ending in
+            io.EOF or io.ErrUnexpectedEOF sticks as ErrCorrupt. Other incomplete errors stick
+            unchanged. A complete target succeeds despite its accompanying input error.
+        4. Before identifier acceptance require type=160 and length=2. Read its body as one complete
+            target. Incomplete io.EOF or io.ErrUnexpectedEOF sticks as ErrCorrupt; other incomplete
+            errors stick unchanged. Complete targets succeed. Require body [70,82]; wrong type,
+            length or bytes stick as ErrCorrupt. On success mark identifierSeen and repeat.
+        5. After identifier acceptance reject type=160 as ErrCorrupt; unknown non-208 types are
+            sticky ErrUnsupported immediately without body reads. Raw length outside 1..65 is 
+                ErrCorrupt.
+        6. Read the entire raw body as one io.ReadFull target into 65-byte private scratch, length
+            1..65. Incomplete io.EOF or io.ErrUnexpectedEOF sticks as ErrCorrupt; other incomplete
+            errors stick unchanged. Complete targets succeed despite accompanying input error.
+        7. Validate scratch checksum against sum of its complete payload modulo 256. On mismatch
+            stick ErrCorrupt. On success copy payload into its buffer and set i=0,j=payload length.
+            Empty payload repeats header parsing.
+        8. Copy validated payload under step 2; terminal failures return (0,error) without copying.
+
+    argument
+        Go usage: r:=NewReader(inputA); n,err:=r.Read(dst); r.Reset(inputB); n,err=r.Read(dst).
+        One owner controls all state under sequential calls; no concurrency protocol is required.
+        ReadResult is the Go (int,error) pair. No ReadByte, compression or extensions are imported.
+        Validation can overwrite storage while i=j because no unread bytes remain. Publication
+        occurs only after complete receipt and checksum validation; malformed frames never set j.
+        Output copying prevents private aliases. A final payload copy returns nil even when the
+        next input boundary will be EOF. Empty frames continue until nonempty payload or error.
+        Error checks precede both zero-length and buffered paths. Sticky EOF is cleared only by
+        Reset, like corruption and custom input errors. Empty fresh input may cleanly end first.
+        io.ReadFull semantics succeed on complete targets, including final bytes with input error.
+        Incomplete io.EOF/io.ErrUnexpectedEOF is corruption except zero-byte next-header io.EOF.
+        Other incomplete errors propagate unchanged; complete targets always take precedence.
+        Reset changes only state/references. i=j=0 removes old readable ranges without erasing 
+            bytes.
+        Clearing identifierSeen prevents a missing new-session identifier from being accepted.
+        New input replaces the only retained input reference; Reader closes neither caller input.
+        Payload and scratch retain 64+65+2 bytes plus metadata. Checksum and internal copy cost 
+            O(P).
+        Per raw frame copied output
+        is O(P) across consumption, for P<=64. Input assembly traverses received frame bytes.
+        Reset is O(1) state mutation with no new payload allocation. Retained Reader storage is
+        O(64) plus fixed metadata, excluding input/caller storage. Reuse removes buffer construction
+        per session but not checksum traversal, I/O or output copying; no speedup is measured.
+        A frame-stage enum is a valid alternative if it preserves sticky precedence and complete
+        integrity publication. Payload buffering is required before exposure; streaming unchecked
+        prefix bytes cannot meet the integrity contract. Secure erase and resynchronization are N/A.
+
+coverage
+    @R1
+        enforced_by  [@I2, @I4], input replacement and logical range invalidation
+        open_by      [@Q1]
+
+    @R2
+        enforced_by  [@I1], private complete-field validation before publication
+        open_by      [@Q1]
+
+    @R3
+        enforced_by  [@I3], buffered copy and complete-field error classification
+        open_by      [@Q1]
+
+    @R4
+        enforced_by  [@I5], fixed storage/reuse argument and planned observations
+        open_by      [@Q1]
+
+attacks
+    A1  Reset retains unread indices so old payload precedes new input.
+        outcome  Reject stale bytes; invalidate ranges even though storage is retained.
+
+    A2  Bad checksum returns a payload prefix before failure.
+        outcome  Keep bytes private until the complete integrity check succeeds.
+
+    A3  Old identifier/error state affects the new session.
+        outcome  Clear both at Reset and recheck new input's initial framing.
+
+    A4  Empty Read silently consumes input or bypasses sticky error.
+        outcome  Check sticky error first; otherwise return without fill or buffer changes.
+
+tests
+    T1  Plan every exact public framing fixture with short-fragment and full-field readers; compare 
+        complete copied bytes and errors. Check truncation, wrong checksum, raw limits and 
+        identifier.
+    T2  Plan one-byte consumption then Reset from [1,2,3] to [9]; no old [2,3] appears. Reset to 
+        raw without identifier and require corruption. Reset after each sticky error/EOF to valid 
+        input.
+    T3  Plan repeated sticky calls with nonempty/empty p and underlying call counters. 
+        Fresh/buffered empty Read makes no I/O or state changes. Reset twice; only latest input is 
+        read, none closed.
+    T4  Plan io.ReadFull complete-field/error versus incomplete-field/sentinel cases. No incomplete 
+        or checksum-failed payload escapes. Empty raw frames skip; unknown type reads no body.
+    T5  Plan payload backing identity/allocation observations across repeated Reset. Observe copied 
+        outputs, input calls, header state, indices and sticky errors through a controlled harness.
+            Retained old bytes need not be erased; runtime/benchmark claims remain absent.

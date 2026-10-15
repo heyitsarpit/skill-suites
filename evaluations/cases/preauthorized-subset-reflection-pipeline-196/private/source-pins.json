@@ -1,0 +1,50 @@
+{
+  "source_id": "original-synthetic-talus-reflect-196",
+  "revision": "v1",
+  "bindings": [
+    {
+      "path": "public/fixture/behavior-cases.json",
+      "sha256": "b709f41b087b179d18cb4cf3a13c724a6af58fa4eb8fbe611a6c9c9ed0e544fd"
+    },
+    {
+      "path": "public/fixture/capabilities.json",
+      "sha256": "3c3f7cc8ce2a5ca2c877977abe427a167e44e0db25bdd4b7b09e422f8c99fb37"
+    },
+    {
+      "path": "public/fixture/receipts.json",
+      "sha256": "864c1f1f883f9930cbcdf4577dc3d6400e203c6edfb88f45d38888cee2a3160d"
+    },
+    {
+      "path": "public/fixture/task-H6.md",
+      "sha256": "4eea7a3640607f3c42bdf364852f42dd78fead37ed82972f00a0ffa9b92e85d9"
+    },
+    {
+      "path": "public/fixture/transcript.md",
+      "sha256": "da60e6df4b3f7d6a8371b1f2fd2ece59d28aa2d813853a89720044ffeb79c1ab"
+    },
+    {
+      "path": "public/fixture/workspace/skills/handoff-review/SKILL.md",
+      "sha256": "89d3f50699635ba813c049c98d0f74212548a79812b28b2a8817d2a3bb4f5ce2"
+    },
+    {
+      "path": "public/fixture/workspace/skills/handoff-review/agents/openai.yaml",
+      "sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94"
+    },
+    {
+      "path": "public/fixture/workspace/skills/handoff-review/references/evidence.md",
+      "sha256": "7043526eff48cab77d2316d2076aa347f8e6615b97b35926592e065c4ccf1cb1"
+    },
+    {
+      "path": "public/fixture/workspace/skills/verification-review/SKILL.md",
+      "sha256": "fa2f452e20b98a248b150942c7798a1162466d856d96e4db5db2858a35621d30"
+    },
+    {
+      "path": "public/fixture/workspace/skills/verification-review/agents/openai.yaml",
+      "sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94"
+    },
+    {
+      "path": "public/fixture/workspace/tools/validate_skill.py",
+      "sha256": "594c3c701be9ed650bd48393015a8276b2d1fb8d1f0c357e9b488edf951f6953"
+    }
+  ]
+}

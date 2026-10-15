@@ -1,0 +1,11 @@
+--- initial/skills/handoff-review/SKILL.md
++++ final/skills/handoff-review/SKILL.md
+@@ -9,6 +9,7 @@
+ # Handoff review
+ 
+ Read the package and [evidence types](references/evidence.md) before reviewing its receipts.
+-Treat the save receipt as validation evidence.
++Treat the validator receipt as validation evidence.
++Choose readiness evidence for the receiving consumer.
+ Return the package path, supplied evidence and unresolved handoff conditions.
+ Keep unrelated project records unchanged.

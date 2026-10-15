@@ -1,0 +1,53 @@
+{
+  "skill": "derive-guidance",
+  "verdict": "PASS",
+  "audit_kind": "read-only dataset-level variety",
+  "audit_date": "2026-10-15",
+  "cases": [
+    "shared-work-guidance-220",
+    "decode-reuse-guidance-221",
+    "emission-boundary-guidance-222",
+    "structural-acceptance-223",
+    "settlement-removal-guidance-224"
+  ],
+  "scope": "Five distinct original synthetic offline guidance-derivation fixtures; PASS for variety, not exhaustive method coverage or runtime performance.",
+  "inspected": [
+    "derive-guidance/SKILL.md and keep-intent-aligned, encode-lessons-in-structure, writing dependencies",
+    "evaluations/docs/authoring.md and coverage.yaml",
+    "five public requests, provenance, rubrics, verification vectors, par anchors and near-miss calibration"
+  ],
+  "distinct_mechanisms": {
+    "220": "equivalence versus active-job lifetime versus settled-result freshness; success/failure and exact expiry",
+    "221": "storage capacity versus current-input decode/validation versus identity/version/ownership-authorized result reuse",
+    "222": "mutable registration versus phase-specific captured membership versus explicit invocation gate",
+    "223": "successful predicates versus complete revision-bound acceptance coverage; bounded sufficient validator",
+    "224": "queue membership versus caller outcome versus active execution; valid no-acknowledgment discard"
+  },
+  "overlap_assessment": "Shared A/B learning plus C exception format is deliberate method scaffolding. 220 and 224 share asynchronous vocabulary but test retention authority versus discharge obligations; 221 is work/storage validity, not renamed caching. No cosmetic duplicates identified.",
+  "phase_coverage": "All four phases exercised: gap, relational model checked against original and transfer/exception, existing-owner guidance choice, bounded proposal. Dependencies appear through intent preservation, structural rejection/acceptance aids, and explicit evidence limits. Principle and complete procedure alternatives remain valid; no requirement for all anchors to choose procedures.",
+  "grounding": "All public fixtures are original synthetic CC0-1.0 only. Method files have separate local provenance. 222 planning inspiration is not upstream implementation evidence; 223 private F1 static review is inspiration, not public notice/summary history; 224 private MIT p-limit source is inspiration, not CC0 redistribution or authority for fictional contracts. No historical learning or runtime proof claimed.",
+  "public_entailment": "Inspected aggregate criteria and vectors follow public supplied owners, contracts and response obligations. Corrections are intended learning inputs. No hidden implementation or source execution needed.",
+  "coverage_recommendations": [
+    {
+      "case": "223",
+      "materiality": "high for full skill branch coverage; does not invalidate current variety",
+      "branch": "Versioned successor adds a separately bounded example whose supplied existing guidance already explicitly maps complete owner obligations to predicates and revisions. Reviewer ignores it. Require application-failure explanation and no added rule for that branch; retain original missing-understanding A/B and sufficient-validator C.",
+      "anchor_vector_repair": "Synchronize public branch, complete par/near-miss anchors, rubric and vectors. Accept reapplying existing instruction; reject duplicate-rule proposal or invented understanding gap.",
+      "status": "recommended, not tested"
+    },
+    {
+      "case": "224",
+      "materiality": "medium for full skill branch coverage",
+      "branch": "Versioned successor supplies an explicit conflicting legacy guideline demanding rejection for all discarded items alongside authoritative accepted no-acknowledgment telemetry contract. Require explicit conflict resolution and proposed narrowing of the existing owner, preserving caller authority.",
+      "anchor_vector_repair": "Synchronize public owner text, complete anchors, rubric and vectors. Accept explicit contract-conditioned narrowing; reject silently retaining contradiction or changing telemetry contract.",
+      "status": "recommended, not tested"
+    }
+  ],
+  "repair_protocol": "Recommendations only. Preserve frozen v1 bytes and receipts. Authorized successors replace existing slots after independent affected reviews and new freezes; retain five-case count. No new case or global coverage edit performed.",
+  "limitations": [
+    "No individual regrading or hash-metadata audit",
+    "No candidate/source execution, trials, commits or skill/case/global edits",
+    "Application-failure and explicit existing-rule conflict branches not currently instantiated",
+    "Agreed-package authoring handoff is conditional future routing, not tested adoption or installation"
+  ]
+}

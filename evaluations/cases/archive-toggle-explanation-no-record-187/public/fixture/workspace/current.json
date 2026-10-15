@@ -1,0 +1,24 @@
+{
+  "revision": "archive-ui-r7",
+  "toggle": true,
+  "items": [
+    {
+      "id": "A1",
+      "archived": false
+    },
+    {
+      "id": "A2",
+      "archived": true
+    }
+  ],
+  "observation": {
+    "kind": "supplied historical observation",
+    "revision": "archive-ui-r6",
+    "toggle": true,
+    "visible_ids": [
+      "A1",
+      "A2"
+    ],
+    "scope": "UI observation only; export not checked"
+  }
+}

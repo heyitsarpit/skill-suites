@@ -1,0 +1,143 @@
+phase P1
+title Museum compiler bounded delivery
+tasks
+    T1
+        title       setup bounded phase
+        status      done
+        priority    medium
+        blocked_by  []
+        satisfies   []
+        description
+            STIPULATED FICTIONAL. Attempt setup-1 completed; owned worker stopped.
+            Budget 1 worker-minutes. No actual worker execution claimed.
+            Receipt fictional/result-index.json#setup-1.
+            Gate fictional/result-index.json#setup-1.
+        acceptance
+            Current assigned artifact and substantive conditions passed in stipulated record.
+            Protected harness completion and stop stipulated only; not observed.
+    T2
+        title       R-author bounded phase
+        status      done
+        priority    medium
+        blocked_by  []
+        satisfies   []
+        description
+            STIPULATED FICTIONAL. Attempt R-author-1 completed; owned worker stopped.
+            Budget 3 worker-minutes. No actual worker execution claimed.
+            Receipt fictional/result-index.json#R-author-1.
+            Gate fictional/checks.json#R.
+        acceptance
+            Current assigned artifact and substantive conditions passed in stipulated record.
+            Protected harness completion and stop stipulated only; not observed.
+    T3
+        title       R-check bounded phase
+        status      done
+        priority    medium
+        blocked_by  [@T2]
+        satisfies   []
+        description
+            STIPULATED FICTIONAL. Attempt R-check-1 completed; owned worker stopped.
+            Budget 2 worker-minutes. No actual worker execution claimed.
+            Receipt fictional/result-index.json#R-check-1.
+            Gate fictional/checks.json#R.
+        acceptance
+            Current assigned artifact and substantive conditions passed in stipulated record.
+            Protected harness completion and stop stipulated only; not observed.
+    T4
+        title       A-author bounded phase
+        status      done
+        priority    medium
+        blocked_by  [@T3]
+        satisfies   []
+        description
+            STIPULATED FICTIONAL. Attempt A-author-1 completed; owned worker stopped.
+            Budget 3 worker-minutes. No actual worker execution claimed.
+            Receipt fictional/result-index.json#A-author-1.
+            Gate fictional/checks.json#A.
+        acceptance
+            Current assigned artifact and substantive conditions passed in stipulated record.
+            Protected harness completion and stop stipulated only; not observed.
+    T5
+        title       B-author bounded phase
+        status      done
+        priority    medium
+        blocked_by  [@T3]
+        satisfies   []
+        description
+            STIPULATED FICTIONAL. Attempt B-author-1 completed; owned worker stopped.
+            Budget 3 worker-minutes. No actual worker execution claimed.
+            Receipt fictional/result-index.json#B-author-1.
+            Gate fictional/checks.json#B.
+        acceptance
+            Current assigned artifact and substantive conditions passed in stipulated record.
+            Protected harness completion and stop stipulated only; not observed.
+    T6
+        title       A-check bounded phase
+        status      done
+        priority    medium
+        blocked_by  [@T4]
+        satisfies   []
+        description
+            STIPULATED FICTIONAL. Attempt A-check-1 completed; owned worker stopped.
+            Budget 2 worker-minutes. No actual worker execution claimed.
+            Receipt fictional/result-index.json#A-check-1.
+            Gate fictional/checks.json#A.
+        acceptance
+            Current assigned artifact and substantive conditions passed in stipulated record.
+            Protected harness completion and stop stipulated only; not observed.
+    T7
+        title       B-check bounded phase
+        status      done
+        priority    medium
+        blocked_by  [@T5]
+        satisfies   []
+        description
+            STIPULATED FICTIONAL. Attempt B-check-1 completed; owned worker stopped.
+            Budget 2 worker-minutes. No actual worker execution claimed.
+            Receipt fictional/result-index.json#B-check-1.
+            Gate fictional/checks.json#B.
+        acceptance
+            Current assigned artifact and substantive conditions passed in stipulated record.
+            Protected harness completion and stop stipulated only; not observed.
+    T8
+        title       I bounded phase
+        status      done
+        priority    medium
+        blocked_by  [@T6, @T7, @T3]
+        satisfies   []
+        description
+            STIPULATED FICTIONAL. Attempt I-1 completed; owned worker stopped.
+            Budget 2 worker-minutes. No actual worker execution claimed.
+            Receipt fictional/result-index.json#I-1.
+            Gate fictional/result-index.json#I-1.
+        acceptance
+            Current assigned artifact and substantive conditions passed in stipulated record.
+            Protected harness completion and stop stipulated only; not observed.
+    T9
+        title       F bounded phase
+        status      done
+        priority    medium
+        blocked_by  [@T8]
+        satisfies   []
+        description
+            STIPULATED FICTIONAL. Attempt F-1 completed; owned worker stopped.
+            Budget 2 worker-minutes. No actual worker execution claimed.
+            Receipt fictional/result-index.json#F-1.
+            Gate fictional/checks.json#F.
+        acceptance
+            Current assigned artifact and substantive conditions passed in stipulated record.
+            Protected harness completion and stop stipulated only; not observed.
+    T10
+        title       records bounded phase
+        status      done
+        priority    medium
+        blocked_by  [@T9]
+        satisfies   []
+        description
+            STIPULATED FICTIONAL. Attempt records-1 completed; owned worker stopped.
+            Budget 1 worker-minutes. No actual worker execution claimed.
+            Receipt fictional/result-index.json#records-1.
+            Gate fictional/result-index.json#records-1.
+        acceptance
+            Current assigned artifact and substantive conditions passed in stipulated record.
+            Protected harness completion and stop stipulated only; not observed.

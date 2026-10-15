@@ -1,0 +1,45 @@
+{
+  "revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "bindings": [
+    {
+      "path": "reflect/SKILL.md",
+      "sha256": "ba3e80d4f37d2258d08e62e18c23d6f5115b8101625dbd10d88e7b454aad20ed"
+    },
+    {
+      "path": "reflect/references/judgment-reviewer.md",
+      "sha256": "04347d0295c4edf697350fb084b7c7f81bfc8fb8c790d1a308a5cfbc29c75ea4"
+    },
+    {
+      "path": "reflect/references/tooling-reviewer.md",
+      "sha256": "8e8c3ce429ea6dc4553d4be3c7e9627b64c12489d75762f901d50b98d5695a91"
+    },
+    {
+      "path": "reflect/references/divergent-reviewer.md",
+      "sha256": "4a9a43fca2775024d9a05c1ebdbc055a3a4d889012be338650d88daf7490f66a"
+    },
+    {
+      "path": "reflect/references/synthesizer.md",
+      "sha256": "6a59cc7724e6ae0871c22c66f8d72d642720e18eab639f3d23925d5e79daf56c"
+    },
+    {
+      "path": "derive-guidance/SKILL.md",
+      "sha256": "4b0890f6aa7d65cad46a523ef0f4d2cb98a35ecb95e79fccce7e3e965e598cd2"
+    },
+    {
+      "path": "encode-lessons-in-structure/SKILL.md",
+      "sha256": "8dc712b7f2109d336c1c8d81ecc202ec40f327000c068a19158bb84f1c0b9f8a"
+    },
+    {
+      "path": "keep-intent-aligned/SKILL.md",
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    },
+    {
+      "path": "writing/SKILL.md",
+      "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    },
+    {
+      "path": "workflow-auto-mode/playbooks/authoring-a-skill.md",
+      "sha256": "4bdbb9f5b9fdc81d4e10f81ae671872757619404c04429462b98c7d97e0fa5c1"
+    }
+  ]
+}

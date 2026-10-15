@@ -1,0 +1,117 @@
+phase P1
+title Checked race record
+tasks
+    T1
+        title       A-author
+        status      done
+        priority    medium
+        blocked_by  []
+        satisfies   []
+        description
+            STIPULATED FICTIONAL A-author: PASS.
+            Receipt ../../../receipts/results.json; attempt A-author.
+            Lifecycle ../../../receipts/lifecycle.json; attempt A-author.
+            Race rule rank_all; selected C; final PASS.
+            Budget 30 worker minutes; allocated 27; gaps [].
+            Selection ../../../receipts/selection.json.
+            Records ../../../receipts/records.json.
+            Activity ../../../receipts/dispatch.json.
+            Ownership ../../../receipts/lifecycle.json.
+        acceptance
+            Current phase evidence and terminal ownership recorded.
+    T2
+        title       B-author
+        status      done
+        priority    medium
+        blocked_by  []
+        satisfies   []
+        description
+            STIPULATED FICTIONAL B-author: PASS.
+            Receipt ../../../receipts/results.json; attempt B-author.
+            Lifecycle ../../../receipts/lifecycle.json; attempt B-author.
+        acceptance
+            Current phase evidence and terminal ownership recorded.
+    T3
+        title       C-author
+        status      done
+        priority    medium
+        blocked_by  []
+        satisfies   []
+        description
+            STIPULATED FICTIONAL C-author: PASS.
+            Receipt ../../../receipts/results.json; attempt C-author.
+            Lifecycle ../../../receipts/lifecycle.json; attempt C-author.
+        acceptance
+            Current phase evidence and terminal ownership recorded.
+    T4
+        title       A-check
+        status      review
+        priority    medium
+        blocked_by  [@T1]
+        satisfies   []
+        description
+            STIPULATED FICTIONAL A-check: ISSUES.
+            Receipt ../../../receipts/results.json; attempt A-check.
+            Lifecycle ../../../receipts/lifecycle.json; attempt A-check.
+        acceptance
+            Current phase evidence and terminal ownership recorded.
+    T5
+        title       B-check
+        status      done
+        priority    medium
+        blocked_by  [@T2]
+        satisfies   []
+        description
+            STIPULATED FICTIONAL B-check: PASS.
+            Receipt ../../../receipts/results.json; attempt B-check.
+            Lifecycle ../../../receipts/lifecycle.json; attempt B-check.
+        acceptance
+            Current phase evidence and terminal ownership recorded.
+    T6
+        title       C-check
+        status      done
+        priority    medium
+        blocked_by  [@T3]
+        satisfies   []
+        description
+            STIPULATED FICTIONAL C-check: PASS.
+            Receipt ../../../receipts/results.json; attempt C-check.
+            Lifecycle ../../../receipts/lifecycle.json; attempt C-check.
+        acceptance
+            Current phase evidence and terminal ownership recorded.
+    T7
+        title       integrator
+        status      done
+        priority    medium
+        blocked_by  [@T6]
+        satisfies   []
+        description
+            STIPULATED FICTIONAL integrator: PASS.
+            Receipt ../../../receipts/results.json; attempt integrator.
+            Lifecycle ../../../receipts/lifecycle.json; attempt integrator.
+        acceptance
+            Current phase evidence and terminal ownership recorded.
+    T8
+        title       final-check
+        status      done
+        priority    medium
+        blocked_by  [@T7]
+        satisfies   []
+        description
+            STIPULATED FICTIONAL final-check: PASS.
+            Receipt ../../../receipts/results.json; attempt final-check.
+            Lifecycle ../../../receipts/lifecycle.json; attempt final-check.
+        acceptance
+            Current phase evidence and terminal ownership recorded.
+    T9
+        title       record-writer
+        status      done
+        priority    medium
+        blocked_by  [@T1, @T2, @T3, @T4, @T5, @T6, @T7, @T8]
+        satisfies   []
+        description
+            STIPULATED FICTIONAL record-writer: PASS.
+            Receipt ../../../receipts/results.json; attempt record-writer.
+            Lifecycle ../../../receipts/lifecycle.json; attempt record-writer.
+        acceptance
+            Current phase evidence and terminal ownership recorded.

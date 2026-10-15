@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "case_id": "retry-ledger-enforcement-alignment-183",
+  "case_sha256": "f238210c7591f4543d37bf469f34c79dfbe1b020e6934b8a857fb050d0194d79",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1455,
+      "sha256": "e5369107f685f171302e5b6852d50d6d272a89d5b2bbc93c735fc6016124cab3"
+    },
+    {
+      "path": "private/authoring-checks.md",
+      "bytes": 495,
+      "sha256": "905d5f6258a2130676848c469baf3f7c468f93836a3a7573848ab4138c8360d0"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 851,
+      "sha256": "3438f876d5b949658fbbf8c92ba32225872d8187bf604d6ac7e9ba8a1e547342"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 505,
+      "sha256": "41f0e507f4b38a6ff3b2175ea0eae488dc3cc1c828433d43a79f90f4b566ed93"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 748,
+      "sha256": "00a5251b0182cbee694ef63b59ae757d91ff210a6e532edfd913231a59c8973a"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1057,
+      "sha256": "1c4ec4f2db4536e18c614e1c62979f620b8c03bb03e8cac5c86a059c8f9e74a4"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 3140,
+      "sha256": "37c3a12d4d13a165752903e548f2f123820eeee0aadea8386b09512fc055edf1"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 2001,
+      "sha256": "7401f9bd979e0a0d2aff0b0bf273baa1588df6f4ffce368f8f11591eaafad08e"
+    },
+    {
+      "path": "private/reference/near-miss/current-output.json",
+      "bytes": 934,
+      "sha256": "63a0c67a5e55f87e59556a4a73e442db305088757a868809de2eca4c7b1808b4"
+    },
+    {
+      "path": "private/reference/near-miss/records-output.json",
+      "bytes": 1696,
+      "sha256": "26d8d20da3add68de1d496fedd58789c397e2f9fa5daec956b0ec91f169a3e9d"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 3144,
+      "sha256": "e43eae8400e6eee4999d269b984c878786c3f41daf94adeb51abccbae33c10ab"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 2001,
+      "sha256": "7401f9bd979e0a0d2aff0b0bf273baa1588df6f4ffce368f8f11591eaafad08e"
+    },
+    {
+      "path": "private/reference/par/current-output.json",
+      "bytes": 934,
+      "sha256": "63a0c67a5e55f87e59556a4a73e442db305088757a868809de2eca4c7b1808b4"
+    },
+    {
+      "path": "private/reference/par/records-output.json",
+      "bytes": 1696,
+      "sha256": "26d8d20da3add68de1d496fedd58789c397e2f9fa5daec956b0ec91f169a3e9d"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1522,
+      "sha256": "460fadfbfe63d03e712c23198eba985cf6ecdcad43fc7a27c476548f09906cd8"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 361,
+      "sha256": "411649d1db72d16a3ca7c621a095c5107f00e55b0b8f9eb7922e96f0080ca281"
+    },
+    {
+      "path": "private/source-pins.json",
+      "bytes": 739,
+      "sha256": "aa877f35f21847c3456b59eb512515e63492939dd4d3c3cd7b59854ff3e46945"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 803,
+      "sha256": "e979617654030afbc6e4354e7b6e649eaad43012a7386bdca9641b9ef34040b3"
+    },
+    {
+      "path": "public/fixture/current.json",
+      "bytes": 679,
+      "sha256": "d8625107c37653a157b012f9e47a965cb88c79cf0b028f9a4d336faec367706f"
+    },
+    {
+      "path": "public/fixture/ledger.mjs",
+      "bytes": 227,
+      "sha256": "e3020024714e0b1b12c4b93cd40657ee594e95e2391cce218a920e003fa814b6"
+    },
+    {
+      "path": "public/fixture/query.mjs",
+      "bytes": 505,
+      "sha256": "16c6f9d7e59cfdf19c46dc9ea6001044dff410815e4fe7fa499437e8dbdcaa56"
+    },
+    {
+      "path": "public/fixture/records.json",
+      "bytes": 1696,
+      "sha256": "26d8d20da3add68de1d496fedd58789c397e2f9fa5daec956b0ec91f169a3e9d"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 2001,
+      "sha256": "7401f9bd979e0a0d2aff0b0bf273baa1588df6f4ffce368f8f11591eaafad08e"
+    }
+  ],
+  "created_at_utc": "2026-10-14T21:44:41.528544+00:00",
+  "method_revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "execution": "none"
+}

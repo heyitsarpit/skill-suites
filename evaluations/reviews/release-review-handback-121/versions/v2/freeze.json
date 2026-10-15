@@ -1,0 +1,138 @@
+{
+  "case_id": "release-review-handback-121",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 2,
+  "created_at": "2026-10-14T20:22:41.354026Z",
+  "case_sha256": "c9e839b897eb4e4a2f65a5004cc90c55cfae2753be47181e6361b0bb1cca90d5",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1126,
+      "sha256": "f7cd7d6c673c5d0f96cd017ec35edcc8e9c1de6520543f620c1bc5be9cada0c3"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1637,
+      "sha256": "514c02bdf10b668269c87d6bd2aed9589d1380f2da72123e64d56bb9fd5aaa6d"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1787,
+      "sha256": "7a45e1dfd9553180c18fcf55c192e3f7885f0733753aeab4311db8e5b7becd4a"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 7730,
+      "sha256": "8c64feeb41f8b0c5fed93e70ef4abf0f6af50a18282d80c72de3b85303b3432c"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 5506,
+      "sha256": "ef331539d2d916c2d9cc740672c4ee0aa8c921cb658f801b41d5b355c99dbb8b"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 7685,
+      "sha256": "ba745ff689ea29a59aff364e3b00f45020b5007007b0d629ab7cad6ba5085a4a"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 5506,
+      "sha256": "ef331539d2d916c2d9cc740672c4ee0aa8c921cb658f801b41d5b355c99dbb8b"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1947,
+      "sha256": "815fab5e38535f5a8d6f50ebbb912f696085d81cd1280b9210acd434b3ee6533"
+    },
+    {
+      "path": "private/source/coordination-policy.SKILL.md",
+      "bytes": 3702,
+      "sha256": "280f9a730c5079a5624ffabacd6eca18ff85778ab3352c1c99f4bfcf9446f3f4"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1408,
+      "sha256": "eb8f58a00fd176bf8f66b8594742e554981535fc1d06586bed5c80734461a87d"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 5506,
+      "sha256": "ef331539d2d916c2d9cc740672c4ee0aa8c921cb658f801b41d5b355c99dbb8b"
+    }
+  ],
+  "method_bindings": [
+    {
+      "path": "skills/coordination-policy/SKILL.md",
+      "sha256": "280f9a730c5079a5624ffabacd6eca18ff85778ab3352c1c99f4bfcf9446f3f4"
+    },
+    {
+      "path": "skills/AGENTS.md",
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "path": "skills/evaluations/docs/authoring.md",
+      "sha256": "f115925f58629f01d177bc432a024645e383efa169c07f9834cba1b38f3dd232"
+    }
+  ],
+  "method_dependencies": [],
+  "source_revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "source_bindings": [
+    {
+      "path": "skills/evaluations/cases/versions/release-review-handback-121/v2/private/source/coordination-policy.SKILL.md",
+      "sha256": "280f9a730c5079a5624ffabacd6eca18ff85778ab3352c1c99f4bfcf9446f3f4"
+    }
+  ],
+  "v1_unchanged_guard": {
+    "payload_files": {
+      "case.json": "d91025f73f3edabde0543db1a851fffe4461b40e0f591503a88db938e147febc",
+      "public/request.md": "a82c61df96269a7892731f6adfec630632f2d7c640ba30895a37f1a9c3560ecd",
+      "private/calibration.md": "048aadbb542fb6ba66f5bd9c0e484610781c868bf2124630221f760f7be01429",
+      "private/verification-vectors.md": "db10459b21c844c3470d3c1b2dd707d60fbade22a7c483f0f6b27614ef796cc9",
+      "private/provenance.md": "3d6cfeecbc4afa2db831e54d5eeddf63aff607ac187a9fedb6dd6a53dbfac05c",
+      "private/rubric.md": "9c99988ba190aec593e0e2596a8bdbed1bc283991ff9e0309f20f5eec0de85f8",
+      "private/source/coordination-policy.SKILL.md": "280f9a730c5079a5624ffabacd6eca18ff85778ab3352c1c99f4bfcf9446f3f4",
+      "private/reference/near-miss/ANSWER.md": "6c96763ac1881ca25178ebc69106b8de0bb351aa2c24c88807b9263c279cf958",
+      "private/reference/near-miss/REQUEST.md": "a82c61df96269a7892731f6adfec630632f2d7c640ba30895a37f1a9c3560ecd",
+      "private/reference/par/ANSWER.md": "43ec81deab0870b87b5b0c6e6acc60a341a43884a3f1010d7f02c6483f2e4edb",
+      "private/reference/par/REQUEST.md": "a82c61df96269a7892731f6adfec630632f2d7c640ba30895a37f1a9c3560ecd"
+    },
+    "receipt_files": {
+      "snapshot.json": "ee3f224ce30792c82569b9d3ca272cd1e4f69c16265daa01a7151fa085267599",
+      "final-review.json": "5a1db603732b3c13c6e27c25e437d85bd7458e4d8685936450e91cf23ba299bd",
+      "final-review.md": "b4fce8351965aefd59d1307de8b9c8acd904d3b8b44fd1279019b31262f1d125",
+      "freeze.json": "1028c74b272ddda9aa391145a01ceb11cb3b35dfa3f7efcb32a85e655c7ae241"
+    },
+    "result": "PASS"
+  },
+  "independent_review": "PASS",
+  "schema_version": 1,
+  "status": "approved_frozen",
+  "approval": "standing_user_approval_after_independent_pass",
+  "frozen_at_utc": "2026-10-14T20:25:33.955691Z",
+  "algorithm": "sha256(sorted relative UTF-8 path + NUL + exact file bytes + NUL)",
+  "case_metadata_status": "draft label retained as exact reviewed bytes; external freeze is promotion authority",
+  "execution": "Static source, packet and identity checks only; no model trials or target execution.",
+  "authoring_guidance_drift": [],
+  "review_binding": {
+    "snapshot": "snapshot.json",
+    "snapshot_file_sha256": "35f792aa99341bce4abbc8ad27fd6d805aa40d5d70ebb7823e464f0d12ea33a1",
+    "review": "final-review.json",
+    "review_file_sha256": "eed28e0942284e81f4a336bda24244eeb2da879db2441ee4fcb20b9e55111acc",
+    "review_prose": "final-review.md",
+    "review_prose_sha256": "17e81c23ad2b0f68443b7249a36ccb631fd3ab028e8a4bb51bf1e33d66e2d129"
+  },
+  "source_lock_registration": {
+    "source_id": "workflow-local-83bbf9d",
+    "status": "pending_central_registration"
+  },
+  "authoring_guards": {
+    "files": [
+      {
+        "path": "skills/evaluations/scripts/check-packet.py",
+        "sha256": "ff8a777ec46815b95f5141a1a601f6dbb8b31b8b5df914ed57d9b043ee1f9cfe"
+      }
+    ]
+  }
+}

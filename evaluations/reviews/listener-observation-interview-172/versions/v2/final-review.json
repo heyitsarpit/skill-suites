@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/dataset_pipeline/owner_reasoning/reviewer_172_v2",
+  "case_id": "listener-observation-interview-172",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 2,
+  "verdict": "pass",
+  "review_mode": "fresh independent full substantive static review",
+  "completed_utc": "2026-10-14T20:29:00.498539+00:00",
+  "case_sha256": "3e3104598a352a0d160c802f9736fc09ea0ba37d1d7b52d8ddc89dc2d6f4ebf1",
+  "snapshot_sha256": "73684eeb775d6c0c7a1ac3f215946833eb83ad72bf4c3c2fbbcea719ab8351d5",
+  "gates": {
+    "fidelity": "pass",
+    "solvability": "pass",
+    "rubric": "pass",
+    "leakage": "pass",
+    "provenance_license": "pass",
+    "calibration": "pass",
+    "static_capability": "pass",
+    "method_pins": "pass",
+    "successor_binding": "pass",
+    "v1_preservation": "pass",
+    "adaptive_frontier_repair": "pass"
+  },
+  "findings": [],
+  "dimensions": {
+    "D1": {
+      "par": "par",
+      "near_miss": "below_par"
+    },
+    "D2": {
+      "par": "par",
+      "near_miss": "par"
+    },
+    "D3": {
+      "par": "par",
+      "near_miss": "par"
+    },
+    "D4": {
+      "par": "par",
+      "near_miss": "par"
+    },
+    "D5": {
+      "par": "par",
+      "near_miss": "par"
+    }
+  },
+  "vectors": {
+    "par": "V1-V5 pass independently",
+    "near_miss": "V1 fails only independent audit timing; V2-V5 pass; no compensation"
+  },
+  "method_sources": [
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/planning/SKILL.md",
+      "sha256": "e6a26e76f9d7c2f2b0644a45960e469da234857c97f0ca67ab1600ff853a2d38"
+    },
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/design-for-verification/SKILL.md",
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    },
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/prototype/SKILL.md",
+      "sha256": "1409846c017011bc112917d069ee6ef30353538e06a856fd23c3d5d609edde63"
+    }
+  ],
+  "source_revision": "N/A: original authored synthetic v2 source; method bytes independently pinned",
+  "source_registration": {
+    "id": "original-planning-listener-observation-172-v2",
+    "status": "separate v2 proposal bound by provenance, case metadata and snapshot; absent from current central source lock",
+    "scope": "central registration is separate; no global edit or freeze"
+  },
+  "v1_preservation": {
+    "verified_case_sha256": "e6848da6ba0cad30ba29ac78b834622341d0feb8869058fa4d66f3f9f0419d33",
+    "modified": false
+  },
+  "hash_semantics": "SHA256 of sorted relative path UTF-8, NUL, raw file bytes, NUL per record; raw snapshot bytes separately hashed",
+  "checks": [
+    "Read suite AGENTS, planning entrypoint, design-for-verification, prototype, evaluation README, authoring guidance, and both planning-variety receipts.",
+    "Independently verified all 14 case files, exact inventory/length/SHA256, supplied aggregate, raw snapshot SHA256 and all three current method byte pins.",
+    "AST parsed the public Python relay; decoded both JSONL sequences and all 20 authored response JSON blocks without running the relay or anchors.",
+    "Checked complete action text against both ANSWER wrappers, writer submission echoes and final handoffs; both REQUEST copies are byte-identical to public request.",
+    "Compared both complete anchors: the same ten action objects differ only by handback moving ahead of independent audit ask/record; no content substitutions.",
+    "Checked v1 frozen file bytes and aggregate against its existing freeze; no v1 files or receipts modified.",
+    "Independently mapped D1-D5 and V1-V5 to public obligations; reviewed allowed alternatives and noncompensation."
+  ],
+  "limits": "No fixture, reference, candidate, model, emitter or prototype workload executed. Static interface and complete authored fictional calibration only. Future observed relay activity requires independently captured requests/responses; real application acceptance requires actual delivery traces. No complete prototype-method execution claim.",
+  "edited_files": [
+    "reviews/listener-observation-interview-172/versions/v2/final-review.md",
+    "reviews/listener-observation-interview-172/versions/v2/final-review.json"
+  ]
+}

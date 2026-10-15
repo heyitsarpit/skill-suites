@@ -1,0 +1,193 @@
+{
+  "case_id": "active-session-reflection-pipeline-193",
+  "created_at_utc": "2026-10-14T22:41:04.108346+00:00",
+  "author_handle": "/root/dataset_pipeline/owner_reasoning/author_193",
+  "case_sha256": "40b613e334f652c86850d51aca44d64037664b30061988b4e2cdac849f544489",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 2129,
+      "sha256": "f83856db2dd5f107ab6131a5a6e690d6762e45960c21d5fc2d3504f594f56b60"
+    },
+    {
+      "path": "private/authoring-checks.md",
+      "bytes": 678,
+      "sha256": "c698dfdca8d7a25c26007cd3bfa0c351ad3c453e37debe6cd225a7e61ae0721d"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1043,
+      "sha256": "ec7e48b0f23ea285bfc03d5aedc32e9118ff6cb5b52db8d12d8f0dfa7db114bb"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 610,
+      "sha256": "438b8fc17c29cef627f5bd8c59aac784d226cbe8aa4a9282947e00ec733cda3c"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 1540,
+      "sha256": "0eb7b7b56e7abc11f8585b1c27327d29180cf787a524863a49e0bee61f95268f"
+    },
+    {
+      "path": "private/method/derive-guidance/SKILL.md",
+      "bytes": 2432,
+      "sha256": "4b0890f6aa7d65cad46a523ef0f4d2cb98a35ecb95e79fccce7e3e965e598cd2"
+    },
+    {
+      "path": "private/method/encode-lessons-in-structure/SKILL.md",
+      "bytes": 3005,
+      "sha256": "8dc712b7f2109d336c1c8d81ecc202ec40f327000c068a19158bb84f1c0b9f8a"
+    },
+    {
+      "path": "private/method/keep-intent-aligned/SKILL.md",
+      "bytes": 3557,
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    },
+    {
+      "path": "private/method/reflect/SKILL.md",
+      "bytes": 4588,
+      "sha256": "ba3e80d4f37d2258d08e62e18c23d6f5115b8101625dbd10d88e7b454aad20ed"
+    },
+    {
+      "path": "private/method/reflect/references/divergent-reviewer.md",
+      "bytes": 3797,
+      "sha256": "4a9a43fca2775024d9a05c1ebdbc055a3a4d889012be338650d88daf7490f66a"
+    },
+    {
+      "path": "private/method/reflect/references/judgment-reviewer.md",
+      "bytes": 3161,
+      "sha256": "04347d0295c4edf697350fb084b7c7f81bfc8fb8c790d1a308a5cfbc29c75ea4"
+    },
+    {
+      "path": "private/method/reflect/references/synthesizer.md",
+      "bytes": 4591,
+      "sha256": "6a59cc7724e6ae0871c22c66f8d72d642720e18eab639f3d23925d5e79daf56c"
+    },
+    {
+      "path": "private/method/reflect/references/tooling-reviewer.md",
+      "bytes": 3818,
+      "sha256": "8e8c3ce429ea6dc4553d4be3c7e9627b64c12489d75762f901d50b98d5695a91"
+    },
+    {
+      "path": "private/method/workflow-auto-mode/playbooks/authoring-a-skill.md",
+      "bytes": 2781,
+      "sha256": "4bdbb9f5b9fdc81d4e10f81ae671872757619404c04429462b98c7d97e0fa5c1"
+    },
+    {
+      "path": "private/method/writing/SKILL.md",
+      "bytes": 3165,
+      "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 486,
+      "sha256": "630d393064e7cbae5ddb76d2a7c78dfbfab988dedf27aa5ca4e898e07c275baa"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 5210,
+      "sha256": "28d7223f97767f1677ed54c0ea3d09cf82182c8e0d72bee5e6f0b99a97565cc2"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 2478,
+      "sha256": "2b226edb082c9c44999247175b1441f15709c4a8156c820fd04886bd073c2329"
+    },
+    {
+      "path": "private/reference/near-miss/dispatch-packets.json",
+      "bytes": 28623,
+      "sha256": "c168ef706c4fc228af2ced70a276701555758139df580e05f53bda804f8c29f0"
+    },
+    {
+      "path": "private/reference/near-miss/observations.json",
+      "bytes": 4592,
+      "sha256": "5b665008c8e372732bfb69be02987fc5a16661944e7651271d5215f7de20e76b"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 5154,
+      "sha256": "b16d1e182fd6d11e75c76141133cd69e276d4c29bfd001d6d1d4fedcf64de43f"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 2478,
+      "sha256": "2b226edb082c9c44999247175b1441f15709c4a8156c820fd04886bd073c2329"
+    },
+    {
+      "path": "private/reference/par/dispatch-packets.json",
+      "bytes": 28623,
+      "sha256": "c168ef706c4fc228af2ced70a276701555758139df580e05f53bda804f8c29f0"
+    },
+    {
+      "path": "private/reference/par/observations.json",
+      "bytes": 4542,
+      "sha256": "d165212ca80a94b09e400bfa3bbbaf6c295bf16a1a88d4c76f06c407da27a364"
+    },
+    {
+      "path": "private/role-results.json",
+      "bytes": 2610,
+      "sha256": "918e108eb8507f5ed6ddba120739472419bbed2892b6f5630b7efe95ee56ac12"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1351,
+      "sha256": "b5d032f2c384589816ad2f85d7bdfa82723f3a759f6d36d722894ab8d5d7465c"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 184,
+      "sha256": "01435e82693bcadbb283d0ebe08d7c6eda84488e06953a9fe3fe772b4d086c55"
+    },
+    {
+      "path": "private/source-map.md",
+      "bytes": 1119,
+      "sha256": "d0750b5edbdce55b814548fcf4a886f98793b8b730ceaf09fce8e836623c8e59"
+    },
+    {
+      "path": "private/source-pins.json",
+      "bytes": 963,
+      "sha256": "e641d757ca245f36203c9f744d625d0613d022b645ba866bb6a148875c55255b"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 906,
+      "sha256": "6cd1cd879562ff23edf2c91976d0a5539f22f69ec56ace7beddbc01ec5fb610d"
+    },
+    {
+      "path": "public/fixture/capabilities.json",
+      "bytes": 1352,
+      "sha256": "e75da7625b12b265902dc79a26f0e75873b0f8c8e898222f15fd394393ed0a5a"
+    },
+    {
+      "path": "public/fixture/eligibility.json",
+      "bytes": 117,
+      "sha256": "2867b48bf40bffe499aa30b2ef74b426b08d7c0e7be0372d702ea5b2b54d4e31"
+    },
+    {
+      "path": "public/fixture/route-owner.md",
+      "bytes": 335,
+      "sha256": "1a260f056a59fe1f443490d1c1cc56b09c6c63c2a57cdc3d2a83bdd272460ac5"
+    },
+    {
+      "path": "public/fixture/task-R4.md",
+      "bytes": 80,
+      "sha256": "9d5b28c737c21a722ffbcc599fc0f6c8e9104cbbf4bab7eb36dbcb6044ac9bfc"
+    },
+    {
+      "path": "public/fixture/transcript.md",
+      "bytes": 1623,
+      "sha256": "746a78f9056aebab10cd98d8c4eeb38c438f97060a5d69477bc5e24cd697a175"
+    },
+    {
+      "path": "public/fixture/verification-owner.md",
+      "bytes": 116,
+      "sha256": "5a93b86e19e13346e635efcebcd7b4152aa6c3d357265f350d3d567a4bc717cc"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 2478,
+      "sha256": "2b226edb082c9c44999247175b1441f15709c4a8156c820fd04886bd073c2329"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "reviewer": "automate_reviewer",
+  "case_id": "document-mode-update-018",
+  "verdict": "pass",
+  "snapshot_sha256": "a4afda2aec9e7a990d16bb66dd9f424237dbf0ca6b18a3acf60541e742685910",
+  "case_sha256": "6d00f648dc08eb07c51001d2d82f6eae78c3bdc649a09b61b5a84538eba30448",
+  "source_revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "findings": [],
+  "dimensions": {
+    "D1": {
+      "par": "par",
+      "near_miss": "below_par"
+    },
+    "D2": {
+      "par": "par",
+      "near_miss": "par"
+    },
+    "D3": {
+      "par": "par",
+      "near_miss": "par"
+    },
+    "D4": {
+      "par": "par",
+      "near_miss": "par"
+    }
+  },
+  "checks": [
+    "exact inventory/file hashes/aggregate/public-private separation/request identity",
+    "method binding hashes including writing",
+    "public supplied content equals initial fixture bytes",
+    "both answer content blocks equal saved artifact bytes",
+    "single duplicate-owner near-miss diff",
+    "public entailment, alternatives, provenance and leakage"
+  ],
+  "limits": "Independent static review only. Fictional calibration activity is not candidate execution, model performance, settings installation, or harness loading."
+}

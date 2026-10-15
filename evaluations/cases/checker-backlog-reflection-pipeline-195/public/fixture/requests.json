@@ -1,0 +1,24 @@
+{
+  "A": {
+    "resource": "ledger",
+    "retention_days": 30
+  },
+  "B": {
+    "resource": "invoices",
+    "retention_days": 60
+  },
+  "C": {
+    "resource": "ledger",
+    "retention_days": 30,
+    "approval_token": "approval-for-invoices"
+  },
+  "validator": {
+    "kind": "JSON Schema",
+    "capabilities": [
+      "required",
+      "type:string",
+      "minLength:1"
+    ],
+    "execution": "not executed in transcript"
+  }
+}

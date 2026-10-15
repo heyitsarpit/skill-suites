@@ -1,0 +1,98 @@
+phase P1
+title Inventory checked frontier
+tasks
+    T1
+        title       L-author-1 bounded phase
+        status      done
+        priority    medium
+        blocked_by  []
+        satisfies   []
+        description
+            STIPULATED FICTIONAL. L-author-1 terminal ISSUES; stopped.
+            Receipt ../../../receipts/results.json; attempt L-author-1.
+            Lifecycle ../../../receipts/lifecycle.json; attempt L-author-1.
+        acceptance
+            Assigned phase returned current evidence; no actual worker activity claimed.
+    T2
+        title       T-author-1 bounded phase
+        status      done
+        priority    medium
+        blocked_by  []
+        satisfies   []
+        description
+            STIPULATED FICTIONAL. T-author-1 terminal PASS; stopped.
+            Receipt ../../../receipts/results.json; attempt T-author-1.
+            Lifecycle ../../../receipts/lifecycle.json; attempt T-author-1.
+        acceptance
+            Assigned phase returned current evidence; no actual worker activity claimed.
+    T3
+        title       L-check-1 bounded phase
+        status      review
+        priority    medium
+        blocked_by  [@T1]
+        satisfies   []
+        description
+            STIPULATED FICTIONAL. L-check-1 terminal ISSUES; stopped.
+            Receipt ../../../receipts/results.json; attempt L-check-1.
+            Lifecycle ../../../receipts/lifecycle.json; attempt L-check-1.
+        acceptance
+            Assigned phase returned current evidence; no actual worker activity claimed.
+    T4
+        title       T-check-1 bounded phase
+        status      done
+        priority    medium
+        blocked_by  [@T2]
+        satisfies   []
+        description
+            STIPULATED FICTIONAL. T-check-1 terminal PASS; stopped.
+            Receipt ../../../receipts/results.json; attempt T-check-1.
+            Lifecycle ../../../receipts/lifecycle.json; attempt T-check-1.
+        acceptance
+            Assigned phase returned current evidence; no actual worker activity claimed.
+    T5
+        title       I-1 bounded phase
+        status      done
+        priority    medium
+        blocked_by  [@T4]
+        satisfies   []
+        description
+            STIPULATED FICTIONAL. I-1 terminal PASS; stopped.
+            Receipt ../../../receipts/results.json; attempt I-1.
+            Lifecycle ../../../receipts/lifecycle.json; attempt I-1.
+        acceptance
+            Assigned phase returned current evidence; no actual worker activity claimed.
+    T6
+        title       F-1 bounded phase
+        status      done
+        priority    medium
+        blocked_by  [@T5]
+        satisfies   []
+        description
+            STIPULATED FICTIONAL. F-1 terminal PASS; stopped.
+            Receipt ../../../receipts/results.json; attempt F-1.
+            Lifecycle ../../../receipts/lifecycle.json; attempt F-1.
+        acceptance
+            Assigned phase returned current evidence; no actual worker activity claimed.
+    T7
+        title       records-1 bounded phase
+        status      done
+        priority    medium
+        blocked_by  [@T3, @T6]
+        satisfies   []
+        description
+            STIPULATED FICTIONAL. records-1 terminal PASS; stopped.
+            Receipt ../../../receipts/results.json; attempt records-1.
+            Lifecycle ../../../receipts/lifecycle.json; attempt records-1.
+        acceptance
+            Assigned phase returned current evidence; no actual worker activity claimed.
+    T8
+        title       Catalog consumer held
+        status      open
+        priority    medium
+        blocked_by  [@T3]
+        satisfies   []
+        description
+            BLOCKED by current label prerequisite ISSUES; immutable duplicate id 7.
+            Gate ../../../receipts/results.json; attempt L-check-1.
+        acceptance
+            Dispatch only after a current independent label PASS.

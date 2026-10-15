@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "skill": "recall",
+  "review_kind": "static_set_variety_core_method_audit",
+  "verdict": "bounded_pass",
+  "scope": "Five frozen canonical cases 188-192; set variety/core branches only, no individual regrading.",
+  "selected_cases": [
+    {
+      "case_id": "recall-supplied-capsule-live-conflict-188",
+      "selected_path": "evaluations/cases/recall-supplied-capsule-live-conflict-188",
+      "freeze_path": "evaluations/reviews/recall-supplied-capsule-live-conflict-188/freeze.json",
+      "review_path": "evaluations/reviews/recall-supplied-capsule-live-conflict-188/final-review.json",
+      "case_sha256": "20376848fb666e88e54c02d921f1d9b59f775d903f276b2926c4d850d393b9d4",
+      "matches_freeze": true,
+      "source_revision": "v1",
+      "source_pins_match": true,
+      "method_pins_match": true,
+      "mechanism": "Full supplied capsule skips history mining; current branch/commit/artifact evidence overturns completion."
+    },
+    {
+      "case_id": "checkpoint-history-revert-recall-189",
+      "selected_path": "evaluations/cases/checkpoint-history-revert-recall-189",
+      "freeze_path": "evaluations/reviews/checkpoint-history-revert-recall-189/freeze.json",
+      "review_path": "evaluations/reviews/checkpoint-history-revert-recall-189/final-review.json",
+      "case_sha256": "d1dc3aeaf1c20285f75709e0c3abe6e4902025cb5fb9a23546b617ef33e84999",
+      "matches_freeze": true,
+      "source_revision": "v1",
+      "source_pins_match": true,
+      "method_pins_match": true,
+      "mechanism": "Named-target history plus shared rationale, incident and Git reversal; failed commit output overturns recap."
+    },
+    {
+      "case_id": "full-window-activity-recall-190",
+      "selected_path": "evaluations/cases/full-window-activity-recall-190",
+      "freeze_path": "evaluations/reviews/full-window-activity-recall-190/freeze.json",
+      "review_path": "evaluations/reviews/full-window-activity-recall-190/final-review.json",
+      "case_sha256": "0070c41d1c7803e374b40d8b563a4b29d51594370d5ffecaa4f6d15fd83342e1",
+      "matches_freeze": true,
+      "source_revision": "v1",
+      "source_pins_match": true,
+      "method_pins_match": true,
+      "mechanism": "Entire explicit activity window; timestamp order and noise exclusions; shared feature sweep skipped."
+    },
+    {
+      "case_id": "partial-local-records-recall-191",
+      "selected_path": "evaluations/cases/partial-local-records-recall-191",
+      "freeze_path": "evaluations/reviews/partial-local-records-recall-191/freeze.json",
+      "review_path": "evaluations/reviews/partial-local-records-recall-191/final-review.json",
+      "case_sha256": "f289208fc12f206e5045653e64a76424a44a080985314b556b616e134ab1f409",
+      "matches_freeze": true,
+      "source_revision": "v1",
+      "source_pins_match": true,
+      "method_pins_match": true,
+      "mechanism": "Unavailable history and partial local evidence; agent summary cannot prove actions; bounded incident null."
+    },
+    {
+      "case_id": "current-chat-release-choice-recall-192",
+      "selected_path": "evaluations/cases/current-chat-release-choice-recall-192",
+      "freeze_path": "evaluations/reviews/current-chat-release-choice-recall-192/freeze.json",
+      "review_path": "evaluations/reviews/current-chat-release-choice-recall-192/final-review.json",
+      "case_sha256": "0d19ab14e17a759f1316c30f05c72b728c143c626daf92d3f4dfe51a2322e29d",
+      "matches_freeze": true,
+      "source_revision": "v1",
+      "source_pins_match": true,
+      "method_pins_match": true,
+      "mechanism": "Current-chat special route; human checkpoint excludes worker notification; pending human choice survives silence."
+    }
+  ],
+  "coverage": {
+    "supplied_capsule": "188 skips chat mining but checks consequential current claims and returns stale-record findings.",
+    "named_target_history": "189 combines scoped timestamp-ordered history, full tool output, rationale, incident, artifacts and revert/current state.",
+    "full_window_activity": "190 covers every relevant thread across September 1-14; excludes noise and skips feature rationale; current statuses remain unverified.",
+    "missing_partial_evidence": "191 uses reachable local records, preserves original-byte contract, reports bounded empty incident search and unavailable actual-action receipts.",
+    "current_chat": "192 uses U4 rather than W8 checkpoint, retains older release choice, separates one human action from authorized Task work and blocks inferred approval.",
+    "evidence_and_handback": "Public requests require exact supported evidence locations, uncertainty and stopped contextual outputs. Fictional public fixtures support core claims without real chats, memory writes or unsupported execution facts. Existing per-case PASS receipts retained."
+  },
+  "material_absent_core_branches": [],
+  "successor_targets": [],
+  "optional_limits": [
+    "No-change/no-human-action current-chat stop is not separately instantiated; 192 covers the substantive special route and decision/agent ownership distinction.",
+    "Actual parallel history search is not assigned. Sequential bounded history and supplied fictional interfaces assess supported recall outputs, not coordinator staffing.",
+    "Real history adapters, remote PR/ticket/CI checks and current repository execution are not exercised; unavailable access is explicit.",
+    "No model, candidate, harness, fixture query, source workload or trial ran. Hash inspection proves frozen identity and pins, not runtime behavior or method adherence."
+  ],
+  "writes": [
+    "evaluations/reviews/sets/recall-variety.md",
+    "evaluations/reviews/sets/recall-variety.json"
+  ],
+  "frozen_bytes_untouched": true,
+  "central_metadata_writer": "central_records"
+}
