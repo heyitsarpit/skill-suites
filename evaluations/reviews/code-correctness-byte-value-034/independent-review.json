@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "case_id": "code-correctness-byte-value-034",
+  "reviewer": "/root/dataset_pipeline/owner_engineering/review_034",
+  "reviewed_at_utc": "2026-10-14T21:48:38Z",
+  "verdict": "PASS",
+  "case_sha256": "407d81d723a4cdefd1c50a9f1ff391fae9983722e4d616923a513a6ed8146c1e",
+  "snapshot_sha256": "02f6672f47f6eba306f5c0db669af78ca4ee24d87e943715273042ed6f49df17",
+  "execution": "Static source/license/method reads, hash identity checks and read-only packet guard only. No source, fixture, candidate, model, harness or workload execution; no trials or benchmarks.",
+  "gates": {
+    "fidelity": "pass: actual method and all three dependencies read; construction-only validity, zero shared-state owners, entry validation and honest enforcement are central",
+    "solvability": "pass: public packet fully specifies byte semantics, bounds, failures, platform mechanisms and requested outputs",
+    "rubric": "pass: five qualitative non-compensating dimensions; all private criteria entailed by public requirements",
+    "leakage": "pass: public original proposal and request disclose no source path, reference answer or private criteria",
+    "source_and_method_identity": "pass: exact revision, source and MIT license hashes, all four method bindings and external snapshot packet guard verified",
+    "complete_par": "pass: owners, invariants, representation, contracts, enforcement, attacks, verification, arithmetic, termination and cost all instantiated; every V1-V6 output supplied",
+    "single_consequential_near_miss": "pass: exact one-line diff changes max(needle.length,1) stride to +1; V1 admits overlaps and independently fails dimensions 2 and 3"
+  },
+  "source": {
+    "revision": "bd6068c30e9074a90c285e47912fa0b047d07597",
+    "path": "evaluation-sources/memchr/src/memmem/mod.rs",
+    "sha256": "d869159f0d0c1915d7acc42a6a4aa3c97c049ddc043e6566afeb78ad290995d1",
+    "license_sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f",
+    "license": "Unlicense OR MIT; MIT selected",
+    "copyright": "Copyright (c) 2015 Andrew Gallant",
+    "facts": "FindIter::next searches a byte suffix, returns absolute byte offset, and advances by needle.len().max(1); module docs distinguish every byte boundary from UTF-8 boundaries. The cap, materialization and numeric representation are original exercise adaptations."
+  },
+  "findings": []
+}

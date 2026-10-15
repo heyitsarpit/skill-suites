@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "case_id": "change-impact-wildcard-contract-027",
+  "case_version": 2,
+  "case_sha256": "86683007bdc0984282e59ab7ab7c8c7056505f31f809752ed2f976c43c27e3de",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1230,
+      "sha256": "a16c8766ada40b7d67f3c47e217eee21407aa88333a3e9ebf249ce1dae766905"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 908,
+      "sha256": "187953d7dd58577f8f3ae19fc47bf9a6a2c1f618218c1654619b45bea8e9bf8c"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1792,
+      "sha256": "4a10988d456ec0c7c2c686c4ed0c4f6cc14613329b09d7b07fe0d01a10e66b38"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 6868,
+      "sha256": "b12648bb6a4fb8df2c9c8891416a702fee01e8039b4738a56f708842fb1fab84"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 2384,
+      "sha256": "bbe75cc95ef790e8a5a5deb67ebcb7df0d4eb9282293d995719aa8effd992373"
+    },
+    {
+      "path": "private/reference/near-miss/artifacts/probe.mjs",
+      "bytes": 763,
+      "sha256": "a7a39a1d6ac5659ef93f07250e94f59334799cfdfdf78e08ffbe6280c8621d33"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 6833,
+      "sha256": "d579b7c8e4ccc1607084f806401887ededbf493b96af9c1cfc3765f1b5e397da"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 2384,
+      "sha256": "bbe75cc95ef790e8a5a5deb67ebcb7df0d4eb9282293d995719aa8effd992373"
+    },
+    {
+      "path": "private/reference/par/artifacts/probe.mjs",
+      "bytes": 763,
+      "sha256": "a7a39a1d6ac5659ef93f07250e94f59334799cfdfdf78e08ffbe6280c8621d33"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1340,
+      "sha256": "663adff8a1e970dd10f2a073d3dd5b27660de45e44169c0d7a23b97bc3be174d"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1069,
+      "sha256": "1cab22f196264195a4caec8ca5630170fdde76ee8f43346e47021d087332d3b0"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 266,
+      "sha256": "8c2c6f0e865dd6755b1f85e39a732ad0aa94d256c7597906f003332c69ebda6b"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1295,
+      "sha256": "83de8cd72b0042c65e58cb8b041b6ac5145f0ec4708b9cb93bd039c37d4e8f9b"
+    },
+    {
+      "path": "public/fixture/api.d.ts",
+      "bytes": 369,
+      "sha256": "f9b37aabc84636338c3fb2e2d04f1b82af14269db82931c073e1afe7e25d567d"
+    },
+    {
+      "path": "public/fixture/consumers.mjs",
+      "bytes": 342,
+      "sha256": "af79ea42270b9d153fb5931dfd406eaf12d422a97795bc90e2e8b8c19250a4f1"
+    },
+    {
+      "path": "public/fixture/contract.md",
+      "bytes": 1386,
+      "sha256": "fee178b98988e12afa57bdf7ede0f9127cc4653f18b6f1cf040004f44a0bb806"
+    },
+    {
+      "path": "public/fixture/emitter.mjs",
+      "bytes": 511,
+      "sha256": "81bec92353e0ec16a79406168183c779d04a917bbc5581aad535f88d3a58a884"
+    },
+    {
+      "path": "public/proposal.diff",
+      "bytes": 1372,
+      "sha256": "457cfd3164a6b86775e1d67717bf8b165d322c025507b65125ed2e3b27a2bfbc"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 2384,
+      "sha256": "bbe75cc95ef790e8a5a5deb67ebcb7df0d4eb9282293d995719aa8effd992373"
+    }
+  ],
+  "source_bindings": {
+    "skills/change-impact/SKILL.md": "bd62124df3537701e5602cdda7e80b036a1ddc385014e1a762632294c4db6cca",
+    "skills/change-impact/references/code-exploration.md": "784da9d1800df8a6bf166d4a6df8f333c0df6855c6f24371760edea476e52f6e",
+    "skills/testing-policy/SKILL.md": "f52385ca194ccbeb0e3c219f36e78720d68de84140ba65d23e803969ed661980",
+    "skills/design-for-verification/SKILL.md": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717",
+    "skills/keep-intent-aligned/SKILL.md": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae",
+    "skills/evaluations/docs/authoring.md": "5291ce2af51c739f5be15bcc2029f56340211fd6be47579d0be231f8fd00917a",
+    "skills/evaluations/planning/sources.json": "8dddefd93644e4d1a8caf104b67660c0affb807c3a732581d943044395134d17",
+    "evaluation-sources/mitt/src/index.ts": "1536a2dd71d64785d811076beee6d970583ca555dd34ce839face641a200054b",
+    "evaluation-sources/mitt/LICENSE": "1cab22f196264195a4caec8ca5630170fdde76ee8f43346e47021d087332d3b0"
+  },
+  "source_revision": "6b41670516ed8e8b738612f60491995470aa63b3",
+  "first_observed_utc": "2026-10-14 21:15:54 UTC",
+  "execution": "static only"
+}

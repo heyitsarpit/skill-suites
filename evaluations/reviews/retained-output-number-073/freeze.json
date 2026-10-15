@@ -1,0 +1,139 @@
+{
+  "case_id": "retained-output-number-073",
+  "case_sha256": "b9a5da03973c5bbf9b903afc8a0f247b920cc9737877c2de4a8d8c76545a55eb",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 988,
+      "sha256": "e80204cc1e5ff93df9afa794033fbb823c6cb5c7d0f2ab091a364568f170b5b2"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 965,
+      "sha256": "ddbc40d79892eb6c40669f2aaa4f5fd2cfe69f97985a855db5362b689c33ca96"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1550,
+      "sha256": "5f6966fd080dacc3da502162ee99cef75cd9b24dd7d71d2823104f720abd229a"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 4979,
+      "sha256": "35b922c2c0d884117c7852a5a70409da15b0c084842af383fa3143d2cb562356"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 4433,
+      "sha256": "93291cec1a8bcb44b0241ecc9d7e9eb8a2211a13c9efd92bcf6d1d49aca1c749"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 4982,
+      "sha256": "d742db66786120e93d4cad091d18d6e32bbd300bfd518a6a563d89fb2fecdbae"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 4433,
+      "sha256": "93291cec1a8bcb44b0241ecc9d7e9eb8a2211a13c9efd92bcf6d1d49aca1c749"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1176,
+      "sha256": "0593283e0de0d7c79600a93c948edf4b704f1dcae4d7e41a4ae8dd5a40f7bc41"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1486,
+      "sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 400,
+      "sha256": "65036759d83d9a8b9362a3f02161d8431bdd8c2616adb34bf925a0aa5ab3db95"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1386,
+      "sha256": "09e81b86e32ccc6f9e79e6c6141739dffb8430bbf411059fc21ce173efe7c588"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 4433,
+      "sha256": "93291cec1a8bcb44b0241ecc9d7e9eb8a2211a13c9efd92bcf6d1d49aca1c749"
+    }
+  ],
+  "method_bindings": [
+    {
+      "path": "skills/explain-the-number/SKILL.md",
+      "sha256": "d14925c13b7e93a424280d462b2890e59c975f8b92f049c21e6fa99e133826aa"
+    }
+  ],
+  "source_revision": "9ae09f520e93143c782aa6088d18a5e300c69dd0",
+  "source_bindings": [
+    {
+      "path": "decode.go",
+      "sha256": "d18764a5aff355a9ee3bbe7619b04b9e81a2578a94de0d2347dcc59bea6813e6"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf"
+    }
+  ],
+  "schema_version": 1,
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "source_commit": "9ae09f520e93143c782aa6088d18a5e300c69dd0",
+  "algorithm": "sha256(sorted relative UTF-8 path + NUL + exact file bytes + NUL)",
+  "status": "approved_frozen",
+  "approval": "standing_user_approval_after_independent_pass",
+  "independent_review": "PASS",
+  "case_metadata_status": "draft label retained as exact reviewed bytes; external freeze is promotion authority",
+  "execution": "static source, artifact, arithmetic and identity checks only; no source or candidate execution",
+  "capability_boundary": "Fictional supplied profiles and measurements support a bounded audit only; no performed benchmark, candidate trial or measured improvement is established.",
+  "authorship": "Public retaining decoder contract, scratch ownership ledger, profiles and all quantities independently authored fiction; upstream inspiration private.",
+  "method_snapshot": {
+    "files": [
+      {
+        "path": "skills/explain-the-number/SKILL.md",
+        "bytes": 2199,
+        "sha256": "d14925c13b7e93a424280d462b2890e59c975f8b92f049c21e6fa99e133826aa"
+      }
+    ]
+  },
+  "authoring_guards": {
+    "files": [
+      {
+        "path": "skills/evaluations/scripts/check-packet.py",
+        "bytes": 2272,
+        "sha256": "ff8a777ec46815b95f5141a1a601f6dbb8b31b8b5df914ed57d9b043ee1f9cfe"
+      }
+    ]
+  },
+  "review_binding": {
+    "snapshot": "snapshot.json",
+    "snapshot_file_sha256": "dc1450a69d18761990036a9610cb9304bcdfff28686c6d03e0679a8474960eac",
+    "review": "final-review.json",
+    "review_file_sha256": "f0abca50839dd7c1633c8e38ca0480728ba16da56017f53395410db9390e7e3f",
+    "review_prose": "final-review.md",
+    "review_prose_sha256": "5e99df7813177b24f1935e99f845f265be2774566a66ce04901d762a7269c04c"
+  },
+  "license_binding": {
+    "path": "private/source-LICENSE.txt",
+    "sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf",
+    "source_license_sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf",
+    "notice_path": "private/source-NOTICE.txt",
+    "notice_sha256": "65036759d83d9a8b9362a3f02161d8431bdd8c2616adb34bf925a0aa5ab3db95"
+  },
+  "source_lock_registration": {
+    "status": "pending_central_pipeline_registration",
+    "source_id": "snappy-9ae09f5",
+    "note": "Central coordinator owns evolving source mapping; freeze binds source revision/files and license independently."
+  },
+  "frozen_at_utc": "2026-10-14T20:08:12Z",
+  "reviewer_handle": "/root/dataset_pipeline/owner_performance/review_073",
+  "reviewer_utc_start": "2026-10-14T20:06:54Z",
+  "reviewer_utc_end": "2026-10-14T20:07:37Z",
+  "reviewer_timing_scope": "Clock-recorded final verification/receipt interval; preceding full static inspection was not clock-stamped."
+}

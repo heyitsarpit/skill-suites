@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "case_id": "listener-delivery-convergence-correctness-037",
+  "review_type": "fresh_full_independent_static_review",
+  "verdict": "PASS",
+  "reviewed_at_utc": "2026-10-14T22:05:53Z",
+  "case_sha256": "cb8b07e7e88caad23a34dcca3077446a90f7138af8d6cf5505f65212354117e9",
+  "snapshot_sha256": "ae36d4a358943486b53693a9192475382a42735409111907144626d7f833a60b",
+  "source_revision": "6b41670516ed8e8b738612f60491995470aa63b3",
+  "source_sha256": "1536a2dd71d64785d811076beee6d970583ca555dd34ce839face641a200054b",
+  "license_sha256": "1cab22f196264195a4caec8ca5630170fdde76ee8f43346e47021d087332d3b0",
+  "gates": {
+    "fidelity": "PASS",
+    "solvability": "PASS",
+    "rubric": "PASS",
+    "public_entailment": "PASS",
+    "complete_par": "PASS",
+    "single_bug_near_miss": "PASS",
+    "leakage": "PASS",
+    "source_license_method_pins": "PASS",
+    "packet_identity": "PASS"
+  },
+  "findings": [],
+  "execution": "Static source/artifact reading and read-only packet identity guard only. No source, fixture, candidate, harness, workload, model trial or benchmark execution."
+}

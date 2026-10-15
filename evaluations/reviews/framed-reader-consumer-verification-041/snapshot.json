@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "case_id": "framed-reader-consumer-verification-041",
+  "case_sha256": "f746719f4becfc2407683216694ae62df99b0925f44c6c1b59cc71350532df01",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1076,
+      "sha256": "bdd9265da95b87f294bcf174d7004ce4906238b4c52a106aa02e61dd8473ba9d"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 679,
+      "sha256": "f7767acc1919a33fffb01060094f5a29cf71e3b0b076cf174d55f4cf3c1fd5ef"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 492,
+      "sha256": "2758ad9f33b8402951a5e259dbe1ab2ce28589731a6659ea8d1fed9db694369f"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 349,
+      "sha256": "8b3730fa2d11ccb9a4104f3f3649a5ef5f1f57ed83f8d5ac75284356d695d252"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1270,
+      "sha256": "e4b1a23a35a42420d3448d02ff4c6c7ecafb392dff9a9b03eb5a381e6739dfab"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 4449,
+      "sha256": "f04992fa771c50d1cdb654218f1c9bdf7031f4fb11e444eadb3037947a04370b"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 829,
+      "sha256": "063314b1eaacb867166abf979523915946eb8207153d3d8a37fe8364201a6337"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 4436,
+      "sha256": "95f5129d4df2a458e5d9a7e92402a88250a9a463afb47315eca3858ad6fe880a"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 829,
+      "sha256": "063314b1eaacb867166abf979523915946eb8207153d3d8a37fe8364201a6337"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 978,
+      "sha256": "58461802c197fc1718d68ff207cfffd1c251e6b2061e96c322a7bdfe00266b8e"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1486,
+      "sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 166,
+      "sha256": "be3068a60c2946c15e2f47ea3432a6b5da05c5f1dd1f5db2d7f689eb20f87d01"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 750,
+      "sha256": "f6e8b6778c48b39fd0083fdf1bb1a365ad891e663e1802ee94ba3087b6da8193"
+    },
+    {
+      "path": "public/current.md",
+      "bytes": 3607,
+      "sha256": "da9d4d9b838540c217d72adc895f580ce721dc639f0e5226427f29d4e02e918b"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 829,
+      "sha256": "063314b1eaacb867166abf979523915946eb8207153d3d8a37fe8364201a6337"
+    }
+  ]
+}

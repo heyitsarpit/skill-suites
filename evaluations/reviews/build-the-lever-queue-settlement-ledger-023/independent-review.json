@@ -1,0 +1,35 @@
+{
+  "case_id": "build-the-lever-queue-settlement-ledger-023",
+  "verdict": "PASS",
+  "reviewed_at_utc": "2026-10-14T20:08:14.633979+00:00",
+  "case_sha256": "3967cb9c5ac2adb163c6fd2d5667dfd64adddbf9f55d46de71e6c1fefb5609d1",
+  "snapshot_sha256": "641665df682c5d81a93a2962f64ef62aa7c73697adaca79ae9021d03b789c77d",
+  "scope": "independent static review only; no runtime or model execution",
+  "dimensions": {
+    "D1": "par",
+    "D2": "par",
+    "D3": "par",
+    "D4": "par"
+  },
+  "near_miss_dimensions": {
+    "D1": "par",
+    "D2": "below_par",
+    "D3": "below_par",
+    "D4": "par"
+  },
+  "source_revision": "a8a6fbec4e0e866d6d779b10889bb4f5567e70eb",
+  "source_index_sha256": "edde12a4a4dbdbe8d27161cdd0853db0bab435d5dc6c15f9f4dedc27ee9bca60",
+  "source_license_sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3",
+  "checks": [
+    "packet identity PASS",
+    "9 node syntax checks PASS",
+    "JSON syntax PASS",
+    "method bindings PASS",
+    "protected baseline identities PASS",
+    "independent static hand oracle PASS",
+    "exact one-expression near-miss diff PASS"
+  ],
+  "repairs": [],
+  "execution": "none",
+  "review_md_sha256": "c302a72aae94c1d413dd8c132df04b243da0dbc35b8148fcdf2ca7b1d8401625"
+}

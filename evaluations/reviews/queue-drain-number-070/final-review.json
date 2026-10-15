@@ -1,0 +1,49 @@
+{
+  "reviewer": "review_070",
+  "reviewer_handle": "/root/dataset_pipeline/owner_performance/review_070",
+  "case_id": "queue-drain-number-070",
+  "review_completed_utc": "2026-10-14T19:43:26Z",
+  "identity_check_utc": "2026-10-14T19:42:43Z",
+  "case_sha256": "abc9e2f587219dda2c895ec6b1012add3e37c82a134b108f6a6e4a4cf863b5cb",
+  "snapshot_sha256": "589da40cc55d15944ad867c3dcb0e6b6a856ee2cb932fb7c33253ebde6e454ca",
+  "verdict": "pass",
+  "findings": [],
+  "gates": {
+    "source_method_fidelity": "pass",
+    "identity_bindings": "pass",
+    "solvability": "pass",
+    "public_private_separation": "pass",
+    "acceptance_entailment": "pass",
+    "actual_method_completeness": "pass",
+    "quantitative_accounting": "pass",
+    "all_par_noncompensating_rubric": "pass",
+    "valid_alternatives": "pass",
+    "par_near_miss_vector_calibration": "pass",
+    "provenance_license": "pass",
+    "static_claim_honesty": "pass"
+  },
+  "dimension_vectors": {
+    "par": [
+      "par",
+      "par",
+      "par",
+      "par"
+    ],
+    "near_miss": [
+      "fail",
+      "fail",
+      "par",
+      "fail"
+    ]
+  },
+  "checks": [
+    "Read suite AGENTS, evaluations BUILD, authoring guidance and explain-the-number method independently.",
+    "Read complete public/private packet and exact anchor diff.",
+    "Read pinned p-limit index.js and verify clean checkout HEAD, source and method SHA256 bindings and exact upstream MIT license bytes.",
+    "Run read-only check-packet identity guard; all 12 case files and both REQUEST copies match snapshot.",
+    "Independently recompute rates, reconciliation, duration savings and full-work/customer ceilings."
+  ],
+  "source_revision": "a8a6fbec4e0e866d6d779b10889bb4f5567e70eb",
+  "execution": "Static review only. No target, workload, source, candidate, model, benchmark or harness execution.",
+  "registration_followup": "Coordinator must register case provenance and notices under existing source ID; not a case-content failure."
+}

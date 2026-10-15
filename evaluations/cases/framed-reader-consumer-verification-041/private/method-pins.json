@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "bindings": [
+    {
+      "path": "skills/design-for-verification/SKILL.md",
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    },
+    {
+      "path": "skills/runtime-verification/SKILL.md",
+      "sha256": "c4fa998eec34bffc61238f692ff29f51d03cee7bab832ce78730556434eee384"
+    }
+  ]
+}

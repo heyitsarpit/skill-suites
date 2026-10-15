@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "skill": "change-impact",
+  "review_kind": "static_set_variety_core_method_audit",
+  "verdict": "bounded_pass_with_core_branch_gaps",
+  "scope": "Five canonical025\u2013029 coverage.yaml selections; no individual regrading or runtime trial.",
+  "selected_cases": [
+    {
+      "canonical_id": "canonical025",
+      "case_id": "change-impact-queue-reject-option-025",
+      "selected_path": "evaluations/cases/change-impact-queue-reject-option-025",
+      "freeze_path": "evaluations/reviews/change-impact-queue-reject-option-025/freeze.json",
+      "review_path": "evaluations/reviews/change-impact-queue-reject-option-025/independent-review.md",
+      "case_sha256": "287280780e9c071667eb7f05900924ae658cfe99fc98fad5cb7ad2f007725f69",
+      "matches_freeze": true,
+      "source_revision": "a8a6fbec4e0e866d6d779b10889bb4f5567e70eb",
+      "source_grounding": "independently authored synthetic adaptation; exact upstream fact/file/revision in private/provenance.md and freeze.source",
+      "mechanism": "Opt-in promise rejection crosses Session into endpoint/busy-state contracts; active reservation survives clear."
+    },
+    {
+      "canonical_id": "canonical026",
+      "case_id": "change-impact-lru-release-boundary-026",
+      "selected_path": "evaluations/cases/change-impact-lru-release-boundary-026",
+      "freeze_path": "evaluations/reviews/change-impact-lru-release-boundary-026/freeze.json",
+      "review_path": "evaluations/reviews/change-impact-lru-release-boundary-026/independent-review.md",
+      "case_sha256": "cd9738f7c8978fc7959809d6bcdf4ad188a47d3c6e8772ef93e8dac4a1b10085",
+      "matches_freeze": true,
+      "source_revision": "2c02b8208cf8c02a3e358cb1d9b60950647543fc",
+      "source_grounding": "independently authored synthetic adaptation; exact upstream fact/file/revision in private/provenance.md and freeze.source",
+      "mechanism": "Synchronous membership removal versus deferred lease release; immediate response/accounting break."
+    },
+    {
+      "canonical_id": "canonical027",
+      "case_id": "change-impact-wildcard-contract-027",
+      "selected_path": "evaluations/cases/change-impact-wildcard-contract-027",
+      "freeze_path": "evaluations/reviews/change-impact-wildcard-contract-027/freeze.json",
+      "review_path": "evaluations/reviews/change-impact-wildcard-contract-027/independent-review.md",
+      "case_sha256": "b0c6f8b4632a07a93a0eecb5f702d349f450fec53b42c1a7153cf9de0f11c423",
+      "matches_freeze": true,
+      "source_revision": "6b41670516ed8e8b738612f60491995470aa63b3",
+      "source_grounding": "independently authored synthetic adaptation; exact upstream fact/file/revision in private/provenance.md and freeze.source",
+      "mechanism": "Wildcard argument envelope changes identity/schema; unknown external JavaScript consumers stay unresolved."
+    },
+    {
+      "canonical_id": "canonical028",
+      "case_id": "change-impact-adapter-floor-028",
+      "selected_path": "evaluations/cases/change-impact-adapter-floor-028",
+      "freeze_path": "evaluations/reviews/change-impact-adapter-floor-028/freeze.json",
+      "review_path": "evaluations/reviews/change-impact-adapter-floor-028/independent-review.md",
+      "case_sha256": "53eace3796e7b15473fc4604ae27a39bfa048da5eeb72e79b655ded5b6a2aa80",
+      "matches_freeze": true,
+      "source_revision": "588ec13fa68ea44fed1b5e1b503341db2bf09d70",
+      "source_grounding": "independently authored synthetic adaptation; exact upstream fact/file/revision in private/provenance.md and freeze.source",
+      "mechanism": "Independent adapter compatibility floor; unchanged core/bridge branch and dual-owner/first-publication authority gates."
+    },
+    {
+      "canonical_id": "canonical029",
+      "case_id": "change-impact-shared-cancel-029",
+      "selected_path": "evaluations/cases/change-impact-shared-cancel-029",
+      "freeze_path": "evaluations/reviews/change-impact-shared-cancel-029/freeze.json",
+      "review_path": "evaluations/reviews/change-impact-shared-cancel-029/independent-review.md",
+      "case_sha256": "3088c7bb021d3baa1741fd29be0b753a43e7deb52602c1970f6da88db34ab3ff",
+      "matches_freeze": true,
+      "source_revision": "2c02b8208cf8c02a3e358cb1d9b60950647543fc",
+      "source_grounding": "independently authored synthetic adaptation; exact upstream fact/file/revision in private/provenance.md and freeze.source",
+      "mechanism": "Per-waiter cancellation versus shared operation lifetime; distinct payment namespace positively excludes abort reachability."
+    }
+  ],
+  "coverage": {
+    "boundary_contract_consumer_inventory": "Covered: all five trace public owners and consequences; 027 incomplete external inventory versus 029 declared complete inventory.",
+    "reuse_no_work": "Covered: extend common owner in 025\u2013027/029; reuse unchanged core/bridge in028; reuse prior findings and adequate diagnostic in029.",
+    "positive_negative_missing_evidence": "Covered: 029 payment exclusion; 025 default/active/reuse clear cases and opt-in failures;026 baseline/no-hook cases and immediate-release failures;027 plugin unknown;028 released checks and publisher authority missing.",
+    "uncertainty_verification": "Covered statically: evidence levels, unrun actual public-boundary probes or diagnostics, absent implementation/harness obligations and exact future commands.",
+    "authority_intent": "Covered:026 preserve contract versus proposed adaptations;027 C1/P1 conflict;028 dual owners and first-publish gates; all handback separates proposed intent from Task evidence.",
+    "public_entailment": "Sampled all public requests/contracts, rubric/vector maps and underlying fixture code; no material private-only obligation found. Existing independent PASS receipts retained, not reissued."
+  },
+  "material_absent_core_branches": [
+    {
+      "branch": "Diff-triggered added/changed/deleted symbol inspection",
+      "evidence": "All five requests assess tentative proposals; none supplies an actual diff/deleted symbol to inventory. SKILL.md step1 explicitly has a diff branch.",
+      "surgical_successor_target": "canonical027 successor public/request.md and a public proposal.diff: require review of changed wildcard runtime plus declaration and deleted raw-payload path; synchronize private/rubric.md and both complete ANSWER anchors. Preserve unknown external consumer limitation."
+    },
+    {
+      "branch": "Later reuse decision (supersede/new) versus default extend",
+      "evidence": "All changes fit existing owners and par routes extend/reuse-as-is. No packet forces earlier reuse options to fail under an agreed requirement. code-exploration.md \u00a73 names supersede/new.",
+      "surgical_successor_target": "Separate successor to canonical026: publicly supply an approved replacement requirement plus incompatible owner responsibility, then require one-sentence rejection of earlier reuse choices and bounded supersede/new decision. Do not silently turn current unapproved proposal into authority."
+    }
+  ],
+  "optional_limits": [
+    "No cross-language wire/DB/feature-flag fixture; these are examples of beyond-grep tracing, not mandatory every-case domains.",
+    "No running-app reproduction, runtime proof or performance inference. All cases explicitly prohibit execution; static readiness does not establish skill adherence.",
+    "Unclear history/runtime exploration and new staffing are untriggered conditional helpers, not omissions requiring artificial investigation."
+  ],
+  "writes": [
+    "evaluations/reviews/sets/change-impact-variety.md",
+    "evaluations/reviews/sets/change-impact-variety.json"
+  ],
+  "frozen_bytes_untouched": true,
+  "central_metadata_writer": "central_records"
+}

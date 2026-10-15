@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "case_id": "build-the-lever-spec-reference-audit-024",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "status": "draft_ready_for_independent_review",
+  "skill": "build-the-lever",
+  "expected_output": "bounded Spec/index named-fact audit lever with independent manual first-unit oracle",
+  "public_files": [
+    "public/fixture/README.md",
+    "public/fixture/inventory.mjs",
+    "public/fixture/spec.index",
+    "public/fixture/src/alpha/Alpha.spec",
+    "public/fixture/src/beta/Beta.spec",
+    "public/fixture/src/gamma/Gamma.spec",
+    "public/request.md"
+  ],
+  "private_files": [
+    "private/calibration.md",
+    "private/provenance.md",
+    "private/reference/near-miss/ANSWER.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/near-miss/artifacts/evidence/expected.json",
+    "private/reference/near-miss/artifacts/evidence/hand-alpha.json",
+    "private/reference/near-miss/artifacts/tools/audit.mjs",
+    "private/reference/near-miss/artifacts/tools/verify.mjs",
+    "private/reference/par/ANSWER.md",
+    "private/reference/par/REQUEST.md",
+    "private/reference/par/artifacts/evidence/expected.json",
+    "private/reference/par/artifacts/evidence/hand-alpha.json",
+    "private/reference/par/artifacts/tools/audit.mjs",
+    "private/reference/par/artifacts/tools/verify.mjs",
+    "private/rubric.md",
+    "private/source-LICENSE.txt",
+    "private/source-NOTICE.txt",
+    "private/verification-vectors.md"
+  ],
+  "scope": "static authoring only; no fixture/workload/utility/trial/benchmark execution",
+  "source_id": "suite-fixtures",
+  "review": {
+    "independent": "pending",
+    "human": "standing_approval_after_independent_pass"
+  },
+  "execution": "none"
+}

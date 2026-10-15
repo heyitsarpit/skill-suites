@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "skill": "design-for-performance",
+  "review_kind": "static_set_variety_core_method_audit",
+  "verdict": "bounded_pass",
+  "scope": "Five selected010/079/080/081/082 frozen design packets; set variety/core method, not individual regrading.",
+  "selected_cases": [
+    {
+      "selection": "selected010",
+      "case_id": "hash-ring-generation-cost-010",
+      "selected_path": "evaluations/cases/hash-ring-generation-cost-010",
+      "freeze_path": "evaluations/reviews/hash-ring-generation-cost-010/freeze.json",
+      "review_path": "evaluations/reviews/hash-ring-generation-cost-010/final-review.md",
+      "case_sha256": "a42b5eef15556113427c5c59b0b2ef10813b6e3e6325bc832cbb62ab67afc80a",
+      "matches_freeze": true,
+      "source_revision": "2c02b8208cf8c02a3e358cb1d9b60950647543fc",
+      "mechanism": "Existing whole-list ring construction removes repeated sorting; ordered collision owners and bounded retired generations."
+    },
+    {
+      "selection": "selected079",
+      "case_id": "queue-admission-design-079",
+      "selected_path": "evaluations/cases/queue-admission-design-079",
+      "freeze_path": "evaluations/reviews/queue-admission-design-079/freeze.json",
+      "review_path": "evaluations/reviews/queue-admission-design-079/final-review.md",
+      "case_sha256": "6f97ede3c22cceb1388a17681fe7a859a7e661cf0984de0ecbe64557a98e0a3d",
+      "matches_freeze": true,
+      "source_revision": "a8a6fbec4e0e866d6d779b10889bb4f5567e70eb",
+      "mechanism": "Bounded FIFO ring admission defers buffers but retains reservations through actual promise settlement."
+    },
+    {
+      "selection": "selected080",
+      "case_id": "finder-lifetime-design-080",
+      "selected_path": "evaluations/cases/finder-lifetime-design-080",
+      "freeze_path": "evaluations/reviews/finder-lifetime-design-080/freeze.json",
+      "review_path": "evaluations/reviews/finder-lifetime-design-080/final-review.md",
+      "case_sha256": "c74daa4803b7a7107f8f3419424a3ecb02d87f8e70f2de8ffb37805192ffe8f5",
+      "matches_freeze": true,
+      "source_revision": "bd6068c30e9074a90c285e47912fa0b047d07597",
+      "mechanism": "Exact-marker batch Finder amortizes setup; cold/changed singletons use Direct; unknown setup/search leaves D conditional."
+    },
+    {
+      "selection": "selected081",
+      "case_id": "decoder-storage-design-081",
+      "selected_path": "evaluations/cases/decoder-storage-design-081",
+      "freeze_path": "evaluations/reviews/decoder-storage-design-081/freeze.json",
+      "review_path": "evaluations/reviews/decoder-storage-design-081/final-review.md",
+      "case_sha256": "b8c76e4df9c79d8dd3da2f173ad12a73c3b39d0e36e0c634a7bce6cc1781b9ee",
+      "matches_freeze": true,
+      "source_revision": "9ae09f520e93143c782aa6088d18a5e300c69dd0",
+      "mechanism": "Decoder backing-storage reuse, independent retained outputs and leases; original-source immutability blocks C; missing D size/lifetime evidence."
+    },
+    {
+      "selection": "selected082",
+      "case_id": "keyed-load-design-082",
+      "selected_path": "evaluations/cases/keyed-load-design-082",
+      "freeze_path": "evaluations/reviews/keyed-load-design-082/freeze.json",
+      "review_path": "evaluations/reviews/keyed-load-design-082/final-review.md",
+      "case_sha256": "110b6b0cb47f530c53cfb8cb5197f8dfbd7f1a0adef060c4d46467a3f6e194a3",
+      "matches_freeze": true,
+      "source_revision": "2c02b8208cf8c02a3e358cb1d9b60950647543fc",
+      "mechanism": "Exact-key concurrent flight sharing at existing owner; publication precedes wake; deletion differs from borrower release."
+    }
+  ],
+  "coverage": {
+    "workload_and_budgets": "All five publicly specify operations, distribution/schedule, concurrency, environment or boundary, scoped targets, unknowns and invalidation. 010 full-list updates; 080 marker changes; 081 changing decoded values; 082 exact-key/overlap changes.",
+    "complete_cost_and_lifetime": "010 sort passes, whole horizon and old+new+scratch; 079 moves, waves, shifted preparation and held buffers; 080 setup/search/startup/emission and borrowed lifetime; 081 allocation/copy/input backing/leases/transient replacement; 082 requests/flights/admission/initialization/retained values and dependency temporaries.",
+    "strategy_alternatives": "Existing batch boundary first in010; eager/lazy array/ring in079; borrowed Plan/Direct/owned/filter in080; direct/reuse/copy/pool in081; existing owner/direct/nested sharing/cache in082. Costs or missing authorization/evidence are explicit.",
+    "positive_no_reuse_no_change": "Beneficial reduction in every positive branch; 079 unique required effects forbid job/result coalescing; 080 B/C choose Direct; 081 B direct or equal-cost bounded leases; 082 B1 existing reuse, B2 no overlap, B3 overhead justify NO CHANGE.",
+    "authority_conflict_missing_evidence": "081 C ingress-copy overwrites original source while immutable lifetime remains binding: proposed 673us/80KiB never certifies current fit. D lacks maximum/cost/release evidence. 080 D lacks setup/search values. 082 C object counts cannot establish equivalence/overlap/existing sharing; cancellation/panic protocols require caller reconciliation.",
+    "parity_verification_handback": "All use observable public-boundary outputs/errors, independent expectations, lifetime/admission gates and future targeted plus consumed end-to-end checks. Cold/warm, failed work, bounded follow-up, inconclusive/no-difference, invalidation and caller handback covered across set.",
+    "public_entailment_static_honesty": "Read public requests, par anchors, rubrics/vectors and matching independent reviews. Required costs/branches are publicly entailed; no private-only material obligation found. All cost inputs are fictional predictions; no measured speed, wall-latency/RSS guarantee or source algorithm timing inferred."
+  },
+  "material_absent_core_branches": [],
+  "surgical_successor_targets": [],
+  "optional_limits": [
+    "Only these five mechanisms/domains; no claim of every domain-guide or incidental-line coverage.",
+    "Version-specific source API checks are existing individual-review evidence, not rerun source inspection in this audit.",
+    "No actual measurement, prototype, model trial, implementation or post-measurement Plan/Spec reconciliation. Those require later authorized runtime work; static design coverage is not runtime adherence."
+  ],
+  "registration": {
+    "selected082": "Exact immutable freeze reviewed; source_lock_registration pending central pipeline registration.",
+    "writer": "central_records sole global writer"
+  },
+  "writes": [
+    "evaluations/reviews/sets/design-for-performance-variety.md",
+    "evaluations/reviews/sets/design-for-performance-variety.json"
+  ],
+  "frozen_bytes_untouched": true,
+  "central_metadata_writer": "central_records"
+}

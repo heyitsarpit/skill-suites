@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "case_id": "code-composition-frame-session-032",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1088,
+      "sha256": "9605179887ba0a00ae532082e4b85c7a604bf91dda5fb8e59d077710bd38ef68"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1224,
+      "sha256": "267c934e383bf326aca299e7d56cdfea4cf0ebe0085508284edc85771b7a94cb"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 512,
+      "sha256": "5a8bce069dba143c8544dc792e9b2531a8b6aa9f0908c71a6f5225248d796783"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 952,
+      "sha256": "c4e9726214845f62007bd13470dbdc32ace9879b4552e2790afef0f077677236"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1542,
+      "sha256": "2071b52af2f3a7d4b4e20414d407ce13e8eba81ff194b4e83a86e2cbf903d67f"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 8828,
+      "sha256": "a0feb05da82a969882432c9465eafe317bebe586d0177f0ac9a089662d0ccf4e"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 2848,
+      "sha256": "205f63a65ae8e2ac15bdf38f7c877989b7bebca2da0255b55ea253423025e96a"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 8817,
+      "sha256": "a7c091b8205ac3721bb0d4c94a4b4a5cb564bbcbfef5e2f2d3cd2548cac2e724"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 2848,
+      "sha256": "205f63a65ae8e2ac15bdf38f7c877989b7bebca2da0255b55ea253423025e96a"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1593,
+      "sha256": "ec42b027f65f6ae6f158a79518c6ed6a4adf1e8dfe53bf59d5d64ac40ce82fd5"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1486,
+      "sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 873,
+      "sha256": "227d7b1ab8db20f50c52e5ca75c48b9e1ca5dccfbdcadf0268027976b3654639"
+    },
+    {
+      "path": "public/current.md",
+      "bytes": 4060,
+      "sha256": "84f6046980aad98f069b795d0eb693bba7af01bc5f0c2a4307579ae35f9c2496"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 2848,
+      "sha256": "205f63a65ae8e2ac15bdf38f7c877989b7bebca2da0255b55ea253423025e96a"
+    }
+  ],
+  "case_sha256": "111259dfe22ae6684d83b40ad50a2ee2688b0f1f8907ac7158f5c464effe02a1"
+}

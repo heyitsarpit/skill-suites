@@ -1,0 +1,79 @@
+{
+  "case_id": "change-impact-lru-release-boundary-026",
+  "case_version": 2,
+  "canonical_id": "canonical026",
+  "verdict": "PASS",
+  "reviewed_at_utc": "2026-10-14T21:25:14.125619+00:00",
+  "case_sha256": "c7e91f78a95028cc92c4e54dc7d07ade4f267a078f90fc74fab48d1618da15e8",
+  "snapshot_sha256": "cd830a11e3797cea9717c9e051e45964d37b96b76906ae602dec71bbc726f375",
+  "scope": "independent full static review only",
+  "gates": {
+    "fidelity": "PASS",
+    "solvability": "PASS",
+    "actual_skill_output": "PASS",
+    "supersede_gap": "PASS",
+    "rubric_entailment": "PASS",
+    "calibration": "PASS",
+    "leakage": "PASS",
+    "adaptation_license": "PASS",
+    "packet_identity": "PASS",
+    "v1_immutability": "PASS"
+  },
+  "dimensions": [
+    "par",
+    "par",
+    "par",
+    "par",
+    "par"
+  ],
+  "near_miss_dimensions": [
+    "below_par",
+    "par",
+    "par",
+    "par",
+    "par"
+  ],
+  "source_revision": "2c02b8208cf8c02a3e358cb1d9b60950647543fc",
+  "source_bindings": {
+    "skills/change-impact/SKILL.md": "bd62124df3537701e5602cdda7e80b036a1ddc385014e1a762632294c4db6cca",
+    "skills/change-impact/references/code-exploration.md": "784da9d1800df8a6bf166d4a6df8f333c0df6855c6f24371760edea476e52f6e",
+    "skills/testing-policy/SKILL.md": "f52385ca194ccbeb0e3c219f36e78720d68de84140ba65d23e803969ed661980",
+    "skills/design-for-verification/SKILL.md": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717",
+    "skills/keep-intent-aligned/SKILL.md": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae",
+    "skills/evaluations/docs/authoring.md": "5291ce2af51c739f5be15bcc2029f56340211fd6be47579d0be231f8fd00917a",
+    "skills/evaluations/planning/sources.json": "8dddefd93644e4d1a8caf104b67660c0affb807c3a732581d943044395134d17",
+    "evaluation-sources/groupcache/lru/lru.go": "09457d325209f5e45e81222c0ef5cebe33fd2cee31114dd2e0239723b7915219",
+    "evaluation-sources/groupcache/LICENSE": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68"
+  },
+  "source_facts": {
+    "file": "lru/lru.go",
+    "copyright": "2013 Google Inc.",
+    "license": "Apache-2.0",
+    "ordering": "list and map removal precede OnEvicted",
+    "recency": "resident Add and successful Get promote",
+    "approval": "D2 and F1 are fictional authored adaptations"
+  },
+  "original_v1_guard": {
+    "case_sha256": "cd9738f7c8978fc7959809d6bcdf4ad188a47d3c6e8772ef93e8dac4a1b10085",
+    "freeze_sha256": "cf7400f20c59658165107f184d559138599e6530a5fa614955b3f1a75b6ea621"
+  },
+  "checks": [
+    "v1 and v2 check-packet PASS",
+    "nine bindings PASS",
+    "REQUEST/appendix/probe identity PASS",
+    "probe node --check PASS",
+    "source revision clean status PASS",
+    "upstream license identity PASS",
+    "100-column packet Markdown PASS",
+    "single consequential word diff PASS",
+    "independent static V1-V4 oracle PASS"
+  ],
+  "repairs": [],
+  "execution": "none; read-only identity guards and syntax only",
+  "limits": [
+    "D2 implementation and public owner/completion harness absent",
+    "baseline and proposal probes unrun",
+    "no runtime adherence or model-performance conclusion"
+  ],
+  "review_md_sha256": "029eef336f2ac38640d17a92bd06c7c5d2da0cca8f286db0ac4116b41d9756f9"
+}

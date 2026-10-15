@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "case_id": "finder-lifetime-design-080",
+  "verdict": "PASS",
+  "reviewer": "/root/dataset_pipeline/owner_performance/review_080",
+  "reviewed_at_utc": "2026-10-14T21:15:11.174230+00:00",
+  "case_sha256": "c74daa4803b7a7107f8f3419424a3ecb02d87f8e70f2de8ffb37805192ffe8f5",
+  "snapshot_sha256": "2b87a2fdd9e26cf6d848835989c06e0e257b1d64f3321e810c6fa8b339677c6d",
+  "scope": "Independent static source, identity, artifact and arithmetic review only. No source/workload/candidate/model execution, trials, benchmarks, global or skill edits, commits or freeze.",
+  "findings": [],
+  "gates": {
+    "identity": "PASS",
+    "source_pin_license_notice": "PASS",
+    "fidelity": "PASS",
+    "solvability": "PASS",
+    "public_private_leakage": "PASS",
+    "fictional_evidence_honesty": "PASS",
+    "full_method_outputs": "PASS",
+    "cost_budget_lifetime": "PASS",
+    "consumer_verification": "PASS",
+    "five_noncompensating_dimensions": "PASS",
+    "public_entailment": "PASS",
+    "complete_par": "PASS",
+    "single_bug_near_miss": "PASS",
+    "valid_alternatives_vectors": "PASS",
+    "complete_exact_dual_anchor_calibration_map": "PASS"
+  },
+  "dimension_calibration": {
+    "par": {
+      "C1": "par",
+      "C2": "par",
+      "C3": "par",
+      "C4": "par",
+      "C5": "par"
+    },
+    "near_miss": {
+      "C1": "par",
+      "C2": "par",
+      "C3": "par",
+      "C4": "below_par",
+      "C5": "par"
+    }
+  },
+  "execution": "none",
+  "approval": "Eligible for standing-approval freeze of exactly this reviewed snapshot; no runtime performance claim."
+}

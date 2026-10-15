@@ -1,0 +1,3 @@
+Local independently authored fixtures: UNLICENSED.
+No repository license grant was found or inferred. Redistribution requires owner review.
+No upstream text or source implementation is redistributed in the public packet.

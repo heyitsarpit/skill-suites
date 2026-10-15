@@ -1,0 +1,54 @@
+{
+  "scenario": "phase-unit",
+  "deliveries": [
+    {
+      "seq": 1,
+      "step": 1,
+      "event": "update",
+      "handler": "a",
+      "payload": "p1"
+    },
+    {
+      "seq": 2,
+      "step": 1,
+      "event": "update",
+      "handler": "b",
+      "payload": "p1"
+    },
+    {
+      "seq": 3,
+      "step": 1,
+      "event": "update",
+      "handler": "w",
+      "payload": "p1"
+    },
+    {
+      "seq": 4,
+      "step": 1,
+      "event": "update",
+      "handler": "tail",
+      "payload": "p1"
+    },
+    {
+      "seq": 5,
+      "step": 1,
+      "event": "update",
+      "handler": "audit",
+      "payload": "p1"
+    },
+    {
+      "seq": 6,
+      "step": 2,
+      "event": "update",
+      "handler": "w",
+      "payload": "p2"
+    },
+    {
+      "seq": 7,
+      "step": 2,
+      "event": "update",
+      "handler": "audit",
+      "payload": "p2"
+    }
+  ]
+}

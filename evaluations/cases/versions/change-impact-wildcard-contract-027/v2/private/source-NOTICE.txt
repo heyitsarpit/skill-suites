@@ -1,0 +1,3 @@
+Source inspiration: developit/mitt, src/index.ts, M2 typed/wildcard argument contract.
+Copyright (c) 2021 Jason Miller. MIT; full original license in source-LICENSE.txt.
+Public fixture independently authored; not an upstream request or direct source redistribution.

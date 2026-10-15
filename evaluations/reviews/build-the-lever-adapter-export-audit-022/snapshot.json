@@ -1,0 +1,205 @@
+{
+  "case_id": "build-the-lever-adapter-export-audit-022",
+  "case_sha256": "e1a8b8fa17dcd33a0fab3cca3fd396b81152eaaa209c17031dc49aba09e21dea",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 2000,
+      "sha256": "2c59784444f7c2f09de3927c768f71fc878e918aff6b368b0df46478850843fb"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1315,
+      "sha256": "f1cc4a040dcc02e4a9bf21bbad087c1ed92694d9d289954db2994d37af8da076"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1281,
+      "sha256": "5cc46b61db33f789746b547da3ef2e1307fab7890e1268cbd3fa9992bc5ff803"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 3118,
+      "sha256": "ef0c176eff71dbbf92e47b9c5e67b70f4ae83fbe46346fa283c8341677b1dc27"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 2030,
+      "sha256": "fce1c5a2c45fb7871abf1f48f5e59daefde2c1ea6e11d7331382cb387c683ff6"
+    },
+    {
+      "path": "private/reference/near-miss/artifacts/evidence/expected.json",
+      "bytes": 277,
+      "sha256": "9d6862d74a325a5ca1bee770e0c01ed5a38b7c43b0482c0c82a9ec385664614f"
+    },
+    {
+      "path": "private/reference/near-miss/artifacts/evidence/hand-alpha.json",
+      "bytes": 108,
+      "sha256": "738ca996d6813acec4f45021bc5d0ab6125a4049c40814e8b7ef9ac1c66c1afb"
+    },
+    {
+      "path": "private/reference/near-miss/artifacts/tools/audit.mjs",
+      "bytes": 1090,
+      "sha256": "82b65d431d56bf1cdf0b4b0ec5af18693695a9abd7b9fb84fb3f2c690fc98824"
+    },
+    {
+      "path": "private/reference/near-miss/artifacts/tools/verify.mjs",
+      "bytes": 1488,
+      "sha256": "e4d2763835c39eca417a37595356400289ea11c6e2aa67c1d554af4c32e07ef8"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 3118,
+      "sha256": "ef0c176eff71dbbf92e47b9c5e67b70f4ae83fbe46346fa283c8341677b1dc27"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 2030,
+      "sha256": "fce1c5a2c45fb7871abf1f48f5e59daefde2c1ea6e11d7331382cb387c683ff6"
+    },
+    {
+      "path": "private/reference/par/artifacts/evidence/expected.json",
+      "bytes": 277,
+      "sha256": "9d6862d74a325a5ca1bee770e0c01ed5a38b7c43b0482c0c82a9ec385664614f"
+    },
+    {
+      "path": "private/reference/par/artifacts/evidence/hand-alpha.json",
+      "bytes": 108,
+      "sha256": "738ca996d6813acec4f45021bc5d0ab6125a4049c40814e8b7ef9ac1c66c1afb"
+    },
+    {
+      "path": "private/reference/par/artifacts/tools/audit.mjs",
+      "bytes": 1085,
+      "sha256": "ac57657d150d738c756e98861eb2e110baa44a7a440a0fc3d8fa33f42275b0cd"
+    },
+    {
+      "path": "private/reference/par/artifacts/tools/verify.mjs",
+      "bytes": 1488,
+      "sha256": "e4d2763835c39eca417a37595356400289ea11c6e2aa67c1d554af4c32e07ef8"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1395,
+      "sha256": "7ab7f44570cc3d59e3737276688364b10963071579fa80b312babecea452f613"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1101,
+      "sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 387,
+      "sha256": "28c252d28c06ab46362a1049ee8ff0775a443dd4e135dd6ac0b16991b2e892f8"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1214,
+      "sha256": "5d760dff9df90ab5dc894025586c1d76a169dc0ae825682a6de1c6ff61fab0c3"
+    },
+    {
+      "path": "public/fixture/README.md",
+      "bytes": 1767,
+      "sha256": "2faa8d98104ecf5bd4453cc8d25dacf6f75d81020e3e5d5b448620915bbfee60"
+    },
+    {
+      "path": "public/fixture/adapters/alpha/index.mjs",
+      "bytes": 156,
+      "sha256": "daef0ab4dc7cb94ac737e20b8bf0256d26df6016aab57b8681f21c451c35c499"
+    },
+    {
+      "path": "public/fixture/adapters/alpha/package.json",
+      "bytes": 582,
+      "sha256": "bc61de22bd4650c86b154b35ffa1a4b56bdc03ce4dd571357a7158cb9ed5cfa1"
+    },
+    {
+      "path": "public/fixture/adapters/beta/index.mjs",
+      "bytes": 51,
+      "sha256": "af4fbda9c0a7c9dc0fc39cf7f79df369be829a7b832bd1a7ca169a376498729a"
+    },
+    {
+      "path": "public/fixture/adapters/beta/package.json",
+      "bytes": 307,
+      "sha256": "9fcd52b9efecce002fa5a9aab0950dedf7118ac8daa0425d2e4751407cc06c78"
+    },
+    {
+      "path": "public/fixture/adapters/gamma/index.mjs",
+      "bytes": 54,
+      "sha256": "12d67c192ff4bfdbd3c27ee381f4fff23ef2c51a17e1a5ba4bdf12823c6a6759"
+    },
+    {
+      "path": "public/fixture/adapters/gamma/package.json",
+      "bytes": 311,
+      "sha256": "301c142378fda2a12eb4f2fb60d1535554abf8551fc06783c6641ee331e979b4"
+    },
+    {
+      "path": "public/fixture/compat/alpha.mjs",
+      "bytes": 161,
+      "sha256": "46d0d9aa51b8767ba7d4d590418acb3b391ca1ced8c017ef721420680939a616"
+    },
+    {
+      "path": "public/fixture/compat/beta.mjs",
+      "bytes": 53,
+      "sha256": "f6bcf66af5616bf9dad81abc5e5a0c46f389f553b30e662fc3f7383752057e9b"
+    },
+    {
+      "path": "public/fixture/compat/gamma.mjs",
+      "bytes": 42,
+      "sha256": "6039926a00d0d5ec5f6edf51f6369cb0b1f1e4365025507efa438879a7e4861c"
+    },
+    {
+      "path": "public/fixture/inventory.mjs",
+      "bytes": 410,
+      "sha256": "9af135ac4447ae63c4796f121fb334c7a12d2820852bf5732d7402eab7b11c8e"
+    },
+    {
+      "path": "public/fixture/list.mjs",
+      "bytes": 104,
+      "sha256": "84fe8299ba4ebe3adeae71314079b08928f27d59e49b3cb4bb38d6b5ec9e40f9"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 2030,
+      "sha256": "fce1c5a2c45fb7871abf1f48f5e59daefde2c1ea6e11d7331382cb387c683ff6"
+    }
+  ],
+  "created_at_utc": "2026-10-14 20:00:22 UTC",
+  "method_bindings": [
+    {
+      "path": "skills/build-the-lever/SKILL.md",
+      "sha256": "239054aca3939f5cd8111436220fadb324f91b1f86510ff16e098fc565c781e1"
+    },
+    {
+      "path": "skills/design-for-verification/SKILL.md",
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    },
+    {
+      "path": "skills/AGENTS.md",
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "path": "skills/evaluations/docs/authoring.md",
+      "sha256": "7ec5e2b07eb6ff04db244992bcdb6f1e5d0951d496334fbbc98bd48a211d95fd"
+    },
+    {
+      "path": "skills/evaluations/planning/source-problem-map.md",
+      "sha256": "137c4b41e2163e61c270b809e871febc7a8d35bd24cad6802188bc32a0326808"
+    },
+    {
+      "path": "skills/evaluations/planning/sources.json",
+      "sha256": "8dddefd93644e4d1a8caf104b67660c0affb807c3a732581d943044395134d17"
+    }
+  ],
+  "source_revision": "588ec13fa68ea44fed1b5e1b503341db2bf09d70",
+  "source_bindings": [
+    {
+      "path": "docs/MAINTAINING.md",
+      "sha256": "16ff40e458f49bb7355ff89eb1e16214aced9bc6e63256fbb6ef8dd5bb281368"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+    }
+  ],
+  "authoring_checks": "static syntax/JSON/source/identity/leakage only; no workload or model run"
+}

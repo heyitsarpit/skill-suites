@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "case_id": "shared-call-publication-correctness-035",
+  "reviewer": "/root/dataset_pipeline/owner_engineering/review_035",
+  "reviewed_at_utc": "2026-10-14T21:54:31Z",
+  "verdict": "PASS",
+  "case_sha256": "6f1d86273620ac0c03a812c6538066f92d190560ec26431cb65a15c3d9aacf2a",
+  "snapshot_sha256": "8ea0fee21da04e3479b2b2a114152f3cb16e08ce72bd043693fed521cd8b341f",
+  "execution": "Static reads, identity hashing, exact reference diff and read-only check-packet only. No source/fixture/candidate/model/harness/workload execution, trials or benchmarks.",
+  "gates": {
+    "fidelity": "PASS: actual correctness method and all three pinned dependencies read; existing ownership, indivisible publication, runtime stale recheck, bounded admission, saturation and honest liveness are instantiated.",
+    "solvability": "PASS: public request supplies all state, bounds, result roles, operation outcomes and requested design outputs.",
+    "rubric": "PASS: five qualitative non-compensating dimensions; corrected V4 requires Leader(2) at postpublication/pre-release checkpoint with flexible old-wait return ordering only; all criteria public-entailed.",
+    "leakage": "PASS: original public pseudocode and request contain no upstream path, solution or hidden criteria.",
+    "source_and_method_identity": "PASS: all four method hashes, source revision/file/license, exact snapshot and REQUEST identity verified.",
+    "complete_par": "PASS: all V1-V6 exact public outcomes, owners, invariants, representation, contracts, enforcement, attacks and future verification/liveness are complete; corrected V4 matches public schedule.",
+    "single_consequential_near_miss": "PASS: exact sole diff splits retirement and Done publication; every other anchor byte including corrected V4 is shared. Successor admission while old cell Pending violates explicit atomicity."
+  },
+  "source": {
+    "revision": "2c02b8208cf8c02a3e358cb1d9b60950647543fc",
+    "path": "evaluation-sources/groupcache/singleflight/singleflight.go",
+    "sha256": "52545d8d1acb1288a8225eecc630156ae0e150d79b92178a45c44b11f977e803",
+    "license_sha256": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68",
+    "license": "Apache-2.0",
+    "copyright": "Copyright 2012 Google Inc.",
+    "notice": "No NOTICE file in pinned upstream tracked tree.",
+    "facts": "Do protects map using Group mutex; duplicate callers wait on same call; fn assigns val/err before wg.Done; wg.Done precedes mutex reacquisition and key deletion. No panic recovery or cancellation guarantee. Atomic result/retirement, bounds, opaque split handles and saturation are explicit case adaptations."
+  },
+  "findings": [],
+  "resolved_findings": [
+    {
+      "id": "R1",
+      "resolution": "Both anchors, rubric, V4 vector and calibration now require Leader(2) at specified pause; only waiter return timing varies. Public REQUEST unchanged. Exact single-defect near-miss diff preserved."
+    }
+  ]
+}

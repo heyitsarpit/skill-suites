@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "skill": "explain-the-number",
+  "review_kind": "aggregate_set_variety",
+  "verdict": "pass",
+  "case_count": 5,
+  "cases": ["queue-drain-number-070", "adaptive-skip-number-071", "finder-reuse-number-072", "retained-output-number-073", "incomplete-score-number-074"],
+  "material_aggregate_omissions": [],
+  "distinct_mechanisms": ["unsettled dropped work", "adaptive legal pruning and dense fallback", "preprocessing amortization versus cold startup", "retained output ownership and allocation", "partial evaluation denominators and cutoff completeness"],
+  "evidence_scope": "static original fictional premises with narrow source-grounded adaptations",
+  "untested_limits": ["performed measurements and profile acquisition", "runtime repeatability", "causal method effect across relevant models and scenarios"],
+  "optional_successors": [{"case_id": "incomplete-score-number-074", "versioned_surfaces": ["public fixture/request", "vectors", "par anchor", "near-miss anchor"], "proposal": "Add complete conflicting paired results for a second model/scenario and require scoped heterogeneous aggregation", "preserves_case_count": true, "tested_coverage": false}],
+  "execution": "none",
+  "changed_scope": ["reviews/sets/explain-the-number-variety.md", "reviews/sets/explain-the-number-variety.json"]
+}

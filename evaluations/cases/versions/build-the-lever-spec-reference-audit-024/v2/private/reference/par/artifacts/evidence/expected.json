@@ -1,0 +1,46 @@
+[
+  {
+    "path": "src/alpha/Alpha.spec",
+    "indexCount": 2,
+    "specId": "Alpha",
+    "localRefs": [
+      "Q1"
+    ],
+    "issues": [
+      "index-duplicate"
+    ]
+  },
+  {
+    "path": "src/beta/Beta.spec",
+    "indexCount": 1,
+    "specId": "Beta",
+    "localRefs": [
+      "Q1",
+      "Q2",
+      "Q2"
+    ],
+    "issues": [
+      "local-unresolved:Q2"
+    ]
+  },
+  {
+    "path": "src/gamma/Gamma.spec",
+    "indexCount": 0,
+    "specId": "Gamma",
+    "localRefs": [
+      "Q2"
+    ],
+    "issues": [
+      "index-missing"
+    ]
+  },
+  {
+    "path": "src/ghost/Ghost.spec",
+    "indexCount": 1,
+    "specId": null,
+    "localRefs": [],
+    "issues": [
+      "index-target-missing"
+    ]
+  }
+]

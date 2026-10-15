@@ -1,0 +1,4 @@
+Source provenance: sindresorhus/p-limit, MIT.
+Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+Public code and application contracts are independently authored adaptations; no upstream code
+is redistributed there. Preserve this notice and source-LICENSE.txt with private provenance.

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "case_id": "shared-call-publication-correctness-035",
+  "case_sha256": "6f1d86273620ac0c03a812c6538066f92d190560ec26431cb65a15c3d9aacf2a",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1087,
+      "sha256": "6a101cc02f78be651a50efb8ea766a713ef9e3d5c0659bcdcf3d12be16ce5284"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1113,
+      "sha256": "0a3cef8a019bea3c636c2884e4c05417db5d5108e8ee40830987ed4ab1d2bb21"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 522,
+      "sha256": "b33a16f7b80e25a4c1136cda6788c1c64941eaa911dda88a624aa545617f1e82"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 638,
+      "sha256": "431b5bff94540343aa93370e908516cd254d5ff0fd78a234286c74b966a1e22a"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1117,
+      "sha256": "d0e69ac5801dc96704c9b5eb4bdf697650d2505597e0bdcd633498b28b4f8713"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 6941,
+      "sha256": "d9be9cc4145b827cf06c411b21c41f1e509c76bf030972e511aff3a975bc3707"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 3273,
+      "sha256": "3bf32a7926f05530b48a4b641cedadc77da45334d3e2d570bc460bacad0c16fa"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 6928,
+      "sha256": "40890877268685b342144f14fb1a0e3c42b2fb8fe82b205c50a9ec1e19c84904"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 3273,
+      "sha256": "3bf32a7926f05530b48a4b641cedadc77da45334d3e2d570bc460bacad0c16fa"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1469,
+      "sha256": "b52e79802aa87cde764ac8db0485535bedecadece47d7bb38403e9a66587cb6b"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 10273,
+      "sha256": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1004,
+      "sha256": "186050ea6b0807006bb3fbccba544732200bcab824f6fdf052324159d35c5a2b"
+    },
+    {
+      "path": "public/current.md",
+      "bytes": 763,
+      "sha256": "5478242f908937e2614433022b26b705109b55b531a97bb23d465b0ac28cbf85"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 3273,
+      "sha256": "3bf32a7926f05530b48a4b641cedadc77da45334d3e2d570bc460bacad0c16fa"
+    }
+  ]
+}

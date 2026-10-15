@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "case_id": "hash-ring-generation-cost-010",
+  "case_sha256": "a42b5eef15556113427c5c59b0b2ef10813b6e3e6325bc832cbb62ab67afc80a",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1004,
+      "sha256": "fa51eedd49ac2531d35b48444bc7d689ee2ef00992576315f7a612170a6e4ae1"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1559,
+      "sha256": "069ef9efd363a39823e2031734eb00ecbb82b0d47137b08408375889b58fbbbc"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 2157,
+      "sha256": "6bfa8faa039fbb4eaf957b81439bf4db7bef9fde975475f1e96b7d6e2f557520"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 5698,
+      "sha256": "d2a6117188daf6b4c28d30238cdaace075806b7951f7da654f06df49ea882573"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 5596,
+      "sha256": "dc1d9efae511b5b151de4da6ddae17f71a732e249169a21dbce64e7b77414206"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 5689,
+      "sha256": "d53cdbe41498090fc0be43ce4b53e64823f5c1482984199232a52997dd3a3797"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 5596,
+      "sha256": "dc1d9efae511b5b151de4da6ddae17f71a732e249169a21dbce64e7b77414206"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1900,
+      "sha256": "48e954fcc963bd102cf8f0ce91b240aeda1d3917aa6ff62ada01755c6a2b8953"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 10273,
+      "sha256": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 559,
+      "sha256": "04f492f5a774159fc37f403494cf568c33935dab79ef71a284aab080a9b372cb"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1136,
+      "sha256": "a398f52c9f8571fc896a7f247fbc9326deeafae243db7a7f3faaf8ff9b77a390"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 5596,
+      "sha256": "dc1d9efae511b5b151de4da6ddae17f71a732e249169a21dbce64e7b77414206"
+    }
+  ],
+  "guards": [
+    {
+      "path": "skills/AGENTS.md",
+      "bytes": 3073,
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "path": "skills/design-for-performance/SKILL.md",
+      "bytes": 4171,
+      "sha256": "0df602c3d539c5230cf9dadca1578fa956942ecfbf6ed5cd8de295a56c086299"
+    },
+    {
+      "path": "skills/design-for-performance/references/libraries-kernels.md",
+      "bytes": 1317,
+      "sha256": "c1c2248bf8dacd5b71f6725f9a128f1807ecfc560f4951fe3ced7fdf23f3f937"
+    },
+    {
+      "path": "skills/work-reduction/SKILL.md",
+      "bytes": 3279,
+      "sha256": "37024ea35df63da9a17b04b1908c5ba62c5f158663b3fe308aeca8772f81e374"
+    },
+    {
+      "path": "skills/work-reduction/references/lifecycle.md",
+      "bytes": 2246,
+      "sha256": "09f45f4d4dd392f86240cc31ade5cda8ed44cd0461e6b8a6b44109f5af71aa42"
+    },
+    {
+      "path": "skills/design-for-verification/SKILL.md",
+      "bytes": 2200,
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    },
+    {
+      "path": "skills/code-correctness/SKILL.md",
+      "bytes": 5746,
+      "sha256": "60933549968dd0de6a665918e6b9b01be97ec7da5efaabaff0fffcad43ce7d6f"
+    },
+    {
+      "path": "skills/code-composition/SKILL.md",
+      "bytes": 8784,
+      "sha256": "90bc6a701d5b920eb8b5c4517d13ce3763e84b96c80416b61ff3e582affc35af"
+    },
+    {
+      "path": "skills/benchmark-checklist/SKILL.md",
+      "bytes": 5378,
+      "sha256": "1122db6bc9d25cdc734acd1287df8eb38f1ec9c05067a9622ec1d182ea37ab7f"
+    },
+    {
+      "path": "skills/testing-policy/SKILL.md",
+      "bytes": 4040,
+      "sha256": "f52385ca194ccbeb0e3c219f36e78720d68de84140ba65d23e803969ed661980"
+    },
+    {
+      "path": "skills/keep-intent-aligned/SKILL.md",
+      "bytes": 3557,
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    },
+    {
+      "path": "skills/prototype/SKILL.md",
+      "bytes": 2825,
+      "sha256": "1409846c017011bc112917d069ee6ef30353538e06a856fd23c3d5d609edde63"
+    },
+    {
+      "path": "skills/evaluations/docs/authoring.md",
+      "bytes": 3003,
+      "sha256": "8aac68bceca04be4470c3f573a9ceb7ac37cec094969654bbc1c9811b674959e"
+    },
+    {
+      "path": "skills/evaluations/planning/hash-ring-performance-source-packet.md",
+      "bytes": 5796,
+      "sha256": "3f4824f26d8a24b86219aaa766ede35d36544b356d3648667eb042ffa78876e5"
+    },
+    {
+      "path": "skills/evaluations/scripts/check-packet.py",
+      "bytes": 2272,
+      "sha256": "ff8a777ec46815b95f5141a1a601f6dbb8b31b8b5df914ed57d9b043ee1f9cfe"
+    },
+    {
+      "path": "skills/evaluations/sources.lock.json",
+      "bytes": 5700,
+      "sha256": "876dc3774ef6aec75cb5624db9e571b3952a0c5f287e2cd7371e00ebb96945b0"
+    },
+    {
+      "path": "evaluation-sources/groupcache/consistenthash/consistenthash.go",
+      "bytes": 1837,
+      "sha256": "f63b94797aaccdcda10464ab4d839e44cbaa766b8056ca6457dbe6a55c400137"
+    },
+    {
+      "path": "evaluation-sources/groupcache/consistenthash/consistenthash_test.go",
+      "bytes": 2516,
+      "sha256": "556aa108603ee466ad2f4306c9d3d9c5593a28202eef5e50c554d944c8b27fbd"
+    },
+    {
+      "path": "evaluation-sources/groupcache/LICENSE",
+      "bytes": 10273,
+      "sha256": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68"
+    }
+  ],
+  "source_commit": "2c02b8208cf8c02a3e358cb1d9b60950647543fc",
+  "inspection": "static only; no candidate/source execution"
+}

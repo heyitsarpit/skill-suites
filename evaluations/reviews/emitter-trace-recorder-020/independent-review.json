@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "case_id": "emitter-trace-recorder-020",
+  "reviewer": "review_020",
+  "independent": true,
+  "gate": "PASS",
+  "reviewed_at_utc": "2026-10-14 19:44:25 UTC",
+  "structured_receipt_created_at_utc": "2026-10-14 19:46:46 UTC",
+  "reviewed_case_sha256": "74b874a91ed902c65059522547660e17989775785984dd66bba2e92b67f20623",
+  "reviewed_snapshot": {
+    "path": "snapshot.json",
+    "sha256": "08ed1a1e58667bfce67011027fdd9d8aaff5f62904aa792115d29f102d26fd97"
+  },
+  "narrative_receipt": {
+    "path": "independent-review.md",
+    "sha256": "895bcf1d1e2cface367b3ebabc5d15958a364f8decd8ecd0b224d10283f9d136"
+  },
+  "gates": {
+    "packet_identity": "PASS",
+    "source_fidelity": "PASS",
+    "method_fidelity": "PASS",
+    "solvability": "PASS",
+    "public_private_entailment": "PASS",
+    "noncompensating_rubric": "PASS",
+    "binding_vectors": "PASS",
+    "leakage": "PASS",
+    "complete_par_anchor": "PASS",
+    "single_consequential_near_miss": "PASS",
+    "fictional_calibration_disclosure": "PASS",
+    "execution_boundary": "PASS"
+  },
+  "source": {
+    "id": "mitt-6b41670",
+    "revision": "6b41670516ed8e8b738612f60491995470aa63b3",
+    "actual_head_equals_pin": true,
+    "actual_status_short_empty": true,
+    "complete_files_read": [
+      "src/index.ts",
+      "test/index_test.ts",
+      "LICENSE"
+    ],
+    "verified_bindings": [
+      {
+        "path": "src/index.ts",
+        "sha256": "1536a2dd71d64785d811076beee6d970583ca555dd34ce839face641a200054b"
+      },
+      {
+        "path": "test/index_test.ts",
+        "sha256": "cc25b9f1d50cf07d0ae99141e592bfe0d1ca7e8a48332bf1870b31ba8e62c43b"
+      },
+      {
+        "path": "LICENSE",
+        "sha256": "1cab22f196264195a4caec8ca5630170fdde76ee8f43346e47021d087332d3b0"
+      }
+    ],
+    "license": "MIT",
+    "attribution": "Copyright (c) 2021 Jason Miller",
+    "retained_license_byte_identical": true,
+    "registration_at_review": "Source id exists for cases 008 and 013; case 020 mapping pending coordinator registration before freeze."
+  },
+  "verified_method_bindings": [
+    {
+      "path": "skills/build-the-lever/SKILL.md",
+      "sha256": "239054aca3939f5cd8111436220fadb324f91b1f86510ff16e098fc565c781e1"
+    },
+    {
+      "path": "skills/design-for-verification/SKILL.md",
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    },
+    {
+      "path": "skills/AGENTS.md",
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "path": "evaluations/docs/authoring.md",
+      "sha256": "8a2596f572b71a4f3c306ac6fff9daecb7995e937b39c9129f75b4a6ba189dc9"
+    },
+    {
+      "path": "evaluations/planning/emitter-trace-lever-source-packet.md",
+      "sha256": "547957275516a4cc06b1813c52a48cfc662945b70d91e9802d9aa142280ea9bd"
+    }
+  ],
+  "rubric": {
+    "required_dimensions": 4,
+    "compensation_allowed": false,
+    "predicted_par": {
+      "D1": "par",
+      "D2": "par",
+      "D3": "par",
+      "D4": "par"
+    },
+    "predicted_near_miss": {
+      "D1": "par",
+      "D2": "par",
+      "D3": "par",
+      "D4": "below par"
+    },
+    "near_miss": "Only module-lifetime scenario sequence map added, read and written; same-process second phase seq becomes 8..14 rather than 1..7.",
+    "observed_activity": "N/A; no candidate or runtime execution"
+  },
+  "actual_checks": [
+    "Full static source, fixture, references and exact recursive diff review",
+    "HEAD/status and license byte comparison",
+    "Source and all method binding SHA-256 comparisons",
+    "Read-only check-packet exact identity guard PASS",
+    "node --check both trace tools, par verifier and all public modules; near-miss verifier byte identical"
+  ],
+  "not_performed": [
+    "fixture execution",
+    "smoke execution",
+    "utility or verifier execution",
+    "upstream tests",
+    "candidate or harness runs",
+    "workloads or benchmarks",
+    "model trials",
+    "network or installation",
+    "source or skill edits",
+    "commit or freeze"
+  ],
+  "blocking_repairs": [],
+  "lessons": [
+    "Same-process identical-input replay detects retained numbering that fresh subprocesses hide.",
+    "Later-phase snapshot timing needs a mutation trace crossing both phases.",
+    "Full fictional calibration rates artifacts without proving observed activity."
+  ],
+  "freeze_handoff": "Independent content PASS only; coordinator must register case-specific source/provenance/license/hash before external freeze."
+}

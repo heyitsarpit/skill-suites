@@ -1,0 +1,33 @@
+--- a/fixture/emitter.mjs
++++ b/fixture/emitter.mjs
+@@ -6,12 +6,10 @@
+       list.push(handler);
+       handlers.set(type, list);
+     },
+-    emit(type, payload) {
++    emit(type, payload, options = {}) {
+       for (const handler of (handlers.get(type) ?? []).slice()) handler(payload);
+-      deliverRawWildcard(handlers.get('*') ?? [], type, payload);
++      const envelope = { payload, traceId: options.traceId };
++      for (const handler of (handlers.get('*') ?? []).slice()) handler(type, envelope);
+     }
+   };
+ }
+-function deliverRawWildcard(list, type, payload) {
+-  for (const handler of list.slice()) handler(type, payload);
+-}
+
+--- a/fixture/api.d.ts
++++ b/fixture/api.d.ts
+@@ -1,7 +1,9 @@
+ export type Events = { paid: { cents: number }; ping: undefined };
+-export type Wildcard = (type: keyof Events, payload: Events[keyof Events]) => void;
++export type Envelope = { payload: Events[keyof Events]; traceId?: string };
++export type EmitOptions = { traceId?: string };
++export type Wildcard = (type: keyof Events, envelope: Envelope) => void;
+ export interface Bus {
+   on<K extends keyof Events>(type: K, handler: (payload: Events[K]) => void): void;
+   on(type: '*', handler: Wildcard): void;
+-  emit<K extends keyof Events>(type: K, payload: Events[K]): void;
++  emit<K extends keyof Events>(type: K, payload: Events[K], options?: EmitOptions): void;
+ }

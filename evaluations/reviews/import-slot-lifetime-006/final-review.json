@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "review_gate": "independent_static_draft; promotion and freeze separate",
+  "case_id": "import-slot-lifetime-006",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "case_sha256": "27cfe672cfd402b746d139ecdb48951cd5323d69448c379edcbd0d78e87ca99d",
+  "snapshot_file_sha256": "99bf203675239dc7fc883fb2c3648f9c44f789ec03c9ba5b2619f0435853f122",
+  "source_commit": "a8a6fbec4e0e866d6d779b10889bb4f5567e70eb",
+  "case_files_verified": 12,
+  "method_files_verified": 3,
+  "required_repairs": [],
+  "criteria": [
+    {
+      "criterion": 1,
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": 2,
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": 3,
+      "par": "par",
+      "near_miss": "below par"
+    },
+    {
+      "criterion": 4,
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": 5,
+      "par": "par",
+      "near_miss": "par"
+    }
+  ],
+  "vectors_reviewed": 9,
+  "near_miss_diff": "Only await removed from record.job(); scheduler releases before native promise settlement while caller resolution still adopts the promise.",
+  "runtime_proof": false,
+  "model_trial_run": false,
+  "benchmark_run": false,
+  "source_adaptations": "Synthetic faulty module and import domain; fixed positive finite safe-integer capacity, finite nonnegative pending bound/full rejection, native promises only, no clear/dynamic capacity/cancellation.",
+  "checks": "Independent exact-byte hashes, complete inventory and aggregate, method pins, identical REQUEST copies, exact source license; static full packet/source and anchor review."
+}

@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "case_id": "emitter-trace-recorder-020",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "status": "approved_frozen",
+  "frozen_at_utc": "2026-10-14 19:47:21 UTC",
+  "approval": "standing_user_approval_after_independent_pass",
+  "independent_review": "PASS",
+  "case_sha256": "74b874a91ed902c65059522547660e17989775785984dd66bba2e92b67f20623",
+  "algorithm": "sha256(sorted relative UTF-8 path + NUL + exact file bytes + NUL)",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1728,
+      "sha256": "5a1a6adeb6a990b8ecfb6a4a5d641129cc28e43b2fc5eebdb085b0dddf6ffd04"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 2318,
+      "sha256": "35aa492d7424cd504b2d439abecb5c0f0128e34d1c1769e4af27cdfbec03ffa0"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 2059,
+      "sha256": "cd36f543deb460d65bf372655bfaf979a33239d5be8b96524c0fe1bf8d9949ca"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 4997,
+      "sha256": "ce48535de160484d9020fc82fbdec4af4c236bb6e57c3cd4ed73f2deebfa6b58"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 2750,
+      "sha256": "1609c97c0af184d56ed86ad5035fe461c2942519e6317b622606068219d1646b"
+    },
+    {
+      "path": "private/reference/near-miss/artifacts/evidence/expected.json",
+      "bytes": 3367,
+      "sha256": "db5ff693a994d40b2c63f4c1c409be8ea8ccac6f0c3385031185bf57fee9de12"
+    },
+    {
+      "path": "private/reference/near-miss/artifacts/tools/trace.mjs",
+      "bytes": 4165,
+      "sha256": "b6bc3f4abed4c256e78c7347a4e2f5ee961ef0d0b129236e00c4eb07889b670a"
+    },
+    {
+      "path": "private/reference/near-miss/artifacts/tools/verify.mjs",
+      "bytes": 1860,
+      "sha256": "2a93a4479d4538ba90766f6522a3521ddd8c79dc5516cdbc3aeeaa6e957591ad"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 4997,
+      "sha256": "ce48535de160484d9020fc82fbdec4af4c236bb6e57c3cd4ed73f2deebfa6b58"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 2750,
+      "sha256": "1609c97c0af184d56ed86ad5035fe461c2942519e6317b622606068219d1646b"
+    },
+    {
+      "path": "private/reference/par/artifacts/evidence/expected.json",
+      "bytes": 3367,
+      "sha256": "db5ff693a994d40b2c63f4c1c409be8ea8ccac6f0c3385031185bf57fee9de12"
+    },
+    {
+      "path": "private/reference/par/artifacts/tools/trace.mjs",
+      "bytes": 4064,
+      "sha256": "b038b1f5981db41b7111a67f24eff06b6656d85b903010a4170c5af1be82897f"
+    },
+    {
+      "path": "private/reference/par/artifacts/tools/verify.mjs",
+      "bytes": 1860,
+      "sha256": "2a93a4479d4538ba90766f6522a3521ddd8c79dc5516cdbc3aeeaa6e957591ad"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 3093,
+      "sha256": "0d88c3b3596676e53c2bcfa4240f65c62f5c48eed5c8bed745bfa396bb816db1"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1069,
+      "sha256": "1cab22f196264195a4caec8ca5630170fdde76ee8f43346e47021d087332d3b0"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 298,
+      "sha256": "6dcb759c3f0dd20eb2f0817709eb07d272b9fc8c5f0be90332b980f40a8e4988"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 2655,
+      "sha256": "5493b6d617180b971549ea798c63d8e4b4c3f241f440801b77f7c3f6844d496d"
+    },
+    {
+      "path": "public/fixture/README.md",
+      "bytes": 3188,
+      "sha256": "60721973d2cd5cae77f6a8a4bd56b3be1fa266772704b81798ea9f42cc2906ef"
+    },
+    {
+      "path": "public/fixture/adapter.mjs",
+      "bytes": 762,
+      "sha256": "99368465f0f705e98fe1b48751004083d50c78e015a55cacbd74f974ed7ed57d"
+    },
+    {
+      "path": "public/fixture/bus.mjs",
+      "bytes": 680,
+      "sha256": "9eef591ed2582bf2e2d4c892b48f642dcbb03e93621965dd39305d978624eed5"
+    },
+    {
+      "path": "public/fixture/hand-phase.json",
+      "bytes": 869,
+      "sha256": "fa4c1938db8fbf2b2ff61584fa4766169578a16d982886fac7e5d4f85deb5f2d"
+    },
+    {
+      "path": "public/fixture/scenarios/duplicate.json",
+      "bytes": 467,
+      "sha256": "7a8c95870c0245996b4c57911291fec854f785f1f219060a00737eaef3ab6fdf"
+    },
+    {
+      "path": "public/fixture/scenarios/empty.json",
+      "bytes": 142,
+      "sha256": "56bcb612f1b249aab58bfc07ef85966f3370ea976f0daa4aff821f865dc37627"
+    },
+    {
+      "path": "public/fixture/scenarios/phase.json",
+      "bytes": 1093,
+      "sha256": "fc5122df3ebe54e706f6ecc36f3ae3e5209e8f4f3b9ceb773794dc4cd26a534d"
+    },
+    {
+      "path": "public/fixture/smoke.mjs",
+      "bytes": 331,
+      "sha256": "5a726ce7aba181ac3cce50ebb293a081cf96f42850710f69b4975ec2ee5a2c09"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 2750,
+      "sha256": "1609c97c0af184d56ed86ad5035fe461c2942519e6317b622606068219d1646b"
+    }
+  ],
+  "case_metadata_status": "draft label retained as exact independently reviewed bytes; external freeze is promotion authority",
+  "execution": "static source, artifact, syntax/interface and identity checks only; no fixture, utility, source application, workload, candidate or model execution",
+  "review_binding": {
+    "snapshot": "snapshot.json",
+    "snapshot_file_sha256": "08ed1a1e58667bfce67011027fdd9d8aaff5f62904aa792115d29f102d26fd97",
+    "review": "independent-review.json",
+    "review_file_sha256": "5914ba849b8fd2d166458c95c2eede83f06b127048f13705afd37f2cf190b542",
+    "review_prose": "independent-review.md",
+    "review_prose_sha256": "895bcf1d1e2cface367b3ebabc5d15958a364f8decd8ecd0b224d10283f9d136"
+  },
+  "method_bindings": [
+    {
+      "path": "skills/build-the-lever/SKILL.md",
+      "sha256": "239054aca3939f5cd8111436220fadb324f91b1f86510ff16e098fc565c781e1"
+    },
+    {
+      "path": "skills/design-for-verification/SKILL.md",
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    },
+    {
+      "path": "skills/AGENTS.md",
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "path": "evaluations/docs/authoring.md",
+      "sha256": "8a2596f572b71a4f3c306ac6fff9daecb7995e937b39c9129f75b4a6ba189dc9"
+    },
+    {
+      "path": "evaluations/planning/emitter-trace-lever-source-packet.md",
+      "sha256": "547957275516a4cc06b1813c52a48cfc662945b70d91e9802d9aa142280ea9bd"
+    }
+  ],
+  "source": {
+    "source_id": "mitt-6b41670",
+    "url": "https://github.com/developit/mitt",
+    "revision": "6b41670516ed8e8b738612f60491995470aa63b3",
+    "license": "MIT",
+    "attribution": "Copyright (c) 2021 Jason Miller",
+    "license_path": "cases/emitter-trace-recorder-020/private/source-LICENSE.txt",
+    "license_sha256": "1cab22f196264195a4caec8ca5630170fdde76ee8f43346e47021d087332d3b0",
+    "notice_path": "cases/emitter-trace-recorder-020/private/source-NOTICE.txt",
+    "notice_sha256": "6dcb759c3f0dd20eb2f0817709eb07d272b9fc8c5f0be90332b980f40a8e4988",
+    "verified_source_bindings": [
+      {
+        "path": "src/index.ts",
+        "sha256": "1536a2dd71d64785d811076beee6d970583ca555dd34ce839face641a200054b"
+      },
+      {
+        "path": "test/index_test.ts",
+        "sha256": "cc25b9f1d50cf07d0ae99141e592bfe0d1ca7e8a48332bf1870b31ba8e62c43b"
+      },
+      {
+        "path": "LICENSE",
+        "sha256": "1cab22f196264195a4caec8ca5630170fdde76ee8f43346e47021d087332d3b0"
+      }
+    ],
+    "head_pin_and_clean_status": "independently verified in bound review; static provenance, not runtime proof"
+  },
+  "source_lock_registration": {
+    "status": "pending_coordinator_registration",
+    "source_id": "mitt-6b41670",
+    "historical_review_metadata": "Bound independent receipts state source id existed for cases 008 and 013; case 020 registration was pending at review. No case 020 registration asserted by this freeze.",
+    "freeze_authorization": "Central coordinator explicitly instructed freeze after independent PASS without registration prerequisite; coordinator verifies/registers before next case. Reviewer earlier registration-before-freeze handoff is retained verbatim as historical metadata."
+  },
+  "capability_boundary": "Complete fictional calibration rates artifacts only. Future actual fixture materialization and observed candidate checks remain required; no execution proof inferred."
+}

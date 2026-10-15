@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "case_id": "exclusive-decoder-buffer-correctness-036",
+  "review_type": "fresh_full_independent_static_review",
+  "verdict": "PASS",
+  "reviewed_at_utc": "2026-10-14T22:00:23Z",
+  "case_sha256": "8e57fadde36f734a18e66ec825d161577a8ca7d2a33b4f16f433af04676f2986",
+  "snapshot_sha256": "708ffa4aaaa73df3814314f9f916b84977709828387ad6da286c563578b38e4f",
+  "source_revision": "9ae09f520e93143c782aa6088d18a5e300c69dd0",
+  "source_sha256": "d18764a5aff355a9ee3bbe7619b04b9e81a2578a94de0d2347dcc59bea6813e6",
+  "license_sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf",
+  "gates": {
+    "fidelity": "PASS",
+    "solvability": "PASS",
+    "rubric": "PASS",
+    "public_entailment": "PASS",
+    "complete_par": "PASS",
+    "single_bug_near_miss": "PASS",
+    "leakage": "PASS",
+    "source_license_method_pins": "PASS",
+    "packet_identity": "PASS"
+  },
+  "findings": [],
+  "execution": "Static source/artifact reading and read-only packet identity guard only. No source, fixture, candidate, harness, workload, model trial or benchmark execution."
+}

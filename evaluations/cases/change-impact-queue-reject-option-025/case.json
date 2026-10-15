@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "case_id": "change-impact-queue-reject-option-025",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "status": "draft_ready_for_independent_review",
+  "skill": "change-impact",
+  "expected_output": "bounded pre-change impact assessment with future public-boundary probe",
+  "public_files": [
+    "public/fixture/clients.mjs",
+    "public/fixture/contract.md",
+    "public/fixture/queue.mjs",
+    "public/fixture/session.mjs",
+    "public/request.md"
+  ],
+  "private_files": [
+    "private/calibration.md",
+    "private/provenance.md",
+    "private/reference/near-miss/ANSWER.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/near-miss/artifacts/probe.mjs",
+    "private/reference/par/ANSWER.md",
+    "private/reference/par/REQUEST.md",
+    "private/reference/par/artifacts/probe.mjs",
+    "private/rubric.md",
+    "private/source-LICENSE.txt",
+    "private/source-NOTICE.txt",
+    "private/verification-vectors.md"
+  ],
+  "scope": "static authoring only; no fixture/probe/trial/workload/benchmark execution",
+  "source_id": "p-limit",
+  "review": {
+    "independent": "pending",
+    "human": "standing_approval_after_independent_pass"
+  },
+  "execution": "none"
+}

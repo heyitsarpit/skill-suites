@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "case_id": "request-body-reuse-011",
+  "case_sha256": "43a6199f8112c84e7a6db1c242278e209264ecd5a8b56a80b7d407a7d2a34301",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 997,
+      "sha256": "87b9b8a1bf5f738af0d031054d251e9c9e085b56c7081206d31f69a230448f33"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 2063,
+      "sha256": "8638328ae5b0a79c9c7b70cc0d3da18f5759e39837b636c1d66283d0a0af3692"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1789,
+      "sha256": "9462e523f3970189fd89933a1d34eb0f2326bca1c6b0e6bde9e93f8f110011c9"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 7159,
+      "sha256": "a1d06621227cb45271f4d6c145a662a5a4a4fce322baffafc12a055ac38b940c"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 6519,
+      "sha256": "a06792398d980b2c7387b5edcaffd0e5b25a1b79c0d592de35c03ef2b0a52ba0"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 7154,
+      "sha256": "30a902c11c4c95908b4b6674982c3b02ebed91fc66f57d4d8ddea115fcd753b4"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 6519,
+      "sha256": "a06792398d980b2c7387b5edcaffd0e5b25a1b79c0d592de35c03ef2b0a52ba0"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1277,
+      "sha256": "6a6874f567855fb48b2682578142ccdd19f87555de603d66231fbd82d11f5d8d"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1101,
+      "sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 392,
+      "sha256": "2ca5d6c3f251193b29cff2bdf7b893c24b2ac26eaa9f041f5f4bbb92566ddcaf"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1422,
+      "sha256": "d06ec0fb9cf513da1d335c7ebe7a9d81c5ba7687d6ce5a73e6d6346cc1d43c71"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 6519,
+      "sha256": "a06792398d980b2c7387b5edcaffd0e5b25a1b79c0d592de35c03ef2b0a52ba0"
+    }
+  ],
+  "guards": [
+    {
+      "path": "skills/AGENTS.md",
+      "bytes": 3073,
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "path": "skills/work-reduction/SKILL.md",
+      "bytes": 3279,
+      "sha256": "37024ea35df63da9a17b04b1908c5ba62c5f158663b3fe308aeca8772f81e374"
+    },
+    {
+      "path": "skills/work-reduction/references/lifecycle.md",
+      "bytes": 2246,
+      "sha256": "09f45f4d4dd392f86240cc31ade5cda8ed44cd0461e6b8a6b44109f5af71aa42"
+    },
+    {
+      "path": "skills/design-for-verification/SKILL.md",
+      "bytes": 2200,
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    },
+    {
+      "path": "skills/keep-intent-aligned/SKILL.md",
+      "bytes": 3557,
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    },
+    {
+      "path": "skills/evaluations/docs/authoring.md",
+      "bytes": 3003,
+      "sha256": "8aac68bceca04be4470c3f573a9ceb7ac37cec094969654bbc1c9811b674959e"
+    },
+    {
+      "path": "skills/evaluations/planning/body-work-reduction-source-packet.md",
+      "bytes": 5387,
+      "sha256": "610117a7345933ecad8d97a6fd41068506e2738ef07eaf41408615ddd6fa3f1f"
+    },
+    {
+      "path": "skills/evaluations/scripts/check-packet.py",
+      "bytes": 2272,
+      "sha256": "ff8a777ec46815b95f5141a1a601f6dbb8b31b8b5df914ed57d9b043ee1f9cfe"
+    },
+    {
+      "path": "skills/evaluations/sources.lock.json",
+      "bytes": 5700,
+      "sha256": "876dc3774ef6aec75cb5624db9e571b3952a0c5f287e2cd7371e00ebb96945b0"
+    },
+    {
+      "path": "evaluation-sources/hono/src/request.ts",
+      "bytes": 14338,
+      "sha256": "4d5e800bdc87d068d5fcabf7f3f6c732a0169da0ce31b58c9b7682159b844222"
+    },
+    {
+      "path": "evaluation-sources/hono/src/request.test.ts",
+      "bytes": 23883,
+      "sha256": "308046a6a16a610221209e80c175152d36008f12a9615f481537eff9061eb4b4"
+    },
+    {
+      "path": "evaluation-sources/hono/LICENSE",
+      "bytes": 1101,
+      "sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+    }
+  ],
+  "source_commit": "588ec13fa68ea44fed1b5e1b503341db2bf09d70",
+  "inspection": "static only; no candidate/source execution"
+}

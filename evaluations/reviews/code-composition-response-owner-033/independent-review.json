@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "case_id": "code-composition-response-owner-033",
+  "reviewer": "/root/dataset_pipeline/owner_engineering/review_033",
+  "reviewed_at_utc": "2026-10-14T21:42:55Z",
+  "verdict": "PASS",
+  "case_sha256": "7f2f3b1559e52441121e2a7727bb8f361642af251ff7fa23843b0c7ef292e4d4",
+  "snapshot_sha256": "620cb429387ab3df3fbef4095da44c474c2df135669df333c16a1e856e30634e",
+  "execution": "Static source/license/method reads, hash identity checks and read-only packet guard only. No source, fixture, candidate, model, harness or workload execution; no trials or benchmarks.",
+  "gates": {
+    "fidelity": "pass: actual entrypoint, examples and all seven pinned methods read",
+    "solvability": "pass: all expectations follow from the public bounded design",
+    "rubric": "pass: five qualitative independently binding dimensions",
+    "leakage": "pass: private criteria entail public requirements; no hidden executable output",
+    "source_and_method_identity": "pass: revision, source/license hashes, seven method pins and packet checked",
+    "complete_par": "pass: whole contracts including both mechanical callbacks; full concerns, lenses and V1-V7",
+    "single_consequential_near_miss": "pass: exact diff changes only V6 required audit rejection to best-effort success"
+  },
+  "source": {
+    "revision": "588ec13fa68ea44fed1b5e1b503341db2bf09d70",
+    "path": "evaluation-sources/hono/src/compose.ts",
+    "sha256": "6c49ae86221a98c855ee8d3a4178ff85ffb6791154637be0c7f75e74541d61fd",
+    "license_sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115",
+    "copyright": "Copyright (c) 2021 - present, Yusuke Wada and Hono contributors",
+    "license": "MIT"
+  },
+  "findings": [],
+  "resolved_findings": [
+    {
+      "id": "R1",
+      "resolution": "Both anchors now state onError/onNotFound whole operation contracts, configured totality, dependencies and borrowed Context lifetime without introducing a helper or owner."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "case_id": "build-the-lever-adapter-export-audit-022",
+  "gate": "PASS",
+  "reviewed_at_utc": "2026-10-14 20:00:56 UTC",
+  "case_sha256": "e1a8b8fa17dcd33a0fab3cca3fd396b81152eaaa209c17031dc49aba09e21dea",
+  "snapshot_sha256": "73ef999b64076c06fb22561021c60262c826da28eb652e155a69e48653c149ba",
+  "source_revision": "588ec13fa68ea44fed1b5e1b503341db2bf09d70",
+  "source_bindings": {
+    "docs/MAINTAINING.md": "16ff40e458f49bb7355ff89eb1e16214aced9bc6e63256fbb6ef8dd5bb281368",
+    "LICENSE": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+  },
+  "gates": {
+    "fidelity": "PASS",
+    "solvability": "PASS",
+    "public_private_entailment": "PASS",
+    "leakage": "PASS",
+    "source_attribution": "PASS",
+    "fixture_static_capability": "PASS",
+    "manual_oracle_independence": "PASS",
+    "noncompensating_rubric": "PASS",
+    "single_consequential_near_miss": "PASS",
+    "full_par_method_output": "PASS"
+  },
+  "checks": [
+    "check-packet.py exact identity PASS",
+    "Node --check par audit and verifier and near-miss audit PASS",
+    "Read source checkout HEAD and clean status; source file hashes match",
+    "Read actual skill and design-for-verification reference; entrypoint hashes match",
+    "Recursive reference diff is only one if to else-if line",
+    "Repaired packet check-packet PASS; snapshot hash matches; reference diff remains single else-if line"
+  ],
+  "execution": "No source, fixture, utility, harness, candidate workload, benchmark or model trial executed.",
+  "resolved_findings": [
+    {
+      "id": "R1",
+      "dimension": "D4",
+      "file": "private/reference/par/ANSWER.md",
+      "lines": [
+        16,
+        23
+      ],
+      "requirement": "public/request.md:22-23 requires exact run and adoption commands",
+      "problem": "Both complete reference anchors provide exact run commands but only prose for materializing/adopting the saved artifact tools and oracles. Later-inventory adoption is also prose only. Therefore the purported par anchor misses its own explicit public/D4 command obligation.",
+      "repair": "Add identical exact adoption/materialization commands to both ANSWER files, with explicit source and fixture workspace paths or named variables; constrain writes to fixture tools/ and evidence/. Preserve the single audit else-if diff. Refresh snapshot and rerun identity guard.",
+      "resolution": "Both identical ANSWER files now provide named absolute source/target variables, exact tools/evidence copy commands and cd before exact run commands. Fresh target requirement makes copy targets unambiguous. D4 reaches par."
+    }
+  ],
+  "findings": []
+}

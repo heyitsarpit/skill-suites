@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "case_id": "change-impact-lru-release-boundary-026",
+  "case_sha256": "c7e91f78a95028cc92c4e54dc7d07ade4f267a078f90fc74fab48d1618da15e8",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1244,
+      "sha256": "a8fe17cd2a414dfb6d6b25dcccdbbec983d4656557696068a0dcd0c93d8f4b1f"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1267,
+      "sha256": "5be6d7c7898cc6042dac9cb53081139e165b8758641c8634d1dcd2c4e00ce68f"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 2110,
+      "sha256": "6be051093dd4c2951335cc99ee27b2d992fa494ad2d006b8917bbe4c3996ec83"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 7848,
+      "sha256": "47566154d2c4bd91b3dfe69f715d6498de978af349329f2092907d3e7fdd4002"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 3129,
+      "sha256": "07e63294a2fef7a4f38639feb163b3837905f0ee3608055e4c81595c4cb0fa07"
+    },
+    {
+      "path": "private/reference/near-miss/artifacts/probe.mjs",
+      "bytes": 1882,
+      "sha256": "7739bbd2f0830d2b00c39ca71fcf776ac56bcb49ded78d085e0796acf5fe1413"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 7851,
+      "sha256": "c8cfb058b4e6513d57b4a461fb80b8c4f4b6d84c9b3097e2b43a251008f3afbc"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 3129,
+      "sha256": "07e63294a2fef7a4f38639feb163b3837905f0ee3608055e4c81595c4cb0fa07"
+    },
+    {
+      "path": "private/reference/par/artifacts/probe.mjs",
+      "bytes": 1882,
+      "sha256": "7739bbd2f0830d2b00c39ca71fcf776ac56bcb49ded78d085e0796acf5fe1413"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1984,
+      "sha256": "2a0eb63e841cf19d39bbc2e461b6f5d3428cb8e13fa4d6b0d9741139a03d38c4"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 10273,
+      "sha256": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 366,
+      "sha256": "d1d61805560e70d6a2a6627ebbb53bdd9d685d07bbf20a046203dc09f83f6aad"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1164,
+      "sha256": "4db050d8921cf11c67d2bc48fc7eb5ebc992f1a3c921b77433d1eed7f5d0fc01"
+    },
+    {
+      "path": "public/fixture/consumers.mjs",
+      "bytes": 729,
+      "sha256": "559204103eaeb5d9da58f52446ff088e78d148dff9a36787a5c95a5a2024c4d6"
+    },
+    {
+      "path": "public/fixture/contract.md",
+      "bytes": 3450,
+      "sha256": "b85fbfbb8a851bb38de676a0d06dabc4d81ff2c29daf6364f2fd33e58220d985"
+    },
+    {
+      "path": "public/fixture/lru.mjs",
+      "bytes": 927,
+      "sha256": "20762f0a25ac5f7089302a7c1fb76b808425cfb11567cddb6ba897e6e9b22f26"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 3129,
+      "sha256": "07e63294a2fef7a4f38639feb163b3837905f0ee3608055e4c81595c4cb0fa07"
+    }
+  ],
+  "source_bindings": {
+    "skills/change-impact/SKILL.md": "bd62124df3537701e5602cdda7e80b036a1ddc385014e1a762632294c4db6cca",
+    "skills/change-impact/references/code-exploration.md": "784da9d1800df8a6bf166d4a6df8f333c0df6855c6f24371760edea476e52f6e",
+    "skills/testing-policy/SKILL.md": "f52385ca194ccbeb0e3c219f36e78720d68de84140ba65d23e803969ed661980",
+    "skills/design-for-verification/SKILL.md": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717",
+    "skills/keep-intent-aligned/SKILL.md": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae",
+    "skills/evaluations/docs/authoring.md": "5291ce2af51c739f5be15bcc2029f56340211fd6be47579d0be231f8fd00917a",
+    "skills/evaluations/planning/sources.json": "8dddefd93644e4d1a8caf104b67660c0affb807c3a732581d943044395134d17",
+    "evaluation-sources/groupcache/lru/lru.go": "09457d325209f5e45e81222c0ef5cebe33fd2cee31114dd2e0239723b7915219",
+    "evaluation-sources/groupcache/LICENSE": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68"
+  },
+  "source_revision": "2c02b8208cf8c02a3e358cb1d9b60950647543fc",
+  "execution": "static only",
+  "case_version": 2,
+  "canonical_id": "canonical026",
+  "original_v1_guard": {
+    "case_sha256": "cd9738f7c8978fc7959809d6bcdf4ad188a47d3c6e8772ef93e8dac4a1b10085",
+    "freeze_sha256": "cf7400f20c59658165107f184d559138599e6530a5fa614955b3f1a75b6ea621"
+  }
+}

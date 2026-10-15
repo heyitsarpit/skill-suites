@@ -1,0 +1,47 @@
+{
+  "case_id": "decoder-overlap-corpus-021",
+  "verdict": "PASS",
+  "reviewer": "independent-review_021",
+  "reviewed_at_utc": "2026-10-14T19:54:09.239808+00:00",
+  "case_sha256": "1ff001ef160a0ea4d835fd3965c5fab15ace27d6eb876fa4f969081964558839",
+  "snapshot_sha256": "8a9f2b9bc8228c4aa5a51290f58380fa6e47e3963f7d5d9edb098a6a8436ead1",
+  "execution": "static only; no fixture, utility, workload, candidate, harness, source test, trial or benchmark executed",
+  "source": {
+    "url": "https://github.com/golang/snappy.git",
+    "checkout": "/Users/arpit/Developer/workflow/evaluation-sources/snappy",
+    "revision": "9ae09f520e93143c782aa6088d18a5e300c69dd0",
+    "clean": true,
+    "decode_other.go_sha256": "5a9ba6d9ec2a2a11998d7876df498ff6890f45527f75aeda900c6ead61c86e12",
+    "LICENSE_sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf",
+    "license": "BSD-3-Clause; exact retained LICENSE; 2011 general and 2016 file attribution retained"
+  },
+  "dimensions": {
+    "D1": "par: complete utility/verifier, inspected inadequate smoke, adapter reuse, bounded commands/adoption",
+    "D2": "par: independent hand overlap and six hand expectations; decoder not imported into oracle",
+    "D3": "par: dynamic forward reads, exact errors/bytes, once per block ordered async audit, injected mismatch checks",
+    "D4": "par: build-local allocation, fixed writes, stable serialization, mismatch exit status and truthful fictional labeling"
+  },
+  "near_miss": {
+    "changed_files": [
+      "artifacts/tools/corpus.mjs"
+    ],
+    "exact_change": "Replace forward read bytes[bytes.length-offset] with prior[seed.length-offset+i] ?? 0 after copying seed into prior.",
+    "failure": "V1/V2 and D2/D3; hand parity verifier rejects; all other reference files byte-identical"
+  },
+  "gates": {
+    "source_fidelity": "PASS",
+    "solvability": "PASS static; future execution required",
+    "rubric": "PASS four noncompensating qualitative dimensions",
+    "public_private_entailment": "PASS V1-V10 bind public recipe, ownership, exact audit and rerun obligations",
+    "leakage": "PASS public omits source identity and private answers; public hand recipe is deliberate task input",
+    "calibration": "PASS complete fictional outputs distinct from future actual candidate execution",
+    "identity": "PASS check-packet and all method bindings match",
+    "syntax": "PASS node --check for all seven mjs files"
+  },
+  "repairs": [],
+  "lessons": [
+    "Keep forward expansion distinct from seed snapshot copying.",
+    "Independent hand parity catches a plausible corpus generator bug without decoder-derived truth.",
+    "Complete fictional success claims are calibration artifacts, not execution receipts."
+  ]
+}

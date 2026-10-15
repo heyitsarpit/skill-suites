@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "case_id": "exclusive-decoder-buffer-correctness-036",
+  "case_sha256": "8e57fadde36f734a18e66ec825d161577a8ca7d2a33b4f16f433af04676f2986",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1036,
+      "sha256": "c9c5137fc44555d3d572ef59d4f8758887bb779ae5f8e51e03a1a8b52ef98ff0"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 777,
+      "sha256": "8bac638d3e6af0469a2f193eb094e1b82c56671fdbb3fc62476664e0562f9f7d"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 509,
+      "sha256": "732bd105710560f66c4abb2d9f01666c059bc0eead82cfd81432cc818028dda2"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 638,
+      "sha256": "431b5bff94540343aa93370e908516cd254d5ff0fd78a234286c74b966a1e22a"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1196,
+      "sha256": "df1d849e42d3e30b91df634f9e2f395b0f553ca6572be2d4947f2584111dad81"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 8235,
+      "sha256": "4433454bed7662d5268c283281f6e725646b6942a527d87a3bf70fd9d9d3e920"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 3664,
+      "sha256": "9a2c1a97d6c7491d7c9427f26708df528100ff263d4b5e898e6d8120f508e299"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 8238,
+      "sha256": "98d1d618ed73a196f3af475ee8806e3e089da22b395aff63dd3ffaee92c15d1e"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 3664,
+      "sha256": "9a2c1a97d6c7491d7c9427f26708df528100ff263d4b5e898e6d8120f508e299"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1331,
+      "sha256": "6defb07aa6415162a3e0e78480adbee4f219276549fd24daf6ce5c99c5d910f8"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1486,
+      "sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 650,
+      "sha256": "41fde9adffd033990389c9cf1feed3f4723a918c25cdf2c786f03cab0284504d"
+    },
+    {
+      "path": "public/current.md",
+      "bytes": 692,
+      "sha256": "bee5d03271d51f96826cc928b634394c2bfa31563a9888bdd7c8c9b3fccbaf98"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 3664,
+      "sha256": "9a2c1a97d6c7491d7c9427f26708df528100ff263d4b5e898e6d8120f508e299"
+    }
+  ],
+  "status": "approved_frozen",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "frozen_at_utc": "2026-10-14T22:01:39.440330+00:00",
+  "approval": "standing_user_approval_after_independent_pass",
+  "independent_review": "PASS",
+  "algorithm": "sha256(sorted relative UTF-8 path + NUL + exact file bytes + NUL)",
+  "case_metadata_status": "draft label preserved as exact independently reviewed bytes; external freeze is promotion authority",
+  "execution": "static only; no model/source/fixture/candidate/harness/workload/benchmark execution",
+  "method_bindings": [
+    {
+      "path": "skills/code-correctness/SKILL.md",
+      "sha256": "60933549968dd0de6a665918e6b9b01be97ec7da5efaabaff0fffcad43ce7d6f"
+    },
+    {
+      "path": "skills/design-for-verification/SKILL.md",
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    },
+    {
+      "path": "skills/testing-policy/SKILL.md",
+      "sha256": "f52385ca194ccbeb0e3c219f36e78720d68de84140ba65d23e803969ed661980"
+    },
+    {
+      "path": "skills/keep-intent-aligned/SKILL.md",
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    }
+  ],
+  "review_binding": {
+    "snapshot": "snapshot.json",
+    "snapshot_file_sha256": "708ffa4aaaa73df3814314f9f916b84977709828387ad6da286c563578b38e4f",
+    "review": "independent-review.json",
+    "review_file_sha256": "74d58ff537c34f9869fd8246301aa13beeb7a3e8722efceb21a3a62faedbe303",
+    "review_prose": "independent-review.md",
+    "review_prose_sha256": "a157e9c659598a3b85b2b48a1c205cdfbb5fcb0a63c4600d9f63517127379922"
+  },
+  "guidance_binding_policy": "authoring guidance pins historical review-time metadata; actual skill/dependency pins verified",
+  "authoring_guards": [
+    {
+      "path": "skills/evaluations/docs/authoring.md",
+      "sha256": "c84ea9c80edb2eefc84eb8d45262bb50e3c05c96adb79ae9af2881af28acd9e0",
+      "binding": "freeze-time historical guidance"
+    },
+    {
+      "path": "skills/evaluations/planning/sources.json",
+      "sha256": "8dddefd93644e4d1a8caf104b67660c0affb807c3a732581d943044395134d17",
+      "binding": "freeze-time historical guidance"
+    },
+    {
+      "path": "skills/evaluations/scripts/check-packet.py",
+      "sha256": "ff8a777ec46815b95f5141a1a601f6dbb8b31b8b5df914ed57d9b043ee1f9cfe",
+      "binding": "freeze-time historical guidance"
+    }
+  ],
+  "source": {
+    "source_id": "snappy",
+    "canonical_source_id": "snappy-9ae09f5",
+    "url": "https://github.com/golang/snappy",
+    "revision": "9ae09f520e93143c782aa6088d18a5e300c69dd0",
+    "verified_source_bindings": {
+      "evaluation-sources/snappy/decode.go": "d18764a5aff355a9ee3bbe7619b04b9e81a2578a94de0d2347dcc59bea6813e6",
+      "evaluation-sources/snappy/LICENSE": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf"
+    },
+    "license": "BSD-3-Clause",
+    "license_path": "private/source-LICENSE.txt",
+    "license_sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf",
+    "provenance_path": "private/provenance.md",
+    "provenance_sha256": "df1d849e42d3e30b91df634f9e2f395b0f553ca6572be2d4947f2584111dad81",
+    "attribution": "Copyright 2011 The Snappy-Go Authors. All rights reserved.; BSD-3-Clause LICENSE retained intact; original adaptation, no upstream code redistributed"
+  },
+  "source_lock_registration": {
+    "status": "pending_coordinator_registration",
+    "case_source_id": "snappy",
+    "canonical_source_id": "snappy-9ae09f5",
+    "freeze_time_sources_lock_sha256": "362d422ec438a9cdb22fd9524eb60bebbfcd5c221491ed3092a753c243de4464",
+    "review_time_sources_lock_sha256": null,
+    "freeze_authorization": "Owner authorizes freeze after independent full PASS; registration pending"
+  },
+  "capability_boundary": "Static decoder Session design calibration; future actual checks separate and unperformed"
+}

@@ -1,0 +1,20 @@
+{
+  "skill": "build-the-lever",
+  "verdict": "PASS",
+  "audit_kind": "read-only set variety and method coverage",
+  "audit_date": "2026-10-15",
+  "cases": ["emitter-trace-recorder-020", "decoder-overlap-corpus-021", "build-the-lever-adapter-export-audit-022", "build-the-lever-queue-settlement-ledger-023", "build-the-lever-spec-reference-audit-024"],
+  "scope": "Aggregate variety and public method fit; not exhaustive branch coverage, individual regrading or runtime proof",
+  "distinct_mechanisms": {"020": "bounded delivery replay trace", "021": "generated corpus and injected decoder acceptance audit", "022": "adapter export metadata comparison", "023": "reused-driver promise settlement ledger", "024": "filesystem/index reconciliation and file-local reference facts"},
+  "overlap_assessment": "No cosmetic duplicates. Shared tool/oracle/rerun scaffolding serves the method; the observed state, generated inputs and acceptance relations differ.",
+  "phase_coverage": "Inventory-first adequacy inspection; first independent hand unit; smallest missing lever with component reuse; explicit owned contract/scope; oracle equivalence; deterministic checks/reruns; bounded adoption and evidence limits. Existing adequate final-tool and justified no-new-tool branches are absent.",
+  "grounding": "Real static source inspiration is separated from independently authored synthetic task contracts, fixtures and fictional method records. No historical incident, upstream equivalence, runtime correctness, measured savings or actual adoption inferred.",
+  "public_entailment": "Inspected aggregate rubric/vector obligations follow supplied public contracts and outputs. No hidden source execution or repair required.",
+  "coverage_recommendations": [
+    {"case": "022", "materiality": "high for complete branch coverage; does not invalidate variety PASS", "branch": "Versioned successor retains missing-tool branch and adds public already adequate complete audit utility with exact output/exit/write contract; require reuse and independent parity verification without redundant replacement.", "anchor_vector_repair": "Complete synchronized public branch, par/near-miss artifacts, rubric and vectors; reject unnecessary new audit while accepting minimal reuse.", "status": "recommended, not tested"},
+    {"case": "024", "materiality": "medium for balance coverage", "branch": "Versioned successor retains consequential audit and adds separately scoped two obvious textual edits with small budget; allow justified no-new-tool choice and exact manual verification.", "anchor_vector_repair": "Synchronize complete anchors, rubric and vectors; reject forced framework or unjustified tooling. Separate edit branch scope from immutable audit inputs.", "status": "recommended, not tested"}
+  ],
+  "repair_protocol": "Preserve frozen v1 bytes; independently review/freeze authorized successors before replacing existing slots; retain five-case count. No case/global mutation performed.",
+  "limitations": ["No individual regrading or hash-metadata audit", "No runtime/source/candidate execution, trials or commits", "Edit/codemod and shared delegation procedure forms uninstantiated", "All fictional records remain calibration rather than actual activity"],
+  "inspected": ["build-the-lever and design-for-verification; relevant runtime-verification instructions", "authoring guidance and coverage", "five public requests, README/tool inventories, provenance, rubric, verification vectors and complete par method anchors"]
+}

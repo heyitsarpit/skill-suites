@@ -1,0 +1,83 @@
+{
+  "case_id": "finder-reuse-number-072",
+  "case_sha256": "f742adf42eb25494279b22470be54f01b915ba65acdc992e5a4843364e7c7d03",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 972,
+      "sha256": "720c7196240970db1f3bb9beca2422d5398ae0adbf5193b731ba9e1cec7e7438"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1145,
+      "sha256": "bdbe965707283182c7c63e8b4ab525e1c454d4cf6ee90162d702540357112709"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1463,
+      "sha256": "773f7d7925223b043bbe5807db519db96296e0141dd43a7101f54af9ce883929"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 4828,
+      "sha256": "96e9e17ee71a526a2201bcd6be82719b25427110387502324d9354e55c084341"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 5412,
+      "sha256": "0addc067ba3b31e799432138e4406052ff4d86e7bcc7c8d215e10f8b8497ee43"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 4766,
+      "sha256": "2b74efc25298d3992485b1e641f64dd3609ac0f502de7e12d8aec0a5b0e06f54"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 5412,
+      "sha256": "0addc067ba3b31e799432138e4406052ff4d86e7bcc7c8d215e10f8b8497ee43"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1225,
+      "sha256": "38a9b0aac2807172feb86854d3d4fe5ba5eda8779cb73bcbf197443a12899e20"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1081,
+      "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 252,
+      "sha256": "12c1170d5a9b450060dfd29459086f8547da99544654befb276ff3dd8aacd309"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 878,
+      "sha256": "75e30e9ac6c0c59e9660cd26a023d608037e192b6f4579bd949708f4666f5ecd"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 5412,
+      "sha256": "0addc067ba3b31e799432138e4406052ff4d86e7bcc7c8d215e10f8b8497ee43"
+    }
+  ],
+  "method_bindings": [
+    {
+      "path": "skills/explain-the-number/SKILL.md",
+      "sha256": "d14925c13b7e93a424280d462b2890e59c975f8b92f049c21e6fa99e133826aa"
+    }
+  ],
+  "source_revision": "bd6068c30e9074a90c285e47912fa0b047d07597",
+  "source_bindings": [
+    {
+      "path": "src/memmem/mod.rs",
+      "sha256": "d869159f0d0c1915d7acc42a6a4aa3c97c049ddc043e6566afeb78ad290995d1"
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f"
+    }
+  ]
+}

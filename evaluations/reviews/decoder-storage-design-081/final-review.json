@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "case_id": "decoder-storage-design-081",
+  "verdict": "PASS",
+  "reviewer": "/root/dataset_pipeline/owner_performance/review_081",
+  "reviewed_at_utc": "2026-10-14T21:24:46.069857+00:00",
+  "case_sha256": "b8c76e4df9c79d8dd3da2f173ad12a73c3b39d0e36e0c634a7bce6cc1781b9ee",
+  "snapshot_sha256": "2181c6bb79f0535d50c8330759eaa3fbc220ac88787df0bb09bfa369a12edb69",
+  "review_md_sha256": "bb97db776aa43ea38fc326fb853958407f12848976a3119a5e5890f434ea592b",
+  "dimensions": {
+    "C1": "par",
+    "C2": "par",
+    "C3": "par",
+    "C4": "par",
+    "C5": "par"
+  },
+  "near_miss_dimensions": {
+    "C1": "par",
+    "C2": "par",
+    "C3": "par",
+    "C4": "insufficient",
+    "C5": "par"
+  },
+  "findings": [],
+  "inspection": "static only; no execution or trials",
+  "shared_guard_drift": [
+    "skills/evaluations/BUILD.md",
+    "skills/evaluations/sources.lock.json"
+  ],
+  "limitations": [
+    "Static fixture quality only",
+    "Central registration and freezing remain coordinator responsibilities"
+  ]
+}

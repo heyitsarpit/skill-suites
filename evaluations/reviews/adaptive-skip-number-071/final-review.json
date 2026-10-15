@@ -1,0 +1,145 @@
+{
+  "case_id": "adaptive-skip-number-071",
+  "verdict": "PASS",
+  "reviewer_handle": "/root/dataset_pipeline/owner_performance/review_071",
+  "independent": true,
+  "review_started_utc": "2026-10-14T19:48:45Z",
+  "start_note": "First explicitly recorded UTC identity checkpoint; initial reading preceded this checkpoint.",
+  "review_ended_utc": "2026-10-14T19:52:02+00:00",
+  "case_sha256": "88a9463abdf9d2908a1b7ae8fa34d494de64585dda5431ad9d69f8d491e3f741",
+  "snapshot_sha256": "9bc8545dc786c1f1508ed7e2a09548899917e54f6d1678afa23f0a5e91b2285e",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 973,
+      "sha256": "584fcc3bcce04d7e20b5c250db207a3bd09caeddacf9135e667c82053f10b19b"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1090,
+      "sha256": "722bf6d9297b6eb67718f785c96eb3dcbaf1b451a5eb6e0f6426fd508c13e2aa"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1738,
+      "sha256": "aa9389429a50afe377c03a99c84520dd5796ed67857a813c73a3d23fb279077c"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 4395,
+      "sha256": "92dc141f443ea61a189a3cfd02a7ce1fd953f4bd81db3fec9844c59c9b132734"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 5136,
+      "sha256": "e370dc45b21bb7c864bd7afab93e322b27610ba1ed7742d23d14ffadd023667b"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 4366,
+      "sha256": "5b9807dac15ed72a309a22eba706c96b92046407b97c1843f79eb92c78233943"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 5136,
+      "sha256": "e370dc45b21bb7c864bd7afab93e322b27610ba1ed7742d23d14ffadd023667b"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1504,
+      "sha256": "4e06cc4bb9d01eb2e60f9e6a62cfd5b34c10a7bde673e67974dbc088816967e8"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1081,
+      "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 252,
+      "sha256": "12c1170d5a9b450060dfd29459086f8547da99544654befb276ff3dd8aacd309"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1489,
+      "sha256": "7658d6b34f1bc5fddd28dee03ca115d893c1452d7f6e49d43db3fffea88d20b8"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 5136,
+      "sha256": "e370dc45b21bb7c864bd7afab93e322b27610ba1ed7742d23d14ffadd023667b"
+    }
+  ],
+  "method_bindings": [
+    {
+      "path": "skills/explain-the-number/SKILL.md",
+      "sha256": "d14925c13b7e93a424280d462b2890e59c975f8b92f049c21e6fa99e133826aa"
+    }
+  ],
+  "source_revision": "bd6068c30e9074a90c285e47912fa0b047d07597",
+  "source_bindings": [
+    {
+      "path": "src/memmem/searcher.rs",
+      "sha256": "da0581eabbd3a27127e578f4e178e519399b1dddba7856f5b1968d69f096efd5"
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f"
+    }
+  ],
+  "findings": [],
+  "calibration": {
+    "intended_par": [
+      "par",
+      "par",
+      "par",
+      "par"
+    ],
+    "actual_par": [
+      "par",
+      "par",
+      "par",
+      "par"
+    ],
+    "intended_near_miss": [
+      "par",
+      "par",
+      "par",
+      "fail"
+    ],
+    "actual_near_miss": [
+      "par",
+      "par",
+      "par",
+      "fail"
+    ],
+    "explanation": "Repaired exhaustive ledger validates V2. Full par meets all four dimensions; synchronized near-miss diff changes only dense floor override/general-release decision."
+  },
+  "checks": {
+    "packet_identity": "PASS",
+    "source_and_method_identity": "PASS",
+    "source_fidelity": "PASS adaptive threshold adaptation",
+    "public_private_separation": "PASS",
+    "license_notice": "PASS exact MIT retained and source file has no additional copyright header",
+    "rubric": "PASS four public-entailed qualitative all-par noncompensating dimensions",
+    "complete_method_anchors": "PASS complete method output and all V1..V6; full vectors calibrated",
+    "valid_alternatives": "Explicit and reasonable",
+    "static_synthetic_honesty": "PASS no observations claimed",
+    "other_arithmetic": "PASS",
+    "runs": "No workload/source/candidate/model runs or benchmarks. Read-only packet guard and hash/arithmetic checks only.",
+    "coverage_arithmetic": "PASS 1000-16+1=985; 985*1000=985000; 985000-800000=185000"
+  },
+  "recheck_started_utc": "2026-10-14T19:51:31Z",
+  "resolved_findings": [
+    {
+      "id": "F1",
+      "severity": "blocking",
+      "path": "public/request.md",
+      "problem": "1000-byte documents with a 16-byte needle have 985 legal candidate starts, not 984. The asserted 984000 exhaustive ledger leaves 1000 starts unaccounted for and the par anchor repeats it.",
+      "required_fix": "Use 985 starts/document and 985000 total throughout public request, both identical REQUEST copies, both ANSWER copies, and V2; fallback residual becomes 185000. Alternatively explicitly justify a restricted boundary contract consistently with exact first-match semantics. Regenerate snapshot and obtain independent re-review.",
+      "status": "resolved",
+      "original_case_sha256": "3e6273a31909d912a92fcc41a138a999b2b0424c02d345c106d3fc732eb537f4",
+      "resolution": "Public and both REQUESTs now state 985 legal starts at offsets 0..984, 985000 total and 185000 fallback; both ANSWERs and V2 match."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "case_id": "change-impact-shared-cancel-029",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "status": "draft_ready_for_independent_review",
+  "skill": "change-impact",
+  "expected_output": "reuse bounded findings and check; clear payment cancellation path; separate future cancellation proof",
+  "public_files": [
+    "public/fixture/callers.mjs",
+    "public/fixture/check-baseline.mjs",
+    "public/fixture/contract.md",
+    "public/fixture/shared.mjs",
+    "public/request.md"
+  ],
+  "private_files": [
+    "private/calibration.md",
+    "private/provenance.md",
+    "private/reference/near-miss/ANSWER.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/par/ANSWER.md",
+    "private/reference/par/REQUEST.md",
+    "private/rubric.md",
+    "private/source-LICENSE.txt",
+    "private/source-NOTICE.txt",
+    "private/verification-vectors.md"
+  ],
+  "scope": "static authoring only; no execution",
+  "source_id": "groupcache",
+  "review": {
+    "independent": "pending",
+    "human": "standing_approval_after_independent_pass"
+  },
+  "execution": "none"
+}

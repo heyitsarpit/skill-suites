@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "case_id": "code-composition-response-owner-033",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "status": "draft_ready_for_independent_review",
+  "skill": "code-composition",
+  "expected_output": "bounded recursive design reusing middleware response ownership with direct effects and reporting failure closure",
+  "public_files": [
+    "public/current.md",
+    "public/request.md"
+  ],
+  "private_files": [
+    "private/calibration.md",
+    "private/capability-check.md",
+    "private/method-pins.json",
+    "private/provenance.md",
+    "private/reference/near-miss/ANSWER.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/par/ANSWER.md",
+    "private/reference/par/REQUEST.md",
+    "private/rubric.md",
+    "private/source-LICENSE.txt",
+    "private/verification-vectors.md"
+  ],
+  "scope": "static dataset authoring; no execution, trials, commits or skills edits",
+  "source_id": "hono",
+  "review": {
+    "independent": "pending",
+    "human": "standing_approval_after_independent_pass"
+  },
+  "execution": "none"
+}

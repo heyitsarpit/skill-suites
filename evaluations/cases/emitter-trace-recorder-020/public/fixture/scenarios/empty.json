@@ -1,0 +1,11 @@
+{
+  "id": "empty-unit",
+  "handlers": [],
+  "registrations": [],
+  "steps": [
+    {
+      "event": "quiet",
+      "payload": null
+    }
+  ]
+}

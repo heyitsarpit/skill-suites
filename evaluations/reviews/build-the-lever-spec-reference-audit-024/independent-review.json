@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "case_id": "build-the-lever-spec-reference-audit-024",
+  "verdict": "PASS",
+  "reviewed_at_utc": "2026-10-14T20:15:49.312004+00:00",
+  "case_sha256": "7764a0230eb76a568b4952e63f52d3d4455a146f57ba57e42a27d021cb33534c",
+  "snapshot_sha256": "5181c0bbd15999e359ae31c28d9202cb459b08e461d542675637442cf7ce6a15",
+  "source_bindings": {
+    "skills/build-the-lever/SKILL.md": "239054aca3939f5cd8111436220fadb324f91b1f86510ff16e098fc565c781e1",
+    "skills/design-for-verification/SKILL.md": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717",
+    "skills/workflow-cli/SKILL.md": "4bbc302def25430914db9836946b18bc52ea720967b39cf9d51d1738ea154023",
+    "skills/workflow-cli/syntax.md": "ddf8ad43d8b357cca83695d795e1189522e66a85557eb6e04bce88b02c6c2624",
+    "skills/evaluations/docs/authoring.md": "f115925f58629f01d177bc432a024645e383efa169c07f9834cba1b38f3dd232",
+    "spec-lang/src/repository-discovery.ts": "b1a6210564384aaa5fcd07fbe0bc6f557be597cfa565777673db4b3dea5fe96c",
+    "spec-lang/design/grammar/spec.ebnf": "b9f255bfaad58e8326829fa4d8c9e8c40e770ddf16163df0cc48224f5ff19737",
+    "spec-lang/src/workflow-cli/help-text.ts": "5178699a7ad082f77dbce6b4cbe6582ac0935e4756fe7521d21fc5df919a6c0b",
+    "spec-lang/package.json": "b733a5213638fbf9f2eb6d905d14fc6489019d677da02357470496441daa31f9"
+  },
+  "dimensions": {
+    "D1": "PASS",
+    "D2": "PASS",
+    "D3": "PASS",
+    "D4": "PASS"
+  },
+  "repairs": [],
+  "execution": "static only; no utility/fixture/workload/source/harness/candidate/trial/benchmark execution",
+  "registration": "coordinator must register case-specific source bindings before freeze",
+  "independent_review_markdown_sha256": "fef9fee80a617e46ce6b600347782dacc9ee9295c58019f20b66c1317eb5397c"
+}

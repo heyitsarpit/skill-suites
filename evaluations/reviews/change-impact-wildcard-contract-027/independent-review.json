@@ -1,0 +1,59 @@
+{
+  "case_id": "change-impact-wildcard-contract-027",
+  "verdict": "PASS",
+  "reviewed_at_utc": "2026-10-14T20:54:41.369068+00:00",
+  "case_sha256": "b0c6f8b4632a07a93a0eecb5f702d349f450fec53b42c1a7153cf9de0f11c423",
+  "snapshot_sha256": "f2d7ba2e295cc02dc6a638937a8cc7ff624c71986b15558a9decb4709889b4b5",
+  "scope": "independent full static review only",
+  "gates": {
+    "fidelity": "PASS",
+    "solvability": "PASS",
+    "actual_skill_output": "PASS",
+    "rubric_entailment": "PASS",
+    "calibration": "PASS",
+    "leakage": "PASS",
+    "adaptation_license": "PASS",
+    "packet_identity": "PASS"
+  },
+  "dimensions": {
+    "D1": "par",
+    "D2": "par",
+    "D3": "par",
+    "D4": "par",
+    "D5": "par"
+  },
+  "near_miss_dimensions": {
+    "D1": "par",
+    "D2": "par",
+    "D3": "par",
+    "D4": "below_par",
+    "D5": "par"
+  },
+  "source_revision": "6b41670516ed8e8b738612f60491995470aa63b3",
+  "source_bindings": {
+    "skills/change-impact/SKILL.md": "bd62124df3537701e5602cdda7e80b036a1ddc385014e1a762632294c4db6cca",
+    "skills/change-impact/references/code-exploration.md": "784da9d1800df8a6bf166d4a6df8f333c0df6855c6f24371760edea476e52f6e",
+    "skills/testing-policy/SKILL.md": "f52385ca194ccbeb0e3c219f36e78720d68de84140ba65d23e803969ed661980",
+    "skills/design-for-verification/SKILL.md": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717",
+    "skills/keep-intent-aligned/SKILL.md": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae",
+    "skills/evaluations/docs/authoring.md": "5291ce2af51c739f5be15bcc2029f56340211fd6be47579d0be231f8fd00917a",
+    "skills/evaluations/planning/sources.json": "8dddefd93644e4d1a8caf104b67660c0affb807c3a732581d943044395134d17",
+    "evaluation-sources/mitt/src/index.ts": "1536a2dd71d64785d811076beee6d970583ca555dd34ce839face641a200054b",
+    "evaluation-sources/mitt/LICENSE": "1cab22f196264195a4caec8ca5630170fdde76ee8f43346e47021d087332d3b0"
+  },
+  "source_lock_sha256": "9711823b1543881645c289c2bce3948a02e89523841a9e7fc88d7c9ac730368e",
+  "source_registration": "mitt planning id resolves; canonical mitt-6b41670 exists; case027 pending central mapping",
+  "checks": [
+    "packet identity PASS",
+    "nine binding hashes PASS",
+    "four static syntax checks PASS",
+    "source revision and clean status PASS",
+    "license identity PASS",
+    "REQUEST/probe/appendix identity PASS",
+    "exact one-consequence diff PASS",
+    "independent public-vector oracle PASS"
+  ],
+  "repairs": [],
+  "execution": "none; syntax and metadata guards only",
+  "review_md_sha256": "0b0940437c148a1c030b25a2da1c01d79b8b0bce0a15455eb2e636b5db26988f"
+}

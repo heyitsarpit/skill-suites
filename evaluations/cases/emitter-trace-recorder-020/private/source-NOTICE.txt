@@ -1,0 +1,4 @@
+Private source provenance: mitt, https://github.com/developit/mitt
+Revision 6b41670516ed8e8b738612f60491995470aa63b3
+Copyright (c) 2021 Jason Miller. MIT License; complete text in source-LICENSE.txt.
+Public fixture and private utility are independently authored adaptations, not upstream excerpts.

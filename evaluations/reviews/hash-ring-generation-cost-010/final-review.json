@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "review_gate": "independent static draft; promotion/freeze separate",
+  "case_id": "hash-ring-generation-cost-010",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "case_sha256": "a42b5eef15556113427c5c59b0b2ef10813b6e3e6325bc832cbb62ab67afc80a",
+  "snapshot_file_sha256": "420f96085065d635bba15909aae1945cab4767fb2d99ad487886d06ffd36cbdf",
+  "source_commit": "2c02b8208cf8c02a3e358cb1d9b60950647543fc",
+  "case_files_verified": 12,
+  "guards_verified": 19,
+  "required_repairs": [],
+  "criteria": [
+    {
+      "criterion": 1,
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": 2,
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": 3,
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": 4,
+      "par": "par",
+      "near_miss": "below"
+    },
+    {
+      "criterion": 5,
+      "par": "par",
+      "near_miss": "par"
+    }
+  ],
+  "vectors_reviewed": 29,
+  "arithmetic": {
+    "sort_once_build": 1507328,
+    "lookup": 21,
+    "horizon": 292595264,
+    "retained_bytes": 1310720,
+    "peak_bytes": 2883584,
+    "baseline_sort_sum": 526177664,
+    "baseline_build": 526636416,
+    "baseline_horizon": 7119273408,
+    "insertion_worst_shifts": 2147450880
+  },
+  "runtime_proof": false,
+  "model_trial_run": false,
+  "benchmark_run": false,
+  "source_candidate_execution": false,
+  "near_miss_diff": "Direct reverse registration traversal changes only A/B collided ownership and resulting outputs; all other required gates reach par.",
+  "repaired_findings": [
+    "R1: direct reverse indexing replaces lexicographic preprocessing; same N/M modeled charges and no extra pass/copy/allocation. Only collision-order semantics fail.",
+    "R2: case010 source/provenance/license/header-notice and 2013 attribution registered while case003 mappings retained."
+  ]
+}

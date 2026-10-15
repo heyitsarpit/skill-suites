@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "case_id": "code-composition-response-owner-033",
+  "created_at": "2026-10-14T21:42:33.871777+00:00",
+  "case_sha256": "7f2f3b1559e52441121e2a7727bb8f361642af251ff7fa23843b0c7ef292e4d4",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1094,
+      "sha256": "fe33c4c8a2a8dfa73cb684a50e4f0934cadf0c7c713b1156c1dc27011a725af7"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 590,
+      "sha256": "d2d53544e2d6c11d59749077fc809147ef72ecafc92f75ea20a570d89ab0dbd5"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 507,
+      "sha256": "33b46f07881f516c5c99f447ddb062ec1908144daf23443ff7468ee56e0af497"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 1101,
+      "sha256": "377744f640a08adad8aa99104fc1bb9f857ba11a8e6c37992f8eb83c7cfc290a"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 967,
+      "sha256": "50dfa2b8dfe8928b208a9e70fd36008810c3249835c937aa52e5f52cd859071a"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 6253,
+      "sha256": "2f60674658d4ab8b5825a418aa99ac25dc2c12631b0e4219cab3e9d61f17f8a1"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 1327,
+      "sha256": "cc7fe39b91f137d5978072e090a6f2976e2bd7c0bc35d4d02d00d170e7a00de5"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 6185,
+      "sha256": "05a9cee0a4f15316a53c0ab18a972b97d79996407f23068c186cb072a38c6d6c"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 1327,
+      "sha256": "cc7fe39b91f137d5978072e090a6f2976e2bd7c0bc35d4d02d00d170e7a00de5"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1583,
+      "sha256": "4893822adbef91b76fc561fc0656cd92a3a2a0c83034df1f8157f338a30243fc"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1101,
+      "sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 583,
+      "sha256": "396cc088f1591eb0c3eb975634768c29d5de301f557d052e5173470711d7b5ff"
+    },
+    {
+      "path": "public/current.md",
+      "bytes": 4406,
+      "sha256": "0638497d1e0dd496dd52a4dde1fbb81c8592e2c2e1eaaca60db627cd8b84f36f"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 1327,
+      "sha256": "cc7fe39b91f137d5978072e090a6f2976e2bd7c0bc35d4d02d00d170e7a00de5"
+    }
+  ]
+}

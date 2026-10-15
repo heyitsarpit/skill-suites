@@ -1,0 +1,4 @@
+No upstream licensed code is copied into this packet.
+Local authored guidance: redistribution review required per source manifest.
+spec-lang package license declaration: UNLICENSED. No grant is asserted or fabricated.
+Public fixture and anchors are independently authored narrow adaptations.

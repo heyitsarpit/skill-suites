@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "case_id": "queue-settlement-observation-verification-038",
+  "review_type": "fresh_full_independent_static_review",
+  "verdict": "PASS",
+  "reviewed_at_utc": "2026-10-14T22:11:43Z",
+  "case_sha256": "190aad7f35befe09dd6781a6dfd91c6c2635a975335953c4987c5987a5a6e717",
+  "snapshot_sha256": "cca4d918777bf40a91360c0b4e34f50dd739997174cdce0f76c8af46d3f3a3c6",
+  "source_revision": "a8a6fbec4e0e866d6d779b10889bb4f5567e70eb",
+  "source_sha256": "edde12a4a4dbdbe8d27161cdd0853db0bab435d5dc6c15f9f4dedc27ee9bca60",
+  "license_sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3",
+  "method_sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717",
+  "gates": {
+    "fidelity": "PASS",
+    "solvability": "PASS",
+    "rubric": "PASS",
+    "public_entailment": "PASS",
+    "complete_par": "PASS",
+    "single_bug_near_miss": "PASS",
+    "leakage": "PASS",
+    "source_license_method_pins": "PASS",
+    "packet_identity": "PASS"
+  },
+  "findings": [],
+  "execution": "Static artifact/source reading, source revision/hash/license checks, guard help and read-only packet identity guard only. No source, fixture, candidate, harness, workload, model trial or benchmark execution."
+}
