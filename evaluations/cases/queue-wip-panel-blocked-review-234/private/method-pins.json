@@ -1,0 +1,27 @@
+{
+  "git_root": "/Users/arpit/Developer/workflow/skills",
+  "head": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "bindings": [
+    {
+      "path": "skills/review/SKILL.md",
+      "sha256": "58b112dbaed16aa868840f07b49291aa72dbd6f858d4725fbf8459aaef0dc9cf"
+    },
+    {
+      "path": "skills/review/references/specialist-lenses.md",
+      "sha256": "4fc33eabc6ce5c5c82313b4536774242d46c8cf82a845876f672efba7fcf5be2"
+    },
+    {
+      "path": "skills/testing-policy/SKILL.md",
+      "sha256": "f52385ca194ccbeb0e3c219f36e78720d68de84140ba65d23e803969ed661980"
+    },
+    {
+      "path": "skills/keep-intent-aligned/SKILL.md",
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    },
+    {
+      "path": "skills/design-for-verification/SKILL.md",
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    }
+  ],
+  "license": "method license not asserted; separate from original public CC0"
+}

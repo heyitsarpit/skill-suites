@@ -1,0 +1,179 @@
+{
+  "case_id": "body-consumption-boundary-repair-044",
+  "created_at_utc": "2026-10-14T22:38:20.902194+00:00",
+  "author_start_utc": "2026-10-14T22:36:10Z",
+  "case_sha256": "406d0ae12892f34afb240862e82c314ab23008b67225b42ef10e345339934d2b",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1134,
+      "sha256": "da8c967a9833a906885e4fd39349f0ed33389baea3c11f689fd8d6d618ff3764"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 996,
+      "sha256": "1bc469bef44d0334b398ff9f871bde2594efff6e83759ef90a46e80c44689cb5"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 399,
+      "sha256": "56cf49834d23ed92fb51af09151545bff0513e11389cf9dbce0c4582deb8ae33"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 1104,
+      "sha256": "eb1ac0c43772759522a185a6d43067b8fd34762df773cec4d00c035d90834e64"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1182,
+      "sha256": "251abb15efc30cda00f99cda9492a2939544c502f2816d671ceadbb4a021c84d"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 4614,
+      "sha256": "7c9e94eec5f8437090d6e82fbd063b34122d86fd3e10c6a1c1efabb978157185"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 1068,
+      "sha256": "acfd11b5877feae0ce29c6efd77fc92e8ad4aa8112b952f7c3cdf5597386d496"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 4568,
+      "sha256": "5e88e5cbd2eae838423396033c3262d3b6292ac412dd3e88fc9365aa439042c1"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 1068,
+      "sha256": "acfd11b5877feae0ce29c6efd77fc92e8ad4aa8112b952f7c3cdf5597386d496"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1040,
+      "sha256": "8eedfe8836abe753075656f510089a9ee300c46d1785e22d47b06867bd5a2e4a"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1101,
+      "sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+    },
+    {
+      "path": "private/source-pins.json",
+      "bytes": 442,
+      "sha256": "2cb2e134eb7d780b4c9fa16f5890ebb8f7c5cdb91f2cb9b05439d46896b23543"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 759,
+      "sha256": "ec7d890e7f8bae103439791557b5a9f0da8b05e71b63b3b32c47af666b30d523"
+    },
+    {
+      "path": "public/body.mjs",
+      "bytes": 1265,
+      "sha256": "3c73667cbbeb5aead59ab464d30e434020c610736e8a68226de595ea56e3d8a6"
+    },
+    {
+      "path": "public/incident.md",
+      "bytes": 1942,
+      "sha256": "0f98ecfe166b522784637c9e790f480bf05f36ece6be9b6d626ee8e8283226ed"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 1068,
+      "sha256": "acfd11b5877feae0ce29c6efd77fc92e8ad4aa8112b952f7c3cdf5597386d496"
+    }
+  ],
+  "schema_version": 1,
+  "status": "approved_frozen",
+  "frozen_at_utc": "2026-10-14T22:41:13.490016+00:00",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "approval": "standing_user_approval_after_independent_pass",
+  "independent_review": "PASS",
+  "algorithm": "sha256(sorted relative UTF-8 path + NUL + exact file bytes + NUL)",
+  "case_metadata_status": "draft label preserved as exact reviewed bytes; external freeze is promotion authority",
+  "execution": "static only; no model/source/fixture/candidate/harness/workload/benchmark execution",
+  "method_bindings": [
+    {
+      "path": "skills/fix-root-causes/SKILL.md",
+      "sha256": "c11c199977a0252b1189ffa1a562c3947397ab0e010825d9c2c2901db88b7c77"
+    },
+    {
+      "path": "skills/keep-intent-aligned/SKILL.md",
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    },
+    {
+      "path": "skills/testing-policy/SKILL.md",
+      "sha256": "f52385ca194ccbeb0e3c219f36e78720d68de84140ba65d23e803969ed661980"
+    },
+    {
+      "path": "skills/design-for-verification/SKILL.md",
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    },
+    {
+      "path": "skills/evaluations/docs/authoring.md",
+      "sha256": "a00bc07a4205bfa286c7e5150a2a87ea75ebc6610067d8797a9cbeac967b2c20"
+    },
+    {
+      "path": "skills/evaluations/planning/source-problem-map.md",
+      "sha256": "137c4b41e2163e61c270b809e871febc7a8d35bd24cad6802188bc32a0326808"
+    },
+    {
+      "path": "skills/evaluations/planning/sources.json",
+      "sha256": "8dddefd93644e4d1a8caf104b67660c0affb807c3a732581d943044395134d17"
+    }
+  ],
+  "review_binding": {
+    "snapshot": "snapshot.json",
+    "snapshot_file_sha256": "97691109e390f4cacd9c979b4dcfe1a96de0e0dcc12dbdefbfc8351189528758",
+    "review": "independent-review.json",
+    "review_file_sha256": "7b503290e0129ee5b95e65379badd249dd88b08351c8859147f6e498aa7c9361",
+    "review_prose": "independent-review.md",
+    "review_prose_sha256": "19733dfb94c985fec5c9a0206d440f844326238eac500a54a47895945ffec5f2"
+  },
+  "guidance_binding_policy": "Authoring/planning pins are historical review-time metadata. authoring.md changed after review; reviewed bytes preserved. Current guards informational. Skill entrypoint/dependency and source byte pins remain binding.",
+  "source": {
+    "source_id": "hono-H2",
+    "canonical_source_id": "hono",
+    "url": "https://github.com/honojs/hono",
+    "revision": "588ec13fa68ea44fed1b5e1b503341db2bf09d70",
+    "license": "MIT",
+    "license_path": "private/source-LICENSE.txt",
+    "license_sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115",
+    "provenance_path": "private/provenance.md",
+    "provenance_sha256": "251abb15efc30cda00f99cda9492a2939544c502f2816d671ceadbb4a021c84d",
+    "attribution": "Independently authored consumers and synthetic incident; original-byte invoice commitment is adapted, not upstream guarantee or defect claim. Copyright (c) 2021 - present, Yusuke Wada and Hono contributors preserved verbatim.",
+    "verified_source_bindings": {
+      "evaluation-sources/hono/src/request.ts": "4d5e800bdc87d068d5fcabf7f3f6c732a0169da0ce31b58c9b7682159b844222",
+      "evaluation-sources/hono/LICENSE": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+    }
+  },
+  "source_lock_registration": {
+    "status": "pending_coordinator_registration",
+    "case_source_id": "hono-H2",
+    "canonical_source_id": "hono",
+    "freeze_time_sources_lock_sha256": "b7c27509556e4d5fd18dcb28f2f8c2364fd7ed6c7e7be77195204ba1a39b7c2e",
+    "freeze_authorization": "Owner authorizes freeze after independent full PASS; registration pending"
+  },
+  "authoring_guards": [
+    {
+      "path": "skills/evaluations/docs/authoring.md",
+      "sha256": "07398e530936e0d2bdf5afb16a36b46db17340020290c90dd5be476a791ff740",
+      "binding": "freeze-time informational historical guidance; reviewed method bindings preserved separately"
+    },
+    {
+      "path": "skills/evaluations/planning/sources.json",
+      "sha256": "8dddefd93644e4d1a8caf104b67660c0affb807c3a732581d943044395134d17",
+      "binding": "freeze-time informational historical guidance; reviewed method bindings preserved separately"
+    },
+    {
+      "path": "skills/evaluations/scripts/check-packet.py",
+      "sha256": "ff8a777ec46815b95f5141a1a601f6dbb8b31b8b5df914ed57d9b043ee1f9cfe",
+      "binding": "freeze-time informational historical guidance; reviewed method bindings preserved separately"
+    }
+  ],
+  "capability_boundary": "Static proposed body-owner repair, exact-byte compatibility assessment and future public regression targets; synthetic incident is not executed reproduction; no implementation/run required"
+}

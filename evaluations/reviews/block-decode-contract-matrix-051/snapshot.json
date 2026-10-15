@@ -1,0 +1,151 @@
+{
+  "case_id": "block-decode-contract-matrix-051",
+  "case_sha256": "cdd9793cc8c647098042b203463654664eb314aaca02fdfe1577ad2f5ac070a5",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1559,
+      "sha256": "64667847dedf5523e5d3aff7638ca97539e32507e109dfb37c7f4832b54f36b2"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 670,
+      "sha256": "b90e2d240672842cd8e9688128ae243f19031da3d7b57040948d31799d42c28e"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 489,
+      "sha256": "14e1037b0beec20d230151dd771ed7b3763f57097c0f99bb7869936bed30d3b5"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 959,
+      "sha256": "d20291de43f9c69d9f39cd40ca1511f9c94617a0cd6bbdd8744333139a025e08"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1065,
+      "sha256": "4a08415ae5971a6abe8822a2c1ea1a4e742842f1ceaf8de61451f42e097eaad9"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 5436,
+      "sha256": "520a25fa09240be4a002ef033571c3a88b4cef329b3f782a7ca08c371df318ec"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 2477,
+      "sha256": "900779797b5aec77bd09f56b3ecfc65ff7a07a99ae10b823818d6b5194f24fe5"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 5438,
+      "sha256": "552d1285a69e2ca21f91aad71b0c16466fcd279bb52b883a73b42674626086f8"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 2477,
+      "sha256": "900779797b5aec77bd09f56b3ecfc65ff7a07a99ae10b823818d6b5194f24fe5"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1153,
+      "sha256": "cfc8f9771872a3a09bebf82d3143d106f9ca0a795aeb33cc6f777d0fd3a94102"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1486,
+      "sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf"
+    },
+    {
+      "path": "private/source-copyright.txt",
+      "bytes": 815,
+      "sha256": "e1f8f171b73b11ee36b57d3d68ed63be26dc4bd1fd25818e10f5b98be087ae8b"
+    },
+    {
+      "path": "private/source-pins.json",
+      "bytes": 2126,
+      "sha256": "788a66ba8a71ab1b99fc56c4c60498e92af44a52875a8fec56eab50e7a5f60d3"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 752,
+      "sha256": "4a5f745958ff579c98549c5fcb6c8f0c9907432a087f014bed6ecdf668fd95db"
+    },
+    {
+      "path": "public/go.mod",
+      "bytes": 128,
+      "sha256": "68cdbabde98c87df1776f0c7b9603ebab52301e3affbf57d19a28ce80e67e105"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 2477,
+      "sha256": "900779797b5aec77bd09f56b3ecfc65ff7a07a99ae10b823818d6b5194f24fe5"
+    },
+    {
+      "path": "public/snappy/LICENSE",
+      "bytes": 1486,
+      "sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf"
+    },
+    {
+      "path": "public/snappy/decode.go",
+      "bytes": 6440,
+      "sha256": "d18764a5aff355a9ee3bbe7619b04b9e81a2578a94de0d2347dcc59bea6813e6"
+    },
+    {
+      "path": "public/snappy/decode_amd64.s",
+      "bytes": 12086,
+      "sha256": "dac5b5604d2c92976cc13b11036d746b66f56164c41af2df80e362f3f4381680"
+    },
+    {
+      "path": "public/snappy/decode_arm64.s",
+      "bytes": 12317,
+      "sha256": "bbb0e55057c75a4f982cd49b46692af9c227d9fad802aa85b7b119d24fc899ba"
+    },
+    {
+      "path": "public/snappy/decode_asm.go",
+      "bytes": 363,
+      "sha256": "37ffc5a5ac8a0c376dc497891901010529b6bb510a8b9b5512f94eda3497274b"
+    },
+    {
+      "path": "public/snappy/decode_other.go",
+      "bytes": 3471,
+      "sha256": "5a9ba6d9ec2a2a11998d7876df498ff6890f45527f75aeda900c6ead61c86e12"
+    },
+    {
+      "path": "public/snappy/encode.go",
+      "bytes": 9304,
+      "sha256": "b4e357ac92d94c339a523d5c81834eb171f44047a5350376475e7424e1fbbe6e"
+    },
+    {
+      "path": "public/snappy/encode_amd64.s",
+      "bytes": 16294,
+      "sha256": "b4868d32d151bf5094bdc9be29f1e35253ab79d8006c8dbf08fe5f0eda96cfc2"
+    },
+    {
+      "path": "public/snappy/encode_arm64.s",
+      "bytes": 16132,
+      "sha256": "ec7c32640eb4a29f02f471e44c5a610f2d8cae135ad64d7f8abc41f1a34be853"
+    },
+    {
+      "path": "public/snappy/encode_asm.go",
+      "bytes": 742,
+      "sha256": "992413050d507073a011886d44c2d157d56e0dc949bda4704995a907edabca7b"
+    },
+    {
+      "path": "public/snappy/encode_other.go",
+      "bytes": 8216,
+      "sha256": "7bada9cb612928b6ad155061c667ee544670f3175daf6d892cd0ab7e0e500737"
+    },
+    {
+      "path": "public/snappy/go.mod",
+      "bytes": 32,
+      "sha256": "f56debc9765b8492979fefa31209b67c9627d90e2469c6159c940daf6d249905"
+    },
+    {
+      "path": "public/snappy/snappy.go",
+      "bytes": 3954,
+      "sha256": "6fb3bc0c2c735aa29e587a64139267fb9cb3e1f947c88c2182f2998ebb2d3e5e"
+    }
+  ]
+}

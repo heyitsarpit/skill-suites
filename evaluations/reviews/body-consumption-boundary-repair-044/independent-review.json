@@ -1,0 +1,24 @@
+{
+  "case_id": "body-consumption-boundary-repair-044",
+  "reviewer": "/root/dataset_pipeline/owner_engineering/review_044",
+  "reviewed_at_utc": "2026-10-14T22:39:42.457117+00:00",
+  "verdict": "PASS",
+  "repairs": [],
+  "case_sha256": "406d0ae12892f34afb240862e82c314ab23008b67225b42ef10e345339934d2b",
+  "snapshot_sha256": "97691109e390f4cacd9c979b4dcfe1a96de0e0dcc12dbdefbfc8351189528758",
+  "scope": "independent full static review only",
+  "checks": {
+    "fidelity": "PASS",
+    "solvability": "PASS",
+    "public_output_completeness": "PASS",
+    "rubric_noncompensating": "PASS",
+    "calibration_single_consequential_line": "PASS",
+    "leakage": "PASS",
+    "source_method_pins": "PASS",
+    "license_copyright": "PASS",
+    "packet_identity": "PASS"
+  },
+  "source_revision": "588ec13fa68ea44fed1b5e1b503341db2bf09d70",
+  "execution": "none; read-only packet identity and hashing checks only",
+  "review_markdown_sha256": "19733dfb94c985fec5c9a0206d440f844326238eac500a54a47895945ffec5f2"
+}

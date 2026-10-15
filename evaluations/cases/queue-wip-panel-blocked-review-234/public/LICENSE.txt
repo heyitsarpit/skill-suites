@@ -1,0 +1,4 @@
+CC0 1.0 Universal dedication.
+To the extent permitted by law, the authors waive copyright and related rights in these
+original public scenario artifacts. https://creativecommons.org/publicdomain/zero/1.0/
+No method source text or third-party implementation is included in this dedication.

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "case_id": "queue-clear-owner-repair-043",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "status": "draft_ready_for_independent_review",
+  "skill": "fix-root-causes",
+  "expected_output": "bounded queue owner repair assessment with wider pattern evidence handoff",
+  "public_files": [
+    "public/incident.md",
+    "public/queue.mjs",
+    "public/request.md"
+  ],
+  "private_files": [
+    "private/calibration.md",
+    "private/capability-check.md",
+    "private/method-pins.json",
+    "private/provenance.md",
+    "private/reference/near-miss/ANSWER.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/par/ANSWER.md",
+    "private/reference/par/REQUEST.md",
+    "private/rubric.md",
+    "private/source-LICENSE.txt",
+    "private/source-pins.json",
+    "private/verification-vectors.md"
+  ],
+  "source_id": "p-limit-P1",
+  "scope": "static authoring only; synthetic stipulated reproduction; no execution or trials",
+  "review": {
+    "independent": "pending",
+    "human": "standing_approval_after_independent_pass"
+  },
+  "execution": "none"
+}

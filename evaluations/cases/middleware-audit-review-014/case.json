@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "case_id": "middleware-audit-review-014",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "status": "draft_ready_for_independent_review",
+  "skill": "review",
+  "expected_output": "independent read-only review with causal findings, two lenses and revision verdict",
+  "public_files": [
+    "public/change.diff",
+    "public/request.md",
+    "public/target.ts"
+  ],
+  "private_files": [
+    "private/calibration.md",
+    "private/provenance.md",
+    "private/reference/near-miss/ANSWER.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/par/ANSWER.md",
+    "private/reference/par/REQUEST.md",
+    "private/rubric.md",
+    "private/source-LICENSE.txt",
+    "private/source-NOTICE.txt",
+    "private/verification-vectors.md"
+  ],
+  "scope": "static artifact, identity and source inspection only; no runtime execution or trials",
+  "source_id": "hono-588ec13",
+  "review": {
+    "independent": "pending",
+    "human": "standing_approval_after_independent_pass"
+  },
+  "execution": "none"
+}

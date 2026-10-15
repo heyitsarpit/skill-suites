@@ -1,0 +1,229 @@
+{
+  "case_id": "middleware-repeat-next-prototype-095",
+  "case_sha256": "84c5415a2f8e5cc55e030bf6e51f4520d5271edcf88108185dcc4374b885b78b",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1504,
+      "sha256": "6a6461573cddbd33b8754ab00ca64e848bea2623f2ecf66266f5b7bf3a109202"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 8070,
+      "sha256": "b9868be064b5c09e44af6c1f8312e9e9b367d600a85b1ec5369386d7a4cb9ab7"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1378,
+      "sha256": "7a2f073e51ecc5d02fe0979f996d0af7ceb485d933995768a988f052ce28441e"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 4913,
+      "sha256": "8fbaf8f8a35ee45576a53f7026fec15f7274468173ef7b61dbadc926a3a360d7"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 2898,
+      "sha256": "b926951fbe4e20ddda6c850c4adafe5cdb178b0d5dc3f3c1e20b68dd2e794ba4"
+    },
+    {
+      "path": "private/reference/near-miss/fictional/inner/core.mjs",
+      "bytes": 705,
+      "sha256": "13b959773383ce6b890a8202f9cf48158a0d69ccb99233a2d85282bdf577f0a3"
+    },
+    {
+      "path": "private/reference/near-miss/fictional/inner/drive.mjs",
+      "bytes": 1437,
+      "sha256": "348d370e70d9a98850e92cf6e0762f873d82cdd3dba3994db958f0f7142102bd"
+    },
+    {
+      "path": "private/reference/near-miss/fictional/outer/core.mjs",
+      "bytes": 705,
+      "sha256": "13b959773383ce6b890a8202f9cf48158a0d69ccb99233a2d85282bdf577f0a3"
+    },
+    {
+      "path": "private/reference/near-miss/fictional/outer/drive.mjs",
+      "bytes": 1437,
+      "sha256": "348d370e70d9a98850e92cf6e0762f873d82cdd3dba3994db958f0f7142102bd"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 4925,
+      "sha256": "461254db98463766b107e4e176bdbb6495f537a26ad06c01850dcf32f1d91bde"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 2898,
+      "sha256": "b926951fbe4e20ddda6c850c4adafe5cdb178b0d5dc3f3c1e20b68dd2e794ba4"
+    },
+    {
+      "path": "private/reference/par/fictional/inner/core.mjs",
+      "bytes": 705,
+      "sha256": "13b959773383ce6b890a8202f9cf48158a0d69ccb99233a2d85282bdf577f0a3"
+    },
+    {
+      "path": "private/reference/par/fictional/inner/drive.mjs",
+      "bytes": 1437,
+      "sha256": "348d370e70d9a98850e92cf6e0762f873d82cdd3dba3994db958f0f7142102bd"
+    },
+    {
+      "path": "private/reference/par/fictional/outer/core.mjs",
+      "bytes": 705,
+      "sha256": "13b959773383ce6b890a8202f9cf48158a0d69ccb99233a2d85282bdf577f0a3"
+    },
+    {
+      "path": "private/reference/par/fictional/outer/drive.mjs",
+      "bytes": 1437,
+      "sha256": "348d370e70d9a98850e92cf6e0762f873d82cdd3dba3994db958f0f7142102bd"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 893,
+      "sha256": "823edef4c15a55dd2d6a6d2a83ca698b3701a552579310624102696f49ad7777"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1101,
+      "sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 130,
+      "sha256": "571e0ec42662316cff1faa825ff1e5cdd67ace441bb3069e405c4e621694205d"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 887,
+      "sha256": "f3e2990cd2fa030b54790ac40b0eb303c6d959f74d9efb351edd34a376c5c699"
+    },
+    {
+      "path": "public/core.mjs",
+      "bytes": 705,
+      "sha256": "13b959773383ce6b890a8202f9cf48158a0d69ccb99233a2d85282bdf577f0a3"
+    },
+    {
+      "path": "public/drive.mjs",
+      "bytes": 1437,
+      "sha256": "348d370e70d9a98850e92cf6e0762f873d82cdd3dba3994db958f0f7142102bd"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 2898,
+      "sha256": "b926951fbe4e20ddda6c850c4adafe5cdb178b0d5dc3f3c1e20b68dd2e794ba4"
+    }
+  ],
+  "schema_version": 1,
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "status": "approved_frozen",
+  "approval": "standing_user_approval_after_independent_pass",
+  "frozen_at_utc": "2026-10-14T23:12:36.711933+00:00",
+  "reviewed_at_utc": "2026-10-14T23:11:50.697745+00:00",
+  "independent_review": "PASS",
+  "case_metadata_status": "draft label retained as exact reviewed bytes; external freeze is promotion authority",
+  "authoring_execution": "none; static identity and syntax guards only",
+  "execution": "static packet/source/method/license and syntax guards only; no workload execution",
+  "source_id": "hono-588ec13",
+  "source_commit": "588ec13fa68ea44fed1b5e1b503341db2bf09d70",
+  "method_snapshot": {
+    "files": [
+      {
+        "path": "skills/prototype/SKILL.md",
+        "bytes": 2825,
+        "sha256": "1409846c017011bc112917d069ee6ef30353538e06a856fd23c3d5d609edde63"
+      },
+      {
+        "path": "skills/design-for-verification/SKILL.md",
+        "bytes": 2200,
+        "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+      },
+      {
+        "path": "skills/testing-policy/SKILL.md",
+        "bytes": 4040,
+        "sha256": "f52385ca194ccbeb0e3c219f36e78720d68de84140ba65d23e803969ed661980"
+      },
+      {
+        "path": "skills/keep-intent-aligned/SKILL.md",
+        "bytes": 3557,
+        "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+      },
+      {
+        "path": "skills/to-spec/SKILL.md",
+        "bytes": 3436,
+        "sha256": "62aa856e4ee49e3c9f5526c3d116b7c1fa82504a5f19832be79807e38368f7f4"
+      }
+    ]
+  },
+  "source_snapshot": {
+    "files": [
+      {
+        "path": "evaluation-sources/hono/src/compose.ts",
+        "bytes": 2203,
+        "sha256": "6c49ae86221a98c855ee8d3a4178ff85ffb6791154637be0c7f75e74541d61fd"
+      },
+      {
+        "path": "evaluation-sources/hono/LICENSE",
+        "bytes": 1101,
+        "sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+      }
+    ]
+  },
+  "authoring_guards": {
+    "files": [
+      {
+        "path": "skills/AGENTS.md",
+        "bytes": 3073,
+        "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+      },
+      {
+        "path": "skills/evaluations/BUILD.md",
+        "bytes": 4689,
+        "sha256": "c58a9710575f96f23b9a1a2883a043f3b31395aacb10372de741eac7cbe275b4"
+      },
+      {
+        "path": "skills/evaluations/docs/authoring.md",
+        "bytes": 5087,
+        "sha256": "07398e530936e0d2bdf5afb16a36b46db17340020290c90dd5be476a791ff740"
+      },
+      {
+        "path": "skills/evaluations/scripts/check-packet.py",
+        "bytes": 2272,
+        "sha256": "ff8a777ec46815b95f5141a1a601f6dbb8b31b8b5df914ed57d9b043ee1f9cfe"
+      }
+    ]
+  },
+  "review_binding": {
+    "snapshot": "snapshot.json",
+    "snapshot_file_sha256": "122fbf94019b77c09a9d21d2dfaf2589a0987249089b8802f14c2a96295faa31",
+    "review": "final-review.json",
+    "review_file_sha256": "73b7240eae089b21c39c183bc4c79100280f6ab551949e87138ae927cc59ced8",
+    "review_prose": "final-review.md",
+    "review_prose_sha256": "eafa1b777056d96683d5f62f9c7119b55f1c59c3e58c54eba449079420296520"
+  },
+  "source_lock_registration": {
+    "status": "pending_central_registration",
+    "source_id": "hono-588ec13",
+    "note": "Central writer owns Hono registration; no global bytes changed."
+  },
+  "private_source_bindings": {
+    "files": [
+      {
+        "path": "skills/evaluations/cases/middleware-repeat-next-prototype-095/private/provenance.md",
+        "bytes": 1378,
+        "sha256": "7a2f073e51ecc5d02fe0979f996d0af7ceb485d933995768a988f052ce28441e"
+      },
+      {
+        "path": "skills/evaluations/cases/middleware-repeat-next-prototype-095/private/source-LICENSE.txt",
+        "bytes": 1101,
+        "sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+      },
+      {
+        "path": "skills/evaluations/cases/middleware-repeat-next-prototype-095/private/source-NOTICE.txt",
+        "bytes": 130,
+        "sha256": "571e0ec42662316cff1faa825ff1e5cdd67ace441bb3069e405c4e621694205d"
+      }
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "case_id": "watcher-checkpoint-diagnose-180",
+  "case_sha256": "254173ef4da540f37585797dcde2322f793b5994706bb86e6a54c60b8fafaaa6",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1201,
+      "sha256": "c89e7a0d985eed55f513bb19a31ca7dbd3fd63b3978fad9651fe79551c637db9"
+    },
+    {
+      "path": "private/authoring-checks.md",
+      "bytes": 845,
+      "sha256": "64f673129ffbe28f880d9a66bebc3fd35251ccd1b7182b138d01d29a42a547e4"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 892,
+      "sha256": "955ae7dc7af837d7f1d63cc2892668cc65e85b1c3ee15b77c2c64049ec330766"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 716,
+      "sha256": "550ead9373fef676a8c3863da0915354ff990ecf2f1fe0af6785ad28ee3ec940"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 941,
+      "sha256": "b8ce0e29b9b7d882cb18011ab591c64a8985edeb096b328ce672440d5d44949c"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 2270,
+      "sha256": "e4bc81000b6f5416238b46ae2c2567abd304a150af99ad7f9636c8bbe2b89189"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 6859,
+      "sha256": "32d98c885052f83ddadcd93e94a9bca0dbf080a10d4d8d190b62130cab657f7d"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 3558,
+      "sha256": "488d0b4ad09fea4236c468c56f99b31816e473a8720ae4040e17a5d8869e023d"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 6841,
+      "sha256": "cbed34d6815e63ccb8ea9fdb5b03dd4b32ecaa7512328854d19065dd74f04aab"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 3558,
+      "sha256": "488d0b4ad09fea4236c468c56f99b31816e473a8720ae4040e17a5d8869e023d"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 2458,
+      "sha256": "75fa551c0961cc0fa714fc0a50c919611a616594cc19f91df9f8beee5d3a2b40"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 402,
+      "sha256": "a45d8347556c7da9e8f5dac5870c402345e744e65c66069134216d9e218f846d"
+    },
+    {
+      "path": "private/source-pins.json",
+      "bytes": 355,
+      "sha256": "6d13601a2eefc8341aafee79021e6d00c6da4f5d859d8a2ce8243bb77416c961"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1058,
+      "sha256": "a65bfa4eede921952a62901e255b12aedd4bf3256c1a82c61d27be92f4d65393"
+    },
+    {
+      "path": "public/fixture/consumer.mjs",
+      "bytes": 3528,
+      "sha256": "4be0bec1516dbab24617ec88d3ccce7041eeb22e0018fba9b05621d0f91514b4"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 3558,
+      "sha256": "488d0b4ad09fea4236c468c56f99b31816e473a8720ae4040e17a5d8869e023d"
+    }
+  ]
+}

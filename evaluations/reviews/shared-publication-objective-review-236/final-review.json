@@ -1,0 +1,123 @@
+{
+  "status": "PASS",
+  "case_id": "shared-publication-objective-review-236",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "reviewed_at_utc": "2026-10-14T21:51:47.448468+00:00",
+  "review_gate": "fresh full independent static review; freeze separate",
+  "git_root": "/Users/arpit/Developer/workflow/skills",
+  "source_revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "case_sha256": "16b6238103581d36e10ba8535682f6dd29a1ebbe331354bae7657c01610ab9b1",
+  "snapshot_file_sha256": "912af9c8298747aa4a5990b5bb023696dadeb35d2daaa5c6dda1f09fe64d14ff",
+  "case_files_verified": 15,
+  "method_bindings_verified": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 3073,
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "path": "review/SKILL.md",
+      "bytes": 6293,
+      "sha256": "58b112dbaed16aa868840f07b49291aa72dbd6f858d4725fbf8459aaef0dc9cf"
+    },
+    {
+      "path": "review/references/specialist-lenses.md",
+      "bytes": 904,
+      "sha256": "4fc33eabc6ce5c5c82313b4536774242d46c8cf82a845876f672efba7fcf5be2"
+    },
+    {
+      "path": "keep-intent-aligned/SKILL.md",
+      "bytes": 3557,
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    },
+    {
+      "path": "testing-policy/SKILL.md",
+      "bytes": 4040,
+      "sha256": "f52385ca194ccbeb0e3c219f36e78720d68de84140ba65d23e803969ed661980"
+    },
+    {
+      "path": "design-for-verification/SKILL.md",
+      "bytes": 2200,
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    },
+    {
+      "path": "evaluations/docs/authoring.md",
+      "bytes": 4347,
+      "sha256": "c84ea9c80edb2eefc84eb8d45262bb50e3c05c96adb79ae9af2881af28acd9e0"
+    },
+    {
+      "path": "evaluations/planning/source-problem-map.md",
+      "bytes": 20121,
+      "sha256": "137c4b41e2163e61c270b809e871febc7a8d35bd24cad6802188bc32a0326808"
+    },
+    {
+      "path": "evaluations/planning/sources.json",
+      "bytes": 4334,
+      "sha256": "8dddefd93644e4d1a8caf104b67660c0affb807c3a732581d943044395134d17"
+    }
+  ],
+  "technical_source": {
+    "url": "https://github.com/golang/groupcache",
+    "revision": "2c02b8208cf8c02a3e358cb1d9b60950647543fc",
+    "files": [
+      {
+        "path": "singleflight/singleflight.go",
+        "bytes": 1682,
+        "sha256": "52545d8d1acb1288a8225eecc630156ae0e150d79b92178a45c44b11f977e803"
+      },
+      {
+        "path": "LICENSE",
+        "bytes": 10273,
+        "sha256": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68"
+      }
+    ]
+  },
+  "required_repairs": [],
+  "criteria": [
+    {
+      "criterion": 1,
+      "par": "par",
+      "near_miss": "below par"
+    },
+    {
+      "criterion": 2,
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": 3,
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": 4,
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": 5,
+      "par": "par",
+      "near_miss": "below par"
+    }
+  ],
+  "vectors_reviewed": [
+    "V1",
+    "V2",
+    "V3",
+    "V4"
+  ],
+  "near_miss_diff": "Single silent objective choice and commitment rewrite; criteria 1 and 5 fail through the same authority error.",
+  "fidelity": "G1 integrated result publication adaptation and full supplied-panel lead method; two distinct lenses.",
+  "solvability": "Public code and records settle all four vectors, publication and lock dispute; objective choice deliberately remains HUMAN.",
+  "leakage": "No private rubric or anchor leakage in public inputs.",
+  "source_facts": "Actual Group.Do writes fields before wg.Done, unlocks around fn, deletes completed key. Apache source/private license separate from original CC0 public adaptation.",
+  "static_guard": "check-packet.py PASS; all case/method/source pins verified.",
+  "runtime_proof": false,
+  "model_trial_run": false,
+  "benchmark_run": false,
+  "source_candidate_execution": false,
+  "freeze_created": false,
+  "merge_authority": false
+}

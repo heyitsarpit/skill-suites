@@ -1,0 +1,5 @@
+SPDX-License-Identifier: CC0-1.0
+
+The author dedicates the original synthetic fixture and authored case materials to the public
+domain under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+This dedication excludes repository skill/method files and any third-party material.

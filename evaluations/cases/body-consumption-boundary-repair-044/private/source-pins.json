@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "source_id": "H2",
+  "revision": "588ec13fa68ea44fed1b5e1b503341db2bf09d70",
+  "license": "MIT",
+  "bindings": [
+    {
+      "path": "evaluation-sources/hono/src/request.ts",
+      "sha256": "4d5e800bdc87d068d5fcabf7f3f6c732a0169da0ce31b58c9b7682159b844222"
+    },
+    {
+      "path": "evaluation-sources/hono/LICENSE",
+      "sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+    }
+  ]
+}

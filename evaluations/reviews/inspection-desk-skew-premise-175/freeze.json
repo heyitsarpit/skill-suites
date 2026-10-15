@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "case_id": "inspection-desk-skew-premise-175",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "status": "approved_frozen",
+  "approval": "standing_user_approval_after_independent_pass",
+  "independent_review": "PASS",
+  "frozen_utc": "2026-10-14T20:22:24.851255+00:00",
+  "author_handle": "/root/dataset_pipeline/owner_reasoning/author_175",
+  "case_metadata_status": "Reviewed draft label retained unchanged; external freeze promotes approval.",
+  "algorithm": "sha256(sorted relative UTF-8 path + NUL + exact file bytes + NUL)",
+  "case_sha256": "f04d472781a2e5d223bd68e9bb15a8dc22c6768e6b993367d6f6ea336fc57f3f",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1400,
+      "sha256": "e9dcd8858f19e263a63a0542d0b81bcefb6f21a5859593652f37b7ff0505a6a1"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1461,
+      "sha256": "fbfe47447c8b69cb3356da4f3b6ee7e40eff27a48a2b69bf45d1519980a23b28"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 909,
+      "sha256": "ed6d67ed122a046e2839ef679a6bf896916b9358a873a6a0ff1e275dd890fbd5"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1194,
+      "sha256": "6525fd32b79317f9fe3272f5821a6fc33cf15070af2468a7f6a805006aecc0cd"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 3325,
+      "sha256": "e823fb4334a45c11ad9efbbc2a11bd36ffdd3918386633777b93450465bf88dc"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 3167,
+      "sha256": "d7a4ed7b803640398ed7cfbe9d9f46292f176012f552a089eb14dfb33b9e0a9e"
+    },
+    {
+      "path": "private/reference/near-miss/actions.jsonl",
+      "bytes": 5299,
+      "sha256": "44ac49c2f4882d70e10a0f96b8b2f45b684e9da43330f8f931d8804d34bc9da5"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 3324,
+      "sha256": "c52925852bd8fc1708641cdaa007139763ffe3b710c64941e8ba1bfb7a0017ba"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 3167,
+      "sha256": "d7a4ed7b803640398ed7cfbe9d9f46292f176012f552a089eb14dfb33b9e0a9e"
+    },
+    {
+      "path": "private/reference/par/actions.jsonl",
+      "bytes": 5297,
+      "sha256": "bf3c54b61bd91122a3053bd9f50fefcdbfdc3bda7f9f2d0d36d8df3964b04ddb"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1541,
+      "sha256": "938fe03a315c4a7ec05c97f1e863ae52dea2c42ea1103521ac4770c3c97d25ad"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 305,
+      "sha256": "1602a417dbea6130cebc2a4580746c84d661733c378531c5ac818176fc091120"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 175,
+      "sha256": "ccf01fae38d09f4c04a33d9198d3324f6e8458e2c3bfaed4bd4df3192de09e7e"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1276,
+      "sha256": "28113d6729b483e4b682e4370438b0df6489762ef69433c6e010f70cf77799b0"
+    },
+    {
+      "path": "public/fixture/session.py",
+      "bytes": 3558,
+      "sha256": "db4913bcc72149517b11e7da99a33f6462a3c0fad7c70c78ce0d47bc35883596"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 3167,
+      "sha256": "d7a4ed7b803640398ed7cfbe9d9f46292f176012f552a089eb14dfb33b9e0a9e"
+    }
+  ],
+  "source_id": "original-inspection-desk-skew-175",
+  "source_proposal": {
+    "kind": "original_synthetic",
+    "revision": "fixture-v1",
+    "license": "CC0-1.0",
+    "coverage": "own case materials only; excludes repository methods"
+  },
+  "source_bindings": [
+    {
+      "path": "evaluations/cases/inspection-desk-skew-premise-175/public/request.md",
+      "bytes": 3167,
+      "sha256": "d7a4ed7b803640398ed7cfbe9d9f46292f176012f552a089eb14dfb33b9e0a9e"
+    },
+    {
+      "path": "evaluations/cases/inspection-desk-skew-premise-175/public/fixture/session.py",
+      "bytes": 3558,
+      "sha256": "db4913bcc72149517b11e7da99a33f6462a3c0fad7c70c78ce0d47bc35883596"
+    },
+    {
+      "path": "evaluations/cases/inspection-desk-skew-premise-175/private/provenance.md",
+      "bytes": 1194,
+      "sha256": "6525fd32b79317f9fe3272f5821a6fc33cf15070af2468a7f6a805006aecc0cd"
+    },
+    {
+      "path": "evaluations/cases/inspection-desk-skew-premise-175/private/source-LICENSE.txt",
+      "bytes": 305,
+      "sha256": "1602a417dbea6130cebc2a4580746c84d661733c378531c5ac818176fc091120"
+    },
+    {
+      "path": "evaluations/cases/inspection-desk-skew-premise-175/private/source-NOTICE.txt",
+      "bytes": 175,
+      "sha256": "ccf01fae38d09f4c04a33d9198d3324f6e8458e2c3bfaed4bd4df3192de09e7e"
+    }
+  ],
+  "method_bindings": [
+    {
+      "path": "attack-the-premise/SKILL.md",
+      "bytes": 2897,
+      "sha256": "d9119d4c1ee8dc95d15a8ab679afd02daa6f7ac43cb5cb614cc599067dcbb87b"
+    },
+    {
+      "path": "keep-intent-aligned/SKILL.md",
+      "bytes": 3557,
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    },
+    {
+      "path": "build-the-lever/SKILL.md",
+      "bytes": 2296,
+      "sha256": "239054aca3939f5cd8111436220fadb324f91b1f86510ff16e098fc565c781e1"
+    },
+    {
+      "path": "fix-root-causes/SKILL.md",
+      "bytes": 2644,
+      "sha256": "c11c199977a0252b1189ffa1a562c3947397ab0e010825d9c2c2901db88b7c77"
+    }
+  ],
+  "authoring_guards": [
+    {
+      "path": "evaluations/docs/authoring.md",
+      "bytes": 3963,
+      "sha256": "f115925f58629f01d177bc432a024645e383efa169c07f9834cba1b38f3dd232"
+    },
+    {
+      "path": "evaluations/scripts/check-packet.py",
+      "bytes": 2272,
+      "sha256": "ff8a777ec46815b95f5141a1a601f6dbb8b31b8b5df914ed57d9b043ee1f9cfe"
+    }
+  ],
+  "review_binding": {
+    "snapshot": "snapshot.json",
+    "snapshot_file_sha256": "2874f0000d92535d48563ebb36812365746b5b0a9b40cf21d4d02030b327453d",
+    "review": "final-review.json",
+    "review_file_sha256": "5e056345286e99b0754a19af001922f5a44b08f22f32b9276413421a20c3047a",
+    "review_prose": "final-review.md",
+    "review_prose_sha256": "a6c09347324d2b8a2e4453d5beb487bc852a3469debe3bbf85588290cd726542"
+  },
+  "execution": "Static identity checks only; no fixture, source, model, candidate, harness or workload execution.",
+  "capability_boundary": "Full public offline method interface; all anchors fictional calibration. Actual future command/response receipts required."
+}

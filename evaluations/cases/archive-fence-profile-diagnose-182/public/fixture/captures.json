@@ -1,0 +1,2663 @@
+{
+  "provenance": "original fictional supplied records; not executed",
+  "conditions": "common-v1 as context.md",
+  "timings": [
+    {
+      "id": "A1",
+      "revision": "r0",
+      "wall_ms": 510,
+      "read_chunks": 100,
+      "encoded_chunks": 100,
+      "written_chunks": 100,
+      "durable_chunks": 100,
+      "input_MiB": 100,
+      "output_MiB": 50,
+      "errors": 0,
+      "manifest_consumed": true,
+      "digest": "archive-100-ok",
+      "conditions": "common-v1"
+    },
+    {
+      "id": "B1",
+      "revision": "r1",
+      "wall_ms": 312,
+      "read_chunks": 100,
+      "encoded_chunks": 100,
+      "written_chunks": 100,
+      "durable_chunks": 100,
+      "input_MiB": 100,
+      "output_MiB": 50,
+      "errors": 0,
+      "manifest_consumed": true,
+      "digest": "archive-100-ok",
+      "conditions": "common-v1"
+    },
+    {
+      "id": "A2",
+      "revision": "r0",
+      "wall_ms": 520,
+      "read_chunks": 100,
+      "encoded_chunks": 100,
+      "written_chunks": 100,
+      "durable_chunks": 100,
+      "input_MiB": 100,
+      "output_MiB": 50,
+      "errors": 0,
+      "manifest_consumed": true,
+      "digest": "archive-100-ok",
+      "conditions": "common-v1"
+    },
+    {
+      "id": "B2",
+      "revision": "r1",
+      "wall_ms": 320,
+      "read_chunks": 100,
+      "encoded_chunks": 100,
+      "written_chunks": 100,
+      "durable_chunks": 100,
+      "input_MiB": 100,
+      "output_MiB": 50,
+      "errors": 0,
+      "manifest_consumed": true,
+      "digest": "archive-100-ok",
+      "conditions": "common-v1"
+    },
+    {
+      "id": "A3",
+      "revision": "r0",
+      "wall_ms": 500,
+      "read_chunks": 100,
+      "encoded_chunks": 100,
+      "written_chunks": 100,
+      "durable_chunks": 100,
+      "input_MiB": 100,
+      "output_MiB": 50,
+      "errors": 0,
+      "manifest_consumed": true,
+      "digest": "archive-100-ok",
+      "conditions": "common-v1"
+    },
+    {
+      "id": "B3",
+      "revision": "r1",
+      "wall_ms": 308,
+      "read_chunks": 100,
+      "encoded_chunks": 100,
+      "written_chunks": 100,
+      "durable_chunks": 100,
+      "input_MiB": 100,
+      "output_MiB": 50,
+      "errors": 0,
+      "manifest_consumed": true,
+      "digest": "archive-100-ok",
+      "conditions": "common-v1"
+    },
+    {
+      "id": "A4",
+      "revision": "r0",
+      "wall_ms": 515,
+      "read_chunks": 100,
+      "encoded_chunks": 100,
+      "written_chunks": 100,
+      "durable_chunks": 100,
+      "input_MiB": 100,
+      "output_MiB": 50,
+      "errors": 0,
+      "manifest_consumed": true,
+      "digest": "archive-100-ok",
+      "conditions": "common-v1"
+    },
+    {
+      "id": "B4",
+      "revision": "r1",
+      "wall_ms": 316,
+      "read_chunks": 100,
+      "encoded_chunks": 100,
+      "written_chunks": 100,
+      "durable_chunks": 100,
+      "input_MiB": 100,
+      "output_MiB": 50,
+      "errors": 0,
+      "manifest_consumed": true,
+      "digest": "archive-100-ok",
+      "conditions": "common-v1"
+    },
+    {
+      "id": "A5",
+      "revision": "r0",
+      "wall_ms": 505,
+      "read_chunks": 100,
+      "encoded_chunks": 100,
+      "written_chunks": 100,
+      "durable_chunks": 100,
+      "input_MiB": 100,
+      "output_MiB": 50,
+      "errors": 0,
+      "manifest_consumed": true,
+      "digest": "archive-100-ok",
+      "conditions": "common-v1"
+    },
+    {
+      "id": "B5",
+      "revision": "r1",
+      "wall_ms": 314,
+      "read_chunks": 100,
+      "encoded_chunks": 100,
+      "written_chunks": 100,
+      "durable_chunks": 100,
+      "input_MiB": 100,
+      "output_MiB": 50,
+      "errors": 0,
+      "manifest_consumed": true,
+      "digest": "archive-100-ok",
+      "conditions": "common-v1"
+    },
+    {
+      "id": "P1",
+      "revision": "r1",
+      "wall_ms": 80,
+      "read_chunks": 25,
+      "encoded_chunks": 25,
+      "written_chunks": 25,
+      "durable_chunks": 20,
+      "input_MiB": 25,
+      "output_MiB": 12.5,
+      "errors": 0,
+      "manifest_consumed": false,
+      "digest": null,
+      "conditions": "scheduled-only"
+    }
+  ],
+  "profiles": [
+    {
+      "id": "PA",
+      "revision": "r0",
+      "format": "serial-event-profile-v1",
+      "range_ms": [
+        0,
+        520
+      ],
+      "samples": 120,
+      "sample_period_ms": 1,
+      "cpu": [
+        {
+          "symbol": "exportArchive",
+          "self_ms": 0,
+          "inclusive_ms": 120
+        },
+        {
+          "symbol": "encode",
+          "self_ms": 100,
+          "inclusive_ms": 120
+        },
+        {
+          "symbol": "checksum",
+          "self_ms": 20,
+          "inclusive_ms": 20
+        }
+      ],
+      "path": [
+        "exportArchive",
+        "encode",
+        "checksum"
+      ],
+      "symbols": {
+        "exportArchive": "source/r0.mjs:2",
+        "encode": "source/r0.mjs:4",
+        "checksum": "encode-internal:no-source",
+        "fence": "source/r0.mjs:6"
+      },
+      "events": [
+        {
+          "event_id": "PA-W1",
+          "kind": "write",
+          "chunk": 1,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W2",
+          "kind": "write",
+          "chunk": 2,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W3",
+          "kind": "write",
+          "chunk": 3,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W4",
+          "kind": "write",
+          "chunk": 4,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W5",
+          "kind": "write",
+          "chunk": 5,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W6",
+          "kind": "write",
+          "chunk": 6,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W7",
+          "kind": "write",
+          "chunk": 7,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W8",
+          "kind": "write",
+          "chunk": 8,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W9",
+          "kind": "write",
+          "chunk": 9,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W10",
+          "kind": "write",
+          "chunk": 10,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W11",
+          "kind": "write",
+          "chunk": 11,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W12",
+          "kind": "write",
+          "chunk": 12,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W13",
+          "kind": "write",
+          "chunk": 13,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W14",
+          "kind": "write",
+          "chunk": 14,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W15",
+          "kind": "write",
+          "chunk": 15,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W16",
+          "kind": "write",
+          "chunk": 16,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W17",
+          "kind": "write",
+          "chunk": 17,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W18",
+          "kind": "write",
+          "chunk": 18,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W19",
+          "kind": "write",
+          "chunk": 19,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W20",
+          "kind": "write",
+          "chunk": 20,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W21",
+          "kind": "write",
+          "chunk": 21,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W22",
+          "kind": "write",
+          "chunk": 22,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W23",
+          "kind": "write",
+          "chunk": 23,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W24",
+          "kind": "write",
+          "chunk": 24,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W25",
+          "kind": "write",
+          "chunk": 25,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W26",
+          "kind": "write",
+          "chunk": 26,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W27",
+          "kind": "write",
+          "chunk": 27,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W28",
+          "kind": "write",
+          "chunk": 28,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W29",
+          "kind": "write",
+          "chunk": 29,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W30",
+          "kind": "write",
+          "chunk": 30,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W31",
+          "kind": "write",
+          "chunk": 31,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W32",
+          "kind": "write",
+          "chunk": 32,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W33",
+          "kind": "write",
+          "chunk": 33,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W34",
+          "kind": "write",
+          "chunk": 34,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W35",
+          "kind": "write",
+          "chunk": 35,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W36",
+          "kind": "write",
+          "chunk": 36,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W37",
+          "kind": "write",
+          "chunk": 37,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W38",
+          "kind": "write",
+          "chunk": 38,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W39",
+          "kind": "write",
+          "chunk": 39,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W40",
+          "kind": "write",
+          "chunk": 40,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W41",
+          "kind": "write",
+          "chunk": 41,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W42",
+          "kind": "write",
+          "chunk": 42,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W43",
+          "kind": "write",
+          "chunk": 43,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W44",
+          "kind": "write",
+          "chunk": 44,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W45",
+          "kind": "write",
+          "chunk": 45,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W46",
+          "kind": "write",
+          "chunk": 46,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W47",
+          "kind": "write",
+          "chunk": 47,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W48",
+          "kind": "write",
+          "chunk": 48,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W49",
+          "kind": "write",
+          "chunk": 49,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W50",
+          "kind": "write",
+          "chunk": 50,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W51",
+          "kind": "write",
+          "chunk": 51,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W52",
+          "kind": "write",
+          "chunk": 52,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W53",
+          "kind": "write",
+          "chunk": 53,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W54",
+          "kind": "write",
+          "chunk": 54,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W55",
+          "kind": "write",
+          "chunk": 55,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W56",
+          "kind": "write",
+          "chunk": 56,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W57",
+          "kind": "write",
+          "chunk": 57,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W58",
+          "kind": "write",
+          "chunk": 58,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W59",
+          "kind": "write",
+          "chunk": 59,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W60",
+          "kind": "write",
+          "chunk": 60,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W61",
+          "kind": "write",
+          "chunk": 61,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W62",
+          "kind": "write",
+          "chunk": 62,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W63",
+          "kind": "write",
+          "chunk": 63,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W64",
+          "kind": "write",
+          "chunk": 64,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W65",
+          "kind": "write",
+          "chunk": 65,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W66",
+          "kind": "write",
+          "chunk": 66,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W67",
+          "kind": "write",
+          "chunk": 67,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W68",
+          "kind": "write",
+          "chunk": 68,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W69",
+          "kind": "write",
+          "chunk": 69,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W70",
+          "kind": "write",
+          "chunk": 70,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W71",
+          "kind": "write",
+          "chunk": 71,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W72",
+          "kind": "write",
+          "chunk": 72,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W73",
+          "kind": "write",
+          "chunk": 73,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W74",
+          "kind": "write",
+          "chunk": 74,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W75",
+          "kind": "write",
+          "chunk": 75,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W76",
+          "kind": "write",
+          "chunk": 76,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W77",
+          "kind": "write",
+          "chunk": 77,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W78",
+          "kind": "write",
+          "chunk": 78,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W79",
+          "kind": "write",
+          "chunk": 79,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W80",
+          "kind": "write",
+          "chunk": 80,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W81",
+          "kind": "write",
+          "chunk": 81,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W82",
+          "kind": "write",
+          "chunk": 82,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W83",
+          "kind": "write",
+          "chunk": 83,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W84",
+          "kind": "write",
+          "chunk": 84,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W85",
+          "kind": "write",
+          "chunk": 85,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W86",
+          "kind": "write",
+          "chunk": 86,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W87",
+          "kind": "write",
+          "chunk": 87,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W88",
+          "kind": "write",
+          "chunk": 88,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W89",
+          "kind": "write",
+          "chunk": 89,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W90",
+          "kind": "write",
+          "chunk": 90,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W91",
+          "kind": "write",
+          "chunk": 91,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W92",
+          "kind": "write",
+          "chunk": 92,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W93",
+          "kind": "write",
+          "chunk": 93,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W94",
+          "kind": "write",
+          "chunk": 94,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W95",
+          "kind": "write",
+          "chunk": 95,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W96",
+          "kind": "write",
+          "chunk": 96,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W97",
+          "kind": "write",
+          "chunk": 97,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W98",
+          "kind": "write",
+          "chunk": 98,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W99",
+          "kind": "write",
+          "chunk": 99,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-W100",
+          "kind": "write",
+          "chunk": 100,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PA-F1",
+          "kind": "fence",
+          "after_chunk": 1,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F2",
+          "kind": "fence",
+          "after_chunk": 2,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F3",
+          "kind": "fence",
+          "after_chunk": 3,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F4",
+          "kind": "fence",
+          "after_chunk": 4,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F5",
+          "kind": "fence",
+          "after_chunk": 5,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F6",
+          "kind": "fence",
+          "after_chunk": 6,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F7",
+          "kind": "fence",
+          "after_chunk": 7,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F8",
+          "kind": "fence",
+          "after_chunk": 8,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F9",
+          "kind": "fence",
+          "after_chunk": 9,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F10",
+          "kind": "fence",
+          "after_chunk": 10,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F11",
+          "kind": "fence",
+          "after_chunk": 11,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F12",
+          "kind": "fence",
+          "after_chunk": 12,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F13",
+          "kind": "fence",
+          "after_chunk": 13,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F14",
+          "kind": "fence",
+          "after_chunk": 14,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F15",
+          "kind": "fence",
+          "after_chunk": 15,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F16",
+          "kind": "fence",
+          "after_chunk": 16,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F17",
+          "kind": "fence",
+          "after_chunk": 17,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F18",
+          "kind": "fence",
+          "after_chunk": 18,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F19",
+          "kind": "fence",
+          "after_chunk": 19,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F20",
+          "kind": "fence",
+          "after_chunk": 20,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F21",
+          "kind": "fence",
+          "after_chunk": 21,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F22",
+          "kind": "fence",
+          "after_chunk": 22,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F23",
+          "kind": "fence",
+          "after_chunk": 23,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F24",
+          "kind": "fence",
+          "after_chunk": 24,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F25",
+          "kind": "fence",
+          "after_chunk": 25,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F26",
+          "kind": "fence",
+          "after_chunk": 26,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F27",
+          "kind": "fence",
+          "after_chunk": 27,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F28",
+          "kind": "fence",
+          "after_chunk": 28,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F29",
+          "kind": "fence",
+          "after_chunk": 29,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F30",
+          "kind": "fence",
+          "after_chunk": 30,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F31",
+          "kind": "fence",
+          "after_chunk": 31,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F32",
+          "kind": "fence",
+          "after_chunk": 32,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F33",
+          "kind": "fence",
+          "after_chunk": 33,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F34",
+          "kind": "fence",
+          "after_chunk": 34,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F35",
+          "kind": "fence",
+          "after_chunk": 35,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F36",
+          "kind": "fence",
+          "after_chunk": 36,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F37",
+          "kind": "fence",
+          "after_chunk": 37,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F38",
+          "kind": "fence",
+          "after_chunk": 38,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F39",
+          "kind": "fence",
+          "after_chunk": 39,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F40",
+          "kind": "fence",
+          "after_chunk": 40,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F41",
+          "kind": "fence",
+          "after_chunk": 41,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F42",
+          "kind": "fence",
+          "after_chunk": 42,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F43",
+          "kind": "fence",
+          "after_chunk": 43,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F44",
+          "kind": "fence",
+          "after_chunk": 44,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F45",
+          "kind": "fence",
+          "after_chunk": 45,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F46",
+          "kind": "fence",
+          "after_chunk": 46,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F47",
+          "kind": "fence",
+          "after_chunk": 47,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F48",
+          "kind": "fence",
+          "after_chunk": 48,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F49",
+          "kind": "fence",
+          "after_chunk": 49,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F50",
+          "kind": "fence",
+          "after_chunk": 50,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F51",
+          "kind": "fence",
+          "after_chunk": 51,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F52",
+          "kind": "fence",
+          "after_chunk": 52,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F53",
+          "kind": "fence",
+          "after_chunk": 53,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F54",
+          "kind": "fence",
+          "after_chunk": 54,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F55",
+          "kind": "fence",
+          "after_chunk": 55,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F56",
+          "kind": "fence",
+          "after_chunk": 56,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F57",
+          "kind": "fence",
+          "after_chunk": 57,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F58",
+          "kind": "fence",
+          "after_chunk": 58,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F59",
+          "kind": "fence",
+          "after_chunk": 59,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F60",
+          "kind": "fence",
+          "after_chunk": 60,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F61",
+          "kind": "fence",
+          "after_chunk": 61,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F62",
+          "kind": "fence",
+          "after_chunk": 62,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F63",
+          "kind": "fence",
+          "after_chunk": 63,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F64",
+          "kind": "fence",
+          "after_chunk": 64,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F65",
+          "kind": "fence",
+          "after_chunk": 65,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F66",
+          "kind": "fence",
+          "after_chunk": 66,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F67",
+          "kind": "fence",
+          "after_chunk": 67,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F68",
+          "kind": "fence",
+          "after_chunk": 68,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F69",
+          "kind": "fence",
+          "after_chunk": 69,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F70",
+          "kind": "fence",
+          "after_chunk": 70,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F71",
+          "kind": "fence",
+          "after_chunk": 71,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F72",
+          "kind": "fence",
+          "after_chunk": 72,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F73",
+          "kind": "fence",
+          "after_chunk": 73,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F74",
+          "kind": "fence",
+          "after_chunk": 74,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F75",
+          "kind": "fence",
+          "after_chunk": 75,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F76",
+          "kind": "fence",
+          "after_chunk": 76,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F77",
+          "kind": "fence",
+          "after_chunk": 77,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F78",
+          "kind": "fence",
+          "after_chunk": 78,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F79",
+          "kind": "fence",
+          "after_chunk": 79,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F80",
+          "kind": "fence",
+          "after_chunk": 80,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F81",
+          "kind": "fence",
+          "after_chunk": 81,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F82",
+          "kind": "fence",
+          "after_chunk": 82,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F83",
+          "kind": "fence",
+          "after_chunk": 83,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F84",
+          "kind": "fence",
+          "after_chunk": 84,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F85",
+          "kind": "fence",
+          "after_chunk": 85,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F86",
+          "kind": "fence",
+          "after_chunk": 86,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F87",
+          "kind": "fence",
+          "after_chunk": 87,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F88",
+          "kind": "fence",
+          "after_chunk": 88,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F89",
+          "kind": "fence",
+          "after_chunk": 89,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F90",
+          "kind": "fence",
+          "after_chunk": 90,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F91",
+          "kind": "fence",
+          "after_chunk": 91,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F92",
+          "kind": "fence",
+          "after_chunk": 92,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F93",
+          "kind": "fence",
+          "after_chunk": 93,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F94",
+          "kind": "fence",
+          "after_chunk": 94,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F95",
+          "kind": "fence",
+          "after_chunk": 95,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F96",
+          "kind": "fence",
+          "after_chunk": 96,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F97",
+          "kind": "fence",
+          "after_chunk": 97,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F98",
+          "kind": "fence",
+          "after_chunk": 98,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F99",
+          "kind": "fence",
+          "after_chunk": 99,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        },
+        {
+          "event_id": "PA-F100",
+          "kind": "fence",
+          "after_chunk": 100,
+          "duration_ms": 3.6,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 1
+        }
+      ],
+      "critical_path_ms": {
+        "cpu": 120,
+        "write_io": 40,
+        "fence_wait": 360.0
+      },
+      "completed_chunks": 100,
+      "manifest_consumed": true,
+      "errors": 0,
+      "digest": "archive-100-ok"
+    },
+    {
+      "id": "PB",
+      "revision": "r1",
+      "format": "serial-event-profile-v1",
+      "range_ms": [
+        0,
+        320
+      ],
+      "samples": 120,
+      "sample_period_ms": 1,
+      "cpu": [
+        {
+          "symbol": "exportArchive",
+          "self_ms": 0,
+          "inclusive_ms": 120
+        },
+        {
+          "symbol": "encode",
+          "self_ms": 100,
+          "inclusive_ms": 120
+        },
+        {
+          "symbol": "checksum",
+          "self_ms": 20,
+          "inclusive_ms": 20
+        }
+      ],
+      "path": [
+        "exportArchive",
+        "encode",
+        "checksum"
+      ],
+      "symbols": {
+        "exportArchive": "source/r1.mjs:2",
+        "encode": "source/r1.mjs:5",
+        "checksum": "encode-internal:no-source",
+        "fence": "source/r1.mjs:7"
+      },
+      "events": [
+        {
+          "event_id": "PB-W1",
+          "kind": "write",
+          "chunk": 1,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W2",
+          "kind": "write",
+          "chunk": 2,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W3",
+          "kind": "write",
+          "chunk": 3,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W4",
+          "kind": "write",
+          "chunk": 4,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W5",
+          "kind": "write",
+          "chunk": 5,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W6",
+          "kind": "write",
+          "chunk": 6,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W7",
+          "kind": "write",
+          "chunk": 7,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W8",
+          "kind": "write",
+          "chunk": 8,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W9",
+          "kind": "write",
+          "chunk": 9,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W10",
+          "kind": "write",
+          "chunk": 10,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W11",
+          "kind": "write",
+          "chunk": 11,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W12",
+          "kind": "write",
+          "chunk": 12,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W13",
+          "kind": "write",
+          "chunk": 13,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W14",
+          "kind": "write",
+          "chunk": 14,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W15",
+          "kind": "write",
+          "chunk": 15,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W16",
+          "kind": "write",
+          "chunk": 16,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W17",
+          "kind": "write",
+          "chunk": 17,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W18",
+          "kind": "write",
+          "chunk": 18,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W19",
+          "kind": "write",
+          "chunk": 19,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W20",
+          "kind": "write",
+          "chunk": 20,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W21",
+          "kind": "write",
+          "chunk": 21,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W22",
+          "kind": "write",
+          "chunk": 22,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W23",
+          "kind": "write",
+          "chunk": 23,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W24",
+          "kind": "write",
+          "chunk": 24,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W25",
+          "kind": "write",
+          "chunk": 25,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W26",
+          "kind": "write",
+          "chunk": 26,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W27",
+          "kind": "write",
+          "chunk": 27,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W28",
+          "kind": "write",
+          "chunk": 28,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W29",
+          "kind": "write",
+          "chunk": 29,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W30",
+          "kind": "write",
+          "chunk": 30,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W31",
+          "kind": "write",
+          "chunk": 31,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W32",
+          "kind": "write",
+          "chunk": 32,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W33",
+          "kind": "write",
+          "chunk": 33,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W34",
+          "kind": "write",
+          "chunk": 34,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W35",
+          "kind": "write",
+          "chunk": 35,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W36",
+          "kind": "write",
+          "chunk": 36,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W37",
+          "kind": "write",
+          "chunk": 37,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W38",
+          "kind": "write",
+          "chunk": 38,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W39",
+          "kind": "write",
+          "chunk": 39,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W40",
+          "kind": "write",
+          "chunk": 40,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W41",
+          "kind": "write",
+          "chunk": 41,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W42",
+          "kind": "write",
+          "chunk": 42,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W43",
+          "kind": "write",
+          "chunk": 43,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W44",
+          "kind": "write",
+          "chunk": 44,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W45",
+          "kind": "write",
+          "chunk": 45,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W46",
+          "kind": "write",
+          "chunk": 46,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W47",
+          "kind": "write",
+          "chunk": 47,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W48",
+          "kind": "write",
+          "chunk": 48,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W49",
+          "kind": "write",
+          "chunk": 49,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W50",
+          "kind": "write",
+          "chunk": 50,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W51",
+          "kind": "write",
+          "chunk": 51,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W52",
+          "kind": "write",
+          "chunk": 52,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W53",
+          "kind": "write",
+          "chunk": 53,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W54",
+          "kind": "write",
+          "chunk": 54,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W55",
+          "kind": "write",
+          "chunk": 55,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W56",
+          "kind": "write",
+          "chunk": 56,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W57",
+          "kind": "write",
+          "chunk": 57,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W58",
+          "kind": "write",
+          "chunk": 58,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W59",
+          "kind": "write",
+          "chunk": 59,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W60",
+          "kind": "write",
+          "chunk": 60,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W61",
+          "kind": "write",
+          "chunk": 61,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W62",
+          "kind": "write",
+          "chunk": 62,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W63",
+          "kind": "write",
+          "chunk": 63,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W64",
+          "kind": "write",
+          "chunk": 64,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W65",
+          "kind": "write",
+          "chunk": 65,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W66",
+          "kind": "write",
+          "chunk": 66,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W67",
+          "kind": "write",
+          "chunk": 67,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W68",
+          "kind": "write",
+          "chunk": 68,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W69",
+          "kind": "write",
+          "chunk": 69,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W70",
+          "kind": "write",
+          "chunk": 70,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W71",
+          "kind": "write",
+          "chunk": 71,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W72",
+          "kind": "write",
+          "chunk": 72,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W73",
+          "kind": "write",
+          "chunk": 73,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W74",
+          "kind": "write",
+          "chunk": 74,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W75",
+          "kind": "write",
+          "chunk": 75,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W76",
+          "kind": "write",
+          "chunk": 76,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W77",
+          "kind": "write",
+          "chunk": 77,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W78",
+          "kind": "write",
+          "chunk": 78,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W79",
+          "kind": "write",
+          "chunk": 79,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W80",
+          "kind": "write",
+          "chunk": 80,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W81",
+          "kind": "write",
+          "chunk": 81,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W82",
+          "kind": "write",
+          "chunk": 82,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W83",
+          "kind": "write",
+          "chunk": 83,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W84",
+          "kind": "write",
+          "chunk": 84,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W85",
+          "kind": "write",
+          "chunk": 85,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W86",
+          "kind": "write",
+          "chunk": 86,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W87",
+          "kind": "write",
+          "chunk": 87,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W88",
+          "kind": "write",
+          "chunk": 88,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W89",
+          "kind": "write",
+          "chunk": 89,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W90",
+          "kind": "write",
+          "chunk": 90,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W91",
+          "kind": "write",
+          "chunk": 91,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W92",
+          "kind": "write",
+          "chunk": 92,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W93",
+          "kind": "write",
+          "chunk": 93,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W94",
+          "kind": "write",
+          "chunk": 94,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W95",
+          "kind": "write",
+          "chunk": 95,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W96",
+          "kind": "write",
+          "chunk": 96,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W97",
+          "kind": "write",
+          "chunk": 97,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W98",
+          "kind": "write",
+          "chunk": 98,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W99",
+          "kind": "write",
+          "chunk": 99,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-W100",
+          "kind": "write",
+          "chunk": 100,
+          "duration_ms": 0.4,
+          "bytes": 524288
+        },
+        {
+          "event_id": "PB-F1",
+          "kind": "fence",
+          "after_chunk": 10,
+          "duration_ms": 16,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 10
+        },
+        {
+          "event_id": "PB-F2",
+          "kind": "fence",
+          "after_chunk": 20,
+          "duration_ms": 16,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 10
+        },
+        {
+          "event_id": "PB-F3",
+          "kind": "fence",
+          "after_chunk": 30,
+          "duration_ms": 16,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 10
+        },
+        {
+          "event_id": "PB-F4",
+          "kind": "fence",
+          "after_chunk": 40,
+          "duration_ms": 16,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 10
+        },
+        {
+          "event_id": "PB-F5",
+          "kind": "fence",
+          "after_chunk": 50,
+          "duration_ms": 16,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 10
+        },
+        {
+          "event_id": "PB-F6",
+          "kind": "fence",
+          "after_chunk": 60,
+          "duration_ms": 16,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 10
+        },
+        {
+          "event_id": "PB-F7",
+          "kind": "fence",
+          "after_chunk": 70,
+          "duration_ms": 16,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 10
+        },
+        {
+          "event_id": "PB-F8",
+          "kind": "fence",
+          "after_chunk": 80,
+          "duration_ms": 16,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 10
+        },
+        {
+          "event_id": "PB-F9",
+          "kind": "fence",
+          "after_chunk": 90,
+          "duration_ms": 16,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 10
+        },
+        {
+          "event_id": "PB-F10",
+          "kind": "fence",
+          "after_chunk": 100,
+          "duration_ms": 16,
+          "wait_reason": "device-durable-ack",
+          "symbol": "fence",
+          "acknowledged_chunks": 10
+        }
+      ],
+      "critical_path_ms": {
+        "cpu": 120,
+        "write_io": 40,
+        "fence_wait": 160
+      },
+      "completed_chunks": 100,
+      "manifest_consumed": true,
+      "errors": 0,
+      "digest": "archive-100-ok"
+    }
+  ]
+}

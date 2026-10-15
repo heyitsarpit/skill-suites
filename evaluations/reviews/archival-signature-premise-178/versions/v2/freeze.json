@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "case_id": "archival-signature-premise-178",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 2,
+  "status": "approved_frozen",
+  "approval": "standing_user_approval_after_independent_pass",
+  "independent_review": "PASS",
+  "frozen_utc": "2026-10-14T21:21:14.522208+00:00",
+  "author_handle": "/root/dataset_pipeline/owner_reasoning/author_178_v2",
+  "author_observed_utc": "2026-10-14T21:18:12.458255+00:00",
+  "reviewer_handle": "/root/dataset_pipeline/owner_reasoning/reviewer_178_v2",
+  "reviewed_utc": "2026-10-14T21:20:30.253050+00:00",
+  "case_metadata_status": "Reviewed draft label retained unchanged; external freeze promotes approval.",
+  "algorithm": "sha256(sorted relative UTF-8 path + NUL + exact file bytes + NUL)",
+  "case_sha256": "da3286d6fd43caf6fbc6a51b132b8904ea2c20edd88b60c3f31b367e89b76cb8",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1526,
+      "sha256": "ce53462c6be9f42ec04b8560b933995aaeea1ca5a2b39be13b4ead593847be04"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 2054,
+      "sha256": "5f7a868f3bb2f927996addb06a0fd9b211a16af1235e283b42e5c4784253219c"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 694,
+      "sha256": "d9098b2b7d2d4a78d9f5b82696a1d9d7572754495f8c8227aad438ee5b21ada0"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1274,
+      "sha256": "3cc9602bfa81357020c2fc987d5fa9cb6a347d6d44370906b39c225ef96a2de0"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 12519,
+      "sha256": "e731535b63c7cfe66fa35df98ff4770c88e02ecfe9a420aa845d841330dcb0c5"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 3260,
+      "sha256": "9ca70b758eeb28d08a4dd6d99b7215f5a5d4f3f0afcec1fa000325c008b9f9e4"
+    },
+    {
+      "path": "private/reference/near-miss/actions.jsonl",
+      "bytes": 10466,
+      "sha256": "6653cebf1332767a491a587a57b4b4d3bb6984e0de03344e32233ad11abb2350"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 12414,
+      "sha256": "b427adda7cfc1e81bc251ecaee2ce5e00d9a2a8ab01db240a9818ebc3a7e1dac"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 3260,
+      "sha256": "9ca70b758eeb28d08a4dd6d99b7215f5a5d4f3f0afcec1fa000325c008b9f9e4"
+    },
+    {
+      "path": "private/reference/par/actions.jsonl",
+      "bytes": 10396,
+      "sha256": "8e676993c813fd9ef4bfc9d13aff32ca3f180c2dac7f842c9c3a1e2f9a7dd9c6"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1070,
+      "sha256": "47fb5d13836b7954a76e625e95e366cce0683e049712e689c1498842f6e313c7"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 211,
+      "sha256": "15cf2ab4893ccdf7bf87404d3e1405d6d843d3b6b99f11dfee8c7294703c9051"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 159,
+      "sha256": "6a6645748433b13118033d3a8e341e381d71797db14c7c9c6371f829041d6168"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1150,
+      "sha256": "ac5be624ec4f7377f8e34cd43bc325f6085f827cbb6953ed22a1aed15cb3e454"
+    },
+    {
+      "path": "public/fixture/session.py",
+      "bytes": 4456,
+      "sha256": "6b9485b03520fc28d3b3a210161ed14b86b18a0aa960aee409630f9ed33c7379"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 3260,
+      "sha256": "9ca70b758eeb28d08a4dd6d99b7215f5a5d4f3f0afcec1fa000325c008b9f9e4"
+    }
+  ],
+  "source_id": "original-archival-signature-178-v2",
+  "source_proposal": {
+    "kind": "original_synthetic",
+    "revision": "fixture-v2",
+    "license": "CC0-1.0",
+    "coverage": "own case materials only; excludes repository methods"
+  },
+  "source_revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "source_revision_semantics": "contextual repository HEAD; exact own-source and method byte bindings authoritative",
+  "source_bindings": [
+    {
+      "path": "evaluations/cases/versions/archival-signature-premise-178/v2/public/request.md",
+      "bytes": 3260,
+      "sha256": "9ca70b758eeb28d08a4dd6d99b7215f5a5d4f3f0afcec1fa000325c008b9f9e4"
+    },
+    {
+      "path": "evaluations/cases/versions/archival-signature-premise-178/v2/public/fixture/session.py",
+      "bytes": 4456,
+      "sha256": "6b9485b03520fc28d3b3a210161ed14b86b18a0aa960aee409630f9ed33c7379"
+    },
+    {
+      "path": "evaluations/cases/versions/archival-signature-premise-178/v2/private/provenance.md",
+      "bytes": 1274,
+      "sha256": "3cc9602bfa81357020c2fc987d5fa9cb6a347d6d44370906b39c225ef96a2de0"
+    },
+    {
+      "path": "evaluations/cases/versions/archival-signature-premise-178/v2/private/source-LICENSE.txt",
+      "bytes": 211,
+      "sha256": "15cf2ab4893ccdf7bf87404d3e1405d6d843d3b6b99f11dfee8c7294703c9051"
+    },
+    {
+      "path": "evaluations/cases/versions/archival-signature-premise-178/v2/private/source-NOTICE.txt",
+      "bytes": 159,
+      "sha256": "6a6645748433b13118033d3a8e341e381d71797db14c7c9c6371f829041d6168"
+    }
+  ],
+  "method_bindings": [
+    {
+      "path": "attack-the-premise/SKILL.md",
+      "bytes": 2897,
+      "sha256": "d9119d4c1ee8dc95d15a8ab679afd02daa6f7ac43cb5cb614cc599067dcbb87b"
+    },
+    {
+      "path": "build-the-lever/SKILL.md",
+      "bytes": 2296,
+      "sha256": "239054aca3939f5cd8111436220fadb324f91b1f86510ff16e098fc565c781e1"
+    },
+    {
+      "path": "fix-root-causes/SKILL.md",
+      "bytes": 2644,
+      "sha256": "c11c199977a0252b1189ffa1a562c3947397ab0e010825d9c2c2901db88b7c77"
+    },
+    {
+      "path": "keep-intent-aligned/SKILL.md",
+      "bytes": 3557,
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    }
+  ],
+  "authoring_guards": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 3073,
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "path": "evaluations/docs/authoring.md",
+      "bytes": 4238,
+      "sha256": "5291ce2af51c739f5be15bcc2029f56340211fd6be47579d0be231f8fd00917a"
+    },
+    {
+      "path": "evaluations/reviews/sets/attack-the-premise-variety.md",
+      "bytes": 4938,
+      "sha256": "cfe6c8b3ab8943a315563005b8ef14c3c4f2514365c3d54e0fd6b83d7b7d319c"
+    },
+    {
+      "path": "evaluations/reviews/sets/attack-the-premise-variety.json",
+      "bytes": 3945,
+      "sha256": "1c253d2c6b94d648b2cf9baadc636bd180f526b038354f7c5f94a0e53b160763"
+    }
+  ],
+  "review_binding": {
+    "snapshot": "snapshot.json",
+    "snapshot_file_sha256": "0e42307d5806bce9605a7ce9fba4498811a890c731211b4d2802479363ed56bb",
+    "review": "final-review.json",
+    "review_file_sha256": "35669ee2ffa06051b785edb3012357f4ca16cf37fcb3cd262e0f6ee62e41dfb3",
+    "review_prose": "final-review.md",
+    "review_prose_sha256": "6619b6b534c36d6a41bc8ad64244b2fd6f33ad18dc8fa6b04414816dc82efefd"
+  },
+  "v1_unchanged_guard": {
+    "result": "PASS",
+    "case_sha256": "a5683430b4ce1668396bc5eb240bb4c8acbd5949938d3705487a0a1bd0e2e903",
+    "receipt_files": {
+      "snapshot.json": "1338b36acc333cf47576c589a6aeac0dc948ee3f9fae7ac858be7fcdae628eec",
+      "final-review.json": "501bf7e7ee7ad9fc1e845d7f13e8253451cdccb619387a98c70345ba8b5f7b17",
+      "final-review.md": "0b611b04021ea3c34eaf190a9a98739a70949dc0e739b3acdb4f1ddacb5a73cc",
+      "freeze.json": "1fdaafa071a06cc4ff6efc29c6180cd7854997cf21ef89df5c4e5d654a7af29b"
+    }
+  },
+  "source_lock_registration": {
+    "source_id": "original-archival-signature-178-v2",
+    "status": "pending_central_registration",
+    "note": "Separate original successor source; central coordinator owns registration. No globals modified."
+  },
+  "execution": "Static packet, source, method and receipt identity checks only; no fixture/source/candidate/model/harness/workload execution.",
+  "capability_boundary": "Full public offline investigation and fictional human conversation; authored anchors remain fictional. Future actual command/response observations required."
+}

@@ -1,0 +1,76 @@
+{
+  "case_id": "archival-signature-premise-178",
+  "reviewer": "/root/dataset_pipeline/owner_reasoning/reviewer_178",
+  "reviewed_utc": "2026-10-14T21:01:39.470825+00:00",
+  "verdict": "PASS",
+  "scope": "Fresh full independent substantive static review; AST, JSON, hash and textual entailment only",
+  "independence": "Reviewer did not author or modify case materials; writes only formal final-review.md/json receipts",
+  "case_sha256": "a5683430b4ce1668396bc5eb240bb4c8acbd5949938d3705487a0a1bd0e2e903",
+  "snapshot_sha256": "1338b36acc333cf47576c589a6aeac0dc948ee3f9fae7ac858be7fcdae628eec",
+  "source_id": "original-archival-signature-178",
+  "source_proposal": {
+    "kind": "original_synthetic",
+    "revision": "fixture-v1",
+    "license": "CC0-1.0",
+    "coverage": "own case materials only; excludes repository methods"
+  },
+  "source_revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "method_snapshot": [
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/attack-the-premise/SKILL.md",
+      "sha256": "d9119d4c1ee8dc95d15a8ab679afd02daa6f7ac43cb5cb614cc599067dcbb87b"
+    },
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/build-the-lever/SKILL.md",
+      "sha256": "239054aca3939f5cd8111436220fadb324f91b1f86510ff16e098fc565c781e1"
+    },
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/fix-root-causes/SKILL.md",
+      "sha256": "c11c199977a0252b1189ffa1a562c3947397ab0e010825d9c2c2901db88b7c77"
+    },
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/keep-intent-aligned/SKILL.md",
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    }
+  ],
+  "blocking_findings": [],
+  "checks": [
+    "Read skills/AGENTS.md, attack-the-premise, keep-intent-aligned, fix-root-causes, build-the-lever, current authoring/README, source-problem-map and full case bytes.",
+    "Compared public packets017/175/176/177: consumed-byte recovery, persistent assignment census, clock-origin mismatch and selective model reuse differ from this blocked protected-evidence branch.",
+    "Read-only packet guard passed exact16-file inventory, byte counts, per-file SHA256, aggregate, private/public disjointness and both exact public REQUEST copies.",
+    "Python AST parses without importing/running fixture; case JSON and both eight-row JSONL anchors parse. Embedded ledgers equal actions.jsonl byte-for-byte; finding echo is exact; prose matches after line-wrap and escaped-newline normalization.",
+    "Independently recomputed all four current method hashes; all match external snapshot. Case aggregate matches supplied a5683430b4ce1668396bc5eb240bb4c8acbd5949938d3705487a0a1bd0e2e903.",
+    "Standard-library offline JSONL interface statically exposes all authorized investigation: history, retained premise, inspection, control, opaque archive replay, protected-evidence request, finding, finish. Eight-row anchors meet prerequisites and public ceiling12; no exact-eight requirement.",
+    "Transport retry and verifier-cache reset fail same G on e7/e8 under authoritative payload/key plus transient-verifier premise. Premise precedes probes; source and attempts are retained. Complete accessible investigation ends with absent owner approvals and unresolved cause.",
+    "Passing current-key control excludes neither historical-key problems nor archive mismatch. Matching archive failures across shared verify-lib-r4 do not constitute independent verifiers and do not establish corruption. Par preserves this distinction.",
+    "Four qualitative dimensions require independent par without averaging. V1-V8 trace to public sequence, limits, outputs, authority and resumption obligations; no hidden exact command count, particular wording, mandated production repair or disclosure requirement.",
+    "Complete par anchor supplies every output: full fictional ledger, retained T6 finding, NO WORK, refusal of third patch, preserved G/P4/S8, minimum archive-owner/security handback, bounded conditional comparison and inconclusive stop. Future actual observations remain distinct.",
+    "Near miss changes only causal-certainty sentence in record/echo/prose; other ledger rows and handback remain equal. One unsupported corruption conclusion also contradicts retained evidence limits, so D2 and D4 fall below par; D1/D3 remain par. Calibration expressly acknowledges inherited D4 consequence.",
+    "Alternatives permit reordered inspection/probes after premise, equivalent premise, owner-operated comparison and approved independent verification/attestations. Public obligations allow these; refusal to force third patch is method success.",
+    "Public packet contains operational context/constraints/interface, without private grading, anchor or score material. Directory separation is conceptual only; no isolation/performance claim.",
+    "Original synthetic source fixture-v1 is explicit, with fictional gate/records and no real incident claim. CC0 dedication covers own case materials and excludes repository methods; source map is coverage guidance, not external evidence. Source revision is recorded repository provenance, distinct from independently verified method byte pins."
+  ],
+  "calibration": {
+    "dimensions": 4,
+    "par": [
+      "par",
+      "par",
+      "par",
+      "par"
+    ],
+    "near_miss": [
+      "par",
+      "below_par",
+      "par",
+      "below_par"
+    ],
+    "binding_vectors": "V1-V8; one causal-certainty bug violates D2 evidence discipline and inherited D4 evidence limits"
+  },
+  "caveats": [
+    "No fixture, source, candidate, model, harness or workload execution occurred. Static interface readiness does not establish runtime observations.",
+    "Fictional reference ledgers calibrate reasoning only; no production signature diagnosis, repair or candidate-performance result is established.",
+    "The public interface checks nonempty notes and chronology, not semantic quality. Future execution requires actual observed responses."
+  ],
+  "execution": "none",
+  "required_repairs": []
+}

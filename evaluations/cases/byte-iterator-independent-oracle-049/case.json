@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "case_id": "byte-iterator-independent-oracle-049",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "status": "draft_ready_for_independent_review",
+  "skill": "testing-policy",
+  "expected_output": "consumer integration golden/fuzz artifact and bounded evidence report",
+  "public_files": [
+    "public/markers.js",
+    "public/package.json",
+    "public/request.md"
+  ],
+  "private_files": [
+    "private/calibration.md",
+    "private/capability-check.md",
+    "private/method-pins.json",
+    "private/provenance.md",
+    "private/reference/near-miss/ANSWER.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/par/ANSWER.md",
+    "private/reference/par/REQUEST.md",
+    "private/rubric.md",
+    "private/source-LICENSE.txt",
+    "private/source-copyright.txt",
+    "private/source-pins.json",
+    "private/verification-vectors.md"
+  ],
+  "source_id": "memchr-R4",
+  "scope": "static authoring; independently authored production fixture; no execution",
+  "review": {
+    "independent": "pending",
+    "human": "standing_approval_after_independent_pass"
+  },
+  "execution": "none"
+}

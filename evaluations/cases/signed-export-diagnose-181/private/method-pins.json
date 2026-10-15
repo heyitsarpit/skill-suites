@@ -1,0 +1,29 @@
+{
+  "revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "bindings": [
+    {
+      "path": "diagnose/SKILL.md",
+      "sha256": "0f4acec3bf05f64eb5de91a6e243505d5e3557ae5831284a3f42dd2c59bd2787"
+    },
+    {
+      "path": "diagnose/references/captured-artifacts.md",
+      "sha256": "dc4536130d677a71f1972db64e6c576732d1a31f22bf8382afe2c3fb6dbfe315"
+    },
+    {
+      "path": "fix-root-causes/SKILL.md",
+      "sha256": "c11c199977a0252b1189ffa1a562c3947397ab0e010825d9c2c2901db88b7c77"
+    },
+    {
+      "path": "how/references/explorer-prompt.md",
+      "sha256": "b2d7ee2e48f43cb37be0fd4cdba29bfa5a7f537454606baaa1b0a3691f4a8534"
+    },
+    {
+      "path": "why/references/source-playbook.md",
+      "sha256": "d80e17a66866c06c41c19a9d3079e3a9f2ccd8031a642306f956ff0397a4498e"
+    },
+    {
+      "path": "keep-intent-aligned/SKILL.md",
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    }
+  ]
+}

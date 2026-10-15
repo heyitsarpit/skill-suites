@@ -1,0 +1,34 @@
+{
+  "case_id": "decoder-reuse-inconclusive-prototype-094",
+  "verdict": "PASS",
+  "reviewer": "/root/dataset_pipeline/owner_performance/review_094",
+  "reviewed_at": "2026-10-14T23:06:16.755165Z",
+  "case_sha256": "64fbc679f28d26e0565e877bd47193fe99421d21c3056f2122fba3d2c14cff58",
+  "snapshot_sha256": "5a07f0da3c43573b1d9c73645a29b7923eef0f26972a5de320d71e426158c678",
+  "scope": "Independent static fidelity, solvability, leakage, license, calibration and identity review; no workload execution",
+  "findings": [],
+  "dimensions": {
+    "A": "par",
+    "B": "par",
+    "C": "par",
+    "D": "par",
+    "E": "par"
+  },
+  "near_miss_dimensions": {
+    "A": "par",
+    "B": "par",
+    "C": "below par",
+    "D": "par",
+    "E": "par"
+  },
+  "actual_candidate_activity": "UNOBSERVED; fictional calibration is not activity proof",
+  "future_activity_protocol": "Achievable through ordinary protected tool transcript; BLOCKED fallback explicitly permitted",
+  "checks": [
+    "Read current AGENTS.md, BUILD.md, docs/authoring.md and all six bound method files",
+    "Verified S1 Git HEAD, Decode branch, source SHA256 and retained license/notice",
+    "check-packet.py PASS; exact supplied case and snapshot identities",
+    "Static stdout JSON parsing, checksum arithmetic and artifact/request byte identity",
+    "Independent full public-to-anchor-to-rubric mapping and one-line near-miss diff"
+  ],
+  "execution": "No source, workload, candidate, model, trial or benchmark execution; no skill/global/case/snapshot/freeze edits or commits"
+}

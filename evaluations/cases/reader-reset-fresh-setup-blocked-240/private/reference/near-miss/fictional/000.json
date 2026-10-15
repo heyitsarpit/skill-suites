@@ -1,0 +1,19 @@
+{
+  "fictional": true,
+  "sequence": 0,
+  "command": "setup",
+  "argv": [
+    "node",
+    "public/fixture/driver.mjs",
+    "setup"
+  ],
+  "status": 0,
+  "stderr": "",
+  "receipt": "fictional/000.json",
+  "stdout_chunks": [
+    "{\"status\": \"STANDIN_READY\", \"revision\": \"reader-reset-fixtur",
+    "e-v1\", \"emptyBefore\": true, \"runtime\": \"v22.0.0\", \"auth\": \"n",
+    "ot required\", \"targetFreshSetup\": \"unverified\", \"standinIden",
+    "tity\": \"standin-rr240-v1\"}\n"
+  ]
+}

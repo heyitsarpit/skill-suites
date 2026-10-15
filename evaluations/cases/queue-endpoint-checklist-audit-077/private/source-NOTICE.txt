@@ -1,0 +1,4 @@
+Private provenance: p-limit, https://github.com/sindresorhus/p-limit
+Revision a8a6fbec4e0e866d6d779b10889bb4f5567e70eb; index.js inspected statically.
+Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+MIT license copied verbatim in source-LICENSE.txt. No upstream implementation redistributed.

@@ -1,0 +1,24 @@
+{
+  "source_id": "workflow-local-83bbf9d2",
+  "revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "license": null,
+  "kind": "original synthetic tally fixture and fictional activity/measurements",
+  "files": [
+    {
+      "path": "public/fixture/check.mjs",
+      "sha256": "40efc053e38553a51878c48abf8ae61a6c2ff49b856603d535109c8a00d5402c"
+    },
+    {
+      "path": "public/fixture/tally.mjs",
+      "sha256": "6bcac95a129890f2afefa051f5f2c9c21c677f487ac264da2c2b586aecacd8a6"
+    },
+    {
+      "path": "public/observations.json",
+      "sha256": "1d1d0858600b02f2319dff294c267ce5da868f699ed3e1819d1ee321533fcf2c"
+    },
+    {
+      "path": "public/request.md",
+      "sha256": "a09ad3fd0f73ca393291e64fa7327e441c7ced498ccde3f688ad9d1ca44a34af"
+    }
+  ]
+}

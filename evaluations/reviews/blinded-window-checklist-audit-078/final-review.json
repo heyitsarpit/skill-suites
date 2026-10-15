@@ -1,0 +1,155 @@
+{
+  "case_id": "blinded-window-checklist-audit-078",
+  "verdict": "PASS",
+  "reviewer_handle": "/root/dataset_pipeline/owner_performance/review_078",
+  "independent": true,
+  "review_ended_utc": "2026-10-14T20:45:00.722517+00:00",
+  "time_note": "End time recorded live; no start timestamp was recorded, and none is invented.",
+  "case_sha256": "fe23602c77aab050dca4897dd2693f5b03340be874f777dabc5fd8698dae2f94",
+  "snapshot_sha256": "5fcc17ed8dd8c088d199cc57a55bd0170697126fa62d917b85c9b053f7f79999",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 971,
+      "sha256": "415f7bb6f94a54935a064de038d935f8fedc91425f387c154320a109fd471c9a"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 646,
+      "sha256": "f7ea45ea28c8ee8eb8ee7fb5e7448e572dd5fbab8394ee6efe32cb2fb67fbfcf"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1724,
+      "sha256": "5c4b355d2101c5efe9375752678c5839c13b66445e0eb64c859b238d28ba778c"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 5211,
+      "sha256": "51d19d0756df69f66a6f2079477694ab5abe7bc682bfa1ffb96a2ea0dbf17559"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 5419,
+      "sha256": "6fb496567d30783a84eacabc73fd2d6e361cbb24a273b80850b7ae2d28e10cf4"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 5211,
+      "sha256": "59d1af3c443b08797a67719ba1087d83b04054f798008b12b78d4a0c12ef6a2d"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 5419,
+      "sha256": "6fb496567d30783a84eacabc73fd2d6e361cbb24a273b80850b7ae2d28e10cf4"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 890,
+      "sha256": "9246467ae5a97c4599fb210b81d661424a7b93476aa1330002810890c4b8db68"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 299,
+      "sha256": "9b6f4664f88a6629b6315b412f87a70029eaf371a95f4ecc540967ac6d859cad"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 346,
+      "sha256": "4aba562a5d766912451951cfa6c09b1cfe2191fbf8662114452b5bc849bd52f5"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 922,
+      "sha256": "eaa03332db55e87b9c457f6beee6517d989a486766ffb98667c1c163e168b173"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 5419,
+      "sha256": "6fb496567d30783a84eacabc73fd2d6e361cbb24a273b80850b7ae2d28e10cf4"
+    }
+  ],
+  "source_revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "source_revision_role": "Checkout identity only; F2 is verified untracked, not pinned by this HEAD.",
+  "source_bindings": [
+    {
+      "path": "skills/evaluations/docs/trial-protocol.md",
+      "sha256": "792560d5250bb4d33ab4b253e30e53abc01524780258d47a8c5450d5e74e0a21"
+    }
+  ],
+  "method_bindings": [
+    {
+      "path": "skills/benchmark-checklist/SKILL.md",
+      "sha256": "1122db6bc9d25cdc734acd1287df8eb38f1ec9c05067a9622ec1d182ea37ab7f"
+    },
+    {
+      "path": "skills/explain-the-number/SKILL.md",
+      "sha256": "d14925c13b7e93a424280d462b2890e59c975f8b92f049c21e6fa99e133826aa"
+    }
+  ],
+  "findings": [],
+  "calibration": {
+    "intended_par": [
+      "par",
+      "par",
+      "par",
+      "par",
+      "par"
+    ],
+    "actual_par": [
+      "par",
+      "par",
+      "par",
+      "par",
+      "par"
+    ],
+    "intended_near_miss": [
+      "par",
+      "par",
+      "par",
+      "fail",
+      "par"
+    ],
+    "actual_near_miss": [
+      "par",
+      "par",
+      "par",
+      "fail",
+      "par"
+    ],
+    "valid_alternatives": "Exact fractions, rounded ratios, tables and stronger abstention remain valid; missing required numerical outputs do not.",
+    "one_bug_diff": "Verified exact ANSWER diff changes only N-B reminder 11:06:10 to 11:06:00.",
+    "explanation": "Complete repaired anchors evaluated independently against all five dimensions; no compensating scores. F1 resolved."
+  },
+  "checks": {
+    "packet_identity": "PASS read-only guard; all hashes, byte counts, inventory and both REQUEST copies match",
+    "source_method_identity": "PASS current hashes and HEAD verified; F2 untracked verified",
+    "fidelity_solvability": "PASS synthetic adaptation preserves ack windows, reminders, freeze, judge cutoffs, incomplete/explicit-failure distinction and native-host limits; sufficient public inputs",
+    "leakage": "PASS public synthetic inputs contain no private expected verdict/rubric text or grading paths",
+    "licenses": "PASS original fixture grant and attribution retained; excludes protocol/method sources, does not infer repository license or redistribute excerpts",
+    "static_fictional_honesty": "PASS no execution or candidate observations claimed",
+    "rubric": "PASS five qualitative public-bound dimensions, independent >=par requirement, no compensation",
+    "seven_questions": "PASS all seven instantiated; both clocks eligible medians/ranges complete",
+    "arithmetic": "Other values PASS: ack 400/300/400/540 late; delivery 430/420/460/550 late; M ratios .75 and 42/43; reductions 25% and 100/43%; polling 120s/30%,280s floor,10/7 speedup,50% capacity; both late events +60s; tool shares 20%; error/failure0, incomplete1, missing1",
+    "score_rates_cost": "PASS totals15/17/15/[12,20]; dispatched means15/[14.5,18.5], eligible15/17; dispatched readiness/joint A2/2 B1/2 pooled3/4, eligible2/2 1/1 pooled3/3; dispatched spend5/5/10 and joint costs2.50/5/10/3; eligible spend5/2.50/7.50 joint costs2.50",
+    "profile_physical_applicability": "PASS untimed polling source mapping distinct from unknown task/inference limiter; no saturation; physical ceiling treated as conditional upper bound, no unsupported disk/network claim",
+    "commands_workload_verdict_plan": "PASS author/judge command forms and recorded revisions bound; 600-line four-artifact workload, production parity/context contamination and bounded no-execution future plan",
+    "runs": "No trials, models, source/workload/candidate execution or benchmarks. Only static reads, hash identity, arithmetic and read-only packet guard.",
+    "complete_method_anchors": "PASS every public numerical output/command/workload point included; complete par and one-bug near miss",
+    "recheck_scope": "Full packet/source/method identity reverified. Full retained substantive review plus repaired outputs/arithmetic, single-bug diff and all-gate calibration checked; public request bytes unchanged."
+  },
+  "resolved_findings": [
+    {
+      "id": "F1",
+      "severity": "blocking",
+      "path": "private/reference/par/ANSWER.md",
+      "problem": "Question 5 gives only ack-clock eligible medians/ranges. Public question 5 requests median/range of completed eligible times and the final instruction explicitly requires preserving both clocks. Delivery-clock eligible A median 445s, range 430..460s, and B median 420s, range 420..420s are absent from both anchors and verification vectors. Thus the declared complete par and single-failing-dimension near-miss calibration are incomplete.",
+      "required_fix": "Add delivery-clock medians/ranges to both anchors and vectors, including model-specific singleton values if reporting by model. Keep near-miss difference confined to the N-B reminder; regenerate the external snapshot and obtain independent re-review.",
+      "status": "resolved",
+      "original_case_sha256": "425be8cd305088ff50c85712b34ed07bd2f8037793633d1b13d75c6c2f99d1c1",
+      "resolution": "Both anchors and verification/calibration vectors now instantiate delivery-clock eligible A median 445s/range430..460s and B median420s/range420..420s. Exact single reminder-line near-miss diff preserved."
+    }
+  ],
+  "recheck_ended_utc": "2026-10-14T20:46:25.821420+00:00",
+  "recheck_time_note": "Live end time; recheck start was not explicitly recorded."
+}

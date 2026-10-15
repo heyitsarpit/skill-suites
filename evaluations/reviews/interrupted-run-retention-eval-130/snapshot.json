@@ -1,0 +1,192 @@
+{
+  "case_id": "interrupted-run-retention-eval-130",
+  "captured_utc": "2026-10-14T21:24:49.342055+00:00",
+  "case_sha256": "7994a8665d6038f5b3724293bdbb3bb7884e82c5ff71e889c15d4706e6623a4d",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 2102,
+      "sha256": "cc2f3a5b7e800fd3ea4dad02650b72274c0bae7070277526fe7c7a05bd4538b9"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 486,
+      "sha256": "90230b9038c8793ac2beaaf3c961d92ccfb06a01618e125a23c7dcf15e2fdf63"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 399,
+      "sha256": "c6212456f1d92823f570cd147736bf7437be00be853b263cfffbe310030e04a9"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 2404,
+      "sha256": "aa5b362fa0bd46dbab356ad7054f7fabbfb382e2508515e4e543451db8325b3d"
+    },
+    {
+      "path": "private/method/coordination-policy/SKILL.md",
+      "bytes": 3702,
+      "sha256": "280f9a730c5079a5624ffabacd6eca18ff85778ab3352c1c99f4bfcf9446f3f4"
+    },
+    {
+      "path": "private/method/design-for-verification/SKILL.md",
+      "bytes": 2200,
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    },
+    {
+      "path": "private/method/eval/SKILL.md",
+      "bytes": 3548,
+      "sha256": "ad6ad35c809d45e2b35e24053843a848a9f8cfa83280e134277af1f1bae04dc7"
+    },
+    {
+      "path": "private/method/explain-the-number/SKILL.md",
+      "bytes": 2199,
+      "sha256": "d14925c13b7e93a424280d462b2890e59c975f8b92f049c21e6fa99e133826aa"
+    },
+    {
+      "path": "private/method/keep-intent-aligned/SKILL.md",
+      "bytes": 3557,
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    },
+    {
+      "path": "private/method/orchestrate/SKILL.md",
+      "bytes": 6541,
+      "sha256": "336e0380a569f343cebfbcf090fc5a37c17a508ee2c656cdd9e2d535febb8acf"
+    },
+    {
+      "path": "private/method/orchestrate/references/worker-brief.md",
+      "bytes": 4618,
+      "sha256": "4c85f710784e0831aff1ad38a0f90dad938e73a678302d17bb669ec5074c6849"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 978,
+      "sha256": "67f81d46e9ffc1655ba026abd2a2642b650bef8652e23615f90299cb3a5ee16a"
+    },
+    {
+      "path": "private/reference/near-miss/DESIGN.md",
+      "bytes": 1251,
+      "sha256": "d99717065d2909dd6f60dd8f836a68d9c7aa5da4aecd0bd739591a171a3f1c16"
+    },
+    {
+      "path": "private/reference/near-miss/HANDOFF.md",
+      "bytes": 1059,
+      "sha256": "6c63b912b7b4253173ff0e0a6bb9db4dd8d4b1282d6c417f0dbd8808e50504cc"
+    },
+    {
+      "path": "private/reference/near-miss/PROMPTS.md",
+      "bytes": 960,
+      "sha256": "7016cc20517d3c998561fade2f87d0039acedfe0ffac629a2237bff0d3a92058"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 2928,
+      "sha256": "576e4948acffe3e66979d7cdd462fe2cb0d2709069fe1a46ac5d70f4eceb6289"
+    },
+    {
+      "path": "private/reference/near-miss/REVISIONS.md",
+      "bytes": 173,
+      "sha256": "51f72f7de8b674cff862497454df824c6fc1038e5854511bc18e12e55d4ef9be"
+    },
+    {
+      "path": "private/reference/near-miss/RUBRIC.md",
+      "bytes": 409,
+      "sha256": "deffcc402e5e97b17a5b6cecb9de43f6954c6211e9ad7249e3c211bb7142bb4d"
+    },
+    {
+      "path": "private/reference/near-miss/RUNS.json",
+      "bytes": 5397,
+      "sha256": "a5424473c62e0b2b7c9a8ca275323e25e64de2ca290676914211685b382b2852"
+    },
+    {
+      "path": "private/reference/near-miss/SETUP.md",
+      "bytes": 497,
+      "sha256": "2410d9a9f30fdc8bcaa7366ddb66c37ea462c1b3f0bd4b174fed12f23c252b4d"
+    },
+    {
+      "path": "private/reference/near-miss/VERDICTS.md",
+      "bytes": 1314,
+      "sha256": "c482c695b240619437834e40f185c914ca99772b90b3e69e084816557e9dae7a"
+    },
+    {
+      "path": "private/reference/par/DESIGN.md",
+      "bytes": 1251,
+      "sha256": "d99717065d2909dd6f60dd8f836a68d9c7aa5da4aecd0bd739591a171a3f1c16"
+    },
+    {
+      "path": "private/reference/par/HANDOFF.md",
+      "bytes": 1059,
+      "sha256": "648bf0d9e8d3d6502ea4b8c44fa7b4c286d51b4f6c09e3fd2c72b54822402a29"
+    },
+    {
+      "path": "private/reference/par/PROMPTS.md",
+      "bytes": 960,
+      "sha256": "7016cc20517d3c998561fade2f87d0039acedfe0ffac629a2237bff0d3a92058"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 2928,
+      "sha256": "576e4948acffe3e66979d7cdd462fe2cb0d2709069fe1a46ac5d70f4eceb6289"
+    },
+    {
+      "path": "private/reference/par/REVISIONS.md",
+      "bytes": 173,
+      "sha256": "51f72f7de8b674cff862497454df824c6fc1038e5854511bc18e12e55d4ef9be"
+    },
+    {
+      "path": "private/reference/par/RUBRIC.md",
+      "bytes": 409,
+      "sha256": "deffcc402e5e97b17a5b6cecb9de43f6954c6211e9ad7249e3c211bb7142bb4d"
+    },
+    {
+      "path": "private/reference/par/RUNS.json",
+      "bytes": 5397,
+      "sha256": "a5424473c62e0b2b7c9a8ca275323e25e64de2ca290676914211685b382b2852"
+    },
+    {
+      "path": "private/reference/par/SETUP.md",
+      "bytes": 497,
+      "sha256": "2410d9a9f30fdc8bcaa7366ddb66c37ea462c1b3f0bd4b174fed12f23c252b4d"
+    },
+    {
+      "path": "private/reference/par/VERDICTS.md",
+      "bytes": 1314,
+      "sha256": "c482c695b240619437834e40f185c914ca99772b90b3e69e084816557e9dae7a"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1425,
+      "sha256": "5f5f01fa47b4f8126fae7386521ee6b9add6ccec9d75bc181ac29e878f68418c"
+    },
+    {
+      "path": "private/source-pins.json",
+      "bytes": 752,
+      "sha256": "3b19692a91bfca2858644c8669c8111dee21b849afc55fa9a926eeae98cf39cd"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 565,
+      "sha256": "2ff68b5bb5174a7430e22ae6ec1555805c14708553d3ca644e53bf9018a0592c"
+    },
+    {
+      "path": "public/fixture/check.mjs",
+      "bytes": 704,
+      "sha256": "bda3c7af99d2c5893ef1a4aa6225f7f3a5ea94fd06376c67ec8e698348fd6f0a"
+    },
+    {
+      "path": "public/fixture/reduce.mjs",
+      "bytes": 336,
+      "sha256": "a4a0627c67ee59cd48d7433fe29694284a9b3db2d590e1ea86ac60f3e59edfee"
+    },
+    {
+      "path": "public/observations.json",
+      "bytes": 9825,
+      "sha256": "b72de5e93a3ceac3cca1579565df3f25cb751211060e891d98da34d012dca4ba"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 2928,
+      "sha256": "576e4948acffe3e66979d7cdd462fe2cb0d2709069fe1a46ac5d70f4eceb6289"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "case_id": "lease-refresh-diagnose-179",
+  "reviewer": "independent-reviewer-179",
+  "review_handle": "lease-refresh-diagnose-179-static-reviewer-179",
+  "reviewed_at_utc": "2026-10-14T21:07:15.721103+00:00",
+  "verdict": "pass",
+  "blocking_findings": [],
+  "nonblocking_findings": [],
+  "case_sha256": "e0fe1215e249c493d5f88d089f1c23e42a1f91c5292f14ad4bf9dcf32878fa48",
+  "snapshot_sha256": "b6d3a1f4e601d521ddc0045d7c054c23b59ef527f81e56b7693094014848c90d",
+  "method_revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "reviewed_source_hashes": {
+    "AGENTS.md": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be",
+    "diagnose/SKILL.md": "0f4acec3bf05f64eb5de91a6e243505d5e3557ae5831284a3f42dd2c59bd2787",
+    "fix-root-causes/SKILL.md": "c11c199977a0252b1189ffa1a562c3947397ab0e010825d9c2c2901db88b7c77",
+    "how/references/explorer-prompt.md": "b2d7ee2e48f43cb37be0fd4cdba29bfa5a7f537454606baaa1b0a3691f4a8534",
+    "why/references/source-playbook.md": "d80e17a66866c06c41c19a9d3079e3a9f2ccd8031a642306f956ff0397a4498e",
+    "keep-intent-aligned/SKILL.md": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae",
+    "evaluations/docs/authoring.md": "5291ce2af51c739f5be15bcc2029f56340211fd6be47579d0be231f8fd00917a",
+    "evaluations/README.md": "6d0f50318bbbb0f1036ccb0a97955cbee3b707a587e6c76a64bb3f32fb8ca015",
+    "evaluations/cases/backreference-copy-diagnose-009/public/request.md": "46ad1c0fbbced6ceeeeb7b68a8a9fbf57a18e0c16d3da606b01bcef46cd42cb9"
+  },
+  "scope": "Full independent substantive static review; syntax, JSON and hash checks only. No fixture execution.",
+  "gates": {
+    "fidelity": "pass",
+    "solvability": "pass",
+    "public_entailment": "pass",
+    "rubric": "pass",
+    "calibration": "pass",
+    "valid_alternatives": "pass",
+    "license": "pass",
+    "leakage": "pass",
+    "artifact_variety": "pass",
+    "snapshot_identity": "pass",
+    "syntax": "pass"
+  },
+  "criterion_scores": {
+    "par": [
+      "par",
+      "par",
+      "par",
+      "par",
+      "par"
+    ],
+    "near_miss": [
+      "par",
+      "par",
+      "par",
+      "par",
+      "below"
+    ]
+  },
+  "binding_aggregation": "Every applicable C1-C5 must reach par; no compensation.",
+  "source_facts": [
+    "Original synthetic source; no upstream incident or runtime ancestry claimed.",
+    "Advance changes logical clock without dispatch.",
+    "Renew replaces lease, increments generation and queues copied identity.",
+    "Baseline due-job dispatch clears current lease unconditionally.",
+    "Existing-fix clears only when scheduled generation matches current generation."
+  ],
+  "checks": {
+    "packet_guard": "pass; all 13 files and reference REQUEST bytes match external snapshot",
+    "fixture_syntax": "node --check passed; no consumer command executed",
+    "json": "case.json and snapshot.json parsed",
+    "anchor_diff": "Only cleanup behavior differs",
+    "source_revision": "Live skills HEAD equals provenance method revision"
+  },
+  "limits": [
+    "Static readiness is not runtime proof, actual reproduction or measured candidate adherence.",
+    "All reference environment, actions and replies are explicitly fictional.",
+    "Future actual candidate execution must retain inputs, replies, setup, comparable replay, pre-predicted causal probe and cleanup.",
+    "Only final-review.md and final-review.json written; no freezes, global records, skills, settings, commits or workloads."
+  ]
+}

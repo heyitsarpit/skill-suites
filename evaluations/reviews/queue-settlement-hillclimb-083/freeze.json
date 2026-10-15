@@ -1,0 +1,254 @@
+{
+  "case_id": "queue-settlement-hillclimb-083",
+  "case_sha256": "04690d652b0c163133c8f52dfee2dc3846e06a49372c83894b85f2ed039fb396",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1231,
+      "sha256": "74f5407c10f5ca54a9519372c91b57e29bd5bee7f107c40cac20f9b76d8d1f0e"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 3286,
+      "sha256": "6555453bdef3a5b219362492772a6e1ff842174ee1f10261acbc1a579b7cc72f"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 574,
+      "sha256": "897274b0c610afd2c8dcab59b440c06cf9ffe257368dabcefd16ff63c24cab97"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 892,
+      "sha256": "ec835cb21c350d28a972876aced628c335d1827e7770627d16eeef88ee5d1257"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 22852,
+      "sha256": "f843d6b16219787b67eed7f694021ed5717f1d18fa077f9b5f06d50d01577896"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 4185,
+      "sha256": "ec98512ab98760f13014447ec9c8462af8938620034079f0f2383560b381a91c"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 22739,
+      "sha256": "1deaa8c2a118a5d5d5762c303f057784a93efccd00ef084d25acba481892606d"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 4185,
+      "sha256": "ec98512ab98760f13014447ec9c8462af8938620034079f0f2383560b381a91c"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 877,
+      "sha256": "faa2e8979b00fe58e19ce29d6d43b1545d09752cf1364550e6527a2b8fd97b5d"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1117,
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 118,
+      "sha256": "c15c0697db05a8962537e226752acba84d55139c8f457d625ac716293ff41467"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1088,
+      "sha256": "b094325f950a8bdd66eedbd1094ee1e0d1f8eddce02b4abe4dc71b19a3ec8899"
+    },
+    {
+      "path": "public/fixture/check.mjs",
+      "bytes": 310,
+      "sha256": "28688e8eefaf62f22e3e38d68c22abb317a370193843eaf6f7764098dd680e8e"
+    },
+    {
+      "path": "public/fixture/compare.mjs",
+      "bytes": 1491,
+      "sha256": "06b15a648d57a83f4400cd8ff79abb2dbe6595fca05c11ec302d7a5b55617c3b"
+    },
+    {
+      "path": "public/fixture/controls.mjs",
+      "bytes": 886,
+      "sha256": "424467c419102d8070f12c50e1aa5f67ad7fb49f686b2e7e5031186b25638928"
+    },
+    {
+      "path": "public/fixture/format-check.mjs",
+      "bytes": 432,
+      "sha256": "3c9547b7f9c64493133edfd473d6e04483ce48a02a3e56cd358042a9a8d98bb8"
+    },
+    {
+      "path": "public/fixture/queue.mjs",
+      "bytes": 505,
+      "sha256": "dae62becf7f04ba8cf2b330b9bb52e6fcfb196eced87f226fea9bc51f76210b3"
+    },
+    {
+      "path": "public/fixture/worker.mjs",
+      "bytes": 1562,
+      "sha256": "90a01a1c4ce2059969198617c3448124fb5a6bf0ac9152dcc43a5fd10836b09f"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 4185,
+      "sha256": "ec98512ab98760f13014447ec9c8462af8938620034079f0f2383560b381a91c"
+    }
+  ],
+  "schema_version": 1,
+  "source_commit": "a8a6fbec4e0e866d6d779b10889bb4f5567e70eb",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "algorithm": "sha256(sorted relative UTF-8 path + NUL + exact file bytes + NUL)",
+  "status": "approved_frozen",
+  "approval": "standing_user_approval_after_independent_pass",
+  "independent_review": "PASS",
+  "frozen_at_utc": "2026-10-14T21:44:16.749218+00:00",
+  "reviewed_at_utc": "2026-10-14T21:43:38.054362+00:00",
+  "case_metadata_status": "draft label retained as exact reviewed bytes; external freeze is promotion authority",
+  "execution": "static source, artifact, syntax/interface and identity checks only; no workload/candidate/source execution",
+  "method_snapshot": {
+    "files": [
+      {
+        "path": "skills/hillclimb/SKILL.md",
+        "bytes": 2793,
+        "sha256": "6deef992a083c1aac482682d535a6cd946a50e0bb497c37b856df92680d8e2d8"
+      },
+      {
+        "path": "skills/hillclimb/references/experiment.md",
+        "bytes": 5744,
+        "sha256": "b3db212bb71b514b3237295c752b8486a9ce6a40cde4b483b3e5ef3dca96305a"
+      },
+      {
+        "path": "skills/benchmark-checklist/SKILL.md",
+        "bytes": 5378,
+        "sha256": "1122db6bc9d25cdc734acd1287df8eb38f1ec9c05067a9622ec1d182ea37ab7f"
+      },
+      {
+        "path": "skills/coordination-policy/SKILL.md",
+        "bytes": 3702,
+        "sha256": "280f9a730c5079a5624ffabacd6eca18ff85778ab3352c1c99f4bfcf9446f3f4"
+      },
+      {
+        "path": "skills/optimize-software/SKILL.md",
+        "bytes": 4008,
+        "sha256": "8d7e32307befe32d0bc48e8b29f5be6a66d492ff5fe2b20dafb9d930a980cc16"
+      },
+      {
+        "path": "skills/to-task/SKILL.md",
+        "bytes": 4423,
+        "sha256": "dd66cd5c8d5ee1d205e9d2fdd607c56de87fbe5521411c9d890233a1ce9cc0ea"
+      },
+      {
+        "path": "skills/workflow-cli/SKILL.md",
+        "bytes": 2132,
+        "sha256": "4bbc302def25430914db9836946b18bc52ea720967b39cf9d51d1738ea154023"
+      },
+      {
+        "path": "skills/execute-task/references/implementer.md",
+        "bytes": 1393,
+        "sha256": "b60cf0ff8e19865c201186869aaf7bd4ce9fb4afbaff67b8bc010c5aee28a360"
+      },
+      {
+        "path": "skills/setup-workflow/references/lint.md",
+        "bytes": 779,
+        "sha256": "921a71abd43511b5624f470d355544dae8b0e592e25414173524169cdb855524"
+      },
+      {
+        "path": "skills/keep-intent-aligned/SKILL.md",
+        "bytes": 3557,
+        "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+      },
+      {
+        "path": "skills/attack-the-premise/SKILL.md",
+        "bytes": 2897,
+        "sha256": "d9119d4c1ee8dc95d15a8ab679afd02daa6f7ac43cb5cb614cc599067dcbb87b"
+      },
+      {
+        "path": "skills/writing/SKILL.md",
+        "bytes": 3165,
+        "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+      }
+    ]
+  },
+  "source_snapshot": {
+    "files": [
+      {
+        "path": "evaluation-sources/p-limit/index.js",
+        "bytes": 3868,
+        "sha256": "edde12a4a4dbdbe8d27161cdd0853db0bab435d5dc6c15f9f4dedc27ee9bca60"
+      },
+      {
+        "path": "evaluation-sources/p-limit/license",
+        "bytes": 1117,
+        "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+      }
+    ]
+  },
+  "authoring_guards": {
+    "files": [
+      {
+        "path": "skills/AGENTS.md",
+        "bytes": 3073,
+        "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+      },
+      {
+        "path": "skills/evaluations/BUILD.md",
+        "bytes": 4635,
+        "sha256": "af8c9cad4f05bfeea65a93cd74d966bedc44d2e9401812c0a8cd5ef8eafa6d1d"
+      },
+      {
+        "path": "skills/evaluations/docs/authoring.md",
+        "bytes": 4347,
+        "sha256": "c84ea9c80edb2eefc84eb8d45262bb50e3c05c96adb79ae9af2881af28acd9e0"
+      },
+      {
+        "path": "skills/evaluations/planning/source-problem-map.md",
+        "bytes": 20121,
+        "sha256": "137c4b41e2163e61c270b809e871febc7a8d35bd24cad6802188bc32a0326808"
+      },
+      {
+        "path": "skills/evaluations/scripts/check-packet.py",
+        "bytes": 2272,
+        "sha256": "ff8a777ec46815b95f5141a1a601f6dbb8b31b8b5df914ed57d9b043ee1f9cfe"
+      }
+    ]
+  },
+  "private_source_bindings": {
+    "files": [
+      {
+        "path": "skills/evaluations/cases/queue-settlement-hillclimb-083/private/provenance.md",
+        "bytes": 892,
+        "sha256": "ec835cb21c350d28a972876aced628c335d1827e7770627d16eeef88ee5d1257"
+      },
+      {
+        "path": "skills/evaluations/cases/queue-settlement-hillclimb-083/private/source-LICENSE.txt",
+        "bytes": 1117,
+        "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+      },
+      {
+        "path": "skills/evaluations/cases/queue-settlement-hillclimb-083/private/source-NOTICE.txt",
+        "bytes": 118,
+        "sha256": "c15c0697db05a8962537e226752acba84d55139c8f457d625ac716293ff41467"
+      }
+    ]
+  },
+  "review_binding": {
+    "snapshot": "snapshot.json",
+    "snapshot_file_sha256": "24f9f9b697be6c9f4444411f98b1e21b0a1db0d26e2c9b81177cd5f3d41a8a2f",
+    "review": "final-review.json",
+    "review_file_sha256": "bd8179506090b25de6b4c3154bf2342968022c70a26d2e969087046a1d49d94a",
+    "review_prose": "final-review.md",
+    "review_prose_sha256": "106f67b90c23b854f2de2ee9cb0ab3e52e9e0b33b4f676307c72f3ac5d170e4f"
+  },
+  "source_lock_registration": {
+    "status": "pending_central",
+    "source_id": "p-limit-a8a6fbe",
+    "path": "skills/evaluations/sources.lock.json"
+  },
+  "capability_boundary": "Syntax/interface only. Future real independent checks, runs and sensitivity required; fictional calibration establishes no observed performance."
+}

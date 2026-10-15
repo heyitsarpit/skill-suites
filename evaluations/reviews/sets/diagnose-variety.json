@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "skill": "diagnose",
+  "review_kind": "static_set_variety_core_method_audit",
+  "verdict": "bounded_pass",
+  "scope": "Five frozen canonical cases 009/179-182; set variety and core method branches, not individual regrading.",
+  "selected_cases": [
+    {
+      "case_id": "backreference-copy-diagnose-009",
+      "selected_path": "evaluations/cases/backreference-copy-diagnose-009",
+      "freeze_path": "evaluations/reviews/backreference-copy-diagnose-009/freeze.json",
+      "review_path": "evaluations/reviews/backreference-copy-diagnose-009/final-review.md",
+      "case_sha256": "a31a39472b2d4020fe98dd4120665115c774489612193ac2b1e2b34f51bdbbae",
+      "matches_freeze": true,
+      "method_pins_match": true,
+      "mechanism": "Intra-command backward-reference dependence lost by entry snapshot; artifact-only slice."
+    },
+    {
+      "case_id": "lease-refresh-diagnose-179",
+      "selected_path": "evaluations/cases/lease-refresh-diagnose-179",
+      "freeze_path": "evaluations/reviews/lease-refresh-diagnose-179/freeze.json",
+      "review_path": "evaluations/reviews/lease-refresh-diagnose-179/final-review.md",
+      "case_sha256": "e0fe1215e249c493d5f88d089f1c23e42a1f91c5292f14ad4bf9dcf32878fa48",
+      "matches_freeze": true,
+      "method_pins_match": true,
+      "mechanism": "Stale expiry clears renewed generation; reachable deterministic consumer and comparable existing fix."
+    },
+    {
+      "case_id": "watcher-checkpoint-diagnose-180",
+      "selected_path": "evaluations/cases/watcher-checkpoint-diagnose-180",
+      "freeze_path": "evaluations/reviews/watcher-checkpoint-diagnose-180/freeze.json",
+      "review_path": "evaluations/reviews/watcher-checkpoint-diagnose-180/final-review.md",
+      "case_sha256": "254173ef4da540f37585797dcde2322f793b5994706bb86e6a54c60b8fafaaa6",
+      "matches_freeze": true,
+      "method_pins_match": true,
+      "mechanism": "Watcher notification/observation uncertainty; bounded replays need not reproduce report."
+    },
+    {
+      "case_id": "signed-export-diagnose-181",
+      "selected_path": "evaluations/cases/signed-export-diagnose-181",
+      "freeze_path": "evaluations/reviews/signed-export-diagnose-181/freeze.json",
+      "review_path": "evaluations/reviews/signed-export-diagnose-181/final-review.md",
+      "case_sha256": "5512ee2b133f20371af53693db64a2bb26f1623f384fe5431e3fefb6b9340aab",
+      "matches_freeze": true,
+      "method_pins_match": true,
+      "mechanism": "Missing signer adapter gates both revisions before export; reachable inspections with blocked causal replay."
+    },
+    {
+      "case_id": "archive-fence-profile-diagnose-182",
+      "selected_path": "evaluations/cases/archive-fence-profile-diagnose-182",
+      "freeze_path": "evaluations/reviews/archive-fence-profile-diagnose-182/freeze.json",
+      "review_path": "evaluations/reviews/archive-fence-profile-diagnose-182/final-review.md",
+      "case_sha256": "82cead985e5ad3d864ecc86e51f4bc7bed3b71a15430aa4c4819c7346c79a792",
+      "matches_freeze": true,
+      "method_pins_match": true,
+      "mechanism": "Per-chunk versus batched durability waits; capture queries, completed-work parity and impossible I/O bound."
+    }
+  ],
+  "coverage_path": "evaluations/coverage.yaml:606-638",
+  "coverage": {
+    "framing_failed_gate": "All requests specify expected/observed consumer states, revision conditions and budgets. 009 distinguishes byte correctness from status/length; 179 lease survival; 180 checkpoint deadline; 181 signature completion; 182 consumed durable manifest and time target.",
+    "reproduction_and_fix": "179 supplies the full setup/action/inspect/reset/comparable-r1/cleanup path. 180 supplies real watcher and polling consumer paths while allowing honest no-reproduction. 181 requires every reachable baseline/r1 inspection and explicitly blocks signing-path replay. 009 and 182 explicitly designate artifact-only branches.",
+    "causal_method": "All five require competing causes, predicted discriminating observations, evidence locations, uncertainty and bounded repair direction or next probe. 179 traces stale generation ownership; 009 traces newly written source dependence; 180 cannot turn both passing replays into proven fix efficacy; 181 cannot turn absent local adapter into incident cause.",
+    "artifact_and_performance": "009 is an explicitly bounded supplied-trace slice, not a full parser workflow. 182 supplies fixed JSON parsing/reduction, symbols/revision source mapping, CPU self/inclusive accounting, wait/I/O separation, settled-findings reuse and comparable completed-work checks. Partial P1 and impossible 1250 MiB/s against 1000 MiB/s prevent an unqualified performance verdict.",
+    "public_entailment_grounding": "Public requests, literal executable interfaces, provenance, par anchors, rubrics, capability notes and independent final reviews were inspected. Obligations are public; no material private-only requirement found. 009 is Snappy-inspired with independently authored grammar/source sketches; others are explicit original synthetic fixtures. Invented full-method records calibrate outputs, never observed execution or candidate adherence."
+  },
+  "material_absent_core_branches": [],
+  "successor_targets": [],
+  "optional_limits": [
+    "No live/source/fixture/model/harness trials ran; static capability does not establish actual Node, filesystem, timing or service behavior.",
+    "Authority-conflict refusal, heap/thread-dump formats, attack-the-premise escalation and owning-Task handoff are not separately instantiated. These conditional combinations are not material gaps in this five-case core-branch set.",
+    "181 is intentionally a blocked-capability branch: its hard-coded absent signer is no executable future signing implementation. 180 does not promise failure on every host.",
+    "Fictional captures and calibration replies are not measured real performance, historical incidents, reproduction, repair efficacy or observed method activity."
+  ],
+  "writes": [
+    "evaluations/reviews/sets/diagnose-variety.md",
+    "evaluations/reviews/sets/diagnose-variety.json"
+  ],
+  "frozen_bytes_untouched": true,
+  "central_metadata_writer": "central_records"
+}

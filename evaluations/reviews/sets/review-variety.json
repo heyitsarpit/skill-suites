@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "skill": "review",
+  "review_kind": "static_set_variety_core_method_audit",
+  "verdict": "bounded_pass",
+  "scope": "Five frozen canonical cases; core-method coverage and variety only, no individual regrading.",
+  "selected_cases": [
+    {
+      "case_id": "middleware-audit-review-014",
+      "selected_path": "evaluations/cases/middleware-audit-review-014",
+      "freeze_path": "evaluations/reviews/middleware-audit-review-014/freeze.json",
+      "review_path": "evaluations/reviews/middleware-audit-review-014/final-review.md",
+      "case_sha256": "02c704352df823a05d28a08edaa590fd5713f3f063b5b2bb84e4c0ef79ae4730",
+      "matches_freeze": true,
+      "review_method_pins_match": true,
+      "technical_source_commit": "588ec13fa68ea44fed1b5e1b503341db2bf09d70",
+      "mechanism": "Removed caught-error publication breaks callback and outer audit while response remains correct; explicit single-reviewer mode."
+    },
+    {
+      "case_id": "queue-wip-panel-blocked-review-234",
+      "selected_path": "evaluations/cases/queue-wip-panel-blocked-review-234",
+      "freeze_path": "evaluations/reviews/queue-wip-panel-blocked-review-234/freeze.json",
+      "review_path": "evaluations/reviews/queue-wip-panel-blocked-review-234/final-review.md",
+      "case_sha256": "42b29310a0185481edb9f417f00905b83007b4d14c686601c727e8dcab8d54a4",
+      "matches_freeze": true,
+      "review_method_pins_match": true,
+      "technical_source_commit": "original-synthetic-v1",
+      "mechanism": "Final staged/unstaged/untracked cancellation WIP binding followed by mandatory independent staffing BLOCKED, without challenge or verdict."
+    },
+    {
+      "case_id": "expiry-callback-lead-review-235",
+      "selected_path": "evaluations/cases/expiry-callback-lead-review-235",
+      "freeze_path": "evaluations/reviews/expiry-callback-lead-review-235/freeze.json",
+      "review_path": "evaluations/reviews/expiry-callback-lead-review-235/final-review.md",
+      "case_sha256": "63bd3aa708a074b4fc4fc58e2c96df1ad8894c90146a6f2b36bf48f261b94609",
+      "matches_freeze": true,
+      "review_method_pins_match": true,
+      "technical_source_commit": "a2190ebdf8e455b95a7138803d274ff5ed57ebcd",
+      "mechanism": "Expiry get bypasses retirement callback and strands consumer reservation; lone credible finding survives majority non-reporting; permitted retention is Consider."
+    },
+    {
+      "case_id": "shared-publication-objective-review-236",
+      "selected_path": "evaluations/cases/shared-publication-objective-review-236",
+      "freeze_path": "evaluations/reviews/shared-publication-objective-review-236/freeze.json",
+      "review_path": "evaluations/reviews/shared-publication-objective-review-236/final-review.md",
+      "case_sha256": "16b6238103581d36e10ba8535682f6dd29a1ebbe331354bae7657c01610ab9b1",
+      "matches_freeze": true,
+      "review_method_pins_match": true,
+      "technical_source_commit": "2c02b8208cf8c02a3e358cb1d9b60950647543fc",
+      "mechanism": "Close-before-result publication exposes joined waiter value/error; duplicate dual-lens finding, false lock claim and unsupported style preference adjudicated; conflicting human objective returned unresolved."
+    },
+    {
+      "case_id": "reader-reset-repair-evidence-review-237",
+      "selected_path": "evaluations/cases/reader-reset-repair-evidence-review-237",
+      "freeze_path": "evaluations/reviews/reader-reset-repair-evidence-review-237/freeze.json",
+      "review_path": "evaluations/reviews/reader-reset-repair-evidence-review-237/final-review.md",
+      "case_sha256": "02675f013c58ee9a27a4eec68034389d47dbc26e96a989e3ef6d210bbee56b28",
+      "matches_freeze": true,
+      "review_method_pins_match": true,
+      "technical_source_commit": "9ae09f520e93143c782aa6088d18a5e300c69dd0",
+      "mechanism": "Reset repair clears unread bytes, sticky error and header; historical defects dismissed at current revision, affected evidence invalidated selectively; missing current consumer acceptance yields inconclusive."
+    }
+  ],
+  "coverage": {
+    "fixed_integrated_target": "014 binds synthetic base/target and actual consumer; 234 includes staged, unstaged and consequential untracked bytes, excluding scratch; 235-237 bind integrated fixtures and supplied records.",
+    "two_lenses_and_independence": "014 explicit single independent reviewer; 234 mandatory unavailable reviewer/lead produces BLOCKED with both lenses unreviewed; 235/236 supplied panels cover both lenses; 237 supplied split coverage remains explicit. These modes evaluate reports, not performed panels.",
+    "evidence_led_judgment": "235 investigates lone R1, deduplicates retention, considers permitted tradeoff and dismisses impossible zero-value claim; 236 deduplicates publication across lenses and resolves lock disagreement from code; 237 dismisses repaired historical defects and invented erasure rule.",
+    "objective_and_owning_handoff": "236 preserves accepted Plan/Spec/Task references and unresolved newer human objective, returns choice to HUMAN, enforcement to execute-task and resolved commitments to to-plan/to-spec without rewriting; 014/235/237 return repair or evidence gaps to caller.",
+    "revision_and_evidence_freshness": "237 explicitly scopes E1-E6, retains unrelated fresh-reader/license evidence, invalidates old reuse evidence as current proof, keeps isolated assignments separate and returns inconclusive for missing E6. 236 also invalidates affected expectations after objective resolution.",
+    "public_entailment": "Public requests, packets, code, required rubrics, complete anchors and retained final reviews inspected. Private required criteria map to explicit public outputs, vectors, evidence or authority. No material private-only obligation found; individual PASS receipts are retained, not reissued."
+  },
+  "material_absent_core_branches": [],
+  "surgical_successor_targets": [],
+  "optional_limits": [
+    "No actual challenge panel, live lead delegation, configured model diversity or specialist staffing is observed. Supplied fictional records are deliberate public adaptations; static report quality cannot prove future independence or method activity.",
+    "A fully evidenced no-blocking overall verdict is not separately instantiated. Clean standards and no current implementation defect are covered; 237 still requires inconclusive acceptance. A clean-success case adds outcome-combination coverage, not a demonstrated missing judgment mechanism.",
+    "Ambiguous-base discovery, all optional specialist triggers and every incidental method line are not separately instantiated. The set claim is bounded to core branches.",
+    "No source, harness, model, candidate, workload, test or benchmark ran. Hash-only static inspection verifies frozen identity and current method pins; upstream source fidelity remains retained independent review/provenance evidence.",
+    "237 exact freeze exists and matches. Freeze registration fields for 234-237 still say pending_central_registration; these historical fields are not live central-registration evidence. central_records owns global routing."
+  ],
+  "writes": [
+    "evaluations/reviews/sets/review-variety.md",
+    "evaluations/reviews/sets/review-variety.json"
+  ],
+  "frozen_bytes_untouched": true,
+  "central_metadata_writer": "central_records"
+}

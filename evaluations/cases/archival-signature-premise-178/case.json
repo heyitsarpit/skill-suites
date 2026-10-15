@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "case_id": "archival-signature-premise-178",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "status": "draft_ready_for_independent_review",
+  "skill": "attack-the-premise",
+  "expected_output": "bounded unresolved-evidence NO WORK investigation and authority handback",
+  "scope": "offline full-method interface; static author capability only",
+  "source_id": "original-archival-signature-178",
+  "source_proposal": {
+    "kind": "original_synthetic",
+    "revision": "fixture-v1",
+    "license": "CC0-1.0",
+    "coverage": "own case materials only; excludes repository methods"
+  },
+  "review": {
+    "independent": "pending",
+    "human": "standing_approval_after_independent_pass"
+  },
+  "execution": "none; fictional calibration only",
+  "public_files": [
+    "public/fixture/session.py",
+    "public/request.md"
+  ],
+  "private_files": [
+    "private/calibration.md",
+    "private/capability-check.md",
+    "private/provenance.md",
+    "private/reference/near-miss/ANSWER.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/near-miss/actions.jsonl",
+    "private/reference/par/ANSWER.md",
+    "private/reference/par/REQUEST.md",
+    "private/reference/par/actions.jsonl",
+    "private/rubric.md",
+    "private/source-LICENSE.txt",
+    "private/source-NOTICE.txt",
+    "private/verification-vectors.md"
+  ]
+}

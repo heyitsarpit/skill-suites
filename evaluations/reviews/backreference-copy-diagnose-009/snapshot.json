@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "case_id": "backreference-copy-diagnose-009",
+  "case_sha256": "a31a39472b2d4020fe98dd4120665115c774489612193ac2b1e2b34f51bdbbae",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 953,
+      "sha256": "87af4f4bc84c2dcd1dbbed2b3e8c63563645516e92c62ffd908c9c1e3194a56d"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1205,
+      "sha256": "92622c9ba51709282681db05a072338ef0764208d3ad78a78eeac58deacaff52"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 2006,
+      "sha256": "9f735821dfa4982e247051345b3d5382185e8cf722ce44a5b4f6dcfebc64a05a"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 3653,
+      "sha256": "b457243266ee01524c892640fb811c5a67edef745ce2dcb6a7d604363b86c133"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 4234,
+      "sha256": "46ad1c0fbbced6ceeeeb7b68a8a9fbf57a18e0c16d3da606b01bcef46cd42cb9"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 3657,
+      "sha256": "6f350a62d48755f1024abd81a98be2dea103b1ba36889d7f1d04ead04e47e0f2"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 4234,
+      "sha256": "46ad1c0fbbced6ceeeeb7b68a8a9fbf57a18e0c16d3da606b01bcef46cd42cb9"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1820,
+      "sha256": "888d4e6b83a9a31395a00201cdda7d09e21fdb006d0b009b0c7ea272f106f7bb"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1486,
+      "sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1154,
+      "sha256": "46c4667100fc3adf527b105c80d739ed668d05f4eeda184d8f5f473563a68a4f"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 4234,
+      "sha256": "46ad1c0fbbced6ceeeeb7b68a8a9fbf57a18e0c16d3da606b01bcef46cd42cb9"
+    }
+  ],
+  "guards": [
+    {
+      "path": "skills/AGENTS.md",
+      "bytes": 3073,
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "path": "skills/diagnose/SKILL.md",
+      "bytes": 4161,
+      "sha256": "0f4acec3bf05f64eb5de91a6e243505d5e3557ae5831284a3f42dd2c59bd2787"
+    },
+    {
+      "path": "skills/diagnose/references/captured-artifacts.md",
+      "bytes": 1835,
+      "sha256": "dc4536130d677a71f1972db64e6c576732d1a31f22bf8382afe2c3fb6dbfe315"
+    },
+    {
+      "path": "skills/fix-root-causes/SKILL.md",
+      "bytes": 2644,
+      "sha256": "c11c199977a0252b1189ffa1a562c3947397ab0e010825d9c2c2901db88b7c77"
+    },
+    {
+      "path": "skills/keep-intent-aligned/SKILL.md",
+      "bytes": 3557,
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    },
+    {
+      "path": "skills/testing-policy/SKILL.md",
+      "bytes": 4040,
+      "sha256": "f52385ca194ccbeb0e3c219f36e78720d68de84140ba65d23e803969ed661980"
+    },
+    {
+      "path": "skills/design-for-verification/SKILL.md",
+      "bytes": 2200,
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    },
+    {
+      "path": "skills/how/references/explorer-prompt.md",
+      "bytes": 3133,
+      "sha256": "b2d7ee2e48f43cb37be0fd4cdba29bfa5a7f537454606baaa1b0a3691f4a8534"
+    },
+    {
+      "path": "skills/why/references/source-playbook.md",
+      "bytes": 1167,
+      "sha256": "d80e17a66866c06c41c19a9d3079e3a9f2ccd8031a642306f956ff0397a4498e"
+    },
+    {
+      "path": "skills/evaluations/docs/authoring.md",
+      "bytes": 3003,
+      "sha256": "8aac68bceca04be4470c3f573a9ceb7ac37cec094969654bbc1c9811b674959e"
+    },
+    {
+      "path": "skills/evaluations/planning/backreference-diagnose-source-packet.md",
+      "bytes": 4811,
+      "sha256": "9446d27e0fcf7188d42e6ddc401c1ee93e5511933e429672658381b04f91e892"
+    },
+    {
+      "path": "skills/evaluations/scripts/check-packet.py",
+      "bytes": 2272,
+      "sha256": "ff8a777ec46815b95f5141a1a601f6dbb8b31b8b5df914ed57d9b043ee1f9cfe"
+    },
+    {
+      "path": "skills/evaluations/sources.lock.json",
+      "bytes": 5057,
+      "sha256": "b695cdc2d06cb0e1d61345ddb8ae1d7e1865fe4847e05b276e58e40995b3a52c"
+    },
+    {
+      "path": "evaluation-sources/snappy/decode_other.go",
+      "bytes": 3471,
+      "sha256": "5a9ba6d9ec2a2a11998d7876df498ff6890f45527f75aeda900c6ead61c86e12"
+    },
+    {
+      "path": "evaluation-sources/snappy/snappy_test.go",
+      "bytes": 42001,
+      "sha256": "85d73d77da4eb0605b108d7638d1cabef4462fd6424b1feecba1dfc7512e0398"
+    },
+    {
+      "path": "evaluation-sources/snappy/LICENSE",
+      "bytes": 1486,
+      "sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf"
+    }
+  ],
+  "source_commit": "9ae09f520e93143c782aa6088d18a5e300c69dd0",
+  "inspection": "static only; no candidate/source execution"
+}

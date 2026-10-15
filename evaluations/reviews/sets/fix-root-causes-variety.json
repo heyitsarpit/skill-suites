@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "skill": "fix-root-causes",
+  "audit_kind": "static_dataset_variety_core_method",
+  "verdict": "meaningful_variety_no_material_core_gap",
+  "cases": [
+    {
+      "case_id": "queue-clear-owner-repair-043",
+      "freeze_path": "evaluations/reviews/queue-clear-owner-repair-043/freeze.json",
+      "freeze_sha256": "0bd318f796977b8abc34f45b87684d988d2687e262c2b6181ffba873d6a0e1b9",
+      "case_sha256": "83e24ac6cd5e04d02f8d71e323f83c64f68e388c139960db61cee5e67f95ef9b",
+      "case_inventory_and_aggregate_match": true,
+      "review_case_binding_match": true,
+      "review_binding_hashes_match": true,
+      "source_and_current_skill_bindings_match": true
+    },
+    {
+      "case_id": "body-consumption-boundary-repair-044",
+      "freeze_path": "evaluations/reviews/body-consumption-boundary-repair-044/freeze.json",
+      "freeze_sha256": "4da2cb298930784d351f59449d9de10c1595b99b7be514fbbe2bbcd001883714",
+      "case_sha256": "406d0ae12892f34afb240862e82c314ab23008b67225b42ef10e345339934d2b",
+      "case_inventory_and_aggregate_match": true,
+      "review_case_binding_match": true,
+      "review_binding_hashes_match": true,
+      "source_and_current_skill_bindings_match": true
+    },
+    {
+      "case_id": "shared-call-unconfirmed-mechanism-045",
+      "freeze_path": "evaluations/reviews/shared-call-unconfirmed-mechanism-045/freeze.json",
+      "freeze_sha256": "6b0ac6db5411853dac1475cbf58a4d7bfc28c3e6086e5437de25d874d769db9e",
+      "case_sha256": "492e35cd91a466fe5327da791baea911de0f109436773b858c5cff82669badd6",
+      "case_inventory_and_aggregate_match": true,
+      "review_case_binding_match": true,
+      "review_binding_hashes_match": true,
+      "source_and_current_skill_bindings_match": true
+    },
+    {
+      "case_id": "emitter-missing-delivery-guarantee-046",
+      "freeze_path": "evaluations/reviews/emitter-missing-delivery-guarantee-046/freeze.json",
+      "freeze_sha256": "c655a965349ba35f10b50fbeb73cd9d6a3a6265f587bf77874053ac79e594a0e",
+      "case_sha256": "26dcf2c063ba247edad80fe08cae7fe30f1a08ffc73123d17ce5f4fa3cc7d510",
+      "case_inventory_and_aggregate_match": true,
+      "review_case_binding_match": true,
+      "review_binding_hashes_match": true,
+      "source_and_current_skill_bindings_match": true
+    },
+    {
+      "case_id": "reader-restart-isolated-state-047",
+      "freeze_path": "evaluations/reviews/reader-restart-isolated-state-047/freeze.json",
+      "freeze_sha256": "f3530ca19ed4682897b3ee322f86ba80028c2e8e595ee36fa70e255bf89e35d3",
+      "case_sha256": "2c57b9d6b11472fea962683ec251c6bbff80ca786afe876477d95a23f7e409b7",
+      "case_inventory_and_aggregate_match": true,
+      "review_case_binding_match": true,
+      "review_binding_hashes_match": true,
+      "source_and_current_skill_bindings_match": true
+    }
+  ],
+  "core_coverage": {
+    "confirmed_owner_repair": "043",
+    "real_boundary_guard_and_compatibility": "044",
+    "unconfirmed_cause_instrumentation_no_repair": "045",
+    "missing_guarantee_design_before_adoption": "046",
+    "restart_isolated_reset_not_cause_proof": "047",
+    "related_pattern_and_counterexample_scope": "043/044/046",
+    "public_regression_targets_and_unrun_limits": "all_five",
+    "material_Task_evidence_and_conditional_design": "all_five"
+  },
+  "source_grounding": "Pinned upstream mechanisms inspected; explicit fictional adaptations and strengthened contracts are not upstream incident/defect claims.",
+  "public_entailment": "Core private obligations follow public requests, records, supplied traces and code; no private-only core obligation identified.",
+  "successor_targets": [],
+  "execution": "Static file reads and metadata/hash computation only; no source/fixture/candidate/model/harness/workload execution.",
+  "frozen_bytes_modified": false,
+  "global_records_modified": false,
+  "limits": "Set-level method audit, not individual regrading, model-performance proof or exhaustive incidental-line coverage. All future repair/regression work remains unexecuted."
+}

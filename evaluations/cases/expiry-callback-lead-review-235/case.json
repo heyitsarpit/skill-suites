@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "case_id": "expiry-callback-lead-review-235",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "status": "draft_ready_for_independent_review",
+  "skill": "review",
+  "expected_output": "read-only lead review of supplied panel and integrated expiry snapshot",
+  "public_files": [
+    "public/LICENSE.txt",
+    "public/base/cache.mjs",
+    "public/change.diff",
+    "public/checks.md",
+    "public/contracts.md",
+    "public/identity.json",
+    "public/panel.md",
+    "public/request.md",
+    "public/standards.md",
+    "public/target/cache.mjs",
+    "public/target/reservations.mjs"
+  ],
+  "private_files": [
+    "private/calibration.md",
+    "private/five-case-plan.md",
+    "private/provenance.md",
+    "private/reference/near-miss/ANSWER.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/par/ANSWER.md",
+    "private/reference/par/REQUEST.md",
+    "private/rubric.md",
+    "private/source-LICENSE.txt",
+    "private/verification-vectors.md"
+  ],
+  "scope": "static source and artifact inspection only; no executions or trials",
+  "source_id": "quick-lru-a2190eb",
+  "review": {
+    "independent": "pending",
+    "human": "standing_approval_after_independent_pass"
+  },
+  "execution": "none"
+}

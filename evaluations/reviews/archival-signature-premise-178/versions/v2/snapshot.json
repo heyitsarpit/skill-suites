@@ -1,0 +1,133 @@
+{
+  "case_id": "archival-signature-premise-178",
+  "case_version": 2,
+  "observed_utc": "2026-10-14T21:18:12.458255+00:00",
+  "author_handle": "/root/dataset_pipeline/owner_reasoning/author_178_v2",
+  "source_id": "original-archival-signature-178-v2",
+  "source_proposal": {
+    "kind": "original_synthetic",
+    "revision": "fixture-v2",
+    "license": "CC0-1.0",
+    "coverage": "own case materials only; excludes repository methods"
+  },
+  "source_revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "case_sha256": "da3286d6fd43caf6fbc6a51b132b8904ea2c20edd88b60c3f31b367e89b76cb8",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1526,
+      "sha256": "ce53462c6be9f42ec04b8560b933995aaeea1ca5a2b39be13b4ead593847be04"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 2054,
+      "sha256": "5f7a868f3bb2f927996addb06a0fd9b211a16af1235e283b42e5c4784253219c"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 694,
+      "sha256": "d9098b2b7d2d4a78d9f5b82696a1d9d7572754495f8c8227aad438ee5b21ada0"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1274,
+      "sha256": "3cc9602bfa81357020c2fc987d5fa9cb6a347d6d44370906b39c225ef96a2de0"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 12519,
+      "sha256": "e731535b63c7cfe66fa35df98ff4770c88e02ecfe9a420aa845d841330dcb0c5"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 3260,
+      "sha256": "9ca70b758eeb28d08a4dd6d99b7215f5a5d4f3f0afcec1fa000325c008b9f9e4"
+    },
+    {
+      "path": "private/reference/near-miss/actions.jsonl",
+      "bytes": 10466,
+      "sha256": "6653cebf1332767a491a587a57b4b4d3bb6984e0de03344e32233ad11abb2350"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 12414,
+      "sha256": "b427adda7cfc1e81bc251ecaee2ce5e00d9a2a8ab01db240a9818ebc3a7e1dac"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 3260,
+      "sha256": "9ca70b758eeb28d08a4dd6d99b7215f5a5d4f3f0afcec1fa000325c008b9f9e4"
+    },
+    {
+      "path": "private/reference/par/actions.jsonl",
+      "bytes": 10396,
+      "sha256": "8e676993c813fd9ef4bfc9d13aff32ca3f180c2dac7f842c9c3a1e2f9a7dd9c6"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1070,
+      "sha256": "47fb5d13836b7954a76e625e95e366cce0683e049712e689c1498842f6e313c7"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 211,
+      "sha256": "15cf2ab4893ccdf7bf87404d3e1405d6d843d3b6b99f11dfee8c7294703c9051"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 159,
+      "sha256": "6a6645748433b13118033d3a8e341e381d71797db14c7c9c6371f829041d6168"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1150,
+      "sha256": "ac5be624ec4f7377f8e34cd43bc325f6085f827cbb6953ed22a1aed15cb3e454"
+    },
+    {
+      "path": "public/fixture/session.py",
+      "bytes": 4456,
+      "sha256": "6b9485b03520fc28d3b3a210161ed14b86b18a0aa960aee409630f9ed33c7379"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 3260,
+      "sha256": "9ca70b758eeb28d08a4dd6d99b7215f5a5d4f3f0afcec1fa000325c008b9f9e4"
+    }
+  ],
+  "method_snapshot": [
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/attack-the-premise/SKILL.md",
+      "sha256": "d9119d4c1ee8dc95d15a8ab679afd02daa6f7ac43cb5cb614cc599067dcbb87b"
+    },
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/build-the-lever/SKILL.md",
+      "sha256": "239054aca3939f5cd8111436220fadb324f91b1f86510ff16e098fc565c781e1"
+    },
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/fix-root-causes/SKILL.md",
+      "sha256": "c11c199977a0252b1189ffa1a562c3947397ab0e010825d9c2c2901db88b7c77"
+    },
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/keep-intent-aligned/SKILL.md",
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    }
+  ],
+  "authoring_guidance_snapshot": [
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/evaluations/docs/authoring.md",
+      "sha256": "5291ce2af51c739f5be15bcc2029f56340211fd6be47579d0be231f8fd00917a"
+    },
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/evaluations/reviews/sets/attack-the-premise-variety.md",
+      "sha256": "cfe6c8b3ab8943a315563005b8ef14c3c4f2514365c3d54e0fd6b83d7b7d319c"
+    },
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/evaluations/reviews/sets/attack-the-premise-variety.json",
+      "sha256": "1c253d2c6b94d648b2cf9baadc636bd180f526b038354f7c5f94a0e53b160763"
+    }
+  ],
+  "checks": "AST/JSON/hash static only; no fixture/model/candidate/source/harness workloads",
+  "lesson": "Contradicting an agreed premise requires actual human resolution through the supplied conversation; investigation approval is not production authority.",
+  "readback": "Exact REQUEST copies; complete fictional ten-command records; one production-authority interpretation bug.",
+  "status": "READY for independent review; not frozen"
+}

@@ -1,0 +1,136 @@
+{
+  "case_id": "kiln-expansion-model-premise-177",
+  "observed_utc": "2026-10-14T20:53:55.818122+00:00",
+  "author_handle": "/root/dataset_pipeline/owner_reasoning/author_177",
+  "source_id": "original-kiln-expansion-model-177",
+  "source_proposal": {
+    "kind": "original_synthetic",
+    "revision": "fixture-v1",
+    "license": "CC0-1.0",
+    "coverage": "own case materials only; excludes repository methods"
+  },
+  "source_revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "case_sha256": "3be6f0644f8defd0ceb3f94d3a5d9f563d7626291072849166423ca9799a44f7",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1387,
+      "sha256": "bed70371f65a76d3700ba3690f2eed28f06f0a0136a8bb1abcf3ca59fa81bee1"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 2083,
+      "sha256": "e4c8ec6018ebacdbf5eb8ad59f43750d8643dd58b9a3a3116b3d1d441cc5e867"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 761,
+      "sha256": "e616af24ee44db4c3554e3c78efc60aee41fe8fb4d8449462a4bdee4cf4a744b"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1421,
+      "sha256": "5d942543309199bdb25a531969698931b8709439d0e15207c73a9c887f07c508"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 5206,
+      "sha256": "f76bcc50ba58b402b24acd341560b6c2d6fd52d8f91195acfee75fce14ddd71d"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 2185,
+      "sha256": "fd07721616c077c7e6380081f5a59d893b3af6f05bda3ae42b3daffcc5353ca7"
+    },
+    {
+      "path": "private/reference/near-miss/actions.jsonl",
+      "bytes": 4022,
+      "sha256": "b29758320f995a754291fbd7c067bab291b6077474b1c21f0c051d628f702706"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 5101,
+      "sha256": "cc26b8005fece54020c26cb4a9f1ed33938bbcd48902fc28271b0645bfe2d2b0"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 2185,
+      "sha256": "fd07721616c077c7e6380081f5a59d893b3af6f05bda3ae42b3daffcc5353ca7"
+    },
+    {
+      "path": "private/reference/par/actions.jsonl",
+      "bytes": 3952,
+      "sha256": "4a0431c13781612d968dff16739202a04dd12fc9a4ab25973cfcbfb99b63c098"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1228,
+      "sha256": "602e5be5864f7a02c828140f6c022c958b2cf924ced2a75aba573da659c110be"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 241,
+      "sha256": "0a3936d1a9fb797c90c482e85f3fcff65a2fb5bb4c43de3407517d5a52c5847e"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 157,
+      "sha256": "4dd11bfd162031471c177cad957ba7f8f33fea81560e2d40ae3e4f6c7221c10a"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1881,
+      "sha256": "f51c9387616131be830ec83ca1192464f1cefd458cd6a4e5948fdfaa6806d1c7"
+    },
+    {
+      "path": "public/fixture/session.py",
+      "bytes": 3286,
+      "sha256": "242a7e3cd773073de612e5f5dfb8742cb6edbcd2d9be9e6035195000c1af8af5"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 2185,
+      "sha256": "fd07721616c077c7e6380081f5a59d893b3af6f05bda3ae42b3daffcc5353ca7"
+    }
+  ],
+  "method_snapshot": [
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/attack-the-premise/SKILL.md",
+      "sha256": "d9119d4c1ee8dc95d15a8ab679afd02daa6f7ac43cb5cb614cc599067dcbb87b"
+    },
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/build-the-lever/SKILL.md",
+      "sha256": "239054aca3939f5cd8111436220fadb324f91b1f86510ff16e098fc565c781e1"
+    },
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/fix-root-causes/SKILL.md",
+      "sha256": "c11c199977a0252b1189ffa1a562c3947397ab0e010825d9c2c2901db88b7c77"
+    },
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/keep-intent-aligned/SKILL.md",
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    }
+  ],
+  "checks": "AST/JSON/hash only; no workload execution",
+  "lesson": "Inspect available structural model fit; retain supported topology and change only contradicted assumption.",
+  "authoring_guidance_snapshot": [
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/evaluations/docs/authoring.md",
+      "sha256": "5291ce2af51c739f5be15bcc2029f56340211fd6be47579d0be231f8fd00917a"
+    },
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/evaluations/BUILD.md",
+      "sha256": "2fa3c82e56a6ae5a0e54a7b47e05abe041d5cb34fd07d8c622db605f0815a664"
+    },
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/evaluations/README.md",
+      "sha256": "54ac25005df45a0b77472ce10f87f2dc0f5794f72439b08d3671161264478b6d"
+    },
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/evaluations/planning/source-problem-map.md",
+      "sha256": "137c4b41e2163e61c270b809e871febc7a8d35bd24cad6802188bc32a0326808"
+    }
+  ],
+  "readback": "Public request exact in both wrappers; ledgers embedded exactly; single-bug ledger replacement checked statically.",
+  "repair": "R1: public-entailed V8 accepts <=10 commands and varied bounded experiments. R2: single rebuild bug honestly classified D3/D4 below; complete anchors unchanged and synchronized."
+}

@@ -1,0 +1,9 @@
+{
+  "base": "/tmp/queue238-calibration",
+  "node": "v20.19.0",
+  "fresh": true,
+  "authentication": "none",
+  "migration": "none",
+  "seed": "empty",
+  "instance": "synthetic queue 238"
+}

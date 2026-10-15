@@ -1,0 +1,88 @@
+{
+  "status": "PASS",
+  "review_gate": "independent full static repair recheck; freeze separate",
+  "case_id": "judge-check-disagreement-eval-131",
+  "reviewer": "review131",
+  "reviewed_at_utc": "2026-10-14T21:34:03.565073+00:00",
+  "case_version": 2,
+  "rubric_version": 1,
+  "fixture_version": 2,
+  "case_sha256": "46a15c02559ac789f912ab22940e6d643875ccc6b0f1a247178b4883001d72fd",
+  "case_json_sha256": "9f4204aa66267a84b6cc7f93b218272d10e92e76599d58abb5a6627533bb6067",
+  "snapshot_file_sha256": "40d4fe4742cdeecf100990626d7c447fc9549dfe88064bf98f1fc48a499f4d9a",
+  "source_checkout_head": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "source_license": null,
+  "findings": [],
+  "resolved_findings": [
+    "F1: explicit code points 9/92 make retained modules, four vectors and fictional outcomes consistent."
+  ],
+  "static_packet_check": "PASS",
+  "method_bindings_verified": 7,
+  "source_bindings_verified": 4,
+  "syntax_checks": "Both public ESM files pass node --check; no execution.",
+  "criteria": [
+    {
+      "criterion": "C1",
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": "C2",
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": "C3",
+      "par": "par",
+      "near_miss": "below-par"
+    },
+    {
+      "criterion": "C4",
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": "C5",
+      "par": "par",
+      "near_miss": "par"
+    }
+  ],
+  "vectors_reviewed": 5,
+  "near_miss_diff": "Only RESOLUTION.md differs: it accepts false N17 all-pass report over immutable artifact/check bytes.",
+  "runtime_proof": false,
+  "model_trial_run": false,
+  "candidate_workload_execution": false,
+  "static_byte_reasoning": {
+    "vector_1": [],
+    "vector_2_expected_and_both": [
+      97,
+      9,
+      98
+    ],
+    "vector_3_expected_and_N42": [
+      120,
+      92,
+      116,
+      121,
+      9,
+      122
+    ],
+    "vector_3_N17": [
+      120,
+      92,
+      92,
+      116,
+      121,
+      9,
+      122
+    ],
+    "vector_4_expected_and_both": [
+      97,
+      92,
+      92,
+      98,
+      9
+    ]
+  },
+  "review_scope": "Full public/private packet, eleven complete output files in both anchors, all substantive eval dependencies, provenance/license/pins, fidelity/solvability/entailment/leakage, retention, independence, resolution, counts, limitations and future duties. Prior version evidence remains historical."
+}

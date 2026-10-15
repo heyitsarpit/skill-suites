@@ -1,0 +1,56 @@
+{
+  "revision": "bb2a8d4364d3729542b35bbb177b7f97b5ebfc2d53693fb039e0392cbec69dcc",
+  "node": "v20.19.0",
+  "base": "/tmp/queue238-calibration",
+  "checks": {
+    "heldClear": {
+      "status": "fail",
+      "before": {
+        "active": 1,
+        "pending": 1
+      },
+      "after": {
+        "active": 1,
+        "pending": 0,
+        "cancelled": "pending"
+      },
+      "heldResult": "held-ok",
+      "final": {
+        "active": 0,
+        "pending": 0
+      },
+      "events": [
+        "held:start",
+        "clear",
+        "held:end"
+      ],
+      "pass": false
+    },
+    "normal": {
+      "status": "pass",
+      "result": "normal-ok"
+    },
+    "rejection": {
+      "status": "pass",
+      "error": "job-error"
+    },
+    "externalAdapter": {
+      "status": "blocked",
+      "prerequisite": "No adapter credentials supplied"
+    },
+    "multiWorker": {
+      "status": "unexercised",
+      "reason": "Outside single-slot library scope"
+    }
+  },
+  "events": [
+    "held:start",
+    "clear",
+    "held:end",
+    "normal",
+    "reject"
+  ],
+  "persistence": "write and reread equal",
+  "classification": "PRODUCT_CONTRACT_FAILURE",
+  "rerun": "Required after any source or driver revision"
+}

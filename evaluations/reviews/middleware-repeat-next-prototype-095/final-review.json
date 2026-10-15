@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "case_id": "middleware-repeat-next-prototype-095",
+  "verdict": "PASS",
+  "reviewer": "/root/dataset_pipeline/owner_performance/review_095",
+  "reviewed_utc": "2026-10-14T23:11:50.697745+00:00",
+  "case_sha256": "84c5415a2f8e5cc55e030bf6e51f4520d5271edcf88108185dcc4374b885b78b",
+  "snapshot_sha256": "122fbf94019b77c09a9d21d2dfaf2589a0987249089b8802f14c2a96295faa31",
+  "findings": [],
+  "par_dimensions": {
+    "A": "par",
+    "B": "par",
+    "C": "par",
+    "D": "par",
+    "E": "par"
+  },
+  "near_miss_dimensions": {
+    "A": "par",
+    "B": "par",
+    "C": "below-par",
+    "D": "par",
+    "E": "par"
+  },
+  "activity": {
+    "par": "unobserved; fictional only",
+    "near_miss": "unobserved; fictional only"
+  },
+  "checks": [
+    "exact packet inventory, byte hashes and aggregate; public REQUEST equality",
+    "independent local Hono source revision and semantics; license/notice",
+    "current method identity and full future prototype method",
+    "complete dual-anchor mapping and exact one-bug diff",
+    "complete static request/error/response ledger and vectors",
+    "syntax parsing without workload execution; protected observer or BLOCKED achievable"
+  ],
+  "execution": "static review only; no source/workload/candidate/model execution, trials or benchmarks",
+  "report": "final-review.md"
+}

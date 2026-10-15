@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "source_id": "R4",
+  "revision": "bd6068c30e9074a90c285e47912fa0b047d07597",
+  "license": "MIT",
+  "bindings": [
+    {
+      "path": "evaluation-sources/memchr/src/memmem/mod.rs",
+      "sha256": "d869159f0d0c1915d7acc42a6a4aa3c97c049ddc043e6566afeb78ad290995d1"
+    },
+    {
+      "path": "evaluation-sources/memchr/LICENSE-MIT",
+      "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f"
+    }
+  ]
+}

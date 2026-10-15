@@ -1,0 +1,42 @@
+{
+  "case_id": "queue-owner-arena-125",
+  "reviewer": "independent-review125",
+  "independent": true,
+  "reviewed_utc": "2026-10-14T20:18:15.849829+00:00",
+  "verdict": "PASS",
+  "scope": "Full independent static fidelity, solvability, rubric entailment, leakage, calibration, interface and source/method-pin review",
+  "case_sha256": "6d9014d2eff7480c8fa93ae5c61ca2939096e132cc4a02ad153c90c39efd656c",
+  "snapshot_sha256": "1d04956abd14f4a7792c565bea654565aaa43fe3d0b43bea25e5aeee704991e1",
+  "findings": [],
+  "checks": [
+    "Read AGENTS, authoring guidance, arena and all 8 retained/live substantive method dependencies.",
+    "Read complete public packet, all par artifacts/code/reports/receipts/Task, near-miss scoring change and exact tree diff.",
+    "check-packet.py PASS: exact inventory/hashes/aggregate, public/private separation, identical REQUEST copies.",
+    "Verified snapshot digest, source HEAD and 3 source bindings, complete MIT license identity, all 8 retained/live method hashes.",
+    "node --check PASS for all 9 .mjs files; no imports or workloads executed.",
+    "Statically inspected public verify/format interfaces, V1-V7 assertions and A/B/combined ownership/adoption/clearing code."
+  ],
+  "calibration": {
+    "par": {
+      "C1": "par",
+      "C2": "par",
+      "C3": "par",
+      "C4": "par",
+      "C5": "par"
+    },
+    "near_miss": {
+      "C1": "par",
+      "C2": "par",
+      "C3": "below",
+      "C4": "par",
+      "C5": "par"
+    },
+    "near_miss_diff": "Only INTEGRATION scoring-origin paragraph changes; judge scores copied without independent assessment."
+  },
+  "conditions": [
+    "PASS establishes full-method fixture/artifact readiness, not actual arena execution.",
+    "All reference dispatches, outputs and timings are explicitly fictional; future live gate requires genuine independent harness identities and command receipts.",
+    "No candidate generation, checker runtime, source tests, model trials, workloads or benchmarks ran.",
+    "New source-lock case registration remains central-coordinator work after PASS; no registration or freeze modified."
+  ]
+}

@@ -1,0 +1,11 @@
+decode.go: // Copyright 2011 The Snappy-Go Authors. All rights reserved.
+decode_amd64.s: // Copyright 2016 The Go Authors. All rights reserved.
+decode_arm64.s: // Copyright 2020 The Go Authors. All rights reserved.
+decode_asm.go: // Copyright 2016 The Snappy-Go Authors. All rights reserved.
+decode_other.go: // Copyright 2016 The Snappy-Go Authors. All rights reserved.
+encode.go: // Copyright 2011 The Snappy-Go Authors. All rights reserved.
+encode_amd64.s: // Copyright 2016 The Go Authors. All rights reserved.
+encode_arm64.s: // Copyright 2020 The Go Authors. All rights reserved.
+encode_asm.go: // Copyright 2016 The Snappy-Go Authors. All rights reserved.
+encode_other.go: // Copyright 2016 The Snappy-Go Authors. All rights reserved.
+snappy.go: // Copyright 2011 The Snappy-Go Authors. All rights reserved.

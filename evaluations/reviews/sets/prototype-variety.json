@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "prototype",
+  "audit_kind": "static_set_variety_and_core_method_coverage",
+  "verdict": "PASS",
+  "reviewed_utc": "2026-10-14T23:14:35.684609+00:00",
+  "case_ids": [
+    "queue-clear-choice-prototype-091",
+    "expiry-settled-no-experiment-prototype-092",
+    "emitter-snapshot-choice-prototype-093",
+    "decoder-reuse-inconclusive-prototype-094",
+    "middleware-repeat-next-prototype-095"
+  ],
+  "distinct_mechanisms": true,
+  "core_phases_publicly_binding": true,
+  "meaningful_outcomes": [
+    "paired_choice",
+    "no_useful_experiment",
+    "reserved_human_preference",
+    "noise_budget_inconclusive",
+    "instrument_repair",
+    "blocked_activity"
+  ],
+  "material_gaps": [],
+  "required_successors": [],
+  "optional_runtime_breadth": [
+    "visual_rendered_state_and_interaction",
+    "actual_arena_handoff_episode"
+  ],
+  "individual_regrading": false,
+  "frozen_file_hashes_verified": true,
+  "source_and_method_hashes_verified": true,
+  "review_bindings_verified": true,
+  "review_case_identities_match": true,
+  "fictional_calibration_is_observed_activity": false,
+  "execution_or_trials": false,
+  "tested_coverage_claim": false,
+  "writes": [
+    "evaluations/reviews/sets/prototype-variety.md",
+    "evaluations/reviews/sets/prototype-variety.json"
+  ],
+  "receipt": "prototype-variety.md"
+}

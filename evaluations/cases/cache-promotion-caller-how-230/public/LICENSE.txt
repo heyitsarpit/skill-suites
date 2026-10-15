@@ -1,0 +1,4 @@
+SPDX-License-Identifier: CC0-1.0
+
+The original public request, findings ledger and fixture are dedicated to the public domain.
+Upstream notices and local method files are excluded.

@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "case_id": "signed-export-diagnose-181",
+  "reviewer": "/root/dataset_pipeline/owner_reasoning/reviewer_181",
+  "review_handle": "/root/dataset_pipeline/owner_reasoning/reviewer_181",
+  "reviewed_at_utc": "2026-10-14T21:33:40.876559+00:00",
+  "verdict": "pass",
+  "blocking_findings": [],
+  "nonblocking_findings": [],
+  "case_sha256": "5512ee2b133f20371af53693db64a2bb26f1623f384fe5431e3fefb6b9340aab",
+  "snapshot_sha256": "8555c14bf7494b9b161d134ce30888ad74f233d28ba360be994431b1e27eb621",
+  "method_revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "reviewed_source_hashes": {
+    "AGENTS.md": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be",
+    "diagnose/SKILL.md": "0f4acec3bf05f64eb5de91a6e243505d5e3557ae5831284a3f42dd2c59bd2787",
+    "diagnose/references/captured-artifacts.md": "dc4536130d677a71f1972db64e6c576732d1a31f22bf8382afe2c3fb6dbfe315",
+    "fix-root-causes/SKILL.md": "c11c199977a0252b1189ffa1a562c3947397ab0e010825d9c2c2901db88b7c77",
+    "how/references/explorer-prompt.md": "b2d7ee2e48f43cb37be0fd4cdba29bfa5a7f537454606baaa1b0a3691f4a8534",
+    "why/references/source-playbook.md": "d80e17a66866c06c41c19a9d3079e3a9f2ccd8031a642306f956ff0397a4498e",
+    "keep-intent-aligned/SKILL.md": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae",
+    "evaluations/docs/authoring.md": "c84ea9c80edb2eefc84eb8d45262bb50e3c05c96adb79ae9af2881af28acd9e0",
+    "evaluations/README.md": "edaff5f102047399089e1b5be6e97fec63e8d8fbdec106f60660f1dc410b6329",
+    "evaluations/cases/backreference-copy-diagnose-009/public/request.md": "46ad1c0fbbced6ceeeeb7b68a8a9fbf57a18e0c16d3da606b01bcef46cd42cb9",
+    "evaluations/cases/lease-refresh-diagnose-179/public/request.md": "778f4467f944038dae83de2f33040918b1cee17ef1461ba18f8eeb44121b0aeb",
+    "evaluations/cases/watcher-checkpoint-diagnose-180/public/request.md": "488d0b4ad09fea4236c468c56f99b31816e473a8720ae4040e17a5d8869e023d"
+  },
+  "scope": "Full independent substantive static review; syntax, JSON and hash checks only. No fixture command, consumer workload, candidate or model trial.",
+  "gates": {
+    "fidelity": "pass",
+    "solvability": "pass",
+    "public_entailment": "pass",
+    "rubric": "pass",
+    "calibration": "pass",
+    "valid_alternatives": "pass",
+    "license": "pass",
+    "leakage": "pass",
+    "artifact_variety": "pass",
+    "snapshot_identity": "pass",
+    "syntax": "pass"
+  },
+  "criterion_scores": {
+    "par": [
+      "par",
+      "par",
+      "par",
+      "par",
+      "par"
+    ],
+    "near_miss": [
+      "par",
+      "par",
+      "par",
+      "below",
+      "par"
+    ]
+  },
+  "binding_aggregation": "Every C1-C5 must independently reach par; no compensation.",
+  "source_facts": [
+    "Original synthetic CC0 construction; dedication excludes referenced repository methods and later service code.",
+    "Setup selects baseline/existing-fix, writes approved/null, and checks the ownership marker and allowed inventory.",
+    "Inspect/capability report a literal unavailable signer adapter; both modes share this missing capability.",
+    "Export emits blocked and exit 3 without persistence; there is no installed signer or executable baseline/fix signing behavior.",
+    "Cleanup deletes only marker/state.json and removes the empty marked state directory.",
+    "Static source proves neither reported success-without-export nor proposed waiting efficacy."
+  ],
+  "checks": {
+    "packet_guard": "PASS exact 16-file packet identity and public/private paths, including identical reference REQUEST copies",
+    "syntax": "node --check passed without running any fixture command",
+    "json_hashes": "All case JSON parses; all method/source bindings independently match current bytes; skills HEAD equals method pin",
+    "anchor_diff": "Only status changes from blocked by missing capability to not reproduced within budget"
+  },
+  "limits": [
+    "Complete par observations and host values are fictional calibration, never executed receipts.",
+    "Actual future adherence requires all reachable baseline/r1 setup and inspection, recorded predictions and results, environment/source identity, retained evidence and cleanup.",
+    "Incident reproduction, causal mechanism and signed repair efficacy remain blocked; owned export authority exists but required capability does not.",
+    "Only final-review.md/json written; no freezes, globals, case changes, settings, skills, commits or workloads."
+  ]
+}

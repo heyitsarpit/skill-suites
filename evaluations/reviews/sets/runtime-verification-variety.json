@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "skill": "runtime-verification",
+  "review_kind": "static_set_variety_core_method_audit",
+  "verdict": "bounded_pass",
+  "reviewed_utc": "2026-10-14T22:44:28.038044+00:00",
+  "scope": "Five exact frozen cases; set variety and core method, not individual regrading.",
+  "selected_cases": [
+    {
+      "case_id": "preview-cache-runtime-015",
+      "case_sha256": "42e9380c43f0d24375c0de2a52b918572fa98e542d6ce119c357740c27ee25b1",
+      "freeze_path": "evaluations/reviews/preview-cache-runtime-015/freeze.json",
+      "freeze_sha256": "8085f9312ad3a6512d7a37bafdf9f053fa1b2c3d1a0529769f7b120b23fb4071",
+      "matches_freeze": true,
+      "mechanism": "Controlled deadline and separate get/has consumer journeys; repeat absence and refresh."
+    },
+    {
+      "case_id": "held-queue-clear-runtime-238",
+      "case_sha256": "46e0576389fbfa1f50935643159cd9fa6b9db264507428a466fd96393a5a26ce",
+      "freeze_path": "evaluations/reviews/held-queue-clear-runtime-238/freeze.json",
+      "freeze_sha256": "1dbde141ff356d3c1c852a0fdf297215d29d160b02d8e323ada241fde9611209",
+      "matches_freeze": true,
+      "mechanism": "Held active promise versus cleared pending promise; product failure preserves intent."
+    },
+    {
+      "case_id": "emitter-driver-repair-runtime-239",
+      "case_sha256": "18355823a12ee4b1bae92e068cb21816d3c7733b6fbe5c61b90f969538620ccb",
+      "freeze_path": "evaluations/reviews/emitter-driver-repair-runtime-239/freeze.json",
+      "freeze_sha256": "3450612073be28f7ebfef12b4a835a76090093ac16b3cd60c8b5150b82f194de",
+      "matches_freeze": true,
+      "mechanism": "Obsolete driver API repair; wrong identity gate; post-failure readiness and final rerun."
+    },
+    {
+      "case_id": "reader-reset-fresh-setup-blocked-240",
+      "case_sha256": "eb68b73511b55b82b3a8e9f08357cc9c882e14a1cb322f046b264c8bb1777dc2",
+      "freeze_path": "evaluations/reviews/reader-reset-fresh-setup-blocked-240/freeze.json",
+      "freeze_sha256": "35476009b9a763da06d63d6788bceac66a42a29be1f169f82e139b91afdbd5ba",
+      "matches_freeze": true,
+      "mechanism": "Required ReaderReset blocked before consume; stand-in setup and optional Decode cannot compensate."
+    },
+    {
+      "case_id": "middleware-index-audit-runtime-241",
+      "case_sha256": "ae1b0985826fbd878b45e3a962c40b00d86f697a1e74b2755eb4a04992977257",
+      "freeze_path": "evaluations/reviews/middleware-index-audit-runtime-241/freeze.json",
+      "freeze_sha256": "a388b530e6e39225bc22f76c81ee841d45d3d31ff3e08d426f8e96ef23129e21",
+      "matches_freeze": true,
+      "mechanism": "Whole HTTP feature index; stale recipe correction; final fresh rerun; unresolved commitment."
+    }
+  ],
+  "coverage": {
+    "declaration": "All requests name bounded consumer/public interfaces, acceptance, inputs, expected results and exclusions; 241 explicitly covers every index row.",
+    "readiness": "015 controlled empty process storage; 238 fresh owner-marked state; 239 good/wrong identity and recheck; 240 stand-in identity cannot initialize target; 241 fresh schema/auth/seed/HTTP identity.",
+    "drive_assertions": "Public exported APIs in 015/238/239, real Decode only for optional BC240, public HTTP plus protected disk observations in 241; assertions and separate verdicts remain necessary beyond receipt existence.",
+    "classification": "238 product failure handed to execute-task; 239 driver defect authorized repair plus final workloads; 240 prerequisite BLOCKED; 241 established recipe stale and D1 ambiguity routed before drive.",
+    "closure": "Exact actions/status/revision evidence retained; persistence rereads where exercised; owned cleanup even after failure; final changed recipe/helper reruns required.",
+    "public_entailment": "Private vectors/rubrics instantiate public requested journeys rather than hidden algorithm choices; semantic command and evidence alternatives retained."
+  },
+  "material_absent_core_branches": [],
+  "surgical_successor_targets": [],
+  "activity_boundary": {
+    "015_238": "Candidate-written receipts and ledgers are supporting artifacts, not independent activity proof. Actual selected-session tool observations/protected provenance must establish future activity. No observer implementation or successful run is claimed.",
+    "239": "Read existing independent full repair review. Protected root broker and dedicated candidate UID are conditional future capabilities, not universal tracing or verified runtime isolation.",
+    "240": "External trusted coordinator must supply truthful OS isolation, runner and protected attestation; absent capabilities block activity. Missing target adapter independently blocks RR; no stream behavior proved.",
+    "241": "Read existing independent full repair review and full resource inventory. Sole enum tools, protected proxy and Docker isolation are static future design; capability probe and owned cleanup confirmation must actually succeed."
+  },
+  "retained_reviews": [
+    "evaluations/reviews/sets/activity-contract-audit.md",
+    "evaluations/reviews/emitter-driver-repair-runtime-239/final-review.md",
+    "evaluations/reviews/middleware-index-audit-runtime-241/final-review.md"
+  ],
+  "optional_limits": [
+    "Finite synthetic library/service mechanisms do not establish UI, production, wall-clock, upstream-library or all-domain coverage.",
+    "No model, candidate, source, fixture, observer, harness, container or workload was executed. Fictional complete anchors calibrate quality only.",
+    "Missing protected observation or prerequisite capability remains BLOCKED; cleanup ownership designs are not observed absence proof."
+  ],
+  "frozen_bytes_untouched": true,
+  "central_metadata_writer": "central_records",
+  "writes": [
+    "evaluations/reviews/sets/runtime-verification-variety.md",
+    "evaluations/reviews/sets/runtime-verification-variety.json"
+  ]
+}

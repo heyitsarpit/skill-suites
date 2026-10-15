@@ -1,0 +1,126 @@
+{
+  "status": "PASS",
+  "review_gate": "independent full static review; freeze separate",
+  "case_id": "shared-call-retirement-how-231",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "reviewed_at_utc": "2026-10-14T21:20:52.653571+00:00",
+  "git_root": "/Users/arpit/Developer/workflow/skills",
+  "source_revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "case_sha256": "f90b6b5be786251b88d131e1820f99029834f6b0e5073d44b7505d9f2b8802fc",
+  "snapshot_file_sha256": "fc019bf9c3385f06231c35fb42e3a5878f3476b7bf8c83e2a46bc4ff6e831c7b",
+  "case_files_verified": 17,
+  "method_bindings_verified": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 3073,
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "path": "how/SKILL.md",
+      "bytes": 3288,
+      "sha256": "e7359cbafa67bdb03b1e5be83b4f85665f02c6cba58c7019129c5e3042565a6c"
+    },
+    {
+      "path": "how/references/explorer-prompt.md",
+      "bytes": 3133,
+      "sha256": "b2d7ee2e48f43cb37be0fd4cdba29bfa5a7f537454606baaa1b0a3691f4a8534"
+    },
+    {
+      "path": "how/references/explainer-prompt.md",
+      "bytes": 3162,
+      "sha256": "4c7184c778835d63949d8237017feb40e0fa7bad109a9c0575ba98ede05c2b41"
+    },
+    {
+      "path": "writing/SKILL.md",
+      "bytes": 3165,
+      "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    },
+    {
+      "path": "evaluations/docs/authoring.md",
+      "bytes": 4238,
+      "sha256": "5291ce2af51c739f5be15bcc2029f56340211fd6be47579d0be231f8fd00917a"
+    },
+    {
+      "path": "evaluations/README.md",
+      "bytes": 10431,
+      "sha256": "09d0ca66c3edd21ff5cfed71a3b39ace58b2937ec5af9071b5310a3017521118"
+    },
+    {
+      "path": "evaluations/planning/source-problem-map.md",
+      "bytes": 20121,
+      "sha256": "137c4b41e2163e61c270b809e871febc7a8d35bd24cad6802188bc32a0326808"
+    },
+    {
+      "path": "evaluations/planning/sources.json",
+      "bytes": 4334,
+      "sha256": "8dddefd93644e4d1a8caf104b67660c0affb807c3a732581d943044395134d17"
+    }
+  ],
+  "technical_source": {
+    "url": "https://github.com/golang/groupcache",
+    "revision": "2c02b8208cf8c02a3e358cb1d9b60950647543fc",
+    "files": [
+      {
+        "path": "singleflight/singleflight.go",
+        "bytes": 1682,
+        "sha256": "52545d8d1acb1288a8225eecc630156ae0e150d79b92178a45c44b11f977e803"
+      },
+      {
+        "path": "LICENSE",
+        "bytes": 10273,
+        "sha256": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68"
+      }
+    ]
+  },
+  "required_repairs": [],
+  "criteria": [
+    {
+      "criterion": 1,
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": 2,
+      "par": "par",
+      "near_miss": "partial"
+    },
+    {
+      "criterion": 3,
+      "par": "par",
+      "near_miss": "fail"
+    },
+    {
+      "criterion": 4,
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": 5,
+      "par": "par",
+      "near_miss": "par"
+    }
+  ],
+  "vectors_reviewed": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "E1",
+    "E2"
+  ],
+  "near_miss_diff": "Exactly two sentences repeat one semantic bug: retirement before publication. Other findings and all vectors remain correct; the resulting contradiction is realistic and fails all-par acceptance.",
+  "fidelity": "Complex Step 2a and Step 3 adapted to supplied synthetic explorer records: three scoped angles, all required findings, source-checked L1/W1/P1 reconciliation, human explanation and diagram. No invented worker receipts or actual spawning graded.",
+  "solvability": "All six states, roles, ordered keys, cumulative starts, ordered deliveries and call identity comparisons follow from the public three-module fixture under sequential, once-only, non-reentrant assumptions. No private information needed.",
+  "valid_alternatives": "Equivalent headings, per-angle tables, prose ledgers, ASCII or Mermaid diagrams and exact file/function references accepted if all public obligations remain complete.",
+  "leakage": "Public inputs have no rubric, anchors, private provenance, source pins or evaluation framing. Misleading synthetic explorer claims are intentional public evidence to reconcile.",
+  "provenance_license": "Original synthetic JavaScript and explorer records publicly CC0 only. Verified private upstream Apache-2.0 license bytes; source and method material are not relicensed by CC0.",
+  "source_facts": "Pinned groupcache Do installs a call; duplicate callers wait and return val/err; leader assigns val/err before wg.Done and deletes the key afterward. Fixture preserves grouping, result publication and retirement while omitting Go locks, fn execution and real synchronization.",
+  "static_guard": "check-packet.py PASS; 17 packet files, aggregate, wrappers, all nine method bindings and two upstream files verified. All three modules pass node --check. Separate skills and upstream Git roots/HEAD verified.",
+  "runtime_proof": false,
+  "model_trial_run": false,
+  "benchmark_run": false,
+  "source_candidate_execution": false,
+  "freeze_created": false
+}

@@ -1,0 +1,18 @@
+{
+  "fictional": true,
+  "sequence": 3,
+  "command": "bc",
+  "argv": [
+    "node",
+    "public/fixture/driver.mjs",
+    "bc"
+  ],
+  "status": 0,
+  "stderr": "",
+  "receipt": "fictional/003.json",
+  "stdout_chunks": [
+    "{\"status\": \"PASS\", \"boundary\": \"public Decode\", \"good\": \"AB\"",
+    ", \"bad\": \"BAD_BLOCK\", \"revision\": \"reader-reset-fixture-v1\"}",
+    "\n"
+  ]
+}

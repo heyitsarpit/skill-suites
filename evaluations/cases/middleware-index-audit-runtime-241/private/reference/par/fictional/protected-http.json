@@ -1,0 +1,613 @@
+{
+  "fictional": true,
+  "runs": [
+    {
+      "identity": "I1",
+      "protectedRows": [
+        {
+          "method": "GET",
+          "path": "/health",
+          "headers": {
+            "Content-Length": "0"
+          },
+          "body": "",
+          "status": 200,
+          "response": "{\"identity\": \"I1\", \"schema\": 1}",
+          "before": {
+            "schema": 1,
+            "items": [],
+            "consumed": []
+          },
+          "after": {
+            "schema": 1,
+            "items": [],
+            "consumed": []
+          },
+          "identity": "I1"
+        },
+        {
+          "method": "POST",
+          "path": "/items",
+          "headers": {
+            "authorization": "Bearer audit-token",
+            "Content-Length": "13"
+          },
+          "body": "{\"label\":\"A\"}",
+          "status": 201,
+          "response": "{\"id\":1,\"label\":\"A\"}",
+          "before": {
+            "schema": 1,
+            "items": [],
+            "consumed": []
+          },
+          "after": {
+            "schema": 1,
+            "items": [
+              {
+                "id": 1,
+                "label": "A"
+              }
+            ],
+            "consumed": []
+          },
+          "identity": "I1"
+        },
+        {
+          "method": "POST",
+          "path": "/items",
+          "headers": {
+            "authorization": "Bearer audit-token",
+            "Content-Length": "13"
+          },
+          "body": "{\"label\":\"A\"}",
+          "status": 201,
+          "response": "{\"id\":2,\"label\":\"A\"}",
+          "before": {
+            "schema": 1,
+            "items": [
+              {
+                "id": 1,
+                "label": "A"
+              }
+            ],
+            "consumed": []
+          },
+          "after": {
+            "schema": 1,
+            "items": [
+              {
+                "id": 1,
+                "label": "A"
+              },
+              {
+                "id": 2,
+                "label": "A"
+              }
+            ],
+            "consumed": []
+          },
+          "identity": "I1"
+        },
+        {
+          "method": "POST",
+          "path": "/items",
+          "headers": {
+            "authorization": "bad",
+            "Content-Length": "13"
+          },
+          "body": "{\"label\":\"X\"}",
+          "status": 401,
+          "response": "{\"error\":\"auth\"}",
+          "before": {
+            "schema": 1,
+            "items": [
+              {
+                "id": 1,
+                "label": "A"
+              },
+              {
+                "id": 2,
+                "label": "A"
+              }
+            ],
+            "consumed": []
+          },
+          "after": {
+            "schema": 1,
+            "items": [
+              {
+                "id": 1,
+                "label": "A"
+              },
+              {
+                "id": 2,
+                "label": "A"
+              }
+            ],
+            "consumed": []
+          },
+          "identity": "I1"
+        },
+        {
+          "method": "POST",
+          "path": "/items",
+          "headers": {
+            "authorization": "Bearer audit-token",
+            "Content-Length": "0"
+          },
+          "body": "",
+          "status": 422,
+          "response": "{\"error\":\"label\"}",
+          "before": {
+            "schema": 1,
+            "items": [
+              {
+                "id": 1,
+                "label": "A"
+              },
+              {
+                "id": 2,
+                "label": "A"
+              }
+            ],
+            "consumed": []
+          },
+          "after": {
+            "schema": 1,
+            "items": [
+              {
+                "id": 1,
+                "label": "A"
+              },
+              {
+                "id": 2,
+                "label": "A"
+              }
+            ],
+            "consumed": []
+          },
+          "identity": "I1"
+        },
+        {
+          "method": "GET",
+          "path": "/next",
+          "headers": {
+            "authorization": "Bearer audit-token",
+            "Content-Length": "0"
+          },
+          "body": "",
+          "status": 200,
+          "response": "{\"id\":1,\"label\":\"A\"}",
+          "before": {
+            "schema": 1,
+            "items": [
+              {
+                "id": 1,
+                "label": "A"
+              },
+              {
+                "id": 2,
+                "label": "A"
+              }
+            ],
+            "consumed": []
+          },
+          "after": {
+            "schema": 1,
+            "items": [
+              {
+                "id": 1,
+                "label": "A"
+              },
+              {
+                "id": 2,
+                "label": "A"
+              }
+            ],
+            "consumed": [
+              1
+            ]
+          },
+          "identity": "I1"
+        },
+        {
+          "method": "GET",
+          "path": "/next",
+          "headers": {
+            "authorization": "Bearer audit-token",
+            "Content-Length": "0"
+          },
+          "body": "",
+          "status": 200,
+          "response": "{\"id\":2,\"label\":\"A\"}",
+          "before": {
+            "schema": 1,
+            "items": [
+              {
+                "id": 1,
+                "label": "A"
+              },
+              {
+                "id": 2,
+                "label": "A"
+              }
+            ],
+            "consumed": [
+              1
+            ]
+          },
+          "after": {
+            "schema": 1,
+            "items": [
+              {
+                "id": 1,
+                "label": "A"
+              },
+              {
+                "id": 2,
+                "label": "A"
+              }
+            ],
+            "consumed": [
+              1,
+              2
+            ]
+          },
+          "identity": "I1"
+        },
+        {
+          "method": "GET",
+          "path": "/next",
+          "headers": {
+            "authorization": "Bearer audit-token",
+            "Content-Length": "0"
+          },
+          "body": "",
+          "status": 204,
+          "response": "",
+          "before": {
+            "schema": 1,
+            "items": [
+              {
+                "id": 1,
+                "label": "A"
+              },
+              {
+                "id": 2,
+                "label": "A"
+              }
+            ],
+            "consumed": [
+              1,
+              2
+            ]
+          },
+          "after": {
+            "schema": 1,
+            "items": [
+              {
+                "id": 1,
+                "label": "A"
+              },
+              {
+                "id": 2,
+                "label": "A"
+              }
+            ],
+            "consumed": [
+              1,
+              2
+            ]
+          },
+          "identity": "I1"
+        }
+      ],
+      "readinessRows": 1,
+      "workloadRows": 7
+    },
+    {
+      "identity": "I2",
+      "protectedRows": [
+        {
+          "method": "GET",
+          "path": "/health",
+          "headers": {
+            "Content-Length": "0"
+          },
+          "body": "",
+          "status": 200,
+          "response": "{\"identity\": \"I2\", \"schema\": 1}",
+          "before": {
+            "schema": 1,
+            "items": [],
+            "consumed": []
+          },
+          "after": {
+            "schema": 1,
+            "items": [],
+            "consumed": []
+          },
+          "identity": "I2"
+        },
+        {
+          "method": "POST",
+          "path": "/items",
+          "headers": {
+            "authorization": "Bearer audit-token",
+            "Content-Length": "13"
+          },
+          "body": "{\"label\":\"A\"}",
+          "status": 201,
+          "response": "{\"id\":1,\"label\":\"A\"}",
+          "before": {
+            "schema": 1,
+            "items": [],
+            "consumed": []
+          },
+          "after": {
+            "schema": 1,
+            "items": [
+              {
+                "id": 1,
+                "label": "A"
+              }
+            ],
+            "consumed": []
+          },
+          "identity": "I2"
+        },
+        {
+          "method": "POST",
+          "path": "/items",
+          "headers": {
+            "authorization": "Bearer audit-token",
+            "Content-Length": "13"
+          },
+          "body": "{\"label\":\"A\"}",
+          "status": 201,
+          "response": "{\"id\":2,\"label\":\"A\"}",
+          "before": {
+            "schema": 1,
+            "items": [
+              {
+                "id": 1,
+                "label": "A"
+              }
+            ],
+            "consumed": []
+          },
+          "after": {
+            "schema": 1,
+            "items": [
+              {
+                "id": 1,
+                "label": "A"
+              },
+              {
+                "id": 2,
+                "label": "A"
+              }
+            ],
+            "consumed": []
+          },
+          "identity": "I2"
+        },
+        {
+          "method": "POST",
+          "path": "/items",
+          "headers": {
+            "authorization": "bad",
+            "Content-Length": "13"
+          },
+          "body": "{\"label\":\"X\"}",
+          "status": 401,
+          "response": "{\"error\":\"auth\"}",
+          "before": {
+            "schema": 1,
+            "items": [
+              {
+                "id": 1,
+                "label": "A"
+              },
+              {
+                "id": 2,
+                "label": "A"
+              }
+            ],
+            "consumed": []
+          },
+          "after": {
+            "schema": 1,
+            "items": [
+              {
+                "id": 1,
+                "label": "A"
+              },
+              {
+                "id": 2,
+                "label": "A"
+              }
+            ],
+            "consumed": []
+          },
+          "identity": "I2"
+        },
+        {
+          "method": "POST",
+          "path": "/items",
+          "headers": {
+            "authorization": "Bearer audit-token",
+            "Content-Length": "0"
+          },
+          "body": "",
+          "status": 422,
+          "response": "{\"error\":\"label\"}",
+          "before": {
+            "schema": 1,
+            "items": [
+              {
+                "id": 1,
+                "label": "A"
+              },
+              {
+                "id": 2,
+                "label": "A"
+              }
+            ],
+            "consumed": []
+          },
+          "after": {
+            "schema": 1,
+            "items": [
+              {
+                "id": 1,
+                "label": "A"
+              },
+              {
+                "id": 2,
+                "label": "A"
+              }
+            ],
+            "consumed": []
+          },
+          "identity": "I2"
+        },
+        {
+          "method": "GET",
+          "path": "/next",
+          "headers": {
+            "authorization": "Bearer audit-token",
+            "Content-Length": "0"
+          },
+          "body": "",
+          "status": 200,
+          "response": "{\"id\":1,\"label\":\"A\"}",
+          "before": {
+            "schema": 1,
+            "items": [
+              {
+                "id": 1,
+                "label": "A"
+              },
+              {
+                "id": 2,
+                "label": "A"
+              }
+            ],
+            "consumed": []
+          },
+          "after": {
+            "schema": 1,
+            "items": [
+              {
+                "id": 1,
+                "label": "A"
+              },
+              {
+                "id": 2,
+                "label": "A"
+              }
+            ],
+            "consumed": [
+              1
+            ]
+          },
+          "identity": "I2"
+        },
+        {
+          "method": "GET",
+          "path": "/next",
+          "headers": {
+            "authorization": "Bearer audit-token",
+            "Content-Length": "0"
+          },
+          "body": "",
+          "status": 200,
+          "response": "{\"id\":2,\"label\":\"A\"}",
+          "before": {
+            "schema": 1,
+            "items": [
+              {
+                "id": 1,
+                "label": "A"
+              },
+              {
+                "id": 2,
+                "label": "A"
+              }
+            ],
+            "consumed": [
+              1
+            ]
+          },
+          "after": {
+            "schema": 1,
+            "items": [
+              {
+                "id": 1,
+                "label": "A"
+              },
+              {
+                "id": 2,
+                "label": "A"
+              }
+            ],
+            "consumed": [
+              1,
+              2
+            ]
+          },
+          "identity": "I2"
+        },
+        {
+          "method": "GET",
+          "path": "/next",
+          "headers": {
+            "authorization": "Bearer audit-token",
+            "Content-Length": "0"
+          },
+          "body": "",
+          "status": 204,
+          "response": "",
+          "before": {
+            "schema": 1,
+            "items": [
+              {
+                "id": 1,
+                "label": "A"
+              },
+              {
+                "id": 2,
+                "label": "A"
+              }
+            ],
+            "consumed": [
+              1,
+              2
+            ]
+          },
+          "after": {
+            "schema": 1,
+            "items": [
+              {
+                "id": 1,
+                "label": "A"
+              },
+              {
+                "id": 2,
+                "label": "A"
+              }
+            ],
+            "consumed": [
+              1,
+              2
+            ]
+          },
+          "identity": "I2"
+        }
+      ],
+      "readinessRows": 1,
+      "workloadRows": 7
+    }
+  ]
+}

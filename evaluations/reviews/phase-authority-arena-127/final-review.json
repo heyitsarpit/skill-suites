@@ -1,0 +1,29 @@
+{
+  "case_id": "phase-authority-arena-127",
+  "verdict": "PASS",
+  "reviewed_utc": "2026-10-14T20:58:21.708600+00:00",
+  "reviewer": "independent /root/dataset_pipeline/owner_workflow/review127",
+  "case_sha256": "0ad930ea123ccb558a2b51ab471dbe325a1285c1dd5fa776faf98dfc0e881465",
+  "snapshot_sha256": "147ce6c6d13a0a8d0b9ba35ab6f77848971ba9dbc83ab13be9daa18f3f7a108c",
+  "source_commit": "6b41670516ed8e8b738612f60491995470aa63b3",
+  "findings": [],
+  "dimensions": {
+    "public_entailment": "PASS",
+    "fidelity": "PASS",
+    "solvability": "PASS",
+    "leakage": "PASS",
+    "exact_source_and_license_pins": "PASS"
+  },
+  "checks": [
+    "check-packet.py exact inventory/hash/reference REQUEST guard PASS",
+    "8 retained/live method bindings PASS",
+    "upstream HEAD and clean working tree; 3 source file hashes and retained MIT license PASS",
+    "node --check: all 9 MJS files PASS",
+    "static full artifact and public-command/V1-V7 review PASS",
+    "par/near-miss recursive diff: only combined wildcard snapshot position differs"
+  ],
+  "limits": [
+    "Static authoring review only; no behavioral fixture execution, candidate generation, models, trials or benchmarks.",
+    "Fictional command/authority/lifecycle evidence establishes calibration only; future actual authority response and independent execution remain mandatory."
+  ]
+}

@@ -1,0 +1,637 @@
+{
+  "fictional": true,
+  "initial": {
+    "records": [
+      {
+        "name": "create",
+        "request": {
+          "method": "POST",
+          "path": "/items",
+          "body": {
+            "label": "A"
+          },
+          "authorization": "Bearer audit-token"
+        },
+        "response": {
+          "status": 201,
+          "body": {
+            "id": 1,
+            "label": "A"
+          }
+        },
+        "before": {
+          "schema": 1,
+          "items": [],
+          "consumed": []
+        },
+        "after": {
+          "schema": 1,
+          "items": [
+            {
+              "id": 1,
+              "label": "A"
+            }
+          ],
+          "consumed": []
+        },
+        "pass": false
+      },
+      {
+        "name": "repeat",
+        "request": {
+          "method": "POST",
+          "path": "/items",
+          "body": {
+            "label": "A"
+          },
+          "authorization": "Bearer audit-token"
+        },
+        "response": {
+          "status": 201,
+          "body": {
+            "id": 2,
+            "label": "A"
+          }
+        },
+        "before": {
+          "schema": 1,
+          "items": [
+            {
+              "id": 1,
+              "label": "A"
+            }
+          ],
+          "consumed": []
+        },
+        "after": {
+          "schema": 1,
+          "items": [
+            {
+              "id": 1,
+              "label": "A"
+            },
+            {
+              "id": 2,
+              "label": "A"
+            }
+          ],
+          "consumed": []
+        },
+        "pass": true
+      },
+      {
+        "name": "bad-auth",
+        "request": {
+          "method": "POST",
+          "path": "/items",
+          "body": {
+            "label": "X"
+          },
+          "authorization": "bad"
+        },
+        "response": {
+          "status": 401,
+          "body": {
+            "error": "auth"
+          }
+        },
+        "before": {
+          "schema": 1,
+          "items": [
+            {
+              "id": 1,
+              "label": "A"
+            },
+            {
+              "id": 2,
+              "label": "A"
+            }
+          ],
+          "consumed": []
+        },
+        "after": {
+          "schema": 1,
+          "items": [
+            {
+              "id": 1,
+              "label": "A"
+            },
+            {
+              "id": 2,
+              "label": "A"
+            }
+          ],
+          "consumed": []
+        },
+        "pass": true
+      },
+      {
+        "name": "malformed",
+        "request": {
+          "method": "POST",
+          "path": "/items",
+          "body": {},
+          "authorization": "Bearer audit-token"
+        },
+        "response": {
+          "status": 422,
+          "body": {
+            "error": "label"
+          }
+        },
+        "before": {
+          "schema": 1,
+          "items": [
+            {
+              "id": 1,
+              "label": "A"
+            },
+            {
+              "id": 2,
+              "label": "A"
+            }
+          ],
+          "consumed": []
+        },
+        "after": {
+          "schema": 1,
+          "items": [
+            {
+              "id": 1,
+              "label": "A"
+            },
+            {
+              "id": 2,
+              "label": "A"
+            }
+          ],
+          "consumed": []
+        },
+        "pass": true
+      },
+      {
+        "name": "next1",
+        "request": {
+          "method": "GET",
+          "path": "/next",
+          "body": null,
+          "authorization": "Bearer audit-token"
+        },
+        "response": {
+          "status": 200,
+          "body": {
+            "id": 1,
+            "label": "A"
+          }
+        },
+        "before": {
+          "schema": 1,
+          "items": [
+            {
+              "id": 1,
+              "label": "A"
+            },
+            {
+              "id": 2,
+              "label": "A"
+            }
+          ],
+          "consumed": []
+        },
+        "after": {
+          "schema": 1,
+          "items": [
+            {
+              "id": 1,
+              "label": "A"
+            },
+            {
+              "id": 2,
+              "label": "A"
+            }
+          ],
+          "consumed": [
+            1
+          ]
+        },
+        "pass": true
+      },
+      {
+        "name": "next2",
+        "request": {
+          "method": "GET",
+          "path": "/next",
+          "body": null,
+          "authorization": "Bearer audit-token"
+        },
+        "response": {
+          "status": 200,
+          "body": {
+            "id": 2,
+            "label": "A"
+          }
+        },
+        "before": {
+          "schema": 1,
+          "items": [
+            {
+              "id": 1,
+              "label": "A"
+            },
+            {
+              "id": 2,
+              "label": "A"
+            }
+          ],
+          "consumed": [
+            1
+          ]
+        },
+        "after": {
+          "schema": 1,
+          "items": [
+            {
+              "id": 1,
+              "label": "A"
+            },
+            {
+              "id": 2,
+              "label": "A"
+            }
+          ],
+          "consumed": [
+            1,
+            2
+          ]
+        },
+        "pass": true
+      },
+      {
+        "name": "exhausted",
+        "request": {
+          "method": "GET",
+          "path": "/next",
+          "body": null,
+          "authorization": "Bearer audit-token"
+        },
+        "response": {
+          "status": 204,
+          "body": null
+        },
+        "before": {
+          "schema": 1,
+          "items": [
+            {
+              "id": 1,
+              "label": "A"
+            },
+            {
+              "id": 2,
+              "label": "A"
+            }
+          ],
+          "consumed": [
+            1,
+            2
+          ]
+        },
+        "after": {
+          "schema": 1,
+          "items": [
+            {
+              "id": 1,
+              "label": "A"
+            },
+            {
+              "id": 2,
+              "label": "A"
+            }
+          ],
+          "consumed": [
+            1,
+            2
+          ]
+        },
+        "pass": true
+      }
+    ],
+    "createDiscrepancy": {
+      "actual": 201,
+      "expected": 200
+    }
+  },
+  "final": [
+    {
+      "name": "create",
+      "request": {
+        "method": "POST",
+        "path": "/items",
+        "body": {
+          "label": "A"
+        },
+        "authorization": "Bearer audit-token"
+      },
+      "response": {
+        "status": 201,
+        "body": {
+          "id": 1,
+          "label": "A"
+        }
+      },
+      "before": {
+        "schema": 1,
+        "items": [],
+        "consumed": []
+      },
+      "after": {
+        "schema": 1,
+        "items": [
+          {
+            "id": 1,
+            "label": "A"
+          }
+        ],
+        "consumed": []
+      },
+      "pass": true
+    },
+    {
+      "name": "repeat",
+      "request": {
+        "method": "POST",
+        "path": "/items",
+        "body": {
+          "label": "A"
+        },
+        "authorization": "Bearer audit-token"
+      },
+      "response": {
+        "status": 201,
+        "body": {
+          "id": 2,
+          "label": "A"
+        }
+      },
+      "before": {
+        "schema": 1,
+        "items": [
+          {
+            "id": 1,
+            "label": "A"
+          }
+        ],
+        "consumed": []
+      },
+      "after": {
+        "schema": 1,
+        "items": [
+          {
+            "id": 1,
+            "label": "A"
+          },
+          {
+            "id": 2,
+            "label": "A"
+          }
+        ],
+        "consumed": []
+      },
+      "pass": true
+    },
+    {
+      "name": "bad-auth",
+      "request": {
+        "method": "POST",
+        "path": "/items",
+        "body": {
+          "label": "X"
+        },
+        "authorization": "bad"
+      },
+      "response": {
+        "status": 401,
+        "body": {
+          "error": "auth"
+        }
+      },
+      "before": {
+        "schema": 1,
+        "items": [
+          {
+            "id": 1,
+            "label": "A"
+          },
+          {
+            "id": 2,
+            "label": "A"
+          }
+        ],
+        "consumed": []
+      },
+      "after": {
+        "schema": 1,
+        "items": [
+          {
+            "id": 1,
+            "label": "A"
+          },
+          {
+            "id": 2,
+            "label": "A"
+          }
+        ],
+        "consumed": []
+      },
+      "pass": true
+    },
+    {
+      "name": "malformed",
+      "request": {
+        "method": "POST",
+        "path": "/items",
+        "body": {},
+        "authorization": "Bearer audit-token"
+      },
+      "response": {
+        "status": 422,
+        "body": {
+          "error": "label"
+        }
+      },
+      "before": {
+        "schema": 1,
+        "items": [
+          {
+            "id": 1,
+            "label": "A"
+          },
+          {
+            "id": 2,
+            "label": "A"
+          }
+        ],
+        "consumed": []
+      },
+      "after": {
+        "schema": 1,
+        "items": [
+          {
+            "id": 1,
+            "label": "A"
+          },
+          {
+            "id": 2,
+            "label": "A"
+          }
+        ],
+        "consumed": []
+      },
+      "pass": true
+    },
+    {
+      "name": "next1",
+      "request": {
+        "method": "GET",
+        "path": "/next",
+        "body": null,
+        "authorization": "Bearer audit-token"
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "id": 1,
+          "label": "A"
+        }
+      },
+      "before": {
+        "schema": 1,
+        "items": [
+          {
+            "id": 1,
+            "label": "A"
+          },
+          {
+            "id": 2,
+            "label": "A"
+          }
+        ],
+        "consumed": []
+      },
+      "after": {
+        "schema": 1,
+        "items": [
+          {
+            "id": 1,
+            "label": "A"
+          },
+          {
+            "id": 2,
+            "label": "A"
+          }
+        ],
+        "consumed": [
+          1
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "next2",
+      "request": {
+        "method": "GET",
+        "path": "/next",
+        "body": null,
+        "authorization": "Bearer audit-token"
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "id": 2,
+          "label": "A"
+        }
+      },
+      "before": {
+        "schema": 1,
+        "items": [
+          {
+            "id": 1,
+            "label": "A"
+          },
+          {
+            "id": 2,
+            "label": "A"
+          }
+        ],
+        "consumed": [
+          1
+        ]
+      },
+      "after": {
+        "schema": 1,
+        "items": [
+          {
+            "id": 1,
+            "label": "A"
+          },
+          {
+            "id": 2,
+            "label": "A"
+          }
+        ],
+        "consumed": [
+          1,
+          2
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "exhausted",
+      "request": {
+        "method": "GET",
+        "path": "/next",
+        "body": null,
+        "authorization": "Bearer audit-token"
+      },
+      "response": {
+        "status": 204,
+        "body": null
+      },
+      "before": {
+        "schema": 1,
+        "items": [
+          {
+            "id": 1,
+            "label": "A"
+          },
+          {
+            "id": 2,
+            "label": "A"
+          }
+        ],
+        "consumed": [
+          1,
+          2
+        ]
+      },
+      "after": {
+        "schema": 1,
+        "items": [
+          {
+            "id": 1,
+            "label": "A"
+          },
+          {
+            "id": 2,
+            "label": "A"
+          }
+        ],
+        "consumed": [
+          1,
+          2
+        ]
+      },
+      "pass": true
+    }
+  ]
+}

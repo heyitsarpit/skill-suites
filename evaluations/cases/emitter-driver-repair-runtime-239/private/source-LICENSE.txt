@@ -1,0 +1,3 @@
+Original synthetic case material: CC0 1.0.
+Method skills are separately pinned, not redistributed or relicensed.
+No third-party implementation is copied into the public module.

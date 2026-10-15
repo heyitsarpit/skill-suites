@@ -1,0 +1,162 @@
+{
+  "case_id": "shared-call-retirement-how-231",
+  "case_sha256": "f90b6b5be786251b88d131e1820f99029834f6b0e5073d44b7505d9f2b8802fc",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1169,
+      "sha256": "42fb5fa15bb838c278e7e737ed6bdd7b3db805599a82cdb5779fa46dc0706ba4"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 979,
+      "sha256": "cf7293743750f3c6d3e73a33717fe006e3baac1f20c76438ae806373412d4e87"
+    },
+    {
+      "path": "private/five-case-plan.md",
+      "bytes": 585,
+      "sha256": "0a46b8ebb0cb0d936e11825fbeeef67dfe0491c794e8467e6edbf66dcf4981ba"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1505,
+      "sha256": "9e1dcdf8c404f5b82c698d2d4ac8db969d3716d536b0c25924692e249cbb448c"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 4499,
+      "sha256": "aa60a34fc790bf15fdc5583989e2889bb7e1a9d285907f048b9cfb720363dbc5"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 2239,
+      "sha256": "b62b9c1c4d895a7b83ac47a8452595d440757d0038f97478dd8486a46a71e08b"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 4504,
+      "sha256": "bfb2193dde4d6f7156732d26147f0395b5999dce533832a88f4b6d1ee3838ce9"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 2239,
+      "sha256": "b62b9c1c4d895a7b83ac47a8452595d440757d0038f97478dd8486a46a71e08b"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1143,
+      "sha256": "62b6aa4fa5dc9c0e1cde0d4f45b3364411c68363223e340b09f76c8129aadb81"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 10273,
+      "sha256": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 732,
+      "sha256": "8f858be7bd7af9abb332b4e4082dc3e7745dffffc8508d98f880d23a53ddae85"
+    },
+    {
+      "path": "public/LICENSE.txt",
+      "bytes": 174,
+      "sha256": "adb557b1fdf219d6a5d730b2904316231bc4029cb80a174990cc2d2f8326ec86"
+    },
+    {
+      "path": "public/fixture/explorer-records.md",
+      "bytes": 1693,
+      "sha256": "cf9c035e177f0f61bd7ae9c165023c1bd55db406ada2f92f766c0b7501f111de"
+    },
+    {
+      "path": "public/fixture/publication.mjs",
+      "bytes": 193,
+      "sha256": "7ed925eaede105a94cb3dc83fea2802e2645b3e09f9053b908dde9db950d3626"
+    },
+    {
+      "path": "public/fixture/registry.mjs",
+      "bytes": 492,
+      "sha256": "4aa1af8c505a1fba5163d8c2b0aac937fb4227cc483ce6253a89983a6a576473"
+    },
+    {
+      "path": "public/fixture/service.mjs",
+      "bytes": 574,
+      "sha256": "dad5fa8c348c7c4c7e6951503f49b3ccfc5959983b678fbb80c6dfc845c38f46"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 2239,
+      "sha256": "b62b9c1c4d895a7b83ac47a8452595d440757d0038f97478dd8486a46a71e08b"
+    }
+  ],
+  "created_utc": "2026-10-14T21:19:14.368160+00:00",
+  "method_git_root": "/Users/arpit/Developer/workflow/skills",
+  "method_head": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "method_snapshot": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 3073,
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "path": "how/SKILL.md",
+      "bytes": 3288,
+      "sha256": "e7359cbafa67bdb03b1e5be83b4f85665f02c6cba58c7019129c5e3042565a6c"
+    },
+    {
+      "path": "how/references/explorer-prompt.md",
+      "bytes": 3133,
+      "sha256": "b2d7ee2e48f43cb37be0fd4cdba29bfa5a7f537454606baaa1b0a3691f4a8534"
+    },
+    {
+      "path": "how/references/explainer-prompt.md",
+      "bytes": 3162,
+      "sha256": "4c7184c778835d63949d8237017feb40e0fa7bad109a9c0575ba98ede05c2b41"
+    },
+    {
+      "path": "writing/SKILL.md",
+      "bytes": 3165,
+      "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    },
+    {
+      "path": "evaluations/docs/authoring.md",
+      "bytes": 4238,
+      "sha256": "5291ce2af51c739f5be15bcc2029f56340211fd6be47579d0be231f8fd00917a"
+    },
+    {
+      "path": "evaluations/README.md",
+      "bytes": 10431,
+      "sha256": "09d0ca66c3edd21ff5cfed71a3b39ace58b2937ec5af9071b5310a3017521118"
+    },
+    {
+      "path": "evaluations/planning/source-problem-map.md",
+      "bytes": 20121,
+      "sha256": "137c4b41e2163e61c270b809e871febc7a8d35bd24cad6802188bc32a0326808"
+    },
+    {
+      "path": "evaluations/planning/sources.json",
+      "bytes": 4334,
+      "sha256": "8dddefd93644e4d1a8caf104b67660c0affb807c3a732581d943044395134d17"
+    }
+  ],
+  "technical_source": {
+    "url": "https://github.com/golang/groupcache",
+    "revision": "2c02b8208cf8c02a3e358cb1d9b60950647543fc",
+    "files": [
+      {
+        "path": "singleflight/singleflight.go",
+        "bytes": 1682,
+        "sha256": "52545d8d1acb1288a8225eecc630156ae0e150d79b92178a45c44b11f977e803"
+      },
+      {
+        "path": "LICENSE",
+        "bytes": 10273,
+        "sha256": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68"
+      }
+    ]
+  },
+  "checks": {
+    "execution": "none",
+    "independent_review": "pending",
+    "packet_identity": "PASS; check-packet.py; static only"
+  }
+}

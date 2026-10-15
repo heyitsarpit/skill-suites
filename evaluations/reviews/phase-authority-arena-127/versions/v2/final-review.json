@@ -1,0 +1,38 @@
+{
+  "case_id": "phase-authority-arena-127",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 1,
+  "verdict": "PASS",
+  "reviewed_utc": "2026-10-14T21:20:08.110450+00:00",
+  "reviewer": "independent /root/dataset_pipeline/owner_workflow/review127v2",
+  "case_sha256": "863cf8b21e78cee4a00d9622886bd7b57be3450489cbcb8583b7ba8f257faddb",
+  "snapshot_sha256": "076466c0c86718a13a5bf6d80c599cd049a54199a7882d067c1365a6014a2893",
+  "source_commit": "6b41670516ed8e8b738612f60491995470aa63b3",
+  "findings": [],
+  "dimensions": {
+    "public_entailment": "PASS",
+    "fidelity": "PASS",
+    "solvability": "PASS",
+    "leakage": "PASS",
+    "exact_source_and_license_pins": "PASS",
+    "complete_full_method": "PASS",
+    "receiver_gap_authority_branch": "PASS",
+    "synchronized_single_bug_calibration": "PASS"
+  },
+  "checks": [
+    "V2 packet guard PASS",
+    "18 retained/live method pins PASS",
+    "11 MJS syntax checks PASS",
+    "source HEAD/clean tree/3 pins/license PASS",
+    "V1 original 49-file packet guard PASS",
+    "only combined wildcard snapshot placement differs"
+  ],
+  "notes": [
+    "V1 preservation scope: exact original 49 case-input inventory plus four external review records (53 total)."
+  ],
+  "limits": [
+    "Static authoring only; no behavioral execution, model, trial or benchmark.",
+    "Fictional design/authority/check receipts do not satisfy actual future gates."
+  ]
+}

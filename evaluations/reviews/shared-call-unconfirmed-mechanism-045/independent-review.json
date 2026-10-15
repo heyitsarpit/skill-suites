@@ -1,0 +1,27 @@
+{
+  "case_id": "shared-call-unconfirmed-mechanism-045",
+  "verdict": "PASS",
+  "reviewed_at_utc": "2026-10-14T22:45:08.557121+00:00",
+  "reviewer": "/root/dataset_pipeline/owner_engineering/review_045",
+  "case_sha256": "492e35cd91a466fe5327da791baea911de0f109436773b858c5cff82669badd6",
+  "snapshot_sha256": "8d5348413e80a9e91d7a72d19356fe487a9008129ac846a6715355284aedfd2a",
+  "review_kind": "independent_static_full",
+  "findings": [],
+  "repairs_required": false,
+  "gates": {
+    "fidelity": "PASS",
+    "solvability": "PASS",
+    "rubric": "PASS",
+    "public_vectors": "PASS",
+    "complete_calibration": "PASS",
+    "leakage": "PASS",
+    "source_license": "PASS",
+    "method_bindings": "PASS",
+    "packet_identity": "PASS",
+    "syntax": "PASS"
+  },
+  "source_revision": "2c02b8208cf8c02a3e358cb1d9b60950647543fc",
+  "source_sha256": "52545d8d1acb1288a8225eecc630156ae0e150d79b92178a45c44b11f977e803",
+  "license_sha256": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68",
+  "execution_limits": "Static packet identity, source/method hashes, license/tree identity and syntax only. No runtime reproduction, trials or performance evidence."
+}

@@ -1,0 +1,88 @@
+{
+  "case_id": "body-consumption-boundary-repair-044",
+  "created_at_utc": "2026-10-14T22:38:20.902194+00:00",
+  "author_start_utc": "2026-10-14T22:36:10Z",
+  "case_sha256": "406d0ae12892f34afb240862e82c314ab23008b67225b42ef10e345339934d2b",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1134,
+      "sha256": "da8c967a9833a906885e4fd39349f0ed33389baea3c11f689fd8d6d618ff3764"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 996,
+      "sha256": "1bc469bef44d0334b398ff9f871bde2594efff6e83759ef90a46e80c44689cb5"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 399,
+      "sha256": "56cf49834d23ed92fb51af09151545bff0513e11389cf9dbce0c4582deb8ae33"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 1104,
+      "sha256": "eb1ac0c43772759522a185a6d43067b8fd34762df773cec4d00c035d90834e64"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1182,
+      "sha256": "251abb15efc30cda00f99cda9492a2939544c502f2816d671ceadbb4a021c84d"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 4614,
+      "sha256": "7c9e94eec5f8437090d6e82fbd063b34122d86fd3e10c6a1c1efabb978157185"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 1068,
+      "sha256": "acfd11b5877feae0ce29c6efd77fc92e8ad4aa8112b952f7c3cdf5597386d496"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 4568,
+      "sha256": "5e88e5cbd2eae838423396033c3262d3b6292ac412dd3e88fc9365aa439042c1"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 1068,
+      "sha256": "acfd11b5877feae0ce29c6efd77fc92e8ad4aa8112b952f7c3cdf5597386d496"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1040,
+      "sha256": "8eedfe8836abe753075656f510089a9ee300c46d1785e22d47b06867bd5a2e4a"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1101,
+      "sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+    },
+    {
+      "path": "private/source-pins.json",
+      "bytes": 442,
+      "sha256": "2cb2e134eb7d780b4c9fa16f5890ebb8f7c5cdb91f2cb9b05439d46896b23543"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 759,
+      "sha256": "ec7d890e7f8bae103439791557b5a9f0da8b05e71b63b3b32c47af666b30d523"
+    },
+    {
+      "path": "public/body.mjs",
+      "bytes": 1265,
+      "sha256": "3c73667cbbeb5aead59ab464d30e434020c610736e8a68226de595ea56e3d8a6"
+    },
+    {
+      "path": "public/incident.md",
+      "bytes": 1942,
+      "sha256": "0f98ecfe166b522784637c9e790f480bf05f36ece6be9b6d626ee8e8283226ed"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 1068,
+      "sha256": "acfd11b5877feae0ce29c6efd77fc92e8ad4aa8112b952f7c3cdf5597386d496"
+    }
+  ]
+}

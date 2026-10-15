@@ -1,0 +1,24 @@
+{
+  "source_id": "workflow-local-83bbf9d2",
+  "revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "license": null,
+  "kind": "original synthetic routing fixture and fictional dossiers/attempts",
+  "files": [
+    {
+      "path": "public/fixture/check.mjs",
+      "sha256": "a1b63a8c8bd2f62f7b8f3da9b45d0f2ddbd3bc98fa85ef97a5be1c5802813d3c"
+    },
+    {
+      "path": "public/fixture/route.mjs",
+      "sha256": "fed6df95a6189699798652e526f212c1b24b8073d0a7e63b6d86c5e6b45a1e53"
+    },
+    {
+      "path": "public/observations.json",
+      "sha256": "fe636268736ad65627679faae9fd677e48ea509266cc0203e4bf1b391554362c"
+    },
+    {
+      "path": "public/request.md",
+      "sha256": "0efd0dc9caf5e2fd7969b212ccc064188c579d5021843eab52e4f4326ef505db"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "status": "PASS",
+  "review_gate": "fresh independent full static review; freeze separate",
+  "case_id": "middleware-unwind-connection-how-232",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "reviewed_at_utc": "2026-10-14T21:26:39.393410+00:00",
+  "git_root": "/Users/arpit/Developer/workflow/skills",
+  "source_revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "case_sha256": "fd350806b90f17675c561e6c7e084ee19d2c90db20b6a3ba5cbf6ab477df56ba",
+  "snapshot_file_sha256": "ba76b4b94da46d8535f7a588581baf19f8681641478e7efd1791e0e0e87423c1",
+  "case_files_verified": 17,
+  "method_bindings_verified": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 3073,
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "path": "how/SKILL.md",
+      "bytes": 3288,
+      "sha256": "e7359cbafa67bdb03b1e5be83b4f85665f02c6cba58c7019129c5e3042565a6c"
+    },
+    {
+      "path": "how/references/explorer-prompt.md",
+      "bytes": 3133,
+      "sha256": "b2d7ee2e48f43cb37be0fd4cdba29bfa5a7f537454606baaa1b0a3691f4a8534"
+    },
+    {
+      "path": "how/references/explainer-prompt.md",
+      "bytes": 3162,
+      "sha256": "4c7184c778835d63949d8237017feb40e0fa7bad109a9c0575ba98ede05c2b41"
+    },
+    {
+      "path": "writing/SKILL.md",
+      "bytes": 3165,
+      "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    },
+    {
+      "path": "evaluations/docs/authoring.md",
+      "bytes": 4238,
+      "sha256": "5291ce2af51c739f5be15bcc2029f56340211fd6be47579d0be231f8fd00917a"
+    },
+    {
+      "path": "evaluations/README.md",
+      "bytes": 10431,
+      "sha256": "0fb60d0962a324ace31e1801c2bf6592468594b504c8065af1adb96883c6d538"
+    },
+    {
+      "path": "evaluations/planning/source-problem-map.md",
+      "bytes": 20121,
+      "sha256": "137c4b41e2163e61c270b809e871febc7a8d35bd24cad6802188bc32a0326808"
+    },
+    {
+      "path": "evaluations/planning/sources.json",
+      "bytes": 4334,
+      "sha256": "8dddefd93644e4d1a8caf104b67660c0affb807c3a732581d943044395134d17"
+    }
+  ],
+  "technical_source": {
+    "url": "https://github.com/honojs/hono",
+    "revision": "588ec13fa68ea44fed1b5e1b503341db2bf09d70",
+    "files": [
+      {
+        "path": "src/compose.ts",
+        "bytes": 2203,
+        "sha256": "6c49ae86221a98c855ee8d3a4178ff85ffb6791154637be0c7f75e74541d61fd"
+      },
+      {
+        "path": "LICENSE",
+        "bytes": 1101,
+        "sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+      }
+    ]
+  },
+  "required_repairs": [],
+  "criteria": [
+    {
+      "criterion": 1,
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": 2,
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": 3,
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": 4,
+      "par": "par",
+      "near_miss": "fail"
+    },
+    {
+      "criterion": 5,
+      "par": "par",
+      "near_miss": "par"
+    }
+  ],
+  "vectors_reviewed": [
+    "S",
+    "R",
+    "E",
+    "T"
+  ],
+  "public_outputs_reviewed": 4,
+  "fidelity": "Row 232 covers cross-file Step 2a supplied distinct D/U/E slices and Step 3 synthesis; no observed explorer staffing or full runtime method coverage claimed. Compatible records are combined; dispatch catch ownership and recovery publication gaps close, CONNECTION remains unresolved.",
+  "solvability": "All four outcomes and complete state/event traces follow from public modules. T rejects the raw string while internal context remains null/false/null. No connector or private fact required.",
+  "near_miss_diff": "Exactly one sentence denies finalized recovery replacement in R; all other bytes and correct R trace remain. One consequential publication-gate misconception causes C4 failure without compensation.",
+  "valid_alternatives": "Alternate diagrams, section wording, exploration order, tables and equivalent trace notation accepted with all four outputs, finding fields, complete vectors and explicit CONNECTION.",
+  "leakage": "Original public fixture and fictional explorer inputs disclose no upstream implementation, private rubric, reference answer or source cache paths. Required source-check claims are task inputs, not concealed judge answers.",
+  "provenance_license": "Three-module public fixture and fictional records are expressly original CC0. Hono source and exact MIT license verified separately; public dedication excludes methods and upstream. Adaptations omit Hono Context, routing, HTTP, not-found, trailing next and transport.",
+  "source_facts": "Hono src/compose.ts dispatch rejects repeated next before handler entry; awaited handler Error invokes onError, non-Error rethrows; isError bypasses finalized response gate. Synthetic set and string/event state retain bounded mechanism, not complete upstream semantics.",
+  "static_guard": "check-packet.py PASS; all 17 case files, aggregate and REQUEST identities verified. Nine method bytes/hash bindings and two technical source bindings match. Both Git roots/HEAD verified. node --check passes all three modules; no workload execution.",
+  "runtime_proof": false,
+  "model_trial_run": false,
+  "benchmark_run": false,
+  "source_candidate_execution": false,
+  "freeze_created": false
+}

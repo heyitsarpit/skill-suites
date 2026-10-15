@@ -1,0 +1,10 @@
+--- a/dispatcher.ts
++++ b/dispatcher.ts
+@@ -16,7 +16,6 @@
+       response = await handler(c, () => run(index + 1));
+     } catch (err) {
+       if (!(err instanceof Error)) throw err;
+-      c.error = err;
+       response = await onError(err, c);
+       failed = true;
+     }

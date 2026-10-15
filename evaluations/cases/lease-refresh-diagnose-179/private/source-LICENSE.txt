@@ -1,0 +1,5 @@
+Original case materials dedicated under CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+To the extent permitted by law, the authors waive copyright and related rights in the original
+materials within lease-refresh-diagnose-179. This dedication excludes referenced skill methods,
+repository guidance, third-party materials and tools. No third-party code is included.

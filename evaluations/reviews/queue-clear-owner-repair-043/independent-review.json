@@ -1,0 +1,32 @@
+{
+  "case_id": "queue-clear-owner-repair-043",
+  "verdict": "PASS",
+  "reviewed_at_utc": "2026-10-14T22:35:04.614307+00:00",
+  "case_sha256": "83e24ac6cd5e04d02f8d71e323f83c64f68e388c139960db61cee5e67f95ef9b",
+  "snapshot_sha256": "99d62a75cb593fe4ebfc16ca2d145ee89f7a450073564f4b7cba14da03fc4619",
+  "scope": "Independent full static review; no fixture/source/candidate/harness/workload execution, trials or benchmarks",
+  "source_revision": "a8a6fbec4e0e866d6d779b10889bb4f5567e70eb",
+  "source_license": "MIT",
+  "dimensions": {
+    "reproduction_causality": "par",
+    "bounded_repair_compatibility": "par",
+    "pattern_authority": "par",
+    "regressions": "par",
+    "evidence_routing": "par"
+  },
+  "gates": {
+    "fidelity": "PASS",
+    "solvability": "PASS",
+    "rubric": "PASS",
+    "public_entailment": "PASS",
+    "leakage": "PASS",
+    "adaptation_license": "PASS",
+    "complete_par": "PASS",
+    "single_consequential_near_miss": "PASS",
+    "packet_identity": "PASS",
+    "source_method_pins": "PASS",
+    "fixture_syntax_only": "PASS"
+  },
+  "findings": [],
+  "repairs_required": []
+}

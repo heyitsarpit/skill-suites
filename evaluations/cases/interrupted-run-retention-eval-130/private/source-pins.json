@@ -1,0 +1,24 @@
+{
+  "source_id": "workflow-local-83bbf9d2",
+  "revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "license": null,
+  "kind": "original synthetic fixture and fictional observations",
+  "files": [
+    {
+      "path": "public/fixture/check.mjs",
+      "sha256": "bda3c7af99d2c5893ef1a4aa6225f7f3a5ea94fd06376c67ec8e698348fd6f0a"
+    },
+    {
+      "path": "public/fixture/reduce.mjs",
+      "sha256": "a4a0627c67ee59cd48d7433fe29694284a9b3db2d590e1ea86ac60f3e59edfee"
+    },
+    {
+      "path": "public/observations.json",
+      "sha256": "b72de5e93a3ceac3cca1579565df3f25cb751211060e891d98da34d012dca4ba"
+    },
+    {
+      "path": "public/request.md",
+      "sha256": "576e4948acffe3e66979d7cdd462fe2cb0d2709069fe1a46ac5d70f4eceb6289"
+    }
+  ]
+}

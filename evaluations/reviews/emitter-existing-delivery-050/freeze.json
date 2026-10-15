@@ -1,0 +1,191 @@
+{
+  "case_id": "emitter-existing-delivery-050",
+  "case_sha256": "fbb9abf606f145b9d51d2b8976d6b47c2338aef6eb9293ba17df634b7daa7781",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1182,
+      "sha256": "673b55e30f0d8a63d64dbde063fc724c0dd66f3fa931cae3637d7f95e5189fe7"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 938,
+      "sha256": "31bc9ae2958efc7da6459d4f3b35c34ff3f4091157cd9c2121ae2e0bcc4366b5"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 494,
+      "sha256": "cd88a9ec0ce96a919479f1ea1aea28d46a606dd46cc2b20b55a804ae3f99948d"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 959,
+      "sha256": "d20291de43f9c69d9f39cd40ca1511f9c94617a0cd6bbdd8744333139a025e08"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1260,
+      "sha256": "dda36a84e28ec9c769518b2bc5cf7e65b8f081034fc37a3c2a6079a65c922d5b"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 3487,
+      "sha256": "ccd3af69ffe6ae4b47097b9024df4b2fe05fcf48c0e42f4292d3952d2e6c1277"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 2484,
+      "sha256": "3a9d6c77ed663e254ccbef7c9f71bc7a7d887f84c7e538b1e26a76549100b38d"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 3427,
+      "sha256": "60976d8e4373cb076baf6437dd39337024ffd57acc27444f82c6deb0180af427"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 2484,
+      "sha256": "3a9d6c77ed663e254ccbef7c9f71bc7a7d887f84c7e538b1e26a76549100b38d"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1202,
+      "sha256": "2a7fa714b10d4cd8414cf75533e0b0717cac12e5de49f1ae451cadc38cce59d9"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1069,
+      "sha256": "1cab22f196264195a4caec8ca5630170fdde76ee8f43346e47021d087332d3b0"
+    },
+    {
+      "path": "private/source-copyright.txt",
+      "bytes": 32,
+      "sha256": "d4932ca5018d7418d32e82797faa6b2d6aa76554ced74bd51f64708b37a4c70b"
+    },
+    {
+      "path": "private/source-pins.json",
+      "bytes": 440,
+      "sha256": "850df647d67a265b80d8b39eb2383efcc13d26ce5386a82b39e86042000cea1a"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 685,
+      "sha256": "3c6e082afd62337f2a3034f33c02919eab027adf77ac590fc3e3d5f13d919cf9"
+    },
+    {
+      "path": "public/dashboard.js",
+      "bytes": 360,
+      "sha256": "07f299afd4c37f79aad4aa2cfa0220a6161862a0ee6e7b61bb541f00f905e405"
+    },
+    {
+      "path": "public/delivery.test.js",
+      "bytes": 1227,
+      "sha256": "c437a5bef5865d0ff84159f1b138acc00bf1e1dac14df663e10a1c441f698e6e"
+    },
+    {
+      "path": "public/emitter.js",
+      "bytes": 759,
+      "sha256": "be6e2538c3395c313f9ee578382bab7eadba87c6d9afb2385af4293a6ca196fc"
+    },
+    {
+      "path": "public/package.json",
+      "bytes": 134,
+      "sha256": "2e68deb7d1c5356386686b761b62c0ceb40d77931c2e234459f75664ace85778"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 2484,
+      "sha256": "3a9d6c77ed663e254ccbef7c9f71bc7a7d887f84c7e538b1e26a76549100b38d"
+    }
+  ],
+  "schema_version": 1,
+  "status": "approved_frozen",
+  "frozen_at_utc": "2026-10-14T23:09:31.097901+00:00",
+  "author_start_utc": "2026-10-14T23:05:07Z",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "approval": "standing_user_approval_after_independent_pass",
+  "independent_review": "PASS",
+  "algorithm": "sha256(sorted relative UTF-8 path + NUL + exact file bytes + NUL)",
+  "case_metadata_status": "draft label preserved as exact reviewed bytes; external freeze is promotion authority",
+  "execution": "static only; no source/fixture/candidate/model/harness/workload/benchmark execution",
+  "method_bindings": [
+    {
+      "path": "skills/testing-policy/SKILL.md",
+      "sha256": "f52385ca194ccbeb0e3c219f36e78720d68de84140ba65d23e803969ed661980"
+    },
+    {
+      "path": "skills/design-for-verification/SKILL.md",
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    },
+    {
+      "path": "skills/keep-intent-aligned/SKILL.md",
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    },
+    {
+      "path": "skills/evaluations/docs/authoring.md",
+      "sha256": "07398e530936e0d2bdf5afb16a36b46db17340020290c90dd5be476a791ff740"
+    },
+    {
+      "path": "skills/evaluations/planning/source-problem-map.md",
+      "sha256": "137c4b41e2163e61c270b809e871febc7a8d35bd24cad6802188bc32a0326808"
+    },
+    {
+      "path": "skills/evaluations/planning/sources.json",
+      "sha256": "8dddefd93644e4d1a8caf104b67660c0affb807c3a732581d943044395134d17"
+    }
+  ],
+  "review_binding": {
+    "snapshot": "snapshot.json",
+    "snapshot_file_sha256": "74bc64078e445a508356902c77b8cb5dc35185652a7565bd54f2885d2660795a",
+    "review": "independent-review.json",
+    "review_file_sha256": "b7de5d0ea81c77b65d1350c4b70e1badabfb5d4cb6b0f5e132fadf28256142d4",
+    "review_prose": "independent-review.md",
+    "review_prose_sha256": "d303d4c8d25231cedf607a949f508cbccee749312ea87b7d5cbe0dd6961c9e2c"
+  },
+  "guidance_binding_policy": "Authoring/planning pins preserve historical review-time metadata. Skill entrypoint/dependency and source byte pins remain binding.",
+  "source": {
+    "source_id": "mitt-M1",
+    "canonical_source_id": "mitt",
+    "url": "https://github.com/developit/mitt",
+    "revision": "6b41670516ed8e8b738612f60491995470aa63b3",
+    "license": "MIT",
+    "license_path": "private/source-LICENSE.txt",
+    "license_sha256": "1cab22f196264195a4caec8ca5630170fdde76ee8f43346e47021d087332d3b0",
+    "provenance_path": "private/provenance.md",
+    "provenance_sha256": "dda36a84e28ec9c769518b2bc5cf7e65b8f081034fc37a3c2a6079a65c922d5b",
+    "copyright_path": "private/source-copyright.txt",
+    "copyright_sha256": "d4932ca5018d7418d32e82797faa6b2d6aa76554ced74bd51f64708b37a4c70b",
+    "attribution": "Copyright (c) 2021 Jason Miller; public JavaScript independently authored fictional adaptation.",
+    "verified_source_bindings": {
+      "evaluation-sources/mitt/src/index.ts": "1536a2dd71d64785d811076beee6d970583ca555dd34ce839face641a200054b",
+      "evaluation-sources/mitt/LICENSE": "1cab22f196264195a4caec8ca5630170fdde76ee8f43346e47021d087332d3b0"
+    }
+  },
+  "source_lock_registration": {
+    "status": "pending_coordinator_registration",
+    "case_source_id": "mitt-M1",
+    "canonical_source_id": "mitt",
+    "freeze_time_sources_lock_sha256": "e16c728ae5888ea21ad515d794494f6d3ec7a87c7b633f43070594569e10ddba",
+    "freeze_authorization": "Owner authorized freeze after independent full PASS; registration pending"
+  },
+  "authoring_guards": [
+    {
+      "path": "skills/evaluations/docs/authoring.md",
+      "sha256": "07398e530936e0d2bdf5afb16a36b46db17340020290c90dd5be476a791ff740",
+      "binding": "freeze-time informational historical guidance"
+    },
+    {
+      "path": "skills/evaluations/planning/sources.json",
+      "sha256": "8dddefd93644e4d1a8caf104b67660c0affb807c3a732581d943044395134d17",
+      "binding": "freeze-time informational historical guidance"
+    },
+    {
+      "path": "skills/evaluations/scripts/check-packet.py",
+      "sha256": "ff8a777ec46815b95f5141a1a601f6dbb8b31b8b5df914ed57d9b043ee1f9cfe",
+      "binding": "freeze-time informational historical guidance"
+    }
+  ],
+  "capability_boundary": "Static existing public behavior regression; actual test and three mutation executions UNRUN; no protected runtime observations claimed."
+}

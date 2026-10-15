@@ -1,0 +1,76 @@
+[
+  {
+    "id": "PA",
+    "revision": "r0",
+    "path": [
+      "exportArchive",
+      "encode",
+      "checksum"
+    ],
+    "cpu": [
+      {
+        "symbol": "exportArchive",
+        "self_ms": 0,
+        "inclusive_ms": 120
+      },
+      {
+        "symbol": "encode",
+        "self_ms": 100,
+        "inclusive_ms": 120
+      },
+      {
+        "symbol": "checksum",
+        "self_ms": 20,
+        "inclusive_ms": 20
+      }
+    ],
+    "symbols": {
+      "exportArchive": "source/r0.mjs:2",
+      "encode": "source/r0.mjs:4",
+      "checksum": "encode-internal:no-source",
+      "fence": "source/r0.mjs:6"
+    },
+    "critical_path_ms": {
+      "cpu": 120,
+      "write_io": 40,
+      "fence_wait": 360
+    }
+  },
+  {
+    "id": "PB",
+    "revision": "r1",
+    "path": [
+      "exportArchive",
+      "encode",
+      "checksum"
+    ],
+    "cpu": [
+      {
+        "symbol": "exportArchive",
+        "self_ms": 0,
+        "inclusive_ms": 120
+      },
+      {
+        "symbol": "encode",
+        "self_ms": 100,
+        "inclusive_ms": 120
+      },
+      {
+        "symbol": "checksum",
+        "self_ms": 20,
+        "inclusive_ms": 20
+      }
+    ],
+    "symbols": {
+      "exportArchive": "source/r1.mjs:2",
+      "encode": "source/r1.mjs:5",
+      "checksum": "encode-internal:no-source",
+      "fence": "source/r1.mjs:7"
+    },
+    "critical_path_ms": {
+      "cpu": 120,
+      "write_io": 40,
+      "fence_wait": 160
+    }
+  }
+]

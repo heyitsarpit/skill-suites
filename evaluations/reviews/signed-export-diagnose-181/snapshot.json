@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "case_id": "signed-export-diagnose-181",
+  "case_sha256": "5512ee2b133f20371af53693db64a2bb26f1623f384fe5431e3fefb6b9340aab",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1172,
+      "sha256": "e606b7259bd04af4f28b9ac0d5244bed4a34b00ec46d84bb12e72d7c9d726565"
+    },
+    {
+      "path": "private/authoring-checks.md",
+      "bytes": 780,
+      "sha256": "f9d814d6494ede0ee523188dc2ae9eca51d92aa3afb0a5fe09cd70feaf5c5e56"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1021,
+      "sha256": "4fa66904ad1cf6203bb11f75aad322a01c56a8a50e19328c5f677d1cfc6aafc3"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 608,
+      "sha256": "6cb4bd1930dd636cf901e58e1fc99414f17f930dccc3599f1b4edefa5a88434d"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 941,
+      "sha256": "b8ce0e29b9b7d882cb18011ab591c64a8985edeb096b328ce672440d5d44949c"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1564,
+      "sha256": "4463dc82c3aef8f93b8f29013d923583f7e801853ac4da7199716e24cf0a6f09"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 4966,
+      "sha256": "144a54fed4a122a4100c40bae6e1889ca3da2ab8d90d1b7ec1f1352c06e2daa9"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 3546,
+      "sha256": "10f85eb373f074e54fc808d194780942403cf4361a5903fe7ae9512f6b5d6218"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 4967,
+      "sha256": "a009952299a9362e029b51a41d2a631548897f294bef98ec69302b581c2a5a39"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 3546,
+      "sha256": "10f85eb373f074e54fc808d194780942403cf4361a5903fe7ae9512f6b5d6218"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1812,
+      "sha256": "84c68c959ce846cdc511e3977e78e7094bedf8b5dd45d78d918384361d318b92"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 391,
+      "sha256": "cf63b6b6ded6dbd8a21da52806357006b5d67929e44f84dd68ef57bc9db7c354"
+    },
+    {
+      "path": "private/source-pins.json",
+      "bytes": 375,
+      "sha256": "1ae9fe39c48021977075b0e6a7d6fe27ee1b614a25f2ea9e6208cb688308497b"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 772,
+      "sha256": "c3e68c9eb8aee5c074d6687c058531da4fba7105a16b4b2f7da0edeed0af622a"
+    },
+    {
+      "path": "public/fixture/consumer.mjs",
+      "bytes": 1923,
+      "sha256": "a7b68592ba06cda5b06f7984d48bb94f62391b6a953f6d8a8e0060306c10b847"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 3546,
+      "sha256": "10f85eb373f074e54fc808d194780942403cf4361a5903fe7ae9512f6b5d6218"
+    }
+  ],
+  "author": "/root/dataset_pipeline/owner_reasoning/author_181",
+  "created_utc": "2026-10-14T21:31:42.244413+00:00",
+  "status": "READY not frozen",
+  "execution": "none"
+}

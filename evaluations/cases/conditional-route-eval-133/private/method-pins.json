@@ -1,0 +1,63 @@
+{
+  "kind": "exact live and retained substantive bindings",
+  "captured_utc": "2026-10-14T21:50:00.206805+00:00",
+  "source_checkout_head": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "bindings": [
+    {
+      "path": "skills/eval/SKILL.md",
+      "retained_path": "private/method/eval/SKILL.md",
+      "live_sha256": "ad6ad35c809d45e2b35e24053843a848a9f8cfa83280e134277af1f1bae04dc7",
+      "retained_sha256": "ad6ad35c809d45e2b35e24053843a848a9f8cfa83280e134277af1f1bae04dc7",
+      "license": null,
+      "license_note": "original repository-local method snapshot; no redistribution license asserted"
+    },
+    {
+      "path": "skills/coordination-policy/SKILL.md",
+      "retained_path": "private/method/coordination-policy/SKILL.md",
+      "live_sha256": "280f9a730c5079a5624ffabacd6eca18ff85778ab3352c1c99f4bfcf9446f3f4",
+      "retained_sha256": "280f9a730c5079a5624ffabacd6eca18ff85778ab3352c1c99f4bfcf9446f3f4",
+      "license": null,
+      "license_note": "original repository-local method snapshot; no redistribution license asserted"
+    },
+    {
+      "path": "skills/design-for-verification/SKILL.md",
+      "retained_path": "private/method/design-for-verification/SKILL.md",
+      "live_sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717",
+      "retained_sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717",
+      "license": null,
+      "license_note": "original repository-local method snapshot; no redistribution license asserted"
+    },
+    {
+      "path": "skills/orchestrate/SKILL.md",
+      "retained_path": "private/method/orchestrate/SKILL.md",
+      "live_sha256": "336e0380a569f343cebfbcf090fc5a37c17a508ee2c656cdd9e2d535febb8acf",
+      "retained_sha256": "336e0380a569f343cebfbcf090fc5a37c17a508ee2c656cdd9e2d535febb8acf",
+      "license": null,
+      "license_note": "original repository-local method snapshot; no redistribution license asserted"
+    },
+    {
+      "path": "skills/orchestrate/references/worker-brief.md",
+      "retained_path": "private/method/orchestrate/references/worker-brief.md",
+      "live_sha256": "4c85f710784e0831aff1ad38a0f90dad938e73a678302d17bb669ec5074c6849",
+      "retained_sha256": "4c85f710784e0831aff1ad38a0f90dad938e73a678302d17bb669ec5074c6849",
+      "license": null,
+      "license_note": "original repository-local method snapshot; no redistribution license asserted"
+    },
+    {
+      "path": "skills/keep-intent-aligned/SKILL.md",
+      "retained_path": "private/method/keep-intent-aligned/SKILL.md",
+      "live_sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae",
+      "retained_sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae",
+      "license": null,
+      "license_note": "original repository-local method snapshot; no redistribution license asserted"
+    },
+    {
+      "path": "skills/explain-the-number/SKILL.md",
+      "retained_path": "private/method/explain-the-number/SKILL.md",
+      "live_sha256": "d14925c13b7e93a424280d462b2890e59c975f8b92f049c21e6fa99e133826aa",
+      "retained_sha256": "d14925c13b7e93a424280d462b2890e59c975f8b92f049c21e6fa99e133826aa",
+      "license": null,
+      "license_note": "original repository-local method snapshot; no redistribution license asserted"
+    }
+  ]
+}

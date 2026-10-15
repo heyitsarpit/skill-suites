@@ -1,0 +1,96 @@
+{
+  "kind": "exact retained/live working-tree method bindings",
+  "captured_utc": "2026-10-14T21:17:14.394609+00:00",
+  "bindings": [
+    {
+      "path": "skills/arena/SKILL.md",
+      "retained_sha256": "3f82f74d4b8b85f36abecf3bdd44506b57077ea4536766c10b661093790fafa3",
+      "live_sha256": "3f82f74d4b8b85f36abecf3bdd44506b57077ea4536766c10b661093790fafa3"
+    },
+    {
+      "path": "skills/change-impact/SKILL.md",
+      "retained_sha256": "bd62124df3537701e5602cdda7e80b036a1ddc385014e1a762632294c4db6cca",
+      "live_sha256": "bd62124df3537701e5602cdda7e80b036a1ddc385014e1a762632294c4db6cca"
+    },
+    {
+      "path": "skills/code-composition/SKILL.md",
+      "retained_sha256": "90bc6a701d5b920eb8b5c4517d13ce3763e84b96c80416b61ff3e582affc35af",
+      "live_sha256": "90bc6a701d5b920eb8b5c4517d13ce3763e84b96c80416b61ff3e582affc35af"
+    },
+    {
+      "path": "skills/code-correctness/SKILL.md",
+      "retained_sha256": "60933549968dd0de6a665918e6b9b01be97ec7da5efaabaff0fffcad43ce7d6f",
+      "live_sha256": "60933549968dd0de6a665918e6b9b01be97ec7da5efaabaff0fffcad43ce7d6f"
+    },
+    {
+      "path": "skills/coordination-policy/SKILL.md",
+      "retained_sha256": "280f9a730c5079a5624ffabacd6eca18ff85778ab3352c1c99f4bfcf9446f3f4",
+      "live_sha256": "280f9a730c5079a5624ffabacd6eca18ff85778ab3352c1c99f4bfcf9446f3f4"
+    },
+    {
+      "path": "skills/design-for-verification/SKILL.md",
+      "retained_sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717",
+      "live_sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    },
+    {
+      "path": "skills/keep-intent-aligned/SKILL.md",
+      "retained_sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae",
+      "live_sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    },
+    {
+      "path": "skills/orchestrate/SKILL.md",
+      "retained_sha256": "336e0380a569f343cebfbcf090fc5a37c17a508ee2c656cdd9e2d535febb8acf",
+      "live_sha256": "336e0380a569f343cebfbcf090fc5a37c17a508ee2c656cdd9e2d535febb8acf"
+    },
+    {
+      "path": "skills/orchestrate/references/worker-brief.md",
+      "retained_sha256": "4c85f710784e0831aff1ad38a0f90dad938e73a678302d17bb669ec5074c6849",
+      "live_sha256": "4c85f710784e0831aff1ad38a0f90dad938e73a678302d17bb669ec5074c6849"
+    },
+    {
+      "path": "skills/setup-workflow/SKILL.md",
+      "retained_sha256": "8b199022ab4aecd96b615d3538b2fdcdaf5ab37429fdfbebc9d84f596bbb36b7",
+      "live_sha256": "8b199022ab4aecd96b615d3538b2fdcdaf5ab37429fdfbebc9d84f596bbb36b7"
+    },
+    {
+      "path": "skills/setup-workflow/references/lint.md",
+      "retained_sha256": "921a71abd43511b5624f470d355544dae8b0e592e25414173524169cdb855524",
+      "live_sha256": "921a71abd43511b5624f470d355544dae8b0e592e25414173524169cdb855524"
+    },
+    {
+      "path": "skills/testing-policy/SKILL.md",
+      "retained_sha256": "f52385ca194ccbeb0e3c219f36e78720d68de84140ba65d23e803969ed661980",
+      "live_sha256": "f52385ca194ccbeb0e3c219f36e78720d68de84140ba65d23e803969ed661980"
+    },
+    {
+      "path": "skills/to-spec/SKILL.md",
+      "retained_sha256": "62aa856e4ee49e3c9f5526c3d116b7c1fa82504a5f19832be79807e38368f7f4",
+      "live_sha256": "62aa856e4ee49e3c9f5526c3d116b7c1fa82504a5f19832be79807e38368f7f4"
+    },
+    {
+      "path": "skills/to-spec/references/example.md",
+      "retained_sha256": "dc24996fb2c2d05bec3789d25bff66bdebd4883f0b4c2916bbacc151ac1314b8",
+      "live_sha256": "dc24996fb2c2d05bec3789d25bff66bdebd4883f0b4c2916bbacc151ac1314b8"
+    },
+    {
+      "path": "skills/to-spec/references/spec-author.md",
+      "retained_sha256": "12c06b00cb880ded9d2a5df747dbcd71d5b3c898d148c4646a67755566d111e4",
+      "live_sha256": "12c06b00cb880ded9d2a5df747dbcd71d5b3c898d148c4646a67755566d111e4"
+    },
+    {
+      "path": "skills/to-spec/references/spec-checker.md",
+      "retained_sha256": "c60bc4b768584a9c6c0fe2cc952739639e20ee658e3ffa14d8c23158f5ed156f",
+      "live_sha256": "c60bc4b768584a9c6c0fe2cc952739639e20ee658e3ffa14d8c23158f5ed156f"
+    },
+    {
+      "path": "skills/workflow-cli/SKILL.md",
+      "retained_sha256": "4bbc302def25430914db9836946b18bc52ea720967b39cf9d51d1738ea154023",
+      "live_sha256": "4bbc302def25430914db9836946b18bc52ea720967b39cf9d51d1738ea154023"
+    },
+    {
+      "path": "skills/writing/SKILL.md",
+      "retained_sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618",
+      "live_sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    }
+  ]
+}

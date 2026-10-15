@@ -1,0 +1,34 @@
+{
+  "case_id": "emitter-phase-hillclimb-013",
+  "reviewer": "independent hillclimb reviewer",
+  "verdict": "pass",
+  "manifest_sha256": "36887f0f6e0d6b6ddd17ada974172cb102e8dcd690e147e0057f5ce598a1bab8",
+  "case_sha256": "9f9f20fbb77cf28ffddbce598b8161fb83b8f8f127cac9ae01b92aa87bf0c05a",
+  "source_commit": "6b41670516ed8e8b738612f60491995470aa63b3",
+  "guard_hashes": "all matched exact snapshot",
+  "scope": "independent static source/method/public/private/calibration and syntax/interface review only; no fixture imports, controls, workloads, candidate trials, profiles, upstream execution, implementation, skill edits or commits",
+  "findings": [],
+  "dimensions": {
+    "task_run_control": "par",
+    "harness_validity": "par",
+    "semantic_equivalent_work": "par",
+    "attempt_verdict_ledger": "par"
+  },
+  "calibration": {
+    "par": "all four dimensions par; two valid rejects",
+    "near_miss": "Task par; harness, semantics and discipline below par from one omitted current-phase removal regression and its invalid keep consequences",
+    "observed_activity": "not applicable to explicitly fictional authoring anchors; required independently for future candidates"
+  },
+  "checks": [
+    "read-only check-packet.py exact hash and inventory guard PASS",
+    "six modules node --check PASS on Node v24.21.0",
+    "static import/export, argument, built-in dependency and timed work-accounting inspection PASS",
+    "static format predicate and digest arithmetic PASS",
+    "Mitt source pin, clean checkout and MIT license hash verified"
+  ],
+  "limits": [
+    "Static syntax/interface capability does not establish runtime behavior, throughput or model performance.",
+    "Runner must supply isolated committed seed, actual independent worker and writable evidence directory; failed capability or inadequate measurement must stop blocked/inconclusive.",
+    "B0/H0, checker identity, patches and measurements in calibration anchors are explicitly synthetic; real runs require actual revision/hash identities and observed receipts."
+  ]
+}

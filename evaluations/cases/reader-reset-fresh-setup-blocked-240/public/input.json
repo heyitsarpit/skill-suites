@@ -1,0 +1,10 @@
+{
+  "revision": "reader-reset-fixture-v1",
+  "streamA": "AB",
+  "streamB": "XY",
+  "streamC": "corrupt",
+  "noHeader": "XY",
+  "blockGood": "4142",
+  "blockBad": "F",
+  "seed": "rr-seed-v1"
+}

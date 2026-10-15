@@ -1,0 +1,10 @@
+{
+  "public/LICENSE.txt": "52827ebd8b51afef407fa5bead06798621ec5c4b3c06b9ee674d4d5f53d6cfe3",
+  "public/contract.md": "1bd03b28b64ef8db5eeea44907ef163015df006c59aa273a641204944871832f",
+  "public/fixture/cleanup.mjs": "9ee678d403910fa0ed3921781b5dc23ae543e253e2a070470be3c44759df6daf",
+  "public/fixture/driver.mjs": "e0124610d27c8eff86c165b92e87d5ba0c2acc12334aaf454881aaccb926c4c2",
+  "public/fixture/queue.mjs": "bb2a8d4364d3729542b35bbb177b7f97b5ebfc2d53693fb039e0392cbec69dcc",
+  "public/fixture/setup.mjs": "f0ed78778b449ecd86a1e326eb21fa990051758457ed4228c3a11d35dfcfd992",
+  "public/recipes.md": "c6d0e4ea383ae2c9bf41b6f7be7328be6fbaa2626b2886e158e5b3e2c8947769",
+  "public/request.md": "279b8e35d280a27663b2fb2456f9ee1fdbe663eb3875e70242bcb52bfa6bc3b0"
+}

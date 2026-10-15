@@ -1,0 +1,5 @@
+quick-lru index.js excerpts and license: MIT.
+Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+Source https://github.com/sindresorhus/quick-lru
+Revision a2190ebdf8e455b95a7138803d274ff5ed57ebcd.
+Fictional caller requirements and anchors are independent authored adaptations.

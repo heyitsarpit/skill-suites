@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "case_id": "middleware-unwind-connection-how-232",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "status": "draft_ready_for_independent_review",
+  "skill": "how",
+  "source_id": "hono-588ec13",
+  "expected_output": "scoped angles, findings, synthesis and human flow explanation with static vectors",
+  "scope": "Step 2a/3 supplied distinct explorer records; cross-file middleware; unresolved CONNECTION",
+  "public_files": [
+    "public/LICENSE.txt",
+    "public/fixture/context.mjs",
+    "public/fixture/explorer-records.md",
+    "public/fixture/routes.mjs",
+    "public/fixture/runner.mjs",
+    "public/request.md"
+  ],
+  "private_files": [
+    "private/calibration.md",
+    "private/five-case-plan.md",
+    "private/provenance.md",
+    "private/reference/near-miss/ANSWER.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/par/ANSWER.md",
+    "private/reference/par/REQUEST.md",
+    "private/rubric.md",
+    "private/source-LICENSE.txt",
+    "private/verification-vectors.md"
+  ],
+  "review": {
+    "independent": "pending",
+    "human": "standing_approval_after_independent_pass"
+  },
+  "execution": "none"
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "source_id": "M1",
+  "revision": "6b41670516ed8e8b738612f60491995470aa63b3",
+  "license": "MIT",
+  "bindings": [
+    {
+      "path": "evaluation-sources/mitt/src/index.ts",
+      "sha256": "1536a2dd71d64785d811076beee6d970583ca555dd34ce839face641a200054b"
+    },
+    {
+      "path": "evaluation-sources/mitt/LICENSE",
+      "sha256": "1cab22f196264195a4caec8ca5630170fdde76ee8f43346e47021d087332d3b0"
+    }
+  ]
+}

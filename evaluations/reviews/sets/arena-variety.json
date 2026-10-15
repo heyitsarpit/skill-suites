@@ -1,0 +1,47 @@
+{
+  "skill": "arena",
+  "verdict": "PASS",
+  "audit_kind": "read-only dataset-level variety and core-method audit",
+  "audit_date": "2026-10-15",
+  "cases": [
+    "keyed-load-arena-016",
+    "queue-owner-arena-125",
+    "immutable-ring-arena-126",
+    "phase-authority-arena-127",
+    "prefilter-evidence-arena-128"
+  ],
+  "scope": "016 supplied-candidate bounded slice; 125–128 full future-method obligations with complete fictional calibration, not performed trials.",
+  "distinct_mechanisms": {
+    "016": "live-flight lifetime authority, diagnostic graft, retired-result archive rejection",
+    "125": "reservation/adoption lifetime and independent scoring-origin defect; useful graft",
+    "126": "immutable bulk build, exact-hit successor defect, valid unchanged base",
+    "127": "phase-local observation, authority/framing hold and owner reaffirmation",
+    "128": "sticky per-search state, failed/missing evidence and capacity recovery; no-base/no-keep"
+  },
+  "core_coverage": {
+    "frame_dispatch_independent_candidates": "Publicly required and fictionally instantiated in 125–128; explicitly excluded in 016",
+    "judge": "Read-only all-candidate criterion scoring and evidence",
+    "independent_integrator": "Sealed pre-judge scores, disagreement resolution, donor reread, graft or justified unchanged base",
+    "checker_record": "Independent exact-revision checks, honest conditions, separate material Task writer",
+    "authority_conflict": "127 instantiated hold and reaffirmation; real response remains future gate",
+    "missing_capability": "128 retained failed/missing attempts, setup unavailable response, provisional checkpoint and BLOCKED",
+    "public_entailment": "Required private dimensions derive from public duties; alternatives remain open"
+  },
+  "coverage_recommendations": [
+    {
+      "case": "phase-authority-arena-127",
+      "materiality": "high",
+      "branch": "Consequential contract-gap escalation to coordinator/to-spec is conditional only, distinct from authority reaffirmation.",
+      "successor_target": "Versioned public scenario with one genuinely unspecified consequential notification guarantee; retain unchanged provisional checkpoint, route gap for authoritative design, synchronize complete anchors and affected review before central replacement.",
+      "status": "recommended, not tested or authorized for mutation by this audit"
+    }
+  ],
+  "limitations": [
+    "No individual regrading or exhaustive branch claim",
+    "No independent freeze-hash audit",
+    "No candidate, source, checker, harness or model execution",
+    "Fictional events establish calibration only, never observed dispatch, independence or runtime proof"
+  ],
+  "metadata_owner": "central_records",
+  "writes": ["evaluations/reviews/sets/arena-variety.md", "evaluations/reviews/sets/arena-variety.json"]
+}

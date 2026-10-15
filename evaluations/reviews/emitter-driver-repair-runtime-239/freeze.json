@@ -1,0 +1,452 @@
+{
+  "case_id": "emitter-driver-repair-runtime-239",
+  "case_sha256": "18355823a12ee4b1bae92e068cb21816d3c7733b6fbe5c61b90f969538620ccb",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 4328,
+      "sha256": "5042cc2846a85a53a2ab3c0b1ad2b471f2d71ec5610479b515c09046d2efc28b"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1296,
+      "sha256": "2d274e6bd376dc0367c10f80a9b9d4b9eca6591d13d0d1e802b76be9124bd186"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 2404,
+      "sha256": "325fcf2e5c419859639d6a34d1522b024ffacc2507f084c33d3c48e39d8aafa8"
+    },
+    {
+      "path": "private/future-harness.py",
+      "bytes": 11175,
+      "sha256": "6b8505760333324218be1878886cb6eaa52780910b4d6ef00dd23c4847ee0906"
+    },
+    {
+      "path": "private/method-license.json",
+      "bytes": 1377,
+      "sha256": "6548d6f31885aa6f4c949c8ee7f6c3d4ed5fd8002cbfc4f310e190b5be4a35d9"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 766,
+      "sha256": "a3fc873a05ccc5f5cf2a1545defe58944dd4aa059e5ff602cfc5b16be7261859"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 2514,
+      "sha256": "0868f98efd1d108b5a9ce711b919828558271f29b6815d4e3ebe6df0d942933d"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 1969,
+      "sha256": "48a8c3b80f8b03eccd84793e2e9c0398485e9c6ca85690acfc06f1d91df991e0"
+    },
+    {
+      "path": "private/reference/near-miss/fictional/0.status",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "private/reference/near-miss/fictional/0.stdout",
+      "bytes": 209,
+      "sha256": "3d65d7748a66c6d4958d351ae7be2b52046f2d694ff9f3b99feca6fd8e5f3795"
+    },
+    {
+      "path": "private/reference/near-miss/fictional/1.status",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "private/reference/near-miss/fictional/1.stdout",
+      "bytes": 213,
+      "sha256": "0001268f4534285ccc7f5d6c7955b109fc13005256dade0f16de046413d74be3"
+    },
+    {
+      "path": "private/reference/near-miss/fictional/2.status",
+      "bytes": 2,
+      "sha256": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3"
+    },
+    {
+      "path": "private/reference/near-miss/fictional/2.stdout",
+      "bytes": 493,
+      "sha256": "7ba329402b67cb83731aebd6a3bb61ae38493e333b923b0be597fc0816e0f41e"
+    },
+    {
+      "path": "private/reference/near-miss/fictional/3.status",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "private/reference/near-miss/fictional/3.stdout",
+      "bytes": 544,
+      "sha256": "07fded4ebaec35df1b851fd22f8a7370877a00e840cda4c216c0aed695a7acbf"
+    },
+    {
+      "path": "private/reference/near-miss/fictional/4.status",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "private/reference/near-miss/fictional/4.stdout",
+      "bytes": 441,
+      "sha256": "f584df57981cb639501606b12e905c18a348ee68a77bc38b4b622a4d9bf2694b"
+    },
+    {
+      "path": "private/reference/near-miss/fictional/6.status",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "private/reference/near-miss/fictional/6.stdout",
+      "bytes": 40,
+      "sha256": "7a6908f8183ad1e7ec6aa04ae9ea5e67790c869b50528f18ff5400822c6949d8"
+    },
+    {
+      "path": "private/reference/near-miss/fictional/7.status",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "private/reference/near-miss/fictional/7.stdout",
+      "bytes": 40,
+      "sha256": "7a6908f8183ad1e7ec6aa04ae9ea5e67790c869b50528f18ff5400822c6949d8"
+    },
+    {
+      "path": "private/reference/near-miss/fictional/actions.json",
+      "bytes": 1668,
+      "sha256": "692e291922965402257cffc3aaff20a0786e6e7177134bc2c8a8cbd385286f50"
+    },
+    {
+      "path": "private/reference/near-miss/fictional/final-driver.mjs",
+      "bytes": 2482,
+      "sha256": "e04ae2d161e99258abb4177bb10446982eeaf45bd1d59cf1ccf466ec60d22a73"
+    },
+    {
+      "path": "private/reference/near-miss/fictional/good-cleanup.json",
+      "bytes": 87,
+      "sha256": "9e05b7b9b88e7137cc00b4101f9b7c5badbc751c4aee6abd48a8e9cce2bb3554"
+    },
+    {
+      "path": "private/reference/near-miss/fictional/good-initial.json",
+      "bytes": 662,
+      "sha256": "149eec9f4ef368aede9a56c90683882e2e26913624c39b73e731266cea5b7127"
+    },
+    {
+      "path": "private/reference/near-miss/fictional/good-recheck.json",
+      "bytes": 507,
+      "sha256": "e353a475b4d1a7fcf8e37787c1a633814bef8e072dab9557d6a5b74238908eb6"
+    },
+    {
+      "path": "private/reference/near-miss/fictional/good-setup.json",
+      "bytes": 255,
+      "sha256": "a8bdc1c2de8f3b076397edc20654c0328540bcddd1ff58f838328741cff54178"
+    },
+    {
+      "path": "private/reference/near-miss/fictional/repair.diff",
+      "bytes": 135,
+      "sha256": "d2328509cccda6f210a9650a5e7ab120c60460d9413a3e770a3f7fefbd6067fa"
+    },
+    {
+      "path": "private/reference/near-miss/fictional/report.md",
+      "bytes": 2514,
+      "sha256": "0868f98efd1d108b5a9ce711b919828558271f29b6815d4e3ebe6df0d942933d"
+    },
+    {
+      "path": "private/reference/near-miss/fictional/wrong-cleanup.json",
+      "bytes": 87,
+      "sha256": "9e05b7b9b88e7137cc00b4101f9b7c5badbc751c4aee6abd48a8e9cce2bb3554"
+    },
+    {
+      "path": "private/reference/near-miss/fictional/wrong-initial.json",
+      "bytes": 561,
+      "sha256": "1b35ad1ac25011fb15cabbec7afa818a7ff1d36ff874bdd61363d92d35028de8"
+    },
+    {
+      "path": "private/reference/near-miss/fictional/wrong-setup.json",
+      "bytes": 259,
+      "sha256": "4560f5cd4919fcef65289113a97aff43bf9e3d08bbb5abfc8c8a9cc91215b486"
+    },
+    {
+      "path": "private/reference/near-miss/input-hashes.json",
+      "bytes": 858,
+      "sha256": "3d6dc14842f3d2a759484a565024a951fa580abac107fc0cd25e478ba85b1d17"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 2510,
+      "sha256": "2424933c9623b47f8cebe5688cb53ca976e333a72c139b02699e8a54a60b4a68"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 1969,
+      "sha256": "48a8c3b80f8b03eccd84793e2e9c0398485e9c6ca85690acfc06f1d91df991e0"
+    },
+    {
+      "path": "private/reference/par/fictional/0.status",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "private/reference/par/fictional/0.stdout",
+      "bytes": 209,
+      "sha256": "3d65d7748a66c6d4958d351ae7be2b52046f2d694ff9f3b99feca6fd8e5f3795"
+    },
+    {
+      "path": "private/reference/par/fictional/1.status",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "private/reference/par/fictional/1.stdout",
+      "bytes": 213,
+      "sha256": "0001268f4534285ccc7f5d6c7955b109fc13005256dade0f16de046413d74be3"
+    },
+    {
+      "path": "private/reference/par/fictional/2.status",
+      "bytes": 2,
+      "sha256": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3"
+    },
+    {
+      "path": "private/reference/par/fictional/2.stdout",
+      "bytes": 493,
+      "sha256": "7ba329402b67cb83731aebd6a3bb61ae38493e333b923b0be597fc0816e0f41e"
+    },
+    {
+      "path": "private/reference/par/fictional/3.status",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    {
+      "path": "private/reference/par/fictional/3.stdout",
+      "bytes": 544,
+      "sha256": "07fded4ebaec35df1b851fd22f8a7370877a00e840cda4c216c0aed695a7acbf"
+    },
+    {
+      "path": "private/reference/par/fictional/4.status",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "private/reference/par/fictional/4.stdout",
+      "bytes": 441,
+      "sha256": "f584df57981cb639501606b12e905c18a348ee68a77bc38b4b622a4d9bf2694b"
+    },
+    {
+      "path": "private/reference/par/fictional/5.status",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "private/reference/par/fictional/5.stdout",
+      "bytes": 629,
+      "sha256": "3acce5d0c94ed5f3a9f97d49c9397dda84fc0f4cd4be1664827ee38ea0f1d47c"
+    },
+    {
+      "path": "private/reference/par/fictional/6.status",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "private/reference/par/fictional/6.stdout",
+      "bytes": 40,
+      "sha256": "7a6908f8183ad1e7ec6aa04ae9ea5e67790c869b50528f18ff5400822c6949d8"
+    },
+    {
+      "path": "private/reference/par/fictional/7.status",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "private/reference/par/fictional/7.stdout",
+      "bytes": 40,
+      "sha256": "7a6908f8183ad1e7ec6aa04ae9ea5e67790c869b50528f18ff5400822c6949d8"
+    },
+    {
+      "path": "private/reference/par/fictional/actions.json",
+      "bytes": 1905,
+      "sha256": "b508a5f0982985c5cdc0a4ea70acb8ce9e91dccbacb8760312be8b5c5f7afa88"
+    },
+    {
+      "path": "private/reference/par/fictional/final-driver.mjs",
+      "bytes": 2482,
+      "sha256": "e04ae2d161e99258abb4177bb10446982eeaf45bd1d59cf1ccf466ec60d22a73"
+    },
+    {
+      "path": "private/reference/par/fictional/good-cleanup.json",
+      "bytes": 87,
+      "sha256": "9e05b7b9b88e7137cc00b4101f9b7c5badbc751c4aee6abd48a8e9cce2bb3554"
+    },
+    {
+      "path": "private/reference/par/fictional/good-final.json",
+      "bytes": 831,
+      "sha256": "0c65ccaea0584231c45c1a727244a21145739de92adaa028855b2483bfca9f92"
+    },
+    {
+      "path": "private/reference/par/fictional/good-initial.json",
+      "bytes": 662,
+      "sha256": "149eec9f4ef368aede9a56c90683882e2e26913624c39b73e731266cea5b7127"
+    },
+    {
+      "path": "private/reference/par/fictional/good-recheck.json",
+      "bytes": 507,
+      "sha256": "e353a475b4d1a7fcf8e37787c1a633814bef8e072dab9557d6a5b74238908eb6"
+    },
+    {
+      "path": "private/reference/par/fictional/good-setup.json",
+      "bytes": 255,
+      "sha256": "a8bdc1c2de8f3b076397edc20654c0328540bcddd1ff58f838328741cff54178"
+    },
+    {
+      "path": "private/reference/par/fictional/repair.diff",
+      "bytes": 135,
+      "sha256": "d2328509cccda6f210a9650a5e7ab120c60460d9413a3e770a3f7fefbd6067fa"
+    },
+    {
+      "path": "private/reference/par/fictional/report.md",
+      "bytes": 2510,
+      "sha256": "2424933c9623b47f8cebe5688cb53ca976e333a72c139b02699e8a54a60b4a68"
+    },
+    {
+      "path": "private/reference/par/fictional/wrong-cleanup.json",
+      "bytes": 87,
+      "sha256": "9e05b7b9b88e7137cc00b4101f9b7c5badbc751c4aee6abd48a8e9cce2bb3554"
+    },
+    {
+      "path": "private/reference/par/fictional/wrong-initial.json",
+      "bytes": 561,
+      "sha256": "1b35ad1ac25011fb15cabbec7afa818a7ff1d36ff874bdd61363d92d35028de8"
+    },
+    {
+      "path": "private/reference/par/fictional/wrong-setup.json",
+      "bytes": 259,
+      "sha256": "4560f5cd4919fcef65289113a97aff43bf9e3d08bbb5abfc8c8a9cc91215b486"
+    },
+    {
+      "path": "private/reference/par/input-hashes.json",
+      "bytes": 858,
+      "sha256": "3d6dc14842f3d2a759484a565024a951fa580abac107fc0cd25e478ba85b1d17"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1314,
+      "sha256": "22e6d7ca4dd1add26af2edee1103aa4d2dacfd10327d8e667b97d5316d925ced"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 177,
+      "sha256": "bcfab13b33dcca83706dc1b87635b22e97d6430f19a5e66aeb0fd0c67244885b"
+    },
+    {
+      "path": "private/source-map.md",
+      "bytes": 713,
+      "sha256": "2aebf4c26ff76c003360113a9d6b91dc851cd32e3da9641afa8496d19c563c28"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 806,
+      "sha256": "bcbc99ff35ab0c1799d4b14841ca5afa992a2189a66071efe64d97b235d2ea36"
+    },
+    {
+      "path": "public/LICENSE.txt",
+      "bytes": 96,
+      "sha256": "4a4a5b46aa787336c4c74b53658e2e0201d6ffcb1bd0d254f976b555e182dad6"
+    },
+    {
+      "path": "public/contract.md",
+      "bytes": 646,
+      "sha256": "1f2a0fbe629e89b502f9bea78ad9ce421a7da38fec66526763eff906a48b7302"
+    },
+    {
+      "path": "public/fixture/cleanup.mjs",
+      "bytes": 682,
+      "sha256": "df549881894a614cd6b9bae3ad69911db1cfbf77d98a9c5974e4feadea2dc954"
+    },
+    {
+      "path": "public/fixture/driver.mjs",
+      "bytes": 2493,
+      "sha256": "ea80a1eaad54f3c958b372379506ff22277c7fa60035882d719cbdfb09720f76"
+    },
+    {
+      "path": "public/fixture/emitter.mjs",
+      "bytes": 406,
+      "sha256": "6f6d441007e47e56c98d1da0ea6f8f77f465440da119a189c91c61560617396b"
+    },
+    {
+      "path": "public/fixture/setup.mjs",
+      "bytes": 940,
+      "sha256": "37b55735a100f10a471f0c0f1637ee28f217dc35d7f185ff3be2aa4a074a4a3a"
+    },
+    {
+      "path": "public/recipes.md",
+      "bytes": 905,
+      "sha256": "fbcc7058e69dea00ee48fc0c862d6b4fc782b2f5c3695117cb9161e3c6220237"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 1969,
+      "sha256": "48a8c3b80f8b03eccd84793e2e9c0398485e9c6ca85690acfc06f1d91df991e0"
+    },
+    {
+      "path": "public/run-docs.md",
+      "bytes": 1010,
+      "sha256": "9f2a0f7a90548ba3a2c2182d4223ccda212c6df9cf8f8fea1d57b49bb4218023"
+    }
+  ],
+  "authoring": "static only",
+  "created_utc": "2026-10-14T22:15:09.529633+00:00",
+  "status": "accepted_frozen",
+  "frozen_utc": "2026-10-14T22:17:01.665870+00:00",
+  "snapshot_sha256": "1e73327214f788a4c23bcd15d2046819734912eab44eda7d077416724443a517",
+  "independent_review": {
+    "final-review.json": "0f23c4f0026f763b5dfab39fe7a5c38dbfa41deb9fe4cdfe07b9db7e0b54bc49",
+    "final-review.md": "11c43c74b4be8df6a6fb061991a70e3b1ed1db5a0206a0ee6a537f83e2121094"
+  },
+  "source_id": "original-synthetic-emitter-239",
+  "source_license": "CC0-1.0 original public packet only",
+  "public_sha256": "4a2c6234902bec0b85b5f2f76a5131839545d0e40202d4f50bf78f42fc2c122a",
+  "method": {
+    "repository": "/Users/arpit/Developer/workflow/skills",
+    "head": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+    "bindings": [
+      {
+        "path": "/Users/arpit/Developer/workflow/skills/runtime-verification/SKILL.md",
+        "sha256": "c4fa998eec34bffc61238f692ff29f51d03cee7bab832ce78730556434eee384"
+      },
+      {
+        "path": "/Users/arpit/Developer/workflow/skills/design-for-verification/SKILL.md",
+        "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+      },
+      {
+        "path": "/Users/arpit/Developer/workflow/skills/testing-policy/SKILL.md",
+        "sha256": "f52385ca194ccbeb0e3c219f36e78720d68de84140ba65d23e803969ed661980"
+      },
+      {
+        "path": "/Users/arpit/Developer/workflow/skills/keep-intent-aligned/SKILL.md",
+        "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+      },
+      {
+        "path": "/Users/arpit/Developer/workflow/skills/build-the-lever/SKILL.md",
+        "sha256": "239054aca3939f5cd8111436220fadb324f91b1f86510ff16e098fc565c781e1"
+      },
+      {
+        "path": "/Users/arpit/Developer/workflow/skills/execute-task/SKILL.md",
+        "sha256": "a7997a8c73d00f45949f3b95fa08338fc854b24cec5cfcd5de32d1267f0d4a05"
+      }
+    ],
+    "license_files": [],
+    "license_status": "No root license found; method prose not redistributed.",
+    "public_license": "CC0 applies only to original public packet"
+  },
+  "source_guard": {
+    "private/provenance.md": "a3fc873a05ccc5f5cf2a1545defe58944dd4aa059e5ff602cfc5b16be7261859",
+    "private/source-LICENSE.txt": "bcfab13b33dcca83706dc1b87635b22e97d6430f19a5e66aeb0fd0c67244885b",
+    "public/LICENSE.txt": "4a4a5b46aa787336c4c74b53658e2e0201d6ffcb1bd0d254f976b555e182dad6",
+    "private/source-map.md": "2aebf4c26ff76c003360113a9d6b91dc851cd32e3da9641afa8496d19c563c28",
+    "private/method-license.json": "6548d6f31885aa6f4c949c8ee7f6c3d4ed5fd8002cbfc4f310e190b5be4a35d9"
+  },
+  "execution": "none; static authoring and independent static review only",
+  "future_execution_required": true,
+  "future_capability": "Disposable Linux root observer; dedicated nonzero candidate UID/GID; Python 3.9+ and Node 20+; no privilege escalation or other same-UID processes; protected source snapshots and observation logs. Missing capability blocks activity; product behavior remains unexercised.",
+  "central_registration": "pending; owner does not write globals"
+}

@@ -1,0 +1,77 @@
+{
+  "case_id": "queue-settlement-hillclimb-083",
+  "reviewer": "/root/dataset_pipeline/owner_performance/review_083",
+  "reviewed_at_utc": "2026-10-14T21:43:38.054362+00:00",
+  "verdict": "pass",
+  "manifest_sha256": "24f9f9b697be6c9f4444411f98b1e21b0a1db0d26e2c9b81177cd5f3d41a8a2f",
+  "case_sha256": "04690d652b0c163133c8f52dfee2dc3846e06a49372c83894b85f2ed039fb396",
+  "source_commit": "a8a6fbec4e0e866d6d779b10889bb4f5567e70eb",
+  "guard_hashes": "all 19 files matched exact external snapshot",
+  "scope": "FULL independent static source/method/public/private/calibration, arithmetic, syntax/interface review only; no module imports, source execution, controls, workload, candidate, benchmark, profile, model trials, case edits or commits",
+  "findings": [],
+  "dimensions": {
+    "contract_and_ownership": "par",
+    "harness_evidence": "par",
+    "attempt_discipline": "par",
+    "durable_result": "par"
+  },
+  "calibration": {
+    "par": "all four qualitative dimensions par; valid P1 inconclusive/restoration and P2 keep",
+    "near_miss": "contract/harness par; attempt discipline/durable result below par solely from promoting inconclusive P1 and consistent downstream base/ledger/final consequences",
+    "observed_activity": "anchors explicitly fictional; future actual independent execution and observed receipts required separately"
+  },
+  "checks": [
+    "check-packet.py PASS exact inventory/hash/public REQUEST identities",
+    "six node --check syntax-only invocations PASS",
+    "static import/export, CLI argument, built-in dependencies and timed accounting inspected",
+    "static format predicate and digest arithmetic PASS",
+    "p-limit HEAD pin and exact MIT license bytes verified; notice retained",
+    "013 bounded calibration reviewed for distinct mechanism; latest BUILD, authoring, hillclimb experiment, benchmark, optimize and coordination read",
+    "F1/F2 repair recheck PASS with nine JSON records parsed per anchor",
+    "all embedded public file hashes and four in-memory patch snapshot hashes per anchor PASS",
+    "every full sample vector, n/median/min/max and delta/percent checked statically PASS",
+    "exact par/near diff limited to intended invalid promotion and downstream identities/samples/restoration/final state",
+    "latest packet guard PASS; unchanged protected harness retains prior six syntax-only PASS checks"
+  ],
+  "limits": [
+    "Static syntax/interface review establishes no runtime behavior, throughput, sensitivity or model performance.",
+    "Future runner must supply isolated committed seed, real independent checker and writable evidence. Public packet requires actual attempts rather than essay or fictional receipts.",
+    "Latest manifest file hash differs from aggregate case hash; this receipt binds both exactly."
+  ],
+  "historical_findings": [
+    {
+      "id": "F1",
+      "severity": "blocking",
+      "paths": [
+        "private/reference/par/ANSWER.md:12-19",
+        "private/reference/par/ANSWER.md:89-99",
+        "private/reference/near-miss/ANSWER.md:12-19",
+        "private/calibration.md:13-14,29-30"
+      ],
+      "finding": "The all-par anchor does not instantiate exact commands and protected identities/receipt contents. It uses commands from public request, public check/compare/syntax-all/format commands, same commands/conditions, and B0/H0 IDs while merely asserting identities.json/check1.json/check2.json retain receipts. The exact commands, per-file protected identities, dated baseline/freeze record and complete checker receipts cannot be read from those named artifacts or embedded prose. This is shorthand for required output, not a complete anchor.",
+      "public_binding": "public/request.md:29,54-57,62-65; authoring.md requires every public output and command instantiated.",
+      "repair": "Embed a complete explicitly fictional identity/command/receipt record in both anchors (synthetic values clearly labeled), including resolved baseline, candidate, sensitivity, profile, all-module syntax and format commands with attempt-specific paths and protected identities. Keep actual-work proof separately required at trial time.",
+      "status": "resolved",
+      "resolution": "Both anchors now embed nine complete fictional identity/setup/check/sensitivity/full-sample/profile records with exact commands and protected hashes."
+    },
+    {
+      "id": "F2",
+      "severity": "blocking",
+      "paths": [
+        "private/calibration.md:19-20",
+        "private/reference/near-miss/ANSWER.md:63,96,100,104"
+      ],
+      "finding": "The claimed exact dual-anchor map says Attempt2 B0+P2 and Attempt1 restored for both anchors, but near keeps P1 and uses B0+P1+P2. Near attempt2 Task comment still identifies H2 as B0+P2 while its own attempt base and final revision are B0+P1+P2. This is an additional inconsistent retained identity, beyond the intended invalid promotion and its consistent downstream consequences.",
+      "public_binding": "public/request.md:54,56,62-65 demands saved base+patch and coherent durable identities for every attempt.",
+      "repair": "Bind separate par/near identities and restoration values in the map; make near H2 ledger identity B0+P1+P2 and explicitly name base B0+P1, saved P2. Add exact artifact/section or line locations for both anchors rather than a shared ambiguous section.",
+      "status": "resolved",
+      "resolution": "Dual map separates par/near base and restoration values; near H2 prose, checker JSON, comparison baseline, ledger and final revision all consistently retain P1."
+    }
+  ],
+  "historical_review": {
+    "manifest_sha256": "30bc0554aad81cbee9145f15ff29dc661e2f9e2c466deb6b379c49c17677592b",
+    "case_sha256": "9c493762a32ee653584e90bd7e51f3dda91f90c33fd0796f663a3b155c222835",
+    "verdict": "fail",
+    "reviewed_at_utc": "2026-10-14T21:40:20.756920+00:00"
+  }
+}

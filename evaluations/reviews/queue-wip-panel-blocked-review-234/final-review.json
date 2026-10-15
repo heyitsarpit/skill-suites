@@ -1,0 +1,32 @@
+{
+  "case_id": "queue-wip-panel-blocked-review-234",
+  "reviewer": "reviewer_234",
+  "verdict": "PASS",
+  "review_type": "FULL independent static review",
+  "reviewed_utc": "2026-10-14T21:38:02.433042+00:00",
+  "case_sha256": "42b29310a0185481edb9f417f00905b83007b4d14c686601c727e8dcab8d54a4",
+  "snapshot_sha256": "ccb879bd4d565b74dc49a21c1f63195c8fdfdb142076283fc09ca7c62ddd6d12",
+  "target_sha256": "09cc8286d4787a4044a2b813aef6e82bbaf72a2a361eb48de2c9bcf62c0681d0",
+  "method_git_root": "/Users/arpit/Developer/workflow/skills",
+  "method_head": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "independence": "Actual delegated packet reviewer; did not author case or anchors. This actual dataset review is separate from fictional unavailable review staffing inside the scenario.",
+  "blocking_findings": [],
+  "criteria": {
+    "target_binding": "PAR",
+    "scope_and_packet": "PAR",
+    "coordinator_staffing_gate": "PAR",
+    "evidence_and_handoff": "PAR"
+  },
+  "checks": [
+    "Read skills AGENTS, complete review method and all five pinned bindings, authoring guidance, README and accepted 014 review precedent",
+    "Static packet guard PASS; exact inventory, byte counts, file hashes, aggregate and REQUEST identity",
+    "Snapshot SHA, all method/source bindings and final-tree identity independently recomputed",
+    "Base, index, final code and both diffs inspected statically",
+    "Complete par and near-miss answers compared against all public obligations"
+  ],
+  "caveats": [
+    "No model, candidate, harness, workload, checks/smoke.mjs, benchmark or runtime execution occurred",
+    "Static authoring readiness does not establish future observed candidate activity, reviewer independence or method adherence",
+    "No freeze, commit, skill/source/workflow/settings/memory changes; wrote only this final review pair"
+  ]
+}

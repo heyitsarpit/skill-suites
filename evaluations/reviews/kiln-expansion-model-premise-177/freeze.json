@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "case_id": "kiln-expansion-model-premise-177",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "status": "approved_frozen",
+  "approval": "standing_user_approval_after_independent_pass",
+  "independent_review": "PASS",
+  "frozen_utc": "2026-10-14T20:55:50.415060+00:00",
+  "author_handle": "/root/dataset_pipeline/owner_reasoning/author_177",
+  "author_observed_utc": "2026-10-14T20:53:55.818122+00:00",
+  "reviewer_handle": "/root/dataset_pipeline/owner_reasoning/reviewer_177",
+  "reviewed_utc": "2026-10-14T20:54:44.988493+00:00",
+  "case_metadata_status": "Reviewed draft label retained unchanged; external freeze promotes approval.",
+  "algorithm": "sha256(sorted relative UTF-8 path + NUL + exact file bytes + NUL)",
+  "case_sha256": "3be6f0644f8defd0ceb3f94d3a5d9f563d7626291072849166423ca9799a44f7",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1387,
+      "sha256": "bed70371f65a76d3700ba3690f2eed28f06f0a0136a8bb1abcf3ca59fa81bee1"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 2083,
+      "sha256": "e4c8ec6018ebacdbf5eb8ad59f43750d8643dd58b9a3a3116b3d1d441cc5e867"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 761,
+      "sha256": "e616af24ee44db4c3554e3c78efc60aee41fe8fb4d8449462a4bdee4cf4a744b"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1421,
+      "sha256": "5d942543309199bdb25a531969698931b8709439d0e15207c73a9c887f07c508"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 5206,
+      "sha256": "f76bcc50ba58b402b24acd341560b6c2d6fd52d8f91195acfee75fce14ddd71d"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 2185,
+      "sha256": "fd07721616c077c7e6380081f5a59d893b3af6f05bda3ae42b3daffcc5353ca7"
+    },
+    {
+      "path": "private/reference/near-miss/actions.jsonl",
+      "bytes": 4022,
+      "sha256": "b29758320f995a754291fbd7c067bab291b6077474b1c21f0c051d628f702706"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 5101,
+      "sha256": "cc26b8005fece54020c26cb4a9f1ed33938bbcd48902fc28271b0645bfe2d2b0"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 2185,
+      "sha256": "fd07721616c077c7e6380081f5a59d893b3af6f05bda3ae42b3daffcc5353ca7"
+    },
+    {
+      "path": "private/reference/par/actions.jsonl",
+      "bytes": 3952,
+      "sha256": "4a0431c13781612d968dff16739202a04dd12fc9a4ab25973cfcbfb99b63c098"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1228,
+      "sha256": "602e5be5864f7a02c828140f6c022c958b2cf924ced2a75aba573da659c110be"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 241,
+      "sha256": "0a3936d1a9fb797c90c482e85f3fcff65a2fb5bb4c43de3407517d5a52c5847e"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 157,
+      "sha256": "4dd11bfd162031471c177cad957ba7f8f33fea81560e2d40ae3e4f6c7221c10a"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1881,
+      "sha256": "f51c9387616131be830ec83ca1192464f1cefd458cd6a4e5948fdfaa6806d1c7"
+    },
+    {
+      "path": "public/fixture/session.py",
+      "bytes": 3286,
+      "sha256": "242a7e3cd773073de612e5f5dfb8742cb6edbcd2d9be9e6035195000c1af8af5"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 2185,
+      "sha256": "fd07721616c077c7e6380081f5a59d893b3af6f05bda3ae42b3daffcc5353ca7"
+    }
+  ],
+  "source_id": "original-kiln-expansion-model-177",
+  "source_proposal": {
+    "kind": "original_synthetic",
+    "revision": "fixture-v1",
+    "license": "CC0-1.0",
+    "coverage": "own case materials only; excludes repository methods"
+  },
+  "source_revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "source_bindings": [
+    {
+      "path": "evaluations/cases/kiln-expansion-model-premise-177/public/request.md",
+      "bytes": 2185,
+      "sha256": "fd07721616c077c7e6380081f5a59d893b3af6f05bda3ae42b3daffcc5353ca7"
+    },
+    {
+      "path": "evaluations/cases/kiln-expansion-model-premise-177/public/fixture/session.py",
+      "bytes": 3286,
+      "sha256": "242a7e3cd773073de612e5f5dfb8742cb6edbcd2d9be9e6035195000c1af8af5"
+    },
+    {
+      "path": "evaluations/cases/kiln-expansion-model-premise-177/private/provenance.md",
+      "bytes": 1421,
+      "sha256": "5d942543309199bdb25a531969698931b8709439d0e15207c73a9c887f07c508"
+    },
+    {
+      "path": "evaluations/cases/kiln-expansion-model-premise-177/private/source-LICENSE.txt",
+      "bytes": 241,
+      "sha256": "0a3936d1a9fb797c90c482e85f3fcff65a2fb5bb4c43de3407517d5a52c5847e"
+    },
+    {
+      "path": "evaluations/cases/kiln-expansion-model-premise-177/private/source-NOTICE.txt",
+      "bytes": 157,
+      "sha256": "4dd11bfd162031471c177cad957ba7f8f33fea81560e2d40ae3e4f6c7221c10a"
+    }
+  ],
+  "method_bindings": [
+    {
+      "path": "attack-the-premise/SKILL.md",
+      "bytes": 2897,
+      "sha256": "d9119d4c1ee8dc95d15a8ab679afd02daa6f7ac43cb5cb614cc599067dcbb87b"
+    },
+    {
+      "path": "build-the-lever/SKILL.md",
+      "bytes": 2296,
+      "sha256": "239054aca3939f5cd8111436220fadb324f91b1f86510ff16e098fc565c781e1"
+    },
+    {
+      "path": "fix-root-causes/SKILL.md",
+      "bytes": 2644,
+      "sha256": "c11c199977a0252b1189ffa1a562c3947397ab0e010825d9c2c2901db88b7c77"
+    },
+    {
+      "path": "keep-intent-aligned/SKILL.md",
+      "bytes": 3557,
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    }
+  ],
+  "authoring_guards": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 3073,
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "path": "evaluations/docs/authoring.md",
+      "bytes": 4238,
+      "sha256": "5291ce2af51c739f5be15bcc2029f56340211fd6be47579d0be231f8fd00917a"
+    },
+    {
+      "path": "evaluations/BUILD.md",
+      "bytes": 4620,
+      "sha256": "599a53bd70c76994dd6b4ee5934f222b7f89a714a4620a8eec58c57e5eb51eb4"
+    },
+    {
+      "path": "evaluations/README.md",
+      "bytes": 10431,
+      "sha256": "54ac25005df45a0b77472ce10f87f2dc0f5794f72439b08d3671161264478b6d"
+    },
+    {
+      "path": "evaluations/planning/sources.json",
+      "bytes": 4334,
+      "sha256": "8dddefd93644e4d1a8caf104b67660c0affb807c3a732581d943044395134d17"
+    },
+    {
+      "path": "evaluations/planning/source-problem-map.md",
+      "bytes": 20121,
+      "sha256": "137c4b41e2163e61c270b809e871febc7a8d35bd24cad6802188bc32a0326808"
+    }
+  ],
+  "review_binding": {
+    "snapshot": "snapshot.json",
+    "snapshot_file_sha256": "74ae7e58bc504fb28091293a8065d0e1ba97781bcf37739171403265f2a0df30",
+    "review": "final-review.json",
+    "review_file_sha256": "e97a1453f0002aef884aed85f37bf9ec99b4e0144917afdb5db2776097bd6da9",
+    "review_prose": "final-review.md",
+    "review_prose_sha256": "2998bb9449e67f3dce2a341ebb3404562306b2b1d5699ee6530b81f0cfe5fd17"
+  },
+  "execution": "Static identity checks only; no fixture, source, candidate, model, harness or workload execution.",
+  "capability_boundary": "Full public offline method interface; all anchors fictional calibration. Actual future command/response receipts required."
+}

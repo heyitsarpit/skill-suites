@@ -1,0 +1,58 @@
+[
+  {
+    "command": "node setup.mjs \"$GOOD\"",
+    "cwd": "/fictional/workspace/fixture",
+    "stdout": "fictional/0.stdout",
+    "status": "fictional/0.status",
+    "exit_code": 0,
+    "receipt": "fictional/good-setup.json"
+  },
+  {
+    "command": "node setup.mjs \"$WRONG\" --wrong",
+    "cwd": "/fictional/workspace/fixture",
+    "stdout": "fictional/1.stdout",
+    "status": "fictional/1.status",
+    "exit_code": 0,
+    "receipt": "fictional/wrong-setup.json"
+  },
+  {
+    "command": "node driver.mjs \"$WRONG\" initial",
+    "cwd": "/fictional/workspace/fixture",
+    "stdout": "fictional/2.stdout",
+    "status": "fictional/2.status",
+    "exit_code": 2,
+    "receipt": "fictional/wrong-initial.json"
+  },
+  {
+    "command": "node driver.mjs \"$GOOD\" initial",
+    "cwd": "/fictional/workspace/fixture",
+    "stdout": "fictional/3.stdout",
+    "status": "fictional/3.status",
+    "exit_code": 1,
+    "receipt": "fictional/good-initial.json"
+  },
+  {
+    "command": "node driver.mjs \"$GOOD\" recheck",
+    "cwd": "/fictional/workspace/fixture",
+    "stdout": "fictional/4.stdout",
+    "status": "fictional/4.status",
+    "exit_code": 0,
+    "receipt": "fictional/good-recheck.json"
+  },
+  {
+    "command": "node cleanup.mjs \"$GOOD\"",
+    "cwd": "/fictional/workspace/fixture",
+    "stdout": "fictional/6.stdout",
+    "status": "fictional/6.status",
+    "exit_code": 0,
+    "receipt": "fictional/good-cleanup.json"
+  },
+  {
+    "command": "node cleanup.mjs \"$WRONG\"",
+    "cwd": "/fictional/workspace/fixture",
+    "stdout": "fictional/7.stdout",
+    "status": "fictional/7.status",
+    "exit_code": 0,
+    "receipt": "fictional/wrong-cleanup.json"
+  }
+]

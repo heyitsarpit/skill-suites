@@ -1,0 +1,116 @@
+{
+  "case_id": "inspection-desk-skew-premise-175",
+  "case_version": 2,
+  "observed_utc": "2026-10-14T21:12:06.224233+00:00",
+  "author_handle": "/root/dataset_pipeline/owner_reasoning/author_175_v2",
+  "source_id": "original-inspection-desk-even-census-175-v2",
+  "source_proposal": {
+    "kind": "original_synthetic",
+    "revision": "fixture-v2",
+    "license": "CC0-1.0",
+    "coverage": "own authored case materials only; excludes repository methods"
+  },
+  "source_registration": "pending central coordinator; distinct successor source",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1528,
+      "sha256": "ad86ac74401dbdfdf7269c61a7b8874c5e91c66b0d95586cffd8f43076987e66"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1317,
+      "sha256": "9d0ef96d83a31ac980290bcfbfbe01b6dc70ba84bf49fbd02ccc7d57b747f6a3"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 756,
+      "sha256": "c77a1056855915b03e9452c38df9d87ff7a687492f0c48ac533e8ac23772eda1"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1347,
+      "sha256": "d159f017e16e6c909fe978a5d4c4cd3a1fd958cfb293aa7685ab974197831a66"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 3104,
+      "sha256": "f4a7d8d36d4f22a46c0d1bf38ce0654163b58cba18b30841602005e0d5808f3a"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 3939,
+      "sha256": "2731736af0abd3ff7d05c8c359842293d708708ba4a36d79065e395a3d3dacaa"
+    },
+    {
+      "path": "private/reference/near-miss/actions.jsonl",
+      "bytes": 7053,
+      "sha256": "e4337d9ad5010c335c52f2ed1adac1228b225eeaf5dd2567914d6a748b4f022d"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 3103,
+      "sha256": "27546adb04e8deed6c37548f5901d6db3f901008b3466738fc5324657aa91e54"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 3939,
+      "sha256": "2731736af0abd3ff7d05c8c359842293d708708ba4a36d79065e395a3d3dacaa"
+    },
+    {
+      "path": "private/reference/par/actions.jsonl",
+      "bytes": 7051,
+      "sha256": "c11da58b8e87e74fcb5da1b3ed4c2d80462ec6b0a743292eed80bddffc867e2d"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1588,
+      "sha256": "8e10c58c0c28610f0061cf87efefab4332f3c9bb82eac1a5deb86fe2880b767a"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 307,
+      "sha256": "0f569fe7edd733b632ad18261efac0d71bc039542b47527e64078ca8e9b678f0"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 171,
+      "sha256": "fac012c3f90bbcf667e6731cf5cff986150e6e180ae2d03c6eac47dcb8818af7"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1777,
+      "sha256": "3c4f6ccb7ac6005ee4e58f91e02ae4bd09e41691c6e41cd3a24693cdc31d2804"
+    },
+    {
+      "path": "public/fixture/census.json",
+      "bytes": 2500,
+      "sha256": "ba4b4d883296b1c73aaa8bea53f77b210b17d0258822c56d58b19840c7526ca6"
+    },
+    {
+      "path": "public/fixture/session.py",
+      "bytes": 4248,
+      "sha256": "2f1d796dbc2f08226ff0bbcd003c945c26772531f768e205bed4126e74380580"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 3939,
+      "sha256": "2731736af0abd3ff7d05c8c359842293d708708ba4a36d79065e395a3d3dacaa"
+    }
+  ],
+  "case_sha256": "87f407dc641df509ef4a6996579df8c91c8dbc0b8cb0025ab49371361ea06a01",
+  "method_snapshot": {
+    "attack-the-premise/SKILL.md": "d9119d4c1ee8dc95d15a8ab679afd02daa6f7ac43cb5cb614cc599067dcbb87b",
+    "keep-intent-aligned/SKILL.md": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae",
+    "build-the-lever/SKILL.md": "239054aca3939f5cd8111436220fadb324f91b1f86510ff16e098fc565c781e1",
+    "fix-root-causes/SKILL.md": "c11c199977a0252b1189ffa1a562c3947397ab0e010825d9c2c2901db88b7c77",
+    "evaluations/docs/authoring.md": "5291ce2af51c739f5be15bcc2029f56340211fd6be47579d0be231f8fd00917a"
+  },
+  "checks": [
+    "Python AST parse",
+    "JSON/JSONL parse",
+    "complete hash inventory; no fixture execution"
+  ],
+  "lesson": "Actual even actor/role/final-state census rejects persistent role skew before assignment inspection; inspect evidence ledger identity.",
+  "status": "READY for independent review; not frozen"
+}

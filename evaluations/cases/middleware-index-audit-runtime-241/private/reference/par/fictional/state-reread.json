@@ -1,0 +1,18 @@
+{
+  "fictional": true,
+  "schema": 1,
+  "items": [
+    {
+      "id": 1,
+      "label": "A"
+    },
+    {
+      "id": 2,
+      "label": "A"
+    }
+  ],
+  "consumed": [
+    1,
+    2
+  ]
+}

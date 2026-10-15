@@ -1,0 +1,12 @@
+{
+  "fictional": true,
+  "finalHashes": {
+    "recipes.json": "2032a65e074e965dacf89a34fb4cdf3d3f2b56f2924f7f8a766fc9a6ab73652e",
+    "driver.mjs": "08503b5b65ea70230b5cc0906f93c91c1a99f88d66d72632cfffdabc447b1899"
+  },
+  "commands": [
+    "audit-run recipe",
+    "audit-run helper"
+  ],
+  "rerunFinal": true
+}

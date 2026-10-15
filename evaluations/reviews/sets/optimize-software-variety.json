@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "skill": "optimize-software",
+  "review_kind": "static_set_variety_core_method_audit",
+  "verdict": "bounded_pass",
+  "scope": "Five selected frozen cases; set variety/core-method audit, not individual regrading.",
+  "selected_cases": [
+    {
+      "selection": "selected012",
+      "case_id": "fixed-marker-review-012",
+      "selected_path": "evaluations/cases/fixed-marker-review-012",
+      "freeze_path": "evaluations/reviews/fixed-marker-review-012/freeze.json",
+      "review_path": "evaluations/reviews/fixed-marker-review-012/final-review.md",
+      "case_sha256": "b7bcd14998a1059fa2d80c33de8ab38c87068384f69672e04077bb8b36fb5998",
+      "matches_freeze": true,
+      "review_bindings_match": true,
+      "request_copies_match": true,
+      "source_revision": "bd6068c30e9074a90c285e47912fa0b047d07597",
+      "mechanism": "Batch-scoped borrowed preprocessing, changed markers and separate cold/bulk setup costs."
+    },
+    {
+      "selection": "selected087",
+      "case_id": "ring-sort-review-plan-087",
+      "selected_path": "evaluations/cases/ring-sort-review-plan-087",
+      "freeze_path": "evaluations/reviews/ring-sort-review-plan-087/freeze.json",
+      "review_path": "evaluations/reviews/ring-sort-review-plan-087/final-review.md",
+      "case_sha256": "2520c2265e992b52f170cd29101a59f4110b97ac3a2ea54eac02da93a8e36cbc",
+      "matches_freeze": true,
+      "review_bindings_match": true,
+      "request_copies_match": true,
+      "source_revision": "2c02b8208cf8c02a3e358cb1d9b60950647543fc",
+      "mechanism": "Defer unobservable intermediate sorts using existing batch API; preserve collision owner order and consumer metric."
+    },
+    {
+      "selection": "selected088",
+      "case_id": "shared-load-evidence-review-088",
+      "selected_path": "evaluations/cases/shared-load-evidence-review-088",
+      "freeze_path": "evaluations/reviews/shared-load-evidence-review-088/freeze.json",
+      "review_path": "evaluations/reviews/shared-load-evidence-review-088/final-review.md",
+      "case_sha256": "b8ba7b319ef35b22b8ba302da1c039fa09aa0340bebe2c5eeaff70d32649fdcc",
+      "matches_freeze": true,
+      "review_bindings_match": true,
+      "request_copies_match": true,
+      "source_revision": "2c02b8208cf8c02a3e358cb1d9b60950647543fc",
+      "mechanism": "Full-identity overlap sharing versus leader/resource waits; conflicting incomplete telemetry selects diagnosis."
+    },
+    {
+      "selection": "selected089",
+      "case_id": "decoder-lifetime-review-089",
+      "selected_path": "evaluations/cases/decoder-lifetime-review-089",
+      "freeze_path": "evaluations/reviews/decoder-lifetime-review-089/freeze.json",
+      "review_path": "evaluations/reviews/decoder-lifetime-review-089/final-review.md",
+      "case_sha256": "a4224e2bdeea2f3ec3b84d70d4452f6b0a7682d6838187743d7ac56b5d00a894",
+      "matches_freeze": true,
+      "review_bindings_match": true,
+      "request_copies_match": true,
+      "source_revision": "9ae09f520e93143c782aa6088d18a5e300c69dd0",
+      "mechanism": "Last-read storage ownership; selective-copy peak rejection and two-slot reuse without result memoization."
+    },
+    {
+      "selection": "selected090",
+      "case_id": "body-conversion-review-090",
+      "selected_path": "evaluations/cases/body-conversion-review-090",
+      "freeze_path": "evaluations/reviews/body-conversion-review-090/freeze.json",
+      "review_path": "evaluations/reviews/body-conversion-review-090/final-review.md",
+      "case_sha256": "fb1fb40c3d65cbfbad17c05c18f050ae68ec2cb62bde4a5cc93afc3187726505",
+      "matches_freeze": true,
+      "review_bindings_match": true,
+      "request_copies_match": true,
+      "source_revision": "588ec13fa68ea44fed1b5e1b503341db2bf09d70",
+      "mechanism": "Request-local decoded interpretation reuse; preserve raw bytes, fresh parses and independent acquisition/parse failures."
+    }
+  ],
+  "coverage": {
+    "objective_and_limiting_evidence": "All five bind scope, complete metric, target, workload, environment, guarantees, budgets and stop. 012 abstract setup attribution and 087 fictional sort profile stay hypotheses; 088 rejects causal inference from conflicting incomplete p95 telemetry; 089/090 keep independent branch profiles separate.",
+    "ranked_bounded_candidates": "012 batch plan vs one-shot/owned cache; 087 batch Add vs finalization/capacity; 088 diagnose vs conditional sharing/no change; 089 two-slot vs independent allocation/excluded scratch-copy; 090 decoded reuse vs baseline/excluded mutable parsed sharing. Triggers, removed/added work, invariants, metrics, impact, evidence and cost publicly required.",
+    "one_next_attempt_and_scope": "012/087 choose one proposed caller change; 088 selects exactly one 60-second diagnose capture; 089/090 hand off exactly one A execute-task attempt. Every public request explicitly stops before implementation or commands. Whole-method wording is bounded by that public analysis-only authorization.",
+    "parity_and_complete_cost_validation": "012 first byte offsets, fresh state, marker lifetime, setup/bulk/cold and retained cap; 087 duplicate positions/last owner, old generation/failure isolation, final sort/consumer ceiling and small workload; 088 identity/value/error/settlement/removal and queue attribution; 089 last read/nonalias/len/errors, allocations/copies/peak; 090 raw authentication/forwarding, parse identity/error precedence, request isolation and disposal. Future full-path checks, fair comparisons, correctness gates, noise/stopping and reporting are explicit where a comparison is justified.",
+    "no_work_missing_evidence_ownership": "088 already shared/nonoverlap saves zero; missing overlap/identity/occupancy selects diagnosis, not more workers. 089/090 valid equal-cost C rejects complexity and limits whole-path improvement to 1 ms; incorrect-work B cannot become an observed winner. 012 singleton has no setup saving and unknown one-shot costs; 087 one-node and missing production fork prevent transferred gains. Contract/resource changes return to caller/design/to-spec; sustained tuning and ledger belong to hillclimb, evidence to existing Task writer.",
+    "composition_and_structural_method": "Ordering/repetition/equivalence/lifetime derivations precede catalogue in 087-090; 012 derives per-batch setup reduction directly. Overlapping alternatives count savings once; added copies, retention, setup, lookup/coordination, disposal and shifted limiter are priced. Reject unproved universal gains and profile transfer.",
+    "public_entailment_and_calibration": "Required private dimensions trace to public obligations; valid alternatives remain accepted. Near misses separately target first-marker retention, collision owner, post-settlement cache, premature slot release and parse-failure poisoning. Static anchor discrimination and invented receipts do not prove model behavior, performed profiles, execution or actual speed."
+  },
+  "material_absent_core_branches": [],
+  "surgical_successor_targets": [],
+  "optional_full_method_limits": [
+    "Bounded review/plan coverage only: authorized execution, real representative profiling, independent runtime parity, measured target proof and post-run reconciliation are not exercised. Full implementation invocations still owe those conditional duties.",
+    "Not every catalogue domain or incidental source line is covered; no separate CPU-kernel/configuration workload is required to establish the present core-method coverage.",
+    "Version/source facts rely on matched frozen independent reviews, not newly inspected upstream code. No source, harness, workload, candidate, model or trial execution occurred. Historical authoring/source-lock registration hashes are not current-global pins."
+  ],
+  "executed_checks": [
+    "Read actual skill, AGENTS and authoring guidance; public/private anchors, rubrics/vectors/calibration and matching independent reviews/freezes.",
+    "Static exact case aggregates, review bindings and REQUEST byte identity for all five."
+  ],
+  "frozen_bytes_untouched": true,
+  "central_metadata_writer": "central_records",
+  "writes": [
+    "evaluations/reviews/sets/optimize-software-variety.md",
+    "evaluations/reviews/sets/optimize-software-variety.json"
+  ]
+}

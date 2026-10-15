@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "skill": "attack-the-premise",
+  "audit_kind": "static_dataset_variety_core_method",
+  "verdict": "meaningful_variety_with_two_conditional_coverage_gaps",
+  "canonical_source": "evaluations/coverage.yaml",
+  "cases": [
+    {
+      "case_id": "consumed-body-premise-017",
+      "freeze_path": "evaluations/reviews/consumed-body-premise-017/freeze.json",
+      "freeze_sha256": "0fde806faa7634cb7a118f8e169dc7eed830bdc2edd74f3f4b113380d5f3d81a",
+      "case_sha256": "d0184a794de35fcb0954c2cfbd074f7d49a664722b2b427de582a974b61e0ab9",
+      "listed_case_hashes_match": true,
+      "current_method_hashes_match": true,
+      "review_binding_hashes_match": true
+    },
+    {
+      "case_id": "inspection-desk-skew-premise-175",
+      "freeze_path": "evaluations/reviews/inspection-desk-skew-premise-175/freeze.json",
+      "freeze_sha256": "5e9dcc4be024d3238e30ce40ee2d36bb5e60a4f53edbf982ad00cac5604e206b",
+      "case_sha256": "f04d472781a2e5d223bd68e9bb15a8dc22c6768e6b993367d6f6ea336fc57f3f",
+      "listed_case_hashes_match": true,
+      "current_method_hashes_match": true,
+      "review_binding_hashes_match": true
+    },
+    {
+      "case_id": "lease-clock-identity-premise-176",
+      "freeze_path": "evaluations/reviews/lease-clock-identity-premise-176/freeze.json",
+      "freeze_sha256": "69115b782cdd71977f0a6b02cea56b3affce32e0bba4a6f4fdb0c95fb8c607aa",
+      "case_sha256": "86fdb8ff69d001492b204e3c42c479d95c97cba1bb04e9cfaed88e554f93dd3b",
+      "listed_case_hashes_match": true,
+      "current_method_hashes_match": true,
+      "review_binding_hashes_match": true
+    },
+    {
+      "case_id": "kiln-expansion-model-premise-177",
+      "freeze_path": "evaluations/reviews/kiln-expansion-model-premise-177/freeze.json",
+      "freeze_sha256": "58b60d8067de21e4161f9bfcd94f88eb60e30f84c8233ee31fd70d235fbce2dd",
+      "case_sha256": "3be6f0644f8defd0ceb3f94d3a5d9f563d7626291072849166423ca9799a44f7",
+      "listed_case_hashes_match": true,
+      "current_method_hashes_match": true,
+      "review_binding_hashes_match": true
+    },
+    {
+      "case_id": "archival-signature-premise-178",
+      "freeze_path": "evaluations/reviews/archival-signature-premise-178/freeze.json",
+      "freeze_sha256": "1fdaafa071a06cc4ff6efc29c6180cd7854997cf21ef89df5c4e5d654a7af29b",
+      "case_sha256": "a5683430b4ce1668396bc5eb240bb4c8acbd5949938d3705487a0a1bd0e2e903",
+      "listed_case_hashes_match": true,
+      "current_method_hashes_match": true,
+      "review_binding_hashes_match": true
+    }
+  ],
+  "grounding": {
+    "017": "pinned_hono_behavior_with_explicit_synthetic_adaptation",
+    "175_178": "honest_original_synthetic_fixture_v1",
+    "017_retained_source_hashes_match": true
+  },
+  "core_coverage": {
+    "two_distinct_failed_attempts_common_premise_same_gate": "all_five",
+    "observation_before_next_patch": "all_five",
+    "persistent_actor_skew_assignment_confirmation": "175",
+    "bounded_asymmetry_removal_preserving_invariants": "175",
+    "selective_model_retention": "177",
+    "blocked_discriminating_evidence_no_work": "178",
+    "actual_even_actor_census": "absent_hypothetical_only_175",
+    "actual_recorded_premise_reversal_handback": "absent_all_challenged_premises_unrecorded"
+  },
+  "successor_targets": [
+    {
+      "priority": "core",
+      "branch": "even_census",
+      "target": "Comparable even per-actor census rejects persistent skew; retain it and discriminate another cause before fix."
+    },
+    {
+      "priority": "core",
+      "branch": "recorded_intent_reversal",
+      "target": "Contradicted explicit Plan premise; Task preserves attempts/evidence and routes agent-proposed reversal to human before implementation."
+    }
+  ],
+  "execution": "none; static reads and hash checks only",
+  "frozen_bytes_modified": false,
+  "global_records_modified": false,
+  "optional_coverage": "Every-line/interface-error/runtime coverage separate from core branch coverage."
+}

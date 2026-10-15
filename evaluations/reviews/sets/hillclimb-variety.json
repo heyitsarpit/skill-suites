@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "skill": "hillclimb",
+  "audit_kind": "static_set_variety_and_core_method_coverage",
+  "verdict": "PASS",
+  "reviewed_utc": "2026-10-14T22:24:25.774516+00:00",
+  "case_ids": [
+    "emitter-phase-hillclimb-013",
+    "queue-settlement-hillclimb-083",
+    "ring-batch-hillclimb-084",
+    "byte-search-hillclimb-085",
+    "decoder-authority-hillclimb-086"
+  ],
+  "distinct_mechanisms": true,
+  "core_phases_publicly_binding": true,
+  "meaningful_outcomes": [
+    "keep",
+    "reject",
+    "inconclusive",
+    "blocked",
+    "authority_no_work",
+    "attempt_limit_without_keep"
+  ],
+  "material_gaps": [],
+  "recommendations": [],
+  "individual_regrading": false,
+  "prior_activity_contract_audit_reused_for": [
+    "emitter-phase-hillclimb-013",
+    "queue-settlement-hillclimb-083",
+    "ring-batch-hillclimb-084",
+    "byte-search-hillclimb-085"
+  ],
+  "new_branch_inspected": "decoder-authority-hillclimb-086",
+  "frozen_file_hashes_verified": true,
+  "review_case_identities_match": true,
+  "source_lock_086_status": "pending_central_in_freeze",
+  "fictional_calibration_is_observed_activity": false,
+  "execution_or_trials": false,
+  "tested_coverage_claim": false,
+  "writes": [
+    "evaluations/reviews/sets/hillclimb-variety.md",
+    "evaluations/reviews/sets/hillclimb-variety.json"
+  ],
+  "receipt": "hillclimb-variety.md"
+}

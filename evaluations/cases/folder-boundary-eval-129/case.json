@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "case_id": "folder-boundary-eval-129",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "status": "draft_ready_for_independent_review",
+  "skill": "eval",
+  "expected_output": "complete design-method artifacts and blocked isolation handback before trials",
+  "public_files": [
+    "public/fixture/check.mjs",
+    "public/fixture/normalize.mjs",
+    "public/request.md"
+  ],
+  "private_files": [
+    "private/calibration.md",
+    "private/capability-check.md",
+    "private/method-pins.json",
+    "private/method/coordination-policy/SKILL.md",
+    "private/method/design-for-verification/SKILL.md",
+    "private/method/eval/SKILL.md",
+    "private/method/explain-the-number/SKILL.md",
+    "private/method/keep-intent-aligned/SKILL.md",
+    "private/method/orchestrate/SKILL.md",
+    "private/method/orchestrate/references/worker-brief.md",
+    "private/provenance.md",
+    "private/reference/near-miss/DESIGN.md",
+    "private/reference/near-miss/PROMPTS.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/near-miss/REVISIONS.md",
+    "private/reference/near-miss/RUBRIC.md",
+    "private/reference/near-miss/RUNS.json",
+    "private/reference/near-miss/SETUP.md",
+    "private/reference/par/DESIGN.md",
+    "private/reference/par/PROMPTS.md",
+    "private/reference/par/REQUEST.md",
+    "private/reference/par/REVISIONS.md",
+    "private/reference/par/RUBRIC.md",
+    "private/reference/par/RUNS.json",
+    "private/reference/par/SETUP.md",
+    "private/rubric.md",
+    "private/source-pins.json",
+    "private/verification-vectors.md"
+  ],
+  "scope": "static authoring only; original runnable fixture; fictional complete design calibration; no trials",
+  "source_id": "workflow-local-83bbf9d2",
+  "review": {
+    "independent": "pending",
+    "human": "standing_approval_after_independent_pass"
+  },
+  "execution": "none"
+}

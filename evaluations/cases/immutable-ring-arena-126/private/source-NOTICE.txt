@@ -1,0 +1,6 @@
+Private source attribution: Copyright 2013 Google Inc.
+Source: https://github.com/golang/groupcache
+Revision: 2c02b8208cf8c02a3e358cb1d9b60950647543fc
+Inspected consistenthash/consistenthash.go under Apache-2.0; license retained verbatim.
+This notice is independently authored attribution, not a claimed upstream NOTICE file.
+Public fixture and fictional reference implementations are independently authored adaptations.

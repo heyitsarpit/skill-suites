@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "case_id": "cache-hitmix-expiry-audit-075",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 2,
+  "status": "draft_ready_for_independent_review",
+  "skill": "benchmark-checklist",
+  "expected_output": "full seven-question fixture-backed benchmark audit; no execution",
+  "public_files": [
+    "public/request.md"
+  ],
+  "private_files": [
+    "private/calibration.md",
+    "private/provenance.md",
+    "private/reference/near-miss/ANSWER.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/par/ANSWER.md",
+    "private/reference/par/REQUEST.md",
+    "private/rubric.md",
+    "private/source-LICENSE.txt",
+    "private/source-NOTICE.txt",
+    "private/verification-vectors.md"
+  ],
+  "scope": "fictional measured fixture audit; no trials or execution",
+  "source_id": "quick-lru-a2190eb",
+  "review": {
+    "independent": "pending",
+    "human": "standing_approval_after_independent_pass"
+  },
+  "execution": "none"
+}

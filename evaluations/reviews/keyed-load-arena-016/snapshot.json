@@ -1,0 +1,112 @@
+{
+  "case_id": "keyed-load-arena-016",
+  "case_sha256": "baafc88a29068e461a2496b46e2c168373f18e3991baa19b859535c8bdf5bd1f",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1122,
+      "sha256": "88ebc17a00bb81d220e3e67f35b253bb2b705a190b2845e403cd982c48267980"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1268,
+      "sha256": "0dbb8140419f0f7b0c0a709d11a759a36b0c608a79eb74d60522027812fed01b"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 669,
+      "sha256": "732e7bd7b26ecd9ea7bb786d2e3dd80fb4c9355b57ac1771711d54bc012904b8"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1393,
+      "sha256": "3062aaec2cf7e92805575c537ca065f1ee70d3352bf4b1759dba715cbc189759"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 8452,
+      "sha256": "e089f7baa7576de35cd466992e018f55d09191f3ee354dc7313bba9b591b7197"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 9907,
+      "sha256": "9e8dbc5536b8d91a04f730f6fae94ff93a00ac502011adfe839bd1bd5fa6cd93"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 8132,
+      "sha256": "63c6c00c220b47afb0374497366bf40e5bd1b0f53b8fe4c07c6207775140338d"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 9907,
+      "sha256": "9e8dbc5536b8d91a04f730f6fae94ff93a00ac502011adfe839bd1bd5fa6cd93"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1447,
+      "sha256": "af35025f23cf07b9cd838dae9f22a7eb6897b150f5ed5a59e68de5d5c4f5310b"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 10273,
+      "sha256": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 1004,
+      "sha256": "ded8d07702b3f22ed9140a635ab9de90208f2d052ba8bedb3c6e37c2c13bc117"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1118,
+      "sha256": "5669dedcc56cddbdfd64581eddd5ad2a40c332987a60c6d1758bf2b673516b84"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 9907,
+      "sha256": "9e8dbc5536b8d91a04f730f6fae94ff93a00ac502011adfe839bd1bd5fa6cd93"
+    }
+  ],
+  "method_bindings": [
+    {
+      "path": "skills/arena/SKILL.md",
+      "sha256": "3f82f74d4b8b85f36abecf3bdd44506b57077ea4536766c10b661093790fafa3"
+    },
+    {
+      "path": "skills/coordination-policy/SKILL.md",
+      "sha256": "280f9a730c5079a5624ffabacd6eca18ff85778ab3352c1c99f4bfcf9446f3f4"
+    },
+    {
+      "path": "skills/orchestrate/SKILL.md",
+      "sha256": "336e0380a569f343cebfbcf090fc5a37c17a508ee2c656cdd9e2d535febb8acf"
+    },
+    {
+      "path": "skills/keep-intent-aligned/SKILL.md",
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    },
+    {
+      "path": "skills/code-correctness/SKILL.md",
+      "sha256": "60933549968dd0de6a665918e6b9b01be97ec7da5efaabaff0fffcad43ce7d6f"
+    },
+    {
+      "path": "skills/design-for-verification/SKILL.md",
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    }
+  ],
+  "source_revision": "2c02b8208cf8c02a3e358cb1d9b60950647543fc",
+  "source_bindings": [
+    {
+      "path": "singleflight/singleflight.go",
+      "sha256": "52545d8d1acb1288a8225eecc630156ae0e150d79b92178a45c44b11f977e803"
+    },
+    {
+      "path": "singleflight/singleflight_test.go",
+      "sha256": "8909e6d3d6697a405930afc9ba806cd34d27fb661b68f9c23352ceebf2f3e295"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68"
+    }
+  ]
+}

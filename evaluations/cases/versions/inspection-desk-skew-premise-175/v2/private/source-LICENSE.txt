@@ -1,0 +1,4 @@
+CC0-1.0 dedication applies only to independently authored synthetic request, dispatcher,
+census and calibration/provenance in this packet. Repository methods and third-party materials
+are excluded. No external source redistribution claim is made.
+https://creativecommons.org/publicdomain/zero/1.0/legalcode

@@ -1,0 +1,26 @@
+{
+  "case_id": "consumed-body-premise-017",
+  "reviewer": "premise_reviewer",
+  "verdict": "PASS",
+  "snapshot_sha256": "b415835b1b9549688db49b60829400616df26f12c0e84353e7eb059940f3b715",
+  "case_sha256": "d0184a794de35fcb0954c2cfbd074f7d49a664722b2b427de582a974b61e0ab9",
+  "scope": "Independent static source, method, public/private packet, rubric and complete calibration review; no source or candidate execution",
+  "independence": "Actual delegated reviewer; did not author packet or anchors",
+  "blocking_findings": [],
+  "checks": [
+    "All case file byte counts and SHA-256 verified against snapshot; snapshot hash verified",
+    "All method and pinned source bindings verified",
+    "Reference REQUEST copies byte-identical to public request",
+    "Source MIT license copy byte-identical; attribution and synthetic adaptations explicit",
+    "All four required qualitative dimensions independently reach par in complete par anchor",
+    "V1-V6 publicly entailed; byte fixture independently checked as 11 bytes",
+    "Exact anchor diff is only third wait/retry before observation; dimension 3 and V4 fail",
+    "Alternative observations and conditional repair directions accepted without requiring source knowledge, implementation or actor census",
+    "Public packet contains no source identity or private paths; sufficient authoritative contract and correlated evidence for bounded diagnosis"
+  ],
+  "caveats": [
+    "Reports and captures are authored synthetic evidence, not executed history; diagnosis is fixture-limited",
+    "Retained JSON does not guarantee byte identity; public contract and anchors explicitly require original-byte retention",
+    "No runtime correctness, candidate performance, benchmark or implementation result established"
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "case_id": "middleware-unwind-connection-how-232",
+  "case_sha256": "fd350806b90f17675c561e6c7e084ee19d2c90db20b6a3ba5cbf6ab477df56ba",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1187,
+      "sha256": "d5aafc7fca497199bfcfb2c7f6df897b24961d57aa26c5ba7b8b62caf3c8f9b1"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1135,
+      "sha256": "5ed643387fc63a9aaeacdc6cb4ce1b4fd4b5ebc33794587c53f6cc7334a1d1d1"
+    },
+    {
+      "path": "private/five-case-plan.md",
+      "bytes": 498,
+      "sha256": "21bfed2d8f93f3f19e35694eae93cf226a6c1743b102b4f7d0485e3d6af2d2eb"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1690,
+      "sha256": "851e803cb19622fdf06a2056e0b928802d88fda9309a5a64f81e51df4dd0a7af"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 6298,
+      "sha256": "67a8d80dcef2409a2b87ade5a6b30e2caf7eb55259e3963db59b18b9716592d6"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 2080,
+      "sha256": "c6e2f4088b7971caecd702ea082e35cb007766f88286d625d6e3ee7d4c31a0b9"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 6257,
+      "sha256": "5457bb313d70af54306857e3b057e7dcfaad760cebdb1f8669794cdd580d6774"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 2080,
+      "sha256": "c6e2f4088b7971caecd702ea082e35cb007766f88286d625d6e3ee7d4c31a0b9"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1573,
+      "sha256": "c348c313ce1e6dfef802affa0f949a57011ac4c7dae2d258ec13673f262ef18b"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1101,
+      "sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 883,
+      "sha256": "a5dc08633ee6a3ee49b26b835ad3ec6a53235546695f85a054a4e14c80f3fa6f"
+    },
+    {
+      "path": "public/LICENSE.txt",
+      "bytes": 223,
+      "sha256": "c95e760e9901e736ed296a6f625cbc0fdfe76d5c68bcee220fba3b23fa377e80"
+    },
+    {
+      "path": "public/fixture/context.mjs",
+      "bytes": 300,
+      "sha256": "44e6094614187cb0e058c4e85cd04ce18d51e632c56a8a4efa7e4ff545c10e13"
+    },
+    {
+      "path": "public/fixture/explorer-records.md",
+      "bytes": 1734,
+      "sha256": "9567639b0472988add519e83dfcb8e28f3ae30ec3b9822ce6f6c7c8760011ca9"
+    },
+    {
+      "path": "public/fixture/routes.mjs",
+      "bytes": 741,
+      "sha256": "d216c3759c5d1d1fa03d9a7588534d40af0f9958625417e3f4a29224e7f3aec2"
+    },
+    {
+      "path": "public/fixture/runner.mjs",
+      "bytes": 640,
+      "sha256": "4bf249b7686e8baeb30fea9962c64932f297c0451b358594559179f362ee37ac"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 2080,
+      "sha256": "c6e2f4088b7971caecd702ea082e35cb007766f88286d625d6e3ee7d4c31a0b9"
+    }
+  ],
+  "created_utc": "2026-10-14T21:24:51.400533+00:00",
+  "method_git_root": "/Users/arpit/Developer/workflow/skills",
+  "method_head": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "method_snapshot": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 3073,
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "path": "how/SKILL.md",
+      "bytes": 3288,
+      "sha256": "e7359cbafa67bdb03b1e5be83b4f85665f02c6cba58c7019129c5e3042565a6c"
+    },
+    {
+      "path": "how/references/explorer-prompt.md",
+      "bytes": 3133,
+      "sha256": "b2d7ee2e48f43cb37be0fd4cdba29bfa5a7f537454606baaa1b0a3691f4a8534"
+    },
+    {
+      "path": "how/references/explainer-prompt.md",
+      "bytes": 3162,
+      "sha256": "4c7184c778835d63949d8237017feb40e0fa7bad109a9c0575ba98ede05c2b41"
+    },
+    {
+      "path": "writing/SKILL.md",
+      "bytes": 3165,
+      "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    },
+    {
+      "path": "evaluations/docs/authoring.md",
+      "bytes": 4238,
+      "sha256": "5291ce2af51c739f5be15bcc2029f56340211fd6be47579d0be231f8fd00917a"
+    },
+    {
+      "path": "evaluations/README.md",
+      "bytes": 10431,
+      "sha256": "0fb60d0962a324ace31e1801c2bf6592468594b504c8065af1adb96883c6d538"
+    },
+    {
+      "path": "evaluations/planning/source-problem-map.md",
+      "bytes": 20121,
+      "sha256": "137c4b41e2163e61c270b809e871febc7a8d35bd24cad6802188bc32a0326808"
+    },
+    {
+      "path": "evaluations/planning/sources.json",
+      "bytes": 4334,
+      "sha256": "8dddefd93644e4d1a8caf104b67660c0affb807c3a732581d943044395134d17"
+    }
+  ],
+  "technical_source": {
+    "url": "https://github.com/honojs/hono",
+    "revision": "588ec13fa68ea44fed1b5e1b503341db2bf09d70",
+    "files": [
+      {
+        "path": "src/compose.ts",
+        "bytes": 2203,
+        "sha256": "6c49ae86221a98c855ee8d3a4178ff85ffb6791154637be0c7f75e74541d61fd"
+      },
+      {
+        "path": "LICENSE",
+        "bytes": 1101,
+        "sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+      }
+    ]
+  },
+  "checks": {
+    "execution": "none",
+    "independent_review": "pending",
+    "packet_identity": "PASS; check-packet.py; static only",
+    "syntax": "PASS; node --check three .mjs files; no execution"
+  }
+}

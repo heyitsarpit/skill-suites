@@ -1,0 +1,91 @@
+{
+  "case_id": "decoder-work-audit-019",
+  "case_sha256": "99ca83cad704a03abf2ff8ea465a6383de0d80568efa90a8d853cb82ffd35450",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1013,
+      "sha256": "d40361e0a6df8ef462e3ea261f941d794cec3cc9a3d423b97ad3b2441d978925"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1367,
+      "sha256": "076bb7b8979e2e8b9378a1fe899dc465506faba66027e4b76b555532872192c4"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 2025,
+      "sha256": "422f2f29d77b5bc39dc07107c4318813c757e235df83937faa5dc6926be5627b"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 4984,
+      "sha256": "8e41b85b42b4910e06a21a4a0253a999699c5b0efa9cc92fd0e44778bb65676c"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 7433,
+      "sha256": "ff457090f74248674ced460a54f65ffe8d2f07f79921a5bbb5bd66a422613551"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 4762,
+      "sha256": "1b158738000683a4c4479c9df883aeb50b6282b06d5f4c30c9d88eb7dfc946a5"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 7433,
+      "sha256": "ff457090f74248674ced460a54f65ffe8d2f07f79921a5bbb5bd66a422613551"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 2207,
+      "sha256": "8647fcbb788826eee66879248196fbe0715d32495f0a3221fdb9d6886947d409"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1486,
+      "sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 301,
+      "sha256": "3cd14e618646c5a583c00e69c8f0494ee502a4a722202c1c65b127585a5b6e27"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1956,
+      "sha256": "406de3089fe4df11924c1b18d0ac7bef805d250292f27632df4e733b66356e8d"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 7433,
+      "sha256": "ff457090f74248674ced460a54f65ffe8d2f07f79921a5bbb5bd66a422613551"
+    }
+  ],
+  "method_bindings": [
+    {
+      "path": "skills/benchmark-checklist/SKILL.md",
+      "sha256": "1122db6bc9d25cdc734acd1287df8eb38f1ec9c05067a9622ec1d182ea37ab7f"
+    },
+    {
+      "path": "skills/explain-the-number/SKILL.md",
+      "sha256": "d14925c13b7e93a424280d462b2890e59c975f8b92f049c21e6fa99e133826aa"
+    }
+  ],
+  "source_revision": "9ae09f520e93143c782aa6088d18a5e300c69dd0",
+  "source_bindings": [
+    {
+      "path": "decode.go",
+      "sha256": "d18764a5aff355a9ee3bbe7619b04b9e81a2578a94de0d2347dcc59bea6813e6"
+    },
+    {
+      "path": "snappy_test.go",
+      "sha256": "85d73d77da4eb0605b108d7638d1cabef4462fd6424b1feecba1dfc7512e0398"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf"
+    }
+  ]
+}

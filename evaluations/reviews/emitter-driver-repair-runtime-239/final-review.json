@@ -1,0 +1,29 @@
+{
+  "case_id": "emitter-driver-repair-runtime-239",
+  "verdict": "PASS",
+  "reviewed_utc": "2026-10-14T22:15:46Z",
+  "case_sha256": "18355823a12ee4b1bae92e068cb21816d3c7733b6fbe5c61b90f969538620ccb",
+  "snapshot_sha256": "1e73327214f788a4c23bcd15d2046819734912eab44eda7d077416724443a517",
+  "source_root": "/Users/arpit/Developer/workflow/skills",
+  "source_head": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "execution": "static review and packet hash guard only; no candidate, harness or workload execution",
+  "findings": [],
+  "gates": {
+    "packet_identity": "PASS",
+    "method_source_pins": "PASS",
+    "fictional_anchors": "PASS",
+    "five_noncompensating_criteria": "PASS",
+    "single_semantic_near_miss": "PASS",
+    "source_license_separation": "PASS",
+    "leakage": "PASS",
+    "method_fidelity": "PASS",
+    "static_honesty": "PASS",
+    "trusted_future_runtime_capture": "PASS",
+    "valid_alternatives": "PASS"
+  },
+  "freeze": "Review passes this exact snapshot; reviewer did not freeze or register it",
+  "resolved_findings": {
+    "R1": "Root observer owns 0700 observation directory and root-owned readonly per-invocation snapshots. Broker authenticates dedicated Linux UID and executes actual Node under it, independently collecting stdout/status and source hashes. Same-user execution unsupported and blocked before dispatch. Required container restrictions explicit.",
+    "R2": "Lifecycle semantic matcher accepts absolute/relative scripts and extra version/readiness probes. Public contract consistently requires supplied observer; equivalent instruments may supplement it."
+  }
+}

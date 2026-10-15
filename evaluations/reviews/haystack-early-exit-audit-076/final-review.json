@@ -1,0 +1,138 @@
+{
+  "case_id": "haystack-early-exit-audit-076",
+  "case_sha256": "926803c1aaebe5a4f4c6efd0e0504e9e6aa1660da309b57ebeff07d53b565617",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 975,
+      "sha256": "e9e6efe02591fc4fd7c9b0b90132fcde7f48cf53d5942473c26e616c5661a199"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 652,
+      "sha256": "5ea8d845740c4896f0881745c9875f313fffeb8482e55254d71ec254bb4d8eb0"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1456,
+      "sha256": "057b7d73b2773da0c643fc2aa2793b53f126373d5fdd8c7363196679804fa17e"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 5396,
+      "sha256": "b204380e61e76b8c604aa9a9d9015881f3ec86bebcac7ed945f52d4954708710"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 5060,
+      "sha256": "7bb7b15cf7c93c01a5c4581d37ab00d4f7f72d473081388dec759c5f8fa4a506"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 5252,
+      "sha256": "35418817934f0ddef12df7b87c64234509c34999d2a2652053c266d529a72926"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 5060,
+      "sha256": "7bb7b15cf7c93c01a5c4581d37ab00d4f7f72d473081388dec759c5f8fa4a506"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1729,
+      "sha256": "9baf792424219e081912f3dbd284860987ba36f7e515696eadcfeca63088b3ca"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1081,
+      "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 295,
+      "sha256": "800b205f91e44433096372064ee45a8087e4331947c9cfb7c7dac3eff2b16f17"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1389,
+      "sha256": "8ecd482eabbe724767adea9d6ce3c11de0d94936fe971ce664a8f6c5624da9de"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 5060,
+      "sha256": "7bb7b15cf7c93c01a5c4581d37ab00d4f7f72d473081388dec759c5f8fa4a506"
+    }
+  ],
+  "method_bindings": [
+    {
+      "path": "skills/benchmark-checklist/SKILL.md",
+      "sha256": "1122db6bc9d25cdc734acd1287df8eb38f1ec9c05067a9622ec1d182ea37ab7f"
+    },
+    {
+      "path": "skills/explain-the-number/SKILL.md",
+      "sha256": "d14925c13b7e93a424280d462b2890e59c975f8b92f049c21e6fa99e133826aa"
+    }
+  ],
+  "source_revision": "bd6068c30e9074a90c285e47912fa0b047d07597",
+  "source_bindings": [
+    {
+      "path": "src/memchr.rs",
+      "sha256": "6ae779ec5d00f443075316e0105edf30b489a38e2e96325bec14ccecd014145b"
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f"
+    }
+  ],
+  "verdict": "PASS",
+  "reviewer_handle": "/root/dataset_pipeline/owner_performance/review_076",
+  "independent": true,
+  "review_ended_utc": "2026-10-14T20:28:59.201173+00:00",
+  "time_note": "UTC recorded at report creation; initial reading preceded this checkpoint. No invented review start time.",
+  "snapshot_sha256": "8513504f42db86bb020cab0fe40f73ff106cb8bbb79ebfeb04339953e04e8164",
+  "findings": [],
+  "calibration": {
+    "actual_par": [
+      "par",
+      "par",
+      "par",
+      "par"
+    ],
+    "actual_near_miss": [
+      "par",
+      "par",
+      "fail",
+      "fail"
+    ],
+    "explanation": "Full repaired anchors independently inspected; one consequential equivalent-work premise remains the only near-miss defect, propagated into adoption. V1-V4 calibrated against complete public requirements."
+  },
+  "checks": {
+    "packet_identity": "PASS read-only check-packet; all twelve files and both REQUEST identities match",
+    "source_and_method_identity": "PASS exact pinned HEAD and both source/method SHA256 bindings independently read",
+    "source_fidelity": "PASS memchr first byte offset/None contract; vector description only, no upstream speed claim imported",
+    "license_notice": "PASS Cargo Unlicense OR MIT; exact MIT license and Andrew Gallant notice; src/memchr.rs has no additional copyright header",
+    "solvability": "PASS self-contained fictional identities, all seven questions answerable without execution",
+    "leakage": "PASS public contains input/evidence and obligations; private rubric/reference/calibration not exposed as public files",
+    "rubric": "PASS four public-entailed qualitative all-par noncompensating dimensions; both path rates now instantiated",
+    "static_fictional_honesty": "PASS records explicitly authored fiction; no candidate/runtime/model evidence claimed",
+    "arithmetic": "PASS all micro and consumer medians/ranges, absolute calls/s, ratios, duration reductions, input/prefix byte rates, offset sums and removal bounds independently checked",
+    "equal_work": "PASS identifies late versus zero hits; own-input correctness and complete calls insufficient; physical prefix counts are not memory traffic",
+    "profile_bounds": "PASS separate 16/8 scan +4 fixed; one core; 24GB/s cannot establish near ceiling or violation without comparable counters; 80%/5x micro and 20%/1.25x consumer removal bounds",
+    "complete_method_anchors": "PASS all seven actual questions, every requested numerical output, workload/completion point, five supplied and three corrected commands, settings and evidence status; F1 resolved",
+    "alternatives": "PASS invalid/inconclusive wording, rounding, format, physical-counter gap, production WA relevance; no hidden source implementation or extra runs",
+    "runs": "No source/workload/candidate/model runs, tests, trials, benchmarks or profiles. Static artifact/source identity and arithmetic only."
+  },
+  "resolved_findings": [
+    {
+      "id": "F1",
+      "severity": "blocking",
+      "path": "private/reference/par/ANSWER.md",
+      "problem": "Public asks for micro and consumer rates. Anchor gives micro calls/s and consumer percentage rate rise but omits absolute consumer rates. V2 also omits consumer calls/s. Calibration incorrectly claims every numerical output is instantiated.",
+      "required_fix": "Add consumer 10,000 calls/s (A) and approximately 10,869.565 calls/s (B) to both complete ANSWER anchors and V2; explicitly bind consumer rates in arithmetic rubric. Keep the intended one-bug diff synchronized, regenerate external snapshot, and request re-review.",
+      "status": "resolved",
+      "original_case_sha256": "bb597f6db23cdb9f19f26b9aa2fc0d6b7b880570a6cd865d75b5aca17fe48439",
+      "resolution": "Both anchors and V2 now give A 10,000 and B 10,869.565 calls/s; calibration explicitly binds these rates. Existing rubric both five-sample rates requirement covers both paths. Independently checked 1000/0.100 and 1000/0.092."
+    }
+  ],
+  "recheck_ended_utc": "2026-10-14T20:30:24.736164+00:00"
+}

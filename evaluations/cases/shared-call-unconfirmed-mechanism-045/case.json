@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "case_id": "shared-call-unconfirmed-mechanism-045",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "status": "draft_ready_for_independent_review",
+  "skill": "fix-root-causes",
+  "expected_output": "bounded unconfirmed-mechanism diagnostic note and scoped instrumentation work",
+  "public_files": [
+    "public/incident.md",
+    "public/request.md",
+    "public/shared.mjs"
+  ],
+  "private_files": [
+    "private/calibration.md",
+    "private/capability-check.md",
+    "private/method-pins.json",
+    "private/provenance.md",
+    "private/reference/near-miss/ANSWER.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/par/ANSWER.md",
+    "private/reference/par/REQUEST.md",
+    "private/rubric.md",
+    "private/source-LICENSE.txt",
+    "private/source-copyright.txt",
+    "private/source-pins.json",
+    "private/verification-vectors.md"
+  ],
+  "source_id": "groupcache-G1",
+  "scope": "static authoring only; stipulated ambiguous incident; no execution or trials",
+  "review": {
+    "independent": "pending",
+    "human": "standing_approval_after_independent_pass"
+  },
+  "execution": "none"
+}

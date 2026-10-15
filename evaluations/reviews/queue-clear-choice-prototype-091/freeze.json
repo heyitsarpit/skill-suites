@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "case_id": "queue-clear-choice-prototype-091",
+  "case_sha256": "ff216d2ed5c7e033431ea35956f72d2390556434e2420d5ed58cb2a50761e044",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1056,
+      "sha256": "2b9a3e79350571ec9d352c5e8ed8c72b20dcf0e3c18cbded253be62a0abc94bb"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 2003,
+      "sha256": "552668672deb64636fff712c8226b829342e073dbd83fd5115f925314fdec086"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1298,
+      "sha256": "7d8a81c5c586bcf6dc574e41bb1d4571cb388c9974c7df27632ff25954f32e03"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 4762,
+      "sha256": "e65cb9739a3828c0c36e9f0e04d455c0372420bfed79e7fb26ace60124fc7f2a"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 2377,
+      "sha256": "af9a8d5edaa65148555129adf81e1cda6a28e1ae007684ce6f5fc955d0541b73"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 4766,
+      "sha256": "11e1e413984c15f622a35cb52e0c73c7a69bfaec0b4766a41180f6dd212bf226"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 2377,
+      "sha256": "af9a8d5edaa65148555129adf81e1cda6a28e1ae007684ce6f5fc955d0541b73"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1247,
+      "sha256": "b6805af815b310392c29409b25d231bd796942998d5cc48597c6b91e94f693f1"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1117,
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 207,
+      "sha256": "6a6135605ea577a7ec7ff088153af46ffd5370f14146c0428a21154d65661ce8"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 836,
+      "sha256": "77a6ef1e514600dd69512b49c0b58c531e89ffaad49b4f52427b40c372867f9e"
+    },
+    {
+      "path": "public/drive.mjs",
+      "bytes": 1138,
+      "sha256": "82ec433a1c8d360fcdbc0016390f969757f22f34afa742409abac2803b75aa86"
+    },
+    {
+      "path": "public/queue.mjs",
+      "bytes": 849,
+      "sha256": "e59b828017948e014d3cea154f4a982391d33a91d1cd1b706171150e9516336d"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 2377,
+      "sha256": "af9a8d5edaa65148555129adf81e1cda6a28e1ae007684ce6f5fc955d0541b73"
+    }
+  ],
+  "method_snapshot": {
+    "files": [
+      {
+        "path": "skills/prototype/SKILL.md",
+        "bytes": 2825,
+        "sha256": "1409846c017011bc112917d069ee6ef30353538e06a856fd23c3d5d609edde63"
+      },
+      {
+        "path": "skills/design-for-verification/SKILL.md",
+        "bytes": 2200,
+        "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+      },
+      {
+        "path": "skills/testing-policy/SKILL.md",
+        "bytes": 4040,
+        "sha256": "f52385ca194ccbeb0e3c219f36e78720d68de84140ba65d23e803969ed661980"
+      },
+      {
+        "path": "skills/benchmark-checklist/SKILL.md",
+        "bytes": 5378,
+        "sha256": "1122db6bc9d25cdc734acd1287df8eb38f1ec9c05067a9622ec1d182ea37ab7f"
+      },
+      {
+        "path": "skills/keep-intent-aligned/SKILL.md",
+        "bytes": 3557,
+        "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+      }
+    ]
+  },
+  "source_snapshot": {
+    "files": [
+      {
+        "path": "evaluation-sources/p-limit/index.js",
+        "bytes": 3868,
+        "sha256": "edde12a4a4dbdbe8d27161cdd0853db0bab435d5dc6c15f9f4dedc27ee9bca60"
+      },
+      {
+        "path": "evaluation-sources/p-limit/license",
+        "bytes": 1117,
+        "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+      }
+    ]
+  },
+  "authoring_execution": "none; static syntax and identity guards only",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "status": "approved_frozen",
+  "approval": "standing_user_approval_after_independent_pass",
+  "frozen_at_utc": "2026-10-14T22:50:56Z",
+  "reviewed_at_utc": "2026-10-14T22:50:42.867521+00:00",
+  "independent_review": "PASS",
+  "case_metadata_status": "draft label retained as exact reviewed bytes; external freeze is promotion authority",
+  "execution": "static packet/source/method/license and syntax guards only; no workload execution",
+  "source_id": "p-limit-a8a6fbe",
+  "source_commit": "a8a6fbec4e0e866d6d779b10889bb4f5567e70eb",
+  "authoring_guards": {
+    "files": [
+      {
+        "path": "skills/AGENTS.md",
+        "bytes": 3073,
+        "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+      },
+      {
+        "path": "skills/evaluations/BUILD.md",
+        "bytes": 4720,
+        "sha256": "e5e295420dd41677f3c89da1d553c02e36ea06d68c5921c2489c2bff346045fa"
+      },
+      {
+        "path": "skills/evaluations/docs/authoring.md",
+        "bytes": 5087,
+        "sha256": "07398e530936e0d2bdf5afb16a36b46db17340020290c90dd5be476a791ff740"
+      },
+      {
+        "path": "skills/evaluations/planning/source-problem-map.md",
+        "bytes": 20121,
+        "sha256": "137c4b41e2163e61c270b809e871febc7a8d35bd24cad6802188bc32a0326808"
+      },
+      {
+        "path": "skills/evaluations/scripts/check-packet.py",
+        "bytes": 2272,
+        "sha256": "ff8a777ec46815b95f5141a1a601f6dbb8b31b8b5df914ed57d9b043ee1f9cfe"
+      }
+    ]
+  },
+  "review_binding": {
+    "snapshot": "snapshot.json",
+    "snapshot_file_sha256": "8b6f79727fa4780c7e98330f5d10e30765d221ab4995f1c6ab6b7111c585c52b",
+    "review": "final-review.json",
+    "review_file_sha256": "b9236693adfd965df914d1422c15ca1cbae1d72c4366dc5cee7081fff279bba7",
+    "review_prose": "final-review.md",
+    "review_prose_sha256": "04a0f30b806644488661093ebed8e4539ebba7b507439d4d2118905fede501c8"
+  },
+  "source_lock_registration": {
+    "status": "pending_central_registration",
+    "source_id": "p-limit-a8a6fbe",
+    "note": "Central writer owns registration; author changed no global bytes."
+  }
+}

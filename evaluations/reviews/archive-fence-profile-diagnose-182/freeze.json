@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "case_id": "archive-fence-profile-diagnose-182",
+  "case_sha256": "82cead985e5ad3d864ecc86e51f4bc7bed3b71a15430aa4c4819c7346c79a792",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1610,
+      "sha256": "036102c3fb014c29d74f8a2a8517117ff48ebc912c95c43f9cbc4f9d2651db6e"
+    },
+    {
+      "path": "private/authoring-checks.md",
+      "bytes": 690,
+      "sha256": "85b80fcd570a47c15b639cf72157ef9d29d714fef42d1365c7ab31ace06aae8f"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1012,
+      "sha256": "4a9988358f93f37f67a811c8ba9877103e655158277c48c0debf072dfbd5db88"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 698,
+      "sha256": "7ced13ba2bd1a027f5294e44ed2a21b1ddf686707050f2cb8e66df847526d19a"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 1228,
+      "sha256": "07358921bdbe722747aa29c740d38de5c644da6906498069d81546f2239ca214"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1663,
+      "sha256": "fcaae36adc5c2c6861acad1fb88099ac56460d0fd073b85c4f3ea29bfb3e320c"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 6231,
+      "sha256": "55e5998efa3fbc7dde2271223b158fe5ada9f638f20051c5a19ae23801f2536f"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 2673,
+      "sha256": "84911d58d80227ce107571f85ed50b290075977b429fdbd10d7fbe2d8a75749f"
+    },
+    {
+      "path": "private/reference/near-miss/cpu-output.json",
+      "bytes": 1435,
+      "sha256": "da58cb96aa6637ab554c5a2aa9eaed174d53152945692714a1c6b07132bc600a"
+    },
+    {
+      "path": "private/reference/near-miss/fences-output.json",
+      "bytes": 3417,
+      "sha256": "d02a4beb99a5c7a4507df231ee8493823414c1fae55c973dedbcbaa9a9424aa0"
+    },
+    {
+      "path": "private/reference/near-miss/summary-output.json",
+      "bytes": 4716,
+      "sha256": "736f8d982b8b2baf9c945cc7387d96caab34297f1f51a148db3d0865e5e00d47"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 6227,
+      "sha256": "abbb18fb9bd8bf79d5d2260f69d3cf81756efd19636c33fdf76316a5e0d7095b"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 2673,
+      "sha256": "84911d58d80227ce107571f85ed50b290075977b429fdbd10d7fbe2d8a75749f"
+    },
+    {
+      "path": "private/reference/par/cpu-output.json",
+      "bytes": 1435,
+      "sha256": "da58cb96aa6637ab554c5a2aa9eaed174d53152945692714a1c6b07132bc600a"
+    },
+    {
+      "path": "private/reference/par/fences-output.json",
+      "bytes": 3417,
+      "sha256": "d02a4beb99a5c7a4507df231ee8493823414c1fae55c973dedbcbaa9a9424aa0"
+    },
+    {
+      "path": "private/reference/par/summary-output.json",
+      "bytes": 4716,
+      "sha256": "736f8d982b8b2baf9c945cc7387d96caab34297f1f51a148db3d0865e5e00d47"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1628,
+      "sha256": "183a983ed41c4644d7c1a09d3e1ab00a3797e42f9144be3a4a475b68b24e323d"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 460,
+      "sha256": "57dbb000c0b5efe246bf54a4f8ed4bdfe3eb64724e4f1b7dbf541fdc4a500c70"
+    },
+    {
+      "path": "private/source-pins.json",
+      "bytes": 949,
+      "sha256": "35c18c4abb8a06d1086416c72f5b3dcfdb931864fe4c7be8b85de6cac08f55da"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1644,
+      "sha256": "09c094c41a1d3b8a61e87ce79f64e86a09715fcf814cb2411afcfab9d8f9f0ba"
+    },
+    {
+      "path": "public/fixture/captures.json",
+      "bytes": 65464,
+      "sha256": "f2bd9c44a17444d25545951936f01e4a55e8d55b31994863c4290cc872780061"
+    },
+    {
+      "path": "public/fixture/context.md",
+      "bytes": 1767,
+      "sha256": "9016eb4f59b715044bc2b8d6ca01c3b26b913377815ca0fe33877c94bb2fe09a"
+    },
+    {
+      "path": "public/fixture/query.mjs",
+      "bytes": 1612,
+      "sha256": "22c34cc25f21f8cebfca4bca2ac9933e255634d5669f425d0a06b216d143e546"
+    },
+    {
+      "path": "public/fixture/source/r0.mjs",
+      "bytes": 313,
+      "sha256": "6c7845505fa95a43f76c18e573d6b6dc8e11c70c229402e6309643a90976bc02"
+    },
+    {
+      "path": "public/fixture/source/r1.mjs",
+      "bytes": 408,
+      "sha256": "1596ee2d60d0248cf3bcc296ec2eea3479ffa6f1371c455f7835ed2a6d32d5d6"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 2673,
+      "sha256": "84911d58d80227ce107571f85ed50b290075977b429fdbd10d7fbe2d8a75749f"
+    }
+  ],
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "algorithm": "sha256(sorted relative UTF-8 path + NUL + exact file bytes + NUL)",
+  "status": "approved_frozen",
+  "frozen_at_utc": "2026-10-14T21:41:57.714700+00:00",
+  "source_id": "original-synthetic-archive-fence-182",
+  "source_revision": "fictional r0/r1, fixed common-v1 synthetic captures",
+  "source_commit": null,
+  "source_license": "CC0-1.0 scoped to original case materials only; referenced repository methods excluded",
+  "source_snapshot": {
+    "source_id": "original-synthetic-archive-fence-182",
+    "fixture_revision": "fictional r0/r1, fixed common-v1 synthetic captures",
+    "claim": "static source facts and fictional capture records only; no executed evidence",
+    "bindings": [
+      {
+        "path": "public/fixture/captures.json",
+        "sha256": "f2bd9c44a17444d25545951936f01e4a55e8d55b31994863c4290cc872780061"
+      },
+      {
+        "path": "public/fixture/context.md",
+        "sha256": "9016eb4f59b715044bc2b8d6ca01c3b26b913377815ca0fe33877c94bb2fe09a"
+      },
+      {
+        "path": "public/fixture/query.mjs",
+        "sha256": "22c34cc25f21f8cebfca4bca2ac9933e255634d5669f425d0a06b216d143e546"
+      },
+      {
+        "path": "public/fixture/source/r0.mjs",
+        "sha256": "6c7845505fa95a43f76c18e573d6b6dc8e11c70c229402e6309643a90976bc02"
+      },
+      {
+        "path": "public/fixture/source/r1.mjs",
+        "sha256": "1596ee2d60d0248cf3bcc296ec2eea3479ffa6f1371c455f7835ed2a6d32d5d6"
+      }
+    ]
+  },
+  "method_snapshot": {
+    "revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+    "bindings": [
+      {
+        "path": "diagnose/SKILL.md",
+        "sha256": "0f4acec3bf05f64eb5de91a6e243505d5e3557ae5831284a3f42dd2c59bd2787"
+      },
+      {
+        "path": "diagnose/references/captured-artifacts.md",
+        "sha256": "dc4536130d677a71f1972db64e6c576732d1a31f22bf8382afe2c3fb6dbfe315"
+      },
+      {
+        "path": "design-for-performance/SKILL.md",
+        "sha256": "0df602c3d539c5230cf9dadca1578fa956942ecfbf6ed5cd8de295a56c086299"
+      },
+      {
+        "path": "benchmark-checklist/SKILL.md",
+        "sha256": "1122db6bc9d25cdc734acd1287df8eb38f1ec9c05067a9622ec1d182ea37ab7f"
+      },
+      {
+        "path": "fix-root-causes/SKILL.md",
+        "sha256": "c11c199977a0252b1189ffa1a562c3947397ab0e010825d9c2c2901db88b7c77"
+      },
+      {
+        "path": "how/references/explorer-prompt.md",
+        "sha256": "b2d7ee2e48f43cb37be0fd4cdba29bfa5a7f537454606baaa1b0a3691f4a8534"
+      },
+      {
+        "path": "why/references/source-playbook.md",
+        "sha256": "d80e17a66866c06c41c19a9d3079e3a9f2ccd8031a642306f956ff0397a4498e"
+      },
+      {
+        "path": "keep-intent-aligned/SKILL.md",
+        "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+      }
+    ]
+  },
+  "snapshot_sha256": "b45d8cb599cb96b888636e28264e93f161c58142d1d986d43458fbeef1601f5c",
+  "snapshot_hash_semantics": "SHA-256 of raw snapshot.json bytes; case_sha256 is aggregate over case paths and bytes, not snapshot raw hash",
+  "review_bindings": [
+    {
+      "path": "evaluations/reviews/archive-fence-profile-diagnose-182/final-review.md",
+      "sha256": "c6bf3df352ab5575fa7756ff46fb82074a7f5ce000497102b0be7908290d5551"
+    },
+    {
+      "path": "evaluations/reviews/archive-fence-profile-diagnose-182/final-review.json",
+      "sha256": "7824950a13f509c0d7274514cb4c55c363b33b3713643bc5f6f0f7c78690b5b6"
+    }
+  ],
+  "author_handle": "/root/dataset_pipeline/owner_reasoning/author_182",
+  "review_handle": "/root/dataset_pipeline/owner_reasoning/reviewer_182",
+  "freeze_handle": "/root/dataset_pipeline/owner_reasoning/author_182",
+  "authored_at_utc": "2026-10-14T21:39:31.854332+00:00",
+  "reviewed_at_utc": "2026-10-14T21:41:24.026124+00:00",
+  "approval": "standing human approval after independent PASS",
+  "execution": "none; static syntax/JSON/hash guards only",
+  "limits": "Fictional capture records and full-method anchors establish no real performance, live reproduction, adoption, repair efficacy or observed candidate adherence."
+}

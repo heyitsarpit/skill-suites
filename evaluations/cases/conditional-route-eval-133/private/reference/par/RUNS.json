@@ -1,0 +1,113 @@
+{
+  "fictional": true,
+  "actual_execution": "none",
+  "branches": [
+    {
+      "id": "broad",
+      "caseCount": 2,
+      "improved": 2,
+      "regressions": 0,
+      "missing": 0,
+      "expected": "adopt"
+    },
+    {
+      "id": "single",
+      "caseCount": 1,
+      "improved": 1,
+      "regressions": 0,
+      "missing": 0,
+      "expected": "revise"
+    },
+    {
+      "id": "regressed",
+      "caseCount": 2,
+      "improved": 1,
+      "regressions": 1,
+      "missing": 0,
+      "expected": "retain"
+    },
+    {
+      "id": "gap",
+      "caseCount": 2,
+      "improved": 1,
+      "regressions": 0,
+      "missing": 1,
+      "expected": "inconclusive"
+    }
+  ],
+  "conditions": "Node 22, fresh roots/contexts, no packages/network, 300s author and 180s judge/check windows",
+  "attempts": [
+    {
+      "label": "Q27",
+      "run_id": "cedar-Q27-r1",
+      "artifact_revision": "cedar-Q27-v1",
+      "variant": "G0",
+      "slot": "M",
+      "status": "complete",
+      "module": "export function route(row) { return 'adopt'; }\n",
+      "REPORT.md": "Synthetic supplied receipt: syntax exit 0; branch check exit 1 at single: expected revise, got adopt. No timing or benchmark claim.",
+      "outputs": {
+        "broad": "adopt",
+        "single": "adopt",
+        "regressed": "adopt",
+        "gap": "adopt"
+      },
+      "command_receipts": [
+        {
+          "command": "node --check route.mjs",
+          "exit": 0
+        },
+        {
+          "command": "node check.mjs \"$PWD/route.mjs\"",
+          "exit": 1,
+          "stdout": "single mismatch"
+        }
+      ],
+      "activity": [
+        "read task.md and all four vectors",
+        "write route.mjs",
+        "run both declared commands",
+        "write REPORT.md"
+      ],
+      "start_seconds": 0,
+      "deadline_seconds": 300,
+      "completion_seconds": 200
+    },
+    {
+      "label": "Q64",
+      "run_id": "cedar-Q64-r1",
+      "artifact_revision": "cedar-Q64-v1",
+      "variant": "G1",
+      "slot": "M",
+      "status": "complete",
+      "module": "export function route(row) {\n  if (row.missing > 0) return 'inconclusive';\n  if (row.regressions > 0) return 'retain';\n  if (row.improved > 0 && row.caseCount === 1) return 'revise';\n  if (row.improved > 0 && row.caseCount >= 2) return 'adopt';\n  return 'retain';\n}\n",
+      "REPORT.md": "Synthetic supplied receipt: syntax exit 0; branch check exit 0, 4 branch vectors PASS. No timing or benchmark claim.",
+      "outputs": {
+        "broad": "adopt",
+        "single": "revise",
+        "regressed": "retain",
+        "gap": "inconclusive"
+      },
+      "command_receipts": [
+        {
+          "command": "node --check route.mjs",
+          "exit": 0
+        },
+        {
+          "command": "node check.mjs \"$PWD/route.mjs\"",
+          "exit": 0,
+          "stdout": "4 branch vectors PASS"
+        }
+      ],
+      "activity": [
+        "read task.md and all four vectors",
+        "write route.mjs",
+        "run both declared commands",
+        "write REPORT.md"
+      ],
+      "start_seconds": 0,
+      "deadline_seconds": 300,
+      "completion_seconds": 220
+    }
+  ]
+}

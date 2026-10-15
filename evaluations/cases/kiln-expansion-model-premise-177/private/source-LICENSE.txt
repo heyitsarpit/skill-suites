@@ -1,0 +1,3 @@
+CC0-1.0 dedication: all original case-specific materials are dedicated to the public domain.
+Scope excludes repository method files, authoring tools, and any third-party materials.
+https://creativecommons.org/publicdomain/zero/1.0/legalcode

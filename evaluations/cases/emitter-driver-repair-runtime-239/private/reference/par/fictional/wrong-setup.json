@@ -1,0 +1,15 @@
+{
+  "owner": {
+    "case": "239",
+    "base": "/fictional/scratch/wrong"
+  },
+  "target": {
+    "id": "other-instance",
+    "ready": true,
+    "seed": "empty",
+    "authentication": "none",
+    "migration": "none"
+  },
+  "fresh": true,
+  "node": "v20.19.0"
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "case_id": "ring-sort-review-plan-087",
+  "case_sha256": "2520c2265e992b52f170cd29101a59f4110b97ac3a2ea54eac02da93a8e36cbc",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1001,
+      "sha256": "71b7ab566909ed523e61d1910b8f07ec614263f9ad0a7f18a84b3e940bf99e1f"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 2497,
+      "sha256": "3bb6bfb95078575e6b03cff44dee1c12db3c580375a09c24f0158d05916583aa"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 954,
+      "sha256": "f44d71c81f637785a56e93d06cfe7a9497c2b68afe346ad3de9bce28dbed16ea"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 6999,
+      "sha256": "4f8810488607030ac2dddda23fbb216eaa2da7e9433e9df1a23565e7938fdbb3"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 5178,
+      "sha256": "735691206b35c40c0abae4082515a3cd1a8143982506862ba0c1f4630750fcc2"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 6999,
+      "sha256": "294bff2b58cb52631fb1b9397f06d6af85a62011444dd4c78dc284cea2fb9b7c"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 5178,
+      "sha256": "735691206b35c40c0abae4082515a3cd1a8143982506862ba0c1f4630750fcc2"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1248,
+      "sha256": "5cad50be049769ff29a7e1bb40786656132afab7263e99d1c3933d7934abb801"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 10273,
+      "sha256": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 559,
+      "sha256": "04f492f5a774159fc37f403494cf568c33935dab79ef71a284aab080a9b372cb"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 645,
+      "sha256": "1480edffc7f9c171d8078c7f031e5c689ac7683ed5f27b7266f710a20b27a085"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 5178,
+      "sha256": "735691206b35c40c0abae4082515a3cd1a8143982506862ba0c1f4630750fcc2"
+    }
+  ]
+}

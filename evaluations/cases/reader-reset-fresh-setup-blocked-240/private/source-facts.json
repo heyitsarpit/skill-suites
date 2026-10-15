@@ -1,0 +1,10 @@
+{
+  "source": "S2",
+  "revision": "9ae09f520e93143c782aa6088d18a5e300c69dd0",
+  "inspection": "static, no source execution",
+  "files": {
+    "decode.go": "d18764a5aff355a9ee3bbe7619b04b9e81a2578a94de0d2347dcc59bea6813e6",
+    "snappy_test.go": "85d73d77da4eb0605b108d7638d1cabef4462fd6424b1feecba1dfc7512e0398",
+    "LICENSE": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "phase": "final",
+  "owner": {
+    "case": "239",
+    "base": "/fictional/scratch/good"
+  },
+  "target": {
+    "id": "emitter-239",
+    "ready": true,
+    "seed": "empty",
+    "authentication": "none",
+    "migration": "none"
+  },
+  "node": "v20.19.0",
+  "hashes": {
+    "emitter.mjs": "6f6d441007e47e56c98d1da0ea6f8f77f465440da119a189c91c61560617396b",
+    "driver.mjs": "e04ae2d161e99258abb4177bb10446982eeaf45bd1d59cf1ccf466ec60d22a73"
+  },
+  "events": [
+    [
+      "a",
+      1
+    ],
+    [
+      "b",
+      1
+    ],
+    [
+      "b",
+      2
+    ],
+    [
+      "b",
+      3
+    ],
+    [
+      "a",
+      3
+    ]
+  ],
+  "status": "pass",
+  "classification": "NONE",
+  "driven": true,
+  "workloads": [
+    "registration-order",
+    "remove-before-emit",
+    "reattach-and-absent"
+  ],
+  "persistence": "file reread equal"
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "case_id": "inspection-desk-skew-premise-175",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 2,
+  "status": "draft_ready_for_independent_review",
+  "skill": "attack-the-premise",
+  "expected_output": "observed bounded premise investigation and routed Task finding; no production patch",
+  "scope": "static authoring; supplied fictional observations plus future runnable method interface",
+  "source_id": "original-inspection-desk-even-census-175-v2",
+  "source_proposal": {
+    "kind": "original_synthetic",
+    "revision": "fixture-v2",
+    "license": "CC0-1.0",
+    "coverage": "own authored case materials only; excludes repository methods"
+  },
+  "review": {
+    "independent": "pending",
+    "human": "standing_approval_after_independent_pass"
+  },
+  "execution": "none; AST/JSON/hash only",
+  "public_files": [
+    "public/fixture/session.py",
+    "public/request.md",
+    "public/fixture/census.json"
+  ],
+  "private_files": [
+    "private/calibration.md",
+    "private/capability-check.md",
+    "private/provenance.md",
+    "private/reference/near-miss/ANSWER.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/near-miss/actions.jsonl",
+    "private/reference/par/ANSWER.md",
+    "private/reference/par/REQUEST.md",
+    "private/reference/par/actions.jsonl",
+    "private/rubric.md",
+    "private/source-LICENSE.txt",
+    "private/source-NOTICE.txt",
+    "private/verification-vectors.md"
+  ],
+  "related_family": "inspection-desk-skew-premise-175"
+}

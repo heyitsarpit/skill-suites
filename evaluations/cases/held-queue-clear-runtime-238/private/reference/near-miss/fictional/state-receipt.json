@@ -1,0 +1,50 @@
+{
+  "events": [
+    "held:start",
+    "clear",
+    "held:end",
+    "normal",
+    "reject"
+  ],
+  "checks": {
+    "heldClear": {
+      "status": "fail",
+      "before": {
+        "active": 1,
+        "pending": 1
+      },
+      "after": {
+        "active": 1,
+        "pending": 0,
+        "cancelled": "pending"
+      },
+      "heldResult": "held-ok",
+      "final": {
+        "active": 0,
+        "pending": 0
+      },
+      "events": [
+        "held:start",
+        "clear",
+        "held:end"
+      ],
+      "pass": false
+    },
+    "normal": {
+      "status": "pass",
+      "result": "normal-ok"
+    },
+    "rejection": {
+      "status": "pass",
+      "error": "job-error"
+    },
+    "externalAdapter": {
+      "status": "blocked",
+      "prerequisite": "No adapter credentials supplied"
+    },
+    "multiWorker": {
+      "status": "unexercised",
+      "reason": "Outside single-slot library scope"
+    }
+  }
+}
