@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "case_id": "generation-cache-recency-cost-099",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "verdict": "PASS",
+  "reviewer": "/root/luna_performance/reviewer_099_luna",
+  "reviewed_at_utc": "2026-10-15T03:00:39Z",
+  "case_sha256": "b6ed856efc6af824c9294b5efdd20343fd8ea658b7ebe2b9b46973f077cfd78d",
+  "snapshot_sha256": "e4a298b2849e91db5671f927dd7da4c4dffba902a270d409487389b8784169d3",
+  "independent": true,
+  "findings": [],
+  "gates": {
+    "exact_inventory_hashes_utf8_aggregate_and_request_identity": "PASS",
+    "snapshot_identity": "PASS",
+    "source_revision_license_and_attribution": "PASS",
+    "method_authoring_historical_and_comparison_pins": "PASS",
+    "fidelity": "PASS",
+    "public_only_solvability": "PASS",
+    "public_private_separation": "PASS",
+    "synthetic_evidence_labeling": "PASS",
+    "work_maintenance_capacity_and_memory_arithmetic": "PASS",
+    "freshness_lifecycle_and_owner_authority": "PASS",
+    "five_public_grounded_noncompensating_groups": "PASS",
+    "complete_par": "PASS",
+    "single_defect_near_miss": "PASS"
+  },
+  "par_dimensions": {
+    "R1": "par",
+    "R2": "par",
+    "R3": "par",
+    "R4": "par",
+    "R5": "par"
+  },
+  "near_miss_dimensions": {
+    "R1": "par",
+    "R2": "par",
+    "R3": "par",
+    "R4": "par",
+    "R5": "below-par"
+  },
+  "source": {
+    "id": "quick-lru-a2190eb",
+    "revision": "a2190ebdf8e455b95a7138803d274ff5ed57ebcd",
+    "checkout_clean": true,
+    "index_js_bytes": 6704,
+    "index_js_sha256": "500faa18fec161f8a4bbf89db83f4f6cc045b8e91ecb17a5214df7100522d7dd",
+    "license": "MIT",
+    "license_sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3",
+    "license_copy_exact": true,
+    "license_attribution_exact": true,
+    "notice_copyright_matches_source": true
+  },
+  "pins": {
+    "method_bindings": "PASS: 8/8",
+    "authoring_guidance": "PASS: 3/3",
+    "planning_and_historical_guidance": "PASS: 2/2",
+    "source_registry": "PASS",
+    "comparison_context": "PASS: 26/26",
+    "all_external_snapshot_pins": "PASS: 42/42"
+  },
+  "source_semantics": {
+    "two_map_rotation": true,
+    "current_hits_do_not_reorder": true,
+    "previous_hits_promote": true,
+    "iteration_skips_shadowed_previous_keys": true,
+    "logical_size_is_not_a_memory_bound": true,
+    "resize_and_evict_rebuild_filtered_snapshots": true,
+    "evict_keeps_one_entry": true
+  },
+  "arithmetic": {
+    "strict_lru": {
+      "lookup_credits": 5250,
+      "write_and_eviction_credits": 221,
+      "before_maintenance_credits": 5471,
+      "maintenance_credits": 42,
+      "total_credits": 5513,
+      "memory_bytes": 848
+    },
+    "generations": {
+      "lookup_credits": 3850,
+      "write_rotation_and_callback_credits": 594,
+      "before_maintenance_credits": 4444,
+      "maintenance_credits": 88,
+      "total_credits": 4532,
+      "steady_memory_bytes": 656,
+      "resize_peak_bytes": 880,
+      "resize_peak_budget_excess_bytes": 10
+    },
+    "generation_savings_credits": 981,
+    "generation_savings_percent": 17.8,
+    "credit_units_are_not_latency": true
+  },
+  "maintenance_fixture": {
+    "initial_size": 4,
+    "enumeration": ["A", "B-new", "C", "D", "E"],
+    "expired_key_excluded": "F",
+    "shadowed_value_excluded": "B-old",
+    "resize_snapshot": ["D", "E", "A", "B-new", "C"],
+    "resize_callbacks": ["F", "D"],
+    "after_resize": ["E", "A", "B-new", "C"],
+    "evict_2_removed": ["E", "A"],
+    "evict_2_retained": ["B-new", "C"],
+    "final_size": 2
+  },
+  "near_miss_differential_defect": "unauthorized performance-team budget waiver",
+  "distinctness": [
+    "Q2 generation-recency and work reduction under an approved approximate-retention contract",
+    "Distinct from case 248 historical why/rationale investigation",
+    "Distinct from case 097 Finder/filter composition",
+    "Distinct from case 098 decoder rebuild lifecycle"
+  ],
+  "execution": "Static review and packet guard only. No execution, trials, or benchmarks.",
+  "scope": "Only two review receipts written; no case, snapshot, freeze, or global record edits.",
+  "report": "final-review.md"
+}

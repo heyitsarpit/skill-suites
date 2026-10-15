@@ -1,10 +1,10 @@
 # Skill evaluation dataset
 
-164 cases passed independent review and are frozen; to-spec is complete at five of five.
+167 cases passed independent review and are frozen; to-spec is complete at five of five.
 The coverage registry records accepted counts and remaining cases for every skill.
 Its case_path/freeze_path fields select current successor versions; original links remain historical.
-3 cases remain in the authorized four-skill round, targeting 167 accepted cases.
-Other unfinished skills and drafts are deferred; the historical 210-case ambition is retained.
+The authorized four-skill round is complete at five accepted cases per skill.
+Other unfinished skills and drafts remain deferred; the historical 210-case ambition is retained.
 Sliced commits of accepted evalsets are authorized. No model trials or real skill edits.
 Coverage targets five cases per skill; ten is optional. It records authoring, not performance.
 
@@ -107,9 +107,11 @@ External freezes record their promotion.
 
 Frozen method hashes identify the exact reviewed working-tree bytes, which can differ from
 contextual committed skill HEAD. The [guidance archive](methods/index.json) maps consumed method
-bindings to exact shared snapshots for the captured 164 accepted cases and 18 preserved originals.
+bindings to exact shared snapshots for the captured 167 accepted cases and 18 preserved originals.
 Unrelated installed skill edits are excluded from dataset commits. Existing guidance terms remain;
 original fixture CC0 grants do not relicense guidance. Future additions extend the archive as needed.
+Freeze files can retain authoring/planning pins; the archive maps consumed skill/dependency
+instructions and explicit AGENTS guards only.
 
 Public/private directories identify readers; filesystem access does not enforce isolation.
 Score skill-specific obligations. Judge product and observed method adherence separately.
@@ -126,7 +128,7 @@ Candidates need not read or name principle packages solely for grading.
 This directory is the portable dataset root. Resolve packet and receipt paths from here.
 
 - [coverage.yaml](coverage.yaml): accepted counts, current version paths and active scope.
-  The four active skills target five accepted cases each; other unfinished skills are deferred.
+  The four-skill round is complete; other unfinished skills and drafts remain deferred.
 - [sources.lock.json](sources.lock.json): pinned source revisions, licenses and retained evidence.
   `local_checkout` and absolute author paths are optional provenance/cache hints, not shipped paths.
 - `cases/`, `reviews/`, `docs/`: packets, review records, guidance.

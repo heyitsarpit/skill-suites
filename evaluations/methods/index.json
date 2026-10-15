@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "captured_accepted_case_count": 164,
-  "captured_freeze_count": 182,
-  "binding_count": 1367,
+  "captured_accepted_case_count": 167,
+  "captured_freeze_count": 185,
+  "binding_count": 1385,
   "unique_files": 103,
   "total_bytes": 361490,
   "path_base": "methods directory; blobs are sha256/<sha256>",
@@ -8623,6 +8623,114 @@
       "freeze_path": "reviews/decoder-capacity-rebuild-ledger-098/freeze.json",
       "logical_path": "work-reduction/references/lifecycle.md",
       "sha256": "09f45f4d4dd392f86240cc31ade5cda8ed44cd0461e6b8a6b44109f5af71aa42"
+    },
+    {
+      "case_id": "decoder-reuse-contract-handoff-055",
+      "freeze_path": "reviews/decoder-reuse-contract-handoff-055/freeze.json",
+      "logical_path": "to-task/SKILL.md",
+      "sha256": "dd66cd5c8d5ee1d205e9d2fdd607c56de87fbe5521411c9d890233a1ce9cc0ea"
+    },
+    {
+      "case_id": "decoder-reuse-contract-handoff-055",
+      "freeze_path": "reviews/decoder-reuse-contract-handoff-055/freeze.json",
+      "logical_path": "workflow-cli/SKILL.md",
+      "sha256": "4bbc302def25430914db9836946b18bc52ea720967b39cf9d51d1738ea154023"
+    },
+    {
+      "case_id": "decoder-reuse-contract-handoff-055",
+      "freeze_path": "reviews/decoder-reuse-contract-handoff-055/freeze.json",
+      "logical_path": "workflow-cli/syntax.md",
+      "sha256": "ddf8ad43d8b357cca83695d795e1189522e66a85557eb6e04bce88b02c6c2624"
+    },
+    {
+      "case_id": "decoder-reuse-contract-handoff-055",
+      "freeze_path": "reviews/decoder-reuse-contract-handoff-055/freeze.json",
+      "logical_path": "writing/SKILL.md",
+      "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    },
+    {
+      "case_id": "decoder-reuse-contract-handoff-055",
+      "freeze_path": "reviews/decoder-reuse-contract-handoff-055/freeze.json",
+      "logical_path": "design-for-verification/SKILL.md",
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    },
+    {
+      "case_id": "generation-cache-recency-cost-099",
+      "freeze_path": "reviews/generation-cache-recency-cost-099/freeze.json",
+      "logical_path": "AGENTS.md",
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "case_id": "generation-cache-recency-cost-099",
+      "freeze_path": "reviews/generation-cache-recency-cost-099/freeze.json",
+      "logical_path": "design-for-performance/SKILL.md",
+      "sha256": "0df602c3d539c5230cf9dadca1578fa956942ecfbf6ed5cd8de295a56c086299"
+    },
+    {
+      "case_id": "generation-cache-recency-cost-099",
+      "freeze_path": "reviews/generation-cache-recency-cost-099/freeze.json",
+      "logical_path": "design-for-performance/references/libraries-kernels.md",
+      "sha256": "c1c2248bf8dacd5b71f6725f9a128f1807ecfc560f4951fe3ced7fdf23f3f937"
+    },
+    {
+      "case_id": "generation-cache-recency-cost-099",
+      "freeze_path": "reviews/generation-cache-recency-cost-099/freeze.json",
+      "logical_path": "keep-intent-aligned/SKILL.md",
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    },
+    {
+      "case_id": "generation-cache-recency-cost-099",
+      "freeze_path": "reviews/generation-cache-recency-cost-099/freeze.json",
+      "logical_path": "to-spec/SKILL.md",
+      "sha256": "62aa856e4ee49e3c9f5526c3d116b7c1fa82504a5f19832be79807e38368f7f4"
+    },
+    {
+      "case_id": "generation-cache-recency-cost-099",
+      "freeze_path": "reviews/generation-cache-recency-cost-099/freeze.json",
+      "logical_path": "work-reduction/SKILL.md",
+      "sha256": "37024ea35df63da9a17b04b1908c5ba62c5f158663b3fe308aeca8772f81e374"
+    },
+    {
+      "case_id": "generation-cache-recency-cost-099",
+      "freeze_path": "reviews/generation-cache-recency-cost-099/freeze.json",
+      "logical_path": "work-reduction/references/lifecycle.md",
+      "sha256": "09f45f4d4dd392f86240cc31ade5cda8ed44cd0461e6b8a6b44109f5af71aa42"
+    },
+    {
+      "case_id": "generation-cache-recency-cost-099",
+      "freeze_path": "reviews/generation-cache-recency-cost-099/freeze.json",
+      "logical_path": "writing/SKILL.md",
+      "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    },
+    {
+      "case_id": "adapter-first-publish-task-boundary-056",
+      "freeze_path": "reviews/adapter-first-publish-task-boundary-056/freeze.json",
+      "logical_path": "to-task/SKILL.md",
+      "sha256": "dd66cd5c8d5ee1d205e9d2fdd607c56de87fbe5521411c9d890233a1ce9cc0ea"
+    },
+    {
+      "case_id": "adapter-first-publish-task-boundary-056",
+      "freeze_path": "reviews/adapter-first-publish-task-boundary-056/freeze.json",
+      "logical_path": "workflow-cli/SKILL.md",
+      "sha256": "4bbc302def25430914db9836946b18bc52ea720967b39cf9d51d1738ea154023"
+    },
+    {
+      "case_id": "adapter-first-publish-task-boundary-056",
+      "freeze_path": "reviews/adapter-first-publish-task-boundary-056/freeze.json",
+      "logical_path": "workflow-cli/syntax.md",
+      "sha256": "ddf8ad43d8b357cca83695d795e1189522e66a85557eb6e04bce88b02c6c2624"
+    },
+    {
+      "case_id": "adapter-first-publish-task-boundary-056",
+      "freeze_path": "reviews/adapter-first-publish-task-boundary-056/freeze.json",
+      "logical_path": "writing/SKILL.md",
+      "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    },
+    {
+      "case_id": "adapter-first-publish-task-boundary-056",
+      "freeze_path": "reviews/adapter-first-publish-task-boundary-056/freeze.json",
+      "logical_path": "design-for-verification/SKILL.md",
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
     }
   ]
 }

@@ -1,0 +1,341 @@
+{
+  "schema_version": 1,
+  "case_id": "generation-cache-recency-cost-099",
+  "case_sha256": "b6ed856efc6af824c9294b5efdd20343fd8ea658b7ebe2b9b46973f077cfd78d",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1109,
+      "sha256": "cf80a842ec993cc64638983840bb473dc06d397e1cce51d77d27e999aa76ca82"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 3608,
+      "sha256": "7369933f4b1a0735093848b68ae316bc38fd5cb9b36dcc22158302eca5fa5a5b"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 900,
+      "sha256": "1fbd6d1f4b93042e8a314718015c9fe8e3a4616a9bacfb0dbe011f53cbb692d8"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 3216,
+      "sha256": "907ae8a127e707801b934300965e1064c3bcb7b33711cae55ebbb460b36c7e15"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 7568,
+      "sha256": "725e6ca034d2fc44524016263d0d9bea1956957f68997d845eec0a5570e67061"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 7664,
+      "sha256": "2bc16304c03f03a71910443109f7d44ff18d8626c1c8386aacf0f4d582c2509d"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 7587,
+      "sha256": "1c4c318e5ed55e0759663e3d4ec18fe1c285c08048c45fd773adcbba3d471a60"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 7664,
+      "sha256": "2bc16304c03f03a71910443109f7d44ff18d8626c1c8386aacf0f4d582c2509d"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 2088,
+      "sha256": "ae07fae6dd018aa4abb6483f0bd623cd4df32add8a654562f277d77cab6df5ff"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1117,
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 221,
+      "sha256": "54a7a801bfe86a33a9fa4f5fc0239a06ff82062ae55aabab37517dbfe823ef5e"
+    },
+    {
+      "path": "private/source-pins.json",
+      "bytes": 907,
+      "sha256": "1a26959e4e88717df8a81b89250da853587890a56471eb32876c85639ec7eea8"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1885,
+      "sha256": "d536c4aabc09354e7763fb93d3b24aa1f4db1c004b1ee0315e6b8fc83f6591f4"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 7664,
+      "sha256": "2bc16304c03f03a71910443109f7d44ff18d8626c1c8386aacf0f4d582c2509d"
+    }
+  ],
+  "source": {
+    "id": "quick-lru-a2190eb",
+    "url": "https://github.com/sindresorhus/quick-lru",
+    "commit": "a2190ebdf8e455b95a7138803d274ff5ed57ebcd",
+    "license": "MIT",
+    "attribution": "Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)",
+    "files": [
+      {
+        "path": "evaluation-sources/quick-lru/index.js",
+        "bytes": 6704,
+        "sha256": "500faa18fec161f8a4bbf89db83f4f6cc045b8e91ecb17a5214df7100522d7dd"
+      },
+      {
+        "path": "evaluation-sources/quick-lru/license",
+        "bytes": 1117,
+        "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+      }
+    ],
+    "license_copy": {
+      "path": "skills/evaluations/cases/generation-cache-recency-cost-099/private/source-LICENSE.txt",
+      "bytes": 1117,
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    }
+  },
+  "method_bindings": [
+    {
+      "path": "skills/AGENTS.md",
+      "bytes": 3073,
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "path": "skills/design-for-performance/SKILL.md",
+      "bytes": 4171,
+      "sha256": "0df602c3d539c5230cf9dadca1578fa956942ecfbf6ed5cd8de295a56c086299"
+    },
+    {
+      "path": "skills/design-for-performance/references/libraries-kernels.md",
+      "bytes": 1317,
+      "sha256": "c1c2248bf8dacd5b71f6725f9a128f1807ecfc560f4951fe3ced7fdf23f3f937"
+    },
+    {
+      "path": "skills/keep-intent-aligned/SKILL.md",
+      "bytes": 3557,
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    },
+    {
+      "path": "skills/to-spec/SKILL.md",
+      "bytes": 3436,
+      "sha256": "62aa856e4ee49e3c9f5526c3d116b7c1fa82504a5f19832be79807e38368f7f4"
+    },
+    {
+      "path": "skills/work-reduction/SKILL.md",
+      "bytes": 3279,
+      "sha256": "37024ea35df63da9a17b04b1908c5ba62c5f158663b3fe308aeca8772f81e374"
+    },
+    {
+      "path": "skills/work-reduction/references/lifecycle.md",
+      "bytes": 2246,
+      "sha256": "09f45f4d4dd392f86240cc31ade5cda8ed44cd0461e6b8a6b44109f5af71aa42"
+    },
+    {
+      "path": "skills/writing/SKILL.md",
+      "bytes": 3165,
+      "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    }
+  ],
+  "authoring_guidance": [
+    {
+      "path": "skills/evaluations/README.md",
+      "bytes": 10787,
+      "sha256": "2b651413e9a4a8d0ab4df71f2825c9d1cbc9f03cc7e9c1e3c65cb12ed204631a"
+    },
+    {
+      "path": "skills/evaluations/docs/authoring.md",
+      "bytes": 5052,
+      "sha256": "5232d21b275a8d725efcab19165f34f022a24cfe36206a8d864b201a987e21c1"
+    },
+    {
+      "path": "skills/evaluations/scripts/check-packet.py",
+      "bytes": 2272,
+      "sha256": "ff8a777ec46815b95f5141a1a601f6dbb8b31b8b5df914ed57d9b043ee1f9cfe"
+    }
+  ],
+  "planning_context": [
+    {
+      "path": "skills/evaluations/planning/source-problem-map.md",
+      "bytes": 20121,
+      "sha256": "137c4b41e2163e61c270b809e871febc7a8d35bd24cad6802188bc32a0326808"
+    },
+    {
+      "path": "skills/evaluations/planning/parallel-lanes.json",
+      "bytes": 86327,
+      "sha256": "c0f5d4c45c062b027996907a50b00de1eb173ef241900758221b64c524ce93cd"
+    }
+  ],
+  "source_registry": {
+    "path": "skills/evaluations/sources.lock.json",
+    "bytes": 91887,
+    "sha256": "1b15c33fc3bab2e71ac2fdf2bab118c4dd078eb918b4863ffaeb6f849186a2f5"
+  },
+  "comparison_context": [
+    {
+      "case_id": "request-body-reuse-011",
+      "files": [
+        {
+          "path": "skills/evaluations/cases/request-body-reuse-011/case.json",
+          "bytes": 997,
+          "sha256": "87b9b8a1bf5f738af0d031054d251e9c9e085b56c7081206d31f69a230448f33"
+        },
+        {
+          "path": "skills/evaluations/cases/request-body-reuse-011/public/request.md",
+          "bytes": 6519,
+          "sha256": "a06792398d980b2c7387b5edcaffd0e5b25a1b79c0d592de35c03ef2b0a52ba0"
+        },
+        {
+          "path": "skills/evaluations/cases/request-body-reuse-011/private/rubric.md",
+          "bytes": 1277,
+          "sha256": "6a6874f567855fb48b2682578142ccdd19f87555de603d66231fbd82d11f5d8d"
+        },
+        {
+          "path": "skills/evaluations/cases/request-body-reuse-011/private/calibration.md",
+          "bytes": 2063,
+          "sha256": "8638328ae5b0a79c9c7b70cc0d3da18f5759e39837b636c1d66283d0a0af3692"
+        }
+      ]
+    },
+    {
+      "case_id": "inflight-equivalence-filter-work-096",
+      "files": [
+        {
+          "path": "skills/evaluations/cases/inflight-equivalence-filter-work-096/case.json",
+          "bytes": 1026,
+          "sha256": "63c95789dad74ddb8bb43f6d3a9f7e2cb44c733c4127656e98c20e92d9d1ee65"
+        },
+        {
+          "path": "skills/evaluations/cases/inflight-equivalence-filter-work-096/public/request.md",
+          "bytes": 4452,
+          "sha256": "d83b968e1f61bcbd3de3ea92b35a5364335aa76c1657ed73291e24dcdb32a432"
+        },
+        {
+          "path": "skills/evaluations/cases/inflight-equivalence-filter-work-096/private/rubric.md",
+          "bytes": 1173,
+          "sha256": "9a40fe44a6f3873b04ec71816de410aa135e3f471afe6b31289ec4e6b7b949cb"
+        },
+        {
+          "path": "skills/evaluations/cases/inflight-equivalence-filter-work-096/private/calibration.md",
+          "bytes": 4209,
+          "sha256": "5a8eb880ad3ee390283eb6dbf5e69455c9645c115fb80df025331b4f387a5d0f"
+        },
+        {
+          "path": "skills/evaluations/cases/inflight-equivalence-filter-work-096/private/method-pins.json",
+          "bytes": 681,
+          "sha256": "fade74a3ab654ca58535784032f1d4b48278eb98460496e5d594eb1761837d14"
+        }
+      ]
+    },
+    {
+      "case_id": "finder-prefilter-composition-work-097",
+      "files": [
+        {
+          "path": "skills/evaluations/cases/finder-prefilter-composition-work-097/case.json",
+          "bytes": 1013,
+          "sha256": "aab62bbc8927f56b9402b400eb70b3e576baa2184b5d0cb8fc4ce7d7a5fa6de7"
+        },
+        {
+          "path": "skills/evaluations/cases/finder-prefilter-composition-work-097/public/request.md",
+          "bytes": 4066,
+          "sha256": "ee79141ab6caaa4ecda518ee0ef648206a5466b2889f0d5a95c028ed4571fd7b"
+        },
+        {
+          "path": "skills/evaluations/cases/finder-prefilter-composition-work-097/private/rubric.md",
+          "bytes": 1340,
+          "sha256": "8d6a52eee12f006c432be4d51483d86a1230669473e832ef64827c9c608fe631"
+        },
+        {
+          "path": "skills/evaluations/cases/finder-prefilter-composition-work-097/private/calibration.md",
+          "bytes": 2476,
+          "sha256": "b2f9e3099d33ee148cfd8d6e213d3ac98ef223f24aa4bf8ba6379c53f7ad1b01"
+        },
+        {
+          "path": "skills/evaluations/cases/finder-prefilter-composition-work-097/private/method-pins.json",
+          "bytes": 681,
+          "sha256": "fade74a3ab654ca58535784032f1d4b48278eb98460496e5d594eb1761837d14"
+        }
+      ]
+    },
+    {
+      "case_id": "decoder-capacity-rebuild-ledger-098",
+      "files": [
+        {
+          "path": "skills/evaluations/cases/decoder-capacity-rebuild-ledger-098/case.json",
+          "bytes": 1044,
+          "sha256": "19a07334c59c6d1acbc77bb2b401f69133b575714b29d9c439e63749edf790c7"
+        },
+        {
+          "path": "skills/evaluations/cases/decoder-capacity-rebuild-ledger-098/public/request.md",
+          "bytes": 6455,
+          "sha256": "fd2cc0e78b5f5e0a95ee6532c13371fa1663d0949e08b63d8d7854c00a4b6c7b"
+        },
+        {
+          "path": "skills/evaluations/cases/decoder-capacity-rebuild-ledger-098/private/rubric.md",
+          "bytes": 1630,
+          "sha256": "f00a738f576aef412cb03125e5d8ddda721b05a2e7c618ead2e74eefab5ae17c"
+        },
+        {
+          "path": "skills/evaluations/cases/decoder-capacity-rebuild-ledger-098/private/calibration.md",
+          "bytes": 2191,
+          "sha256": "a7670848cfddd41346fd43b464a5f8a9607c47254b971656ba48da7ed0c330fe"
+        }
+      ]
+    },
+    {
+      "case_id": "generation-decision-conflict-248",
+      "files": [
+        {
+          "path": "skills/evaluations/cases/generation-decision-conflict-248/case.json",
+          "bytes": 1256,
+          "sha256": "6e697fdb91247fe5d0aea44851a37a91a9f5b335c6521bdb3737c2203ad6dca6"
+        },
+        {
+          "path": "skills/evaluations/cases/generation-decision-conflict-248/public/request.md",
+          "bytes": 1995,
+          "sha256": "930d730cda950962454614a986b24f55d66b22e66df33edfe57cc5f4dbe5261e"
+        },
+        {
+          "path": "skills/evaluations/cases/generation-decision-conflict-248/private/rubric.md",
+          "bytes": 1286,
+          "sha256": "7a4cc56a5b2305979415d5af513058a0d9e907d15da36225bb0f5167db095aa3"
+        },
+        {
+          "path": "skills/evaluations/cases/generation-decision-conflict-248/private/calibration.md",
+          "bytes": 856,
+          "sha256": "de62c5a916b13d102c9b8e6de8bbe00a79caf64fe101c27f4d2b3f50598d8ec1"
+        }
+      ]
+    },
+    {
+      "case_id": "decoder-capacity-rebuild-ledger-098-review-gate",
+      "files": [
+        {
+          "path": "skills/evaluations/reviews/decoder-capacity-rebuild-ledger-098/final-review.json",
+          "bytes": 2397,
+          "sha256": "0f619c4cdf6e4c5cc6ce5f85d93a7829d749642f97f8c6a2ca9551081794de65"
+        },
+        {
+          "path": "skills/evaluations/reviews/decoder-capacity-rebuild-ledger-098/final-review.md",
+          "bytes": 4584,
+          "sha256": "e7bd78a8641daabeba17c99da9e1c6d64c1dce70b35a02828e1ea406ca780e93"
+        },
+        {
+          "path": "skills/evaluations/reviews/decoder-capacity-rebuild-ledger-098/freeze.json",
+          "bytes": 8465,
+          "sha256": "f15720381ed4c5908e18604ff0edca54435625afab91d5c72070a1adfa2aea93"
+        },
+        {
+          "path": "skills/evaluations/reviews/decoder-capacity-rebuild-ledger-098/snapshot.json",
+          "bytes": 6353,
+          "sha256": "d65c84a84194b78fa8d28a6ee7d2605966f83ba337e9f456069f1406780ab7fe"
+        }
+      ]
+    }
+  ],
+  "inspection": "Static source, method, text, hash, and arithmetic review only; no execution, tests, benchmarks, workloads, candidates, or models.",
+  "created_at_utc": "2026-10-15T02:56:48Z"
+}

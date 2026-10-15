@@ -1,0 +1,17 @@
+{
+  "source_id": "H4",
+  "canonical_source_id": "hono",
+  "url": "https://github.com/honojs/hono",
+  "revision": "588ec13fa68ea44fed1b5e1b503341db2bf09d70",
+  "license": "MIT",
+  "bindings": [
+    {
+      "path": "evaluation-sources/hono/docs/MAINTAINING.md",
+      "sha256": "16ff40e458f49bb7355ff89eb1e16214aced9bc6e63256fbb6ef8dd5bb281368"
+    },
+    {
+      "path": "evaluation-sources/hono/LICENSE",
+      "sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+    }
+  ]
+}

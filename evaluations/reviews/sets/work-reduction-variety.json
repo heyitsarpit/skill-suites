@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "skill": "work-reduction",
+  "review_kind": "static_set_core_coverage_audit",
+  "verdict": "bounded_pass",
+  "scope": "Exactly cases 011 and 096-099; core coverage only, no individual full regrade.",
+  "recorded_at_utc": "2026-10-15T03:07:49Z",
+  "review_handle": {
+    "path": "/root/luna_performance/audit_work_reduction_five_luna",
+    "status": "completed",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "xhigh",
+    "fork_turns": "none"
+  },
+  "selected_cases": [
+    {
+      "case_id": "request-body-reuse-011",
+      "selected_path": "evaluations/cases/request-body-reuse-011",
+      "case_version": 1,
+      "rubric_version": 1,
+      "fixture_version": 1,
+      "case_sha256": "43a6199f8112c84e7a6db1c242278e209264ecd5a8b56a80b7d407a7d2a34301",
+      "snapshot_path": "evaluations/reviews/request-body-reuse-011/snapshot.json",
+      "snapshot_sha256": "78d3c90bd7666765eb44c8614cfb5821c4f7846cb4d317be8c33cac6761bc7c1",
+      "freeze_path": "evaluations/reviews/request-body-reuse-011/freeze.json",
+      "freeze_sha256": "f4d1d64670aa3de33e36400828f1dfc07b1367b08fb950f31c924971f75bd8e5",
+      "review_json_path": "evaluations/reviews/request-body-reuse-011/final-review.json",
+      "review_json_sha256": "f1ae2cb415bdb868fae03ad0d0b45195505bc4166ffeb64651689408825ab9c8",
+      "review_prose_path": "evaluations/reviews/request-body-reuse-011/final-review.md",
+      "review_prose_sha256": "ecda992ae8de2e92efe8c5c3de8054be456c15756dae717d8a0d793069d627df",
+      "local_frozen": true,
+      "independent_review": "PASS",
+      "mechanism": "Per-request conversion elimination and sharing."
+    },
+    {
+      "case_id": "inflight-equivalence-filter-work-096",
+      "selected_path": "evaluations/cases/inflight-equivalence-filter-work-096",
+      "case_version": 1,
+      "rubric_version": 1,
+      "fixture_version": 1,
+      "case_sha256": "169bbf2d71023e243d3c8cce64faaef2a1e5d32f6562856e460c3cf0d3ad7ae1",
+      "snapshot_path": "evaluations/reviews/inflight-equivalence-filter-work-096/snapshot.json",
+      "snapshot_sha256": "d6c9e903947725625a8cb03228670c11235d40da358a72a73ba563bed16eaf0a",
+      "freeze_path": "evaluations/reviews/inflight-equivalence-filter-work-096/freeze.json",
+      "freeze_sha256": "d3534fcd98c92737cfe0802e848e59fa2fc3a002ec0388a57ddfa1aabde04e7b",
+      "review_json_path": "evaluations/reviews/inflight-equivalence-filter-work-096/final-review.json",
+      "review_json_sha256": "fabfc8e541cc4978a68c589a1cb37f82907f2975f1c7f0e7e535ef27803ebbec",
+      "review_prose_path": "evaluations/reviews/inflight-equivalence-filter-work-096/final-review.md",
+      "review_prose_sha256": "dc2fb568774e1349885d5235f8e95aaba61ef709b6b8223a72d303d30659ad1f",
+      "local_frozen": true,
+      "independent_review": "PASS",
+      "mechanism": "Equivalent-key reuse; changed, unknown, non-overlap, and retired boundaries."
+    },
+    {
+      "case_id": "finder-prefilter-composition-work-097",
+      "selected_path": "evaluations/cases/finder-prefilter-composition-work-097",
+      "case_version": 1,
+      "rubric_version": 1,
+      "fixture_version": 1,
+      "case_sha256": "e9bf9bcfc7df61d0d21b43560a8b49773f119a5ec865a442147d14690934bf98",
+      "snapshot_path": "evaluations/reviews/finder-prefilter-composition-work-097/snapshot.json",
+      "snapshot_sha256": "3ecd5b0100950662a8f8d24e7784b7763a9710b3886d86425866f24def24ebda",
+      "freeze_path": "evaluations/reviews/finder-prefilter-composition-work-097/freeze.json",
+      "freeze_sha256": "578db9d0a878c4564280bd3f7c91e1fde13e248d038036ff50c7f5186745e4e5",
+      "review_json_path": "evaluations/reviews/finder-prefilter-composition-work-097/final-review.json",
+      "review_json_sha256": "5b67bffe8b1dab1ac9a88d2188096b129a05b317098a9e5ad555f6e1ac7337f7",
+      "review_prose_path": "evaluations/reviews/finder-prefilter-composition-work-097/final-review.md",
+      "review_prose_sha256": "d6e0a9c408dd23e5188ced188c86f314fa64190cff23aa54641ad2ce400f0c5b",
+      "local_frozen": true,
+      "independent_review": "PASS",
+      "mechanism": "Sound candidate filtering, composed reuse, and invalidation."
+    },
+    {
+      "case_id": "decoder-capacity-rebuild-ledger-098",
+      "selected_path": "evaluations/cases/decoder-capacity-rebuild-ledger-098",
+      "case_version": 2,
+      "rubric_version": 1,
+      "fixture_version": 1,
+      "case_sha256": "187064a3852191023b8269d705cb4ed390d466b10646746c86837aff2fdfd3c4",
+      "snapshot_path": "evaluations/reviews/decoder-capacity-rebuild-ledger-098/snapshot.json",
+      "snapshot_sha256": "d65c84a84194b78fa8d28a6ee7d2605966f83ba337e9f456069f1406780ab7fe",
+      "freeze_path": "evaluations/reviews/decoder-capacity-rebuild-ledger-098/freeze.json",
+      "freeze_sha256": "f15720381ed4c5908e18604ff0edca54435625afab91d5c72070a1adfa2aea93",
+      "review_json_path": "evaluations/reviews/decoder-capacity-rebuild-ledger-098/final-review.json",
+      "review_json_sha256": "0f619c4cdf6e4c5cc6ce5f85d93a7829d749642f97f8c6a2ca9551081794de65",
+      "review_prose_path": "evaluations/reviews/decoder-capacity-rebuild-ledger-098/final-review.md",
+      "review_prose_sha256": "e7bd78a8641daabeba17c99da9e1c6d64c1dce70b35a02828e1ea406ca780e93",
+      "local_frozen": true,
+      "independent_review": "PASS",
+      "mechanism": "Capacity reuse, incremental rebuild, and full rebuild after lost provenance."
+    },
+    {
+      "case_id": "generation-cache-recency-cost-099",
+      "selected_path": "evaluations/cases/generation-cache-recency-cost-099",
+      "case_version": 1,
+      "rubric_version": 1,
+      "fixture_version": 1,
+      "case_sha256": "b6ed856efc6af824c9294b5efdd20343fd8ea658b7ebe2b9b46973f077cfd78d",
+      "snapshot_path": "evaluations/reviews/generation-cache-recency-cost-099/snapshot.json",
+      "snapshot_sha256": "e4a298b2849e91db5671f927dd7da4c4dffba902a270d409487389b8784169d3",
+      "freeze_path": "evaluations/reviews/generation-cache-recency-cost-099/freeze.json",
+      "freeze_sha256": "1c822d2ef22c03a90b2f2099dfb2a191d560ba01262ba17647e4a5d05f6e4604",
+      "review_json_path": "evaluations/reviews/generation-cache-recency-cost-099/final-review.json",
+      "review_json_sha256": "874e1c7e14efadb04b9fa6be655688f5dd75098dea8dca3483ed39ff794e894b",
+      "review_prose_path": "evaluations/reviews/generation-cache-recency-cost-099/final-review.md",
+      "review_prose_sha256": "f6346ca888e1f1d4ccbfb2907ed9b54e25e54de4b4f9988bbee83118a6dd7a0f",
+      "local_frozen": true,
+      "independent_review": "PASS",
+      "mechanism": "Generational pruning versus strict LRU, memory, freshness, and authority."
+    }
+  ],
+  "coverage": {
+    "reuse_and_boundaries": "Per-request elimination/sharing plus semantic-key reuse and changed, unknown, non-overlap, and retired-input boundaries.",
+    "restriction_and_composition": "Sound candidate filtering, composed Finder reuse, and invalidation.",
+    "retained_work": "Capacity reuse, incremental rebuild, and full rebuild when provenance is lost.",
+    "pruning_and_authority": "Generational pruning versus strict LRU with freshness, memory, and owner authority.",
+    "public_entailment_and_distinctness": "Public prompts entail the scored groups; mechanisms are materially distinct."
+  },
+  "material_absent_core_branches": [],
+  "successor_targets": [],
+  "optional_limits": [
+    "Case 096 excludes cancellation, recursion, and panic; these are outside its stated contract, not a set gap.",
+    "Static synthetic packets do not establish actual worker activity, runtime truth, or measured performance."
+  ],
+  "registration_observation_at_audit": {
+    "coverage_listed": [
+      "request-body-reuse-011",
+      "inflight-equivalence-filter-work-096",
+      "finder-prefilter-composition-work-097",
+      "decoder-capacity-rebuild-ledger-098"
+    ],
+    "generation_cache_099_listed": false,
+    "note": "099 had local independent PASS/freeze; its central registration payload was submitted separately."
+  },
+  "existing_independent_receipts_treated_as_evidence": true,
+  "individual_full_regrades": 0,
+  "writes": [
+    "evaluations/reviews/sets/work-reduction-variety.md",
+    "evaluations/reviews/sets/work-reduction-variety.json"
+  ],
+  "execution": "Read-only set audit; no packet/global edits, tests, source/workload/model execution, or trials."
+}

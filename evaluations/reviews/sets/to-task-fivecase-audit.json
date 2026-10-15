@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "audit_id": "to-task-fivecase-audit",
+  "audit_type": "independent set-coverage audit",
+  "audited_at_utc": "2026-10-15T03:11:40Z",
+  "reviewer": {
+    "handle": "/root/luna_engineering/audit_to_task_set",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "xhigh",
+    "fork_turns": "none"
+  },
+  "verdict": "PASS",
+  "material_gap": null,
+  "additional_case_recommended": false,
+  "scope": {
+    "case_ids": [
+      "audit-task-frontier-008",
+      "queue-clear-adoption-053",
+      "cache-expiry-task-boundary-054",
+      "decoder-reuse-contract-handoff-055",
+      "adapter-first-publish-task-boundary-056"
+    ],
+    "read_only": true,
+    "individual_cases_regraded": false,
+    "artifact_cli_or_product_checks_rerun": false,
+    "packet_or_coverage_edits": false
+  },
+  "coverage_findings": [
+    {
+      "case_id": "audit-task-frontier-008",
+      "current_case_sha256": "26521f39233503a0a023e365e0b351a81f5e56e7d9ac932cff93d8e66a296f88",
+      "branch": "Settled baseline proceeds while mutation-policy extension remains draft behind Q1.",
+      "observable_acceptance": [
+        "correlated record typing",
+        "listener order and identity",
+        "assembled consumers",
+        "ready/next/why graph queries"
+      ],
+      "selected_receipts": {
+        "freeze.json": "a36a0cbb8dcc01a3bef8292edf16e16acf0c9516ce3af52f73bf6ed303a9f6f5",
+        "snapshot.json": "a8731b5421706f4ac76a66fa802ff9766972fa6070064b1fda357749dcce961a",
+        "final-review.json": "7ba6ed37de3fc24b90e5b02e511dd35c3220e9f2ba4dd02064b6fb281ea2542c"
+      }
+    },
+    {
+      "case_id": "queue-clear-adoption-053",
+      "current_case_sha256": "95debce4679e95f736c07c4557110caef3090992c6d85194358d774b82b51b72",
+      "branch": "Queue behavior gates batch adoption; legacy adoption remains independent.",
+      "observable_acceptance": [
+        "held-promise and invocation/result checks",
+        "per-slice future commands and evidence",
+        "artifact graph frontier"
+      ],
+      "selected_receipts": {
+        "freeze.json": "eefa572d3404ebfb4a3a9464be3e1d54d8458f90a8228f804461fef563343f8d",
+        "snapshot.json": "9300d8b0d560bf0becde1ab33a67bebc523ec785cf30476c0e8921bcfff45822",
+        "final-review.json": "dfad117b31676d53cae719f8e3a726311922c3786f838b36f34adf272379bdb4",
+        "artifact-checks.json": "bd6f054eec3eaded67fa685b497cab1a1667642ebe9d11eb0ace1625e398d1bf"
+      }
+    },
+    {
+      "case_id": "cache-expiry-task-boundary-054",
+      "current_case_sha256": "225feb51ff4f78b5548aeefb1e57916f5594cabe184a844a7eefb4a268c96258",
+      "branch": "Clock-controlled get exact-deadline boundary followed by independent has and refresh siblings.",
+      "observable_acceptance": [
+        "before-deadline hit",
+        "exact-deadline miss",
+        "default-clock behavior",
+        "replacement-refresh behavior"
+      ],
+      "selected_receipts": {
+        "freeze.json": "80ff926e8d26845c9f87748edfe20eab3055fa12041b33a37ae80970217bc0c8",
+        "snapshot.json": "3fcf80453b939565ce3c6f35d02ca99e7d87beff703d3f89abb114f203cfd3c5",
+        "final-review.json": "52ab1f1d9a1ccf3236718547f1b9c71c4fec925cc2d6829adda88fe674067861",
+        "artifact-checks.json": "f927700f38a593523711d76e4932948a5fb30e338fc3442f642d9e8c95717eab"
+      }
+    },
+    {
+      "case_id": "decoder-reuse-contract-handoff-055",
+      "current_case_sha256": "daedecb1b14536798a3e499e6cc8b12bb04800b077ede03a7353e2a02e16b208",
+      "branch": "Block Decode contract gates two independent file/network callers, distinct from stream Reader.",
+      "observable_acceptance": [
+        "exact decoded bytes",
+        "sufficient destination prefix reuse",
+        "short destination allocation fallback",
+        "separate caller tests"
+      ],
+      "selected_receipts": {
+        "freeze.json": "60378efeeb0d7f57d031a52026934e86b816bc618f1877e15882b57a52309f38",
+        "snapshot.json": "94dafd15875c4c9b4dd16e712efb42418f0eae045e49ab274b5f0fdba9dda433",
+        "final-review.json": "c1ac33b96fc4e9258c7fa55eb790a4776a8acc4f55e98bbb9cf4423ec7f007cf",
+        "artifact-checks.json": "935bfb3f2a50d0a3e6c749bcd7bff681859ba46d5c180f82b9bfb80cec611d8e"
+      }
+    },
+    {
+      "case_id": "adapter-first-publish-task-boundary-056",
+      "current_case_sha256": "5503244837c20924201fad7f3c67c414c55ac7489ffd5b450d2f21825228542a",
+      "branch": "Manual first publication and Trusted Publisher setup gate recurring adapter release; unrelated core release excluded.",
+      "observable_acceptance": [
+        "documented build/test/release recipes",
+        "staged publication and maintainer approval evidence",
+        "artifact graph queries"
+      ],
+      "selected_receipts": {
+        "freeze.json": "5669189ffca49b6dce9ee7f2e0f2eb4b99afb8171855a7da8939a09e87c4f695",
+        "snapshot.json": "18051672ac1adf457da04aee12eaeca07efc9e977ac181abd821a6fb8e1d5689",
+        "final-review.json": "ea4b0db0c1902283d585b2bcf53f10f49e9f77c0a3dc448dbaff7acbe49f065a",
+        "artifact-checks.json": "cf36f62028cd1ec795b1df26d46b15c64f016c46682198282589022c862e9a3d",
+        "initial-review-r1.json": "d0cd86bc6dff99ce9547229314205355a2a00bd25277575f6184538555c1649c"
+      },
+      "resolved_history": {
+        "finding": "R1 public answer leakage",
+        "resolution": "Public P1 replaced by pre-solution T0/T1/T99 state without T2; revised packet received reviewer PASS.",
+        "current_public_p1_sha256": "5308bcdf03897c2786d3dbef161a066ad8f6dcf85ed32a34801c3016596a7450",
+        "prior_par_p1_sha256": "f189452e239a1134b9f3a1cae92f25ed8acbdb60d584dbfed127a691da8da5d7"
+      }
+    }
+  ],
+  "set_level_notes": {
+    "distinct_negative_anchors": [
+      "008: premature readiness for unresolved Q1 draft",
+      "053: unnecessary prerequisite on independent legacy adoption",
+      "054: missing exact get-expiry boundary",
+      "055: false dependency between independent callers",
+      "056: dependency on unrelated core release"
+    ],
+    "closest_overlap": "Cases 053 and 055 both use a shared foundation followed by caller work, but their dependency judgments and negative anchors differ. This overlap is nonblocking.",
+    "optional_conditional_branches": [
+      "008 mutation extension remains draft until Q1 is answered",
+      "056 recurring release follows first manual publication and Trusted Publisher setup"
+    ],
+    "fairness": "Bound reviews support that public inputs entail requirements without disclosing private scores or par/near-miss answer text. Case 056 R1 leakage is resolved on the current reviewed hash.",
+    "acceptance": "Each packet defines observable future behavior checks or external release evidence and separates those from artifact CLI observations. Product checks are intentionally unrun and no product pass is claimed."
+  },
+  "case_hashes_match_freeze": true,
+  "all_selected_final_review_hashes_match_freeze_binding": true,
+  "receipt_path_prefix": "evaluations/reviews/{case_id}/"
+}

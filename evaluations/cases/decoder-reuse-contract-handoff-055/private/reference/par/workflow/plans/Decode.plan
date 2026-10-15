@@ -1,0 +1,19 @@
+plan Decode
+title   Block decoder reuse and caller migration
+status  active
+goal
+    Reuse decoded block storage safely in two independent preview callers.
+outcomes
+    O1  Decode returns exact block bytes and reuses a sufficiently long non-overlapping dst.
+    O2  The file preview caller uses the agreed Decode contract without changing encoded input.
+    O3  The network preview caller uses the agreed Decode contract without changing encoded input.
+decisions
+    D1  Decode handles block format, not stream framing; nil dst is valid.
+    D2  When len(dst) can hold the decoded block, the result uses its prefix; otherwise Decode 
+         allocates.
+    D3  dst and src must not overlap. Both caller paths provide separate storage.
+constraints
+    C1  Reuse T1 for the contract and first complete decode test; preserve T0 and T99.
+    C2  T2 and T3 require T1 but are independent because their files and tests do not overlap.
+    C3  Change only workflow/tasks/Decode/P1.task in this task recording request.
+    C4  Product implementation and product checks are future work; do not add Specs.

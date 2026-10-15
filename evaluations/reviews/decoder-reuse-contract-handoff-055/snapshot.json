@@ -1,0 +1,191 @@
+{
+  "case_id": "decoder-reuse-contract-handoff-055",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 2311,
+      "sha256": "e768c204d9775129e7530ec28aec76438daf1e2279b0b61862545771fd75b45f"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1058,
+      "sha256": "c7bf5ffbdedcdf5dce9f1a2ef2fb21a445156fc49cd6f5c8aa52e61fbc68a5ea"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 1225,
+      "sha256": "5fa4575867a6b57fc1b6e53e36c02ade69264b663ca3863fc6b314c2cda76dda"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 981,
+      "sha256": "7d0bec92ef2542462e9fb4cfc736f6db5fbf8d425ad42df1a178a47c37dbbc89"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 563,
+      "sha256": "cdf56a2bc448ae249585877cbc6c9ed470780930f364efa82ddfa8ec453eef7c"
+    },
+    {
+      "path": "private/reference/near-miss/ARTIFACT-OBSERVATIONS.md",
+      "bytes": 849,
+      "sha256": "23d0354743af9d693adaf674f3bbc70d8ced2c2966e4621f5c543c659f12c585"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 1255,
+      "sha256": "ad0fc6cd90953e75f9e4a2c7803edcd780804b647fb6252d240d3e9164e7795f"
+    },
+    {
+      "path": "private/reference/near-miss/TOOLING.md",
+      "bytes": 717,
+      "sha256": "e919eba828d6398219d7c5040b6c572d43bcf7fd6b4aa484bb04096653ea0601"
+    },
+    {
+      "path": "private/reference/near-miss/spec.index",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "private/reference/near-miss/src/decoder/decode.go",
+      "bytes": 254,
+      "sha256": "2649fa51f635f5729a5c0a22e1e7ec3716206f37f6eb5d441e53f79cb8e1996a"
+    },
+    {
+      "path": "private/reference/near-miss/testdata/short-block.hex",
+      "bytes": 15,
+      "sha256": "989bcf6e0d25c59c7391040bd505ccff755c88f27eabff4bdaa2f7ec0b892cf9"
+    },
+    {
+      "path": "private/reference/near-miss/workflow/plans/Decode.plan",
+      "bytes": 1097,
+      "sha256": "c5b7fbddcfed73a8f28cf6861bfc7f58ff39260f0fa0e6c8da8932d0c07984de"
+    },
+    {
+      "path": "private/reference/near-miss/workflow/tasks/Decode/P1.task",
+      "bytes": 4510,
+      "sha256": "b13d22f16bca88805dded0723e741b4fe64c6e9e0863f6178c545501e9a1a9c3"
+    },
+    {
+      "path": "private/reference/near-miss/workflow/tasks/Decode/epic.task",
+      "bytes": 73,
+      "sha256": "01e2e48159113b926feac62e031e941f2a42d38fbb7888555a36d2fca224a1a3"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 548,
+      "sha256": "e89fdae41d1ba080b92a420bbfd41ac60811e8247d3c5ae7ce225410e21b8324"
+    },
+    {
+      "path": "private/reference/par/ARTIFACT-OBSERVATIONS.md",
+      "bytes": 904,
+      "sha256": "0e0fda19077c62f0d22058c7eeeccd19552aa4e5fbdd4aaa4ec3f60ba6e065a4"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 1255,
+      "sha256": "ad0fc6cd90953e75f9e4a2c7803edcd780804b647fb6252d240d3e9164e7795f"
+    },
+    {
+      "path": "private/reference/par/TOOLING.md",
+      "bytes": 717,
+      "sha256": "e919eba828d6398219d7c5040b6c572d43bcf7fd6b4aa484bb04096653ea0601"
+    },
+    {
+      "path": "private/reference/par/spec.index",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "private/reference/par/src/decoder/decode.go",
+      "bytes": 254,
+      "sha256": "2649fa51f635f5729a5c0a22e1e7ec3716206f37f6eb5d441e53f79cb8e1996a"
+    },
+    {
+      "path": "private/reference/par/testdata/short-block.hex",
+      "bytes": 15,
+      "sha256": "989bcf6e0d25c59c7391040bd505ccff755c88f27eabff4bdaa2f7ec0b892cf9"
+    },
+    {
+      "path": "private/reference/par/workflow/plans/Decode.plan",
+      "bytes": 1097,
+      "sha256": "c5b7fbddcfed73a8f28cf6861bfc7f58ff39260f0fa0e6c8da8932d0c07984de"
+    },
+    {
+      "path": "private/reference/par/workflow/tasks/Decode/P1.task",
+      "bytes": 4505,
+      "sha256": "6f4f197df46c15f4ca8011bc9634688f41b2f17409fc41968ddedddec0399b8f"
+    },
+    {
+      "path": "private/reference/par/workflow/tasks/Decode/epic.task",
+      "bytes": 73,
+      "sha256": "01e2e48159113b926feac62e031e941f2a42d38fbb7888555a36d2fca224a1a3"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1386,
+      "sha256": "97fe373aff122de7b98b40ba8cc12b355d56034caaf909552b6a0220a76910db"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1486,
+      "sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf"
+    },
+    {
+      "path": "private/source-pins.json",
+      "bytes": 507,
+      "sha256": "d2b58a3c2222c699461ae7ac60b1c876cee944cc6ff6311b1cb58e5f902fd48b"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 713,
+      "sha256": "9c196310e25e65ed892b774a2ae3fe33b94a637e83f11bc8c4f959e76a056ad0"
+    },
+    {
+      "path": "public/repository/LICENSE.txt",
+      "bytes": 1486,
+      "sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf"
+    },
+    {
+      "path": "public/repository/TOOLING.md",
+      "bytes": 717,
+      "sha256": "e919eba828d6398219d7c5040b6c572d43bcf7fd6b4aa484bb04096653ea0601"
+    },
+    {
+      "path": "public/repository/spec.index",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "public/repository/src/decoder/decode.go",
+      "bytes": 254,
+      "sha256": "2649fa51f635f5729a5c0a22e1e7ec3716206f37f6eb5d441e53f79cb8e1996a"
+    },
+    {
+      "path": "public/repository/testdata/short-block.hex",
+      "bytes": 15,
+      "sha256": "989bcf6e0d25c59c7391040bd505ccff755c88f27eabff4bdaa2f7ec0b892cf9"
+    },
+    {
+      "path": "public/repository/workflow/plans/Decode.plan",
+      "bytes": 1097,
+      "sha256": "c5b7fbddcfed73a8f28cf6861bfc7f58ff39260f0fa0e6c8da8932d0c07984de"
+    },
+    {
+      "path": "public/repository/workflow/tasks/Decode/P1.task",
+      "bytes": 1313,
+      "sha256": "552dfc1ef44f4db419b48aa1905555df6f21caf0bdb868ed2d6f9ea08fe22ad6"
+    },
+    {
+      "path": "public/repository/workflow/tasks/Decode/epic.task",
+      "bytes": 73,
+      "sha256": "01e2e48159113b926feac62e031e941f2a42d38fbb7888555a36d2fca224a1a3"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 1255,
+      "sha256": "ad0fc6cd90953e75f9e4a2c7803edcd780804b647fb6252d240d3e9164e7795f"
+    }
+  ],
+  "case_sha256": "daedecb1b14536798a3e499e6cc8b12bb04800b077ede03a7353e2a02e16b208"
+}

@@ -1,0 +1,17 @@
+plan AdapterRelease
+title   First publish and recurring adapter release
+status  active
+goal
+    Publish the new adapter once by maintainer action, then use the recurring release workflow.
+outcomes
+    O1  Publish the existing @hono/edge 0.1.0 package and configure its Trusted Publisher.
+    O2  Use the recurring workflow for a later adapter patch and record staged approval.
+decisions
+    D1  Adapter versions and @hono/<name> tags are independent of Hono core versions and tags.
+    D2  A new npm package needs one manual maintainer publish before Trusted Publisher setup.
+    D3  From its second release, use release:adapter; release.yml stages npm publication for 
+         approval.
+constraints
+    C1  Reuse T1 for the first publish; preserve done T0, unrelated T99, Epic, and Plan.
+    C2  T2 depends on T1; the independent Hono core release T99 is not a prerequisite.
+    C3  Change only workflow/tasks/AdapterRelease/P1.task; product actions remain future work.

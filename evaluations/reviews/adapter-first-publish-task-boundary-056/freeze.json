@@ -1,0 +1,318 @@
+{
+  "case_id": "adapter-first-publish-task-boundary-056",
+  "schema_version": 1,
+  "status": "approved_frozen",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "case_path": "evaluations/cases/adapter-first-publish-task-boundary-056",
+  "freeze_path": "evaluations/reviews/adapter-first-publish-task-boundary-056/freeze.json",
+  "case_sha256": "5503244837c20924201fad7f3c67c414c55ac7489ffd5b450d2f21825228542a",
+  "snapshot_path": "evaluations/reviews/adapter-first-publish-task-boundary-056/snapshot.json",
+  "snapshot_file_sha256": "18051672ac1adf457da04aee12eaeca07efc9e977ac181abd821a6fb8e1d5689",
+  "file_count": 39,
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 2405,
+      "sha256": "e7e59d40260f4dfb9681bea12d1b9998f54c93b555194139de4220137148a31f"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 938,
+      "sha256": "d0a4cd32b213a1004640f8e3e515ccbc6643f422dcf2333727975fcf009f4a76"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 1225,
+      "sha256": "5fa4575867a6b57fc1b6e53e36c02ade69264b663ca3863fc6b314c2cda76dda"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1321,
+      "sha256": "e1577432ba6a24194b44621933e944cdfdc1e128baf289ac1e95aa30b00fbef3"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 497,
+      "sha256": "8af749775d8894474418aa0d40db3fc2e28c7d4b284f8049efa658613acac288"
+    },
+    {
+      "path": "private/reference/near-miss/ARTIFACT-OBSERVATIONS.md",
+      "bytes": 788,
+      "sha256": "7dd1eb3d8847e23f34c8acd5a941b723080a466e2ac495d0f97d57859fd6557e"
+    },
+    {
+      "path": "private/reference/near-miss/LICENSE",
+      "bytes": 1101,
+      "sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+    },
+    {
+      "path": "private/reference/near-miss/LICENSE.txt",
+      "bytes": 205,
+      "sha256": "33dbf1931379dfbf9a888bb972b79a90e54dada51ac08bc06c4d8d1fa744400d"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 1630,
+      "sha256": "46f78e8377e42ae181b9862209e35607bc05298c98d37c52be32d004fabd16c6"
+    },
+    {
+      "path": "private/reference/near-miss/TOOLING.md",
+      "bytes": 910,
+      "sha256": "da7a81cd62ec3153d79f9c672de231fd7b871179ec42b5ec27f461374c4a4c31"
+    },
+    {
+      "path": "private/reference/near-miss/docs/MAINTAINING.md",
+      "bytes": 3609,
+      "sha256": "16ff40e458f49bb7355ff89eb1e16214aced9bc6e63256fbb6ef8dd5bb281368"
+    },
+    {
+      "path": "private/reference/near-miss/spec.index",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "private/reference/near-miss/workflow/plans/AdapterRelease.plan",
+      "bytes": 972,
+      "sha256": "e9a6c62afc190299c0c917fd227a9226e027c5583db80bf1916b7ccfd411fdae"
+    },
+    {
+      "path": "private/reference/near-miss/workflow/tasks/AdapterRelease/P1.task",
+      "bytes": 3134,
+      "sha256": "c4e5e010abcaf34dcf86353a0c083e0bba0419054d0d95ea8846ff8a7320e715"
+    },
+    {
+      "path": "private/reference/near-miss/workflow/tasks/AdapterRelease/epic.task",
+      "bytes": 97,
+      "sha256": "5df2d60209f65886ad6ad2abbf3050bb46c7a7cddef27076a962a3f9d302db9f"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 558,
+      "sha256": "bd544ec5d0263572e225076960deed89bde2a1dc75af3317625fa60e138ce9ff"
+    },
+    {
+      "path": "private/reference/par/ARTIFACT-OBSERVATIONS.md",
+      "bytes": 834,
+      "sha256": "4d3b8c9a1fd3e7fd9530c63f9cbbb03ff70e39852231680ea3b829baaef99869"
+    },
+    {
+      "path": "private/reference/par/LICENSE",
+      "bytes": 1101,
+      "sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+    },
+    {
+      "path": "private/reference/par/LICENSE.txt",
+      "bytes": 205,
+      "sha256": "33dbf1931379dfbf9a888bb972b79a90e54dada51ac08bc06c4d8d1fa744400d"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 1630,
+      "sha256": "46f78e8377e42ae181b9862209e35607bc05298c98d37c52be32d004fabd16c6"
+    },
+    {
+      "path": "private/reference/par/TOOLING.md",
+      "bytes": 910,
+      "sha256": "da7a81cd62ec3153d79f9c672de231fd7b871179ec42b5ec27f461374c4a4c31"
+    },
+    {
+      "path": "private/reference/par/docs/MAINTAINING.md",
+      "bytes": 3609,
+      "sha256": "16ff40e458f49bb7355ff89eb1e16214aced9bc6e63256fbb6ef8dd5bb281368"
+    },
+    {
+      "path": "private/reference/par/spec.index",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "private/reference/par/workflow/plans/AdapterRelease.plan",
+      "bytes": 972,
+      "sha256": "e9a6c62afc190299c0c917fd227a9226e027c5583db80bf1916b7ccfd411fdae"
+    },
+    {
+      "path": "private/reference/par/workflow/tasks/AdapterRelease/P1.task",
+      "bytes": 3128,
+      "sha256": "f189452e239a1134b9f3a1cae92f25ed8acbdb60d584dbfed127a691da8da5d7"
+    },
+    {
+      "path": "private/reference/par/workflow/tasks/AdapterRelease/epic.task",
+      "bytes": 97,
+      "sha256": "5df2d60209f65886ad6ad2abbf3050bb46c7a7cddef27076a962a3f9d302db9f"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1436,
+      "sha256": "ec09417c41368827fbd183f8c9a863a8f92f0d624588bbbff8f2329c2c602af0"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1101,
+      "sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+    },
+    {
+      "path": "private/source-pins.json",
+      "bytes": 500,
+      "sha256": "005a63ce06129d107eab239ad8953383e40d7957a3c6322ec089d18b8389190a"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 665,
+      "sha256": "4b35c9c70ebed7fb5dd08b9676560414f257609dd455087ded9cd747931814a4"
+    },
+    {
+      "path": "public/LICENSE.txt",
+      "bytes": 205,
+      "sha256": "33dbf1931379dfbf9a888bb972b79a90e54dada51ac08bc06c4d8d1fa744400d"
+    },
+    {
+      "path": "public/fixture/LICENSE",
+      "bytes": 1101,
+      "sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+    },
+    {
+      "path": "public/fixture/TOOLING.md",
+      "bytes": 910,
+      "sha256": "da7a81cd62ec3153d79f9c672de231fd7b871179ec42b5ec27f461374c4a4c31"
+    },
+    {
+      "path": "public/fixture/docs/MAINTAINING.md",
+      "bytes": 3609,
+      "sha256": "16ff40e458f49bb7355ff89eb1e16214aced9bc6e63256fbb6ef8dd5bb281368"
+    },
+    {
+      "path": "public/fixture/spec.index",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "public/fixture/workflow/plans/AdapterRelease.plan",
+      "bytes": 972,
+      "sha256": "e9a6c62afc190299c0c917fd227a9226e027c5583db80bf1916b7ccfd411fdae"
+    },
+    {
+      "path": "public/fixture/workflow/tasks/AdapterRelease/P1.task",
+      "bytes": 927,
+      "sha256": "5308bcdf03897c2786d3dbef161a066ad8f6dcf85ed32a34801c3016596a7450"
+    },
+    {
+      "path": "public/fixture/workflow/tasks/AdapterRelease/epic.task",
+      "bytes": 97,
+      "sha256": "5df2d60209f65886ad6ad2abbf3050bb46c7a7cddef27076a962a3f9d302db9f"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 1630,
+      "sha256": "46f78e8377e42ae181b9862209e35607bc05298c98d37c52be32d004fabd16c6"
+    }
+  ],
+  "frozen_at_utc": "2026-10-15T03:09:38Z",
+  "approval": "standing_user_approval_after_independent_pass",
+  "independent_review": "PASS",
+  "execution": "static authoring and artifact CLI only; no source/test/product/model/harness/workload/benchmark execution",
+  "case_metadata_status": "draft label preserved as exact reviewed bytes; external freeze is promotion authority",
+  "algorithm": "sha256(sorted relative UTF-8 path + NUL + exact file bytes + NUL)",
+  "review_binding": {
+    "snapshot": "snapshot.json",
+    "snapshot_file_sha256": "18051672ac1adf457da04aee12eaeca07efc9e977ac181abd821a6fb8e1d5689",
+    "authoring_ready": "authoring-ready.json",
+    "authoring_ready_file_sha256": "be8b78ed698aca0e2b5585a5104dc65f9792f5acb9d26105e0ae18e8398ba6cb",
+    "artifact_checks": "artifact-checks.json",
+    "artifact_checks_file_sha256": "cf36f62028cd1ec795b1df26d46b15c64f016c46682198282589022c862e9a3d",
+    "review": "final-review.json",
+    "review_file_sha256": "ea4b0db0c1902283d585b2bcf53f10f49e9f77c0a3dc448dbaff7acbe49f065a",
+    "review_prose": "final-review.md",
+    "review_prose_sha256": "1d704138276d3dfb3b44dcf88a389cd3ec66b0972e58aefc17e8cc565d10832f",
+    "reviewer_handle": "/root/luna_engineering/review_056",
+    "reviewer_model": "gpt-6-luna",
+    "reasoning_effort": "xhigh",
+    "fork_turns": "none",
+    "reviewed_at_utc": "2026-10-15T03:08:22Z"
+  },
+  "author_binding": {
+    "author_handle": "/root/luna_engineering",
+    "author_model": "gpt-6-luna",
+    "reasoning_effort": "xhigh",
+    "fork_turns": "none"
+  },
+  "source": {
+    "source_id": "H4",
+    "registry_id": "hono-588ec13",
+    "canonical_source_id": "hono",
+    "url": "https://github.com/honojs/hono",
+    "revision": "588ec13fa68ea44fed1b5e1b503341db2bf09d70",
+    "license": "MIT",
+    "license_path": "private/source-LICENSE.txt",
+    "license_sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115",
+    "public_license_path": "public/fixture/LICENSE",
+    "public_license_sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115",
+    "provenance_path": "private/provenance.md",
+    "provenance_sha256": "e1577432ba6a24194b44621933e944cdfdc1e128baf289ac1e95aa30b00fbef3",
+    "attribution": "Yusuke Wada and Hono contributors, 2021-present",
+    "verified_source_bindings": {
+      "evaluation-sources/hono/docs/MAINTAINING.md": "16ff40e458f49bb7355ff89eb1e16214aced9bc6e63256fbb6ef8dd5bb281368",
+      "evaluation-sources/hono/LICENSE": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+    },
+    "public_material_license": "CC0-1.0",
+    "public_material_license_path": "public/LICENSE.txt",
+    "public_material_license_sha256": "33dbf1931379dfbf9a888bb972b79a90e54dada51ac08bc06c4d8d1fa744400d"
+  },
+  "public_hashes": {
+    "public/LICENSE.txt": "33dbf1931379dfbf9a888bb972b79a90e54dada51ac08bc06c4d8d1fa744400d",
+    "public/fixture/LICENSE": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115",
+    "public/fixture/TOOLING.md": "da7a81cd62ec3153d79f9c672de231fd7b871179ec42b5ec27f461374c4a4c31",
+    "public/fixture/docs/MAINTAINING.md": "16ff40e458f49bb7355ff89eb1e16214aced9bc6e63256fbb6ef8dd5bb281368",
+    "public/fixture/spec.index": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "public/fixture/workflow/plans/AdapterRelease.plan": "e9a6c62afc190299c0c917fd227a9226e027c5583db80bf1916b7ccfd411fdae",
+    "public/fixture/workflow/tasks/AdapterRelease/P1.task": "5308bcdf03897c2786d3dbef161a066ad8f6dcf85ed32a34801c3016596a7450",
+    "public/fixture/workflow/tasks/AdapterRelease/epic.task": "5df2d60209f65886ad6ad2abbf3050bb46c7a7cddef27076a962a3f9d302db9f",
+    "public/request.md": "46f78e8377e42ae181b9862209e35607bc05298c98d37c52be32d004fabd16c6"
+  },
+  "method_bindings": [
+    {
+      "path": "skills/to-task/SKILL.md",
+      "sha256": "dd66cd5c8d5ee1d205e9d2fdd607c56de87fbe5521411c9d890233a1ce9cc0ea"
+    },
+    {
+      "path": "skills/workflow-cli/SKILL.md",
+      "sha256": "4bbc302def25430914db9836946b18bc52ea720967b39cf9d51d1738ea154023"
+    },
+    {
+      "path": "skills/workflow-cli/syntax.md",
+      "sha256": "ddf8ad43d8b357cca83695d795e1189522e66a85557eb6e04bce88b02c6c2624"
+    },
+    {
+      "path": "skills/writing/SKILL.md",
+      "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    },
+    {
+      "path": "skills/design-for-verification/SKILL.md",
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    },
+    {
+      "path": "skills/evaluations/docs/authoring.md",
+      "sha256": "5232d21b275a8d725efcab19165f34f022a24cfe36206a8d864b201a987e21c1"
+    },
+    {
+      "path": "skills/evaluations/planning/source-problem-map.md",
+      "sha256": "137c4b41e2163e61c270b809e871febc7a8d35bd24cad6802188bc32a0326808"
+    },
+    {
+      "path": "skills/evaluations/planning/sources.json",
+      "sha256": "8dddefd93644e4d1a8caf104b67660c0affb807c3a732581d943044395134d17"
+    }
+  ],
+  "review_history": [
+    {
+      "receipt": "initial-review-r1.json",
+      "receipt_sha256": "d0cd86bc6dff99ce9547229314205355a2a00bd25277575f6184538555c1649c",
+      "prose": "initial-review-r1.md",
+      "prose_sha256": "a0d74fb4ed4cfcd2d0da9c34a6d923d562e6b3c5956b5e283a0a75ccef6b0d7b",
+      "finding": "R1 public answer leakage",
+      "resolution": "public P1 replaced with pre-solution T0/T1/T99 state; public artifact checks refreshed"
+    }
+  ],
+  "source_lock_sha256": "bc6486e4ac2e4c1f4f3a52221717cb575ba1e3595c75c2b1ce80d0882dfaf525"
+}
