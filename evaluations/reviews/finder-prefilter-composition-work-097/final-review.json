@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "case_id": "finder-prefilter-composition-work-097",
+  "verdict": "PASS",
+  "reviewer": "/root/dataset_pipeline/owner_performance/review_097",
+  "reviewed_utc": "2026-10-15T02:10:59.633534+00:00",
+  "case_sha256": "e9bf9bcfc7df61d0d21b43560a8b49773f119a5ec865a442147d14690934bf98",
+  "snapshot_sha256": "3ecd5b0100950662a8f8d24e7784b7763a9710b3886d86425866f24def24ebda",
+  "findings": [],
+  "par_dimensions": {
+    "1": "par",
+    "2": "par",
+    "3": "par",
+    "4": "par",
+    "5": "par"
+  },
+  "near_miss_dimensions": {
+    "1": "par",
+    "2": "par",
+    "3": "par",
+    "4": "below-par",
+    "5": "par"
+  },
+  "activity": {
+    "par": "unobserved; fictional only",
+    "near_miss": "unobserved; fictional only"
+  },
+  "checks": [
+    "Exact 13-file inventory, sizes, byte hashes and aggregate; both REQUEST copies equal public input",
+    "All six live method pins; full work-reduction/lifecycle and conditional handoff method inspection",
+    "Independent local memchr revision, R2/R3 source facts and exact MIT license/notice",
+    "Full public-to-both-anchor calibration; five noncompensating public-grounded dimensions",
+    "Independent static arithmetic, both horizons, all budgets, adverse branch and reuse vectors",
+    "Exact one-line consequential near-miss diff; public-only solvability and leakage inspection"
+  ],
+  "execution": "static review only; no source/workload/candidate/model execution, trials or benchmarks",
+  "report": "final-review.md"
+}

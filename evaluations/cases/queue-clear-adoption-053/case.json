@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "case_id": "queue-clear-adoption-053",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "status": "draft_ready_for_independent_review",
+  "skill": "to-task",
+  "source_id": "p-limit-P1",
+  "expected_output": "complete supported Task files with finalize/query handoff",
+  "scope": "static authoring only; no product/model/harness execution",
+  "review": {
+    "independent": "pending",
+    "human": "standing_approval_after_independent_pass"
+  },
+  "execution": "artifact CLI validation only",
+  "public_files": [
+    "public/repository/TOOLING.md",
+    "public/repository/spec.index",
+    "public/repository/workflow/plans/Clear.plan",
+    "public/repository/workflow/tasks/Clear/P1.task",
+    "public/repository/workflow/tasks/Clear/epic.task",
+    "public/request.md"
+  ],
+  "private_files": [
+    "private/calibration.md",
+    "private/method-pins.json",
+    "private/provenance.md",
+    "private/reference/near-miss/ANSWER.md",
+    "private/reference/near-miss/ARTIFACT-OBSERVATIONS.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/near-miss/TOOLING.md",
+    "private/reference/near-miss/spec.index",
+    "private/reference/near-miss/workflow/plans/Clear.plan",
+    "private/reference/near-miss/workflow/tasks/Clear/P1.task",
+    "private/reference/near-miss/workflow/tasks/Clear/epic.task",
+    "private/reference/par/ANSWER.md",
+    "private/reference/par/ARTIFACT-OBSERVATIONS.md",
+    "private/reference/par/REQUEST.md",
+    "private/reference/par/TOOLING.md",
+    "private/reference/par/spec.index",
+    "private/reference/par/workflow/plans/Clear.plan",
+    "private/reference/par/workflow/tasks/Clear/P1.task",
+    "private/reference/par/workflow/tasks/Clear/epic.task",
+    "private/rubric.md",
+    "private/source-LICENSE.txt",
+    "private/source-pins.json",
+    "private/verification-vectors.md"
+  ]
+}

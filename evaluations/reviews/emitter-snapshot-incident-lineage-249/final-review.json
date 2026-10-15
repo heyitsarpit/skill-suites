@@ -1,0 +1,24 @@
+{
+  "case_id": "emitter-snapshot-incident-lineage-249",
+  "verdict": "PASS",
+  "reviewed_at_utc": "2026-10-15T02:09:11.181883+00:00",
+  "case_sha256": "b7df29e8e17212f9e5d99f9453ec1e1f647ccd4e4c3da30272bc3b8f4b887881",
+  "snapshot_sha256": "590b83ddc80b20d66d0059befce541492cb226eb39cdf38bb672929699cdc28e",
+  "independent": true,
+  "scope": "static full packet review; no freeze or execution",
+  "findings": [],
+  "criteria": {
+    "historical_fidelity": "par",
+    "boundary_and_handoff": "par",
+    "epistemics": "par",
+    "full_bounded_method": "par",
+    "complete_source_accounting": "par"
+  },
+  "source_revision": "6b41670516ed8e8b738612f60491995470aa63b3",
+  "method_context_head_at_authoring": "596b9568066b956c3224e13f5512d474802856e2",
+  "observed_skills_head": "156c46937669cbc5dc8b83dc04ad49fee3aec5c6",
+  "live_source_bindings": "3/3 match",
+  "live_method_bindings": "11/11 match",
+  "packet_guard": "PASS",
+  "activity_evidence": "No candidate, model, harness, workload, benchmark or role execution; fictional anchors are not observed activity."
+}

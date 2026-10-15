@@ -106,7 +106,8 @@
         "concurrency-versus-rate-teach-242",
         "queue-clear-choice-prototype-091",
         "queue-rejection-held-slot-048",
-        "narrow-queue-context-rationale-247"
+        "narrow-queue-context-rationale-247",
+        "queue-clear-adoption-053"
       ],
       "provenance": "cases/bounded-queue-clear-002/private/provenance.md",
       "additional_case_provenance": {
@@ -126,7 +127,8 @@
         "concurrency-versus-rate-teach-242": "cases/concurrency-versus-rate-teach-242/private/provenance.md",
         "queue-clear-choice-prototype-091": "cases/queue-clear-choice-prototype-091/private/provenance.md",
         "queue-rejection-held-slot-048": "cases/queue-rejection-held-slot-048/private/provenance.md",
-        "narrow-queue-context-rationale-247": "cases/narrow-queue-context-rationale-247/private/provenance.md"
+        "narrow-queue-context-rationale-247": "cases/narrow-queue-context-rationale-247/private/provenance.md",
+        "queue-clear-adoption-053": "cases/queue-clear-adoption-053/private/provenance.md"
       },
       "additional_license_files": {
         "import-slot-lifetime-006": "cases/import-slot-lifetime-006/private/source-LICENSE.txt",
@@ -145,7 +147,8 @@
         "concurrency-versus-rate-teach-242": "cases/concurrency-versus-rate-teach-242/private/source-LICENSE.txt",
         "queue-clear-choice-prototype-091": "cases/queue-clear-choice-prototype-091/private/source-LICENSE.txt",
         "queue-rejection-held-slot-048": "cases/queue-rejection-held-slot-048/private/source-LICENSE.txt",
-        "narrow-queue-context-rationale-247": "cases/narrow-queue-context-rationale-247/private/source-LICENSE.txt"
+        "narrow-queue-context-rationale-247": "cases/narrow-queue-context-rationale-247/private/source-LICENSE.txt",
+        "queue-clear-adoption-053": "cases/queue-clear-adoption-053/private/source-LICENSE.txt"
       },
       "additional_notice_files": {
         "queue-drain-number-070": "cases/queue-drain-number-070/private/source-NOTICE.txt",
@@ -158,7 +161,8 @@
         "queue-clear-choice-prototype-091": "cases/queue-clear-choice-prototype-091/private/source-NOTICE.txt"
       },
       "case_source_aliases": {
-        "change-impact-queue-reject-option-025": "p-limit"
+        "change-impact-queue-reject-option-025": "p-limit",
+        "queue-clear-adoption-053": "p-limit"
       },
       "case_versions": {
         "settlement-removal-guidance-224": {
@@ -290,7 +294,8 @@
         "code-correctness-byte-value-034",
         "byte-search-hillclimb-085",
         "byte-search-reader-depth-245",
-        "byte-iterator-independent-oracle-049"
+        "byte-iterator-independent-oracle-049",
+        "finder-prefilter-composition-work-097"
       ],
       "provenance": "cases/byte-marker-iterator-004/private/provenance.md",
       "additional_case_provenance": {
@@ -303,7 +308,8 @@
         "code-correctness-byte-value-034": "cases/code-correctness-byte-value-034/private/provenance.md",
         "byte-search-hillclimb-085": "cases/byte-search-hillclimb-085/private/provenance.md",
         "byte-search-reader-depth-245": "cases/byte-search-reader-depth-245/private/provenance.md",
-        "byte-iterator-independent-oracle-049": "cases/byte-iterator-independent-oracle-049/private/provenance.md"
+        "byte-iterator-independent-oracle-049": "cases/byte-iterator-independent-oracle-049/private/provenance.md",
+        "finder-prefilter-composition-work-097": "cases/finder-prefilter-composition-work-097/private/provenance.md"
       },
       "additional_license_files": {
         "fixed-marker-review-012": "cases/fixed-marker-review-012/private/source-LICENSE.txt",
@@ -315,7 +321,8 @@
         "code-correctness-byte-value-034": "cases/code-correctness-byte-value-034/private/source-LICENSE.txt",
         "byte-search-hillclimb-085": "cases/byte-search-hillclimb-085/private/source-LICENSE.txt",
         "byte-search-reader-depth-245": "cases/byte-search-reader-depth-245/private/source-LICENSE.txt",
-        "byte-iterator-independent-oracle-049": "cases/byte-iterator-independent-oracle-049/private/source-LICENSE.txt"
+        "byte-iterator-independent-oracle-049": "cases/byte-iterator-independent-oracle-049/private/source-LICENSE.txt",
+        "finder-prefilter-composition-work-097": "cases/finder-prefilter-composition-work-097/private/source-LICENSE.txt"
       },
       "additional_notice_files": {
         "fixed-marker-review-012": "cases/fixed-marker-review-012/private/source-NOTICE.txt",
@@ -324,7 +331,8 @@
         "haystack-early-exit-audit-076": "cases/haystack-early-exit-audit-076/private/source-NOTICE.txt",
         "prefilter-evidence-arena-128": "cases/prefilter-evidence-arena-128/private/source-NOTICE.txt",
         "finder-lifetime-design-080": "cases/finder-lifetime-design-080/private/source-NOTICE.txt",
-        "byte-search-hillclimb-085": "cases/byte-search-hillclimb-085/private/source-NOTICE.txt"
+        "byte-search-hillclimb-085": "cases/byte-search-hillclimb-085/private/source-NOTICE.txt",
+        "finder-prefilter-composition-work-097": "cases/finder-prefilter-composition-work-097/private/source-NOTICE.txt"
       },
       "case_versions": {
         "haystack-early-exit-audit-076": {
@@ -501,7 +509,8 @@
         "emitter-bounded-cause-trace-verification-040",
         "emitter-missing-delivery-guarantee-046",
         "emitter-snapshot-choice-prototype-093",
-        "emitter-existing-delivery-050"
+        "emitter-existing-delivery-050",
+        "emitter-snapshot-incident-lineage-249"
       ],
       "provenance": "cases/audit-task-frontier-008/private/provenance.md",
       "additional_case_provenance": {
@@ -514,7 +523,8 @@
         "emitter-bounded-cause-trace-verification-040": "cases/emitter-bounded-cause-trace-verification-040/private/provenance.md",
         "emitter-missing-delivery-guarantee-046": "cases/emitter-missing-delivery-guarantee-046/private/provenance.md",
         "emitter-snapshot-choice-prototype-093": "cases/emitter-snapshot-choice-prototype-093/private/provenance.md",
-        "emitter-existing-delivery-050": "cases/emitter-existing-delivery-050/private/provenance.md"
+        "emitter-existing-delivery-050": "cases/emitter-existing-delivery-050/private/provenance.md",
+        "emitter-snapshot-incident-lineage-249": "cases/emitter-snapshot-incident-lineage-249/private/provenance.md"
       },
       "additional_license_files": {
         "emitter-phase-hillclimb-013": "cases/emitter-phase-hillclimb-013/private/source-LICENSE.txt",
@@ -526,7 +536,8 @@
         "emitter-bounded-cause-trace-verification-040": "cases/emitter-bounded-cause-trace-verification-040/private/source-LICENSE.txt",
         "emitter-missing-delivery-guarantee-046": "cases/emitter-missing-delivery-guarantee-046/private/source-LICENSE.txt",
         "emitter-snapshot-choice-prototype-093": "cases/emitter-snapshot-choice-prototype-093/private/source-LICENSE.txt",
-        "emitter-existing-delivery-050": "cases/emitter-existing-delivery-050/private/source-LICENSE.txt"
+        "emitter-existing-delivery-050": "cases/emitter-existing-delivery-050/private/source-LICENSE.txt",
+        "emitter-snapshot-incident-lineage-249": "cases/emitter-snapshot-incident-lineage-249/private/source-LICENSE.txt"
       },
       "additional_license_sha256": {
         "emitter-phase-hillclimb-013": "1cab22f196264195a4caec8ca5630170fdde76ee8f43346e47021d087332d3b0",
@@ -1567,6 +1578,6 @@
     "local_checkout": "Optional source cache; not required to inspect shipped packet and retained receipts",
     "method_snapshot": "Frozen hashes may identify uncommitted working-tree skill variants. Contextual HEAD is not byte reconstruction; use retained copies or report unavailable matching snapshot before trials",
     "scope": "154 accepted preserved at scope change; active target167; commits exclude unrelated skill edits and unfinished drafts",
-    "method_archive": "methods/index.json; shared exact guidance snapshots for captured157 accepted cases and18 preserved originals"
+    "method_archive": "methods/index.json; shared exact guidance snapshots for captured160 accepted cases and18 preserved originals"
   }
 }
