@@ -1,11 +1,15 @@
 # Skill evaluation dataset
 
+[Paused checkpoint](CHECKPOINT.md): current status and unfinished finalization.
+
 167 cases passed independent review and are frozen; to-spec is complete at five of five.
 The coverage registry records accepted counts and remaining cases for every skill.
 Its case_path/freeze_path fields select current successor versions; original links remain historical.
 The authorized four-skill round is complete at five accepted cases per skill.
 Other unfinished skills and drafts remain deferred; the historical 210-case ambition is retained.
-Sliced commits of accepted evalsets are authorized. No model trials or real skill edits.
+Sliced commits of accepted evalsets are authorized. The historical authoring round ran no model
+trials and made no real skill edits. A separate 2026-10-15 authorization permits diagnostic
+comparisons on core-hardening successor cases; it does not authorize installed-skill edits.
 Coverage targets five cases per skill; ten is optional. It records authoring, not performance.
 
 ## First case: approved, frozen, and independently reviewed
@@ -19,7 +23,8 @@ See [the receipt](reviews/route-candidate-index-001/final-review.md).
 and current skill entrypoint/dependency hashes. It is outside the hashed case folder.
 Two authorized manual design pilots remain historical evidence with disclosed limitations.
 Their local history is outside Git. No runtime or measured-performance proof is established.
-See the [coverage registry](coverage.yaml) and [trial protocol](docs/trial-protocol.md).
+See the [coverage registry](coverage.yaml), [trial protocol](docs/trial-protocol.md), and
+[diagnostic runner guide](docs/runner.md).
 
 - [Public request](cases/route-candidate-index-001/public/request.md).
 - Private [rubric](cases/route-candidate-index-001/private/rubric.md),
