@@ -1,0 +1,4 @@
+CC0 1.0 Universal dedication applies only to this original fictional public packet.
+To the extent possible under law, its author waives copyright and related rights.
+https://creativecommons.org/publicdomain/zero/1.0/
+No upstream source code or method text is included.

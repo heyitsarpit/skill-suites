@@ -202,7 +202,8 @@
         "shared-load-evidence-review-088",
         "shared-call-unconfirmed-mechanism-045",
         "teach-shared-work-cache-244",
-        "inflight-equivalence-filter-work-096"
+        "inflight-equivalence-filter-work-096",
+        "shared-call-cursor-handoff-250"
       ],
       "provenance": "cases/keyed-load-retirement-003/private/provenance.md",
       "additional_provenance": {
@@ -224,7 +225,8 @@
         "shared-load-evidence-review-088": "cases/shared-load-evidence-review-088/private/source-LICENSE.txt",
         "shared-call-unconfirmed-mechanism-045": "cases/shared-call-unconfirmed-mechanism-045/private/source-LICENSE.txt",
         "teach-shared-work-cache-244": "cases/teach-shared-work-cache-244/private/source-LICENSE.txt",
-        "inflight-equivalence-filter-work-096": "cases/inflight-equivalence-filter-work-096/private/source-LICENSE.txt"
+        "inflight-equivalence-filter-work-096": "cases/inflight-equivalence-filter-work-096/private/source-LICENSE.txt",
+        "shared-call-cursor-handoff-250": "cases/shared-call-cursor-handoff-250/private/source-LICENSE.txt"
       },
       "additional_notice_files": {
         "hash-ring-generation-cost-010": "cases/hash-ring-generation-cost-010/private/source-NOTICE.txt",
@@ -257,7 +259,8 @@
         "shared-load-evidence-review-088": "cases/shared-load-evidence-review-088/private/provenance.md",
         "shared-call-unconfirmed-mechanism-045": "cases/shared-call-unconfirmed-mechanism-045/private/provenance.md",
         "teach-shared-work-cache-244": "cases/teach-shared-work-cache-244/private/provenance.md",
-        "inflight-equivalence-filter-work-096": "cases/inflight-equivalence-filter-work-096/private/provenance.md"
+        "inflight-equivalence-filter-work-096": "cases/inflight-equivalence-filter-work-096/private/provenance.md",
+        "shared-call-cursor-handoff-250": "cases/shared-call-cursor-handoff-250/private/provenance.md"
       },
       "case_versions": {
         "change-impact-lru-release-boundary-026": {
@@ -372,7 +375,9 @@
         "reader-restart-isolated-state-047",
         "block-codec-framed-stream-teach-246",
         "decoder-reuse-inconclusive-prototype-094",
-        "block-decode-contract-matrix-051"
+        "block-decode-contract-matrix-051",
+        "block-reader-api-rationale-251",
+        "decoder-capacity-rebuild-ledger-098"
       ],
       "provenance": "cases/framed-reader-reset-005/private/provenance.md",
       "additional_case_provenance": {
@@ -391,7 +396,9 @@
         "reader-restart-isolated-state-047": "cases/reader-restart-isolated-state-047/private/provenance.md",
         "block-codec-framed-stream-teach-246": "cases/block-codec-framed-stream-teach-246/private/provenance.md",
         "decoder-reuse-inconclusive-prototype-094": "cases/decoder-reuse-inconclusive-prototype-094/private/provenance.md",
-        "block-decode-contract-matrix-051": "cases/block-decode-contract-matrix-051/private/provenance.md"
+        "block-decode-contract-matrix-051": "cases/block-decode-contract-matrix-051/private/provenance.md",
+        "block-reader-api-rationale-251": "cases/block-reader-api-rationale-251/private/provenance.md",
+        "decoder-capacity-rebuild-ledger-098": "cases/decoder-capacity-rebuild-ledger-098/private/provenance.md"
       },
       "additional_license_files": {
         "backreference-copy-diagnose-009": "cases/backreference-copy-diagnose-009/private/source-LICENSE.txt",
@@ -409,7 +416,9 @@
         "reader-restart-isolated-state-047": "cases/reader-restart-isolated-state-047/private/source-LICENSE.txt",
         "block-codec-framed-stream-teach-246": "cases/block-codec-framed-stream-teach-246/private/source-LICENSE.txt",
         "decoder-reuse-inconclusive-prototype-094": "cases/decoder-reuse-inconclusive-prototype-094/private/source-LICENSE.txt",
-        "block-decode-contract-matrix-051": "cases/block-decode-contract-matrix-051/private/source-LICENSE.txt"
+        "block-decode-contract-matrix-051": "cases/block-decode-contract-matrix-051/private/source-LICENSE.txt",
+        "block-reader-api-rationale-251": "cases/block-reader-api-rationale-251/private/source-LICENSE.txt",
+        "decoder-capacity-rebuild-ledger-098": "cases/decoder-capacity-rebuild-ledger-098/private/source-LICENSE.txt"
       },
       "license_sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf",
       "additional_notice_files": {
@@ -420,7 +429,8 @@
         "decoder-authority-hillclimb-086": "cases/decoder-authority-hillclimb-086/private/source-NOTICE.txt",
         "framed-reader-consumer-verification-041": "cases/framed-reader-consumer-verification-041/private/source-NOTICE.txt",
         "decoder-lifetime-review-089": "cases/decoder-lifetime-review-089/private/source-NOTICE.txt",
-        "decoder-reuse-inconclusive-prototype-094": "cases/decoder-reuse-inconclusive-prototype-094/private/source-NOTICE.txt"
+        "decoder-reuse-inconclusive-prototype-094": "cases/decoder-reuse-inconclusive-prototype-094/private/source-NOTICE.txt",
+        "decoder-capacity-rebuild-ledger-098": "cases/decoder-capacity-rebuild-ledger-098/private/source-NOTICE.txt"
       },
       "additional_copyright_files": {
         "reader-restart-isolated-state-047": "cases/reader-restart-isolated-state-047/private/source-copyright.txt"
@@ -445,7 +455,8 @@
         "cache-clock-evidence-reuse-verification-039",
         "generation-review-walkthrough-243",
         "expiry-settled-no-experiment-prototype-092",
-        "generation-decision-conflict-248"
+        "generation-decision-conflict-248",
+        "cache-expiry-task-boundary-054"
       ],
       "provenance": "cases/preview-cache-boundary-007/private/provenance.md",
       "additional_case_provenance": {
@@ -456,7 +467,8 @@
         "cache-clock-evidence-reuse-verification-039": "cases/cache-clock-evidence-reuse-verification-039/private/provenance.md",
         "generation-review-walkthrough-243": "cases/generation-review-walkthrough-243/private/provenance.md",
         "expiry-settled-no-experiment-prototype-092": "cases/expiry-settled-no-experiment-prototype-092/private/provenance.md",
-        "generation-decision-conflict-248": "cases/generation-decision-conflict-248/private/provenance.md"
+        "generation-decision-conflict-248": "cases/generation-decision-conflict-248/private/provenance.md",
+        "cache-expiry-task-boundary-054": "cases/cache-expiry-task-boundary-054/private/provenance.md"
       },
       "additional_license_files": {
         "preview-cache-runtime-015": "cases/preview-cache-runtime-015/private/source-LICENSE.txt",
@@ -466,7 +478,8 @@
         "cache-clock-evidence-reuse-verification-039": "cases/cache-clock-evidence-reuse-verification-039/private/source-LICENSE.txt",
         "generation-review-walkthrough-243": "cases/generation-review-walkthrough-243/private/source-LICENSE.txt",
         "expiry-settled-no-experiment-prototype-092": "cases/expiry-settled-no-experiment-prototype-092/private/source-LICENSE.txt",
-        "generation-decision-conflict-248": "cases/generation-decision-conflict-248/private/source-LICENSE.txt"
+        "generation-decision-conflict-248": "cases/generation-decision-conflict-248/private/source-LICENSE.txt",
+        "cache-expiry-task-boundary-054": "cases/cache-expiry-task-boundary-054/private/source-LICENSE.txt"
       },
       "additional_notice_files": {
         "preview-cache-runtime-015": "cases/preview-cache-runtime-015/private/source-NOTICE.txt",
@@ -487,6 +500,9 @@
             "note": "Current successor mapping; original case association and every v1 byte/receipt retained"
           }
         }
+      },
+      "additional_attribution": {
+        "cache-expiry-task-boundary-054": "Sindre Sorhus; full MIT notice retained unchanged."
       }
     },
     {
@@ -1578,6 +1594,6 @@
     "local_checkout": "Optional source cache; not required to inspect shipped packet and retained receipts",
     "method_snapshot": "Frozen hashes may identify uncommitted working-tree skill variants. Contextual HEAD is not byte reconstruction; use retained copies or report unavailable matching snapshot before trials",
     "scope": "154 accepted preserved at scope change; active target167; commits exclude unrelated skill edits and unfinished drafts",
-    "method_archive": "methods/index.json; shared exact guidance snapshots for captured160 accepted cases and18 preserved originals"
+    "method_archive": "methods/index.json; shared exact guidance snapshots for captured164 accepted cases and18 preserved originals"
   }
 }

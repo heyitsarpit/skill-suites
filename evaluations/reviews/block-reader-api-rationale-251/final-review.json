@@ -1,0 +1,30 @@
+{
+  "case_id": "block-reader-api-rationale-251",
+  "verdict": "PASS",
+  "reviewed_at_utc": "2026-10-15T02:32:28Z",
+  "scope": "static authoring only",
+  "case_sha256": "2517ffdb0f21461bb54d76c6b6bae2c69ef287b80264ee27f82a731c5dc716fb",
+  "snapshot_sha256": "9638ab603595201ba0dd14499915c7a2bad0282a4f788abbd48ea9da991db68b",
+  "source_revision": "9ae09f520e93143c782aa6088d18a5e300c69dd0",
+  "method_head": "b4ea748dc4c849cb698825d3ec498883926e674f",
+  "gates": {
+    "fidelity": "PASS",
+    "solvability": "PASS",
+    "rubric": "PASS",
+    "calibration": "PASS",
+    "leakage": "PASS",
+    "license": "PASS",
+    "pins": "PASS",
+    "packet_identity": "PASS",
+    "static_honesty": "PASS"
+  },
+  "criteria": {
+    "par": ["par", "par", "par", "par", "par"],
+    "near_miss": ["par", "below", "par", "par", "par"],
+    "activity": "untested; fictional calibration only"
+  },
+  "findings": [],
+  "execution": "read-only static packet, source, and hash inspection; no candidate/model/harness/workload trials",
+  "freeze_created": false,
+  "registry_context": "Coverage lists 247-249; frozen case 250 awaits central registration. No global metadata changed."
+}

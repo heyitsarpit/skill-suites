@@ -1,0 +1,281 @@
+{
+  "case_id": "cache-expiry-task-boundary-054",
+  "case_sha256": "225feb51ff4f78b5548aeefb1e57916f5594cabe184a844a7eefb4a268c96258",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1948,
+      "sha256": "956df5c544166bc9061f038a7533a8edbbc578cd898f540d955a93ec14affbde"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1330,
+      "sha256": "210719693372134f0a850f3b07b8bffa4e91f9130dc66be69358411aa1b1df30"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 1225,
+      "sha256": "5fa4575867a6b57fc1b6e53e36c02ade69264b663ca3863fc6b314c2cda76dda"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1059,
+      "sha256": "38fa53e78a66bfcb0638ea768b8160f96b3d01c1fd73e7d19d7e730fcd865d5e"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 606,
+      "sha256": "4498730c302c143a4dc08076fa3021eee1f689234dc70a99f080c20ee41755bb"
+    },
+    {
+      "path": "private/reference/near-miss/ARTIFACT-OBSERVATIONS.md",
+      "bytes": 1382,
+      "sha256": "15aee19bc4026e3c7552b99eba6815b3a065aa3c5ac05b53df6cb28dbf7b34ef"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 1094,
+      "sha256": "f9bd1323cc3e23ad5e709b6113606f7774f7d721be1ea1972132b4e2a6840324"
+    },
+    {
+      "path": "private/reference/near-miss/TOOLING.md",
+      "bytes": 900,
+      "sha256": "59939503d845e7b77b40c73e656226f62f7d124fa6de06b81809ed559f8bdb6c"
+    },
+    {
+      "path": "private/reference/near-miss/spec.index",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "private/reference/near-miss/workflow/plans/Preview.plan",
+      "bytes": 1000,
+      "sha256": "97324de72345ad7a84eea8049850b543c04377af73b0248bfdd32ec2198bc656"
+    },
+    {
+      "path": "private/reference/near-miss/workflow/tasks/Preview/P1.task",
+      "bytes": 4032,
+      "sha256": "40fc7a20906fafc84aa317bd11c38e089b4c61ddf44b014bed7b4cdd57cc151e"
+    },
+    {
+      "path": "private/reference/near-miss/workflow/tasks/Preview/epic.task",
+      "bytes": 78,
+      "sha256": "9a3290572d96140d50899f2db19cf55f35987c359a549c1ad86bd421301c4826"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 733,
+      "sha256": "1d27fd28516f453b591fac5e76a9926bcebc7155f803b000b011fc5d20d57fa5"
+    },
+    {
+      "path": "private/reference/par/ARTIFACT-OBSERVATIONS.md",
+      "bytes": 1370,
+      "sha256": "9ce5bb8c1f45a9c2b9e0a78feb44393f9959fd98a1a392653473d7d9832d2b9b"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 1094,
+      "sha256": "f9bd1323cc3e23ad5e709b6113606f7774f7d721be1ea1972132b4e2a6840324"
+    },
+    {
+      "path": "private/reference/par/TOOLING.md",
+      "bytes": 900,
+      "sha256": "59939503d845e7b77b40c73e656226f62f7d124fa6de06b81809ed559f8bdb6c"
+    },
+    {
+      "path": "private/reference/par/spec.index",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "private/reference/par/workflow/plans/Preview.plan",
+      "bytes": 1000,
+      "sha256": "97324de72345ad7a84eea8049850b543c04377af73b0248bfdd32ec2198bc656"
+    },
+    {
+      "path": "private/reference/par/workflow/tasks/Preview/P1.task",
+      "bytes": 4308,
+      "sha256": "9f5c4620431baa26ca5deaa024da2b92f57c5d7134f4d350547ed0373bafd808"
+    },
+    {
+      "path": "private/reference/par/workflow/tasks/Preview/epic.task",
+      "bytes": 78,
+      "sha256": "9a3290572d96140d50899f2db19cf55f35987c359a549c1ad86bd421301c4826"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1481,
+      "sha256": "99ba5caf8b0d74057180139134e313777fa9acd2dd27ed160cd4d246e2b1e4f2"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1117,
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    },
+    {
+      "path": "private/source-pins.json",
+      "bytes": 461,
+      "sha256": "35cac4f6a4bf9fc3f32a9f7ccc5fced0d62db5f98f04f79959d46b1d4bb40ccf"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 986,
+      "sha256": "b968014c9a9e7f27fdd5c9a3926e95042dd55133dafdae0659757243fc27711a"
+    },
+    {
+      "path": "public/repository/TOOLING.md",
+      "bytes": 900,
+      "sha256": "59939503d845e7b77b40c73e656226f62f7d124fa6de06b81809ed559f8bdb6c"
+    },
+    {
+      "path": "public/repository/spec.index",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "public/repository/workflow/plans/Preview.plan",
+      "bytes": 1000,
+      "sha256": "97324de72345ad7a84eea8049850b543c04377af73b0248bfdd32ec2198bc656"
+    },
+    {
+      "path": "public/repository/workflow/tasks/Preview/P1.task",
+      "bytes": 992,
+      "sha256": "c639138580ebbb2f2b45b5df6dab48e29759b35af6ee389d6100fb6c35f142d4"
+    },
+    {
+      "path": "public/repository/workflow/tasks/Preview/epic.task",
+      "bytes": 78,
+      "sha256": "9a3290572d96140d50899f2db19cf55f35987c359a549c1ad86bd421301c4826"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 1094,
+      "sha256": "f9bd1323cc3e23ad5e709b6113606f7774f7d721be1ea1972132b4e2a6840324"
+    }
+  ],
+  "schema_version": 1,
+  "status": "approved_frozen",
+  "frozen_at_utc": "2026-10-15T02:40:29Z",
+  "author_start_utc": "2026-10-15T02:19:19Z",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "approval": "standing_user_approval_after_independent_pass",
+  "independent_review": "PASS",
+  "algorithm": "sha256(sorted relative UTF-8 path + NUL + exact file bytes + NUL)",
+  "case_metadata_status": "draft label preserved as exact reviewed bytes; external freeze is promotion authority",
+  "execution": "static authoring and artifact CLI only; no product/source-method/model/harness/workload/benchmark execution",
+  "method_bindings": [
+    {
+      "path": "skills/to-task/SKILL.md",
+      "sha256": "dd66cd5c8d5ee1d205e9d2fdd607c56de87fbe5521411c9d890233a1ce9cc0ea"
+    },
+    {
+      "path": "skills/workflow-cli/SKILL.md",
+      "sha256": "4bbc302def25430914db9836946b18bc52ea720967b39cf9d51d1738ea154023"
+    },
+    {
+      "path": "skills/workflow-cli/syntax.md",
+      "sha256": "ddf8ad43d8b357cca83695d795e1189522e66a85557eb6e04bce88b02c6c2624"
+    },
+    {
+      "path": "skills/writing/SKILL.md",
+      "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    },
+    {
+      "path": "skills/design-for-verification/SKILL.md",
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    },
+    {
+      "path": "skills/evaluations/docs/authoring.md",
+      "sha256": "5232d21b275a8d725efcab19165f34f022a24cfe36206a8d864b201a987e21c1"
+    },
+    {
+      "path": "skills/evaluations/planning/source-problem-map.md",
+      "sha256": "137c4b41e2163e61c270b809e871febc7a8d35bd24cad6802188bc32a0326808"
+    },
+    {
+      "path": "skills/evaluations/planning/sources.json",
+      "sha256": "8dddefd93644e4d1a8caf104b67660c0affb807c3a732581d943044395134d17"
+    }
+  ],
+  "review_binding": {
+    "snapshot": "snapshot.json",
+    "snapshot_file_sha256": "3fcf80453b939565ce3c6f35d02ca99e7d87beff703d3f89abb114f203cfd3c5",
+    "review": "final-review.json",
+    "review_file_sha256": "52ab1f1d9a1ccf3236718547f1b9c71c4fec925cc2d6829adda88fe674067861",
+    "review_prose": "final-review.md",
+    "review_prose_sha256": "6992225a2752820a929f88e20b306f8005f2c5207a29da16b9933636a364772f",
+    "reviewer_handle": "/root/luna_review_054",
+    "reviewer_model": "gpt-6-luna",
+    "reasoning_effort": "xhigh",
+    "fork_turns": "none"
+  },
+  "author_binding": {
+    "author_handle": "/root/luna_engineering",
+    "author_model": "gpt-6-luna",
+    "reasoning_effort": "xhigh",
+    "fork_turns": "none"
+  },
+  "guidance_binding_policy": "Authoring/planning pins preserve historical review-time metadata. Skill entrypoint/dependency and source byte pins remain binding.",
+  "source": {
+    "source_id": "Q1",
+    "canonical_source_id": "quick-lru",
+    "url": "https://github.com/sindresorhus/quick-lru",
+    "revision": "a2190ebdf8e455b95a7138803d274ff5ed57ebcd",
+    "license": "MIT",
+    "license_path": "private/source-LICENSE.txt",
+    "license_sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3",
+    "provenance_path": "private/provenance.md",
+    "provenance_sha256": "38fa53e78a66bfcb0638ea768b8160f96b3d01c1fd73e7d19d7e730fcd865d5e",
+    "attribution": "Sindre Sorhus; full MIT notice retained unchanged.",
+    "verified_source_bindings": {
+      "evaluation-sources/quick-lru/index.js": "500faa18fec161f8a4bbf89db83f4f6cc045b8e91ecb17a5214df7100522d7dd",
+      "evaluation-sources/quick-lru/license": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    }
+  },
+  "source_lock_registration": {
+    "status": "pending_central_registration",
+    "case_source_id": "Q1",
+    "canonical_source_id": "quick-lru",
+    "freeze_time_sources_lock_sha256": "d40e85ebfb12c5a21ba0a68853c86683d2482c22f4efa2f434251426e64a9ac9",
+    "freeze_authorization": "Owner authorized freeze after independent full PASS; registration pending"
+  },
+  "authoring_guards": [
+    {
+      "path": "skills/evaluations/docs/authoring.md",
+      "sha256": "5232d21b275a8d725efcab19165f34f022a24cfe36206a8d864b201a987e21c1",
+      "binding": "freeze-time informational historical guidance"
+    },
+    {
+      "path": "skills/evaluations/planning/source-problem-map.md",
+      "sha256": "137c4b41e2163e61c270b809e871febc7a8d35bd24cad6802188bc32a0326808",
+      "binding": "freeze-time informational historical guidance"
+    },
+    {
+      "path": "skills/evaluations/planning/sources.json",
+      "sha256": "8dddefd93644e4d1a8caf104b67660c0affb807c3a732581d943044395134d17",
+      "binding": "freeze-time informational historical guidance"
+    },
+    {
+      "path": "skills/evaluations/scripts/check-packet.py",
+      "sha256": "ff8a777ec46815b95f5141a1a601f6dbb8b31b8b5df914ed57d9b043ee1f9cfe",
+      "binding": "freeze-time informational authoring guard"
+    }
+  ],
+  "review_history": [
+    {
+      "path": "review-history/review-01-blocked.json",
+      "sha256": "6eefdaf934176aa398e2716c39f9697a1dc4bdf5810010d0190e0cfb87f36726"
+    },
+    {
+      "path": "review-history/review-01-blocked.md",
+      "sha256": "0c36ec35b469b9ad6bfe9647b51e25fe0f62b0328f7a82dce8e983e743b89b6a"
+    },
+    {
+      "path": "review-history/snapshot-01-pre-repair.json",
+      "sha256": "df9f1c3bb50cc82278e8a24ab427594694d183049433b727929166aeac1eb0f0"
+    }
+  ],
+  "capability_boundary": "Actual workflow artifact CLI checks only: format, check, show, list, why and next. No product, source-method, model, harness, workload, benchmark or install execution."
+}

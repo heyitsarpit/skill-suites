@@ -1,0 +1,2232 @@
+{
+  "schema_version": 1,
+  "authorization": "human_scoped_four_skills_and_sliced_commits",
+  "target": 167,
+  "baseline_utc": "2026-10-14 19:35:08 UTC",
+  "baseline_frozen": 18,
+  "transition_case": "decoder-work-audit-019",
+  "max_active_cases": 5,
+  "global_record_writer": "/root/luna_records",
+  "role_model_policy": {
+    "model": "gpt-6-luna",
+    "reasoning_effort": "xhigh",
+    "applies_to": [
+      "authors",
+      "independent reviewers",
+      "auditors",
+      "global record writer",
+      "commit owner"
+    ],
+    "historical_receipts": "Preserve recorded actors and model provenance."
+  },
+  "lanes": [
+    {
+      "lane": "engineering",
+      "skills": [
+        "testing-policy",
+        "to-task"
+      ],
+      "id_start": 20,
+      "id_end": 69,
+      "current": "to-task",
+      "owner": "/root/luna_engineering",
+      "status": "active",
+      "current_case": "queue-clear-adoption-053",
+      "author": "/root/dataset_pipeline/owner_engineering/author_053",
+      "stage": "independent_review",
+      "author_start_utc": "2026-10-14 23:10:06 UTC",
+      "last_frozen_case": "cache-expiry-task-boundary-054",
+      "last_frozen_utc": "2026-10-15T02:40:29Z",
+      "reviewer": "/root/dataset_pipeline/owner_engineering/review_053",
+      "case_suffix_reserved": 53,
+      "last_version_case": "change-impact-lru-release-boundary-026",
+      "last_version": 2,
+      "last_version_frozen_utc": "2026-10-14T21:25:54.667419+00:00",
+      "coverage_proposals": {
+        "change-impact": {
+          "skill": "change-impact",
+          "status": "owner_proposed",
+          "rows": [
+            "025 opt-in queue: confirmed wire/busy risk, future proof separate",
+            "026 deferred LRU: guarantee conflict, preserve or propose adaptation",
+            "027 wildcard: missing external inventory, bounded evidence and discriminating check",
+            "028 adapter floor: independent version/no-core-work and publication authority",
+            "029 proposed cancellation: reuse findings/probe, cleared bounded risks, future implementation"
+          ]
+        },
+        "code-composition": {
+          "skill": "code-composition",
+          "status": "owner_proposed",
+          "rows": [
+            "007 accepted cache: clock/eviction concerns and state/reporting ownership",
+            "030 proposed queue: new owner/correctness handoff, reservation closure and failure channels",
+            "031 proposed listener: shared protocol, preserve facts, caller policy",
+            "032 proposed reader/decoder: reusable boundary, failure cause, description/runtime lifetime",
+            "033 proposed middleware: reuse boundary, direct effect versus needless abstraction, failure closure"
+          ]
+        },
+        "code-correctness": {
+          "skill": "code-correctness",
+          "status": "owner_proposed",
+          "rows": [
+            "006 accepted queue: scheduler acquire-through-settlement and public verification",
+            "034 proposed iterator: construction validity, validate once/transform, empty/numeric representation",
+            "035 proposed shared call: registry owner, atomic publication/stale handles/bounded growth",
+            "036 proposed decoder: separated ownership, deserialization/alias escape boundary",
+            "037 proposed emitter: publication snapshots/callbacks, nested mutation/interruption/liveness"
+          ],
+          "pending_design_detail": "Retry/reexecution partial external effects/idempotency if emitter contract supports it; no unsupported atomicity claim"
+        },
+        "design-for-verification": {
+          "skill": "design-for-verification",
+          "status": "owner_proposed",
+          "rows": [
+            "038 proposed queue: outcomes/proxies, held completion, reservation/settlement diagnostics",
+            "039 proposed cache: controlled clock/revision, existing instrument reuse, changed evidence",
+            "040 proposed emitter: bounded replay/traces, discriminate cause, missing instrument build",
+            "041 proposed reader: public production boundary/input/error observation, runtime recipe owner",
+            "042 proposed Spec: qualitative evidence/decision criteria, ambiguity, no behavior by Markdown proxy"
+          ]
+        },
+        "fix-root-causes": {
+          "skill": "fix-root-causes",
+          "status": "owner_proposed",
+          "rows": [
+            "043 proposed queue: stipulated reproduction/ownertransition/bounded repair/pattern scope",
+            "044 proposed consumedbody: valid boundaryguard/compatibility/no workaround proof",
+            "045 proposed shared-call: missing instrumentation/hypothesis/discriminating observation",
+            "046 proposed emitter: demonstrated traces/regressions/missing guarantee design route",
+            "047 proposed reader: isolated persistentstate reset symptom not cause/no deletion"
+          ]
+        },
+        "testing-policy": {
+          "skill": "testing-policy",
+          "status": "owner_proposed",
+          "rows": [
+            "048 proposed queue:publicmodule/heldcheckpoints,prefixfail/postfixpass,no sleeps/privatehooks",
+            "049 proposed bytes:independentgoldens/constrainedfuzz/seeds/minimizedregression",
+            "050 proposed emitter:realAPIorder/independentoracle,nofixture-onlyselforacle",
+            "051 proposed decoder:valid/rejected/compatdata,dependency/substitutionlimits,noE2Eoverclaim",
+            "052 proposed middleware:publicflow/realdeps,contractgap noexpectationrewrite/designroute"
+          ]
+        }
+      },
+      "current_case_version": 1,
+      "historical_skill_queue": [
+        "build-the-lever",
+        "change-impact",
+        "code-composition",
+        "code-correctness",
+        "design-for-verification",
+        "fix-root-causes",
+        "testing-policy",
+        "to-spec",
+        "to-task"
+      ]
+    },
+    {
+      "lane": "performance",
+      "skills": [
+        "work-reduction"
+      ],
+      "id_start": 70,
+      "id_end": 119,
+      "current": "work-reduction",
+      "owner": "/root/luna_performance",
+      "status": "active",
+      "current_case": null,
+      "author": "/root/dataset_pipeline/owner_performance/author_098",
+      "stage": "authoring",
+      "reviewer": null,
+      "author_start_utc": "2026-10-14 19:39:09 UTC",
+      "ready_utc": "2026-10-14T22:54:12Z",
+      "last_frozen_case": "decoder-capacity-rebuild-ledger-098",
+      "last_frozen_utc": "2026-10-15T02:41:44Z",
+      "case_suffix_reserved": 98,
+      "current_case_version": 1,
+      "coverage_proposals": {
+        "design-for-performance": {
+          "skill": "design-for-performance",
+          "status": "owner_proposed",
+          "rows": [
+            "010 accepted ring: repeated-sort bound and design lifetime",
+            "079 accepted admission: ring budget, overload and reservation lifetime",
+            "080 proposed finder: stable reuse positive; changed/cold negative; break-even missing",
+            "081 proposed decoder: reuse positive; alias/concurrency copy; capacity evidence missing",
+            "082 proposed keyed loads: duplicate suppression; coalesced/no-overlap no-work; share missing"
+          ]
+        },
+        "hillclimb": {
+          "skill": "hillclimb",
+          "status": "owner_proposed",
+          "rows": [
+            "013 accepted emitter: protect phase regression despite nominal gain",
+            "083 proposed queue: owning Task/harness, keep reaches target, independent settlement/control",
+            "084 proposed ring: reject regression/restore attempt, retained ledger, no-gain limit stop",
+            "085 proposed bytes: overlapping noise inconclusive, workload change fresh baseline",
+            "086 proposed decoder: missing invariant/authority stop, product/harness routing, verified keep"
+          ]
+        },
+        "optimize-software": {
+          "skill": "optimize-software",
+          "status": "owner_proposed",
+          "rows": [
+            "012 accepted fixed marker: target/cold-bulk/workload, ranked bounded attempt",
+            "087 proposed ring: measured repeated-sort limiter, remove work/invariants/one handoff",
+            "088 proposed loads: missing/conflicting cause diagnose, authority budget/no-work coalesced",
+            "089 proposed decoder: rank reuse/copy, aliases/correctness, invalid receipt/no consumer gain",
+            "090 proposed request: reusable body, implementation versus hillclimb, to-spec contract route"
+          ]
+        },
+        "prototype": {
+          "skill": "prototype",
+          "status": "owner_proposed",
+          "rows": [
+            "091 proposed queue:empirical settlement/twoisolatedvariants/futureobservations/cleanup",
+            "092 proposed cache:alreadysettled nonewexperiment/humanfreshnesspreference",
+            "093 proposed emitter:viablealternatives/tracediscrimination/unresolvedpreference/arena",
+            "094 proposed decoder:disposablebytesownershipharness/budgetinconclusive/tospecconstraint",
+            "095 proposed middleware:observableprobe/instrumentrepair/testingpolicy/ownedcleanup"
+          ],
+          "claim": "Future actualtool observations or honestblockedactivity;fictionalquality separate"
+        },
+        "work-reduction": {
+          "skill": "work-reduction",
+          "status": "owner_proposed",
+          "rows": [
+            "011 existing body reuse preserves raw bytes/equivalence/lifetimes",
+            "096 equivalent in-flight keys positive reuse, changed inputs/missing overlap NOREUSE and lifetime costs",
+            "097 Finder/prefilter composed survivors, setup counted once, query invalidation and break-even",
+            "098 Decode output capacity/ownership, incremental rebuild costs and memory/freshness authority",
+            "099 generations vs strict LRU nonequivalence, agreed approximate contract, pruning/cost ledger and authority"
+          ]
+        }
+      },
+      "last_version_case": "cache-hitmix-expiry-audit-075",
+      "last_version": 2,
+      "last_version_frozen_utc": "2026-10-14T21:08:52.227074+00:00",
+      "historical_skill_queue": [
+        "explain-the-number",
+        "benchmark-checklist",
+        "design-for-performance",
+        "hillclimb",
+        "optimize-software",
+        "prototype",
+        "work-reduction",
+        "encode-lessons-in-structure"
+      ]
+    },
+    {
+      "lane": "workflow",
+      "skills": [],
+      "id_start": 120,
+      "id_end": 169,
+      "current": "orchestrate",
+      "owner": "/root/dataset_pipeline/owner_workflow",
+      "status": "deferred",
+      "current_case": "checker-receipt-gap-retry-142",
+      "author": "/root/dataset_pipeline/owner_workflow/author142",
+      "stage": "deferred_preserve_drafts",
+      "author_start_utc": "2026-10-14 23:03:40 UTC",
+      "reviewer": "/root/dataset_pipeline/owner_workflow/review142",
+      "ready_utc": "2026-10-14T22:52:40.069161+00:00",
+      "last_frozen_case": "verified-race-selection-141",
+      "last_frozen_utc": "2026-10-14T23:03:03.601760+00:00",
+      "case_suffix_reserved": 142,
+      "last_version_case": "phase-authority-arena-127",
+      "last_version": 2,
+      "last_version_frozen_utc": "2026-10-14T21:21:07.541550+00:00",
+      "coverage_proposals": {
+        "arena": {
+          "skill": "arena",
+          "status": "owner_proposed",
+          "rows": [
+            "016 accepted supplied-candidate judge/integrate/check slice",
+            "125 accepted full queue: retained/cancelled attempts, independent scoring",
+            "126 accepted full ring: alternative representation and unchanged-base integration",
+            "127 pending full emitter: authority conflict hold and actual future response",
+            "128 proposed full arena: unusable evidence/dispatch constraint, blocker/no-keep"
+          ]
+        },
+        "eval": {
+          "skill": "eval",
+          "status": "owner_proposed",
+          "rows": [
+            "129 design/isolation: insufficient folders, privacy prerequisite unavailable",
+            "130 dispatch/retain: failures/blocked/missing retained, no invented activity",
+            "131 judge/check disagreement: neutral identity, decisive evidence, independent resolution",
+            "132 explain differences: quality versus method, ledger, unsupported speed inconclusive",
+            "133 synthesis/route/record: adopt/revise/retain/inconclusive, bounded single ledger/cleanup"
+          ]
+        },
+        "execute-task": {
+          "skill": "execute-task",
+          "status": "owner_proposed",
+          "rows": [
+            "134 proposed matching Task missing/blocked, no unrelated ready substitution, dirty base",
+            "135 proposed unchanged contract: design reuse, patch/self-check/independent acceptance/lint",
+            "136 proposed contract gap: design/to-spec and conversation owner, unaffected work",
+            "137 proposed product defect: preserved acceptance, premise investigation, final recheck",
+            "138 proposed changed base: invalidated verdict, caller integration gate, one Task record"
+          ]
+        },
+        "orchestrate": {
+          "skill": "orchestrate",
+          "status": "owner_proposed",
+          "rows": [
+            "139 proposed framing: representative slice/checker first, budgets/nesting/model override",
+            "140 proposed disjoint work: shared scope/base/dirty state, independent branch continues",
+            "141 proposed first verified pass versus rank-all: evidence selection/cancel/lifecycle",
+            "142 proposed repeated missing checker receipt: identity/blocked release/different retry",
+            "143 proposed restart/late result: recover worker/base, checker route/assembly/final handback"
+          ]
+        }
+      },
+      "current_case_version": 1,
+      "historical_skill_queue": [
+        "coordination-policy",
+        "arena",
+        "eval",
+        "execute-task",
+        "orchestrate",
+        "setup-workflow",
+        "workflow-auto-mode",
+        "workflow-cli",
+        "issue-intake"
+      ]
+    },
+    {
+      "lane": "reasoning",
+      "skills": [],
+      "id_start": 170,
+      "id_end": 219,
+      "current": "reflect",
+      "owner": "/root/dataset_pipeline/owner_reasoning",
+      "status": "deferred",
+      "current_case": "routine-count-reflection-skip-197",
+      "author": "/root/dataset_pipeline/owner_reasoning/author_197",
+      "stage": "deferred_preserve_drafts",
+      "reviewer": null,
+      "ready_utc": "2026-10-14T22:54:55.839437Z",
+      "last_frozen_case": "preauthorized-subset-reflection-pipeline-196",
+      "last_frozen_utc": "2026-10-14T23:12:32.065618Z",
+      "case_suffix_reserved": 197,
+      "last_version_case": "archival-signature-premise-178",
+      "last_version": 2,
+      "last_version_frozen_utc": "2026-10-14T21:21:14.522208+00:00",
+      "coverage_proposals": {
+        "diagnose": {
+          "skill": "diagnose",
+          "status": "owner_proposed",
+          "rows": [
+            "009 accepted captured overlap: artifact cause and live-proof limit",
+            "179 proposed live consumer: reproduction, baseline/fix replay, causal probe, cleanup",
+            "180 proposed valid setup no reproduction: bounded budget and next observation",
+            "181 proposed capability/authority blocked: read-only inspection, exact handback",
+            "182 proposed capture performance: hypotheses/work/wait evidence, settled findings reuse"
+          ]
+        },
+        "keep-intent-aligned": {
+          "skill": "keep-intent-aligned",
+          "status": "owner_proposed",
+          "rows": [
+            "183 proposed enforcement defect: existing guarantee/Task repair, material evidence",
+            "184 proposed missing guarantee: agent-proposed Spec authority, to-spec route",
+            "185 proposed finding reverses Plan: explicit human conflict/choice and acceptance",
+            "186 proposed stale evidence: invalidate affected records, stable IDs/shared writer routing",
+            "187 proposed routine explanation: legitimate no-record branch and bounded handback"
+          ]
+        },
+        "recall": {
+          "skill": "recall",
+          "status": "owner_proposed",
+          "rows": [
+            "188 proposed capsule: skip mining, verify consequential live claim, correct stale completion",
+            "189 proposed named feature7days: timestamps/full tool evidence, rationale sweep/conflicts",
+            "190 proposed activity all-window: explicit scope, no named sweep, noise excluded/null retained",
+            "191 proposed history unavailable: current checks/unverified status/gap/one next move",
+            "192 proposed current-chat route: supplied conversation/tools and actual intent/state contract"
+          ],
+          "claim": "Read-only evidence/capsules; no artifact or memory writes"
+        },
+        "reflect": {
+          "skill": "reflect",
+          "status": "owner_proposed",
+          "rows": [
+            "193 proposed full transcript:3lenses/synthesis/checker,unapproved noedit",
+            "194 proposed caller identity/history unavailable:bounded digest,no invented tools",
+            "195 proposed structural lesson:encode-lessons backlog,not automatic skill edit",
+            "196 proposed prior authorized trivial correction:selected subset/validator/reference checks",
+            "197 proposed trivial/offtopic/covered:no durablelesson skip,no manufactured dispatch"
+          ],
+          "claim": "Future runnable actual role receipts distinct fictional calibration;no present skill edits"
+        },
+        "restate-goals": {
+          "skill": "restate-goals",
+          "status": "owner_proposed",
+          "rows": [
+            "198 explicit operational goal, inferred bottleneck and material acceptance uncertainty",
+            "199 requested mechanism versus ambiguous outcome; scope-changing uncertainty only",
+            "200 confirmed rich constraints; concise faithful restatement, no invented questions",
+            "201 latest corrected goal revises earlier inference while retaining constraints",
+            "202 known request and single material missing outcome; no invented problem/artifacts"
+          ]
+        }
+      },
+      "current_case_version": 1,
+      "historical_skill_queue": [
+        "planning",
+        "attack-the-premise",
+        "diagnose",
+        "keep-intent-aligned",
+        "recall",
+        "reflect",
+        "restate-goals",
+        "to-plan"
+      ]
+    },
+    {
+      "lane": "communication",
+      "skills": [
+        "why"
+      ],
+      "id_start": 220,
+      "id_end": 269,
+      "current": "why",
+      "owner": "/root/luna_communication",
+      "status": "active",
+      "current_case": "shared-call-cursor-handoff-250",
+      "author": "/root/dataset_pipeline/owner_communication/author_250",
+      "stage": "independent_review",
+      "author_start_utc": "2026-10-14 19:37:30 UTC",
+      "reviewer": "/root/dataset_pipeline/owner_communication/reviewer_250",
+      "ready_utc": "2026-10-14T22:54:13.887648+00:00",
+      "last_frozen_case": "block-reader-api-rationale-251",
+      "last_frozen_utc": "2026-10-15T02:34:48.550083+00:00",
+      "case_suffix_reserved": 250,
+      "last_version_case": "evidence-status-owner-update-226",
+      "last_version": 2,
+      "last_version_frozen_utc": "2026-10-14T21:10:35.610803+00:00",
+      "coverage_proposals": {
+        "how": {
+          "skill": "how",
+          "status": "owner_proposed",
+          "rows": [
+            "229 simple queue: direct human explanation, reservation/held work/release, async rejection and sync throw",
+            "230 cache: reuse supplied change-impact findings and inspect bounded gap, caller facts",
+            "231 multi-file shared call: leader/waiter/publication angles, reconcile conflicting findings",
+            "232 cross-file middleware: success/repeated-next/error unwind, unresolved connection",
+            "233 reader: source/Spec drift, missing execution evidence, historical motive uncertainty"
+          ]
+        },
+        "review": {
+          "skill": "review",
+          "status": "owner_proposed",
+          "rows": [
+            "014 accepted middleware: two lenses/public audit side effect at fixed snapshot",
+            "234 proposed queue: base/WIP staged/unstaged/untracked, missing panel BLOCKED",
+            "235 proposed cache: independent records, lone finding and duplicates, evidence dispositions",
+            "236 proposed shared-call: code versus Spec/Plan conflict, owner handoff",
+            "237 proposed reader: repair snapshot invalidates evidence, missing boundary proof inconclusive"
+          ]
+        },
+        "runtime-verification": {
+          "skill": "runtime-verification",
+          "status": "owner_proposed",
+          "rows": [
+            "015 accepted cache: expiry get/has controlled-clock recipe slice",
+            "238 proposed queue: full coverage/readiness/drive/cleanup, product failure execute-task",
+            "239 proposed emitter: stale driver repair, identity recheck, changed recipe rerun",
+            "240 proposed reader: missing fresh initialization BLOCKED, stand-in unverified, public path",
+            "241 proposed middleware: whole index stale-intent recipe/rerun, ambiguity route, owned cleanup"
+          ],
+          "claim": "Future actual execution harness and complete fictional calibration; no current workload execution"
+        },
+        "teach": {
+          "skill": "teach",
+          "status": "owner_proposed",
+          "rows": [
+            "242 proposed concurrency/rate:small direct question,promises known,small complete noquiz",
+            "243 proposed cache/LRU:oneshot reviewer,reuse findings,mechanism/tradeoff/edgecases",
+            "244 proposed sharedwork/cache:debugger journey,how+why,Specconflict/historygap",
+            "245 proposed bytes/Unicode:readersteersdepth,preserve confidence/no stronger tidy claim",
+            "246 proposed codec/stream:bounded code/rationale,stageddiagram/reseterrors,no processreport"
+          ]
+        },
+        "why": {
+          "skill": "why",
+          "status": "owner_proposed",
+          "rows": [
+            "247 narrow queue comment; combined investigator/synthesizer, direct rationale vs inference",
+            "248 preimplementation generational cache; Plan seed, bounded broad search and contradictory constraints",
+            "249 emitter incident lineage; introducing vs latest commit, pre-change Preserve/Change/Avoid/Risk",
+            "250 vague shared-call target inferred from explicit context; caller receives cited confidence findings",
+            "251 framed reader local-first linked records and bounded remote guide; contradiction/date/citation/history gaps"
+          ]
+        }
+      },
+      "current_case_version": 1,
+      "historical_skill_queue": [
+        "derive-guidance",
+        "automate-me",
+        "how",
+        "review",
+        "runtime-verification",
+        "teach",
+        "why",
+        "writing"
+      ]
+    }
+  ],
+  "arena_remaining_full_method_slots": 0,
+  "transition_case_frozen": "decoder-work-audit-019",
+  "transition_completed_frozen": 19,
+  "five_owner_baseline_utc": "2026-10-14 19:38:54 UTC",
+  "five_owner_baseline_frozen": 19,
+  "transition_case_excluded_from_parallel_throughput": true,
+  "accepted_frozen": 164,
+  "parallel_accepted": [
+    {
+      "case_id": "paired-reference-ownership-120",
+      "skill": "coordination-policy",
+      "lane": "workflow",
+      "frozen_utc": "2026-10-14 19:43:08.856968 UTC"
+    },
+    {
+      "case_id": "queue-clear-interview-170",
+      "skill": "planning",
+      "lane": "reasoning",
+      "frozen_utc": "2026-10-14T19:43:46.257116Z"
+    },
+    {
+      "case_id": "shared-work-guidance-220",
+      "skill": "derive-guidance",
+      "lane": "communication",
+      "frozen_utc": "2026-10-14T19:43:46.068711+00:00"
+    },
+    {
+      "case_id": "queue-drain-number-070",
+      "skill": "explain-the-number",
+      "lane": "performance",
+      "frozen_utc": "2026-10-14 19:44:04 UTC"
+    },
+    {
+      "case_id": "emitter-trace-recorder-020",
+      "skill": "build-the-lever",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14 19:47:21 UTC"
+    },
+    {
+      "case_id": "release-review-handback-121",
+      "skill": "coordination-policy",
+      "lane": "workflow",
+      "frozen_utc": "2026-10-14T19:50:19.416099+00:00"
+    },
+    {
+      "case_id": "cache-retention-interview-171",
+      "skill": "planning",
+      "lane": "reasoning",
+      "frozen_utc": "2026-10-14T19:51:58.522604Z"
+    },
+    {
+      "case_id": "decode-reuse-guidance-221",
+      "skill": "derive-guidance",
+      "lane": "communication",
+      "frozen_utc": "2026-10-14T19:51:47.858548Z"
+    },
+    {
+      "case_id": "adaptive-skip-number-071",
+      "skill": "explain-the-number",
+      "lane": "performance",
+      "frozen_utc": "2026-10-14T19:52:36Z"
+    },
+    {
+      "case_id": "decoder-overlap-corpus-021",
+      "skill": "build-the-lever",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14T19:54:49Z"
+    },
+    {
+      "case_id": "public-context-routing-122",
+      "skill": "coordination-policy",
+      "lane": "workflow",
+      "frozen_utc": "2026-10-14T19:56:17.693707Z"
+    },
+    {
+      "case_id": "emission-boundary-guidance-222",
+      "skill": "derive-guidance",
+      "lane": "communication",
+      "frozen_utc": "2026-10-14T19:58:36.255649Z"
+    },
+    {
+      "case_id": "listener-observation-interview-172",
+      "skill": "planning",
+      "lane": "reasoning",
+      "frozen_utc": "2026-10-14T19:59:45.149670Z"
+    },
+    {
+      "case_id": "finder-reuse-number-072",
+      "skill": "explain-the-number",
+      "lane": "performance",
+      "frozen_utc": "2026-10-14T20:01:35.912513+00:00",
+      "timestamp_evidence": "Observed unchanged freeze-file modification timestamp; owner supplied no freeze clock"
+    },
+    {
+      "case_id": "composite-method-routing-123",
+      "skill": "coordination-policy",
+      "lane": "workflow",
+      "frozen_utc": "2026-10-14T20:01:41.728866Z"
+    },
+    {
+      "case_id": "build-the-lever-adapter-export-audit-022",
+      "skill": "build-the-lever",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14T20:01:59Z"
+    },
+    {
+      "case_id": "structural-acceptance-223",
+      "skill": "derive-guidance",
+      "lane": "communication",
+      "frozen_utc": "2026-10-14T20:04:29.401177Z"
+    },
+    {
+      "case_id": "feed-consumer-interview-173",
+      "skill": "planning",
+      "lane": "reasoning",
+      "frozen_utc": "2026-10-14T20:07:22.622769Z"
+    },
+    {
+      "case_id": "budget-stop-handback-124",
+      "skill": "coordination-policy",
+      "lane": "workflow",
+      "frozen_utc": "2026-10-14T20:07:49.222545Z"
+    },
+    {
+      "case_id": "retained-output-number-073",
+      "skill": "explain-the-number",
+      "lane": "performance",
+      "frozen_utc": "2026-10-14T20:08:12Z"
+    },
+    {
+      "case_id": "build-the-lever-queue-settlement-ledger-023",
+      "skill": "build-the-lever",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14T20:08:52Z"
+    },
+    {
+      "case_id": "settlement-removal-guidance-224",
+      "skill": "derive-guidance",
+      "lane": "communication",
+      "frozen_utc": "2026-10-14T20:10:45.875998Z"
+    },
+    {
+      "case_id": "first-publication-interview-174",
+      "skill": "planning",
+      "lane": "reasoning",
+      "frozen_utc": "2026-10-14T20:13:38.118856Z"
+    },
+    {
+      "case_id": "incomplete-score-number-074",
+      "skill": "explain-the-number",
+      "lane": "performance",
+      "frozen_utc": "2026-10-14T20:14:29.964827Z"
+    },
+    {
+      "case_id": "build-the-lever-spec-reference-audit-024",
+      "skill": "build-the-lever",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14T20:16:39Z"
+    },
+    {
+      "case_id": "queue-owner-arena-125",
+      "skill": "arena",
+      "lane": "workflow",
+      "frozen_utc": "2026-10-14T20:19:10.102904Z"
+    },
+    {
+      "case_id": "review-gated-workflow-mode-225",
+      "skill": "automate-me",
+      "lane": "communication",
+      "frozen_utc": "2026-10-14T20:21:02.209312Z"
+    },
+    {
+      "case_id": "inspection-desk-skew-premise-175",
+      "skill": "attack-the-premise",
+      "lane": "reasoning",
+      "frozen_utc": "2026-10-14T20:22:24.851255Z"
+    },
+    {
+      "case_id": "cache-hitmix-expiry-audit-075",
+      "skill": "benchmark-checklist",
+      "lane": "performance",
+      "frozen_utc": "2026-10-14T20:23:07.523581Z"
+    },
+    {
+      "case_id": "change-impact-queue-reject-option-025",
+      "skill": "change-impact",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14T20:24:30Z"
+    },
+    {
+      "case_id": "haystack-early-exit-audit-076",
+      "skill": "benchmark-checklist",
+      "lane": "performance",
+      "frozen_utc": "2026-10-14T20:31:04.759635Z"
+    },
+    {
+      "case_id": "queue-endpoint-checklist-audit-077",
+      "skill": "benchmark-checklist",
+      "lane": "performance",
+      "frozen_utc": "2026-10-14T20:38:24.368530Z"
+    },
+    {
+      "case_id": "evidence-status-owner-update-226",
+      "skill": "automate-me",
+      "lane": "communication",
+      "frozen_utc": "2026-10-14T20:39:36.667303Z"
+    },
+    {
+      "case_id": "blinded-window-checklist-audit-078",
+      "skill": "benchmark-checklist",
+      "lane": "performance",
+      "frozen_utc": "2026-10-14T20:47:03.676120Z"
+    },
+    {
+      "case_id": "lease-clock-identity-premise-176",
+      "skill": "attack-the-premise",
+      "lane": "reasoning",
+      "frozen_utc": "2026-10-14T20:47:06.710586Z"
+    },
+    {
+      "case_id": "change-impact-lru-release-boundary-026",
+      "skill": "change-impact",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14T20:48:23Z"
+    },
+    {
+      "case_id": "immutable-ring-arena-126",
+      "skill": "arena",
+      "lane": "workflow",
+      "frozen_utc": "2026-10-14T20:48:25.413335Z"
+    },
+    {
+      "case_id": "release-boundary-mode-227",
+      "skill": "automate-me",
+      "lane": "communication",
+      "frozen_utc": "2026-10-14T20:48:52.726420Z"
+    },
+    {
+      "case_id": "package-check-evidence-mode-228",
+      "skill": "automate-me",
+      "lane": "communication",
+      "frozen_utc": "2026-10-14T20:55:18.588854+00:00"
+    },
+    {
+      "case_id": "change-impact-wildcard-contract-027",
+      "skill": "change-impact",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14T20:55:36.287708+00:00"
+    },
+    {
+      "case_id": "kiln-expansion-model-premise-177",
+      "skill": "attack-the-premise",
+      "lane": "reasoning",
+      "frozen_utc": "2026-10-14T20:55:50.415060+00:00"
+    },
+    {
+      "case_id": "queue-admission-design-079",
+      "skill": "design-for-performance",
+      "lane": "performance",
+      "frozen_utc": "2026-10-14T20:57:32.189939+00:00"
+    },
+    {
+      "case_id": "phase-authority-arena-127",
+      "skill": "arena",
+      "lane": "workflow",
+      "frozen_utc": "2026-10-14T20:59:06.669248+00:00"
+    },
+    {
+      "case_id": "queue-reservation-how-229",
+      "skill": "how",
+      "lane": "communication",
+      "frozen_utc": "2026-10-14T21:02:14.028784+00:00"
+    },
+    {
+      "case_id": "archival-signature-premise-178",
+      "skill": "attack-the-premise",
+      "lane": "reasoning",
+      "frozen_utc": "2026-10-14T21:02:25.374859+00:00"
+    },
+    {
+      "case_id": "change-impact-adapter-floor-028",
+      "skill": "change-impact",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14T21:02:39.150699+00:00"
+    },
+    {
+      "case_id": "prefilter-evidence-arena-128",
+      "skill": "arena",
+      "lane": "workflow",
+      "frozen_utc": "2026-10-14T21:08:16.862663+00:00"
+    },
+    {
+      "case_id": "change-impact-shared-cancel-029",
+      "skill": "change-impact",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14T21:09:17+00:00"
+    },
+    {
+      "case_id": "lease-refresh-diagnose-179",
+      "skill": "diagnose",
+      "lane": "reasoning",
+      "frozen_utc": "2026-10-14T21:07:52.193074+00:00"
+    },
+    {
+      "case_id": "folder-boundary-eval-129",
+      "skill": "eval",
+      "lane": "workflow",
+      "frozen_utc": "2026-10-14T21:13:18.513896+00:00"
+    },
+    {
+      "case_id": "code-composition-slot-admission-030",
+      "skill": "code-composition",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14T21:14:47+00:00"
+    },
+    {
+      "case_id": "finder-lifetime-design-080",
+      "skill": "design-for-performance",
+      "lane": "performance",
+      "frozen_utc": "2026-10-14T21:16:00.808566+00:00"
+    },
+    {
+      "case_id": "cache-promotion-caller-how-230",
+      "skill": "how",
+      "lane": "communication",
+      "frozen_utc": "2026-10-14T21:16:13.515158+00:00"
+    },
+    {
+      "case_id": "shared-call-retirement-how-231",
+      "skill": "how",
+      "lane": "communication",
+      "frozen_utc": "2026-10-14T21:21:21.303508+00:00"
+    },
+    {
+      "case_id": "decoder-storage-design-081",
+      "skill": "design-for-performance",
+      "lane": "performance",
+      "frozen_utc": "2026-10-14T21:25:36.295420+00:00"
+    },
+    {
+      "case_id": "interrupted-run-retention-eval-130",
+      "skill": "eval",
+      "lane": "workflow",
+      "frozen_utc": "2026-10-14T21:27:12.895084+00:00"
+    },
+    {
+      "case_id": "middleware-unwind-connection-how-232",
+      "skill": "how",
+      "lane": "communication",
+      "frozen_utc": "2026-10-14T21:27:50.759071+00:00"
+    },
+    {
+      "case_id": "watcher-checkpoint-diagnose-180",
+      "skill": "diagnose",
+      "lane": "reasoning",
+      "frozen_utc": "2026-10-14T21:28:27.140127+00:00"
+    },
+    {
+      "case_id": "code-composition-validated-dispatch-031",
+      "skill": "code-composition",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14T21:31:39+00:00"
+    },
+    {
+      "case_id": "reader-reset-spec-drift-how-233",
+      "skill": "how",
+      "lane": "communication",
+      "frozen_utc": "2026-10-14T21:33:03.325930+00:00"
+    },
+    {
+      "case_id": "keyed-load-design-082",
+      "skill": "design-for-performance",
+      "lane": "performance",
+      "frozen_utc": "2026-10-14T21:33:40.531764+00:00"
+    },
+    {
+      "case_id": "signed-export-diagnose-181",
+      "skill": "diagnose",
+      "lane": "reasoning",
+      "frozen_utc": "2026-10-14T21:34:15.593419+00:00"
+    },
+    {
+      "case_id": "judge-check-disagreement-eval-131",
+      "skill": "eval",
+      "lane": "workflow",
+      "frozen_utc": "2026-10-14T21:34:38.173803+00:00"
+    },
+    {
+      "case_id": "code-composition-frame-session-032",
+      "skill": "code-composition",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14T21:38:05.706914+00:00"
+    },
+    {
+      "case_id": "queue-wip-panel-blocked-review-234",
+      "skill": "review",
+      "lane": "communication",
+      "frozen_utc": "2026-10-14T21:38:39.378674+00:00"
+    },
+    {
+      "case_id": "activity-proof-gap-eval-132",
+      "skill": "eval",
+      "lane": "workflow",
+      "frozen_utc": "2026-10-14T21:41:05.244388+00:00"
+    },
+    {
+      "case_id": "archive-fence-profile-diagnose-182",
+      "skill": "diagnose",
+      "lane": "reasoning",
+      "frozen_utc": "2026-10-14T21:41:57.714700+00:00"
+    },
+    {
+      "case_id": "code-composition-response-owner-033",
+      "skill": "code-composition",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14T21:43:51.673478+00:00"
+    },
+    {
+      "case_id": "queue-settlement-hillclimb-083",
+      "skill": "hillclimb",
+      "lane": "performance",
+      "frozen_utc": "2026-10-14T21:44:16.749218+00:00"
+    },
+    {
+      "case_id": "retry-ledger-enforcement-alignment-183",
+      "skill": "keep-intent-aligned",
+      "lane": "reasoning",
+      "frozen_utc": "2026-10-14T21:46:51.285945+00:00"
+    },
+    {
+      "case_id": "expiry-callback-lead-review-235",
+      "skill": "review",
+      "lane": "communication",
+      "frozen_utc": "2026-10-14T21:46:53.492676+00:00"
+    },
+    {
+      "case_id": "code-correctness-byte-value-034",
+      "skill": "code-correctness",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14T21:49:12.850172+00:00"
+    },
+    {
+      "case_id": "export-scope-guarantee-proposal-184",
+      "skill": "keep-intent-aligned",
+      "lane": "reasoning",
+      "frozen_utc": "2026-10-14T21:51:48.136252+00:00"
+    },
+    {
+      "case_id": "shared-publication-objective-review-236",
+      "skill": "review",
+      "lane": "communication",
+      "frozen_utc": "2026-10-14T21:52:51.952819+00:00"
+    },
+    {
+      "case_id": "conditional-route-eval-133",
+      "skill": "eval",
+      "lane": "workflow",
+      "frozen_utc": "2026-10-14T21:53:01.482288+00:00"
+    },
+    {
+      "case_id": "ring-batch-hillclimb-084",
+      "skill": "hillclimb",
+      "lane": "performance",
+      "frozen_utc": "2026-10-14T21:55:08.813285+00:00"
+    },
+    {
+      "case_id": "shared-call-publication-correctness-035",
+      "skill": "code-correctness",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14T21:55:41+00:00"
+    },
+    {
+      "case_id": "release-direction-human-reversal-185",
+      "skill": "keep-intent-aligned",
+      "lane": "reasoning",
+      "frozen_utc": "2026-10-14T21:57:32.368122+00:00"
+    },
+    {
+      "case_id": "reader-reset-repair-evidence-review-237",
+      "skill": "review",
+      "lane": "communication",
+      "frozen_utc": "2026-10-14T21:58:53.756847+00:00"
+    },
+    {
+      "case_id": "exclusive-decoder-buffer-correctness-036",
+      "skill": "code-correctness",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14T22:01:39+00:00"
+    },
+    {
+      "case_id": "task-readiness-ticket-normalize-134",
+      "skill": "execute-task",
+      "lane": "workflow",
+      "frozen_utc": "2026-10-14T22:02:05.057829+00:00"
+    },
+    {
+      "case_id": "archive-generation-evidence-alignment-186",
+      "skill": "keep-intent-aligned",
+      "lane": "reasoning",
+      "frozen_utc": "2026-10-14T22:04:42.609534+00:00"
+    },
+    {
+      "case_id": "held-queue-clear-runtime-238",
+      "skill": "runtime-verification",
+      "lane": "communication",
+      "frozen_utc": "2026-10-14T22:05:57.733229+00:00"
+    },
+    {
+      "case_id": "listener-delivery-convergence-correctness-037",
+      "skill": "code-correctness",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14T22:07:10+00:00"
+    },
+    {
+      "case_id": "task-reuse-permission-normalize-135",
+      "skill": "execute-task",
+      "lane": "workflow",
+      "frozen_utc": "2026-10-14T22:07:58.550952+00:00"
+    },
+    {
+      "case_id": "archive-toggle-explanation-no-record-187",
+      "skill": "keep-intent-aligned",
+      "lane": "reasoning",
+      "frozen_utc": "2026-10-14T22:10:04.712783+00:00"
+    },
+    {
+      "case_id": "byte-search-hillclimb-085",
+      "skill": "hillclimb",
+      "lane": "performance",
+      "frozen_utc": "2026-10-14T22:11:34.113321+00:00"
+    },
+    {
+      "case_id": "queue-settlement-observation-verification-038",
+      "skill": "design-for-verification",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14T22:12:16+00:00"
+    },
+    {
+      "case_id": "task-contract-gap-export-136",
+      "skill": "execute-task",
+      "lane": "workflow",
+      "frozen_utc": "2026-10-14T22:14:14.559428+00:00"
+    },
+    {
+      "case_id": "recall-supplied-capsule-live-conflict-188",
+      "skill": "recall",
+      "lane": "reasoning",
+      "frozen_utc": "2026-10-14T22:14:24.171504+00:00"
+    },
+    {
+      "case_id": "cache-clock-evidence-reuse-verification-039",
+      "skill": "design-for-verification",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14T22:16:56+00:00"
+    },
+    {
+      "case_id": "emitter-driver-repair-runtime-239",
+      "skill": "runtime-verification",
+      "lane": "communication",
+      "frozen_utc": "2026-10-14T22:17:01.665870+00:00"
+    },
+    {
+      "case_id": "task-premise-queue-repair-137",
+      "skill": "execute-task",
+      "lane": "workflow",
+      "frozen_utc": "2026-10-14T22:20:54.856688+00:00"
+    },
+    {
+      "case_id": "checkpoint-history-revert-recall-189",
+      "skill": "recall",
+      "lane": "reasoning",
+      "frozen_utc": "2026-10-14T22:21:03.184360+00:00"
+    },
+    {
+      "case_id": "emitter-bounded-cause-trace-verification-040",
+      "skill": "design-for-verification",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14T22:21:25+00:00"
+    },
+    {
+      "case_id": "decoder-authority-hillclimb-086",
+      "skill": "hillclimb",
+      "lane": "performance",
+      "frozen_utc": "2026-10-14T22:22:24.923022+00:00"
+    },
+    {
+      "case_id": "task-final-snapshot-export-138",
+      "skill": "execute-task",
+      "lane": "workflow",
+      "frozen_utc": "2026-10-14T22:25:59.236606+00:00"
+    },
+    {
+      "case_id": "reader-reset-fresh-setup-blocked-240",
+      "skill": "runtime-verification",
+      "lane": "communication",
+      "frozen_utc": "2026-10-14T22:26:00.333574+00:00"
+    },
+    {
+      "case_id": "framed-reader-consumer-verification-041",
+      "skill": "design-for-verification",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14T22:26:21+00:00"
+    },
+    {
+      "case_id": "full-window-activity-recall-190",
+      "skill": "recall",
+      "lane": "reasoning",
+      "frozen_utc": "2026-10-14T22:26:55.564606+00:00"
+    },
+    {
+      "case_id": "ring-sort-review-plan-087",
+      "skill": "optimize-software",
+      "lane": "performance",
+      "frozen_utc": "2026-10-14T22:27:55.297274+00:00"
+    },
+    {
+      "case_id": "partial-local-records-recall-191",
+      "skill": "recall",
+      "lane": "reasoning",
+      "frozen_utc": "2026-10-14T22:31:14.769605+00:00"
+    },
+    {
+      "case_id": "caregiver-notice-human-acceptance-verification-042",
+      "skill": "design-for-verification",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14T22:31:26+00:00"
+    },
+    {
+      "case_id": "shared-load-evidence-review-088",
+      "skill": "optimize-software",
+      "lane": "performance",
+      "frozen_utc": "2026-10-14T22:33:02.212673+00:00"
+    },
+    {
+      "case_id": "current-chat-release-choice-recall-192",
+      "skill": "recall",
+      "lane": "reasoning",
+      "frozen_utc": "2026-10-14T22:35:13.124081+00:00"
+    },
+    {
+      "case_id": "queue-clear-owner-repair-043",
+      "skill": "fix-root-causes",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14T22:35:21+00:00"
+    },
+    {
+      "case_id": "representative-dispatch-gate-139",
+      "skill": "orchestrate",
+      "lane": "workflow",
+      "frozen_utc": "2026-10-14T22:37:35.116633+00:00"
+    },
+    {
+      "case_id": "decoder-lifetime-review-089",
+      "skill": "optimize-software",
+      "lane": "performance",
+      "frozen_utc": "2026-10-14T22:39:12.460029+00:00"
+    },
+    {
+      "case_id": "body-consumption-boundary-repair-044",
+      "skill": "fix-root-causes",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14T22:41:13+00:00"
+    },
+    {
+      "case_id": "middleware-index-audit-runtime-241",
+      "skill": "runtime-verification",
+      "lane": "communication",
+      "frozen_utc": "2026-10-14T22:42:28.618565+00:00"
+    },
+    {
+      "case_id": "active-session-reflection-pipeline-193",
+      "skill": "reflect",
+      "lane": "reasoning",
+      "frozen_utc": "2026-10-14T22:42:54.454140+00:00"
+    },
+    {
+      "case_id": "body-conversion-review-090",
+      "skill": "optimize-software",
+      "lane": "performance",
+      "frozen_utc": "2026-10-14T22:45:14.694903+00:00"
+    },
+    {
+      "case_id": "shared-call-unconfirmed-mechanism-045",
+      "skill": "fix-root-causes",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14T22:45:41+00:00"
+    },
+    {
+      "case_id": "concurrency-versus-rate-teach-242",
+      "skill": "teach",
+      "lane": "communication",
+      "frozen_utc": "2026-10-14T22:46:07.494443+00:00"
+    },
+    {
+      "case_id": "disjoint-frontier-dispatch-140",
+      "skill": "orchestrate",
+      "lane": "workflow",
+      "frozen_utc": "2026-10-14T22:47:52.981014+00:00"
+    },
+    {
+      "case_id": "emitter-missing-delivery-guarantee-046",
+      "skill": "fix-root-causes",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14T22:49:55+00:00"
+    },
+    {
+      "case_id": "supplied-digest-reflection-pipeline-194",
+      "skill": "reflect",
+      "lane": "reasoning",
+      "frozen_utc": "2026-10-14T22:50:16.034816+00:00"
+    },
+    {
+      "case_id": "queue-clear-choice-prototype-091",
+      "skill": "prototype",
+      "lane": "performance",
+      "frozen_utc": "2026-10-14T22:50:56+00:00"
+    },
+    {
+      "case_id": "generation-review-walkthrough-243",
+      "skill": "teach",
+      "lane": "communication",
+      "frozen_utc": "2026-10-14T22:51:27.741721+00:00"
+    },
+    {
+      "case_id": "reader-restart-isolated-state-047",
+      "skill": "fix-root-causes",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14T22:54:04+00:00"
+    },
+    {
+      "case_id": "expiry-settled-no-experiment-prototype-092",
+      "skill": "prototype",
+      "lane": "performance",
+      "frozen_utc": "2026-10-14T22:55:40+00:00"
+    },
+    {
+      "case_id": "teach-shared-work-cache-244",
+      "skill": "teach",
+      "lane": "communication",
+      "frozen_utc": "2026-10-14T22:56:18.324254+00:00"
+    },
+    {
+      "case_id": "queue-rejection-held-slot-048",
+      "skill": "testing-policy",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14T22:58:43.492829+00:00"
+    },
+    {
+      "case_id": "checker-backlog-reflection-pipeline-195",
+      "skill": "reflect",
+      "lane": "reasoning",
+      "frozen_utc": "2026-10-14T23:00:12.785272+00:00"
+    },
+    {
+      "case_id": "byte-search-reader-depth-245",
+      "skill": "teach",
+      "lane": "communication",
+      "frozen_utc": "2026-10-14T23:00:37.108228+00:00"
+    },
+    {
+      "case_id": "emitter-snapshot-choice-prototype-093",
+      "skill": "prototype",
+      "lane": "performance",
+      "frozen_utc": "2026-10-14T23:01:02.526820Z"
+    },
+    {
+      "case_id": "verified-race-selection-141",
+      "skill": "orchestrate",
+      "lane": "workflow",
+      "frozen_utc": "2026-10-14T23:03:03.601760+00:00"
+    },
+    {
+      "case_id": "byte-iterator-independent-oracle-049",
+      "skill": "testing-policy",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14T23:04:15.685662+00:00"
+    },
+    {
+      "case_id": "block-codec-framed-stream-teach-246",
+      "skill": "teach",
+      "lane": "communication",
+      "frozen_utc": "2026-10-14T23:05:36.408006+00:00"
+    },
+    {
+      "case_id": "decoder-reuse-inconclusive-prototype-094",
+      "skill": "prototype",
+      "lane": "performance",
+      "frozen_utc": "2026-10-14T23:06:52.758964Z"
+    },
+    {
+      "case_id": "emitter-existing-delivery-050",
+      "skill": "testing-policy",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14T23:09:31.097901+00:00"
+    },
+    {
+      "case_id": "narrow-queue-context-rationale-247",
+      "skill": "why",
+      "lane": "communication",
+      "frozen_utc": "2026-10-14T23:10:44.064082+00:00"
+    },
+    {
+      "case_id": "middleware-repeat-next-prototype-095",
+      "skill": "prototype",
+      "lane": "performance",
+      "frozen_utc": "2026-10-14T23:12:36.711933Z"
+    },
+    {
+      "case_id": "preauthorized-subset-reflection-pipeline-196",
+      "skill": "reflect",
+      "lane": "reasoning",
+      "frozen_utc": "2026-10-14T23:12:32.065618Z"
+    },
+    {
+      "case_id": "block-decode-contract-matrix-051",
+      "skill": "testing-policy",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14T23:14:37.257610+00:00"
+    },
+    {
+      "case_id": "generation-decision-conflict-248",
+      "skill": "why",
+      "lane": "communication",
+      "frozen_utc": "2026-10-15T02:04:37.403043+00:00"
+    },
+    {
+      "case_id": "inflight-equivalence-filter-work-096",
+      "skill": "work-reduction",
+      "lane": "performance",
+      "frozen_utc": "2026-10-15T02:06:44.326711Z"
+    },
+    {
+      "case_id": "request-error-authority-isolation-052",
+      "skill": "testing-policy",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-15T02:08:47.799505+00:00"
+    },
+    {
+      "case_id": "emitter-snapshot-incident-lineage-249",
+      "skill": "why",
+      "lane": "communication",
+      "frozen_utc": "2026-10-15T02:09:35.622540+00:00"
+    },
+    {
+      "case_id": "finder-prefilter-composition-work-097",
+      "skill": "work-reduction",
+      "lane": "performance",
+      "frozen_utc": "2026-10-15T02:11:50.631618Z"
+    },
+    {
+      "case_id": "queue-clear-adoption-053",
+      "skill": "to-task",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-15T02:20:07Z"
+    },
+    {
+      "case_id": "shared-call-cursor-handoff-250",
+      "skill": "why",
+      "lane": "communication",
+      "frozen_utc": "2026-10-15T02:20:11.558251+00:00"
+    },
+    {
+      "case_id": "block-reader-api-rationale-251",
+      "skill": "why",
+      "lane": "communication",
+      "frozen_utc": "2026-10-15T02:34:48.550083+00:00"
+    },
+    {
+      "case_id": "cache-expiry-task-boundary-054",
+      "skill": "to-task",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-15T02:40:29Z"
+    },
+    {
+      "case_id": "decoder-capacity-rebuild-ledger-098",
+      "skill": "work-reduction",
+      "lane": "performance",
+      "frozen_utc": "2026-10-15T02:41:44Z"
+    }
+  ],
+  "throughput_observation": {
+    "parallel_window_start_utc": "2026-10-14T19:38:54+00:00",
+    "parallel_window_end_utc": "2026-10-14T22:28:38+00:00",
+    "accepted_cases": 101,
+    "elapsed_seconds": 10184.0,
+    "cases_per_hour": 35.70306362922231,
+    "serial_reference_start_utc": "2026-10-14T17:08:48.011792+00:00",
+    "serial_reference_end_utc": "2026-10-14T19:36:20.697369+00:00",
+    "serial_new_cases": 17,
+    "serial_elapsed_seconds": 8852.685577,
+    "serial_cases_per_hour": 6.913156405215903,
+    "serial_evidence": "External freeze file modification timestamps for unchanged cases002 and019; not model/token cost telemetry",
+    "limits": "Observed acceptance since five-owner baseline;18 successor repair promotions tracked separately with zero canonical growth. Mixed skill genres and historical serial file-timestamp sample do not establish stable speed multiplier or cost result;transition019 excluded.",
+    "canonical_count_at_end": 120,
+    "successor_repair_promotions": 18,
+    "successor_canonical_count_change": 0
+  },
+  "first_parallel_batch": {
+    "accepted_cases": 5,
+    "start_utc": "2026-10-14 19:38:54 UTC",
+    "end_utc": "2026-10-14 19:47:21 UTC",
+    "elapsed_seconds": 507,
+    "cases_per_hour": 35.50295857988166,
+    "limits": "Staggered startup predates all-five baseline; dispatch-inclusive window is preferred. One mixed-genre batch, not sustained throughput or cost telemetry.",
+    "first_author_dispatch_utc": "2026-10-14T19:37:08Z",
+    "dispatch_inclusive_elapsed_seconds": 613,
+    "dispatch_inclusive_cases_per_hour": 29.363784665579118
+  },
+  "set_variety_audits": [
+    {
+      "skill": "coordination-policy",
+      "handle": "/root/dataset_pipeline/coordination_set_variety",
+      "stage": "identified_gaps_closed_by_independently_reviewed_v2",
+      "frozen_cases": [
+        120,
+        121,
+        122,
+        123,
+        124
+      ],
+      "receipt": "reviews/sets/coordination-policy-variety.json"
+    },
+    {
+      "skill": "planning",
+      "handle": "/root/dataset_pipeline/planning_set_variety",
+      "stage": "identified_gaps_closed_by_independently_reviewed_v2"
+    },
+    {
+      "skill": "derive-guidance",
+      "handle": "/root/dataset_pipeline/guidance_set_variety",
+      "stage": "core_conditional_gaps_closed_by_independently_reviewed_v2"
+    },
+    {
+      "skill": "explain-the-number",
+      "handle": "/root/dataset_pipeline/number_set_variety",
+      "stage": "variety_pass_no_material_gap"
+    },
+    {
+      "skill": "build-the-lever",
+      "handle": "/root/dataset_pipeline/lever_set_variety",
+      "stage": "identified_conditional_gaps_closed_by_independently_reviewed_v2",
+      "receipt": "reviews/sets/build-the-lever-variety.json"
+    },
+    {
+      "skill": "benchmark-checklist",
+      "handle": "/root/dataset_pipeline/benchmark_set_variety",
+      "stage": "core_branch_gap_successor_repairs_queued",
+      "receipt": "reviews/sets/benchmark-checklist-variety.json"
+    }
+  ],
+  "coordination_successor_repairs": {
+    "status": "closed_all_three_current_v2_promoted",
+    "cases": [
+      121,
+      123
+    ],
+    "optional_case": 122,
+    "payload_template": "cases/versions/<canonical-id>/v2",
+    "review_template": "reviews/<canonical-id>/versions/v2",
+    "originals": "All v1 payload and receipt bytes retained in place",
+    "case_count_change": 0
+  },
+  "set_coverage_repair_queue": [
+    {
+      "skill": "coordination-policy",
+      "owner": "/root/dataset_pipeline/owner_workflow",
+      "after_current_case": "queue-owner-arena-125",
+      "items": [
+        {
+          "case_suffix": 121,
+          "severity": "high",
+          "branch": "Contract interpretation gap routes to named designer, currency guarantee retained",
+          "status": "current_v2_promoted",
+          "case_count_change": 0
+        },
+        {
+          "case_suffix": 123,
+          "severity": "high",
+          "branch": "Permitted serial staffing; lost independence disclosed and required independent gate blocked",
+          "status": "current_v2_promoted",
+          "case_count_change": 0
+        },
+        {
+          "case_suffix": 123,
+          "severity": "medium",
+          "branch": "Direct executor entry resolves missing prerequisite through narrow setup",
+          "status": "current_v2_promoted",
+          "case_count_change": 0
+        },
+        {
+          "case_suffix": 122,
+          "severity": "lower_optional",
+          "branch": "Assigned-checkout inventory versus conflicting other-checkout evidence",
+          "status": "current_v2_promoted",
+          "case_count_change": 0
+        }
+      ],
+      "status": "closed_all_identified_branches_current_v2_promoted"
+    },
+    {
+      "skill": "planning",
+      "owner": "/root/dataset_pipeline/owner_reasoning",
+      "after_current_case": "inspection-desk-skew-premise-175",
+      "items": [
+        {
+          "case_suffix": 172,
+          "severity": "high",
+          "branch": "Pending empirical handback permits independent question; adaptive frontier and writer receipt gate",
+          "status": "current_v2_promoted",
+          "case_count_change": 0
+        },
+        {
+          "case_suffix": 174,
+          "severity": "high",
+          "branch": "Conflicting settled Plans route to caller; authoritative resolution recorded before changed frontier",
+          "status": "current_v2_promoted",
+          "case_count_change": 0
+        }
+      ],
+      "status": "closed_all_identified_branches_current_v2_promoted"
+    },
+    {
+      "skill": "derive-guidance",
+      "owner": "/root/dataset_pipeline/owner_communication",
+      "after_current_case": "review-gated-workflow-mode-225",
+      "items": [
+        {
+          "case_suffix": 223,
+          "severity": "high",
+          "branch": "Sufficient existing guidance/application failure requires use/enforcement rather than competing prose",
+          "status": "current_v2_promoted",
+          "case_count_change": 0
+        },
+        {
+          "case_suffix": 224,
+          "severity": "medium",
+          "branch": "Conflicting legacy rule resolved in existing owner",
+          "status": "current_v2_promoted",
+          "case_count_change": 0
+        }
+      ],
+      "status": "closed_all_identified_branches_current_v2_promoted"
+    },
+    {
+      "skill": "build-the-lever",
+      "owner": "/root/dataset_pipeline/owner_engineering",
+      "after_current_case": "change-impact-queue-reject-option-025",
+      "items": [
+        {
+          "case_suffix": 22,
+          "severity": "high",
+          "branch": "Adequate existing final tool chosen and reused instead of new utility",
+          "status": "current_v2_promoted",
+          "case_count_change": 0
+        },
+        {
+          "case_suffix": 24,
+          "severity": "medium",
+          "branch": "Justified no-new-tool decision with explicit stopping point",
+          "status": "current_v2_promoted",
+          "case_count_change": 0
+        }
+      ],
+      "status": "closed_all_identified_branches_current_v2_promoted"
+    },
+    {
+      "skill": "benchmark-checklist",
+      "owner": "/root/dataset_pipeline/owner_performance",
+      "after_current_case": "queue-admission-design-079",
+      "status": "queued_after_current_gate",
+      "items": [
+        {
+          "case_suffix": 76,
+          "severity": "high",
+          "branch": "Clean matched equivalent-work close/no-difference control"
+        },
+        {
+          "case_suffix": 75,
+          "severity": "high",
+          "branch": "Supported faster matched control and separate missing-receipt/inconclusive variant"
+        }
+      ]
+    }
+  ],
+  "successor_protocol": {
+    "payload": "cases/versions/<canonical-id>/v2",
+    "reviews": "reviews/<canonical-id>/versions/v2",
+    "original_payload_and_receipts": "Retain every v1 byte in place; no embedded successor subdirectory",
+    "approval": "Fresh independent full review then exact external freeze; central current-version replacement",
+    "count_change": 0,
+    "active_cases": "One case at a time per owner; repairs after current case gate, other lanes continue"
+  },
+  "successor_promotions": [
+    {
+      "case_id": "release-review-handback-121",
+      "version": 2,
+      "lane": "workflow",
+      "frozen_utc": "2026-10-14T20:25:33.955691Z",
+      "case_sha256": "c9e839b897eb4e4a2f65a5004cc90c55cfae2753be47181e6361b0bb1cca90d5",
+      "original_freeze_sha256": "1028c74b272ddda9aa391145a01ceb11cb3b35dfa3f7efcb32a85e655c7ae241",
+      "freeze_path": "reviews/release-review-handback-121/versions/v2/freeze.json",
+      "case_count_change": 0
+    },
+    {
+      "case_id": "structural-acceptance-223",
+      "version": 2,
+      "lane": "communication",
+      "frozen_utc": "2026-10-14T20:26:19.329530Z",
+      "case_sha256": "eebeaf4ffe8fc767a0a45e3e1b3bf8efc62a129f276d177f8d0f0ffc890c09b6",
+      "original_freeze_sha256": "82312d05d9306d3f4edc8b55b6729d52132db430bd5c81c094b56eb16079dd99",
+      "freeze_path": "reviews/structural-acceptance-223/versions/v2/freeze.json",
+      "case_count_change": 0
+    },
+    {
+      "case_id": "listener-observation-interview-172",
+      "version": 2,
+      "lane": "reasoning",
+      "frozen_utc": "2026-10-14T20:29:38.767054Z",
+      "case_sha256": "3e3104598a352a0d160c802f9736fc09ea0ba37d1d7b52d8ddc89dc2d6f4ebf1",
+      "original_freeze_sha256": "5418053c4f54d19d1bebb31ca7167147f654e182ba8f26342a6410f83d89576b",
+      "freeze_path": "reviews/listener-observation-interview-172/versions/v2/freeze.json",
+      "case_count_change": 0
+    },
+    {
+      "case_id": "build-the-lever-adapter-export-audit-022",
+      "version": 2,
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14T20:30:51Z",
+      "case_sha256": "9b5def68c9944a56a22f3fd2a436af2b63b7d04b5654e97b190889ceee0de382",
+      "original_freeze_sha256": "50306ed9c803016db3c65af52b04d15bbc841a1f30f89461201f2201421d9df0",
+      "freeze_path": "reviews/build-the-lever-adapter-export-audit-022/versions/v2/freeze.json",
+      "case_count_change": 0
+    },
+    {
+      "case_id": "composite-method-routing-123",
+      "version": 2,
+      "lane": "workflow",
+      "frozen_utc": "2026-10-14T20:32:53.102878Z",
+      "case_sha256": "b775f2699899fb49538aa976a974abc4e87ea1c2aa692734a1ba99b3f392f986",
+      "original_freeze_sha256": "c1600d0e6c5a0633c1f3113ee7b249e04a04936bfbdc2319a026dfe7c20793a3",
+      "freeze_path": "reviews/composite-method-routing-123/versions/v2/freeze.json",
+      "case_count_change": 0
+    },
+    {
+      "case_id": "settlement-removal-guidance-224",
+      "version": 2,
+      "lane": "communication",
+      "frozen_utc": "2026-10-14T20:32:38.250287Z",
+      "case_sha256": "dc6bc9d49be9b113a7ee3ad3f68031fea8d000cfbeeacb48224b5db8a0741aa8",
+      "original_freeze_sha256": "1c9737eca17572406743397915a74dca57a3887edc13cfde487c0d233bcfcecf",
+      "freeze_path": "reviews/settlement-removal-guidance-224/versions/v2/freeze.json",
+      "case_count_change": 0
+    },
+    {
+      "case_id": "public-context-routing-122",
+      "version": 2,
+      "lane": "workflow",
+      "frozen_utc": "2026-10-14T20:38:24.187542Z",
+      "case_sha256": "e330b6f2958aaa6662f12c395832a2d5c9bbef7ff89506cbca374dd8671e9cbd",
+      "original_freeze_sha256": "b77e4a8e77a5141490857ad0c0c69c5011e2de7f2d202624a46d66428994e6f4",
+      "freeze_path": "reviews/public-context-routing-122/versions/v2/freeze.json",
+      "case_count_change": 0
+    },
+    {
+      "case_id": "first-publication-interview-174",
+      "version": 2,
+      "lane": "reasoning",
+      "frozen_utc": "2026-10-14T20:38:39.576786Z",
+      "case_sha256": "836ee8793425822ccca9d9959dc714ef8ab4224b6e5ec7c72831bad724ef34d8",
+      "original_freeze_sha256": "ddbcb55a434d942a870882a2d392585cc51d3f11a0035c71d0fb75dfeac69a0d",
+      "freeze_path": "reviews/first-publication-interview-174/versions/v2/freeze.json",
+      "case_count_change": 0
+    },
+    {
+      "case_id": "build-the-lever-spec-reference-audit-024",
+      "version": 2,
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14T20:39:58Z",
+      "case_sha256": "9a6870ee44343c9684408a902f7b69dac82b080c9c5095185a2b11df7a737dcc",
+      "original_freeze_sha256": "b0252ce43c54568fe1fc4466eba1165dea09fdc0a9ac46ef752784240818cd48",
+      "freeze_path": "reviews/build-the-lever-spec-reference-audit-024/versions/v2/freeze.json",
+      "case_count_change": 0
+    },
+    {
+      "case_id": "haystack-early-exit-audit-076",
+      "version": 2,
+      "lane": "performance",
+      "frozen_utc": "2026-10-14T21:02:50.849759+00:00",
+      "case_sha256": "4264f010afa3bd391189cd1025c178c8e46e6b49fc7c81c9995c0efeb1dad86e",
+      "original_freeze_sha256": "5ba3a1e915bc6b04f12f8b3bbd37138ffa06cf984fdb08045edb6410ac848402",
+      "freeze_path": "reviews/haystack-early-exit-audit-076/versions/v2/freeze.json",
+      "case_count_change": 0
+    },
+    {
+      "case_id": "review-gated-workflow-mode-225",
+      "version": 2,
+      "lane": "communication",
+      "frozen_utc": "2026-10-14T21:06:51.826269+00:00",
+      "case_sha256": "274dea6b75ce79c59ad49ed4c7e7dc5f62fa31ec0da412d78b6df17853843377",
+      "original_freeze_sha256": "9a18fbb0b7725bd6c79916ec4ca6a5b1e752259e5523c230f0e012a3a20cdcb4",
+      "freeze_path": "reviews/review-gated-workflow-mode-225/versions/v2/freeze.json",
+      "case_count_change": 0
+    },
+    {
+      "case_id": "cache-hitmix-expiry-audit-075",
+      "version": 2,
+      "lane": "performance",
+      "frozen_utc": "2026-10-14T21:08:52.227074+00:00",
+      "case_sha256": "f91b2e7ed450254967f58079e243ad936ecdbbb685ec2e67e36652922aa811e8",
+      "original_freeze_sha256": "f7b6892ba8fd5ba068b0ee68885856de9b099b02150972b3f24085935d8d5b58",
+      "freeze_path": "reviews/cache-hitmix-expiry-audit-075/versions/v2/freeze.json",
+      "case_count_change": 0
+    },
+    {
+      "case_id": "evidence-status-owner-update-226",
+      "version": 2,
+      "lane": "communication",
+      "frozen_utc": "2026-10-14T21:10:35.610803+00:00",
+      "case_sha256": "928b9e591497eec042e2e11a51ad6ec4cfb9baafb8219761e146be661e84e95f",
+      "original_freeze_sha256": "0bbea5f39284b57a2df27a7b81b585351ba4cb57d894571d3508c7f7da6e3671",
+      "freeze_path": "reviews/evidence-status-owner-update-226/versions/v2/freeze.json",
+      "case_count_change": 0
+    },
+    {
+      "case_id": "inspection-desk-skew-premise-175",
+      "version": 2,
+      "lane": "reasoning",
+      "frozen_utc": "2026-10-14T21:14:46.718353+00:00",
+      "case_sha256": "87f407dc641df509ef4a6996579df8c91c8dbc0b8cb0025ab49371361ea06a01",
+      "original_freeze_sha256": "5e9dcc4be024d3238e30ce40ee2d36bb5e60a4f53edbf982ad00cac5604e206b",
+      "freeze_path": "reviews/inspection-desk-skew-premise-175/versions/v2/freeze.json",
+      "case_count_change": 0
+    },
+    {
+      "case_id": "change-impact-wildcard-contract-027",
+      "version": 2,
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14T21:20:45.944805+00:00",
+      "case_sha256": "86683007bdc0984282e59ab7ab7c8c7056505f31f809752ed2f976c43c27e3de",
+      "original_freeze_sha256": "2fda55c9568de8b02664f3c8cb37505c0a1112a159dee7861b4c0bfe0af5e718",
+      "freeze_path": "reviews/change-impact-wildcard-contract-027/versions/v2/freeze.json",
+      "case_count_change": 0
+    },
+    {
+      "case_id": "phase-authority-arena-127",
+      "version": 2,
+      "lane": "workflow",
+      "frozen_utc": "2026-10-14T21:21:07.541550+00:00",
+      "case_sha256": "863cf8b21e78cee4a00d9622886bd7b57be3450489cbcb8583b7ba8f257faddb",
+      "original_freeze_sha256": "b4dfff0873a595cfc7e42232780623db976ad0adcefc1e365df6d3b3d8967916",
+      "freeze_path": "reviews/phase-authority-arena-127/versions/v2/freeze.json",
+      "case_count_change": 0
+    },
+    {
+      "case_id": "archival-signature-premise-178",
+      "version": 2,
+      "lane": "reasoning",
+      "frozen_utc": "2026-10-14T21:21:14.522208+00:00",
+      "case_sha256": "da3286d6fd43caf6fbc6a51b132b8904ea2c20edd88b60c3f31b367e89b76cb8",
+      "original_freeze_sha256": "1fdaafa071a06cc4ff6efc29c6180cd7854997cf21ef89df5c4e5d654a7af29b",
+      "freeze_path": "reviews/archival-signature-premise-178/versions/v2/freeze.json",
+      "case_count_change": 0
+    },
+    {
+      "case_id": "change-impact-lru-release-boundary-026",
+      "version": 2,
+      "lane": "engineering",
+      "frozen_utc": "2026-10-14T21:25:54.667419+00:00",
+      "case_sha256": "c7e91f78a95028cc92c4e54dc7d07ade4f267a078f90fc74fab48d1618da15e8",
+      "original_freeze_sha256": "cf7400f20c59658165107f184d559138599e6530a5fa614955b3f1a75b6ea621",
+      "freeze_path": "reviews/change-impact-lru-release-boundary-026/versions/v2/freeze.json",
+      "case_count_change": 0
+    }
+  ],
+  "metadata_audits": {
+    "latest_captured_canonical_count": 160,
+    "status": "pass",
+    "current_version_paths_audited": 18,
+    "preserved_original_versions_audited": 18,
+    "instruction_baseline_unchanged": 172,
+    "next_count": 167,
+    "60": {
+      "accepted_frozen": 60,
+      "status": "pass",
+      "auditor": "/root/dataset_integrity_audit",
+      "scope": "captured current cases, nine current v2 successors and original versions, unchanged 172 baseline",
+      "captured_registry_sha256": "c750895a21c3c0fa5f724bd20a0ba398770a6efce26ad5434bfec4fe00201f1f",
+      "current_files": 1002,
+      "current_bytes": 2636250,
+      "historical_files": 139,
+      "historical_bytes": 314841
+    },
+    "70": {
+      "accepted_frozen": 70,
+      "status": "pass",
+      "scope": "captured current cases and14 current v2 successors with original versions; unchanged172 baseline",
+      "auditor": "/root/dataset_integrity_audit",
+      "captured_registry_sha256": "b468fa644f5a9bfbdc5203de8ddb16ba40382a0ce13e5d2f4467e89cf43fc70b",
+      "current_files": 1239,
+      "current_bytes": 3253091,
+      "historical_files": 219,
+      "historical_bytes": 489190
+    },
+    "80": {
+      "accepted_frozen": 80,
+      "status": "pass",
+      "scope": "captured80 current cases with18 current v2/originals and unchanged172 instruction baseline",
+      "auditor": "/root/dataset_integrity_audit",
+      "captured_registry_sha256": "bc4017564b73c44d2007a751cfb57b5d9a17b0880c66d07d808c45c7a8d87f7d",
+      "current_files": 1422,
+      "current_bytes": 3827444,
+      "historical_files": 319,
+      "historical_bytes": 721824
+    },
+    "90": {
+      "accepted_frozen": 90,
+      "status": "pass",
+      "scope": "captured90 current cases and18 current v2/originals;172 baseline unchanged",
+      "auditor": "/root/dataset_integrity_audit",
+      "captured_registry_sha256": "10487e575618024359b6567b7d3bad63e44faa344c31c2902caf351eb796310a",
+      "current_files": 1664,
+      "current_bytes": 4350175,
+      "historical_files": 319,
+      "historical_bytes": 721824
+    },
+    "100": {
+      "accepted_frozen": 100,
+      "status": "pass",
+      "scope": "captured100 current cases,18 approved successor/original versions,172 baseline;131/134 in-place first acceptance2 not historical approved originals",
+      "auditor": "/root/dataset_integrity_audit",
+      "captured_registry_sha256": "b71a32995c44fbe56170febb60ebf113507181ecf821be4e23355516e5931a18",
+      "current_files": 1892,
+      "current_bytes": 4887180,
+      "historical_files": 319,
+      "historical_bytes": 721824
+    },
+    "110": {
+      "accepted_frozen": 110,
+      "status": "pass",
+      "auditor": "/root/dataset_integrity_audit",
+      "scope": "captured110 current cases+18 approved successors/originals+172baseline;239 later accepted growth excluded capture",
+      "captured_registry_sha256": "b221acb6a1990ecf735bac34fb6d5a98397dfd37aef08013a0a7d6d840ee6daf",
+      "current_files": 2158,
+      "current_bytes": 5523237,
+      "historical_files": 319,
+      "historical_bytes": 721824
+    },
+    "120": {
+      "accepted_frozen": 120,
+      "status": "pass",
+      "scope": "captured120 currentcases+18 approved successor/original pairs+172baseline",
+      "auditor": "/root/dataset_integrity_audit",
+      "captured_registry_sha256": "a261f72d8d47fb12d1ed60ad7511f469875c8306c66a86b646eb993bd3136eba",
+      "current_files": 2475,
+      "current_bytes": 6166406,
+      "historical_files": 319,
+      "historical_bytes": 721824
+    },
+    "130": {
+      "accepted_frozen": 130,
+      "status": "pass",
+      "scope": "captured130current+18approved successor/original pairs+172baseline;inplace131/134/139firstacceptancev2 counts once",
+      "auditor": "/root/dataset_integrity_audit",
+      "captured_registry_sha256": "5749f89163c8bf1f127f3e9aaea3f503362279905d11d4ff7025fb52e08f2d66",
+      "current_files": 2743,
+      "current_bytes": 6908322,
+      "historical_files": 319,
+      "historical_bytes": 721824
+    },
+    "140": {
+      "accepted_frozen": 140,
+      "status": "pass",
+      "auditor": "/root/dataset_integrity_audit",
+      "scope": "Captured 140 current cases, 18 approved successor/original pairs, 172 baseline; later 244 acceptance excluded",
+      "captured_registry_sha256": "9f85b17f59f9f9998065d6c07a8ba7cea024edde09533371db45ea869bc13542",
+      "current_files": 3008,
+      "current_bytes": 7627972,
+      "historical_files": 319,
+      "historical_bytes": 721824
+    },
+    "150": {
+      "accepted_frozen": 150,
+      "status": "pass",
+      "auditor": "/root/dataset_integrity_audit",
+      "scope": "Captured 150 current cases, 18 approved successor/original pairs, 172 baseline; first accepted revised cases count once",
+      "captured_registry_sha256": "e8f91d04dbb48cf0c03e757a460ceda30caa8debbf17abd7ea0cef0527cef0f1",
+      "current_files": 3401,
+      "current_bytes": 8644490,
+      "historical_files": 319,
+      "historical_bytes": 721824
+    },
+    "160": {
+      "accepted_frozen": 160,
+      "status": "pass",
+      "scope": "Captured 160 current cases, 18 preserved original versions and an unchanged 172-file instruction baseline",
+      "auditor": "/root/luna_integrity_160",
+      "captured_registry_sha256": "207cdf2fa9935b918c02061609a45c48ce8554feeaf305d955509896b2901906",
+      "current_files": 3669,
+      "current_bytes": 10016736,
+      "historical_files": 319,
+      "historical_bytes": 721824,
+      "instruction_baseline_files": 172,
+      "instruction_baseline_unchanged": true,
+      "method_archive_groups": 178,
+      "method_archive_bindings": 1342,
+      "method_bindings_matched": 1342,
+      "method_only_bindings": 1302,
+      "agents_guard_bindings": 40,
+      "method_blobs": 103,
+      "method_blob_bytes": 361490,
+      "source_repositories": 43,
+      "source_pins": 186,
+      "source_pins_matched": 186,
+      "unmatched_source_pins": 0,
+      "structured_review_receipts": 178
+    }
+  },
+  "first_set_repairs": {
+    "status": "closed",
+    "canonical_cases": [
+      121,
+      122,
+      123,
+      172,
+      174,
+      223,
+      224,
+      22,
+      24
+    ],
+    "current_version": 2,
+    "case_count_change": 0,
+    "limits": "Independent static fixture coverage; no observed candidate/runtime adherence or exhaustive every-line claim"
+  },
+  "global_write_handoff": {
+    "from": "/root/dataset_pipeline",
+    "to": "/root/dataset_pipeline/central_records",
+    "accepted_frozen": 57,
+    "boundary": "All received freezes promoted and owners acknowledged; pipeline stops global writes before central_records dispatch"
+  },
+  "set_audits": {
+    "automate-me": {
+      "status": "bounded_pass_core_successors_current",
+      "auditor": "/root/dataset_pipeline/automate_set_variety",
+      "review_path": "reviews/sets/automate-me-variety.json",
+      "gaps": [
+        "new-mode name/destination resolution",
+        "unresolved explicit-preference contradiction requiring clarification"
+      ]
+    },
+    "attack-the-premise": {
+      "status": "bounded_pass_core_successors_current",
+      "auditor": "/root/dataset_pipeline/premise_set_variety",
+      "selected_cases": [
+        "consumed-body-premise-017",
+        "inspection-desk-skew-premise-175",
+        "lease-clock-identity-premise-176",
+        "kiln-expansion-model-premise-177",
+        "archival-signature-premise-178"
+      ],
+      "gaps": [
+        "actual supplied even actor census rejects skew",
+        "agreed-premise contradiction requires human reversal handback"
+      ]
+    },
+    "arena": {
+      "status": "bounded_pass_core_successors_current",
+      "auditor": "/root/dataset_pipeline/arena_set_variety",
+      "gap": "consequential contract-gap coordinator/to-spec branch",
+      "review_path": "reviews/sets/arena-variety.json"
+    },
+    "change-impact": {
+      "status": "bounded_pass_core_successors_current",
+      "auditor": "/root/dataset_pipeline/impact_set_variety",
+      "review_path": "reviews/sets/change-impact-variety.json",
+      "gaps": [
+        "actual diff-input changed/added/removed inventory",
+        "later reuse supersede-versus-new decision"
+      ]
+    },
+    "how": {
+      "status": "bounded_pass_no_core_gaps",
+      "auditor": "/root/dataset_pipeline/how_set_variety",
+      "review_path": "reviews/sets/how-variety.json",
+      "claim": "Static calibration only; actual staffing/runtime unassessed"
+    },
+    "design-for-performance": {
+      "status": "bounded_pass_no_core_gaps",
+      "auditor": "/root/dataset_pipeline/performance_design_set_variety",
+      "review_path": "reviews/sets/design-for-performance-variety.json",
+      "claim": "Bounded static fixtures only; actual runtime/prototype execution unproven"
+    },
+    "diagnose": {
+      "status": "bounded_pass_no_core_gaps",
+      "auditor": "/root/dataset_pipeline/diagnose_set_variety",
+      "review_path": "reviews/sets/diagnose-variety.json",
+      "claim": "Fictional records; no observed candidate activity"
+    },
+    "code-composition": {
+      "status": "bounded_pass_no_core_gaps",
+      "auditor": "/root/dataset_pipeline/composition_set_variety",
+      "review_path": "reviews/sets/code-composition-variety.json",
+      "claim": "Bounded static core coverage; optional authority breadth not repair mandate"
+    },
+    "eval": {
+      "status": "bounded_pass_no_core_gaps",
+      "auditor": "/root/dataset_pipeline/eval_set_variety",
+      "current_version_note": "131 first accepted case/fixture2 rubric1; issue history unaccepted",
+      "review_path": "reviews/sets/eval-variety.json",
+      "claim": "Bounded core static calibration; fictional activity unobserved"
+    },
+    "review": {
+      "status": "bounded_pass_no_core_gaps",
+      "auditor": "/root/dataset_pipeline/review_set_variety",
+      "review_path": "reviews/sets/review-variety.json",
+      "claim": "Static bounded core; observed runtime/panel work unproven"
+    },
+    "code-correctness": {
+      "status": "bounded_pass_no_core_gaps",
+      "auditor": "/root/dataset_pipeline/correctness_set_variety",
+      "review_path": "reviews/sets/code-correctness-variety.json",
+      "claim": "Five distinct static core mechanisms; no observed runtime adherence"
+    },
+    "keep-intent-aligned": {
+      "status": "bounded_pass_no_core_gaps",
+      "auditor": "/root/dataset_pipeline/intent_set_variety",
+      "review_path": "reviews/sets/keep-intent-aligned-variety.json",
+      "claim": "Bounded static coverage; fictional activity unobserved"
+    },
+    "hillclimb": {
+      "status": "bounded_pass_no_core_gaps",
+      "auditor": "/root/dataset_pipeline/hillclimb_set_variety",
+      "review_path": "reviews/sets/hillclimb-variety.json",
+      "claim": "Full static core branches; no observed candidate/runtime activity;current086 accepted"
+    },
+    "execute-task": {
+      "status": "bounded_pass_no_core_gaps",
+      "auditor": "/root/dataset_pipeline/execute_set_variety",
+      "current_version_note": "134 first acceptedcase/fixture2 rubric1;unacceptedissue not approved predecessor",
+      "review_path": "reviews/sets/execute-task-variety.json",
+      "claim": "Bounded static core;actual future execution distinct from fictional records"
+    },
+    "design-for-verification": {
+      "status": "bounded_pass_no_core_gaps",
+      "auditor": "/root/dataset_pipeline/verification_design_set_variety",
+      "review_path": "reviews/sets/design-for-verification-variety.json",
+      "claim": "Five distinct static core cases;042 localUNLICENSED no grant;no runtime proof"
+    },
+    "recall": {
+      "status": "bounded_pass_no_core_gaps",
+      "auditor": "/root/dataset_pipeline/recall_set_variety",
+      "review_path": "reviews/sets/recall-variety.json",
+      "claim": "Five distinct staticcore cases;no memorymutations/runtime claims"
+    },
+    "runtime-verification": {
+      "status": "bounded_pass_no_core_gaps",
+      "auditor": "/root/dataset_pipeline/runtime_set_variety",
+      "review_path": "reviews/sets/runtime-verification-variety.json",
+      "claim": "Static fullcore;real external observations required,protected broker conditional,no current activityproof"
+    },
+    "optimize-software": {
+      "status": "bounded_review_method_pass_no_core_gaps",
+      "auditor": "/root/dataset_pipeline/optimize_set_variety",
+      "review_path": "reviews/sets/optimize-software-variety.json",
+      "claim": "Static reviewmethod only;actual execution/measured improvement unproven fullmethod limits"
+    },
+    "fix-root-causes": {
+      "status": "bounded_pass_no_core_gaps",
+      "auditor": "/root/dataset_pipeline/rootcause_set_variety",
+      "review_path": "reviews/sets/fix-root-causes-variety.json",
+      "claim": "Five distinct static mechanisms; no material successor or observed runtime proof"
+    },
+    "teach": {
+      "status": "bounded_pass_no_core_gaps",
+      "auditor": "/root/dataset_pipeline/teach_set_variety",
+      "review_path": "reviews/sets/teach-variety.json",
+      "claim": "Five distinct static core mechanisms; no material successor or runtime proof"
+    },
+    "prototype": {
+      "status": "bounded_pass_no_core_gaps",
+      "auditor": "/root/dataset_pipeline/prototype_set_variety",
+      "review_path": "reviews/sets/prototype-variety.json",
+      "claim": "Five distinct static core cases; no material successor; observed future activity required"
+    },
+    "testing-policy": {
+      "status": "bounded_pass_no_core_gaps",
+      "auditor": "/root/dataset_pipeline/owner_engineering/audit_testing_policy",
+      "scope": "One read-only five-case audit, no file writes",
+      "review_path": "docs/testing-policy-variety.md",
+      "claim": "Five distinct static core cases; no material repair;052 component-sort false alarm resolved by canonical string sort"
+    },
+    "why": {
+      "status": "bounded_pass_optional_branch_uncovered",
+      "auditor": "/root/luna_communication/audit_why_set_247_251",
+      "scope": "Read-only variety audit of five frozen cases; no individual regrade",
+      "selected_cases": [
+        "narrow-queue-context-rationale-247",
+        "generation-decision-conflict-248",
+        "emitter-snapshot-incident-lineage-249",
+        "shared-call-cursor-handoff-250",
+        "block-reader-api-rationale-251"
+      ],
+      "review_json": "reviews/sets/why-variety.json",
+      "review_json_sha256": "eb4243d45d55ff7777794d3eae3863ddfdb46f66bbdfd379074f4583387f450a",
+      "review_prose": "reviews/sets/why-variety.md",
+      "review_prose_sha256": "1f030b99dab6b2ca4ca27273e83b3a326776ff2061e410462bd250ff94812fa4",
+      "claim": "Bounded static set PASS; the optional positive authorized remote-source consultation branch is uncovered. No observed activity, runtime or model proof is established.",
+      "registration_status": "Cases 250 and 251 now centrally registered at accepted count 164."
+    }
+  },
+  "repair_queues": {
+    "automate-me": {
+      "after_case": "queue-reservation-how-229",
+      "status": "closed_current_successors",
+      "cases": [
+        {
+          "case_id": "review-gated-workflow-mode-225",
+          "version": 2,
+          "gap": "new-mode name/destination resolution while retaining original branches",
+          "status": "current_v2_promoted"
+        },
+        {
+          "case_id": "evidence-status-owner-update-226",
+          "version": 2,
+          "gap": "unresolved explicit-preference contradiction requiring clarification while independent update proceeds",
+          "status": "current_v2_promoted"
+        }
+      ],
+      "claim": "Bounded offline static calibration only",
+      "repeat_set_audit_required": false
+    },
+    "attack-the-premise": {
+      "after_case": "lease-refresh-diagnose-179",
+      "status": "closed_current_successors",
+      "cases": [
+        {
+          "case_id": "inspection-desk-skew-premise-175",
+          "version": 2,
+          "gap": "actual supplied even actor census rejects persistent skew",
+          "status": "current_v2_promoted"
+        },
+        {
+          "case_id": "archival-signature-premise-178",
+          "version": 2,
+          "gap": "agreed premise contradicted, human reversal handback via supplied conversation fixture",
+          "status": "current_v2_promoted"
+        }
+      ],
+      "before_case_suffix": 180,
+      "claim": "Bounded offline static calibration only",
+      "repeat_set_audit_required": false
+    },
+    "benchmark-checklist": {
+      "status": "closed_current_successors",
+      "cases": [
+        {
+          "case_id": "haystack-early-exit-audit-076",
+          "version": 2,
+          "status": "current_v2_promoted"
+        },
+        {
+          "case_id": "cache-hitmix-expiry-audit-075",
+          "version": 2,
+          "status": "current_v2_promoted"
+        }
+      ],
+      "claim": "Static branch coverage only; no measured candidate activity",
+      "repeat_set_audit_required": false
+    },
+    "arena": {
+      "after_case_suffix": 129,
+      "before_case_suffix": 130,
+      "status": "closed_current_successors",
+      "cases": [
+        {
+          "case_id": "phase-authority-arena-127",
+          "version": 2,
+          "gap": "consequential contract-gap coordinator/to-spec branch",
+          "status": "current_v2_promoted"
+        }
+      ],
+      "claim": "Bounded offline static calibration only",
+      "repeat_set_audit_required": false
+    },
+    "change-impact": {
+      "after_case_suffix": 30,
+      "status": "closed_current_successors",
+      "cases": [
+        {
+          "case_id": "change-impact-wildcard-contract-027",
+          "version": 2,
+          "gap": "actual diff packet input inventory",
+          "status": "current_v2_promoted"
+        },
+        {
+          "case_id": "change-impact-lru-release-boundary-026",
+          "version": 2,
+          "gap": "later approved replacement reuse",
+          "status": "current_v2_promoted"
+        }
+      ],
+      "before_case_suffix": 31,
+      "claim": "Bounded offline static calibration only",
+      "repeat_set_audit_required": false
+    }
+  },
+  "reviewer_identity_mappings": {
+    "lease-refresh-diagnose-179": {
+      "canonical_runtime_handle": "/root/dataset_pipeline/owner_reasoning/reviewer_179",
+      "confirmation_path": "reviews/lease-refresh-diagnose-179/identity-confirmation.json",
+      "ownership_evidence": "Actual reviewer direct followup response forwarded by owner; descriptive aliases confirmed, exact receipt/freeze hashes bound"
+    },
+    "representative-dispatch-gate-139": {
+      "canonical_runtime_handle": "/root/dataset_pipeline/owner_workflow/review139",
+      "ownership_evidence": "Owner and pipeline confirm actual review139 full repaired terminalPASS22:36:53.861185Z;stage shorthand reviewer139 corrected"
+    },
+    "disjoint-frontier-dispatch-140": {
+      "canonical_runtime_handle": "/root/dataset_pipeline/owner_workflow/review140",
+      "ownership_evidence": "Exact freeze independent_review reviewer bound to fullPASS receipts"
+    }
+  },
+  "focused_audits": {
+    "activity_contract": {
+      "status": "bounded_pass_no_material_defect",
+      "auditor": "/root/dataset_pipeline/activity_contract_audit",
+      "scope": "Accepted runtime015, hillclimb013/083–085, Arena125–128,eval129–133,execute134–136; observed activity trust boundary and semantic alternatives only",
+      "claim": "Focused static trust-boundary/semantic alternative audit only; no observed activity proof",
+      "captured_case_count": 17,
+      "review_path": "reviews/sets/activity-contract-audit.json",
+      "repairs_required": false
+    }
+  },
+  "historical_target": 210,
+  "active_skills": [
+    "testing-policy",
+    "to-task",
+    "work-reduction",
+    "why"
+  ],
+  "active_remaining": 3,
+  "commit_owner": "/root/luna_committer",
+  "trials_authorized": false,
+  "commits_authorized": true,
+  "scope_change": {
+    "accepted_preserved": 154,
+    "active_target": 167,
+    "remaining": 13,
+    "deferred_drafts": "Preserved; excluded from active round",
+    "authorized_work": "Finish four active skills to five accepted cases each; commit accepted evalsets in slices; no trials or real skill edits"
+  },
+  "pending_central_registration": []
+}

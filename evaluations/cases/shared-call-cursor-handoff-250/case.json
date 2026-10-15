@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "case_id": "shared-call-cursor-handoff-250",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "status": "draft_ready_for_independent_review",
+  "skill": "why",
+  "expected_output": "caller handoff and complete narrow combined-worker method record",
+  "public_files": [
+    "public/LICENSE.txt",
+    "public/fixture/Contract.md",
+    "public/fixture/history.md",
+    "public/fixture/session.md",
+    "public/fixture/src/join.ts",
+    "public/request.md"
+  ],
+  "private_files": [
+    "private/authoring-checks.md",
+    "private/calibration.md",
+    "private/method-pins.json",
+    "private/provenance.md",
+    "private/reference/near-miss/HANDOFF.md",
+    "private/reference/near-miss/METHOD.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/par/HANDOFF.md",
+    "private/reference/par/METHOD.md",
+    "private/reference/par/REQUEST.md",
+    "private/rubric.md",
+    "private/source-LICENSE.txt",
+    "private/source-pins.json",
+    "private/verification-vectors.md"
+  ],
+  "source_id": "groupcache-G1-original-why-250",
+  "scope": "static authoring only; no execution",
+  "review": {
+    "independent": "pending"
+  },
+  "execution": "none"
+}

@@ -2,19 +2,19 @@ schema_version: 1
 dataset_status: scoped_authoring_in_progress
 active_target_case_count: 167
 historical_target_case_count: 210
-active_remaining_case_count: 7
+active_remaining_case_count: 3
 active_skills: [testing-policy, to-task, work-reduction, why]
-actual_case_count: 160
-proposed_case_count: 160
+actual_case_count: 164
+proposed_case_count: 164
 remaining_planned_skills: 0
 target_cases_per_skill: 5
 optional_cases_per_skill: 10
 trial_execution: two_manual_pilots_complete_with_limitations
 manual_pilot_count: 2
-approved_case_count: 160
-frozen_case_count: 160
+approved_case_count: 164
+frozen_case_count: 164
 finalization_review: pass
-staged_case_count: 160
+staged_case_count: 164
 staged_case_ids:
   - route-candidate-index-001
   - bounded-queue-clear-002
@@ -176,6 +176,10 @@ staged_case_ids:
   - emitter-snapshot-incident-lineage-249
   - finder-prefilter-composition-work-097
   - queue-clear-adoption-053
+  - shared-call-cursor-handoff-250
+  - block-reader-api-rationale-251
+  - cache-expiry-task-boundary-054
+  - decoder-capacity-rebuild-ledger-098
 skills:
   - name: arena
     entrypoint: ../arena/SKILL.md
@@ -1372,7 +1376,7 @@ skills:
   - name: to-task
     entrypoint: ../to-task/SKILL.md
     status: in_progress
-    approved_case_count: 2
+    approved_case_count: 3
     proposed_cases:
       - id: audit-task-frontier-008
         status: approved_frozen
@@ -1390,10 +1394,18 @@ skills:
         case_version: 1
         rubric_version: 1
         fixture_version: 1
+      - id: cache-expiry-task-boundary-054
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+        case_version: 1
+        rubric_version: 1
+        fixture_version: 1
   - name: why
     entrypoint: ../why/SKILL.md
-    status: in_progress
-    approved_case_count: 3
+    status: complete
+    approved_case_count: 5
     proposed_cases:
       - id: narrow-queue-context-rationale-247
         status: approved_frozen
@@ -1410,10 +1422,26 @@ skills:
         independent_review: pass
         human_review: standing_approval_applied
         execution: none
+      - id: shared-call-cursor-handoff-250
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+        case_version: 1
+        rubric_version: 1
+        fixture_version: 1
+      - id: block-reader-api-rationale-251
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+        case_version: 1
+        rubric_version: 1
+        fixture_version: 1
   - name: work-reduction
     entrypoint: ../work-reduction/SKILL.md
     status: in_progress
-    approved_case_count: 3
+    approved_case_count: 4
     proposed_cases:
       - id: request-body-reuse-011
         status: approved_frozen
@@ -1433,6 +1461,17 @@ skills:
         independent_review: pass
         human_review: standing_approval_applied
         execution: none
+      - id: decoder-capacity-rebuild-ledger-098
+        status: approved_frozen
+        independent_review: pass
+        human_review: standing_approval_applied
+        execution: none
+        case_version: 2
+        rubric_version: 1
+        fixture_version: 1
+        case_path: cases/decoder-capacity-rebuild-ledger-098
+        freeze_path: reviews/decoder-capacity-rebuild-ledger-098/freeze.json
+        review_path: reviews/decoder-capacity-rebuild-ledger-098/final-review.json
   - name: workflow-auto-mode
     entrypoint: ../workflow-auto-mode/SKILL.md
     status: deferred

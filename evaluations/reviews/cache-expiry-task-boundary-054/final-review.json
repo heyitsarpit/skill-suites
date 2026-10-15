@@ -1,0 +1,82 @@
+{
+  "case_id": "cache-expiry-task-boundary-054",
+  "reviewer": "/root/luna_review_054",
+  "reviewed_utc": "2026-10-15T02:38:38Z",
+  "verdict": "PASS",
+  "case_sha256": "225feb51ff4f78b5548aeefb1e57916f5594cabe184a844a7eefb4a268c96258",
+  "snapshot_sha256": "3fcf80453b939565ce3c6f35d02ca99e7d87beff703d3f89abb114f203cfd3c5",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "findings": [],
+  "repair_history": [
+    {
+      "prior_review": "review-history/review-01-blocked.md",
+      "finding": "Rubric allowed combining has and refresh into one Task.",
+      "resolution": "Rubric and vectors now require separate has and refresh Tasks."
+    },
+    {
+      "prior_review": "review-history/review-01-blocked.md",
+      "finding": "T1 did not explicitly check the no-callback Date.now default.",
+      "resolution": "Par and near miss now specify the controlled Date.now check; rubric scores it."
+    },
+    {
+      "prior_review": "review-history/review-01-blocked.md",
+      "finding": "T3 relied on expiresIn under fake time without routing its clock read through T1.",
+      "resolution": "Par and near miss use injected-clock get checks at the old and renewed deadlines."
+    }
+  ],
+  "gates": {
+    "case_identity": "PASS",
+    "source_license_pins": "PASS",
+    "method_pins": "PASS",
+    "public_context_and_rubric": "PASS",
+    "solvability": "PASS",
+    "completeness": "PASS",
+    "calibration": "PASS",
+    "leakage": "PASS",
+    "authority_routing": "PASS",
+    "artifact_receipts": "PASS"
+  },
+  "calibration": {
+    "par": {
+      "D1": "par",
+      "D2": "par",
+      "D3": "par",
+      "D4": "par",
+      "D5": "par"
+    },
+    "near_miss": {
+      "D1": "par",
+      "D2": "below",
+      "D3": "par",
+      "D4": "par",
+      "D5": "par"
+    },
+    "sole_difference": "Near-miss T1 retains the no-callback Date.now check but lacks the injected-clock get result before and at expiry. T0, T2, T3, T99 and other artifacts are unchanged."
+  },
+  "public_derived_rubric_groups": [
+    "Scope, T1 reuse and preservation of unrelated workflow artifacts.",
+    "Complete get/default/has/refresh checks with future commands, results and evidence paths.",
+    "Plan traceability, genuine dependencies, next Task and in-scope frontier.",
+    "Actual workflow CLI observations separated from future unrun product checks."
+  ],
+  "accepted_alternatives": [
+    "Different IDs for new Tasks while reusing T1 and keeping has and refresh separate.",
+    "Equivalent controlled times and finite TTL values that prove the same boundary outcomes.",
+    "Different bounded test and evidence paths while using the supplied future product scripts."
+  ],
+  "execution": "Static review only; no source, method, product, model, harness, workload, benchmark or product-test execution.",
+  "checks": [
+    "Recomputed packet aggregate with relative UTF-8 path string sorting; all file hashes and byte counts match the snapshot.",
+    "Snapshot file SHA256 matches the assigned digest; public paths are unchanged from the pre-repair snapshot.",
+    "Request, Plan and Epic reference copies match their public inputs byte-for-byte; exact case inventory matches case.json.",
+    "Source index and MIT notice match the pinned quick-lru revision; all eight method bindings match.",
+    "Artifact receipt has 23 CLI rows across public/par/near-miss; all exit zero. The 16 repaired-root commands were rerun; unchanged public commands were not rerun.",
+    "Par and near-miss are complete fictional anchors with the required one-behavior defect delta."
+  ],
+  "limits": [
+    "Par and near-miss are fictional calibration, not observed model outputs.",
+    "Workflow CLI output validates artifact state, not future product behavior or runtime execution."
+  ]
+}

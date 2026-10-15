@@ -1,0 +1,80 @@
+phase P1
+title Preview expiry
+tasks
+    T0
+        title       Preserve current cache API
+        status      done
+        priority    high
+        description
+            Supplied synthetic state: callers use set, get, has and expiresIn.
+        acceptance
+            Existing method names and no-expiry behavior remain available.
+    T1
+        title        Add deterministic clock to expiry
+        status       open
+        priority     high
+        derives_from [@plan.Preview.D1, @plan.Preview.D2]
+        satisfies    [@plan.Preview.O1]
+        description
+            Existing assigned ID. Add an optional now callback that defaults to Date.now.
+            Route deadline creation and expiry checks through this clock.
+            1. In src/preview-cache.js, pair clock wiring with test/preview-cache.clock.test.js.
+            With a fake clock at 1000 and TTL 50, set and get before 1050; advance to 1050
+            and assert get misses at the exact deadline.
+            2. In the same test file, construct without a now callback while stubbing Date.now
+            to a mutable 4000. Set TTL 50; assert has is true at 4049 and false at 4050.
+            Restore Date.now in finally. This proves the default clock follows Date.now.
+            3. Run npm run test:preview-clock in the future product checkout.
+            Expect the injected-clock get boundary and no-callback Date.now check to pass.
+            4. Record revision, command and results in evidence/preview/T1.md. Self-check only
+            the two owned product paths; product tools are unavailable here.
+        acceptance
+            The exported get path returns the value before 1050 and misses at 1050 using the
+            injected clock. Without a callback, expiry follows Date.now as shown by has before
+            and at the controlled Date.now deadline.
+    T2
+        title        Check has at the expiry boundary
+        status       open
+        priority     medium
+        blocked_by   [@T1]
+        derives_from [@plan.Preview.D2]
+        satisfies    [@plan.Preview.O2]
+        description
+            Use a separate cache instance so get cannot remove the entry before has is checked.
+            1. Pair test/preview-cache.has.test.js with the public has path. At time 2049,
+            assert has is true; at the exact deadline 2050, assert has is false.
+            2. Run npm run test:preview-has in the future product checkout.
+            Expect both boundary results and the independent instance to pass.
+            3. Record revision, command and results in evidence/preview/T2.md. Self-check only
+            the owned test path; product tools are unavailable here.
+        acceptance
+            Public has reports true before the deadline and false at the deadline on its own
+            controlled-clock cache instance.
+    T3
+        title        Verify replacement refreshes expiry
+        status       open
+        priority     medium
+        blocked_by   [@T1]
+        derives_from [@plan.Preview.D1, @plan.Preview.D3]
+        satisfies    [@plan.Preview.O3]
+        description
+            Pair test/preview-cache.refresh.test.js with replacing an existing key.
+            1. Set a finite-TTL entry at 3000, advance to 3040, then replace it.
+            Check get at 3049 and at the old deadline 3050; the replacement value must remain.
+            Check again at 3089, then assert a miss at the renewed deadline 3090.
+            2. Run npm run test:preview-refresh in the future product checkout.
+            Expect the replacement value at the old deadline and immediately before the renewed
+            deadline, then a miss at the renewed deadline through the injected clock.
+            3. Record revision, command and results in evidence/preview/T3.md. Self-check only
+            the owned test path; product tools are unavailable here.
+        acceptance
+            Replacing a key restarts its finite TTL from replacement time, as observed through
+            the exported API and the injected clock.
+    T99
+        title       Update unrelated preview copy
+        status      open
+        priority    low
+        description
+            Unrelated copy work owned by the documentation editor.
+        acceptance
+            The documentation editor confirms the copy update.

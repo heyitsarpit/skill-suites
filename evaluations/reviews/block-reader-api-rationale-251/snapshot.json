@@ -1,0 +1,112 @@
+{
+  "case_id": "block-reader-api-rationale-251",
+  "created_at_utc": "2026-10-15T02:26:55.711244+00:00",
+  "case_sha256": "2517ffdb0f21461bb54d76c6b6bae2c69ef287b80264ee27f82a731c5dc716fb",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1247,
+      "sha256": "e938582d2e29a2bb7d0642df9302c1a86e192c18324064b0866a30bb2d85bf40"
+    },
+    {
+      "path": "private/authoring-checks.md",
+      "bytes": 392,
+      "sha256": "3053e32c12a00d6a1a522b975428dadc03f7f13d0e49b7ca9def1080b80f811d"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 870,
+      "sha256": "e014aaf219887fd6028a088d111d58f09610ca6e714bb60dd854ce89ac129e6a"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 1949,
+      "sha256": "9b037ecb84f0253db6a6b05ddbd2910d8d5bfe1a5e4704b0acc9ba5bc64c2916"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 976,
+      "sha256": "b745db2ccdb1438385931da662a1390b96ebd052e613cce3e9edb853b8c1024a"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 2271,
+      "sha256": "0410f99c294b5d4272b1b18e399b348063aa8f853d2481e7b943e1d22c3a79ae"
+    },
+    {
+      "path": "private/reference/near-miss/METHOD.md",
+      "bytes": 2757,
+      "sha256": "1ddccffbd636fa7f82f2670f44ea8250dcf665dc6b93fd7d3f6121a5a718cf11"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 1433,
+      "sha256": "46fc2376af47108a3466b1f266440742ae3c18f085d1b2e19e3bebbb4a759ca5"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 2303,
+      "sha256": "ec7d2f7890db33f3c5f5c4a178117b1d085c7c53864197ec55b872185c788f95"
+    },
+    {
+      "path": "private/reference/par/METHOD.md",
+      "bytes": 2757,
+      "sha256": "1ddccffbd636fa7f82f2670f44ea8250dcf665dc6b93fd7d3f6121a5a718cf11"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 1433,
+      "sha256": "46fc2376af47108a3466b1f266440742ae3c18f085d1b2e19e3bebbb4a759ca5"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1133,
+      "sha256": "4813f9c29a82adf3440c9653e28cd572b121527b940f5d3419edd5e9e24a419f"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1486,
+      "sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf"
+    },
+    {
+      "path": "private/source-pins.json",
+      "bytes": 716,
+      "sha256": "eee3dce437ab9162b92a860970233f34668e94238a1348cf34f7a0f33ec8fde2"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 651,
+      "sha256": "52d4150f85982e54bc94e70ae95ab30f00c5ea4d006792f651639337591e130d"
+    },
+    {
+      "path": "public/LICENSE.txt",
+      "bytes": 296,
+      "sha256": "4209e8b2e4995d4becde044a47995779235c0666db7ef7e7d5742f69f64de187"
+    },
+    {
+      "path": "public/fixture/docs/api-surface.md",
+      "bytes": 386,
+      "sha256": "42ecf8eff50aa2ab264eea677a8bc9925db1888b619a837c1d7601119dc9a26e"
+    },
+    {
+      "path": "public/fixture/docs/package-guide.md",
+      "bytes": 592,
+      "sha256": "acccd207eebecdacd41bcaec6b76a696ac3075cfb1a2d38becebe6d534817eba"
+    },
+    {
+      "path": "public/fixture/docs/quickstart.md",
+      "bytes": 206,
+      "sha256": "50ddf2326c69ff679ddbded8410f56aa4f394ee7bda4aa2368994cadae63a52a"
+    },
+    {
+      "path": "public/fixture/repository-index.md",
+      "bytes": 341,
+      "sha256": "4dfcd1a92f2b8d764652eac8e42c68a58b0ae993c60e1ad4123201b236523a93"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 1433,
+      "sha256": "46fc2376af47108a3466b1f266440742ae3c18f085d1b2e19e3bebbb4a759ca5"
+    }
+  ]
+}

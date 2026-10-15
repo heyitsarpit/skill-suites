@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "captured_accepted_case_count": 160,
-  "captured_freeze_count": 178,
-  "binding_count": 1342,
+  "captured_accepted_case_count": 164,
+  "captured_freeze_count": 182,
+  "binding_count": 1367,
   "unique_files": 103,
   "total_bytes": 361490,
   "path_base": "methods directory; blobs are sha256/<sha256>",
@@ -8473,6 +8473,156 @@
       "freeze_path": "reviews/queue-clear-adoption-053/freeze.json",
       "logical_path": "design-for-verification/SKILL.md",
       "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    },
+    {
+      "case_id": "shared-call-cursor-handoff-250",
+      "freeze_path": "reviews/shared-call-cursor-handoff-250/freeze.json",
+      "logical_path": "AGENTS.md",
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "case_id": "shared-call-cursor-handoff-250",
+      "freeze_path": "reviews/shared-call-cursor-handoff-250/freeze.json",
+      "logical_path": "why/SKILL.md",
+      "sha256": "62f622e9e443e9e06ad0cead0ccd4df9481d88a5bb1857b9549e756c5e0a9d80"
+    },
+    {
+      "case_id": "shared-call-cursor-handoff-250",
+      "freeze_path": "reviews/shared-call-cursor-handoff-250/freeze.json",
+      "logical_path": "why/references/investigator-prompt.md",
+      "sha256": "9db25e8d8ea0e441ac22d6ed0b3d960a5c27cc1b690fec8e7ff721b40923a677"
+    },
+    {
+      "case_id": "shared-call-cursor-handoff-250",
+      "freeze_path": "reviews/shared-call-cursor-handoff-250/freeze.json",
+      "logical_path": "why/references/synthesizer-prompt.md",
+      "sha256": "90146296634b28645d51305e44c48f43eb2a26a2fd08879e3b68da7dcb213efb"
+    },
+    {
+      "case_id": "shared-call-cursor-handoff-250",
+      "freeze_path": "reviews/shared-call-cursor-handoff-250/freeze.json",
+      "logical_path": "why/references/epistemics.md",
+      "sha256": "abdfafe4c37add1c3ea8cebfd4e359fcbc39e35fdc9fe2d8b5fc444215bd96f5"
+    },
+    {
+      "case_id": "shared-call-cursor-handoff-250",
+      "freeze_path": "reviews/shared-call-cursor-handoff-250/freeze.json",
+      "logical_path": "why/references/source-playbook.md",
+      "sha256": "d80e17a66866c06c41c19a9d3079e3a9f2ccd8031a642306f956ff0397a4498e"
+    },
+    {
+      "case_id": "shared-call-cursor-handoff-250",
+      "freeze_path": "reviews/shared-call-cursor-handoff-250/freeze.json",
+      "logical_path": "why/references/sources/code-archaeology.md",
+      "sha256": "578597cce278069dfc7bac3c776f41059af846a998c6976747e6a94b691bb992"
+    },
+    {
+      "case_id": "shared-call-cursor-handoff-250",
+      "freeze_path": "reviews/shared-call-cursor-handoff-250/freeze.json",
+      "logical_path": "writing/SKILL.md",
+      "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    },
+    {
+      "case_id": "block-reader-api-rationale-251",
+      "freeze_path": "reviews/block-reader-api-rationale-251/freeze.json",
+      "logical_path": "AGENTS.md",
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "case_id": "block-reader-api-rationale-251",
+      "freeze_path": "reviews/block-reader-api-rationale-251/freeze.json",
+      "logical_path": "why/SKILL.md",
+      "sha256": "62f622e9e443e9e06ad0cead0ccd4df9481d88a5bb1857b9549e756c5e0a9d80"
+    },
+    {
+      "case_id": "block-reader-api-rationale-251",
+      "freeze_path": "reviews/block-reader-api-rationale-251/freeze.json",
+      "logical_path": "why/references/investigator-prompt.md",
+      "sha256": "9db25e8d8ea0e441ac22d6ed0b3d960a5c27cc1b690fec8e7ff721b40923a677"
+    },
+    {
+      "case_id": "block-reader-api-rationale-251",
+      "freeze_path": "reviews/block-reader-api-rationale-251/freeze.json",
+      "logical_path": "why/references/synthesizer-prompt.md",
+      "sha256": "90146296634b28645d51305e44c48f43eb2a26a2fd08879e3b68da7dcb213efb"
+    },
+    {
+      "case_id": "block-reader-api-rationale-251",
+      "freeze_path": "reviews/block-reader-api-rationale-251/freeze.json",
+      "logical_path": "why/references/epistemics.md",
+      "sha256": "abdfafe4c37add1c3ea8cebfd4e359fcbc39e35fdc9fe2d8b5fc444215bd96f5"
+    },
+    {
+      "case_id": "block-reader-api-rationale-251",
+      "freeze_path": "reviews/block-reader-api-rationale-251/freeze.json",
+      "logical_path": "why/references/source-playbook.md",
+      "sha256": "d80e17a66866c06c41c19a9d3079e3a9f2ccd8031a642306f956ff0397a4498e"
+    },
+    {
+      "case_id": "block-reader-api-rationale-251",
+      "freeze_path": "reviews/block-reader-api-rationale-251/freeze.json",
+      "logical_path": "why/references/sources/code-archaeology.md",
+      "sha256": "578597cce278069dfc7bac3c776f41059af846a998c6976747e6a94b691bb992"
+    },
+    {
+      "case_id": "block-reader-api-rationale-251",
+      "freeze_path": "reviews/block-reader-api-rationale-251/freeze.json",
+      "logical_path": "writing/SKILL.md",
+      "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    },
+    {
+      "case_id": "cache-expiry-task-boundary-054",
+      "freeze_path": "reviews/cache-expiry-task-boundary-054/freeze.json",
+      "logical_path": "to-task/SKILL.md",
+      "sha256": "dd66cd5c8d5ee1d205e9d2fdd607c56de87fbe5521411c9d890233a1ce9cc0ea"
+    },
+    {
+      "case_id": "cache-expiry-task-boundary-054",
+      "freeze_path": "reviews/cache-expiry-task-boundary-054/freeze.json",
+      "logical_path": "workflow-cli/SKILL.md",
+      "sha256": "4bbc302def25430914db9836946b18bc52ea720967b39cf9d51d1738ea154023"
+    },
+    {
+      "case_id": "cache-expiry-task-boundary-054",
+      "freeze_path": "reviews/cache-expiry-task-boundary-054/freeze.json",
+      "logical_path": "workflow-cli/syntax.md",
+      "sha256": "ddf8ad43d8b357cca83695d795e1189522e66a85557eb6e04bce88b02c6c2624"
+    },
+    {
+      "case_id": "cache-expiry-task-boundary-054",
+      "freeze_path": "reviews/cache-expiry-task-boundary-054/freeze.json",
+      "logical_path": "writing/SKILL.md",
+      "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    },
+    {
+      "case_id": "cache-expiry-task-boundary-054",
+      "freeze_path": "reviews/cache-expiry-task-boundary-054/freeze.json",
+      "logical_path": "design-for-verification/SKILL.md",
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    },
+    {
+      "case_id": "decoder-capacity-rebuild-ledger-098",
+      "freeze_path": "reviews/decoder-capacity-rebuild-ledger-098/freeze.json",
+      "logical_path": "AGENTS.md",
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "case_id": "decoder-capacity-rebuild-ledger-098",
+      "freeze_path": "reviews/decoder-capacity-rebuild-ledger-098/freeze.json",
+      "logical_path": "writing/SKILL.md",
+      "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    },
+    {
+      "case_id": "decoder-capacity-rebuild-ledger-098",
+      "freeze_path": "reviews/decoder-capacity-rebuild-ledger-098/freeze.json",
+      "logical_path": "work-reduction/SKILL.md",
+      "sha256": "37024ea35df63da9a17b04b1908c5ba62c5f158663b3fe308aeca8772f81e374"
+    },
+    {
+      "case_id": "decoder-capacity-rebuild-ledger-098",
+      "freeze_path": "reviews/decoder-capacity-rebuild-ledger-098/freeze.json",
+      "logical_path": "work-reduction/references/lifecycle.md",
+      "sha256": "09f45f4d4dd392f86240cc31ade5cda8ed44cd0461e6b8a6b44109f5af71aa42"
     }
   ]
 }

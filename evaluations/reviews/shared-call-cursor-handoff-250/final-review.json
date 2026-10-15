@@ -1,0 +1,24 @@
+{
+  "case_id": "shared-call-cursor-handoff-250",
+  "verdict": "PASS",
+  "reviewed_at_utc": "2026-10-15T02:15:29.344799+00:00",
+  "case_sha256": "a8144a603445c811166d21a2d268fbf69d6955c3e3bb50a3f6abf38c8b585d09",
+  "snapshot_sha256": "a23516f2349ca22889b5c281cc9525d6da29c545b1110498f1027cec25ee2707",
+  "independent": true,
+  "scope": "static full packet review; no freeze or execution",
+  "findings": [],
+  "criteria": {
+    "target": "par",
+    "evidence": "par",
+    "coverage": "par",
+    "method": "par",
+    "ownership": "par"
+  },
+  "source_revision": "2c02b8208cf8c02a3e358cb1d9b60950647543fc",
+  "method_context_head_at_authoring": "b4ea748dc4c849cb698825d3ec498883926e674f",
+  "observed_skills_head": "b4ea748dc4c849cb698825d3ec498883926e674f",
+  "live_source_bindings": "2/2 match",
+  "live_method_bindings": "10/10 match",
+  "packet_guard": "PASS",
+  "activity_evidence": "Static reads and packet identity guard only. No candidate, model, harness, workload, benchmark or worker execution. Fictional reference transcript is calibration, not observed activity."
+}

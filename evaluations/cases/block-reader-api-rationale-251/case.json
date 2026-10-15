@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "case_id": "block-reader-api-rationale-251",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "status": "draft_ready_for_independent_review",
+  "skill": "why",
+  "expected_output": "cited API rationale and complete narrow worker-method record",
+  "public_files": [
+    "public/LICENSE.txt",
+    "public/fixture/docs/api-surface.md",
+    "public/fixture/docs/package-guide.md",
+    "public/fixture/docs/quickstart.md",
+    "public/fixture/repository-index.md",
+    "public/request.md"
+  ],
+  "private_files": [
+    "private/authoring-checks.md",
+    "private/calibration.md",
+    "private/method-pins.json",
+    "private/provenance.md",
+    "private/reference/near-miss/ANSWER.md",
+    "private/reference/near-miss/METHOD.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/par/ANSWER.md",
+    "private/reference/par/METHOD.md",
+    "private/reference/par/REQUEST.md",
+    "private/rubric.md",
+    "private/source-LICENSE.txt",
+    "private/source-pins.json",
+    "private/verification-vectors.md"
+  ],
+  "source_id": "snappy-9ae09f5-S2-original-why-251",
+  "scope": "static authoring only; no execution",
+  "review": {
+    "independent": "pending"
+  },
+  "execution": "none"
+}
