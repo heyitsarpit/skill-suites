@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "case_id": "inflight-equivalence-filter-work-096",
+  "verdict": "PASS",
+  "reviewer": "/root/dataset_pipeline/owner_performance/review_096",
+  "independent": true,
+  "reviewed_at_utc": "2026-10-15T02:06:07.813887+00:00",
+  "case_sha256": "169bbf2d71023e243d3c8cce64faaef2a1e5d32f6562856e460c3cf0d3ad7ae1",
+  "snapshot_sha256": "d6c9e903947725625a8cb03228670c11235d40da358a72a73ba563bed16eaf0a",
+  "findings": [],
+  "gates": {
+    "identity": "PASS",
+    "source_pin_license_notice": "PASS",
+    "fidelity": "PASS",
+    "solvability": "PASS",
+    "public_private_leakage": "PASS",
+    "fictional_evidence_honesty": "PASS",
+    "full_method_outputs": "PASS",
+    "cost_budget_lifetime": "PASS",
+    "five_noncompensating_dimensions": "PASS",
+    "public_entailment": "PASS",
+    "complete_par": "PASS",
+    "single_bug_near_miss": "PASS",
+    "valid_alternatives_vectors": "PASS",
+    "complete_exact_dual_anchor_calibration_map": "PASS"
+  },
+  "dimension_calibration": {
+    "par": {
+      "1": "par",
+      "2": "par",
+      "3": "par",
+      "4": "par",
+      "5": "par"
+    },
+    "near_miss": {
+      "1": "par",
+      "2": "below_par",
+      "3": "par",
+      "4": "par",
+      "5": "par"
+    }
+  },
+  "source_revision": "2c02b8208cf8c02a3e358cb1d9b60950647543fc",
+  "source_bindings": {
+    "singleflight/singleflight.go": "52545d8d1acb1288a8225eecc630156ae0e150d79b92178a45c44b11f977e803",
+    "LICENSE": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68"
+  },
+  "execution": "Static review only. No source/workload/candidate/model execution, trials or benchmarks. Read-only packet guard, source retrieval, hashes and arithmetic only.",
+  "report": "final-review.md"
+}

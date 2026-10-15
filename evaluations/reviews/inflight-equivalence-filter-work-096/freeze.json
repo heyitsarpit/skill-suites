@@ -1,0 +1,190 @@
+{
+  "case_id": "inflight-equivalence-filter-work-096",
+  "case_sha256": "169bbf2d71023e243d3c8cce64faaef2a1e5d32f6562856e460c3cf0d3ad7ae1",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1026,
+      "sha256": "63c95789dad74ddb8bb43f6d3a9f7e2cb44c733c4127656e98c20e92d9d1ee65"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 4209,
+      "sha256": "5a8eb880ad3ee390283eb6dbf5e69455c9645c115fb80df025331b4f387a5d0f"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 681,
+      "sha256": "fade74a3ab654ca58535784032f1d4b48278eb98460496e5d594eb1761837d14"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1064,
+      "sha256": "97af8033de7040c5916cd0adb8687511906f79a1df39b28d386e9dd7e7968ec7"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 5157,
+      "sha256": "2961b8eecd645bf7737e742e2c1995fdb1c3b4039ad254802637c2134e0938ed"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 4452,
+      "sha256": "d83b968e1f61bcbd3de3ea92b35a5364335aa76c1657ed73291e24dcdb32a432"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 5141,
+      "sha256": "31a35f00ef5edfb25d918a3835ccd77de386f13a762c0cc5f19e08d981c9b804"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 4452,
+      "sha256": "d83b968e1f61bcbd3de3ea92b35a5364335aa76c1657ed73291e24dcdb32a432"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1173,
+      "sha256": "9a40fe44a6f3873b04ec71816de410aa135e3f471afe6b31289ec4e6b7b949cb"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 10273,
+      "sha256": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 819,
+      "sha256": "43c3f27fec4bba31ff860220af4b8826dd2270ce0cae8053b2d5eeebb51957a1"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1071,
+      "sha256": "e930419898ba540e650774d91bbc5eafc3a3f99d1a8fa7511d18ec33652119c1"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 4452,
+      "sha256": "d83b968e1f61bcbd3de3ea92b35a5364335aa76c1657ed73291e24dcdb32a432"
+    }
+  ],
+  "created_at_utc": "2026-10-15T02:04:39.713765+00:00",
+  "schema_version": 1,
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "status": "approved_frozen",
+  "approval": "standing_user_approval_after_independent_pass",
+  "frozen_at_utc": "2026-10-15T02:06:44.326711+00:00",
+  "reviewed_at_utc": "2026-10-15T02:06:07.813887+00:00",
+  "independent_review": "PASS",
+  "case_metadata_status": "draft label retained as exact reviewed bytes; external freeze is promotion authority",
+  "authoring_execution": "none; static identity and arithmetic guards only",
+  "execution": "static packet/source/method/license guards only; no workload execution",
+  "source_id": "groupcache-2c02b82",
+  "source_commit": "2c02b8208cf8c02a3e358cb1d9b60950647543fc",
+  "method_snapshot": {
+    "files": [
+      {
+        "path": "skills/work-reduction/SKILL.md",
+        "bytes": 3279,
+        "sha256": "37024ea35df63da9a17b04b1908c5ba62c5f158663b3fe308aeca8772f81e374"
+      },
+      {
+        "path": "skills/work-reduction/references/lifecycle.md",
+        "bytes": 2246,
+        "sha256": "09f45f4d4dd392f86240cc31ade5cda8ed44cd0461e6b8a6b44109f5af71aa42"
+      },
+      {
+        "path": "skills/design-for-performance/SKILL.md",
+        "bytes": 4171,
+        "sha256": "0df602c3d539c5230cf9dadca1578fa956942ecfbf6ed5cd8de295a56c086299"
+      },
+      {
+        "path": "skills/optimize-software/SKILL.md",
+        "bytes": 4008,
+        "sha256": "8d7e32307befe32d0bc48e8b29f5be6a66d492ff5fe2b20dafb9d930a980cc16"
+      },
+      {
+        "path": "skills/keep-intent-aligned/SKILL.md",
+        "bytes": 3557,
+        "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+      },
+      {
+        "path": "skills/to-spec/SKILL.md",
+        "bytes": 3436,
+        "sha256": "62aa856e4ee49e3c9f5526c3d116b7c1fa82504a5f19832be79807e38368f7f4"
+      }
+    ]
+  },
+  "source_snapshot": {
+    "files": [
+      {
+        "path": "evaluation-sources/groupcache/singleflight/singleflight.go",
+        "bytes": 1682,
+        "sha256": "52545d8d1acb1288a8225eecc630156ae0e150d79b92178a45c44b11f977e803"
+      },
+      {
+        "path": "evaluation-sources/groupcache/LICENSE",
+        "bytes": 10273,
+        "sha256": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68"
+      }
+    ]
+  },
+  "authoring_guards": {
+    "files": [
+      {
+        "path": "skills/AGENTS.md",
+        "bytes": 3073,
+        "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+      },
+      {
+        "path": "skills/evaluations/BUILD.md",
+        "bytes": 4612,
+        "sha256": "cdea8d46832e20fa6027800983d9f2c34974420823715f19db1ca62ca807752a"
+      },
+      {
+        "path": "skills/evaluations/docs/authoring.md",
+        "bytes": 5052,
+        "sha256": "5232d21b275a8d725efcab19165f34f022a24cfe36206a8d864b201a987e21c1"
+      },
+      {
+        "path": "skills/evaluations/scripts/check-packet.py",
+        "bytes": 2272,
+        "sha256": "ff8a777ec46815b95f5141a1a601f6dbb8b31b8b5df914ed57d9b043ee1f9cfe"
+      }
+    ]
+  },
+  "review_binding": {
+    "snapshot": "snapshot.json",
+    "snapshot_file_sha256": "d6c9e903947725625a8cb03228670c11235d40da358a72a73ba563bed16eaf0a",
+    "review": "final-review.json",
+    "review_file_sha256": "fabfc8e541cc4978a68c589a1cb37f82907f2975f1c7f0e7e535ef27803ebbec",
+    "review_prose": "final-review.md",
+    "review_prose_sha256": "dc2fb568774e1349885d5235f8e95aaba61ef709b6b8223a72d303d30659ad1f"
+  },
+  "source_lock_registration": {
+    "status": "pending_central_registration",
+    "source_id": "groupcache-2c02b82",
+    "note": "Central writer owns groupcache registration; no global bytes changed."
+  },
+  "private_source_bindings": {
+    "files": [
+      {
+        "path": "skills/evaluations/cases/inflight-equivalence-filter-work-096/private/provenance.md",
+        "bytes": 1064,
+        "sha256": "97af8033de7040c5916cd0adb8687511906f79a1df39b28d386e9dd7e7968ec7"
+      },
+      {
+        "path": "skills/evaluations/cases/inflight-equivalence-filter-work-096/private/source-LICENSE.txt",
+        "bytes": 10273,
+        "sha256": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68"
+      },
+      {
+        "path": "skills/evaluations/cases/inflight-equivalence-filter-work-096/private/source-NOTICE.txt",
+        "bytes": 819,
+        "sha256": "43c3f27fec4bba31ff860220af4b8826dd2270ce0cae8053b2d5eeebb51957a1"
+      }
+    ]
+  }
+}

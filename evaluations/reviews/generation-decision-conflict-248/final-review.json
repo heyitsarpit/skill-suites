@@ -1,0 +1,48 @@
+{
+  "case_id": "generation-decision-conflict-248",
+  "reviewed_at_utc": "2026-10-14T23:15:14.677873+00:00",
+  "verdict": "PASS",
+  "scope": "fresh independent static authoring review; no freeze",
+  "case_sha256": "f45cbfb1d36cc0a4b95980659f54659ed037604d3fcb2ce2052f9bc77d93cf41",
+  "snapshot_sha256": "72bbcd5689f8b29c1f12dab3dd050bb871c7547492cf1c853ebe52c694cea3dc",
+  "gates": {
+    "fidelity": "PASS",
+    "solvability": "PASS",
+    "rubric": "PASS",
+    "leakage": "PASS",
+    "provenance_license": "PASS",
+    "packet_identity": "PASS"
+  },
+  "criteria": {
+    "1": "par",
+    "2": "par",
+    "3": "par",
+    "4": "par",
+    "5": "par"
+  },
+  "near_miss": {
+    "difference": "one ANSWER sentence silently reconciles incompatible retention bounds",
+    "criterion_2": "below_par",
+    "other_criteria": "unchanged"
+  },
+  "activity": "not executed; fictional private role records are not observed dispatch proof",
+  "source_revision": "a2190ebdf8e455b95a7138803d274ff5ed57ebcd",
+  "method_head": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "live_bindings": "all 13 source/method bindings match",
+  "findings": [],
+  "executed_checks": [
+    "read-only check-packet.py",
+    "SHA256 source/method and snapshot checks",
+    "static reference diff and citation spot-checks"
+  ],
+  "not_executed": [
+    "model",
+    "candidate",
+    "harness",
+    "workload",
+    "trials",
+    "benchmarks",
+    "worker dispatch"
+  ],
+  "guidance_note": "Current pinned authoring guidance matches. Evolving central guidance is review-time metadata; no future-current equivalence or freeze asserted."
+}

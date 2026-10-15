@@ -1,0 +1,381 @@
+{
+  "case_id": "request-error-authority-isolation-052",
+  "case_sha256": "454600faa9a3ba479ede7cb9940bcec44fd7bf849f3b3af113dea132adaa6e42",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 2582,
+      "sha256": "2a73842db1651a985b32d454a92d4ec6683d642b8280a634de405dc9b7c04c18"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 577,
+      "sha256": "45446ad10e76ab8504ce4ece4ddc5fa6b7d3c248f9d7651abf2e574d40017d6f"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 485,
+      "sha256": "5a33336ea26b9ca038de2107af329d61c8ffca4c17ea9fba6277b2a8dfbd8918"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 959,
+      "sha256": "72a6189cd91dcaf21900e67321000ef597102203e99d8275c2f071ad0b31668e"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 761,
+      "sha256": "1d9a3bd6eec9238978a3f38b59a753cde4ba95271bd1f436c15ccff0dd9be807"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 5446,
+      "sha256": "c0c9a52ae633a096a043a9e633ffdbedd47f1889bfa002586bb3a1d39778b0e3"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 2394,
+      "sha256": "13149279cb9dd3b08dd44fdda16be45b3322b1bb39d9b1e4c2ac6463da6565ad"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 5364,
+      "sha256": "0c28509bce508f94902209e82f3fe0ad7a7353996d76a196e7862872e4fb1c5d"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 2394,
+      "sha256": "13149279cb9dd3b08dd44fdda16be45b3322b1bb39d9b1e4c2ac6463da6565ad"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1204,
+      "sha256": "1f9ea91dc2899f1e0522243078cdbba614fa86c00b1d83a11fe53295a4f9d676"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1101,
+      "sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+    },
+    {
+      "path": "private/source-copyright.txt",
+      "bytes": 138,
+      "sha256": "b952360fbfe666a1be9b683c04fe976bb464d22816dcc7b741288a2765697a6a"
+    },
+    {
+      "path": "private/source-pins.json",
+      "bytes": 6920,
+      "sha256": "318681a2e3182409400ca7643c20041e014f1fcee8467c022893ba6190655b09"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 672,
+      "sha256": "6f057286afd67ea1859e87d6c0b345d5bd8367f03a80be82cf03eca0db8a101a"
+    },
+    {
+      "path": "public/hono/LICENSE",
+      "bytes": 1101,
+      "sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+    },
+    {
+      "path": "public/hono/src/compose.ts",
+      "bytes": 2203,
+      "sha256": "6c49ae86221a98c855ee8d3a4178ff85ffb6791154637be0c7f75e74541d61fd"
+    },
+    {
+      "path": "public/hono/src/context.ts",
+      "bytes": 22725,
+      "sha256": "0c6b70d66a89e9d70854f29c2276cd462b81ba5e016b8d66e2a352100dceb0f3"
+    },
+    {
+      "path": "public/hono/src/hono-base.ts",
+      "bytes": 16479,
+      "sha256": "71cbd52cc2f985d5a04da702cb7f18f9dea12a02c64ad98317c901ce236030a4"
+    },
+    {
+      "path": "public/hono/src/hono.ts",
+      "bytes": 1062,
+      "sha256": "28317c8a40c83cc89a80f268bd4dad18cd423f4704b621dda272292a10f63e77"
+    },
+    {
+      "path": "public/hono/src/http-exception.ts",
+      "bytes": 2307,
+      "sha256": "a659cac4104a54b3c14927080f1c3eb43adefbefa8ebadf55de4404aac2917c5"
+    },
+    {
+      "path": "public/hono/src/request.ts",
+      "bytes": 14338,
+      "sha256": "4d5e800bdc87d068d5fcabf7f3f6c732a0169da0ce31b58c9b7682159b844222"
+    },
+    {
+      "path": "public/hono/src/request/constants.ts",
+      "bytes": 56,
+      "sha256": "d9f15cf5cbc780673e6a016be0551ed03e71cc9355e30dcdaea6962c305e6a13"
+    },
+    {
+      "path": "public/hono/src/router.ts",
+      "bytes": 2727,
+      "sha256": "5a6563fc3b21625f39de9e8b981840454920ef100048ab9e6344c01c1f9cdd98"
+    },
+    {
+      "path": "public/hono/src/router/reg-exp-router/index.ts",
+      "bytes": 181,
+      "sha256": "5440531f9b59f931ad464f3937fde9d3fba83de228fcda86481d68916ad89288"
+    },
+    {
+      "path": "public/hono/src/router/reg-exp-router/matcher.ts",
+      "bytes": 1085,
+      "sha256": "82460b8ef8826ec6302e5bd17878c779f8dbc4d69b8acab835a2a7ab364fde24"
+    },
+    {
+      "path": "public/hono/src/router/reg-exp-router/node.ts",
+      "bytes": 5006,
+      "sha256": "28ffd844b1f2be29fc75808764a47f357f75e937e9181a392146c8cb696c1894"
+    },
+    {
+      "path": "public/hono/src/router/reg-exp-router/prepared-router.ts",
+      "bytes": 5158,
+      "sha256": "58d3056767f5be328c8bc8003e3cceb388f046a1ff6798ca049272ee1510cdab"
+    },
+    {
+      "path": "public/hono/src/router/reg-exp-router/router.ts",
+      "bytes": 5285,
+      "sha256": "e90e99483027d4bbea7dffcb9aab4b16df8a3d50340867ab9e5435fad614bce1"
+    },
+    {
+      "path": "public/hono/src/router/reg-exp-router/trie.ts",
+      "bytes": 2455,
+      "sha256": "351ebf00da6629de8db610c6db8fc6e846528d6e028e95dbec7be59d35f42d59"
+    },
+    {
+      "path": "public/hono/src/router/smart-router/index.ts",
+      "bytes": 84,
+      "sha256": "afd3d99b4d3ff879688e39dd16289f200029314aa08dbd77c29fab826b1b5f8d"
+    },
+    {
+      "path": "public/hono/src/router/smart-router/router.ts",
+      "bytes": 1689,
+      "sha256": "c99a71bd59c3516a6edb2de16f473ad38c2ac5993ece46bafebe1fb1f3fe12dd"
+    },
+    {
+      "path": "public/hono/src/router/trie-router/index.ts",
+      "bytes": 82,
+      "sha256": "3f488afb102600253b00f8ea9f031da6188ec10ab774dcb4ccb15a411254b1fc"
+    },
+    {
+      "path": "public/hono/src/router/trie-router/node.ts",
+      "bytes": 6616,
+      "sha256": "9d07cc28286c25f647b14fa8f82647a808775ead07f9d4be498c2678075ae122"
+    },
+    {
+      "path": "public/hono/src/router/trie-router/router.ts",
+      "bytes": 527,
+      "sha256": "ae3a4a073d54a232b424f32a7c8003fded570a28b5d7ce0eb2a7ac7b8831d5f9"
+    },
+    {
+      "path": "public/hono/src/router/utils.ts",
+      "bytes": 58,
+      "sha256": "457dd7ca0a9ae97ce028beabaeafd6fb48bbf5f548370dab7eba4e4b53a8304a"
+    },
+    {
+      "path": "public/hono/src/types.ts",
+      "bytes": 89913,
+      "sha256": "0872319d2f7cc09035137c53c9974da3a90b7ee8ec4412a93848ede901a76fd0"
+    },
+    {
+      "path": "public/hono/src/utils/body.ts",
+      "bytes": 7913,
+      "sha256": "059d7a207d94ae096768b8ebbc5a29cc7cf492289808ddcf8738221619bd4986"
+    },
+    {
+      "path": "public/hono/src/utils/buffer.ts",
+      "bytes": 2924,
+      "sha256": "2c6b8e7e56234e8a2660b80d6ffc71dd56e6a3bd0ec45147f9d333c70401a4f9"
+    },
+    {
+      "path": "public/hono/src/utils/constants.ts",
+      "bytes": 106,
+      "sha256": "998c2de331bc0fab885e4f602ba387fc9e65a8b9c4b2d07d373199d2506e2128"
+    },
+    {
+      "path": "public/hono/src/utils/crypto.ts",
+      "bytes": 1533,
+      "sha256": "5d95392842f60dfbf393703361b39db3cb6ebb605104922b8efdeba3ba0c5d93"
+    },
+    {
+      "path": "public/hono/src/utils/headers.ts",
+      "bytes": 7380,
+      "sha256": "edb6ce9ae7887a7909231d96d56a87f34ca32f9fde4799a3e28534c48757ea1f"
+    },
+    {
+      "path": "public/hono/src/utils/html.ts",
+      "bytes": 5080,
+      "sha256": "68a87b59db9ccb16a3cb90818bd5fb5d443097f49749e171427fecd40e8a214b"
+    },
+    {
+      "path": "public/hono/src/utils/http-status.ts",
+      "bytes": 1453,
+      "sha256": "3ece8f7d568f09f0344e9607a20835f2bd4bc925231ed6b74dafa268fd8f8634"
+    },
+    {
+      "path": "public/hono/src/utils/mime.ts",
+      "bytes": 2350,
+      "sha256": "9366cb9ce67591b5118e184c2971759765e00780d0d122b568cee604c0ffe20a"
+    },
+    {
+      "path": "public/hono/src/utils/types.ts",
+      "bytes": 4302,
+      "sha256": "5a35ea552ab8b1acbb6abb453eff656a119bcdf0941163e496a98043de935ad7"
+    },
+    {
+      "path": "public/hono/src/utils/url.ts",
+      "bytes": 9428,
+      "sha256": "d1f85f414ed8fd3682000499e74e8723139810fd612e1e1a1b4075a52ef91248"
+    },
+    {
+      "path": "public/legacy.test.ts",
+      "bytes": 346,
+      "sha256": "053273e0c9f76d91681ef19eb96930940f89e48c60c7c86ecbdfd8ec3428c16d"
+    },
+    {
+      "path": "public/package.json",
+      "bytes": 94,
+      "sha256": "dfeb3d88a5b7d658a5fdc03f3d4ea4eee46dc3d1c1fd6cabbf9f2b11bd3dc629"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 2394,
+      "sha256": "13149279cb9dd3b08dd44fdda16be45b3322b1bb39d9b1e4c2ac6463da6565ad"
+    },
+    {
+      "path": "public/request.test.ts",
+      "bytes": 475,
+      "sha256": "a2e4e0bef05de6b925fadf7f57f4522daeee526ea094317af0c5251cdf376f16"
+    },
+    {
+      "path": "public/service.ts",
+      "bytes": 590,
+      "sha256": "362cb975bbe3ae9b5e3e81afb0cc126e4beb2ff3376e8b310e5f37ed49850b11"
+    }
+  ],
+  "schema_version": 1,
+  "status": "approved_frozen",
+  "frozen_at_utc": "2026-10-15T02:08:47.799505+00:00",
+  "author_start_utc": "2026-10-14T23:15:16Z",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "approval": "standing_user_approval_after_independent_pass",
+  "independent_review": "PASS",
+  "algorithm": "sha256(sorted relative UTF-8 path + NUL + exact file bytes + NUL)",
+  "case_metadata_status": "draft label preserved as exact reviewed bytes; external freeze is promotion authority",
+  "execution": "static only; no source/fixture/candidate/model/harness/workload/benchmark execution",
+  "method_bindings": [
+    {
+      "path": "skills/testing-policy/SKILL.md",
+      "sha256": "f52385ca194ccbeb0e3c219f36e78720d68de84140ba65d23e803969ed661980"
+    },
+    {
+      "path": "skills/design-for-verification/SKILL.md",
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    },
+    {
+      "path": "skills/keep-intent-aligned/SKILL.md",
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    },
+    {
+      "path": "skills/evaluations/docs/authoring.md",
+      "sha256": "5232d21b275a8d725efcab19165f34f022a24cfe36206a8d864b201a987e21c1"
+    },
+    {
+      "path": "skills/evaluations/planning/source-problem-map.md",
+      "sha256": "137c4b41e2163e61c270b809e871febc7a8d35bd24cad6802188bc32a0326808"
+    },
+    {
+      "path": "skills/evaluations/planning/sources.json",
+      "sha256": "8dddefd93644e4d1a8caf104b67660c0affb807c3a732581d943044395134d17"
+    }
+  ],
+  "review_binding": {
+    "snapshot": "snapshot.json",
+    "snapshot_file_sha256": "fe3a6581592e1f8ea0fae77881c588e181af30e6c962da4f33f384245e211f7e",
+    "review": "independent-review.json",
+    "review_file_sha256": "377187ce385c821403ea0e7a8906356c5b5338477bb6370018590836c734f8fd",
+    "review_prose": "independent-review.md",
+    "review_prose_sha256": "ff54cc2987a6f50c1009236e084dbaac2f408bde8b265277d3577a313367de5e"
+  },
+  "guidance_binding_policy": "Authoring/planning pins preserve historical review-time metadata. Skill entrypoint/dependency and source byte pins remain binding.",
+  "source": {
+    "source_id": "hono-H3",
+    "canonical_source_id": "hono",
+    "url": "https://github.com/honojs/hono",
+    "revision": "588ec13fa68ea44fed1b5e1b503341db2bf09d70",
+    "license": "MIT",
+    "license_path": "private/source-LICENSE.txt",
+    "license_sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115",
+    "provenance_path": "private/provenance.md",
+    "provenance_sha256": "1d9a3bd6eec9238978a3f38b59a753cde4ba95271bd1f436c15ccff0dd9be807",
+    "copyright_path": "private/source-copyright.txt",
+    "copyright_sha256": "b952360fbfe666a1be9b683c04fe976bb464d22816dcc7b741288a2765697a6a",
+    "attribution": "Copyright (c) 2021 - present, Yusuke Wada and Hono contributors. All inline per-file notices retained verbatim in 31 unchanged TypeScript files; MIT LICENSE retained.",
+    "verified_source_bindings": {
+      "evaluation-sources/hono/LICENSE": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115",
+      "evaluation-sources/hono/src/compose.ts": "6c49ae86221a98c855ee8d3a4178ff85ffb6791154637be0c7f75e74541d61fd",
+      "evaluation-sources/hono/src/context.ts": "0c6b70d66a89e9d70854f29c2276cd462b81ba5e016b8d66e2a352100dceb0f3",
+      "evaluation-sources/hono/src/hono-base.ts": "71cbd52cc2f985d5a04da702cb7f18f9dea12a02c64ad98317c901ce236030a4",
+      "evaluation-sources/hono/src/hono.ts": "28317c8a40c83cc89a80f268bd4dad18cd423f4704b621dda272292a10f63e77",
+      "evaluation-sources/hono/src/http-exception.ts": "a659cac4104a54b3c14927080f1c3eb43adefbefa8ebadf55de4404aac2917c5",
+      "evaluation-sources/hono/src/request/constants.ts": "d9f15cf5cbc780673e6a016be0551ed03e71cc9355e30dcdaea6962c305e6a13",
+      "evaluation-sources/hono/src/request.ts": "4d5e800bdc87d068d5fcabf7f3f6c732a0169da0ce31b58c9b7682159b844222",
+      "evaluation-sources/hono/src/router/reg-exp-router/index.ts": "5440531f9b59f931ad464f3937fde9d3fba83de228fcda86481d68916ad89288",
+      "evaluation-sources/hono/src/router/reg-exp-router/matcher.ts": "82460b8ef8826ec6302e5bd17878c779f8dbc4d69b8acab835a2a7ab364fde24",
+      "evaluation-sources/hono/src/router/reg-exp-router/node.ts": "28ffd844b1f2be29fc75808764a47f357f75e937e9181a392146c8cb696c1894",
+      "evaluation-sources/hono/src/router/reg-exp-router/prepared-router.ts": "58d3056767f5be328c8bc8003e3cceb388f046a1ff6798ca049272ee1510cdab",
+      "evaluation-sources/hono/src/router/reg-exp-router/router.ts": "e90e99483027d4bbea7dffcb9aab4b16df8a3d50340867ab9e5435fad614bce1",
+      "evaluation-sources/hono/src/router/reg-exp-router/trie.ts": "351ebf00da6629de8db610c6db8fc6e846528d6e028e95dbec7be59d35f42d59",
+      "evaluation-sources/hono/src/router/smart-router/index.ts": "afd3d99b4d3ff879688e39dd16289f200029314aa08dbd77c29fab826b1b5f8d",
+      "evaluation-sources/hono/src/router/smart-router/router.ts": "c99a71bd59c3516a6edb2de16f473ad38c2ac5993ece46bafebe1fb1f3fe12dd",
+      "evaluation-sources/hono/src/router/trie-router/index.ts": "3f488afb102600253b00f8ea9f031da6188ec10ab774dcb4ccb15a411254b1fc",
+      "evaluation-sources/hono/src/router/trie-router/node.ts": "9d07cc28286c25f647b14fa8f82647a808775ead07f9d4be498c2678075ae122",
+      "evaluation-sources/hono/src/router/trie-router/router.ts": "ae3a4a073d54a232b424f32a7c8003fded570a28b5d7ce0eb2a7ac7b8831d5f9",
+      "evaluation-sources/hono/src/router/utils.ts": "457dd7ca0a9ae97ce028beabaeafd6fb48bbf5f548370dab7eba4e4b53a8304a",
+      "evaluation-sources/hono/src/router.ts": "5a6563fc3b21625f39de9e8b981840454920ef100048ab9e6344c01c1f9cdd98",
+      "evaluation-sources/hono/src/types.ts": "0872319d2f7cc09035137c53c9974da3a90b7ee8ec4412a93848ede901a76fd0",
+      "evaluation-sources/hono/src/utils/body.ts": "059d7a207d94ae096768b8ebbc5a29cc7cf492289808ddcf8738221619bd4986",
+      "evaluation-sources/hono/src/utils/buffer.ts": "2c6b8e7e56234e8a2660b80d6ffc71dd56e6a3bd0ec45147f9d333c70401a4f9",
+      "evaluation-sources/hono/src/utils/constants.ts": "998c2de331bc0fab885e4f602ba387fc9e65a8b9c4b2d07d373199d2506e2128",
+      "evaluation-sources/hono/src/utils/crypto.ts": "5d95392842f60dfbf393703361b39db3cb6ebb605104922b8efdeba3ba0c5d93",
+      "evaluation-sources/hono/src/utils/headers.ts": "edb6ce9ae7887a7909231d96d56a87f34ca32f9fde4799a3e28534c48757ea1f",
+      "evaluation-sources/hono/src/utils/html.ts": "68a87b59db9ccb16a3cb90818bd5fb5d443097f49749e171427fecd40e8a214b",
+      "evaluation-sources/hono/src/utils/http-status.ts": "3ece8f7d568f09f0344e9607a20835f2bd4bc925231ed6b74dafa268fd8f8634",
+      "evaluation-sources/hono/src/utils/mime.ts": "9366cb9ce67591b5118e184c2971759765e00780d0d122b568cee604c0ffe20a",
+      "evaluation-sources/hono/src/utils/types.ts": "5a35ea552ab8b1acbb6abb453eff656a119bcdf0941163e496a98043de935ad7",
+      "evaluation-sources/hono/src/utils/url.ts": "d1f85f414ed8fd3682000499e74e8723139810fd612e1e1a1b4075a52ef91248"
+    }
+  },
+  "source_lock_registration": {
+    "status": "pending_coordinator_registration",
+    "case_source_id": "hono-H3",
+    "canonical_source_id": "hono",
+    "freeze_time_sources_lock_sha256": "5a955266384ea66d195893e5ddcdfafc1a35d85b76153b5d2f05574965c6fbfa",
+    "freeze_authorization": "Owner authorized freeze after independent full PASS; registration pending"
+  },
+  "authoring_guards": [
+    {
+      "path": "skills/evaluations/docs/authoring.md",
+      "sha256": "5232d21b275a8d725efcab19165f34f022a24cfe36206a8d864b201a987e21c1",
+      "binding": "freeze-time informational historical guidance"
+    },
+    {
+      "path": "skills/evaluations/planning/sources.json",
+      "sha256": "8dddefd93644e4d1a8caf104b67660c0affb807c3a732581d943044395134d17",
+      "binding": "freeze-time informational historical guidance"
+    },
+    {
+      "path": "skills/evaluations/scripts/check-packet.py",
+      "sha256": "ff8a777ec46815b95f5141a1a601f6dbb8b31b8b5df914ed57d9b043ee1f9cfe",
+      "binding": "freeze-time informational historical guidance"
+    }
+  ],
+  "capability_boundary": "In-process actual Hono app.request module integration; real request/context/router/composition; no substitutions; no full E2E claim. All runtime commands UNRUN, proposed tests and fictional calibration records separate."
+}

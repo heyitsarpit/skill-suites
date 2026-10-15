@@ -1,0 +1,72 @@
+{
+  "case_id": "inflight-equivalence-filter-work-096",
+  "case_sha256": "169bbf2d71023e243d3c8cce64faaef2a1e5d32f6562856e460c3cf0d3ad7ae1",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1026,
+      "sha256": "63c95789dad74ddb8bb43f6d3a9f7e2cb44c733c4127656e98c20e92d9d1ee65"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 4209,
+      "sha256": "5a8eb880ad3ee390283eb6dbf5e69455c9645c115fb80df025331b4f387a5d0f"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 681,
+      "sha256": "fade74a3ab654ca58535784032f1d4b48278eb98460496e5d594eb1761837d14"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1064,
+      "sha256": "97af8033de7040c5916cd0adb8687511906f79a1df39b28d386e9dd7e7968ec7"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 5157,
+      "sha256": "2961b8eecd645bf7737e742e2c1995fdb1c3b4039ad254802637c2134e0938ed"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 4452,
+      "sha256": "d83b968e1f61bcbd3de3ea92b35a5364335aa76c1657ed73291e24dcdb32a432"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 5141,
+      "sha256": "31a35f00ef5edfb25d918a3835ccd77de386f13a762c0cc5f19e08d981c9b804"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 4452,
+      "sha256": "d83b968e1f61bcbd3de3ea92b35a5364335aa76c1657ed73291e24dcdb32a432"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1173,
+      "sha256": "9a40fe44a6f3873b04ec71816de410aa135e3f471afe6b31289ec4e6b7b949cb"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 10273,
+      "sha256": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 819,
+      "sha256": "43c3f27fec4bba31ff860220af4b8826dd2270ce0cae8053b2d5eeebb51957a1"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1071,
+      "sha256": "e930419898ba540e650774d91bbc5eafc3a3f99d1a8fa7511d18ec33652119c1"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 4452,
+      "sha256": "d83b968e1f61bcbd3de3ea92b35a5364335aa76c1657ed73291e24dcdb32a432"
+    }
+  ],
+  "created_at_utc": "2026-10-15T02:04:39.713765+00:00"
+}

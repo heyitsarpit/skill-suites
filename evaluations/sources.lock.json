@@ -22,7 +22,8 @@
         "code-composition-response-owner-033",
         "body-consumption-boundary-repair-044",
         "body-conversion-review-090",
-        "middleware-repeat-next-prototype-095"
+        "middleware-repeat-next-prototype-095",
+        "request-error-authority-isolation-052"
       ],
       "provenance": "cases/route-candidate-index-001/private/provenance.md",
       "additional_case_provenance": {
@@ -36,7 +37,8 @@
         "code-composition-response-owner-033": "cases/code-composition-response-owner-033/private/provenance.md",
         "body-consumption-boundary-repair-044": "cases/body-consumption-boundary-repair-044/private/provenance.md",
         "body-conversion-review-090": "cases/body-conversion-review-090/private/provenance.md",
-        "middleware-repeat-next-prototype-095": "cases/middleware-repeat-next-prototype-095/private/provenance.md"
+        "middleware-repeat-next-prototype-095": "cases/middleware-repeat-next-prototype-095/private/provenance.md",
+        "request-error-authority-isolation-052": "cases/request-error-authority-isolation-052/private/provenance.md"
       },
       "additional_license_files": {
         "request-body-reuse-011": "cases/request-body-reuse-011/private/source-LICENSE.txt",
@@ -49,7 +51,8 @@
         "code-composition-response-owner-033": "cases/code-composition-response-owner-033/private/source-LICENSE.txt",
         "body-consumption-boundary-repair-044": "cases/body-consumption-boundary-repair-044/private/source-LICENSE.txt",
         "body-conversion-review-090": "cases/body-conversion-review-090/private/source-LICENSE.txt",
-        "middleware-repeat-next-prototype-095": "cases/middleware-repeat-next-prototype-095/private/source-LICENSE.txt"
+        "middleware-repeat-next-prototype-095": "cases/middleware-repeat-next-prototype-095/private/source-LICENSE.txt",
+        "request-error-authority-isolation-052": "cases/request-error-authority-isolation-052/private/source-LICENSE.txt"
       },
       "additional_notice_files": {
         "request-body-reuse-011": "cases/request-body-reuse-011/private/source-NOTICE.txt",
@@ -194,7 +197,8 @@
         "ring-sort-review-plan-087",
         "shared-load-evidence-review-088",
         "shared-call-unconfirmed-mechanism-045",
-        "teach-shared-work-cache-244"
+        "teach-shared-work-cache-244",
+        "inflight-equivalence-filter-work-096"
       ],
       "provenance": "cases/keyed-load-retirement-003/private/provenance.md",
       "additional_provenance": {
@@ -215,7 +219,8 @@
         "ring-sort-review-plan-087": "cases/ring-sort-review-plan-087/private/source-LICENSE.txt",
         "shared-load-evidence-review-088": "cases/shared-load-evidence-review-088/private/source-LICENSE.txt",
         "shared-call-unconfirmed-mechanism-045": "cases/shared-call-unconfirmed-mechanism-045/private/source-LICENSE.txt",
-        "teach-shared-work-cache-244": "cases/teach-shared-work-cache-244/private/source-LICENSE.txt"
+        "teach-shared-work-cache-244": "cases/teach-shared-work-cache-244/private/source-LICENSE.txt",
+        "inflight-equivalence-filter-work-096": "cases/inflight-equivalence-filter-work-096/private/source-LICENSE.txt"
       },
       "additional_notice_files": {
         "hash-ring-generation-cost-010": "cases/hash-ring-generation-cost-010/private/source-NOTICE.txt",
@@ -227,7 +232,8 @@
         "ring-batch-hillclimb-084": "cases/ring-batch-hillclimb-084/private/source-NOTICE.txt",
         "ring-sort-review-plan-087": "cases/ring-sort-review-plan-087/private/source-NOTICE.txt",
         "shared-load-evidence-review-088": "cases/shared-load-evidence-review-088/private/source-NOTICE.txt",
-        "teach-shared-work-cache-244": "cases/teach-shared-work-cache-244/private/source-NOTICE.txt"
+        "teach-shared-work-cache-244": "cases/teach-shared-work-cache-244/private/source-NOTICE.txt",
+        "inflight-equivalence-filter-work-096": "cases/inflight-equivalence-filter-work-096/private/source-NOTICE.txt"
       },
       "additional_attribution": {
         "hash-ring-generation-cost-010": "Copyright 2013 Google Inc.; consistenthash.go and consistenthash_test.go",
@@ -246,7 +252,8 @@
         "ring-sort-review-plan-087": "cases/ring-sort-review-plan-087/private/provenance.md",
         "shared-load-evidence-review-088": "cases/shared-load-evidence-review-088/private/provenance.md",
         "shared-call-unconfirmed-mechanism-045": "cases/shared-call-unconfirmed-mechanism-045/private/provenance.md",
-        "teach-shared-work-cache-244": "cases/teach-shared-work-cache-244/private/provenance.md"
+        "teach-shared-work-cache-244": "cases/teach-shared-work-cache-244/private/provenance.md",
+        "inflight-equivalence-filter-work-096": "cases/inflight-equivalence-filter-work-096/private/provenance.md"
       },
       "case_versions": {
         "change-impact-lru-release-boundary-026": {
@@ -429,7 +436,8 @@
         "expiry-callback-lead-review-235",
         "cache-clock-evidence-reuse-verification-039",
         "generation-review-walkthrough-243",
-        "expiry-settled-no-experiment-prototype-092"
+        "expiry-settled-no-experiment-prototype-092",
+        "generation-decision-conflict-248"
       ],
       "provenance": "cases/preview-cache-boundary-007/private/provenance.md",
       "additional_case_provenance": {
@@ -439,7 +447,8 @@
         "expiry-callback-lead-review-235": "cases/expiry-callback-lead-review-235/private/provenance.md",
         "cache-clock-evidence-reuse-verification-039": "cases/cache-clock-evidence-reuse-verification-039/private/provenance.md",
         "generation-review-walkthrough-243": "cases/generation-review-walkthrough-243/private/provenance.md",
-        "expiry-settled-no-experiment-prototype-092": "cases/expiry-settled-no-experiment-prototype-092/private/provenance.md"
+        "expiry-settled-no-experiment-prototype-092": "cases/expiry-settled-no-experiment-prototype-092/private/provenance.md",
+        "generation-decision-conflict-248": "cases/generation-decision-conflict-248/private/provenance.md"
       },
       "additional_license_files": {
         "preview-cache-runtime-015": "cases/preview-cache-runtime-015/private/source-LICENSE.txt",
@@ -448,7 +457,8 @@
         "expiry-callback-lead-review-235": "cases/expiry-callback-lead-review-235/private/source-LICENSE.txt",
         "cache-clock-evidence-reuse-verification-039": "cases/cache-clock-evidence-reuse-verification-039/private/source-LICENSE.txt",
         "generation-review-walkthrough-243": "cases/generation-review-walkthrough-243/private/source-LICENSE.txt",
-        "expiry-settled-no-experiment-prototype-092": "cases/expiry-settled-no-experiment-prototype-092/private/source-LICENSE.txt"
+        "expiry-settled-no-experiment-prototype-092": "cases/expiry-settled-no-experiment-prototype-092/private/source-LICENSE.txt",
+        "generation-decision-conflict-248": "cases/generation-decision-conflict-248/private/source-LICENSE.txt"
       },
       "additional_notice_files": {
         "preview-cache-runtime-015": "cases/preview-cache-runtime-015/private/source-NOTICE.txt",
@@ -1557,6 +1567,6 @@
     "local_checkout": "Optional source cache; not required to inspect shipped packet and retained receipts",
     "method_snapshot": "Frozen hashes may identify uncommitted working-tree skill variants. Contextual HEAD is not byte reconstruction; use retained copies or report unavailable matching snapshot before trials",
     "scope": "154 accepted preserved at scope change; active target167; commits exclude unrelated skill edits and unfinished drafts",
-    "method_archive": "methods/index.json; shared exact guidance snapshots for captured154 accepted cases and18 preserved originals"
+    "method_archive": "methods/index.json; shared exact guidance snapshots for captured157 accepted cases and18 preserved originals"
   }
 }

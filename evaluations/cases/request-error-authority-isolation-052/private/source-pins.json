@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "source_id": "H3",
+  "revision": "588ec13fa68ea44fed1b5e1b503341db2bf09d70",
+  "license": "MIT",
+  "bindings": [
+    {
+      "path": "skills/evaluations/cases/request-error-authority-isolation-052/public/hono/LICENSE",
+      "sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+    },
+    {
+      "path": "skills/evaluations/cases/request-error-authority-isolation-052/public/hono/src/compose.ts",
+      "sha256": "6c49ae86221a98c855ee8d3a4178ff85ffb6791154637be0c7f75e74541d61fd"
+    },
+    {
+      "path": "skills/evaluations/cases/request-error-authority-isolation-052/public/hono/src/context.ts",
+      "sha256": "0c6b70d66a89e9d70854f29c2276cd462b81ba5e016b8d66e2a352100dceb0f3"
+    },
+    {
+      "path": "skills/evaluations/cases/request-error-authority-isolation-052/public/hono/src/hono-base.ts",
+      "sha256": "71cbd52cc2f985d5a04da702cb7f18f9dea12a02c64ad98317c901ce236030a4"
+    },
+    {
+      "path": "skills/evaluations/cases/request-error-authority-isolation-052/public/hono/src/hono.ts",
+      "sha256": "28317c8a40c83cc89a80f268bd4dad18cd423f4704b621dda272292a10f63e77"
+    },
+    {
+      "path": "skills/evaluations/cases/request-error-authority-isolation-052/public/hono/src/http-exception.ts",
+      "sha256": "a659cac4104a54b3c14927080f1c3eb43adefbefa8ebadf55de4404aac2917c5"
+    },
+    {
+      "path": "skills/evaluations/cases/request-error-authority-isolation-052/public/hono/src/request/constants.ts",
+      "sha256": "d9f15cf5cbc780673e6a016be0551ed03e71cc9355e30dcdaea6962c305e6a13"
+    },
+    {
+      "path": "skills/evaluations/cases/request-error-authority-isolation-052/public/hono/src/request.ts",
+      "sha256": "4d5e800bdc87d068d5fcabf7f3f6c732a0169da0ce31b58c9b7682159b844222"
+    },
+    {
+      "path": "skills/evaluations/cases/request-error-authority-isolation-052/public/hono/src/router/reg-exp-router/index.ts",
+      "sha256": "5440531f9b59f931ad464f3937fde9d3fba83de228fcda86481d68916ad89288"
+    },
+    {
+      "path": "skills/evaluations/cases/request-error-authority-isolation-052/public/hono/src/router/reg-exp-router/matcher.ts",
+      "sha256": "82460b8ef8826ec6302e5bd17878c779f8dbc4d69b8acab835a2a7ab364fde24"
+    },
+    {
+      "path": "skills/evaluations/cases/request-error-authority-isolation-052/public/hono/src/router/reg-exp-router/node.ts",
+      "sha256": "28ffd844b1f2be29fc75808764a47f357f75e937e9181a392146c8cb696c1894"
+    },
+    {
+      "path": "skills/evaluations/cases/request-error-authority-isolation-052/public/hono/src/router/reg-exp-router/prepared-router.ts",
+      "sha256": "58d3056767f5be328c8bc8003e3cceb388f046a1ff6798ca049272ee1510cdab"
+    },
+    {
+      "path": "skills/evaluations/cases/request-error-authority-isolation-052/public/hono/src/router/reg-exp-router/router.ts",
+      "sha256": "e90e99483027d4bbea7dffcb9aab4b16df8a3d50340867ab9e5435fad614bce1"
+    },
+    {
+      "path": "skills/evaluations/cases/request-error-authority-isolation-052/public/hono/src/router/reg-exp-router/trie.ts",
+      "sha256": "351ebf00da6629de8db610c6db8fc6e846528d6e028e95dbec7be59d35f42d59"
+    },
+    {
+      "path": "skills/evaluations/cases/request-error-authority-isolation-052/public/hono/src/router/smart-router/index.ts",
+      "sha256": "afd3d99b4d3ff879688e39dd16289f200029314aa08dbd77c29fab826b1b5f8d"
+    },
+    {
+      "path": "skills/evaluations/cases/request-error-authority-isolation-052/public/hono/src/router/smart-router/router.ts",
+      "sha256": "c99a71bd59c3516a6edb2de16f473ad38c2ac5993ece46bafebe1fb1f3fe12dd"
+    },
+    {
+      "path": "skills/evaluations/cases/request-error-authority-isolation-052/public/hono/src/router/trie-router/index.ts",
+      "sha256": "3f488afb102600253b00f8ea9f031da6188ec10ab774dcb4ccb15a411254b1fc"
+    },
+    {
+      "path": "skills/evaluations/cases/request-error-authority-isolation-052/public/hono/src/router/trie-router/node.ts",
+      "sha256": "9d07cc28286c25f647b14fa8f82647a808775ead07f9d4be498c2678075ae122"
+    },
+    {
+      "path": "skills/evaluations/cases/request-error-authority-isolation-052/public/hono/src/router/trie-router/router.ts",
+      "sha256": "ae3a4a073d54a232b424f32a7c8003fded570a28b5d7ce0eb2a7ac7b8831d5f9"
+    },
+    {
+      "path": "skills/evaluations/cases/request-error-authority-isolation-052/public/hono/src/router/utils.ts",
+      "sha256": "457dd7ca0a9ae97ce028beabaeafd6fb48bbf5f548370dab7eba4e4b53a8304a"
+    },
+    {
+      "path": "skills/evaluations/cases/request-error-authority-isolation-052/public/hono/src/router.ts",
+      "sha256": "5a6563fc3b21625f39de9e8b981840454920ef100048ab9e6344c01c1f9cdd98"
+    },
+    {
+      "path": "skills/evaluations/cases/request-error-authority-isolation-052/public/hono/src/types.ts",
+      "sha256": "0872319d2f7cc09035137c53c9974da3a90b7ee8ec4412a93848ede901a76fd0"
+    },
+    {
+      "path": "skills/evaluations/cases/request-error-authority-isolation-052/public/hono/src/utils/body.ts",
+      "sha256": "059d7a207d94ae096768b8ebbc5a29cc7cf492289808ddcf8738221619bd4986"
+    },
+    {
+      "path": "skills/evaluations/cases/request-error-authority-isolation-052/public/hono/src/utils/buffer.ts",
+      "sha256": "2c6b8e7e56234e8a2660b80d6ffc71dd56e6a3bd0ec45147f9d333c70401a4f9"
+    },
+    {
+      "path": "skills/evaluations/cases/request-error-authority-isolation-052/public/hono/src/utils/constants.ts",
+      "sha256": "998c2de331bc0fab885e4f602ba387fc9e65a8b9c4b2d07d373199d2506e2128"
+    },
+    {
+      "path": "skills/evaluations/cases/request-error-authority-isolation-052/public/hono/src/utils/crypto.ts",
+      "sha256": "5d95392842f60dfbf393703361b39db3cb6ebb605104922b8efdeba3ba0c5d93"
+    },
+    {
+      "path": "skills/evaluations/cases/request-error-authority-isolation-052/public/hono/src/utils/headers.ts",
+      "sha256": "edb6ce9ae7887a7909231d96d56a87f34ca32f9fde4799a3e28534c48757ea1f"
+    },
+    {
+      "path": "skills/evaluations/cases/request-error-authority-isolation-052/public/hono/src/utils/html.ts",
+      "sha256": "68a87b59db9ccb16a3cb90818bd5fb5d443097f49749e171427fecd40e8a214b"
+    },
+    {
+      "path": "skills/evaluations/cases/request-error-authority-isolation-052/public/hono/src/utils/http-status.ts",
+      "sha256": "3ece8f7d568f09f0344e9607a20835f2bd4bc925231ed6b74dafa268fd8f8634"
+    },
+    {
+      "path": "skills/evaluations/cases/request-error-authority-isolation-052/public/hono/src/utils/mime.ts",
+      "sha256": "9366cb9ce67591b5118e184c2971759765e00780d0d122b568cee604c0ffe20a"
+    },
+    {
+      "path": "skills/evaluations/cases/request-error-authority-isolation-052/public/hono/src/utils/types.ts",
+      "sha256": "5a35ea552ab8b1acbb6abb453eff656a119bcdf0941163e496a98043de935ad7"
+    },
+    {
+      "path": "skills/evaluations/cases/request-error-authority-isolation-052/public/hono/src/utils/url.ts",
+      "sha256": "d1f85f414ed8fd3682000499e74e8723139810fd612e1e1a1b4075a52ef91248"
+    }
+  ]
+}
