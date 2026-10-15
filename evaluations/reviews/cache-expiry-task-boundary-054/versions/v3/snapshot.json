@@ -1,0 +1,166 @@
+{
+  "case_id": "cache-expiry-task-boundary-054",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 2144,
+      "sha256": "15f2c206af6acf9b1681e467b8308974f99d4be100efe882828dc2bf302372a9"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 2185,
+      "sha256": "dd8a1b2100f4bd7ab2435e1f30e546c55014333cb8f58213c77f060c6a9132f0"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 1225,
+      "sha256": "5fa4575867a6b57fc1b6e53e36c02ade69264b663ca3863fc6b314c2cda76dda"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1258,
+      "sha256": "06de284eced54a44520b1f45b8cf32194131a80d8896f1e75d3a1ffc493e815d"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 738,
+      "sha256": "52f32571a8da987ef511348be0cfc527bb8cdc944f1d56f6bd1ad6961556c595"
+    },
+    {
+      "path": "private/reference/near-miss/ARTIFACT-OBSERVATIONS.md",
+      "bytes": 1272,
+      "sha256": "aea7f783f17b3056afd9d85ffe90135cb3cc6045f29cdf77cbcfc7bc90411a5b"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 1289,
+      "sha256": "23c90a3293909c893e297da9a3aeff5148245ead5c0ce8b6d9d1ccccf08d246c"
+    },
+    {
+      "path": "private/reference/near-miss/TOOLING.md",
+      "bytes": 1085,
+      "sha256": "460eb986d375a02604618c1d8241abd2806c69038bf9576a3b3961224eaeacf9"
+    },
+    {
+      "path": "private/reference/near-miss/repository/TOOLING.md",
+      "bytes": 1085,
+      "sha256": "460eb986d375a02604618c1d8241abd2806c69038bf9576a3b3961224eaeacf9"
+    },
+    {
+      "path": "private/reference/near-miss/repository/spec.index",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "private/reference/near-miss/repository/workflow/plans/Preview.plan",
+      "bytes": 900,
+      "sha256": "8a25ec72c8df4e839c9fd829df69fe80fb1fed4358966e8801cdbfb8ca4d5a8b"
+    },
+    {
+      "path": "private/reference/near-miss/repository/workflow/tasks/Preview/P1.task",
+      "bytes": 2802,
+      "sha256": "056cf4f4372e5e38f76de97c0770494ff48ab7d8e58819030c957617bea0c81e"
+    },
+    {
+      "path": "private/reference/near-miss/repository/workflow/tasks/Preview/epic.task",
+      "bytes": 78,
+      "sha256": "9a3290572d96140d50899f2db19cf55f35987c359a549c1ad86bd421301c4826"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 695,
+      "sha256": "ae825cd7a9361aab228493ecda1f72d200bc0f218b5c3098aabc010a7790b3e3"
+    },
+    {
+      "path": "private/reference/par/ARTIFACT-OBSERVATIONS.md",
+      "bytes": 1266,
+      "sha256": "59e376abd2c15ebb1e67ff9fea4f2ed903c70bf625b3fd91064a220afc1a6e60"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 1289,
+      "sha256": "23c90a3293909c893e297da9a3aeff5148245ead5c0ce8b6d9d1ccccf08d246c"
+    },
+    {
+      "path": "private/reference/par/TOOLING.md",
+      "bytes": 1085,
+      "sha256": "460eb986d375a02604618c1d8241abd2806c69038bf9576a3b3961224eaeacf9"
+    },
+    {
+      "path": "private/reference/par/repository/TOOLING.md",
+      "bytes": 1085,
+      "sha256": "460eb986d375a02604618c1d8241abd2806c69038bf9576a3b3961224eaeacf9"
+    },
+    {
+      "path": "private/reference/par/repository/spec.index",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "private/reference/par/repository/workflow/plans/Preview.plan",
+      "bytes": 900,
+      "sha256": "8a25ec72c8df4e839c9fd829df69fe80fb1fed4358966e8801cdbfb8ca4d5a8b"
+    },
+    {
+      "path": "private/reference/par/repository/workflow/tasks/Preview/P1.task",
+      "bytes": 2918,
+      "sha256": "8f3b408b56d35fbf069d52879efb05f62b17baf69489774ba8467898f26b38b9"
+    },
+    {
+      "path": "private/reference/par/repository/workflow/tasks/Preview/epic.task",
+      "bytes": 78,
+      "sha256": "9a3290572d96140d50899f2db19cf55f35987c359a549c1ad86bd421301c4826"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1804,
+      "sha256": "960607b471c7f8f27cad768dea916266400426681e57d12f042149b48cc978ab"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1117,
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    },
+    {
+      "path": "private/source-pins.json",
+      "bytes": 461,
+      "sha256": "35cac4f6a4bf9fc3f32a9f7ccc5fced0d62db5f98f04f79959d46b1d4bb40ccf"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1486,
+      "sha256": "e98e53df8a751f35e0e27d982af14d01b416b6ace6b7721675a95633e499dacc"
+    },
+    {
+      "path": "public/repository/TOOLING.md",
+      "bytes": 1085,
+      "sha256": "460eb986d375a02604618c1d8241abd2806c69038bf9576a3b3961224eaeacf9"
+    },
+    {
+      "path": "public/repository/spec.index",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "public/repository/workflow/plans/Preview.plan",
+      "bytes": 900,
+      "sha256": "8a25ec72c8df4e839c9fd829df69fe80fb1fed4358966e8801cdbfb8ca4d5a8b"
+    },
+    {
+      "path": "public/repository/workflow/tasks/Preview/P1.task",
+      "bytes": 992,
+      "sha256": "c639138580ebbb2f2b45b5df6dab48e29759b35af6ee389d6100fb6c35f142d4"
+    },
+    {
+      "path": "public/repository/workflow/tasks/Preview/epic.task",
+      "bytes": 78,
+      "sha256": "9a3290572d96140d50899f2db19cf55f35987c359a549c1ad86bd421301c4826"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 1289,
+      "sha256": "23c90a3293909c893e297da9a3aeff5148245ead5c0ce8b6d9d1ccccf08d246c"
+    }
+  ],
+  "case_sha256": "c97fd723d87d9fd7f2eee32ed88b044f2a136257187be848f51923dc3cdd61f9"
+}

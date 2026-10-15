@@ -30,14 +30,14 @@
       "id_end": 69,
       "current": "to-task",
       "owner": "/root/luna_engineering",
-      "status": "active",
-      "current_case": "queue-clear-adoption-053",
-      "author": "/root/dataset_pipeline/owner_engineering/author_053",
-      "stage": "independent_review",
+      "status": "complete",
+      "current_case": null,
+      "author": "/root/luna_engineering",
+      "stage": "accepted_registered",
       "author_start_utc": "2026-10-14 23:10:06 UTC",
-      "last_frozen_case": "cache-expiry-task-boundary-054",
-      "last_frozen_utc": "2026-10-15T02:40:29Z",
-      "reviewer": "/root/dataset_pipeline/owner_engineering/review_053",
+      "last_frozen_case": "adapter-first-publish-task-boundary-056",
+      "last_frozen_utc": "2026-10-15T03:09:38Z",
+      "reviewer": "/root/luna_engineering/review_056",
       "case_suffix_reserved": 53,
       "last_version_case": "change-impact-lru-release-boundary-026",
       "last_version": 2,
@@ -133,15 +133,15 @@
       "id_end": 119,
       "current": "work-reduction",
       "owner": "/root/luna_performance",
-      "status": "active",
+      "status": "complete",
       "current_case": null,
-      "author": "/root/dataset_pipeline/owner_performance/author_098",
-      "stage": "authoring",
-      "reviewer": null,
+      "author": "/root/luna_performance/author_099_luna",
+      "stage": "accepted_registered",
+      "reviewer": "/root/luna_performance/reviewer_099_luna",
       "author_start_utc": "2026-10-14 19:39:09 UTC",
       "ready_utc": "2026-10-14T22:54:12Z",
-      "last_frozen_case": "decoder-capacity-rebuild-ledger-098",
-      "last_frozen_utc": "2026-10-15T02:41:44Z",
+      "last_frozen_case": "generation-cache-recency-cost-099",
+      "last_frozen_utc": "2026-10-15T03:03:29Z",
       "case_suffix_reserved": 98,
       "current_case_version": 1,
       "coverage_proposals": {
@@ -394,12 +394,12 @@
       "id_end": 269,
       "current": "why",
       "owner": "/root/luna_communication",
-      "status": "active",
-      "current_case": "shared-call-cursor-handoff-250",
-      "author": "/root/dataset_pipeline/owner_communication/author_250",
-      "stage": "independent_review",
+      "status": "complete",
+      "current_case": null,
+      "author": "/root/luna_communication",
+      "stage": "accepted_registered",
       "author_start_utc": "2026-10-14 19:37:30 UTC",
-      "reviewer": "/root/dataset_pipeline/owner_communication/reviewer_250",
+      "reviewer": "/root/luna_communication/review_why_251",
       "ready_utc": "2026-10-14T22:54:13.887648+00:00",
       "last_frozen_case": "block-reader-api-rationale-251",
       "last_frozen_utc": "2026-10-15T02:34:48.550083+00:00",
@@ -484,7 +484,7 @@
   "five_owner_baseline_utc": "2026-10-14 19:38:54 UTC",
   "five_owner_baseline_frozen": 19,
   "transition_case_excluded_from_parallel_throughput": true,
-  "accepted_frozen": 164,
+  "accepted_frozen": 167,
   "parallel_accepted": [
     {
       "case_id": "paired-reference-ownership-120",
@@ -1356,6 +1356,12 @@
       "skill": "work-reduction",
       "lane": "performance",
       "frozen_utc": "2026-10-15T02:41:44Z"
+    },
+    {
+      "case_id": "decoder-reuse-contract-handoff-055",
+      "skill": "to-task",
+      "lane": "engineering",
+      "frozen_utc": "2026-10-15T02:52:46Z"
     }
   ],
   "throughput_observation": {
@@ -2069,6 +2075,24 @@
       "review_path": "docs/testing-policy-variety.md",
       "claim": "Five distinct static core cases; no material repair;052 component-sort false alarm resolved by canonical string sort"
     },
+    "to-task": {
+      "status": "bounded_pass_no_core_gaps",
+      "auditor": "/root/luna_engineering/audit_to_task_set",
+      "scope": "Read-only five-case cross-case audit; no individual regrade or artifact CLI/product checks",
+      "selected_cases": [
+        "audit-task-frontier-008",
+        "queue-clear-adoption-053",
+        "cache-expiry-task-boundary-054",
+        "decoder-reuse-contract-handoff-055",
+        "adapter-first-publish-task-boundary-056"
+      ],
+      "review_json": "reviews/sets/to-task-fivecase-audit.json",
+      "review_json_sha256": "d10a67de9b4247ea9bed52352da18de7b2d0e9bc16b573864b859d168be60b3f",
+      "review_prose": "reviews/sets/to-task-fivecase-audit.md",
+      "review_prose_sha256": "575ac9ebcbaec658d6ec2f2f3de924aa232d13ece489d2a5438a45ba31948af4",
+      "claim": "Bounded static set PASS; no material gap or additional case. No runtime or product proof is established.",
+      "registration_status": "All five cases centrally registered; current accepted count 167."
+    },
     "why": {
       "status": "bounded_pass_optional_branch_uncovered",
       "auditor": "/root/luna_communication/audit_why_set_247_251",
@@ -2085,7 +2109,14 @@
       "review_prose": "reviews/sets/why-variety.md",
       "review_prose_sha256": "1f030b99dab6b2ca4ca27273e83b3a326776ff2061e410462bd250ff94812fa4",
       "claim": "Bounded static set PASS; the optional positive authorized remote-source consultation branch is uncovered. No observed activity, runtime or model proof is established.",
-      "registration_status": "Cases 250 and 251 now centrally registered at accepted count 164."
+      "registration_status": "Cases 250 and 251 centrally registered; current accepted count 167."
+    },
+    "work-reduction": {
+      "auditor": "/root/luna_performance/audit_work_reduction_five_luna",
+      "claim": "Bounded static core coverage; no material gap or successor; no runtime or measured-performance proof",
+      "review_path": "reviews/sets/work-reduction-variety.json",
+      "review_json_sha256": "968cd45848fa4d4d36c78aab575d00ecff5417eebdf61e89e7fbc4e4af7153d5",
+      "status": "bounded_pass_no_core_gaps"
     }
   },
   "repair_queues": {
@@ -2217,7 +2248,7 @@
     "work-reduction",
     "why"
   ],
-  "active_remaining": 3,
+  "active_remaining": 0,
   "commit_owner": "/root/luna_committer",
   "trials_authorized": false,
   "commits_authorized": true,

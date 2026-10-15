@@ -1,0 +1,78 @@
+{
+  "case_id": "concurrency-versus-rate-teach-242",
+  "case_version": 2,
+  "captured_utc": "2026-10-15T08:28:04.111700+00:00",
+  "case_sha256": "48c7ab695ec7af9b1f289a0a475a68107e7408741e906c9bdb6691f62edc45fa",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 992,
+      "sha256": "3b48574c5c171a915be49dfcd69c11f6ff887459752ad514dc0b60be0d198840"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1088,
+      "sha256": "b69544358c5f25f0fcbe05bf171f595785b760882db2917bfc765cf48afae43c"
+    },
+    {
+      "path": "private/five-case-plan.md",
+      "bytes": 569,
+      "sha256": "e6389ed9d741e8a66af2ba3ab17b95dfe9e642cba97b9558c9a5226407dd8e83"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1646,
+      "sha256": "15091afc7130a80e074c6ec961d64cafa1e6c6cce30e1e9f0edcf7433360c9e5"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 970,
+      "sha256": "5a5ee545a89ede83a3f447850b08d4b71527c60004ddce522d66997d4fc1cf9c"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 1559,
+      "sha256": "3aafb72cef1972df813edf1bb297af4340f6ea78b2a64a86da6e253a611f211a"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 971,
+      "sha256": "9f8f69c56b21c0dbdde5d76aa21eef4b0cc1c182f061fcec38e0ebbc9468f48c"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 1559,
+      "sha256": "3aafb72cef1972df813edf1bb297af4340f6ea78b2a64a86da6e253a611f211a"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1494,
+      "sha256": "06badca91864b81fb99c17e3aa2bbd233b78b6a3ee3243a220991d09f36d9ac6"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1117,
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 587,
+      "sha256": "5a84dc324e464f91553c426a46440e05373897d368579c1ea38cb311d472fdc7"
+    },
+    {
+      "path": "public/LICENSE.txt",
+      "bytes": 172,
+      "sha256": "a09a63f23b6e68fba66dfc0ff61e3d1cb9af159fb712c308d83edfe33bfe6fc0"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 1559,
+      "sha256": "3aafb72cef1972df813edf1bb297af4340f6ea78b2a64a86da6e253a611f211a"
+    }
+  ],
+  "source_revision": "a8a6fbec4e0e866d6d779b10889bb4f5567e70eb",
+  "source_bindings": {
+    "evaluation-sources/p-limit/index.js": "edde12a4a4dbdbe8d27161cdd0853db0bab435d5dc6c15f9f4dedc27ee9bca60",
+    "evaluation-sources/p-limit/license": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+  }
+}

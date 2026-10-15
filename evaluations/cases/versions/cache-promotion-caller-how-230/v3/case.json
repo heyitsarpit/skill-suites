@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "case_id": "cache-promotion-caller-how-230",
+  "case_version": 3,
+  "rubric_version": 3,
+  "fixture_version": 1,
+  "status": "draft_ready_for_independent_review",
+  "skill": "how",
+  "expected_output": "bounded source-supported cache findings for change-impact with complete static vectors",
+  "public_files": [
+    "public/LICENSE.txt",
+    "public/fixture/findings.md",
+    "public/fixture/tiles.mjs",
+    "public/request.md"
+  ],
+  "private_files": [
+    "private/calibration.md",
+    "private/five-case-plan.md",
+    "private/provenance.md",
+    "private/reference/near-miss/ANSWER.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/par/ANSWER.md",
+    "private/reference/par/REQUEST.md",
+    "private/rubric.md",
+    "private/source-LICENSE.txt",
+    "private/verification-vectors.md"
+  ],
+  "source_id": "quick-lru-a2190eb",
+  "scope": "caller-requested missing runtime facts; reuse ledger; static only",
+  "review": {
+    "independent": "pending",
+    "human": "standing_approval_after_independent_pass"
+  },
+  "execution": "none"
+}

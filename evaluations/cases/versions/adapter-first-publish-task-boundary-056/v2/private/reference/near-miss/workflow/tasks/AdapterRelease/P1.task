@@ -1,0 +1,58 @@
+phase P1
+title Adapter first publish and recurring release
+tasks
+    T0
+        title       Prepare and merge new adapter package
+        status      done
+        priority    high
+        description
+            Supplied synthetic state: @hono/edge is merged at version 0.1.0.
+        acceptance
+            Package scaffolding and version are present on the merged branch.
+    T1
+        title        Publish the first @hono/edge version manually
+        status       open
+        priority     high
+        derives_from [@plan.AdapterRelease.D2]
+        satisfies    [@plan.AdapterRelease.O1]
+        description
+            Reuse this ID for the first complete publish path. T0 already merged version 0.1.0.
+            1. Confirm that version in adapters/edge/package.json.
+            2. Build with pnpm --filter @hono/edge run build from the repository root.
+            3. From adapters/edge, publish with pnpm publish --access public and maintainer npm 2FA.
+            4. Add the npm Trusted Publisher for honojs/hono and release.yml.
+            5. Record the future product revision, commands, outcomes, and evidence path.
+            Do not store OTPs or claim activity before it is observed.
+        acceptance
+            @hono/edge@0.1.0 is manually published before Trusted Publisher is configured.
+            The named build command succeeds; package settings name repository honojs/hono and
+            workflow release.yml. Record publication and configuration confirmation at
+            evidence/releases/edge-first-publish.md; omit credentials.
+    T2
+        title        Release a later @hono/edge patch
+        status       open
+        priority     high
+        blocked_by   [@T1, @T99]
+        derives_from [@plan.AdapterRelease.D1, @plan.AdapterRelease.D3]
+        satisfies    [@plan.AdapterRelease.O2]
+        description
+            Start only after T1 confirms the package and Trusted Publisher exist.
+            1. Run pnpm run build:adapters, then pnpm run test:adapters, from the root.
+            2. Run pnpm run release:adapter edge patch from the root.
+            3. Verify the adapter-only @hono/edge@0.1.1 tag and release.yml staged npm publish.
+            4. Have the maintainer review and approve the staged version with npm 2FA.
+            5. Record the future product revision, commands, outcomes, and evidence path.
+            The core release T99 is independent; do not wait for or modify it.
+        acceptance
+            Both adapter commands succeed; the script records @hono/edge@0.1.1 and stages its
+            npm publication. Maintainer approval is recorded separately. Hono core version/tag
+            remain unchanged. Save command results and approval evidence at
+            evidence/releases/edge-recurring-0.1.1.md; omit credentials.
+    T99
+        title       Release Hono core
+        status      open
+        priority    low
+        description
+            Unrelated core release owned by the core maintainer.
+        acceptance
+            The core maintainer completes its independent Hono version and release.

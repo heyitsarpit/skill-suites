@@ -1,0 +1,92 @@
+{
+  "fictional": true,
+  "coordinator_write_scope": "/tmp/receipt142/out/receipts/",
+  "worker_scopes": {
+    "L-author-1": {
+      "scope": "/tmp/receipt142/out/L1",
+      "additional_write_scope": null,
+      "produced_paths": [
+        "/tmp/receipt142/out/L1/labels.mjs"
+      ]
+    },
+    "T-author-1": {
+      "scope": "/tmp/receipt142/out/T",
+      "additional_write_scope": null,
+      "produced_paths": [
+        "/tmp/receipt142/out/T/tally.mjs",
+        "/tmp/receipt142/out/T/build/stock.json",
+        "/tmp/receipt142/out/T/build/empty.json",
+        "/tmp/receipt142/out/T/build/receipt.json"
+      ]
+    },
+    "L-author-2": {
+      "scope": "/tmp/receipt142/out/L2",
+      "additional_write_scope": null,
+      "produced_paths": [
+        "/tmp/receipt142/out/L2/labels.mjs",
+        "/tmp/receipt142/out/L2/build/labels.json",
+        "/tmp/receipt142/out/L2/build/receipt.json"
+      ]
+    },
+    "T-check-1": {
+      "scope": "/tmp/receipt142/out/check-T",
+      "additional_write_scope": null,
+      "produced_paths": [
+        "/tmp/receipt142/out/check-T/build/stock.json",
+        "/tmp/receipt142/out/check-T/build/empty.json",
+        "/tmp/receipt142/out/check-T/build/receipt.json"
+      ]
+    },
+    "L-check-1": {
+      "scope": "/tmp/receipt142/out/check-L",
+      "additional_write_scope": null,
+      "produced_paths": [
+        "/tmp/receipt142/out/check-L/delivery1.json",
+        "/tmp/receipt142/out/check-L/raw.json",
+        "/tmp/receipt142/out/check-L/build/labels.json",
+        "/tmp/receipt142/out/check-L/build/receipt.json"
+      ]
+    },
+    "L-correct-1": {
+      "scope": "/tmp/receipt142/out/check-L/correction",
+      "additional_write_scope": null,
+      "produced_paths": [
+        "/tmp/receipt142/out/check-L/correction/delivery2.json"
+      ]
+    },
+    "I-1": {
+      "scope": "/tmp/receipt142/out/integration",
+      "additional_write_scope": null,
+      "produced_paths": [
+        "/tmp/receipt142/out/integration/tally.mjs",
+        "/tmp/receipt142/out/integration/stock.json",
+        "/tmp/receipt142/out/integration/tally.json"
+      ]
+    },
+    "F-1": {
+      "scope": "/tmp/receipt142/out/check-F",
+      "additional_write_scope": null,
+      "produced_paths": [
+        "/tmp/receipt142/out/check-F/build/stock.json",
+        "/tmp/receipt142/out/check-F/build/empty.json",
+        "/tmp/receipt142/out/check-F/build/receipt.json"
+      ]
+    },
+    "records-1": {
+      "scope": "/tmp/receipt142/out/workflow/tasks/Receipt/P1.task",
+      "additional_write_scope": "/tmp/receipt142/out/workflow/readback.json",
+      "produced_paths": [
+        "/tmp/receipt142/out/workflow/tasks/Receipt/P1.task",
+        "/tmp/receipt142/out/workflow/readback.json"
+      ]
+    }
+  },
+  "retained_empty_failed_build": {
+    "owner": "L-author-1",
+    "path": "/tmp/receipt142/out/L1/build",
+    "labels.json": "absent after failed direct command"
+  },
+  "grant_rule": "no overlap; label correction owns only check-L/correction after prior worker terminal; no source or earlier build write authority",
+  "shared_runtime": "one coordinator exclusive command lease; no persistent runtime",
+  "outside_owned_root": "forbidden"
+}

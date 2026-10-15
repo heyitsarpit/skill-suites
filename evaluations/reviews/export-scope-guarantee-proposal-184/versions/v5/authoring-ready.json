@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "case_id": "export-scope-guarantee-proposal-184",
+  "case_version": 5,
+  "rubric_version": 5,
+  "fixture_version": 1,
+  "status": "READY for independent review; not frozen",
+  "recorded_utc": "2026-10-15T09:33:07Z",
+  "case_path": "skills/evaluations/cases/versions/export-scope-guarantee-proposal-184/v5",
+  "snapshot_path": "skills/evaluations/reviews/export-scope-guarantee-proposal-184/versions/v5/snapshot.json",
+  "external_snapshot_path": "evaluation-runs/planning-184-v5-static-authoring-20261015T093044Z/snapshot",
+  "case_sha256": "ebca63459439c55701705fa0c8b17323c21cb816b05e3d47fad103e5c8cc0728",
+  "snapshot_file_sha256": "8363d316538346d384cd28c277571bf2a741052e7334f07710bb2fb00ec589ad",
+  "v4_case_sha256": "98c2dcc93a457df707aca302ab4e04ba70d61cdc175b7d9f184a905033cc0861",
+  "checks": {
+    "v1_v2_v3_v4_immutability": "PASS; prior case versions and review history were not edited",
+    "packet_identity": "PASS; exact 23-file v5 inventory, hashes and aggregate",
+    "public_and_fixture_preservation": "PASS; all five public files match v4 byte for byte",
+    "anchors_and_inputs": "PASS; both requests, answers and all four output copies match v4 byte for byte",
+    "source_and_method_provenance": "PASS; source pins, method pins, provenance and license match v4 byte for byte",
+    "c3_label_and_scope": "PASS; provisional new labels allowed; clause markers and block-level scope distinguished",
+    "near_miss_fairness": "PASS; unchanged near miss fails C3 alone because I1 lacks clause or block-level marking",
+    "external_snapshot": "PASS; case copy and manifest match the canonical packet",
+    "static_format": "PASS; case JSON parses and authored Markdown lines are at most 100 characters"
+  },
+  "handoff": {
+    "next": "Independent review of the v5 packet and external snapshot",
+    "status": "pending",
+    "candidate_runs": "none; no candidate rerun"
+  },
+  "limits": [
+    "No independent review or freeze has been performed for v5.",
+    "No fixture, query, candidate, model, workload, or harness was executed.",
+    "No public prompt, fixture, source, method, provenance, anchor, registry, skill, or commit was changed."
+  ]
+}

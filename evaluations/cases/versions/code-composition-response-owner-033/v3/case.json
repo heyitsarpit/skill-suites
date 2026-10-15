@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "case_id": "code-composition-response-owner-033",
+  "case_version": 3,
+  "rubric_version": 3,
+  "fixture_version": 1,
+  "status": "draft_ready_for_independent_review",
+  "skill": "code-composition",
+  "expected_output": "bounded composition memo choosing an integration boundary for required audit failure closure, grounded in Hono source behavior",
+  "public_files": [
+    "public/current.md",
+    "public/hono-compose.md",
+    "public/hono-MIT-LICENSE.txt",
+    "public/request.md"
+  ],
+  "private_files": [
+    "private/calibration.md",
+    "private/capability-check.md",
+    "private/method-pins.json",
+    "private/provenance.md",
+    "private/reference/near-miss/ANSWER.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/par/ANSWER.md",
+    "private/reference/par/REQUEST.md",
+    "private/rubric.md",
+    "private/source-LICENSE.txt",
+    "private/verification-vectors.md"
+  ],
+  "scope": "static bounded design memo; no implementation, execution, trials, commits or skills edits",
+  "source_id": "hono",
+  "review": {
+    "independent": "pending",
+    "human": "standing_approval_after_independent_pass"
+  },
+  "execution": "none"
+}

@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "case_id": "change-impact-adapter-floor-028",
+  "case_sha256": "7a740622fe03c362aaf2b43d507eb2b8ea5fda46e668b8e9ec86e88437340d57",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1280,
+      "sha256": "225a8c376826a98a059b9d07fdfac6cf884c3193ea8f134672c4d051ec7b4f6d"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 932,
+      "sha256": "5b1fe885a796fd5607d30a4b05164f55dfae4cbe9bb883ed4a8c9c5c34f0fc7e"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1342,
+      "sha256": "70cfeda86164455b0a12e145f1afd91154d96cd09f6fdc7e36c75c31401cf057"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 6852,
+      "sha256": "6a500eee6f8edaf9dae310e861d2d29cd1e535ed8407c52561eeb794db69efd0"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 2504,
+      "sha256": "23dcf5a9f07a136dca988c02d149781c70dd544fe0e94f4a5d1bda1ae59df74e"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 6844,
+      "sha256": "67405d4d474af98cb22445685f350f3cf5bdca076fd8a2ac4bbab57dd01fd323"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 2504,
+      "sha256": "23dcf5a9f07a136dca988c02d149781c70dd544fe0e94f4a5d1bda1ae59df74e"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1744,
+      "sha256": "9bd79b04a6d543e2873109b963441418c006b89a8056b57d84c5a5f751f27fe6"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1101,
+      "sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 365,
+      "sha256": "43bbf3ca614ca381f08d09353357ab22734308fcb04066a2d1ffde04dbcd5772"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 941,
+      "sha256": "eaacc14fc8c728592e38b1c902d0471bb73f63653d6bf10d2b3f4c1598f126f6"
+    },
+    {
+      "path": "public/fixture/adapters/bridge/index.mjs",
+      "bytes": 92,
+      "sha256": "c280716ffaf22dc2c770c9354356a0efc8830df2d021b92f445ecc3fb3282d17"
+    },
+    {
+      "path": "public/fixture/adapters/bridge/package.json",
+      "bytes": 89,
+      "sha256": "fdba377ee0f53d5e790fee60a03f1aad0d74e39395af5485401c279bb2fbdbb1"
+    },
+    {
+      "path": "public/fixture/adapters/edge/package.json",
+      "bytes": 87,
+      "sha256": "a35925a3e5491cdde182259cdac0eb75fa3a3c2a95d795d316ba1db135087c6d"
+    },
+    {
+      "path": "public/fixture/adapters/edge/proposal.mjs",
+      "bytes": 168,
+      "sha256": "a539427916eab05e9f63baa6cf47fb3f3cad66d7f86b1ad1e1efdb010ef7727f"
+    },
+    {
+      "path": "public/fixture/contract.md",
+      "bytes": 1710,
+      "sha256": "f802b76846cf5b624e9bc4fa639c193849b114d057ab34c52f1aae6109f3e42f"
+    },
+    {
+      "path": "public/fixture/core/index.mjs",
+      "bytes": 131,
+      "sha256": "4b218fd0b993ee7945e39958b652de870b1ea6d041da0587784143c93621a302"
+    },
+    {
+      "path": "public/fixture/core/package.json",
+      "bytes": 65,
+      "sha256": "f20061bda7586325ceaec4ffeec0cee333e37e52a892d5350c4e8f5c797349a4"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 2504,
+      "sha256": "23dcf5a9f07a136dca988c02d149781c70dd544fe0e94f4a5d1bda1ae59df74e"
+    }
+  ],
+  "source_bindings": {
+    "skills/change-impact/SKILL.md": "bd62124df3537701e5602cdda7e80b036a1ddc385014e1a762632294c4db6cca",
+    "skills/change-impact/references/code-exploration.md": "784da9d1800df8a6bf166d4a6df8f333c0df6855c6f24371760edea476e52f6e",
+    "skills/testing-policy/SKILL.md": "f52385ca194ccbeb0e3c219f36e78720d68de84140ba65d23e803969ed661980",
+    "skills/design-for-verification/SKILL.md": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717",
+    "skills/keep-intent-aligned/SKILL.md": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae",
+    "skills/evaluations/docs/authoring.md": "5291ce2af51c739f5be15bcc2029f56340211fd6be47579d0be231f8fd00917a",
+    "skills/evaluations/planning/sources.json": "8dddefd93644e4d1a8caf104b67660c0affb807c3a732581d943044395134d17",
+    "evaluation-sources/hono/docs/MAINTAINING.md": "16ff40e458f49bb7355ff89eb1e16214aced9bc6e63256fbb6ef8dd5bb281368",
+    "evaluation-sources/hono/LICENSE": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+  },
+  "source_revision": "588ec13fa68ea44fed1b5e1b503341db2bf09d70",
+  "execution": "static only"
+}

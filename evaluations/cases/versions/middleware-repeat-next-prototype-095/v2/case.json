@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "case_id": "middleware-repeat-next-prototype-095",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 1,
+  "status": "draft_ready_for_independent_review",
+  "skill": "prototype",
+  "expected_output": "bounded request-path experiment and human-owned policy handoff",
+  "public_files": [
+    "public/core.mjs",
+    "public/drive.mjs",
+    "public/request.md"
+  ],
+  "private_files": [
+    "private/calibration.md",
+    "private/method-pins.json",
+    "private/provenance.md",
+    "private/reference/near-miss/ANSWER.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/near-miss/fictional/inner/core.mjs",
+    "private/reference/near-miss/fictional/inner/drive.mjs",
+    "private/reference/near-miss/fictional/outer/core.mjs",
+    "private/reference/near-miss/fictional/outer/drive.mjs",
+    "private/reference/par/ANSWER.md",
+    "private/reference/par/REQUEST.md",
+    "private/reference/par/fictional/inner/core.mjs",
+    "private/reference/par/fictional/inner/drive.mjs",
+    "private/reference/par/fictional/outer/core.mjs",
+    "private/reference/par/fictional/outer/drive.mjs",
+    "private/rubric.md",
+    "private/source-LICENSE.txt",
+    "private/source-NOTICE.txt",
+    "private/verification-vectors.md"
+  ],
+  "scope": "static authoring only; future candidate execution authorized by public request",
+  "source_id": "hono-588ec13",
+  "review": {
+    "independent": "pending",
+    "human": "standing_approval_after_independent_pass"
+  },
+  "execution": "none"
+}

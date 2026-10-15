@@ -1,0 +1,20 @@
+{
+  "case_id": "route-candidate-index-001",
+  "case_version": 4,
+  "reviewer_handle": "/root/route_case_v4/route001_v4_review",
+  "status": "PASS",
+  "reviewed_utc": "2026-10-15T07:55:37Z",
+  "case_sha256": "4fdf28b3382a64c95a0ecd12c862ef448eab6617049348ca9de2231f750a7189",
+  "snapshot_file_sha256": "795e9a925125c69be1c3380357614a3d753637e3ae939000bea1c776db34a51e",
+  "findings": [],
+  "criteria": {
+    "packet_identity_and_source": "PASS; packet guard passes and pinned Hono source copies match",
+    "complete_supported_anchors": "PASS; par and near-miss have identical request and index files; both roots pass workflow checks",
+    "near_miss": "PASS; only match ordering differs, with the near-miss omitting score sorting",
+    "par_quality": "PASS; the par explains pruning on first-seen paths and retains source matching behavior",
+    "public_fidelity": "PASS; the proposed workload is explicit and no design recipe is named",
+    "rubric_and_calibration": "PASS; exact-query-result reuse alone cannot satisfy the first-seen workload goal"
+  },
+  "final_delta_recheck": "PASS; final aggregate identity, request copies, T2 wording, and single-defect anchor relation confirmed",
+  "review_limits": "Static independent review only. No v4 candidate trial, product evaluation, or benchmark ran."
+}

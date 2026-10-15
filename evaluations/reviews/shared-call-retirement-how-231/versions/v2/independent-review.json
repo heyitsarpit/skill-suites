@@ -1,0 +1,40 @@
+{
+  "case_id": "shared-call-retirement-how-231",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 2,
+  "verdict": "PASS",
+  "scope": "independent full static review; freeze separate",
+  "reviewer": "/root/core_independent_review",
+  "reviewed_at_utc": "2026-10-15T08:10:57.021396+00:00",
+  "case_sha256": "9a11426d23e6daf687a3e64abd380f58b2c8224f5b2d90c29f43a607901cafcf",
+  "snapshot_file_sha256": "7d4584c9d2c67984a0efc373e809684b06d65b33e43f8a8d360ebac6c7f8095e",
+  "checks": [
+    "exact packet identity",
+    "source-grounded registry/publication/retirement",
+    "three complete static checkpoints",
+    "public boundaries and historical uncertainty",
+    "rubric entailed by public duties",
+    "bounded explanation and eight-minute scope"
+  ],
+  "criteria": [],
+  "repairs_required": [],
+  "nonblocking_note": "Near-miss completion-order contradiction is visible alongside its correct table; no repair required for PASS.",
+  "source_revision": "2c02b8208cf8c02a3e358cb1d9b60950647543fc",
+  "source_bindings": {
+    "evaluation-sources/groupcache/singleflight/singleflight.go": "52545d8d1acb1288a8225eecc630156ae0e150d79b92178a45c44b11f977e803"
+  },
+  "guidance_drift": [
+    {
+      "path": "evaluations/docs/authoring.md",
+      "snapshot_sha256": "5291ce2af51c739f5be15bcc2029f56340211fd6be47579d0be231f8fd00917a",
+      "current_sha256": "ba90f9f7dd231b715c08edc04648dc2df00f3f41f2bb391dcdf74e45af6d4382"
+    },
+    {
+      "path": "evaluations/README.md",
+      "snapshot_sha256": "09d0ca66c3edd21ff5cfed71a3b39ace58b2937ec5af9071b5310a3017521118",
+      "current_sha256": "357037ee64a145e18777567d1e5be1a6d281ebf0e78260c64f8a068f338da164"
+    }
+  ],
+  "execution": "review only; no product/source/candidate execution or benchmark"
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "case_id": "build-the-lever-spec-reference-audit-024",
+  "case_version": 5,
+  "case_sha256": "f134eb7acae6272511302015fc146859996f5b4f6565b0cce2ffb80c6d1f5698",
+  "snapshot_path": "skills/evaluations/reviews/build-the-lever-spec-reference-audit-024/versions/v5/round3/snapshot.json",
+  "snapshot_file_sha256": "6f2d312ce3b0b2b3b1deeec7ff204d7abcbeaa70e453a5391de8affb738eb30a",
+  "decision": "PASS",
+  "reviewer_model": "gpt-6-luna",
+  "reasoning_effort": "xhigh",
+  "reviewer_session": "/root/lane_verification/review_024_v5_r3",
+  "checks": {
+    "packet_identity": "PASS",
+    "snapshot_identity": "PASS",
+    "request_copy_identity": "PASS",
+    "public_private_inventory": "PASS",
+    "runtime_source_bindings": "PASS: 12 of 12",
+    "historical_authoring_pin": "PASS: labeled historical/non-runtime and not staged",
+    "par_issue_insertion_order": "PASS",
+    "near_miss_issue_insertion_order": "PASS",
+    "combined_duplicate_index_order_vector": "PASS",
+    "rubric_and_public_contract_fairness": "PASS",
+    "near_miss_isolation": "PASS",
+    "anchor_calibration": "PASS",
+    "launcher_hash_and_preflight": "PASS",
+    "markdown_line_limit": "PASS: 11 files, no lines over 100 columns",
+    "eight_minute_scope": "plausible_not_trial_verified",
+    "candidate_or_reference_execution": "not_run"
+  },
+  "findings": [],
+  "notes": [
+    "The external snapshot lists all 27 packet files; byte counts, per-file hashes, and the aggregate case hash pass check-packet.py.",
+    "The raw round-3 snapshot SHA-256 is bound above. Both private REQUEST.md files equal public/request.md byte-for-byte.",
+    "The par and near-miss audits append index issues before unresolved-reference issues and deduplicate with insertion-preserving Set; neither sorts issues.",
+    "Both verifier anchors create Beta with indexCount 2 and localRefs [Q3,Q2], then expect [index-duplicate, local-unresolved:Q3, local-unresolved:Q2]. In the par, Q3 and Q2 are both locally unresolved, so lexical sorting would fail this assertion. The near-miss resolves both globally through Gamma and fails the same assertion for its intended locality defect; its assertion does not independently isolate sorting.",
+    "The near-miss differs from the par in global-versus-file-local question resolution. Its V1 and V3 expectations expose that mutation; other audited behavior is aligned.",
+    "The five noncompensating rubric dimensions map to public scope, evidence, audit behavior, adoption, and reporting obligations. Public vector facts are contract evidence; output files alone cannot prove that hand derivation preceded coding.",
+    "All 12 runtime task, method, tool, and fixture source bindings match. The authoring.md pin is ba90f9f7dd231b715c08edc04648dc2df00f3f41f2bb391dcdf74e45af6d4382; its live hash is c60c9ea98ad2a768264639e6f1155ab8290714909d970b62bd49582fb3272a37. It is separately classified as historical/non-runtime, is absent from runtime source bindings and the packet inventory, and is stated not to be staged.",
+    "The launcher hash matches its source pin. The recorded preflight reports check --help exit 0 and scoped check --json exit 1 with stale-index plus two Beta unresolved-Q2 diagnostics.",
+    "The eight-minute task is plausible for the small fixture and has no dependency-install step. Feasibility and method adherence remain unverified until the authorized trial; no candidate, model, or reference code was run in this review."
+  ]
+}

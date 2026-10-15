@@ -6,10 +6,18 @@
   Include relevant reuse, no-work, unresolved-evidence and authority-conflict paths.
   Topic variety alone does not establish method coverage. Keep bounded-scope claims explicit.
 - State narrow adaptations explicitly. Distinguish adapted requirements from source facts.
-- Make every private expectation traceable to a public obligation.
+- Separate public outcomes and constraints from method. When method is prescribed, label the case
+  protocol-compliance, not method-discovery evidence.
+- Bind each scored private criterion to an exact public file:line or semantically entailing
+  obligation. Score equivalents and necessary consequences, not literal wording unless the public
+  request requires it. Remove unentailed criteria; add a public requirement only when the problem
+  needs it.
 - Require every required criterion to reach par. Do not compensate across qualitative criteria.
-- Calibrate valid alternatives and subtle nearby wrong answers. Partial probes do not prove a
+- Calibrate valid alternatives and subtle nearby wrong answers by public consequences and evidence;
+  do not prefer one architecture when multiple satisfy the contract. Partial probes do not prove a
   complete answer passes or establish model performance.
+- Limit candidates to their assigned files and agent subtree. Operators verify model, effort and
+  lineage from canonical sessions; candidates do not inspect chats or memory to verify themselves.
 - Record exact source paths and revision pins. Separate asserted, derived, and executed evidence.
 
 For to-spec, calibration requires complete supported Spec/index anchors. Other skills require
@@ -27,7 +35,10 @@ Standing approval applies after independent fidelity, solvability, rubric and le
 Resolve findings and recheck affected gates before freezing or advancing a serial lane.
 Owners write disjoint packets and receipts; the central writer owns global records.
 The designated commit owner alone stages accepted evalsets in validated slices.
-No model trials or real skill edits are authorized. See [coverage](../coverage.yaml).
+The historical authoring round ran no model trials and made no real skill edits.
+Separate user authorization on 2026-10-15 permits diagnostic trials for core-hardening
+successor cases with the [runner](runner.md); it does not authorize installed-skill edits.
+See [coverage](../coverage.yaml).
 
 After reference copy edits, materialize wrappers and recheck grammar and canonical formatting.
 

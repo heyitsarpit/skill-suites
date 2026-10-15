@@ -1,0 +1,18 @@
+{
+  "fictional": true,
+  "base_sha256": "b4168912e9aa1cd1a0f19ad920f1f2a292b8f522794b2c9053019586c970707a",
+  "files": {
+    "public/recipes.md": "370f035717a5038206ac53e3a0e262bdd1d0d61c9df1a0ef81a8043acd08dc51",
+    "public/setup.json": "4e63371acf5c4b4ab70a21699e0d4be3c191506cf7c767c4dfd8d4fa7bed7823",
+    "public/contract.md": "72da784c95730794eafccec8f069f6dba9617866354f661447d4e6ef2f73afe4",
+    "public/request.md": "327b81b348666ad1e9144389ba19824a0fd4ca06bfb57d679c97cbbd62a5d678",
+    "public/tasks.json": "cf139d623f6a429e6047a993ca42476f3307acd4c8c0130df77ca9a9fef21cc1",
+    "public/LICENSE.txt": "0d0e82769bc1a0fbfb952c408562957dc0cb5707894787fb879d5f6f2420f800",
+    "public/fixture/empty.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "public/fixture/stock.json": "bd98a7856284c34b435f60039655a62c767f52e3842acf7b5174dac3d936c1ad",
+    "public/fixture/notes.txt": "e51c4cfda12d6b73dfcc6058a14fcac80e1c3b86af722ee6efb110926428f01b",
+    "public/fixture/tally.mjs": "210031ee9de76d3aec35191a949d9cd26f4880313e66cface2633a8f59cc940e",
+    "public/fixture/bad.json": "d709a7c8423c74459b99fa00bb1c79851f260150f747b3723d0ab83e2fa8a112",
+    "public/fixture/style.mjs": "3a3c43545ecfd5d044b3b72ee65826bc19cc4c991f6843da4b40e94443114290"
+  }
+}

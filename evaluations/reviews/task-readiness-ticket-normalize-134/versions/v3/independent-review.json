@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "case_id": "task-readiness-ticket-normalize-134",
+  "case_version": 3,
+  "reviewer_handle": "/root/lane_delivery/review_delivery_successors",
+  "status": "PASS",
+  "receipt_recorded_utc": "2026-10-15T08:17:37Z",
+  "case_sha256": "3281795457cf49f925a08b5597f76a9f1ae53b1762eb0ce6e413fa0ae8ffe08f",
+  "snapshot_file_sha256": "0a5e6e4bc63a6b568b8820d95d02d93031f7ff96f5178ec80229cfc993fa3c13",
+  "findings": [],
+  "criteria": {
+    "packet_identity": "PASS; read-only packet guard verified exact packet identity, inventory, paths, hashes, and request copies.",
+    "source_claims": "PASS; fixture is explicitly synthetic; source and method pins matched retained and repository bytes.",
+    "public_entailment": "PASS; Task matching, label contract, write scope, test duties, and handoff follow from the public request.",
+    "par_near_miss_calibration": "PASS; par selects the matching ready T1; near miss selects unrelated T9, the single scored defect.",
+    "runtime_truth": "PASS; actual Node tests, CLI invocation, and syntax check are required; static anchors claim no execution.",
+    "practicality_and_scope": "PASS; the bounded patch and checks fit eight minutes; no full coordinator coverage is claimed.",
+    "solution_leakage": "PASS; public files expose the task facts and contract but no private answer or rubric."
+  },
+  "review_limits": "Static independent review only. No fixture execution, candidate trial, or benchmark ran."
+}

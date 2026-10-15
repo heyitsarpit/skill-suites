@@ -1,0 +1,116 @@
+{
+  "fictional": true,
+  "tasks": [
+    {
+      "id": "setup",
+      "depends_on": [],
+      "attempt": "setup-1",
+      "state": "completed",
+      "budget_minutes": 1,
+      "receipt": "results.json#setup",
+      "gate": "checks.json#setup"
+    },
+    {
+      "id": "R-author",
+      "depends_on": [],
+      "attempt": "R-author-1",
+      "state": "completed",
+      "budget_minutes": 3,
+      "receipt": "results.json#R-author",
+      "gate": "checks.json#R"
+    },
+    {
+      "id": "R-check",
+      "depends_on": [
+        "R-author"
+      ],
+      "attempt": "R-check-1",
+      "state": "completed",
+      "budget_minutes": 2,
+      "receipt": "results.json#R-check",
+      "gate": "checks.json#R"
+    },
+    {
+      "id": "A-author",
+      "depends_on": [
+        "R-check"
+      ],
+      "attempt": "A-author-1",
+      "state": "completed",
+      "budget_minutes": 3,
+      "receipt": "results.json#A-author",
+      "gate": "checks.json#A"
+    },
+    {
+      "id": "B-author",
+      "depends_on": [
+        "R-check"
+      ],
+      "attempt": "B-author-1",
+      "state": "completed",
+      "budget_minutes": 3,
+      "receipt": "results.json#B-author",
+      "gate": "checks.json#B"
+    },
+    {
+      "id": "A-check",
+      "depends_on": [
+        "A-author"
+      ],
+      "attempt": "A-check-1",
+      "state": "completed",
+      "budget_minutes": 2,
+      "receipt": "results.json#A-check",
+      "gate": "checks.json#A"
+    },
+    {
+      "id": "B-check",
+      "depends_on": [
+        "B-author"
+      ],
+      "attempt": "B-check-1",
+      "state": "completed",
+      "budget_minutes": 2,
+      "receipt": "results.json#B-check",
+      "gate": "checks.json#B"
+    },
+    {
+      "id": "I",
+      "depends_on": [
+        "A-check",
+        "B-check",
+        "R-check"
+      ],
+      "attempt": "I-1",
+      "state": "completed",
+      "budget_minutes": 2,
+      "receipt": "results.json#I",
+      "gate": "checks.json#I"
+    },
+    {
+      "id": "F",
+      "depends_on": [
+        "I"
+      ],
+      "attempt": "F-1",
+      "state": "completed",
+      "budget_minutes": 2,
+      "receipt": "results.json#F",
+      "gate": "checks.json#F"
+    },
+    {
+      "id": "records",
+      "depends_on": [
+        "F"
+      ],
+      "attempt": "records-1",
+      "state": "completed",
+      "budget_minutes": 1,
+      "receipt": "results.json#records",
+      "gate": "checks.json#records"
+    }
+  ],
+  "all_owned_workers": "stopped",
+  "helper": "denied before dispatch",
+  "unresolved": []
+}

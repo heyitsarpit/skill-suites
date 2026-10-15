@@ -1,0 +1,86 @@
+{
+  "approval": "standing_user_approval_after_independent_pass",
+  "case_id": "queue-endpoint-checklist-audit-077",
+  "case_sha256": "9eae1caafdf1a85ec06e09cb7f742423e4127d7e3980624e5c5502d1cee71035",
+  "case_version": 6,
+  "execution": "Static review only; no product execution or benchmark.",
+  "files": [
+    {
+      "bytes": 1191,
+      "path": "case.json",
+      "sha256": "f6b10c1e70c2498a5eae43d94fa2d05c7b12bdb35285e2179c8d7d609f026824"
+    },
+    {
+      "bytes": 1129,
+      "path": "private/calibration.md",
+      "sha256": "bd4fcd3d2ee94455105cdb4ea5ad7221104dc6a4581be5a5571b93d293478058"
+    },
+    {
+      "bytes": 963,
+      "path": "private/provenance.md",
+      "sha256": "58ede1eb04617ea0e1b5579e4c3088b54ddcf73a98b027f6dd4c91ef82648e50"
+    },
+    {
+      "bytes": 3355,
+      "path": "private/reference/near-miss/ANSWER.md",
+      "sha256": "587bea2aaf18c590ca4696f31ddf8259d2956dd2ae2ec3f4fbd944f6886644e0"
+    },
+    {
+      "bytes": 4877,
+      "path": "private/reference/near-miss/REQUEST.md",
+      "sha256": "885eb6336a07c8a5b720e71e1b21ccae4b0936d08568b509a9457253a5521d47"
+    },
+    {
+      "bytes": 3358,
+      "path": "private/reference/par/ANSWER.md",
+      "sha256": "43fcf7751e68cad5cb89e915628e71b832ae8b6905de70726c26cf12b0399932"
+    },
+    {
+      "bytes": 4877,
+      "path": "private/reference/par/REQUEST.md",
+      "sha256": "885eb6336a07c8a5b720e71e1b21ccae4b0936d08568b509a9457253a5521d47"
+    },
+    {
+      "bytes": 1597,
+      "path": "private/rubric.md",
+      "sha256": "c04b7ff20b0fc4ea45cee1c1d189d28f7041eba65708086cf9d6b0613f151acc"
+    },
+    {
+      "bytes": 1117,
+      "path": "private/source-LICENSE.txt",
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    },
+    {
+      "bytes": 415,
+      "path": "private/source-NOTICE.txt",
+      "sha256": "4250cdd1ce8cc8f9cea2a8ef1f348e7e322c5e3851f29a716befcea2df138047"
+    },
+    {
+      "bytes": 887,
+      "path": "private/verification-vectors.md",
+      "sha256": "8130dcb4bbfdf7fd69f1f8a7301a3a85edec919f1724af958ccf3c51e1734b4d"
+    },
+    {
+      "bytes": 1117,
+      "path": "public/SOURCE-LICENSE.txt",
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    },
+    {
+      "bytes": 4877,
+      "path": "public/request.md",
+      "sha256": "885eb6336a07c8a5b720e71e1b21ccae4b0936d08568b509a9457253a5521d47"
+    },
+    {
+      "bytes": 1211,
+      "path": "public/source-excerpts/p-limit-index.md",
+      "sha256": "f3b704fe9eeebc20e5570a2cb5326605fe9ac849261f708c5b01e9461ccf6a13"
+    }
+  ],
+  "frozen_at_utc": "2026-10-15T09:45:44Z",
+  "independent_review": "skills/evaluations/reviews/queue-endpoint-checklist-audit-077/versions/v6/independent-review.json",
+  "independent_review_sha256": "4444cb7b5969745a5d596c26f04278f51f0814a83896ede7e47b82df943fad37",
+  "schema_version": 1,
+  "snapshot": "skills/evaluations/reviews/queue-endpoint-checklist-audit-077/versions/v6/snapshot.json",
+  "snapshot_sha256": "67d2420c865f4dd1df4359d665c319b393e48bf047978acd7da7d4db51a422dd",
+  "status": "approved_frozen"
+}

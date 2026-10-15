@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "case_id": "queue-admission-design-079",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 2,
+  "status": "draft_ready_for_independent_review",
+  "skill": "design-for-performance",
+  "expected_output": "bounded queue design report with cost analysis and verification plan",
+  "public_files": [
+    "public/request.md",
+    "public/source/LICENSE.txt",
+    "public/source/NOTICE.txt",
+    "public/source/p-limit-index.js"
+  ],
+  "private_files": [
+    "private/calibration.md",
+    "private/provenance.md",
+    "private/reference/near-miss/ANSWER.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/par/ANSWER.md",
+    "private/reference/par/REQUEST.md",
+    "private/rubric.md",
+    "private/verification-vectors.md"
+  ],
+  "scope": "static authoring; no execution, implementation, benchmark, trial, skills edit or commit",
+  "source_id": "p-limit-a8a6fbe",
+  "review": {
+    "independent": "pending",
+    "human": "standing_approval_after_independent_pass"
+  },
+  "execution": "none"
+}

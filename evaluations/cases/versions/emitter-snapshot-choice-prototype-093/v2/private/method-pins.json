@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "bindings": [
+    {
+      "path": "skills/prototype/SKILL.md",
+      "sha256": "1409846c017011bc112917d069ee6ef30353538e06a856fd23c3d5d609edde63"
+    },
+    {
+      "path": "skills/design-for-verification/SKILL.md",
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    },
+    {
+      "path": "skills/runtime-verification/SKILL.md",
+      "sha256": "c4fa998eec34bffc61238f692ff29f51d03cee7bab832ce78730556434eee384"
+    },
+    {
+      "path": "skills/testing-policy/SKILL.md",
+      "sha256": "f52385ca194ccbeb0e3c219f36e78720d68de84140ba65d23e803969ed661980"
+    },
+    {
+      "path": "skills/keep-intent-aligned/SKILL.md",
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    },
+    {
+      "path": "skills/arena/SKILL.md",
+      "sha256": "3f82f74d4b8b85f36abecf3bdd44506b57077ea4536766c10b661093790fafa3"
+    }
+  ]
+}

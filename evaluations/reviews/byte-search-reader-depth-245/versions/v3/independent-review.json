@@ -1,0 +1,29 @@
+{
+  "case_id": "byte-search-reader-depth-245",
+  "case_version": 3,
+  "rubric_version": 2,
+  "fixture_version": 2,
+  "verdict": "PASS",
+  "scope": "independent full static review; freeze separate",
+  "reviewer": "/root/core_independent_review",
+  "reviewed_at_utc": "2026-10-15T09:12:45Z",
+  "case_sha256": "3083c68fedb124d3b705dddcc00867b1f5ef0e864bcf0004a74d15dbefa585e5",
+  "snapshot_file_sha256": "ecbd26c49b78f4888c8a425a86a8951afb203b119ebaae1ff13076de94f67301",
+  "checks": [
+    "exact packet identity across all 19 files",
+    "v3 differs from v2 only in case-version field",
+    "pinned memchr API excerpt and MIT license fidelity",
+    "all three byte-search results and UTF-8 distinction are correct",
+    "caller fact, inferred utility, and unknown historical motive are separated",
+    "near miss isolates unsupported historical-intent claim"
+  ],
+  "criteria": [],
+  "repairs_required": [],
+  "nonblocking_note": null,
+  "source_revision": "bd6068c30e9074a90c285e47912fa0b047d07597",
+  "source_bindings": {
+    "evaluation-sources/memchr/src/memchr.rs": "6ae779ec5d00f443075316e0105edf30b489a38e2e96325bec14ccecd014145b",
+    "evaluation-sources/memchr/LICENSE-MIT": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f"
+  },
+  "execution": "review only; no product/source/candidate execution or benchmark"
+}

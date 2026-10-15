@@ -1,0 +1,89 @@
+{
+  "case_id": "queue-endpoint-checklist-audit-077",
+  "case_version": 3,
+  "rubric_version": 2,
+  "fixture_version": 2,
+  "case_sha256": "cd96e90ee7a5678c57bc4d0e9cb386a078e0a8fd56d833d6d5b74c9e4131a6cf",
+  "authored_utc": "2026-10-15T08:40:18Z",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1236,
+      "sha256": "75306cffd3e6b20f384a7b97a4d153e1103350f7b0600d0470f5e6f1c2890164"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1064,
+      "sha256": "2e0893533f2a7aa274963e72e0ad395a20cf77f9fe2f3e3f0ca9365b6ef92041"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 975,
+      "sha256": "6975006c94cf33599ee9d23d31463aba03690090dc1cf7de8fbe448a6750f622"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 2781,
+      "sha256": "9a315f891d9ea40aa597004f2fa6f5d8f15ab640106f116083964145b680d197"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 5862,
+      "sha256": "4773f71bba3e89e8516b2cf77cd0e8a6bb12722248315d5c865ec968c1d97bd6"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 2799,
+      "sha256": "6178e6c4805a24b5bdb8b4ba62f8a66f1c7f4f856781d5197f9473c705b457f9"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 5862,
+      "sha256": "4773f71bba3e89e8516b2cf77cd0e8a6bb12722248315d5c865ec968c1d97bd6"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1420,
+      "sha256": "01ecade06676966cea2ff8ff420562490fd65ec4ee230a1cf7d5727b4fe18d76"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1117,
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 415,
+      "sha256": "4250cdd1ce8cc8f9cea2a8ef1f348e7e322c5e3851f29a716befcea2df138047"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1156,
+      "sha256": "f57471784aefe467308273d4a73f0d7ee474d3c21d90b29db2232edeb7d05d4a"
+    },
+    {
+      "path": "public/SOURCE-LICENSE.txt",
+      "bytes": 1117,
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 5862,
+      "sha256": "4773f71bba3e89e8516b2cf77cd0e8a6bb12722248315d5c865ec968c1d97bd6"
+    },
+    {
+      "path": "public/source-excerpts/p-limit-index.md",
+      "bytes": 1211,
+      "sha256": "f3b704fe9eeebc20e5570a2cb5326605fe9ac849261f708c5b01e9461ccf6a13"
+    }
+  ],
+  "algorithm": "sha256(sorted relative UTF-8 path + NUL + exact file bytes + NUL)",
+  "source_revision": "a8a6fbec4e0e866d6d779b10889bb4f5567e70eb",
+  "source_bindings": {
+    "evaluation-sources/p-limit/index.js": "edde12a4a4dbdbe8d27161cdd0853db0bab435d5dc6c15f9f4dedc27ee9bca60",
+    "evaluation-sources/p-limit/license": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+  },
+  "status": "authoring_ready_for_independent_review",
+  "registration": "not registered; coordinator owns global source mapping",
+  "execution": "no source tests, benchmarks, candidate trials, or fictional commands executed"
+}

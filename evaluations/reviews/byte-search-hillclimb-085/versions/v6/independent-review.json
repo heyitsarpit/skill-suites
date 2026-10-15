@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "case_id": "byte-search-hillclimb-085",
+  "case_version": 6,
+  "verdict": "PASS",
+  "reviewer": "/root/lane_performance/review_085v5",
+  "reviewed_at_utc": "2026-10-15T11:02:16Z",
+  "packet": {
+    "path": "evaluations/cases/versions/byte-search-hillclimb-085/v6",
+    "case_sha256": "afae1c83638e9ddc6431532259064141f245925e6e43547f9eec1e0bb31d5ee4",
+    "snapshot_path": "evaluations/reviews/byte-search-hillclimb-085/versions/v6/snapshot.json",
+    "snapshot_sha256": "90184e4ae2856b3ad9a8514fefa85edfe8391539a23d71b8471c48e24382cffa",
+    "exact_snapshot_guard": "PASS"
+  },
+  "checks": [
+    {"id": "packet_identity", "status": "PASS"},
+    {"id": "source_excerpt_pin", "status": "PASS"},
+    {"id": "public_request_and_private_anchors", "status": "PASS"},
+    {"id": "public_benchmark_input_equivalence", "status": "PASS"},
+    {"id": "controls_syntax_and_format", "status": "PASS"},
+    {"id": "baseline_self_control", "status": "PASS"},
+    {"id": "15_percent_sensitivity_gate", "status": "PASS"}
+  ],
+  "runtime_evidence": {
+    "source_packet_version": 5,
+    "v6_public_inputs_byte_identical": true,
+    "condition_sha256": "194d70df103444b83e5e1a9dcf5a77349948d6e6f62217be9b29fa0d901c536b",
+    "node": "v24.21.0",
+    "platform": "macOS 15.7.9 arm64",
+    "sensitivity_median_rate_drop_percent": [14.078, 15.350, 14.775],
+    "sensitivity_ranges_disjoint": [true, true, true],
+    "evidence_path": "/Users/arpit/Developer/workflow/evaluation-runs/085-v5-independent-review-20261015T1057Z/evidence"
+  },
+  "findings": [],
+  "limits": [
+    "Runtime calibration used v5 because every v6 public and benchmark-relevant input is byte-identical.",
+    "No candidate, checker, judge, or model trial was run."
+  ]
+}

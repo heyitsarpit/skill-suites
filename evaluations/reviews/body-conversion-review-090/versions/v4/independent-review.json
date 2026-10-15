@@ -1,0 +1,67 @@
+{
+  "case_id": "body-conversion-review-090",
+  "case_version": 4,
+  "rubric_version": 2,
+  "fixture_version": 1,
+  "reviewer": "/root/lane_optimization/review_successors",
+  "reviewed_at_utc": "2026-10-15T09:44:33Z",
+  "runtime_context": {
+    "model": "GPT-6",
+    "exact_runtime_alias": "not exposed in this subagent turn context",
+    "reasoning_effort": "not exposed in this subagent turn context"
+  },
+  "verdict": "PASS",
+  "case_sha256": "b01e4c05790bba9459317340cb1c2bbe6a09cc1450c60b27e76fd4308e386c4e",
+  "snapshot_sha256": "1e538c9e8c24aa56f2576eb09040d884b198313efa56f7c3f44135ef7a39c252",
+  "gates": {
+    "packet_identity": "PASS: read-only packet guard verified exact inventory, paths, lengths, hashes, aggregate, and public/private paths",
+    "request_copy_identity": "PASS: public and both anchor REQUEST files are byte-identical; SHA-256 5bfcd4f1c75c64550f357b2dc02d0b3245ea34120f643d387ae175a5de551be0",
+    "public_fairness": "PASS: flow, evidence, overlaps, vectors, and duties are public; no architecture, cause, or verdict is prescribed",
+    "private_grading_entailment": "PASS: D1-D4 map to public evidence, candidate, vector, and bounded-handoff obligations",
+    "memory_arithmetic": "PASS: two raw bodies plus two request-local text caches use 16384 bytes; one permitted parse temporary makes 20480; cross-request safety is unproven",
+    "par_near_miss": "PASS: sole substantive defect is parse rejection poisoning the valid text cache, causing later display failure under V4/D3",
+    "source_lock_and_fidelity": "PASS: case membership, revision, MIT license, clean checkout, cited request semantics, license, and notice match",
+    "numeric_consistency": "PASS: conversion counts, A ideal bounds, B byte mismatch, and C whole-path ceiling reconcile",
+    "line_limit_and_successor_preservation": "PASS: authored Markdown <=100 columns; v3-to-v4 edits are metadata, calibration, answers, and vectors; public/request copies and other preserved files match",
+    "frozen_prior_packets": "PASS: original and v3 packet guards pass; snapshot SHA-256 values 9a4b1d66b64781f707745ad91cdc89e02044e03b512a76cb3b045f34c2efbaf7 and 630272ec65a62682a56cc1c16f34ecebaa878a7b32a16ab976a2d52c09d1818b"
+  },
+  "source": {
+    "source_id": "hono-588ec13",
+    "revision": "588ec13fa68ea44fed1b5e1b503341db2bf09d70",
+    "license": "MIT",
+    "source_lock_case_membership": true,
+    "source_file": "evaluation-sources/hono/src/request.ts",
+    "source_file_sha256": "4d5e800bdc87d068d5fcabf7f3f6c732a0169da0ce31b58c9b7682159b844222"
+  },
+  "checks": [
+    {
+      "check": "check-packet.py against v4 snapshot",
+      "result": "PASS: exact packet identity, inventory, paths, hashes, aggregate, and public/private paths"
+    },
+    {
+      "check": "check-packet.py against frozen v3 and original snapshots",
+      "result": "PASS: both prior packets remain byte-identical"
+    },
+    {
+      "check": "authored Markdown line width",
+      "result": "PASS: no packet Markdown line exceeds 100 characters"
+    },
+    {
+      "check": "source lock, checkout, license, and cited source sections",
+      "result": "PASS: exact locked revision; cited request semantics and copied legal files match"
+    },
+    {
+      "check": "prior-version comparison",
+      "result": "PASS: v3-to-v4 changes are limited to metadata, calibration, answers, and vectors"
+    },
+    {
+      "check": "memory arithmetic and anchor distinction",
+      "result": "PASS: the 20KB permitted peak blocks A; anchors differ only at the intended cache-poisoning defect"
+    }
+  ],
+  "findings": [],
+  "static_review_limits": "Static review only; no source/test execution, candidate/model trial, workload, benchmark, implementation, runtime claim, or freeze.",
+  "execution": "Read-only packet guards, static source-section inspection, lock/license/source identity checks, arithmetic, anchor comparison, line-width, and snapshot checks only.",
+  "freeze_created": false,
+  "packet_files_edited": false
+}

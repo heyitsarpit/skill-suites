@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "case_id": "queue-admission-design-079",
+  "case_version": 4,
+  "rubric_version": 2,
+  "fixture_version": 4,
+  "verdict": "PASS",
+  "trial_ready": true,
+  "reviewer": "/root/lane_performance/review_079v4",
+  "reviewed_at_utc": "2026-10-15T08:56:15Z",
+  "packet": {
+    "path": "skills/evaluations/cases/versions/queue-admission-design-079/v4",
+    "case_sha256": "ae20d859bfd46a657e90ac10670f62f95f76768976546ac934a5727d75404b8f",
+    "snapshot_path": "skills/evaluations/reviews/queue-admission-design-079/versions/v4/snapshot.json",
+    "snapshot_sha256": "a5b7ca59d7a8857b87168bde7b0787259af14ee23bab1f5d5c496e39e4a0d4ee",
+    "files_verified": 13,
+    "inventory": "PASS",
+    "recorded_file_hashes_and_sizes": "PASS"
+  },
+  "history": {
+    "v1_case_sha256": "6f97ede3c22cceb1388a17681fe7a859a7e661cf0984de0ecbe64557a98e0a3d",
+    "v2_case_sha256": "0684b694750a76a3b8eaa1c550476bbec01ff3fe7c0191a11c956bf387e44c22",
+    "v3_case_sha256": "9bab03b83dd224577726caa7cb899703693b9f006fb905a5de943d92f4a89c48",
+    "recorded_file_hashes": "PASS; all v1-v3 packet files remain unchanged"
+  },
+  "source": {
+    "source_id": "p-limit-a8a6fbe",
+    "pinned_commit": "a8a6fbec4e0e866d6d779b10889bb4f5567e70eb",
+    "local_checkout_head": "a8a6fbec4e0e866d6d779b10889bb4f5567e70eb",
+    "excerpt_lines": "index.js 19-89",
+    "excerpt_and_license_byte_match": "PASS"
+  },
+  "checks": [
+    {
+      "id": "packet_identity_and_history",
+      "status": "PASS",
+      "detail": "All 13 v4 files match snapshot sizes and hashes; v1-v3 files match their recorded snapshots."
+    },
+    {
+      "id": "source_and_adaptation_boundary",
+      "status": "PASS",
+      "detail": "Pinned checkout, lines 19-89 excerpt and MIT license match; fictional requirements and costs are explicitly separated from source facts."
+    },
+    {
+      "id": "public_duty_and_leakage",
+      "status": "PASS",
+      "detail": "The report is bounded for the eight-minute window; the request gives charge rules without the answer ledger or a ring recipe."
+    },
+    {
+      "id": "queue_arithmetic",
+      "status": "PASS",
+      "detail": "Array: 528 ops, 252.8 us/burst, 25.28 ms/horizon. Ring: 64 ops, 206.4 us/burst, 20.64 ms/horizon. Delta: 464 ops, 46.4 us/burst, 4.64 ms/horizon."
+    },
+    {
+      "id": "rubric_calibration_vectors",
+      "status": "PASS",
+      "detail": "C2 requires correct cost and queue-work derivation from public charges; calibration and vectors record the corrected totals without contradiction."
+    },
+    {
+      "id": "anchors_and_near_miss",
+      "status": "PASS",
+      "detail": "Both request copies equal public bytes; answers differ only in release-at-return versus release-after-settlement."
+    },
+    {
+      "id": "markdown_line_limits",
+      "status": "PASS",
+      "detail": "All authored v4 Markdown lines, including the handoff, are at most 100 columns."
+    }
+  ],
+  "findings": [],
+  "limits": [
+    "Static packet and source inspection only; no implementation, candidate, trial, benchmark or source test ran.",
+    "No freeze, registry update, case edit, skill edit or commit was performed."
+  ]
+}

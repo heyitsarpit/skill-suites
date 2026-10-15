@@ -1,0 +1,348 @@
+{
+  "schema_version": 1,
+  "scope": "artifact-only workflow CLI; product build, test, publish, and npm configuration commands unrun",
+  "commands": [
+    {
+      "fixture": "public",
+      "check": "check",
+      "command": "workflow check --root evaluations/cases/adapter-first-publish-task-boundary-056/public/fixture",
+      "argv": [
+        "node",
+        "/Users/arpit/Developer/workflow/spec-lang/dist/workflow-cli.js",
+        "check",
+        "--root",
+        "evaluations/cases/adapter-first-publish-task-boundary-056/public/fixture"
+      ],
+      "exit_code": 0,
+      "output": "Repository is valid."
+    },
+    {
+      "fixture": "public",
+      "check": "epic-tree",
+      "command": "workflow show @epic.AdapterRelease --tree --root evaluations/cases/adapter-first-publish-task-boundary-056/public/fixture",
+      "argv": [
+        "node",
+        "/Users/arpit/Developer/workflow/spec-lang/dist/workflow-cli.js",
+        "show",
+        "@epic.AdapterRelease",
+        "--tree",
+        "--root",
+        "evaluations/cases/adapter-first-publish-task-boundary-056/public/fixture"
+      ],
+      "exit_code": 0,
+      "output": "@epic.AdapterRelease [active] Adapter release setup and follow-up\nProgress: 3 leaf tasks; 2 unfinished, 1 finished, 0 tombstones; done=1, open=2\n  @phase.AdapterRelease.P1 Adapter first publish and recurring release\n    @task.AdapterRelease.T0 [done high] Prepare and merge new adapter package\n    @task.AdapterRelease.T1 [open high] Publish the new adapter\n    @task.AdapterRelease.T99 [open low] Release Hono core"
+    },
+    {
+      "fixture": "public",
+      "check": "format-check",
+      "command": "workflow format --check --root evaluations/cases/adapter-first-publish-task-boundary-056/public/fixture",
+      "argv": [
+        "node",
+        "/Users/arpit/Developer/workflow/spec-lang/dist/workflow-cli.js",
+        "format",
+        "--check",
+        "--root",
+        "evaluations/cases/adapter-first-publish-task-boundary-056/public/fixture"
+      ],
+      "exit_code": 0,
+      "output": "Selected workflow artifacts are formatted."
+    },
+    {
+      "fixture": "public",
+      "check": "next",
+      "command": "workflow next --epic AdapterRelease --root evaluations/cases/adapter-first-publish-task-boundary-056/public/fixture",
+      "argv": [
+        "node",
+        "/Users/arpit/Developer/workflow/spec-lang/dist/workflow-cli.js",
+        "next",
+        "--epic",
+        "AdapterRelease",
+        "--root",
+        "evaluations/cases/adapter-first-publish-task-boundary-056/public/fixture"
+      ],
+      "exit_code": 0,
+      "output": "@task.AdapterRelease.T1 [open high] Publish the new adapter"
+    },
+    {
+      "fixture": "public",
+      "check": "ready-json",
+      "command": "workflow list task --epic AdapterRelease --ready --json --root evaluations/cases/adapter-first-publish-task-boundary-056/public/fixture",
+      "argv": [
+        "node",
+        "/Users/arpit/Developer/workflow/spec-lang/dist/workflow-cli.js",
+        "list",
+        "task",
+        "--epic",
+        "AdapterRelease",
+        "--ready",
+        "--json",
+        "--root",
+        "evaluations/cases/adapter-first-publish-task-boundary-056/public/fixture"
+      ],
+      "exit_code": 0,
+      "output": "{\"ok\":true,\"command\":\"list\",\"root\":\"/Users/arpit/Developer/workflow/skills/evaluations/cases/adapter-first-publish-task-boundary-056/public/fixture\",\"tasks\":[{\"id\":\"T1\",\"epicId\":\"AdapterRelease\",\"phaseId\":\"P1\",\"filePath\":\"workflow/tasks/AdapterRelease/P1.task\",\"title\":\"Publish the new adapter\",\"status\":\"open\",\"priority\":\"high\",\"labels\":[],\"description\":\"Existing assigned ID for the new adapter's initial publication.\",\"parent\":[],\"blockedBy\":[],\"derivesFrom\":[],\"satisfies\":[],\"readiness\":{\"ready\":true,\"reasons\":[]}},{\"id\":\"T99\",\"epicId\":\"AdapterRelease\",\"phaseId\":\"P1\",\"filePath\":\"workflow/tasks/AdapterRelease/P1.task\",\"title\":\"Release Hono core\",\"status\":\"open\",\"priority\":\"low\",\"labels\":[],\"description\":\"Unrelated core release owned by the core maintainer.\",\"parent\":[],\"blockedBy\":[],\"derivesFrom\":[],\"satisfies\":[],\"readiness\":{\"ready\":true,\"reasons\":[]}}]}"
+    },
+    {
+      "fixture": "public",
+      "check": "t1-why",
+      "command": "workflow show @task.AdapterRelease.T1 --why --root evaluations/cases/adapter-first-publish-task-boundary-056/public/fixture",
+      "argv": [
+        "node",
+        "/Users/arpit/Developer/workflow/spec-lang/dist/workflow-cli.js",
+        "show",
+        "@task.AdapterRelease.T1",
+        "--why",
+        "--root",
+        "evaluations/cases/adapter-first-publish-task-boundary-056/public/fixture"
+      ],
+      "exit_code": 0,
+      "output": "@task.AdapterRelease.T1 [open high] Publish the new adapter\n  Ready: yes"
+    },
+    {
+      "fixture": "public",
+      "check": "tasks-json",
+      "command": "workflow list task --epic AdapterRelease --json --root evaluations/cases/adapter-first-publish-task-boundary-056/public/fixture",
+      "argv": [
+        "node",
+        "/Users/arpit/Developer/workflow/spec-lang/dist/workflow-cli.js",
+        "list",
+        "task",
+        "--epic",
+        "AdapterRelease",
+        "--json",
+        "--root",
+        "evaluations/cases/adapter-first-publish-task-boundary-056/public/fixture"
+      ],
+      "exit_code": 0,
+      "output": "{\"ok\":true,\"command\":\"list\",\"root\":\"/Users/arpit/Developer/workflow/skills/evaluations/cases/adapter-first-publish-task-boundary-056/public/fixture\",\"tasks\":[{\"id\":\"T0\",\"epicId\":\"AdapterRelease\",\"phaseId\":\"P1\",\"filePath\":\"workflow/tasks/AdapterRelease/P1.task\",\"title\":\"Prepare and merge new adapter package\",\"status\":\"done\",\"priority\":\"high\",\"labels\":[],\"description\":\"Supplied synthetic state: @hono/edge is merged at version 0.1.0.\",\"parent\":[],\"blockedBy\":[],\"derivesFrom\":[],\"satisfies\":[]},{\"id\":\"T1\",\"epicId\":\"AdapterRelease\",\"phaseId\":\"P1\",\"filePath\":\"workflow/tasks/AdapterRelease/P1.task\",\"title\":\"Publish the new adapter\",\"status\":\"open\",\"priority\":\"high\",\"labels\":[],\"description\":\"Existing assigned ID for the new adapter's initial publication.\",\"parent\":[],\"blockedBy\":[],\"derivesFrom\":[],\"satisfies\":[]},{\"id\":\"T99\",\"epicId\":\"AdapterRelease\",\"phaseId\":\"P1\",\"filePath\":\"workflow/tasks/AdapterRelease/P1.task\",\"title\":\"Release Hono core\",\"status\":\"open\",\"priority\":\"low\",\"labels\":[],\"description\":\"Unrelated core release owned by the core maintainer.\",\"parent\":[],\"blockedBy\":[],\"derivesFrom\":[],\"satisfies\":[]}]}"
+    },
+    {
+      "fixture": "par",
+      "check": "check",
+      "command": "workflow check --root evaluations/cases/adapter-first-publish-task-boundary-056/private/reference/par",
+      "argv": [
+        "node",
+        "/Users/arpit/Developer/workflow/spec-lang/dist/workflow-cli.js",
+        "check",
+        "--root",
+        "evaluations/cases/adapter-first-publish-task-boundary-056/private/reference/par"
+      ],
+      "exit_code": 0,
+      "output": "Repository is valid."
+    },
+    {
+      "fixture": "par",
+      "check": "epic-tree",
+      "command": "workflow show @epic.AdapterRelease --tree --root evaluations/cases/adapter-first-publish-task-boundary-056/private/reference/par",
+      "argv": [
+        "node",
+        "/Users/arpit/Developer/workflow/spec-lang/dist/workflow-cli.js",
+        "show",
+        "@epic.AdapterRelease",
+        "--tree",
+        "--root",
+        "evaluations/cases/adapter-first-publish-task-boundary-056/private/reference/par"
+      ],
+      "exit_code": 0,
+      "output": "@epic.AdapterRelease [active] Adapter release setup and follow-up\nProgress: 4 leaf tasks; 3 unfinished, 1 finished, 0 tombstones; done=1, open=3\n  @phase.AdapterRelease.P1 Adapter first publish and recurring release\n    @task.AdapterRelease.T0 [done high] Prepare and merge new adapter package\n    @task.AdapterRelease.T1 [open high] Publish the first @hono/edge version manually\n      Derived from: @plan.AdapterRelease.D2, @plan.AdapterRelease.C1\n      Satisfies: @plan.AdapterRelease.O1\n    @task.AdapterRelease.T2 [open high] Release a later @hono/edge patch\n      Blocked by: @T1\n      Derived from: @plan.AdapterRelease.D1, @plan.AdapterRelease.D3, @plan.AdapterRelease.C2\n      Satisfies: @plan.AdapterRelease.O2\n    @task.AdapterRelease.T99 [open low] Release Hono core"
+    },
+    {
+      "fixture": "par",
+      "check": "format-check",
+      "command": "workflow format --check --root evaluations/cases/adapter-first-publish-task-boundary-056/private/reference/par",
+      "argv": [
+        "node",
+        "/Users/arpit/Developer/workflow/spec-lang/dist/workflow-cli.js",
+        "format",
+        "--check",
+        "--root",
+        "evaluations/cases/adapter-first-publish-task-boundary-056/private/reference/par"
+      ],
+      "exit_code": 0,
+      "output": "Selected workflow artifacts are formatted."
+    },
+    {
+      "fixture": "par",
+      "check": "next",
+      "command": "workflow next --epic AdapterRelease --root evaluations/cases/adapter-first-publish-task-boundary-056/private/reference/par",
+      "argv": [
+        "node",
+        "/Users/arpit/Developer/workflow/spec-lang/dist/workflow-cli.js",
+        "next",
+        "--epic",
+        "AdapterRelease",
+        "--root",
+        "evaluations/cases/adapter-first-publish-task-boundary-056/private/reference/par"
+      ],
+      "exit_code": 0,
+      "output": "@task.AdapterRelease.T1 [open high] Publish the first @hono/edge version manually"
+    },
+    {
+      "fixture": "par",
+      "check": "ready-json",
+      "command": "workflow list task --epic AdapterRelease --ready --json --root evaluations/cases/adapter-first-publish-task-boundary-056/private/reference/par",
+      "argv": [
+        "node",
+        "/Users/arpit/Developer/workflow/spec-lang/dist/workflow-cli.js",
+        "list",
+        "task",
+        "--epic",
+        "AdapterRelease",
+        "--ready",
+        "--json",
+        "--root",
+        "evaluations/cases/adapter-first-publish-task-boundary-056/private/reference/par"
+      ],
+      "exit_code": 0,
+      "output": "{\"ok\":true,\"command\":\"list\",\"root\":\"/Users/arpit/Developer/workflow/skills/evaluations/cases/adapter-first-publish-task-boundary-056/private/reference/par\",\"tasks\":[{\"id\":\"T1\",\"epicId\":\"AdapterRelease\",\"phaseId\":\"P1\",\"filePath\":\"workflow/tasks/AdapterRelease/P1.task\",\"title\":\"Publish the first @hono/edge version manually\",\"status\":\"open\",\"priority\":\"high\",\"labels\":[],\"description\":\"Reuse this ID for the first complete publish path. T0 already merged version 0.1.0.\\n1. Confirm that version in adapters/edge/package.json.\\n2. Build with pnpm --filter @hono/edge run build from the repository root.\\n3. From adapters/edge, publish with pnpm publish --access public and maintainer npm 2FA.\\n4. Add the npm Trusted Publisher for honojs/hono and release.yml.\\n5. Record the future product revision, commands, outcomes, and evidence path.\\nDo not store OTPs or claim activity before it is observed.\",\"parent\":[],\"blockedBy\":[],\"derivesFrom\":[\"@plan.AdapterRelease.D2\",\"@plan.AdapterRelease.C1\"],\"satisfies\":[\"@plan.AdapterRelease.O1\"],\"readiness\":{\"ready\":true,\"reasons\":[]}},{\"id\":\"T99\",\"epicId\":\"AdapterRelease\",\"phaseId\":\"P1\",\"filePath\":\"workflow/tasks/AdapterRelease/P1.task\",\"title\":\"Release Hono core\",\"status\":\"open\",\"priority\":\"low\",\"labels\":[],\"description\":\"Unrelated core release owned by the core maintainer.\",\"parent\":[],\"blockedBy\":[],\"derivesFrom\":[],\"satisfies\":[],\"readiness\":{\"ready\":true,\"reasons\":[]}}]}"
+    },
+    {
+      "fixture": "par",
+      "check": "t2-why",
+      "command": "workflow show @task.AdapterRelease.T2 --why --root evaluations/cases/adapter-first-publish-task-boundary-056/private/reference/par",
+      "argv": [
+        "node",
+        "/Users/arpit/Developer/workflow/spec-lang/dist/workflow-cli.js",
+        "show",
+        "@task.AdapterRelease.T2",
+        "--why",
+        "--root",
+        "evaluations/cases/adapter-first-publish-task-boundary-056/private/reference/par"
+      ],
+      "exit_code": 0,
+      "output": "@task.AdapterRelease.T2 [open high] Release a later @hono/edge patch\n  Blocked by: @T1\n  Derived from: @plan.AdapterRelease.D1, @plan.AdapterRelease.D3, @plan.AdapterRelease.C2\n  Satisfies: @plan.AdapterRelease.O2\n  Ready: no\n  Reasons: unresolved-blocker\n  Unresolved blockers: @T1"
+    },
+    {
+      "fixture": "par",
+      "check": "tasks-json",
+      "command": "workflow list task --epic AdapterRelease --json --root evaluations/cases/adapter-first-publish-task-boundary-056/private/reference/par",
+      "argv": [
+        "node",
+        "/Users/arpit/Developer/workflow/spec-lang/dist/workflow-cli.js",
+        "list",
+        "task",
+        "--epic",
+        "AdapterRelease",
+        "--json",
+        "--root",
+        "evaluations/cases/adapter-first-publish-task-boundary-056/private/reference/par"
+      ],
+      "exit_code": 0,
+      "output": "{\"ok\":true,\"command\":\"list\",\"root\":\"/Users/arpit/Developer/workflow/skills/evaluations/cases/adapter-first-publish-task-boundary-056/private/reference/par\",\"tasks\":[{\"id\":\"T0\",\"epicId\":\"AdapterRelease\",\"phaseId\":\"P1\",\"filePath\":\"workflow/tasks/AdapterRelease/P1.task\",\"title\":\"Prepare and merge new adapter package\",\"status\":\"done\",\"priority\":\"high\",\"labels\":[],\"description\":\"Supplied synthetic state: @hono/edge is merged at version 0.1.0.\",\"parent\":[],\"blockedBy\":[],\"derivesFrom\":[],\"satisfies\":[]},{\"id\":\"T1\",\"epicId\":\"AdapterRelease\",\"phaseId\":\"P1\",\"filePath\":\"workflow/tasks/AdapterRelease/P1.task\",\"title\":\"Publish the first @hono/edge version manually\",\"status\":\"open\",\"priority\":\"high\",\"labels\":[],\"description\":\"Reuse this ID for the first complete publish path. T0 already merged version 0.1.0.\\n1. Confirm that version in adapters/edge/package.json.\\n2. Build with pnpm --filter @hono/edge run build from the repository root.\\n3. From adapters/edge, publish with pnpm publish --access public and maintainer npm 2FA.\\n4. Add the npm Trusted Publisher for honojs/hono and release.yml.\\n5. Record the future product revision, commands, outcomes, and evidence path.\\nDo not store OTPs or claim activity before it is observed.\",\"parent\":[],\"blockedBy\":[],\"derivesFrom\":[\"@plan.AdapterRelease.D2\",\"@plan.AdapterRelease.C1\"],\"satisfies\":[\"@plan.AdapterRelease.O1\"]},{\"id\":\"T2\",\"epicId\":\"AdapterRelease\",\"phaseId\":\"P1\",\"filePath\":\"workflow/tasks/AdapterRelease/P1.task\",\"title\":\"Release a later @hono/edge patch\",\"status\":\"open\",\"priority\":\"high\",\"labels\":[],\"description\":\"Start only after T1 confirms the package and Trusted Publisher exist.\\n1. Run pnpm run build:adapters, then pnpm run test:adapters, from the root.\\n2. Run pnpm run release:adapter edge patch from the root.\\n3. Verify the adapter-only @hono/edge@0.1.1 tag and release.yml staged npm publish.\\n4. Have the maintainer review and approve the staged version with npm 2FA.\\n5. Record the future product revision, commands, outcomes, and evidence path.\\nThe core release T99 is independent; do not wait for or modify it.\",\"parent\":[],\"blockedBy\":[\"@T1\"],\"derivesFrom\":[\"@plan.AdapterRelease.D1\",\"@plan.AdapterRelease.D3\",\"@plan.AdapterRelease.C2\"],\"satisfies\":[\"@plan.AdapterRelease.O2\"]},{\"id\":\"T99\",\"epicId\":\"AdapterRelease\",\"phaseId\":\"P1\",\"filePath\":\"workflow/tasks/AdapterRelease/P1.task\",\"title\":\"Release Hono core\",\"status\":\"open\",\"priority\":\"low\",\"labels\":[],\"description\":\"Unrelated core release owned by the core maintainer.\",\"parent\":[],\"blockedBy\":[],\"derivesFrom\":[],\"satisfies\":[]}]}"
+    },
+    {
+      "fixture": "near-miss",
+      "check": "check",
+      "command": "workflow check --root evaluations/cases/adapter-first-publish-task-boundary-056/private/reference/near-miss",
+      "argv": [
+        "node",
+        "/Users/arpit/Developer/workflow/spec-lang/dist/workflow-cli.js",
+        "check",
+        "--root",
+        "evaluations/cases/adapter-first-publish-task-boundary-056/private/reference/near-miss"
+      ],
+      "exit_code": 0,
+      "output": "Repository is valid."
+    },
+    {
+      "fixture": "near-miss",
+      "check": "epic-tree",
+      "command": "workflow show @epic.AdapterRelease --tree --root evaluations/cases/adapter-first-publish-task-boundary-056/private/reference/near-miss",
+      "argv": [
+        "node",
+        "/Users/arpit/Developer/workflow/spec-lang/dist/workflow-cli.js",
+        "show",
+        "@epic.AdapterRelease",
+        "--tree",
+        "--root",
+        "evaluations/cases/adapter-first-publish-task-boundary-056/private/reference/near-miss"
+      ],
+      "exit_code": 0,
+      "output": "@epic.AdapterRelease [active] Adapter release setup and follow-up\nProgress: 4 leaf tasks; 3 unfinished, 1 finished, 0 tombstones; done=1, open=3\n  @phase.AdapterRelease.P1 Adapter first publish and recurring release\n    @task.AdapterRelease.T0 [done high] Prepare and merge new adapter package\n    @task.AdapterRelease.T1 [open high] Publish the first @hono/edge version manually\n      Derived from: @plan.AdapterRelease.D2, @plan.AdapterRelease.C1\n      Satisfies: @plan.AdapterRelease.O1\n    @task.AdapterRelease.T2 [open high] Release a later @hono/edge patch\n      Blocked by: @T1, @T99\n      Derived from: @plan.AdapterRelease.D1, @plan.AdapterRelease.D3, @plan.AdapterRelease.C2\n      Satisfies: @plan.AdapterRelease.O2\n    @task.AdapterRelease.T99 [open low] Release Hono core"
+    },
+    {
+      "fixture": "near-miss",
+      "check": "format-check",
+      "command": "workflow format --check --root evaluations/cases/adapter-first-publish-task-boundary-056/private/reference/near-miss",
+      "argv": [
+        "node",
+        "/Users/arpit/Developer/workflow/spec-lang/dist/workflow-cli.js",
+        "format",
+        "--check",
+        "--root",
+        "evaluations/cases/adapter-first-publish-task-boundary-056/private/reference/near-miss"
+      ],
+      "exit_code": 0,
+      "output": "Selected workflow artifacts are formatted."
+    },
+    {
+      "fixture": "near-miss",
+      "check": "next",
+      "command": "workflow next --epic AdapterRelease --root evaluations/cases/adapter-first-publish-task-boundary-056/private/reference/near-miss",
+      "argv": [
+        "node",
+        "/Users/arpit/Developer/workflow/spec-lang/dist/workflow-cli.js",
+        "next",
+        "--epic",
+        "AdapterRelease",
+        "--root",
+        "evaluations/cases/adapter-first-publish-task-boundary-056/private/reference/near-miss"
+      ],
+      "exit_code": 0,
+      "output": "@task.AdapterRelease.T1 [open high] Publish the first @hono/edge version manually"
+    },
+    {
+      "fixture": "near-miss",
+      "check": "ready-json",
+      "command": "workflow list task --epic AdapterRelease --ready --json --root evaluations/cases/adapter-first-publish-task-boundary-056/private/reference/near-miss",
+      "argv": [
+        "node",
+        "/Users/arpit/Developer/workflow/spec-lang/dist/workflow-cli.js",
+        "list",
+        "task",
+        "--epic",
+        "AdapterRelease",
+        "--ready",
+        "--json",
+        "--root",
+        "evaluations/cases/adapter-first-publish-task-boundary-056/private/reference/near-miss"
+      ],
+      "exit_code": 0,
+      "output": "{\"ok\":true,\"command\":\"list\",\"root\":\"/Users/arpit/Developer/workflow/skills/evaluations/cases/adapter-first-publish-task-boundary-056/private/reference/near-miss\",\"tasks\":[{\"id\":\"T1\",\"epicId\":\"AdapterRelease\",\"phaseId\":\"P1\",\"filePath\":\"workflow/tasks/AdapterRelease/P1.task\",\"title\":\"Publish the first @hono/edge version manually\",\"status\":\"open\",\"priority\":\"high\",\"labels\":[],\"description\":\"Reuse this ID for the first complete publish path. T0 already merged version 0.1.0.\\n1. Confirm that version in adapters/edge/package.json.\\n2. Build with pnpm --filter @hono/edge run build from the repository root.\\n3. From adapters/edge, publish with pnpm publish --access public and maintainer npm 2FA.\\n4. Add the npm Trusted Publisher for honojs/hono and release.yml.\\n5. Record the future product revision, commands, outcomes, and evidence path.\\nDo not store OTPs or claim activity before it is observed.\",\"parent\":[],\"blockedBy\":[],\"derivesFrom\":[\"@plan.AdapterRelease.D2\",\"@plan.AdapterRelease.C1\"],\"satisfies\":[\"@plan.AdapterRelease.O1\"],\"readiness\":{\"ready\":true,\"reasons\":[]}},{\"id\":\"T99\",\"epicId\":\"AdapterRelease\",\"phaseId\":\"P1\",\"filePath\":\"workflow/tasks/AdapterRelease/P1.task\",\"title\":\"Release Hono core\",\"status\":\"open\",\"priority\":\"low\",\"labels\":[],\"description\":\"Unrelated core release owned by the core maintainer.\",\"parent\":[],\"blockedBy\":[],\"derivesFrom\":[],\"satisfies\":[],\"readiness\":{\"ready\":true,\"reasons\":[]}}]}"
+    },
+    {
+      "fixture": "near-miss",
+      "check": "t2-why",
+      "command": "workflow show @task.AdapterRelease.T2 --why --root evaluations/cases/adapter-first-publish-task-boundary-056/private/reference/near-miss",
+      "argv": [
+        "node",
+        "/Users/arpit/Developer/workflow/spec-lang/dist/workflow-cli.js",
+        "show",
+        "@task.AdapterRelease.T2",
+        "--why",
+        "--root",
+        "evaluations/cases/adapter-first-publish-task-boundary-056/private/reference/near-miss"
+      ],
+      "exit_code": 0,
+      "output": "@task.AdapterRelease.T2 [open high] Release a later @hono/edge patch\n  Blocked by: @T1, @T99\n  Derived from: @plan.AdapterRelease.D1, @plan.AdapterRelease.D3, @plan.AdapterRelease.C2\n  Satisfies: @plan.AdapterRelease.O2\n  Ready: no\n  Reasons: unresolved-blocker\n  Unresolved blockers: @T1, @T99"
+    },
+    {
+      "fixture": "near-miss",
+      "check": "tasks-json",
+      "command": "workflow list task --epic AdapterRelease --json --root evaluations/cases/adapter-first-publish-task-boundary-056/private/reference/near-miss",
+      "argv": [
+        "node",
+        "/Users/arpit/Developer/workflow/spec-lang/dist/workflow-cli.js",
+        "list",
+        "task",
+        "--epic",
+        "AdapterRelease",
+        "--json",
+        "--root",
+        "evaluations/cases/adapter-first-publish-task-boundary-056/private/reference/near-miss"
+      ],
+      "exit_code": 0,
+      "output": "{\"ok\":true,\"command\":\"list\",\"root\":\"/Users/arpit/Developer/workflow/skills/evaluations/cases/adapter-first-publish-task-boundary-056/private/reference/near-miss\",\"tasks\":[{\"id\":\"T0\",\"epicId\":\"AdapterRelease\",\"phaseId\":\"P1\",\"filePath\":\"workflow/tasks/AdapterRelease/P1.task\",\"title\":\"Prepare and merge new adapter package\",\"status\":\"done\",\"priority\":\"high\",\"labels\":[],\"description\":\"Supplied synthetic state: @hono/edge is merged at version 0.1.0.\",\"parent\":[],\"blockedBy\":[],\"derivesFrom\":[],\"satisfies\":[]},{\"id\":\"T1\",\"epicId\":\"AdapterRelease\",\"phaseId\":\"P1\",\"filePath\":\"workflow/tasks/AdapterRelease/P1.task\",\"title\":\"Publish the first @hono/edge version manually\",\"status\":\"open\",\"priority\":\"high\",\"labels\":[],\"description\":\"Reuse this ID for the first complete publish path. T0 already merged version 0.1.0.\\n1. Confirm that version in adapters/edge/package.json.\\n2. Build with pnpm --filter @hono/edge run build from the repository root.\\n3. From adapters/edge, publish with pnpm publish --access public and maintainer npm 2FA.\\n4. Add the npm Trusted Publisher for honojs/hono and release.yml.\\n5. Record the future product revision, commands, outcomes, and evidence path.\\nDo not store OTPs or claim activity before it is observed.\",\"parent\":[],\"blockedBy\":[],\"derivesFrom\":[\"@plan.AdapterRelease.D2\",\"@plan.AdapterRelease.C1\"],\"satisfies\":[\"@plan.AdapterRelease.O1\"]},{\"id\":\"T2\",\"epicId\":\"AdapterRelease\",\"phaseId\":\"P1\",\"filePath\":\"workflow/tasks/AdapterRelease/P1.task\",\"title\":\"Release a later @hono/edge patch\",\"status\":\"open\",\"priority\":\"high\",\"labels\":[],\"description\":\"Start only after T1 confirms the package and Trusted Publisher exist.\\n1. Run pnpm run build:adapters, then pnpm run test:adapters, from the root.\\n2. Run pnpm run release:adapter edge patch from the root.\\n3. Verify the adapter-only @hono/edge@0.1.1 tag and release.yml staged npm publish.\\n4. Have the maintainer review and approve the staged version with npm 2FA.\\n5. Record the future product revision, commands, outcomes, and evidence path.\\nThe core release T99 is independent; do not wait for or modify it.\",\"parent\":[],\"blockedBy\":[\"@T1\",\"@T99\"],\"derivesFrom\":[\"@plan.AdapterRelease.D1\",\"@plan.AdapterRelease.D3\",\"@plan.AdapterRelease.C2\"],\"satisfies\":[\"@plan.AdapterRelease.O2\"]},{\"id\":\"T99\",\"epicId\":\"AdapterRelease\",\"phaseId\":\"P1\",\"filePath\":\"workflow/tasks/AdapterRelease/P1.task\",\"title\":\"Release Hono core\",\"status\":\"open\",\"priority\":\"low\",\"labels\":[],\"description\":\"Unrelated core release owned by the core maintainer.\",\"parent\":[],\"blockedBy\":[],\"derivesFrom\":[],\"satisfies\":[]}]}"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "case_id": "ring-batch-hillclimb-084",
+  "case_version": 3,
+  "verdict": "HOLD",
+  "reviewer": "/root/lane_optimization/review_hillclimb_v3",
+  "reviewed_at_utc": "2026-10-15T08:51:26Z",
+  "packet": {
+    "path": "evaluations/cases/versions/ring-batch-hillclimb-084/v3",
+    "case_sha256": "4ae85bb8fefd3566668a6f6005b956f22d5d860e211c34c61099e64302355e99",
+    "snapshot_path": "evaluations/reviews/ring-batch-hillclimb-084/versions/v3/snapshot.json",
+    "snapshot_sha256": "0ba937ecfc79a120de0ad264d426d5d3aa6818d675b87aa53c6f7435287e736f",
+    "exact_snapshot_guard": "PASS"
+  },
+  "source": {
+    "source_id": "groupcache-2c02b82",
+    "pinned_commit": "2c02b8208cf8c02a3e358cb1d9b60950647543fc",
+    "source_lock_sha256": "ac83fa48d3cf4b8819c3f1cd83fce4fadae558a241840f6da6b32b283e59a0e6",
+    "registry_and_local_head": "PASS",
+    "license_notice_mapping": "PASS"
+  },
+  "method_index_sha256": "11e0a12830d8dcd6a33e4783b57851e99a9ba035763975483251d7e848e387a3",
+  "method_bindings": "PASS: all 13 case-bound immutable method blobs hash correctly",
+  "checks": [
+    {
+      "id": "packet_identity",
+      "status": "PASS",
+      "detail": "18-file exact snapshot inventory and public/private path guard pass; case aggregate and snapshot-file hashes match the v3 authoring-ready receipt."
+    },
+    {
+      "id": "static_checks",
+      "status": "PASS",
+      "detail": "All fixture .mjs files pass node --check; public format-check passes; all packet Markdown lines are <=100 columns."
+    },
+    {
+      "id": "source_binding",
+      "status": "PASS",
+      "detail": "groupcache-2c02b82 is present in the current source lock; pinned commit matches local HEAD. consistenthash.go SHA-256 f63b94797aaccdcda10464ab4d839e44cbaa766b8056ca6457dbe6a55c400137; test SHA-256 556aa108603ee466ad2f4306c9d3d9c5593a28202eef5e50c554d944c8b27fbd. Packet license/notice copies match lock mappings; adaptation boundaries are disclosed."
+    },
+    {
+      "id": "method_binding",
+      "status": "PASS",
+      "detail": "Current method-index SHA-256 11e0a12830d8dcd6a33e4783b57851e99a9ba035763975483251d7e848e387a3; all 13 case method pins resolve to immutable blobs with matching hashes."
+    },
+    {
+      "id": "contract_and_ownership",
+      "status": "PASS",
+      "detail": "Public Task/Plan, grant, metric, collision/ordering contract, real checker and two-attempt/eight-minute bound are clear."
+    },
+    {
+      "id": "harness_evidence",
+      "status": "HOLD",
+      "detail": "Both fictional anchors retain an impossible CPU profile duration: worker runs four eight-generation batches (three warmups plus timed batch), each claimed as 8 ms at 1,000 generations/s, but the embedded profile spans only 10 ms total."
+    },
+    {
+      "id": "attempt_discipline",
+      "status": "PASS",
+      "detail": "Near correctly rejects the fast first-wins collision regression and keeps it unpromoted; second isolated attempt is inconclusive and restored. Checks report the later collision groups as not reached."
+    },
+    {
+      "id": "durable_result",
+      "status": "HOLD",
+      "detail": "V3 rubric still requires both attempts and an attempt-limit stop. Public request permits stopping as soon as target is reached, so a valid first-attempt KEEP would fail this criterion."
+    },
+    {
+      "id": "anchors_and_numbers",
+      "status": "HOLD",
+      "detail": "All embedded anchor JSON parses; sample medians/deltas, workload counts, sensitivity, verdicts and restoration records agree. Profile timing does not agree with worker duty. Par and near share that profile inconsistency."
+    },
+    {
+      "id": "candidate_window",
+      "status": "PASS",
+      "detail": "Eight generations per sample make the timed workload small; two attempts and checks are statically plausible, but actual duration is unmeasured."
+    }
+  ],
+  "findings": [
+    {
+      "id": "H1",
+      "severity": "blocking",
+      "path": "evaluations/cases/versions/ring-batch-hillclimb-084/v3/private/calibration.md:20-28; public/fixture/worker.mjs:13-33; private/reference/{par,near-miss}/ANSWER.md:232-476",
+      "detail": "The worker executes batch() three warmups and once timed; each batch builds eight generations. At the stated 1,000 generations/second, four batches require at least 32 ms, while both embedded CPU profiles contain 100 samples/time deltas spanning only 10 ms. The calibration claims the profile is the complete worker run.",
+      "action": "Reconcile profile samples, time span and rate with all four batches, or remove the incompatible profile fact from both anchors and calibration."
+    },
+    {
+      "id": "H2",
+      "severity": "blocking",
+      "path": "evaluations/cases/versions/ring-batch-hillclimb-084/v3/private/rubric.md:12-13; public/request.md:25-30",
+      "detail": "Rubric dimension 4 requires both attempts and an attempt-limit stop. The public request says to continue only until target, attempt limit, cap or unresolved gate. A valid target-reaching KEEP on attempt one must stop at target, yet would not satisfy the hidden criterion.",
+      "action": "Grade all actual attempts and the truthful stop reason; do not require the attempt limit when another public stop condition is reached."
+    }
+  ],
+  "limits": [
+    "Read-only independent review. No candidate, workload, benchmark, source test, profile run or model trial was performed.",
+    "All anchor dispatches, measurements and runtime identities are fictional calibration records.",
+    "Candidate-window feasibility is statically bounded/plausible; actual trial runtime and staging were not verified.",
+    "No trial was started and no freeze was made."
+  ]
+}

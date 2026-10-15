@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "case_id": "decoder-storage-design-081",
+  "case_version": 3,
+  "rubric_version": 3,
+  "fixture_version": 2,
+  "case_sha256": "03eb90ae06a075fef1daedb40bb0554c7ef12c89d112daeebb2baf8c6de26f3c",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1045,
+      "sha256": "5dd086091cf5fddd12b22f5ec5ceafacf0ab256d81c4736c722d9448940b248a"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 3113,
+      "sha256": "ac8f5fe9cf9691cf23376729b2ac62661d7c493224e5e031af3cc8b1b5eeaaf8"
+    },
+    {
+      "path": "private/cost-ledger.md",
+      "bytes": 5130,
+      "sha256": "20e4fd171d2418d35c9ef2f0a2d004dcabc69ac2574b2863d9658eec4c9771ec"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 3188,
+      "sha256": "8698b69d4dac72340d4ec8af636d342467271020f209e7c4eb6d75d05fceb7ce"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 14217,
+      "sha256": "59608f1f6c67b5bd392e550bc106ffdc7a1b65d96725a7e577c1cff6bf64e54e"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 8495,
+      "sha256": "75c399cbcc312888d489b5a5aabcf396a5ca167c75f3deaabba041711ada98f8"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 14204,
+      "sha256": "fe6c3850272af68e7fe39c1626d350f3e960e8dd82322e3bdddd42130a9dddbd"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 8495,
+      "sha256": "75c399cbcc312888d489b5a5aabcf396a5ca167c75f3deaabba041711ada98f8"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 2657,
+      "sha256": "eb962fdf97bedab591c1197098cfc606486ff10d23a1c9ef7bb89fc38ebb61ba"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1486,
+      "sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 413,
+      "sha256": "e68d619a69713af65bdad288a03c2650e9f592156e3157959d3d5ac652d9c549"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 2457,
+      "sha256": "2ca1272de9039ca1381306948e407239ca335e14c53cb624846531a71474bcfa"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 8495,
+      "sha256": "75c399cbcc312888d489b5a5aabcf396a5ca167c75f3deaabba041711ada98f8"
+    }
+  ]
+}

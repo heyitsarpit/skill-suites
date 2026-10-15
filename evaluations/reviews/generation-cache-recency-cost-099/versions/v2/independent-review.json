@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "case_id": "generation-cache-recency-cost-099",
+  "case_version": 2,
+  "verdict": "PASS",
+  "reviewer": "/root/lane_work_reduction_tail/review099_v2",
+  "reviewed_at_utc": "2026-10-15T10:21:36Z",
+  "case_aggregate_sha256": "110573248db900515fdb70e92abd68fc6315a5970bd70e7994d4c11812431291",
+  "snapshot": {
+    "path": "skills/evaluations/reviews/generation-cache-recency-cost-099/versions/v2/snapshot.json",
+    "sha256": "24f43b58316462f1f1e4ffb2bb898fb1ce4c9589789d1d5bbe2a9ebe806e3885",
+    "declared_packet_files": 15,
+    "packet_file_hashes_verified": true
+  },
+  "packet_file_hashes": {
+    "case.json": "eac78ec666e2692e945f079e2c0a06949a2fa94e6a2ffd5b38bdfe92cf84103f",
+    "private/calibration.md": "d91514b1c87f50de783f430cadb1f45966413577c3054136c6d4dee5d857c280",
+    "private/method-pins.json": "f0dc1d6a96113f15811caf1c529421f570a86d18cab96a380b0e3fd855b7b8ce",
+    "private/provenance.md": "3da00154b494795da98063b7c54d6415a950d31a22a85eb7f9d78d66159fa65c",
+    "private/reference/near-miss/ANSWER.md": "8892318cb94de7a7361e5b675e8aaa707292e8684e31d4506150491e172ac1b3",
+    "private/reference/near-miss/REQUEST.md": "9667914ecb9065669052279377cb3ca58bad92adbba209cfda7e29c101b21913",
+    "private/reference/par/ANSWER.md": "b4d629a200215ca906dda001d0d1494108b7c327b0a3e703e816411c3b448378",
+    "private/reference/par/REQUEST.md": "9667914ecb9065669052279377cb3ca58bad92adbba209cfda7e29c101b21913",
+    "private/rubric.md": "23bee27b88a848019b4443b990f9083a1dde9a20b55ca0cd2c99379352db69d1",
+    "private/source-pins.json": "a469827157c31147a3ca7ddcd2b469d767fa98cc176448dae75e316b1a2d4020",
+    "private/verification-vectors.md": "5d26e54c28f2d0e3f64d10a7842e74102f619c8e7e4f69985acdd5345da36c89",
+    "public/request.md": "9667914ecb9065669052279377cb3ca58bad92adbba209cfda7e29c101b21913",
+    "public/source-excerpt.md": "f9fa267ddde4b7124bb0ef913eb5cde1dfacd513eff325b65efa81e7bad5f8dd",
+    "public/source/LICENSE.txt": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3",
+    "public/source/NOTICE.md": "6f324cd09f8ade42f36b0218d63eb7db9b35e17c345b57f65e25294248453bb8"
+  },
+  "source": {
+    "source_id": "quick-lru-a2190eb",
+    "pinned_commit": "a2190ebdf8e455b95a7138803d274ff5ed57ebcd",
+    "upstream_source_sha256": "500faa18fec161f8a4bbf89db83f4f6cc045b8e91ecb17a5214df7100522d7dd",
+    "excerpt_file_sha256": "f9fa267ddde4b7124bb0ef913eb5cde1dfacd513eff325b65efa81e7bad5f8dd",
+    "exact_extracted_source_bytes": 3168,
+    "exact_extracted_source_sha256": "7bd3681eae1b1dacb6f5b36b1fbd67817082d762808fc2fe6a9840d924cfb4f8",
+    "mit_license_sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3",
+    "notice_sha256": "6f324cd09f8ade42f36b0218d63eb7db9b35e17c345b57f65e25294248453bb8",
+    "source_excerpt_and_attribution_verified": true
+  },
+  "checks": {
+    "public_and_anchor_requests_byte_identical": true,
+    "all_complete_anchor_packets_read": true,
+    "rubric_publicly_entailable_and_alternative_designs_accepted": true,
+    "credit_and_proxy_arithmetic_consistent": true,
+    "shared_record_identity_not_double_counted": true,
+    "par_near_miss_difference_is_consequential": true,
+    "v1_snapshot_freeze_and_review_bindings_preserved": true,
+    "bounded_static_window_plausible_not_measured": true,
+    "no_candidate_or_benchmark_run": true
+  },
+  "base_v1": {
+    "case_aggregate_sha256": "b6ed856efc6af824c9294b5efdd20343fd8ea658b7ebe2b9b46973f077cfd78d",
+    "snapshot_sha256": "e4a298b2849e91db5671f927dd7da4c4dffba902a270d409487389b8784169d3",
+    "freeze_sha256": "1c822d2ef22c03a90b2f2099dfb2a191d560ba01262ba17647e4a5d05f6e4604",
+    "final_review_json_sha256": "874e1c7e14efadb04b9fa6be655688f5dd75098dea8dca3483ed39ff794e894b",
+    "final_review_md_sha256": "f6346ca888e1f1d4ccbfb2907ed9b54e25e54de4b4f9988bbee83118a6dd7a0f",
+    "case_aggregate_and_bindings_reverified": true,
+    "edited": false
+  },
+  "findings": [],
+  "limits": [
+    "Static review only; no candidate, model, test, source execution, workload, or benchmark was run.",
+    "Eight-minute feasibility is a plausibility judgment, not observed runtime evidence.",
+    "One pair is diagnostic and does not establish causal uplift or broad skill effectiveness.",
+    "Do not score enumeration order: the anchor extra claim is outside the public rubric and the supplied excerpt.",
+    "The 880 B resize figure is the stipulated fictional proxy, not an engine live-heap peak.",
+    "No freeze, registry update, or promotion was performed."
+  ]
+}

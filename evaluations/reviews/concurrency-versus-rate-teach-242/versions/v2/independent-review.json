@@ -1,0 +1,29 @@
+{
+  "case_id": "concurrency-versus-rate-teach-242",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 1,
+  "verdict": "PASS",
+  "scope": "independent full static review; freeze separate",
+  "reviewer": "/root/core_independent_review",
+  "reviewed_at_utc": "2026-10-15T08:58:27Z",
+  "case_sha256": "48c7ab695ec7af9b1f289a0a475a68107e7408741e906c9bdb6691f62edc45fa",
+  "snapshot_file_sha256": "2686deec2afaba184053b5ffb8e4414ce2df7e91e7a8f601bfa6cf438e08a26c",
+  "checks": [
+    "exact packet identity across all 13 files",
+    "pinned source supports reservation and settlement release",
+    "public synthetic facts entail the required concurrency/rate distinctions",
+    "par covers public duties and near miss isolates one false rate guarantee",
+    "rubric is traceable, alternative-friendly, and optional-combination aware",
+    "bounded concise teaching output fits the task"
+  ],
+  "criteria": [],
+  "repairs_required": [],
+  "nonblocking_note": null,
+  "source_revision": "a8a6fbec4e0e866d6d779b10889bb4f5567e70eb",
+  "source_bindings": {
+    "evaluation-sources/p-limit/index.js": "edde12a4a4dbdbe8d27161cdd0853db0bab435d5dc6c15f9f4dedc27ee9bca60",
+    "evaluation-sources/p-limit/license": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+  },
+  "execution": "review only; no product/source test/candidate execution or benchmark"
+}

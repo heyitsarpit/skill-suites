@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "source_id": "H3",
+  "canonical_source_id": "hono",
+  "revision": "588ec13fa68ea44fed1b5e1b503341db2bf09d70",
+  "version": "4.13.13",
+  "license": "MIT",
+  "upstream_files": [
+    {
+      "path": "src/compose.ts",
+      "bytes": 2203,
+      "sha256": "6c49ae86221a98c855ee8d3a4178ff85ffb6791154637be0c7f75e74541d61fd"
+    },
+    {
+      "path": "src/context.ts",
+      "bytes": 22725,
+      "sha256": "0c6b70d66a89e9d70854f29c2276cd462b81ba5e016b8d66e2a352100dceb0f3"
+    },
+    {
+      "path": "src/hono-base.ts",
+      "bytes": 16479,
+      "sha256": "71cbd52cc2f985d5a04da702cb7f18f9dea12a02c64ad98317c901ce236030a4"
+    }
+  ],
+  "public_files": {
+    "public/hono/LICENSE": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115",
+    "public/hono/source-excerpts.md": "9ca81b2cd82b560010ecfd27304683b50d2341408bc60c4e7a834ad19f30a28a"
+  }
+}

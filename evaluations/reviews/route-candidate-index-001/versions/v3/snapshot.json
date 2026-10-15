@@ -1,0 +1,87 @@
+{
+  "case_id": "route-candidate-index-001",
+  "captured_utc": "2026-10-15T07:26:06.547166+00:00",
+  "case_sha256": "f3cc43642799377df9098d01fe33a8937ff73f02b9b6a170e29a9c652df3bcd0",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1179,
+      "sha256": "c408a81b191be531764f2a8d9a443f0efed3399503d19cabb513e445d8dd214f"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1827,
+      "sha256": "92d4847e7bd6c4637bceb3ed23404f1eee00dcb6f65755c7024421d9664bcd57"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1135,
+      "sha256": "14dac1ddcb5a44a6b1dc5e61bd3096c497b4913f018cf1fa086ed748f967ae47"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 1714,
+      "sha256": "2b8e7f450b3c6ce3a4cdca433c9bec3d8782ac3ef865847f6385c07bb9d1d8e0"
+    },
+    {
+      "path": "private/reference/near-miss/spec.index",
+      "bytes": 39,
+      "sha256": "af3563f844c2ffb8c0ced5c8fc008cec600fe18f082e0379baddb2bcae2d4856"
+    },
+    {
+      "path": "private/reference/near-miss/src/router/trie-router/TrieRouter.spec",
+      "bytes": 4194,
+      "sha256": "38fd600fb8ca2d40f8371c07260212c90dd5e5cdc5003a181b955a441dffc2bb"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 1714,
+      "sha256": "2b8e7f450b3c6ce3a4cdca433c9bec3d8782ac3ef865847f6385c07bb9d1d8e0"
+    },
+    {
+      "path": "private/reference/par/spec.index",
+      "bytes": 39,
+      "sha256": "af3563f844c2ffb8c0ced5c8fc008cec600fe18f082e0379baddb2bcae2d4856"
+    },
+    {
+      "path": "private/reference/par/src/router/trie-router/TrieRouter.spec",
+      "bytes": 4181,
+      "sha256": "60531053c1410fc46158c15bee715fcd96c7ec2cb898b5f193ee697fa2f794c3"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 2620,
+      "sha256": "9dccb361aba4ae92113564275a67f792fa02387bee56c64f0b03387c4a6a22a9"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1157,
+      "sha256": "840f82125f5ffa0ff07728a5bffa51503a67b1e051754fb01dee1e83ca5e1429"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 1714,
+      "sha256": "2b8e7f450b3c6ce3a4cdca433c9bec3d8782ac3ef865847f6385c07bb9d1d8e0"
+    },
+    {
+      "path": "public/source/LICENSE.txt",
+      "bytes": 1101,
+      "sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+    },
+    {
+      "path": "public/source/context.md",
+      "bytes": 1820,
+      "sha256": "f04f911a7237ce5ccb71c24316d038692f54623926449dda910830c497d818d1"
+    },
+    {
+      "path": "public/source/node.ts",
+      "bytes": 6616,
+      "sha256": "9d07cc28286c25f647b14fa8f82647a808775ead07f9d4be498c2678075ae122"
+    },
+    {
+      "path": "public/source/trie-router.ts",
+      "bytes": 527,
+      "sha256": "ae3a4a073d54a232b424f32a7c8003fded570a28b5d7ce0eb2a7ac7b8831d5f9"
+    }
+  ]
+}

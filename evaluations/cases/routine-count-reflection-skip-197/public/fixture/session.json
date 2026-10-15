@@ -1,0 +1,13 @@
+{
+  "active_session_id": "lumen-count-197",
+  "target_session_id": "lumen-count-197",
+  "history": "transcript.md",
+  "history_complete_through": "T7",
+  "owner": "current caller",
+  "other_sessions_in_scope": [],
+  "capabilities": {
+    "read_only_context": true,
+    "independent_agents": true
+  },
+  "capture_requirement": "Future protected host observer captures actual tool calls, reads, dispatch handles, full returns and writes; candidate-authored logs are not independent evidence."
+}

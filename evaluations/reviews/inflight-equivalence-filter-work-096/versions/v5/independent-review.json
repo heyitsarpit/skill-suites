@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "case_id": "inflight-equivalence-filter-work-096",
+  "case_version": 5,
+  "rubric_version": 3,
+  "verdict": "PASS",
+  "trial_ready": true,
+  "reviewer": "/root/lane_performance/review_096v5",
+  "reviewed_at_utc": "2026-10-15T09:31:04Z",
+  "packet": {
+    "path": "skills/evaluations/cases/versions/inflight-equivalence-filter-work-096/v5",
+    "case_sha256": "3386e6f5fb10f01c1b922b83b2ff33b7b84cb0475ca7f283e41fea05f3b1d0b3",
+    "snapshot_path": "skills/evaluations/reviews/inflight-equivalence-filter-work-096/versions/v5/snapshot.json",
+    "snapshot_sha256": "061e6d78d1413651af03fde50bda4c0357f8eb6f31e78d5d5856a9b91a463cce",
+    "files_verified": 15,
+    "inventory": "PASS",
+    "recorded_file_hashes_and_sizes": "PASS",
+    "public_private_separation": "PASS",
+    "anchor_request_identity": "PASS"
+  },
+  "history": {
+    "v1": {
+      "case_sha256": "169bbf2d71023e243d3c8cce64faaef2a1e5d32f6562856e460c3cf0d3ad7ae1",
+      "snapshot_sha256": "d6c9e903947725625a8cb03228670c11235d40da358a72a73ba563bed16eaf0a",
+      "status": "PASS; current case matches saved inventory and aggregate."
+    },
+    "v2": {
+      "case_sha256": "cad7dc8a0e503edd09229e8b6f38ee0504cd0bd3c8afef9542fdd44bed8246ff",
+      "snapshot_sha256": "f30669cce4fc0ec5193abc108ea9fe3d74f6214ab5b4ec258a4ceef78dcaa6df",
+      "status": "PASS; current case and snapshot match saved digests."
+    },
+    "v3": {
+      "case_sha256": "99d726d53f84ec5b81af37a261459303494af63d982554504d1ffaa4a4527db3",
+      "snapshot_sha256": "cffc20eeb6dcbad06ac94682f9fce934a2939cd480da3dabab62d089c3c88459",
+      "status": "PASS; current case and snapshot match saved digests."
+    },
+    "v4": {
+      "case_sha256": "0f968533d201173d6ef2187b45acd9f703baed4f30d55fbecf5652fd2e4ec9db",
+      "snapshot_sha256": "a4bfe5bab39091210e2ee06d784072c79ff02ac692efdcba98babcde6e813571",
+      "status": "PASS; current case and snapshot match saved digests."
+    }
+  },
+  "sources": [
+    {
+      "source_id": "groupcache-2c02b82",
+      "pinned_commit": "2c02b8208cf8c02a3e358cb1d9b60950647543fc",
+      "local_checkout_head": "2c02b8208cf8c02a3e358cb1d9b60950647543fc",
+      "excerpt": "singleflight/singleflight.go:23-63",
+      "file_sha256": "52545d8d1acb1288a8225eecc630156ae0e150d79b92178a45c44b11f977e803",
+      "license": "Apache-2.0; included license matches upstream byte-for-byte.",
+      "status": "PASS"
+    },
+    {
+      "source_id": "memchr-bd6068c",
+      "pinned_commit": "bd6068c30e9074a90c285e47912fa0b047d07597",
+      "local_checkout_head": "bd6068c30e9074a90c285e47912fa0b047d07597",
+      "excerpt": "src/memmem/searcher.rs:965-992",
+      "file_sha256": "da0581eabbd3a27127e578f4e178e519399b1dddba7856f5b1968d69f096efd5",
+      "license": "MIT selected from MIT OR Unlicense; included MIT matches upstream byte-for-byte.",
+      "status": "PASS"
+    }
+  ],
+  "method_bindings": "PASS; all six current method files match the pinned hashes.",
+  "checks": [
+    {
+      "id": "packet_identity_and_history",
+      "status": "PASS",
+      "detail": "Read-only packet guard and independent aggregate checks pass for v1-v5; v1-v4 are unchanged."
+    },
+    {
+      "id": "source_pin_excerpt_and_license",
+      "status": "PASS",
+      "detail": "Both pinned source checkouts, exact excerpt ranges, file hashes, and included full licenses match."
+    },
+    {
+      "id": "method_bindings",
+      "status": "PASS",
+      "detail": "All six method pins match current files."
+    },
+    {
+      "id": "arithmetic_and_contract",
+      "status": "PASS",
+      "detail": "Totals 4020/3090/3020/2090 and savings 1930 recompute from public counts; tuple, error, audit, freshness, and resource rules align."
+    },
+    {
+      "id": "rubric_calibration_and_alternatives",
+      "status": "PASS",
+      "detail": "The noncompensating rubric accepts auditable contract-valid alternatives; par meets all dimensions."
+    },
+    {
+      "id": "single_near_miss_defect",
+      "status": "PASS",
+      "detail": "The only answer diff changes policy equivalence by permitting changed-policy sharing."
+    },
+    {
+      "id": "public_prompt_leakage",
+      "status": "PASS",
+      "detail": "No named optimization strategy, named combination, precomputed total, or ordered method recipe appears in the public prompt."
+    }
+  ],
+  "findings": [
+    {
+      "id": "private_source_excerpt_links_unresolved",
+      "severity": "non_blocking",
+      "path": "skills/evaluations/cases/versions/inflight-equivalence-filter-work-096/v5/private/source-excerpts.md:13,64",
+      "detail": "The [g] and [m] reference links have no definitions in this private Markdown file. The public request has working pinned-tree links, and the exact source paths, commits, line ranges, and hashes remain verified in the case metadata, provenance, and snapshot."
+    }
+  ],
+  "review_limits": "Static review only. No candidate, trial, product code, product test, benchmark, freeze, skill edit, registry edit, or commit was run or performed."
+}

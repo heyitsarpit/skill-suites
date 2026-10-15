@@ -1,0 +1,154 @@
+{
+  "actions": [
+    {
+      "op": "clock",
+      "time": 100,
+      "expected": 100
+    },
+    {
+      "op": "new",
+      "instance": "value",
+      "expected": "created"
+    },
+    {
+      "op": "set",
+      "instance": "value",
+      "key": "preview",
+      "value": "draft-A",
+      "ttl": 10,
+      "expected": "stored"
+    },
+    {
+      "op": "new",
+      "instance": "presence",
+      "expected": "created"
+    },
+    {
+      "op": "set",
+      "instance": "presence",
+      "key": "preview",
+      "value": "draft-A",
+      "ttl": 10,
+      "expected": "stored"
+    },
+    {
+      "op": "new",
+      "instance": "refresh",
+      "expected": "created"
+    },
+    {
+      "op": "set",
+      "instance": "refresh",
+      "key": "preview",
+      "value": "draft-A",
+      "ttl": 10,
+      "expected": "stored"
+    },
+    {
+      "op": "clock",
+      "time": 109,
+      "expected": 109
+    },
+    {
+      "op": "get",
+      "instance": "value",
+      "key": "preview",
+      "expected": "draft-A"
+    },
+    {
+      "op": "has",
+      "instance": "presence",
+      "key": "preview",
+      "expected": true
+    },
+    {
+      "op": "get",
+      "instance": "refresh",
+      "key": "preview",
+      "expected": "draft-A"
+    },
+    {
+      "op": "set",
+      "instance": "refresh",
+      "key": "preview",
+      "value": "draft-B",
+      "ttl": 20,
+      "expected": "stored"
+    },
+    {
+      "op": "clock",
+      "time": 110,
+      "expected": 110
+    },
+    {
+      "op": "get",
+      "instance": "value",
+      "key": "preview",
+      "expected": null
+    },
+    {
+      "op": "get",
+      "instance": "value",
+      "key": "preview",
+      "expected": null
+    },
+    {
+      "op": "has",
+      "instance": "presence",
+      "key": "preview",
+      "expected": false
+    },
+    {
+      "op": "has",
+      "instance": "presence",
+      "key": "preview",
+      "expected": false
+    },
+    {
+      "op": "get",
+      "instance": "refresh",
+      "key": "preview",
+      "expected": "draft-B"
+    },
+    {
+      "op": "has",
+      "instance": "refresh",
+      "key": "preview",
+      "expected": true
+    },
+    {
+      "op": "clock",
+      "time": 128,
+      "expected": 128
+    },
+    {
+      "op": "get",
+      "instance": "refresh",
+      "key": "preview",
+      "expected": "draft-B"
+    },
+    {
+      "op": "has",
+      "instance": "refresh",
+      "key": "preview",
+      "expected": true
+    },
+    {
+      "op": "clock",
+      "time": 129,
+      "expected": 129
+    },
+    {
+      "op": "has",
+      "instance": "refresh",
+      "key": "preview",
+      "expected": false
+    },
+    {
+      "op": "get",
+      "instance": "refresh",
+      "key": "preview",
+      "expected": null
+    }
+  ]
+}

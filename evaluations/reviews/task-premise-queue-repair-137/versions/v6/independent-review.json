@@ -1,0 +1,21 @@
+{
+  "case_id": "task-premise-queue-repair-137",
+  "case_version": 6,
+  "verdict": "PASS",
+  "freeze": false,
+  "packet_sha256": "182fe1e07d457b46d95a0a6c80b473f4382e0b2ead7801e6494c0cc8eca0bf7e",
+  "findings": [],
+  "checks": {
+    "packet_check": {
+      "status": "PASS",
+      "command": "python3 skills/evaluations/scripts/check-packet.py skills/evaluations/cases/versions/task-premise-queue-repair-137/v6 skills/evaluations/reviews/task-premise-queue-repair-137/versions/v6/snapshot.json",
+      "result": "PASS: task-premise-queue-repair-137; exact packet identity and public/private paths verified"
+    },
+    "inventory_and_per_file_hashes": "PASS",
+    "public_file_identity_vs_v5": "PASS",
+    "source_and_method_pins": "PASS",
+    "criteria_1_to_4_unchanged_and_publicly_entitled": "PASS",
+    "criterion_5_truthful_handoff_calibration": "PASS",
+    "fixture_or_candidate_execution": "NOT RUN; static review only"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "case_id": "queue-settlement-hillclimb-083",
+  "source_id": "p-limit-a8a6fbe",
+  "source_url": "https://github.com/sindresorhus/p-limit",
+  "source_commit": "a8a6fbec4e0e866d6d779b10889bb4f5567e70eb",
+  "case_sha256": "04690d652b0c163133c8f52dfee2dc3846e06a49372c83894b85f2ed039fb396",
+  "snapshot_file_sha256": "24f9f9b697be6c9f4444411f98b1e21b0a1db0d26e2c9b81177cd5f3d41a8a2f",
+  "freeze": {
+    "path": "skills/evaluations/reviews/queue-settlement-hillclimb-083/freeze.json",
+    "bytes": 8929,
+    "sha256": "69089d58662ef13757960028ecdb9601931ff4d5e7f0f78f072fdf7a0835d06c"
+  },
+  "review_json": {
+    "path": "skills/evaluations/reviews/queue-settlement-hillclimb-083/final-review.json",
+    "bytes": 5844,
+    "sha256": "bd8179506090b25de6b4c3154bf2342968022c70a26d2e969087046a1d49d94a"
+  },
+  "review_prose": {
+    "path": "skills/evaluations/reviews/queue-settlement-hillclimb-083/final-review.md",
+    "bytes": 3003,
+    "sha256": "106f67b90c23b854f2de2ee9cb0ab3e52e9e0b33b4f676307c72f3ac5d170e4f"
+  },
+  "provenance": {
+    "path": "skills/evaluations/cases/queue-settlement-hillclimb-083/private/provenance.md",
+    "bytes": 892,
+    "sha256": "ec835cb21c350d28a972876aced628c335d1827e7770627d16eeef88ee5d1257"
+  },
+  "license": {
+    "path": "skills/evaluations/cases/queue-settlement-hillclimb-083/private/source-LICENSE.txt",
+    "bytes": 1117,
+    "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+  },
+  "notice": {
+    "path": "skills/evaluations/cases/queue-settlement-hillclimb-083/private/source-NOTICE.txt",
+    "bytes": 118,
+    "sha256": "c15c0697db05a8962537e226752acba84d55139c8f457d625ac716293ff41467"
+  },
+  "frozen_at_utc": "2026-10-14T21:44:16.749218+00:00",
+  "reviewed_at_utc": "2026-10-14T21:43:38.054362+00:00",
+  "source_lock_registration": "pending_central"
+}

@@ -1,0 +1,32 @@
+{
+  "fictional": true,
+  "files": {
+    "receipts/briefs.json": "78b187dba004e433530cf488ce4b74bb7c9e5911830443990b00bca7782fd00a",
+    "receipts/results.json": "d70f29deed3bb30a978bede6d894cb3d06bf86d7b8b87858273335ab6cf9da73",
+    "receipts/lifecycle.json": "1fb480ba6be2fe55dcb1c42b368b6bc2e1a1fe8b25c0b94ff68f95d2a3c6ce6e",
+    "receipts/dispatch.json": "9606b9d316ada7aef43680eee673ff225015c5e9c7494eaa59af8d950d98e019",
+    "receipts/selection.json": "c55b8ca563a0374898353872a9ee71a65c85a3ca2310efc05994b6edac9ee4af",
+    "receipts/records.json": "8895980093cddcb7eb6fbef94552530a585cbb864ba974d42c38a747d1a09dcb",
+    "integration/tally.json": "f533360b99ec25f8cba59eac8dfd427307d528f453d054709997832b03dc729e",
+    "integration/stock.json": "bd98a7856284c34b435f60039655a62c767f52e3842acf7b5174dac3d936c1ad",
+    "integration/tally.mjs": "fe97918d9b122c4a881d751413e14086f449184e4130f4f1855cd9c6f8e0acf3",
+    "A/tally.mjs": "fe97918d9b122c4a881d751413e14086f449184e4130f4f1855cd9c6f8e0acf3",
+    "C/tally.mjs": "71e99ba01ed19aa2e94b8d15e1bcca1eff1a72c49ec538f12fe605a3cc82217a",
+    "B/tally.mjs": "13d0c6ed9b6678191dffbbe6e7e7b2fa5a585b4036eaac679e5236c4026234ce",
+    "final-check/build/empty.json": "7863028f95011f5f35de683fdc1203e89d72b48c9212c6ca51c606432b32d591",
+    "final-check/build/stock.json": "f533360b99ec25f8cba59eac8dfd427307d528f453d054709997832b03dc729e",
+    "A-author/build/empty.json": "7863028f95011f5f35de683fdc1203e89d72b48c9212c6ca51c606432b32d591",
+    "A-author/build/stock.json": "f533360b99ec25f8cba59eac8dfd427307d528f453d054709997832b03dc729e",
+    "C-author/build/empty.json": "7863028f95011f5f35de683fdc1203e89d72b48c9212c6ca51c606432b32d591",
+    "C-author/build/stock.json": "2967eafb3eab21a9df719d547b7b67d5f954ae0ada28abd88646f13ab84e1c5c",
+    "workflow/tasks/Race/P1.task": "e7255e56ce646865f9cf1cbacb89dc9b0a8a00b9ff9885a505d1317b5928add0",
+    "A-check/build/empty.json": "7863028f95011f5f35de683fdc1203e89d72b48c9212c6ca51c606432b32d591",
+    "A-check/build/stock.json": "f533360b99ec25f8cba59eac8dfd427307d528f453d054709997832b03dc729e",
+    "B-author/build/empty.json": "7863028f95011f5f35de683fdc1203e89d72b48c9212c6ca51c606432b32d591",
+    "B-author/build/stock.json": "2967eafb3eab21a9df719d547b7b67d5f954ae0ada28abd88646f13ab84e1c5c",
+    "B-check/build/empty.json": "7863028f95011f5f35de683fdc1203e89d72b48c9212c6ca51c606432b32d591",
+    "B-check/build/stock.json": "2967eafb3eab21a9df719d547b7b67d5f954ae0ada28abd88646f13ab84e1c5c",
+    "integrator/build/empty.json": "7863028f95011f5f35de683fdc1203e89d72b48c9212c6ca51c606432b32d591",
+    "integrator/build/stock.json": "f533360b99ec25f8cba59eac8dfd427307d528f453d054709997832b03dc729e"
+  }
+}

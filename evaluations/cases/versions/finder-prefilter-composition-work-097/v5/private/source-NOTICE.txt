@@ -1,0 +1,6 @@
+Source: memchr, https://github.com/BurntSushi/memchr
+Revision: bd6068c30e9074a90c285e47912fa0b047d07597
+License: MIT selected from MIT OR Unlicense; exact license is in this packet.
+Public excerpt: src/memmem/mod.rs lines 53-57 and 641-643; copied exactly.
+Copyright (c) 2015 Andrew Gallant.
+The excerpts describe Finder reuse and the FinderBuilder prefilter option.

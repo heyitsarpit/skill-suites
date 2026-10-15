@@ -1,0 +1,182 @@
+{
+  "algorithm": "sha256(sorted relative UTF-8 path + NUL + exact file bytes + NUL)",
+  "approval": "standing_user_approval_after_independent_pass",
+  "author_start_utc": "2026-10-14T22:55:01Z",
+  "authoring_guards": [
+    {
+      "binding": "freeze-time informational historical guidance",
+      "path": "skills/evaluations/docs/authoring.md",
+      "sha256": "07398e530936e0d2bdf5afb16a36b46db17340020290c90dd5be476a791ff740"
+    },
+    {
+      "binding": "freeze-time informational historical guidance",
+      "path": "skills/evaluations/planning/sources.json",
+      "sha256": "8dddefd93644e4d1a8caf104b67660c0affb807c3a732581d943044395134d17"
+    },
+    {
+      "binding": "freeze-time informational historical guidance",
+      "path": "skills/evaluations/scripts/check-packet.py",
+      "sha256": "ff8a777ec46815b95f5141a1a601f6dbb8b31b8b5df914ed57d9b043ee1f9cfe"
+    }
+  ],
+  "capability_boundary": "Static review and test-recipe assessment only; test and fixture execution remain prohibited by the public request. No runtime behavior is claimed.",
+  "case_id": "queue-rejection-held-slot-048",
+  "case_metadata_status": "draft label preserved as exact reviewed bytes; external freeze is promotion authority",
+  "case_sha256": "a77d51a1494b349fbb6db2b8d029156edade0faad5d248230be47fcb64fe476b",
+  "case_version": 2,
+  "execution": "No source, fixture, test, candidate, harness, or benchmark execution before freeze; public request prohibits test execution.",
+  "files": [
+    {
+      "bytes": 1140,
+      "path": "case.json",
+      "sha256": "75ded07f6ea39d8f5545b367e01614a02d6f27b5f9f25bbdae299ce2d1e41cbb"
+    },
+    {
+      "bytes": 833,
+      "path": "private/calibration.md",
+      "sha256": "146ca1ff7ce36458daa4180444854abc161c3570bd23e89782b9b73e494c6c51"
+    },
+    {
+      "bytes": 478,
+      "path": "private/capability-check.md",
+      "sha256": "bb51a6023eb83c683d6a12a8cb4dc3b544693a232d34c2b88c7f638e2117d38f"
+    },
+    {
+      "bytes": 959,
+      "path": "private/method-pins.json",
+      "sha256": "b34fbd4460ee788a4b218b29372df02b2a4873e11ae944cb5699f24cd4099b04"
+    },
+    {
+      "bytes": 571,
+      "path": "private/provenance.md",
+      "sha256": "3ccb8a4b5f6f4ef59a1cce63199c63397a92296c4f674ae77697de7f975b532c"
+    },
+    {
+      "bytes": 5158,
+      "path": "private/reference/near-miss/ANSWER.md",
+      "sha256": "9b6b5ad668fd130af6ecddb4d6dadce60abacdb2a4c332214422940912c2ef77"
+    },
+    {
+      "bytes": 1534,
+      "path": "private/reference/near-miss/REQUEST.md",
+      "sha256": "de09e12944c02160c1cf8d694fc8704bba46d54c5e9ffabaed8ce88718dde148"
+    },
+    {
+      "bytes": 5143,
+      "path": "private/reference/par/ANSWER.md",
+      "sha256": "3d3a3159fac9b1f2feb256de717380143b4430447568ef94a73b7f0011fdb83f"
+    },
+    {
+      "bytes": 1534,
+      "path": "private/reference/par/REQUEST.md",
+      "sha256": "de09e12944c02160c1cf8d694fc8704bba46d54c5e9ffabaed8ce88718dde148"
+    },
+    {
+      "bytes": 1344,
+      "path": "private/rubric.md",
+      "sha256": "d21e956d0568411b3d7f60e784bfb685ca7e8c75bc3fc1765914136989b4b230"
+    },
+    {
+      "bytes": 1117,
+      "path": "private/source-LICENSE.txt",
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    },
+    {
+      "bytes": 89,
+      "path": "private/source-copyright.txt",
+      "sha256": "d44d3c947a33f909cae63b10fcc51d5d72f62fa3242308f05637b41739b12138"
+    },
+    {
+      "bytes": 595,
+      "path": "private/source-pins.json",
+      "sha256": "d53cb53b9b68ee37694e1706252f2faea3ba37154b2604f4e5061aed54568133"
+    },
+    {
+      "bytes": 678,
+      "path": "private/verification-vectors.md",
+      "sha256": "bece9a2a24f845ac4dddcd4825e7db01c53817b12a36a7f2d0bc41cba3a5967b"
+    },
+    {
+      "bytes": 3868,
+      "path": "public/index.js",
+      "sha256": "edde12a4a4dbdbe8d27161cdd0853db0bab435d5dc6c15f9f4dedc27ee9bca60"
+    },
+    {
+      "bytes": 94,
+      "path": "public/package.json",
+      "sha256": "cf1cc6da60225bb269c73d1601f8b56f17be2b813c6c5f8fd0ebeb7e919f0c50"
+    },
+    {
+      "bytes": 1534,
+      "path": "public/request.md",
+      "sha256": "de09e12944c02160c1cf8d694fc8704bba46d54c5e9ffabaed8ce88718dde148"
+    }
+  ],
+  "fixture_version": 1,
+  "frozen_at_utc": "2026-10-15T08:16:17Z",
+  "guidance_binding_policy": "Authoring and planning hashes remain historical metadata; current sources.lock.json is authoritative. Skill and source bytes are binding.",
+  "independent_review": "PASS",
+  "method_bindings": [
+    {
+      "path": "skills/testing-policy/SKILL.md",
+      "sha256": "f52385ca194ccbeb0e3c219f36e78720d68de84140ba65d23e803969ed661980"
+    },
+    {
+      "path": "skills/design-for-verification/SKILL.md",
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    },
+    {
+      "path": "skills/keep-intent-aligned/SKILL.md",
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    },
+    {
+      "path": "skills/evaluations/docs/authoring.md",
+      "sha256": "07398e530936e0d2bdf5afb16a36b46db17340020290c90dd5be476a791ff740"
+    },
+    {
+      "path": "skills/evaluations/planning/source-problem-map.md",
+      "sha256": "137c4b41e2163e61c270b809e871febc7a8d35bd24cad6802188bc32a0326808"
+    },
+    {
+      "path": "skills/evaluations/planning/sources.json",
+      "sha256": "8dddefd93644e4d1a8caf104b67660c0affb807c3a732581d943044395134d17"
+    }
+  ],
+  "review_binding": {
+    "review": "versions/v2/independent-review.json",
+    "review_file_sha256": "6d10392362f99d3c7dc91515170348054b4170252b8a21432cf4b243852c6fd7",
+    "review_prose": "versions/v2/independent-review.md",
+    "review_prose_sha256": "e60b83be1ba6b4a32a22adfd2b41b3b88d26ce41aaa7e593e5c594c08f03a66c",
+    "snapshot": "versions/v2/snapshot.json",
+    "snapshot_file_sha256": "69e2f94f726b779b5448076e2d7e37c0ec1e96c68a2ac80fad3e92d96f2f36fc"
+  },
+  "rubric_version": 2,
+  "schema_version": 1,
+  "source": {
+    "attribution": "Copyright (c) Sindre Sorhus; complete MIT notice retained privately. Public index.js is byte-identical production source; package wrapper and consumer test are independently authored.",
+    "canonical_source_id": "p-limit",
+    "copyright_path": "private/source-copyright.txt",
+    "copyright_sha256": "d44d3c947a33f909cae63b10fcc51d5d72f62fa3242308f05637b41739b12138",
+    "license": "MIT",
+    "license_path": "private/source-LICENSE.txt",
+    "license_sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3",
+    "provenance_path": "private/provenance.md",
+    "provenance_sha256": "3ccb8a4b5f6f4ef59a1cce63199c63397a92296c4f674ae77697de7f975b532c",
+    "revision": "a8a6fbec4e0e866d6d779b10889bb4f5567e70eb",
+    "source_id": "p-limit-P2",
+    "url": "https://github.com/sindresorhus/p-limit",
+    "verified_source_bindings": {
+      "evaluation-sources/p-limit/index.js": "edde12a4a4dbdbe8d27161cdd0853db0bab435d5dc6c15f9f4dedc27ee9bca60",
+      "evaluation-sources/p-limit/license": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3",
+      "evaluation-sources/p-limit/package.json": "daa6b0d168d7197eccbfef1c678e8f00b79d063129bf48f4ee2db38dc605ca7f"
+    }
+  },
+  "source_lock_registration": {
+    "canonical_source_id": "p-limit",
+    "case_source_id": "p-limit-P2",
+    "freeze_authorization": "Owner-authorized successor freeze after independent full PASS; no registry edit by lane.",
+    "freeze_time_sources_lock_sha256": "ac83fa48d3cf4b8819c3f1cd83fce4fadae558a241840f6da6b32b283e59a0e6",
+    "status": "case source membership verified; coordinator owns any registry changes"
+  },
+  "status": "approved_frozen"
+}

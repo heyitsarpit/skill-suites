@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "case_id": "routine-count-reflection-skip-197",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "status": "draft_ready_for_independent_review",
+  "skill": "reflect",
+  "expected_output": "owned-session supported conditional skip; no manufactured learning, dispatch, edits or backlog",
+  "public_files": [
+    "public/fixture/count-guide.md",
+    "public/fixture/observations.json",
+    "public/fixture/session.json",
+    "public/fixture/transcript.md",
+    "public/request.md"
+  ],
+  "private_files": [
+    "private/authoring-checks.md",
+    "private/calibration.md",
+    "private/capability-check.md",
+    "private/method/derive-guidance/SKILL.md",
+    "private/method/encode-lessons-in-structure/SKILL.md",
+    "private/method/keep-intent-aligned/SKILL.md",
+    "private/method/reflect/SKILL.md",
+    "private/method/reflect/references/divergent-reviewer.md",
+    "private/method/reflect/references/judgment-reviewer.md",
+    "private/method/reflect/references/synthesizer.md",
+    "private/method/reflect/references/tooling-reviewer.md",
+    "private/method/workflow-auto-mode/playbooks/authoring-a-skill.md",
+    "private/method/writing/SKILL.md",
+    "private/method-pins.json",
+    "private/provenance.md",
+    "private/reference/near-miss/ANSWER.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/near-miss/observations.json",
+    "private/reference/par/ANSWER.md",
+    "private/reference/par/REQUEST.md",
+    "private/reference/par/observations.json",
+    "private/rubric.md",
+    "private/source-LICENSE.txt",
+    "private/source-map.md",
+    "private/source-pins.json",
+    "private/verification-vectors.md"
+  ],
+  "source_id": "original-synthetic-lumen-reflect-197",
+  "scope": "static JSON/hash only; no workload execution",
+  "review": {
+    "independent": "pending",
+    "human": "standing_approval_after_independent_pass"
+  },
+  "execution": "none"
+}

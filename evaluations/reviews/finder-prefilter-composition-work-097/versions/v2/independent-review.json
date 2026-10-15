@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "case_id": "finder-prefilter-composition-work-097",
+  "case_version": 2,
+  "verdict": "HOLD",
+  "reviewer": "/root/lane_performance/review_097v2",
+  "reviewed_at_utc": "2026-10-15T08:52:29Z",
+  "packet": {
+    "path": "skills/evaluations/cases/versions/finder-prefilter-composition-work-097/v2",
+    "case_sha256": "0cf005ccd7c71603656672b4d95c4eb5d7609811517b594e77dabb2a954a90c4",
+    "snapshot_path": "skills/evaluations/reviews/finder-prefilter-composition-work-097/versions/v2/snapshot.json",
+    "snapshot_sha256": "31d92b41099ec90a4b63ca406a44d1023bd6301ca4be5fe8d0a6eb9d04af694c",
+    "exact_snapshot_guard": "PASS"
+  },
+  "source": {
+    "source_id": "memchr-bd6068c",
+    "pinned_commit": "bd6068c30e9074a90c285e47912fa0b047d07597",
+    "registry_and_local_head": "PASS",
+    "source_file_and_license": "PASS",
+    "method_pins": "PASS"
+  },
+  "checks": [
+    {
+      "id": "packet_identity",
+      "status": "PASS",
+      "detail": "Packet guard verifies all 13 files, per-file hashes, aggregate, and both byte-identical REQUEST copies. Handoff and snapshot identities match."
+    },
+    {
+      "id": "source_binding",
+      "status": "PASS",
+      "detail": "Registry includes the case; local memchr HEAD matches the pin. Source lines support Finder reuse and configurable heuristic prefilters only. Public/private MIT copies match upstream."
+    },
+    {
+      "id": "method_pins",
+      "status": "PASS",
+      "detail": "All six current method files match the private pins."
+    },
+    {
+      "id": "arithmetic_and_budgets",
+      "status": "PASS",
+      "detail": "All anchor totals, horizons, adverse assembled costs, break-even, memory, latency, freshness, and shifted-work conclusions are arithmetically consistent under the intended path matrix."
+    },
+    {
+      "id": "anchors_and_calibration",
+      "status": "PASS",
+      "detail": "Both complete anchors cover the public branches; their only behavioral difference is the z widening branch. Rubric dimensions, calibration, and vectors agree with the anchors under the intended path matrix."
+    },
+    {
+      "id": "source_grounding_and_leakage",
+      "status": "PASS",
+      "detail": "Adaptations and fictional captures are distinguished from source facts; no answer-bearing guidance was found in the public packet."
+    }
+  ],
+  "findings": [
+    {
+      "id": "H1",
+      "severity": "blocking",
+      "path": "skills/evaluations/cases/versions/finder-prefilter-composition-work-097/v2/public/request.md; skills/evaluations/cases/versions/finder-prefilter-composition-work-097/v2/private/calibration.md",
+      "detail": "The stated 710 filter-only cost implies one Finder per survivor, while 'Finder construction costs 20 per query' can imply one Finder total. This ambiguity changes the adverse filter branch: after query-level Finder reuse, 1+0.95*10=10.5>10; on the per-record construction path, 1+0.95*30=29.5<30. The private calibration requires the former without identifying that comparison baseline.",
+      "action": "Define construction as 20 per Finder; state that baseline and filter-only use per-record Finder construction while Finder-only and assembled reuse one Finder per query; state that the f+p*e filter comparison is after query-level Finder reuse."
+    }
+  ],
+  "limits": [
+    "Static packet, source, and arithmetic review only. No source tests, workload, benchmark, model run, or trial was performed.",
+    "All supplied performance numbers are fictional and establish no execution or runtime behavior."
+  ],
+  "execution": "static review only; no case/freeze edits, source test, benchmark, model run, or trial",
+  "report": "independent-review.md"
+}

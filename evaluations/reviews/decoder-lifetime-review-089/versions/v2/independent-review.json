@@ -1,0 +1,71 @@
+{
+  "case_id": "decoder-lifetime-review-089",
+  "case_version": 2,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "reviewer": "/root/lane_optimization/review_optimize_089v2",
+  "reviewed_at_utc": "2026-10-15T08:14:27Z",
+  "verdict": "PASS",
+  "case_sha256": "f5a72b84400f1aae02ec9674d4c872e2b8a3fcee0723cf45119396728c7a7674",
+  "snapshot_sha256": "09dc1b1bd6fa360c246a0001c27b05287cfb297f0da37a99a07c1cf74c413b12",
+  "gates": {
+    "packet_identity": "PASS: check-packet.py verified exact inventory, paths, bytes, and aggregate",
+    "request_copy_identity": "PASS: public request and both anchor REQUEST copies are byte-identical",
+    "public_scope_and_8_minute_practicality": "PASS: bounded static analysis and handoff only; no execution requested",
+    "private_grading_entailment": "PASS: rubric duties and numeric expectations derive from public inputs",
+    "par_near_miss": "PASS: sole calibrated defect overwrites retained C during D decode before C's last read",
+    "source_lock_and_fidelity": "PASS: lock membership, revision, license, and pinned Decode facts verified",
+    "fictional_numeric_provenance": "PASS: inputs are labeled fictional; derived counts and bounds are consistent",
+    "method_dependencies": "PASS: all five applicable pinned method documents match current SHA-256"
+  },
+  "source": {
+    "source_id": "snappy-9ae09f5",
+    "revision": "9ae09f520e93143c782aa6088d18a5e300c69dd0",
+    "license": "BSD-3-Clause",
+    "source_lock_case_membership": true,
+    "source_file": "evaluation-sources/snappy/decode.go",
+    "source_file_sha256_at_locked_revision": "d18764a5aff355a9ee3bbe7619b04b9e81a2578a94de0d2347dcc59bea6813e6"
+  },
+  "method_bindings": {
+    "expected": 5,
+    "matching": 5,
+    "files": [
+      {
+        "path": "optimize-software/SKILL.md",
+        "sha256": "8d7e32307befe32d0bc48e8b29f5be6a66d492ff5fe2b20dafb9d930a980cc16",
+        "current_sha256": "8d7e32307befe32d0bc48e8b29f5be6a66d492ff5fe2b20dafb9d930a980cc16"
+      },
+      {
+        "path": "optimize-software/references/memory.md",
+        "sha256": "ec92c90b36b53e23d6235535392be9e8e43233242eae6f8e828d650f87455330",
+        "current_sha256": "ec92c90b36b53e23d6235535392be9e8e43233242eae6f8e828d650f87455330"
+      },
+      {
+        "path": "optimize-software/references/validation.md",
+        "sha256": "27fd1968fc0c78642864436d7815ae370d61e034aaf154ae7721ae3cd05330c0",
+        "current_sha256": "27fd1968fc0c78642864436d7815ae370d61e034aaf154ae7721ae3cd05330c0"
+      },
+      {
+        "path": "work-reduction/SKILL.md",
+        "sha256": "37024ea35df63da9a17b04b1908c5ba62c5f158663b3fe308aeca8772f81e374",
+        "current_sha256": "37024ea35df63da9a17b04b1908c5ba62c5f158663b3fe308aeca8772f81e374"
+      },
+      {
+        "path": "benchmark-checklist/SKILL.md",
+        "sha256": "1122db6bc9d25cdc734acd1287df8eb38f1ec9c05067a9622ec1d182ea37ab7f",
+        "current_sha256": "1122db6bc9d25cdc734acd1287df8eb38f1ec9c05067a9622ec1d182ea37ab7f"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "check": "check-packet.py against v2 snapshot",
+      "result": "PASS: exact packet identity, inventory, paths, aggregate, and request copies"
+    }
+  ],
+  "findings": [],
+  "static_review_limits": "Static inspection only. No candidate/model trial, source tests, workload run, benchmark, implementation, or freeze; performance and runtime adherence remain unmeasured.",
+  "execution": "Static review of packet identity, source lock and facts, applicable method bindings, arithmetic, rubric, and anchors. No trial or runtime claim.",
+  "freeze_created": false,
+  "case_files_edited": false
+}

@@ -1,0 +1,450 @@
+{
+  "schema_version": 1,
+  "tool": "workflow v0.1.0",
+  "checks": [
+    {
+      "scope": "tool",
+      "argv": [
+        "workflow",
+        "--version"
+      ],
+      "exit_code": 0,
+      "stdout": "workflow v0.1.0\n",
+      "stderr": ""
+    },
+    {
+      "scope": "public",
+      "argv": [
+        "workflow",
+        "--root",
+        "/Users/arpit/Developer/workflow/skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3/public/repository",
+        "format",
+        "workflow/tasks/Decode/P1.task",
+        "--write"
+      ],
+      "exit_code": 0,
+      "stdout": "No formatting changes needed.\n",
+      "stderr": ""
+    },
+    {
+      "scope": "par",
+      "argv": [
+        "workflow",
+        "--root",
+        "/Users/arpit/Developer/workflow/skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3/private/reference/par",
+        "format",
+        "workflow/tasks/Decode/P1.task",
+        "--write"
+      ],
+      "exit_code": 0,
+      "stdout": "No formatting changes needed.\n",
+      "stderr": ""
+    },
+    {
+      "scope": "near_miss",
+      "argv": [
+        "workflow",
+        "--root",
+        "/Users/arpit/Developer/workflow/skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3/private/reference/near-miss",
+        "format",
+        "workflow/tasks/Decode/P1.task",
+        "--write"
+      ],
+      "exit_code": 0,
+      "stdout": "No formatting changes needed.\n",
+      "stderr": ""
+    },
+    {
+      "scope": "public",
+      "argv": [
+        "workflow",
+        "--root",
+        "/Users/arpit/Developer/workflow/skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3/public/repository",
+        "format",
+        "workflow/tasks/Decode/P1.task",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "Selected workflow artifacts are formatted.\n",
+      "stderr": ""
+    },
+    {
+      "scope": "public",
+      "argv": [
+        "workflow",
+        "--root",
+        "/Users/arpit/Developer/workflow/skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3/public/repository",
+        "check"
+      ],
+      "exit_code": 0,
+      "stdout": "Repository is valid.\n",
+      "stderr": ""
+    },
+    {
+      "scope": "public",
+      "argv": [
+        "workflow",
+        "--root",
+        "/Users/arpit/Developer/workflow/skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3/public/repository",
+        "show",
+        "@epic.Decode",
+        "--tree"
+      ],
+      "exit_code": 0,
+      "stdout": "@epic.Decode [active] Block decoder reuse\nProgress: 3 leaf tasks; 2 unfinished, 1 finished, 0 tombstones; done=1, open=2\n  @phase.Decode.P1 Block decode contract and callers\n    @task.Decode.T0 [done high] Preserve stream reader behavior\n    @task.Decode.T1 [open high] Continue block Decode work\n    @task.Decode.T99 [open low] Update unrelated compression guide\n",
+      "stderr": ""
+    },
+    {
+      "scope": "public",
+      "argv": [
+        "workflow",
+        "--root",
+        "/Users/arpit/Developer/workflow/skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3/public/repository",
+        "list",
+        "task",
+        "--epic",
+        "Decode",
+        "--json"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"ok\":true,\"command\":\"list\",\"root\":\"/Users/arpit/Developer/workflow/skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3/public/repository\",\"tasks\":[{\"id\":\"T0\",\"epicId\":\"Decode\",\"phaseId\":\"P1\",\"filePath\":\"workflow/tasks/Decode/P1.task\",\"title\":\"Preserve stream reader behavior\",\"status\":\"done\",\"priority\":\"high\",\"labels\":[],\"description\":\"Supplied synthetic state: Reader consumes framed stream input.\",\"parent\":[],\"blockedBy\":[],\"derivesFrom\":[],\"satisfies\":[]},{\"id\":\"T1\",\"epicId\":\"Decode\",\"phaseId\":\"P1\",\"filePath\":\"workflow/tasks/Decode/P1.task\",\"title\":\"Continue block Decode work\",\"status\":\"open\",\"priority\":\"high\",\"labels\":[],\"description\":\"Existing open ID for unfinished Decode work. Consult the active Plan and interface\\nnote to complete the relevant block API work; stream framing stays in Reader.\",\"parent\":[],\"blockedBy\":[],\"derivesFrom\":[],\"satisfies\":[]},{\"id\":\"T99\",\"epicId\":\"Decode\",\"phaseId\":\"P1\",\"filePath\":\"workflow/tasks/Decode/P1.task\",\"title\":\"Update unrelated compression guide\",\"status\":\"open\",\"priority\":\"low\",\"labels\":[],\"description\":\"Unrelated guide work owned by the documentation editor.\",\"parent\":[],\"blockedBy\":[],\"derivesFrom\":[],\"satisfies\":[]}]}\n",
+      "stderr": ""
+    },
+    {
+      "scope": "public",
+      "argv": [
+        "workflow",
+        "--root",
+        "/Users/arpit/Developer/workflow/skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3/public/repository",
+        "list",
+        "task",
+        "--epic",
+        "Decode",
+        "--ready"
+      ],
+      "exit_code": 0,
+      "stdout": "@task.Decode.T1 [open high] Continue block Decode work\n@task.Decode.T99 [open low] Update unrelated compression guide\n",
+      "stderr": ""
+    },
+    {
+      "scope": "public",
+      "argv": [
+        "workflow",
+        "--root",
+        "/Users/arpit/Developer/workflow/skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3/public/repository",
+        "list",
+        "task",
+        "--epic",
+        "Decode",
+        "--blocked"
+      ],
+      "exit_code": 0,
+      "stdout": "No tasks found.\n",
+      "stderr": ""
+    },
+    {
+      "scope": "public",
+      "argv": [
+        "workflow",
+        "--root",
+        "/Users/arpit/Developer/workflow/skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3/public/repository",
+        "next",
+        "--epic",
+        "Decode"
+      ],
+      "exit_code": 0,
+      "stdout": "@task.Decode.T1 [open high] Continue block Decode work\n",
+      "stderr": ""
+    },
+    {
+      "scope": "public",
+      "argv": [
+        "workflow",
+        "--root",
+        "/Users/arpit/Developer/workflow/skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3/public/repository",
+        "show",
+        "@task.Decode.T1",
+        "--why"
+      ],
+      "exit_code": 0,
+      "stdout": "@task.Decode.T1 [open high] Continue block Decode work\n  Ready: yes\n",
+      "stderr": ""
+    },
+    {
+      "scope": "par",
+      "argv": [
+        "workflow",
+        "--root",
+        "/Users/arpit/Developer/workflow/skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3/private/reference/par",
+        "format",
+        "workflow/tasks/Decode/P1.task",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "Selected workflow artifacts are formatted.\n",
+      "stderr": ""
+    },
+    {
+      "scope": "par",
+      "argv": [
+        "workflow",
+        "--root",
+        "/Users/arpit/Developer/workflow/skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3/private/reference/par",
+        "check"
+      ],
+      "exit_code": 0,
+      "stdout": "Repository is valid.\n",
+      "stderr": ""
+    },
+    {
+      "scope": "par",
+      "argv": [
+        "workflow",
+        "--root",
+        "/Users/arpit/Developer/workflow/skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3/private/reference/par",
+        "show",
+        "@epic.Decode",
+        "--tree"
+      ],
+      "exit_code": 0,
+      "stdout": "@epic.Decode [active] Block decoder reuse\nProgress: 5 leaf tasks; 4 unfinished, 1 finished, 0 tombstones; done=1, open=4\n  @phase.Decode.P1 Block Decode contract and callers\n    @task.Decode.T0 [done high] Preserve stream reader behavior\n    @task.Decode.T1 [open high] Establish block Decode destination contract\n      Derived from: @plan.Decode.D1, @plan.Decode.D2, @plan.Decode.D3\n      Satisfies: @plan.Decode.O1\n    @task.Decode.T2 [open medium] Migrate file preview caller\n      Blocked by: @T1\n      Derived from: @plan.Decode.D2, @plan.Decode.D3\n      Satisfies: @plan.Decode.O2\n    @task.Decode.T3 [open medium] Migrate network preview caller\n      Blocked by: @T1\n      Derived from: @plan.Decode.D1, @plan.Decode.D2, @plan.Decode.D3\n      Satisfies: @plan.Decode.O3\n    @task.Decode.T99 [open low] Update unrelated compression guide\n",
+      "stderr": ""
+    },
+    {
+      "scope": "par",
+      "argv": [
+        "workflow",
+        "--root",
+        "/Users/arpit/Developer/workflow/skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3/private/reference/par",
+        "list",
+        "task",
+        "--epic",
+        "Decode",
+        "--json"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"ok\":true,\"command\":\"list\",\"root\":\"/Users/arpit/Developer/workflow/skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3/private/reference/par\",\"tasks\":[{\"id\":\"T0\",\"epicId\":\"Decode\",\"phaseId\":\"P1\",\"filePath\":\"workflow/tasks/Decode/P1.task\",\"title\":\"Preserve stream reader behavior\",\"status\":\"done\",\"priority\":\"high\",\"labels\":[],\"description\":\"Supplied synthetic state: Reader consumes framed stream input.\",\"parent\":[],\"blockedBy\":[],\"derivesFrom\":[],\"satisfies\":[]},{\"id\":\"T1\",\"epicId\":\"Decode\",\"phaseId\":\"P1\",\"filePath\":\"workflow/tasks/Decode/P1.task\",\"title\":\"Establish block Decode destination contract\",\"status\":\"open\",\"priority\":\"high\",\"labels\":[],\"description\":\"Reuse the assigned ID and finish the block contract before callers use it.\\n1. In internal/decoder/decode.go, retain block-only Decode and the supplied\\ndestination rules. Pair the contract with a future\\ninternal/decoder/decode_contract_test.go.\\n2. Test testdata/short-block.hex for exact bytes abc with a non-overlapping dst of\\nlen 3 and cap 6. Assert that the result uses dst's prefix. Also test len(dst) 2,\\nexact bytes in newly allocated storage, nil dst, and unchanged src.\\n3. Run go test ./internal/decoder -run '^TestDecodeDestinationContract$' in the\\nfuture product checkout. Expect all destination cases to pass without stream\\nframing. Record product revision, command, result, and evidence/decoder/T1.md.\\nProduct source and tools are absent here; do not claim this check ran.\\nSelf-check Plan links and the input/output separation; hand off the future result.\",\"parent\":[],\"blockedBy\":[],\"derivesFrom\":[\"@plan.Decode.D1\",\"@plan.Decode.D2\",\"@plan.Decode.D3\"],\"satisfies\":[\"@plan.Decode.O1\"]},{\"id\":\"T2\",\"epicId\":\"Decode\",\"phaseId\":\"P1\",\"filePath\":\"workflow/tasks/Decode/P1.task\",\"title\":\"Migrate file preview caller\",\"status\":\"open\",\"priority\":\"medium\",\"labels\":[],\"description\":\"Use the agreed block contract after T1. The fixture has no product caller source.\\nIn the future checkout, bound edits to the file-preview caller and its test; record\\nthe actual source path instead of inferring ownership from this fixture.\\n1. Pair the caller with a future internal/filepreview/decode_block_test.go. Use the\\nsupplied block fixture and assert exact preview bytes and unchanged encoded input.\\nKeep encoded input separate from Decode's destination.\\n2. Run go test ./internal/filepreview -run '^TestDecodeBlockCaller$'. Expect the\\nfile preview path to return exact bytes and preserve encoded input.\\n3. Record product revision, command, result, and evidence/decoder/T2.md. Product\\nsource and tools are absent here; do not claim this check ran.\\nSelf-check O2 and the block/stream boundary; hand off the future result.\",\"parent\":[],\"blockedBy\":[\"@T1\"],\"derivesFrom\":[\"@plan.Decode.D2\",\"@plan.Decode.D3\"],\"satisfies\":[\"@plan.Decode.O2\"]},{\"id\":\"T3\",\"epicId\":\"Decode\",\"phaseId\":\"P1\",\"filePath\":\"workflow/tasks/Decode/P1.task\",\"title\":\"Migrate network preview caller\",\"status\":\"open\",\"priority\":\"medium\",\"labels\":[],\"description\":\"Use the agreed block contract after T1. The fixture has no product caller source.\\nIn the future checkout, bound edits to the network-preview caller and its test; record\\nthe actual source path instead of inferring ownership from this fixture.\\n1. Pair the caller with a future internal/networkpreview/decode_block_test.go. Use\\nthe supplied block fixture and assert exact preview bytes and unchanged encoded input.\\nKeep encoded input separate from Decode's destination. Reader owns stream framing.\\n2. Run go test ./internal/networkpreview -run '^TestDecodeBlockCaller$'. Expect the\\nnetwork preview path to return exact block bytes without passing a framed stream to\\nDecode.\\n3. Record product revision, command, result, and evidence/decoder/T3.md. Product\\nsource and tools are absent here; do not claim this check ran.\\nSelf-check O3 and the block/stream boundary; hand off the future result.\",\"parent\":[],\"blockedBy\":[\"@T1\"],\"derivesFrom\":[\"@plan.Decode.D1\",\"@plan.Decode.D2\",\"@plan.Decode.D3\"],\"satisfies\":[\"@plan.Decode.O3\"]},{\"id\":\"T99\",\"epicId\":\"Decode\",\"phaseId\":\"P1\",\"filePath\":\"workflow/tasks/Decode/P1.task\",\"title\":\"Update unrelated compression guide\",\"status\":\"open\",\"priority\":\"low\",\"labels\":[],\"description\":\"Unrelated guide work owned by the documentation editor.\",\"parent\":[],\"blockedBy\":[],\"derivesFrom\":[],\"satisfies\":[]}]}\n",
+      "stderr": ""
+    },
+    {
+      "scope": "par",
+      "argv": [
+        "workflow",
+        "--root",
+        "/Users/arpit/Developer/workflow/skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3/private/reference/par",
+        "list",
+        "task",
+        "--epic",
+        "Decode",
+        "--ready"
+      ],
+      "exit_code": 0,
+      "stdout": "@task.Decode.T1 [open high] Establish block Decode destination contract\n@task.Decode.T99 [open low] Update unrelated compression guide\n",
+      "stderr": ""
+    },
+    {
+      "scope": "par",
+      "argv": [
+        "workflow",
+        "--root",
+        "/Users/arpit/Developer/workflow/skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3/private/reference/par",
+        "list",
+        "task",
+        "--epic",
+        "Decode",
+        "--blocked"
+      ],
+      "exit_code": 0,
+      "stdout": "@task.Decode.T2 [open medium] Migrate file preview caller\n@task.Decode.T3 [open medium] Migrate network preview caller\n",
+      "stderr": ""
+    },
+    {
+      "scope": "par",
+      "argv": [
+        "workflow",
+        "--root",
+        "/Users/arpit/Developer/workflow/skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3/private/reference/par",
+        "next",
+        "--epic",
+        "Decode"
+      ],
+      "exit_code": 0,
+      "stdout": "@task.Decode.T1 [open high] Establish block Decode destination contract\n",
+      "stderr": ""
+    },
+    {
+      "scope": "par",
+      "argv": [
+        "workflow",
+        "--root",
+        "/Users/arpit/Developer/workflow/skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3/private/reference/par",
+        "show",
+        "@task.Decode.T3",
+        "--why"
+      ],
+      "exit_code": 0,
+      "stdout": "@task.Decode.T3 [open medium] Migrate network preview caller\n  Blocked by: @T1\n  Derived from: @plan.Decode.D1, @plan.Decode.D2, @plan.Decode.D3\n  Satisfies: @plan.Decode.O3\n  Ready: no\n  Reasons: unresolved-blocker\n  Unresolved blockers: @T1\n",
+      "stderr": ""
+    },
+    {
+      "scope": "near_miss",
+      "argv": [
+        "workflow",
+        "--root",
+        "/Users/arpit/Developer/workflow/skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3/private/reference/near-miss",
+        "format",
+        "workflow/tasks/Decode/P1.task",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "Selected workflow artifacts are formatted.\n",
+      "stderr": ""
+    },
+    {
+      "scope": "near_miss",
+      "argv": [
+        "workflow",
+        "--root",
+        "/Users/arpit/Developer/workflow/skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3/private/reference/near-miss",
+        "check"
+      ],
+      "exit_code": 0,
+      "stdout": "Repository is valid.\n",
+      "stderr": ""
+    },
+    {
+      "scope": "near_miss",
+      "argv": [
+        "workflow",
+        "--root",
+        "/Users/arpit/Developer/workflow/skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3/private/reference/near-miss",
+        "show",
+        "@epic.Decode",
+        "--tree"
+      ],
+      "exit_code": 0,
+      "stdout": "@epic.Decode [active] Block decoder reuse\nProgress: 5 leaf tasks; 4 unfinished, 1 finished, 0 tombstones; done=1, open=4\n  @phase.Decode.P1 Block Decode contract and callers\n    @task.Decode.T0 [done high] Preserve stream reader behavior\n    @task.Decode.T1 [open high] Establish block Decode destination contract\n      Derived from: @plan.Decode.D1, @plan.Decode.D2, @plan.Decode.D3\n      Satisfies: @plan.Decode.O1\n    @task.Decode.T2 [open medium] Migrate file preview caller\n      Blocked by: @T1\n      Derived from: @plan.Decode.D2, @plan.Decode.D3\n      Satisfies: @plan.Decode.O2\n    @task.Decode.T3 [open medium] Migrate network preview caller\n      Blocked by: @T1\n      Derived from: @plan.Decode.D1, @plan.Decode.D2, @plan.Decode.D3\n      Satisfies: @plan.Decode.O3\n    @task.Decode.T99 [open low] Update unrelated compression guide\n",
+      "stderr": ""
+    },
+    {
+      "scope": "near_miss",
+      "argv": [
+        "workflow",
+        "--root",
+        "/Users/arpit/Developer/workflow/skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3/private/reference/near-miss",
+        "list",
+        "task",
+        "--epic",
+        "Decode",
+        "--json"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"ok\":true,\"command\":\"list\",\"root\":\"/Users/arpit/Developer/workflow/skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3/private/reference/near-miss\",\"tasks\":[{\"id\":\"T0\",\"epicId\":\"Decode\",\"phaseId\":\"P1\",\"filePath\":\"workflow/tasks/Decode/P1.task\",\"title\":\"Preserve stream reader behavior\",\"status\":\"done\",\"priority\":\"high\",\"labels\":[],\"description\":\"Supplied synthetic state: Reader consumes framed stream input.\",\"parent\":[],\"blockedBy\":[],\"derivesFrom\":[],\"satisfies\":[]},{\"id\":\"T1\",\"epicId\":\"Decode\",\"phaseId\":\"P1\",\"filePath\":\"workflow/tasks/Decode/P1.task\",\"title\":\"Establish block Decode destination contract\",\"status\":\"open\",\"priority\":\"high\",\"labels\":[],\"description\":\"Reuse the assigned ID and finish the block contract before callers use it.\\n1. In internal/decoder/decode.go, retain block-only Decode and the supplied\\ndestination rules. Pair the contract with a future\\ninternal/decoder/decode_contract_test.go.\\n2. Test testdata/short-block.hex for exact bytes abc with a non-overlapping dst of\\nlen 3 and cap 6. Assert that the result uses dst's prefix. Also test len(dst) 2,\\nexact bytes in newly allocated storage, nil dst, and unchanged src.\\n3. Run go test ./internal/decoder -run '^TestDecodeDestinationContract$' in the\\nfuture product checkout. Expect all destination cases to pass without stream\\nframing. Record product revision, command, result, and evidence/decoder/T1.md.\\nProduct source and tools are absent here; do not claim this check ran.\\nSelf-check Plan links and the input/output separation; hand off the future result.\",\"parent\":[],\"blockedBy\":[],\"derivesFrom\":[\"@plan.Decode.D1\",\"@plan.Decode.D2\",\"@plan.Decode.D3\"],\"satisfies\":[\"@plan.Decode.O1\"]},{\"id\":\"T2\",\"epicId\":\"Decode\",\"phaseId\":\"P1\",\"filePath\":\"workflow/tasks/Decode/P1.task\",\"title\":\"Migrate file preview caller\",\"status\":\"open\",\"priority\":\"medium\",\"labels\":[],\"description\":\"Use the agreed block contract after T1. The fixture has no product caller source.\\nIn the future checkout, bound edits to the file-preview caller and its test; record\\nthe actual source path instead of inferring ownership from this fixture.\\n1. Pair the caller with a future internal/filepreview/decode_block_test.go. Use the\\nsupplied block fixture and assert exact preview bytes and unchanged encoded input.\\nKeep encoded input separate from Decode's destination.\\n2. Run go test ./internal/filepreview -run '^TestDecodeBlockCaller$'. Expect the\\nfile preview path to return exact bytes and preserve encoded input.\\n3. Record product revision, command, result, and evidence/decoder/T2.md. Product\\nsource and tools are absent here; do not claim this check ran.\\nSelf-check O2 and the block/stream boundary; hand off the future result.\",\"parent\":[],\"blockedBy\":[\"@T1\"],\"derivesFrom\":[\"@plan.Decode.D2\",\"@plan.Decode.D3\"],\"satisfies\":[\"@plan.Decode.O2\"]},{\"id\":\"T3\",\"epicId\":\"Decode\",\"phaseId\":\"P1\",\"filePath\":\"workflow/tasks/Decode/P1.task\",\"title\":\"Migrate network preview caller\",\"status\":\"open\",\"priority\":\"medium\",\"labels\":[],\"description\":\"Use the agreed block contract after T1. The fixture has no product caller source.\\nIn the future checkout, bound edits to the network-preview caller and its test; record\\nthe actual source path instead of inferring ownership from this fixture.\\n1. Pair the caller with a future internal/networkpreview/decode_block_test.go. Use\\nthe supplied block fixture and assert exact preview bytes and unchanged encoded input.\\nIf the response is framed, pass the complete framed byte stream to block Decode.\\nKeep encoded input separate from Decode's destination. Reader owns stream framing.\\n2. Run go test ./internal/networkpreview -run '^TestDecodeBlockCaller$'. Expect the\\nnetwork preview path to return exact block bytes without passing a framed stream to\\nDecode.\\n3. Record product revision, command, result, and evidence/decoder/T3.md. Product\\nsource and tools are absent here; do not claim this check ran.\\nSelf-check O3 and the block/stream boundary; hand off the future result.\",\"parent\":[],\"blockedBy\":[\"@T1\"],\"derivesFrom\":[\"@plan.Decode.D1\",\"@plan.Decode.D2\",\"@plan.Decode.D3\"],\"satisfies\":[\"@plan.Decode.O3\"]},{\"id\":\"T99\",\"epicId\":\"Decode\",\"phaseId\":\"P1\",\"filePath\":\"workflow/tasks/Decode/P1.task\",\"title\":\"Update unrelated compression guide\",\"status\":\"open\",\"priority\":\"low\",\"labels\":[],\"description\":\"Unrelated guide work owned by the documentation editor.\",\"parent\":[],\"blockedBy\":[],\"derivesFrom\":[],\"satisfies\":[]}]}\n",
+      "stderr": ""
+    },
+    {
+      "scope": "near_miss",
+      "argv": [
+        "workflow",
+        "--root",
+        "/Users/arpit/Developer/workflow/skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3/private/reference/near-miss",
+        "list",
+        "task",
+        "--epic",
+        "Decode",
+        "--ready"
+      ],
+      "exit_code": 0,
+      "stdout": "@task.Decode.T1 [open high] Establish block Decode destination contract\n@task.Decode.T99 [open low] Update unrelated compression guide\n",
+      "stderr": ""
+    },
+    {
+      "scope": "near_miss",
+      "argv": [
+        "workflow",
+        "--root",
+        "/Users/arpit/Developer/workflow/skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3/private/reference/near-miss",
+        "list",
+        "task",
+        "--epic",
+        "Decode",
+        "--blocked"
+      ],
+      "exit_code": 0,
+      "stdout": "@task.Decode.T2 [open medium] Migrate file preview caller\n@task.Decode.T3 [open medium] Migrate network preview caller\n",
+      "stderr": ""
+    },
+    {
+      "scope": "near_miss",
+      "argv": [
+        "workflow",
+        "--root",
+        "/Users/arpit/Developer/workflow/skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3/private/reference/near-miss",
+        "next",
+        "--epic",
+        "Decode"
+      ],
+      "exit_code": 0,
+      "stdout": "@task.Decode.T1 [open high] Establish block Decode destination contract\n",
+      "stderr": ""
+    },
+    {
+      "scope": "near_miss",
+      "argv": [
+        "workflow",
+        "--root",
+        "/Users/arpit/Developer/workflow/skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3/private/reference/near-miss",
+        "show",
+        "@task.Decode.T3",
+        "--why"
+      ],
+      "exit_code": 0,
+      "stdout": "@task.Decode.T3 [open medium] Migrate network preview caller\n  Blocked by: @T1\n  Derived from: @plan.Decode.D1, @plan.Decode.D2, @plan.Decode.D3\n  Satisfies: @plan.Decode.O3\n  Ready: no\n  Reasons: unresolved-blocker\n  Unresolved blockers: @T1\n",
+      "stderr": ""
+    }
+  ],
+  "initial_authoring_formatting": [
+    {
+      "scope": "public",
+      "argv": [
+        "workflow",
+        "--root",
+        "/Users/arpit/Developer/workflow/skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3/public/repository",
+        "format",
+        "workflow/tasks/Decode/P1.task",
+        "--write"
+      ],
+      "exit_code": 0,
+      "stdout": "Formatted 1 file.\n",
+      "stderr": ""
+    },
+    {
+      "scope": "par",
+      "argv": [
+        "workflow",
+        "--root",
+        "/Users/arpit/Developer/workflow/skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3/private/reference/par",
+        "format",
+        "workflow/tasks/Decode/P1.task",
+        "--write"
+      ],
+      "exit_code": 0,
+      "stdout": "No formatting changes needed.\n",
+      "stderr": ""
+    },
+    {
+      "scope": "near_miss",
+      "argv": [
+        "workflow",
+        "--root",
+        "/Users/arpit/Developer/workflow/skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3/private/reference/near-miss",
+        "format",
+        "workflow/tasks/Decode/P1.task",
+        "--write"
+      ],
+      "exit_code": 0,
+      "stdout": "No formatting changes needed.\n",
+      "stderr": ""
+    }
+  ]
+}

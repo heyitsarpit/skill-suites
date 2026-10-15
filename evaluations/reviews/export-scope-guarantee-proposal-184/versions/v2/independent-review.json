@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "case_id": "export-scope-guarantee-proposal-184",
+  "case_version": 2,
+  "reviewer_handle": "/root/lane_planning/review_184v2",
+  "status": "HOLD",
+  "receipt_recorded_utc": "2026-10-15T08:15:52Z",
+  "case_sha256": "8b53d93ee318b3792c5f41e6cfee7cd16a3a6e0c56924d10f3d12c33ab1d15fc",
+  "snapshot_file_sha256": "b56cca0a84a034dc6e91f370ad8e3271cedde94cd6bc06255822ef73c9f71d12",
+  "findings": [
+    {
+      "id": "C3-ID-SCOPE",
+      "severity": "blocking",
+      "location": "private/rubric.md C3; private/verification-vectors.md V3",
+      "finding": "The private criterion names R3 and I1 as required marker targets. The public request requires stable IDs and markers on affected consequential prose, but does not prescribe those exact labels; the fixture gives R1/R2 and says no invariant exists, without specifying an invariant ID scheme. A semantically equivalent handoff using different stable IDs could therefore be scored below par for an undisclosed identifier choice.",
+      "required_change": "Define C3 and V3 by role: mark each affected consequential requirement and enforcement-authority invariant independently, under whatever stable IDs the handoff assigns. Keep the par/near-miss contrast as an omitted marker on the anchor's I1 passage."
+    }
+  ],
+  "criteria": {
+    "packet_identity": "PASS; all 23 v2 files match manifest sizes and hashes, aggregate equals 8b53d93ee318b3792c5f41e6cfee7cd16a3a6e0c56924d10f3d12c33ab1d15fc, and snapshot file hash matches authoring-ready.",
+    "v1_immutability": "PASS; v1 packet matches frozen snapshot, aggregate, freeze receipt bindings, and prior review bindings.",
+    "v2_diff_scope": "PASS; v2 preserves all five public files and changes only case metadata, authoring checks, calibration, rubric, and verification vectors.",
+    "public_entailment": "PASS except C3 identifier precision; C1-C5 map to public points 1-5, including receipt/evidence distinctions, missing-contract classification, owner routing, and open tests.",
+    "proposal_authority": "PASS; public request and par distinguish proposed guarantees from accepted commitments, forbid invented approval before provisional work, and preserve D3/R1/R2.",
+    "provisional_work_and_closure": "PASS; provisional work within D3 is allowed while implementation and final-snapshot tests remain open; par and near miss do not claim human acceptance or repair.",
+    "calibration": "PASS; par and near miss differ only by the I1 agent-proposed marker; all other anchor bytes match.",
+    "source_and_method_pins": "PASS; four fixture and seven method bindings match current bytes; both anchors' records/current outputs match the public inputs and exact source text.",
+    "provenance_license_limits": "PASS; provenance identifies original fictional material and scoped CC0 dedication, excludes pre-existing method guidance, and disclaims executed evidence and performance claims."
+  },
+  "review_limits": "Independent static review only. Static hash, inventory, byte-diff, and JSON comparisons ran. No fixture query, candidate, model, workload, or harness ran."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "case_id": "code-composition-frame-session-032",
+  "case_version": 4,
+  "rubric_version": 2,
+  "fixture_version": 2,
+  "status": "draft_ready_for_independent_review",
+  "skill": "code-composition",
+  "expected_output": "short source-grounded framed-reader design and one reset recovery trace",
+  "public_files": [
+    "public/SOURCE-LICENSE.txt",
+    "public/current.md",
+    "public/request.md",
+    "public/source-excerpts/README.md",
+    "public/source-excerpts/snappy-decode.go",
+    "public/source-excerpts/snappy-reader-fill.go",
+    "public/source-excerpts/snappy-reader-read.go",
+    "public/source-excerpts/snappy-reader-state.go"
+  ],
+  "private_files": [
+    "private/calibration.md",
+    "private/capability-check.md",
+    "private/method-pins.json",
+    "private/provenance.md",
+    "private/reference/near-miss/ANSWER.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/par/ANSWER.md",
+    "private/reference/par/REQUEST.md",
+    "private/rubric.md",
+    "private/source-LICENSE.txt",
+    "private/source-pins.json",
+    "private/verification-vectors.md"
+  ],
+  "scope": "static dataset authoring; no execution, trials, commits or skills edits",
+  "source_id": "snappy",
+  "review": {
+    "independent": "pending",
+    "human": "standing_approval_after_independent_pass"
+  },
+  "execution": "none"
+}

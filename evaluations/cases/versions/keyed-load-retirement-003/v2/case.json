@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "case_id": "keyed-load-retirement-003",
+  "case_version": 2,
+  "rubric_version": 1,
+  "fixture_version": 2,
+  "status": "draft_ready_for_independent_review",
+  "skill": "to-spec",
+  "expected_output": "one proposed code-adjacent .spec and spec.index",
+  "public_files": [
+    "public/request.md"
+  ],
+  "private_files": [
+    "private/calibration.md",
+    "private/provenance.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/near-miss/internal/metadata/KeyedLoads.spec.txt",
+    "private/reference/near-miss/spec.index.txt",
+    "private/reference/par/REQUEST.md",
+    "private/reference/par/internal/metadata/KeyedLoads.spec.txt",
+    "private/reference/par/spec.index.txt",
+    "private/rubric.md",
+    "private/source-LICENSE.txt",
+    "private/source-NOTICE.txt",
+    "private/verification-vectors.md"
+  ],
+  "scope": "static dataset authoring; no implementation, runtime, performance proof or model trials",
+  "source_id": "groupcache-2c02b82",
+  "review": {
+    "independent": "pending",
+    "human": "standing_approval_after_independent_pass"
+  },
+  "execution": "none"
+}

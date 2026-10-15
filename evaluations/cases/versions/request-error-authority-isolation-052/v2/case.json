@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "case_id": "request-error-authority-isolation-052",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 2,
+  "status": "draft_ready_for_independent_review",
+  "skill": "testing-policy",
+  "source_id": "hono-H3",
+  "expected_output": "proposed replacement request.test.ts and concise authority/evidence assessment",
+  "scope": "source-grounded public-boundary test design; no runtime or product execution",
+  "review": {
+    "independent": "pending",
+    "human": "standing_approval_after_independent_pass"
+  },
+  "execution": "static source inspection and test proposal only; no installs or runtime checks",
+  "public_files": [
+    "public/hono/LICENSE",
+    "public/hono/source-excerpts.md",
+    "public/legacy.test.ts",
+    "public/request.md",
+    "public/request.test.ts",
+    "public/service.ts",
+    "public/test-context.md"
+  ],
+  "private_files": [
+    "private/calibration.md",
+    "private/method-pins.json",
+    "private/provenance.md",
+    "private/reference/near-miss/ANSWER.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/par/ANSWER.md",
+    "private/reference/par/REQUEST.md",
+    "private/rubric.md",
+    "private/source-pins.json",
+    "private/verification-vectors.md"
+  ]
+}

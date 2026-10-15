@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "case_id": "decoder-storage-design-081",
+  "case_version": 3,
+  "rubric_version": 3,
+  "fixture_version": 2,
+  "algorithm": "sha256(sorted relative UTF-8 path + NUL + exact file bytes + NUL)",
+  "case_sha256": "03eb90ae06a075fef1daedb40bb0554c7ef12c89d112daeebb2baf8c6de26f3c",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1045,
+      "sha256": "5dd086091cf5fddd12b22f5ec5ceafacf0ab256d81c4736c722d9448940b248a"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 3113,
+      "sha256": "ac8f5fe9cf9691cf23376729b2ac62661d7c493224e5e031af3cc8b1b5eeaaf8"
+    },
+    {
+      "path": "private/cost-ledger.md",
+      "bytes": 5130,
+      "sha256": "20e4fd171d2418d35c9ef2f0a2d004dcabc69ac2574b2863d9658eec4c9771ec"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 3188,
+      "sha256": "8698b69d4dac72340d4ec8af636d342467271020f209e7c4eb6d75d05fceb7ce"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 14217,
+      "sha256": "59608f1f6c67b5bd392e550bc106ffdc7a1b65d96725a7e577c1cff6bf64e54e"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 8495,
+      "sha256": "75c399cbcc312888d489b5a5aabcf396a5ca167c75f3deaabba041711ada98f8"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 14204,
+      "sha256": "fe6c3850272af68e7fe39c1626d350f3e960e8dd82322e3bdddd42130a9dddbd"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 8495,
+      "sha256": "75c399cbcc312888d489b5a5aabcf396a5ca167c75f3deaabba041711ada98f8"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 2657,
+      "sha256": "eb962fdf97bedab591c1197098cfc606486ff10d23a1c9ef7bb89fc38ebb61ba"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1486,
+      "sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 413,
+      "sha256": "e68d619a69713af65bdad288a03c2650e9f592156e3157959d3d5ac652d9c549"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 2457,
+      "sha256": "2ca1272de9039ca1381306948e407239ca335e14c53cb624846531a71474bcfa"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 8495,
+      "sha256": "75c399cbcc312888d489b5a5aabcf396a5ca167c75f3deaabba041711ada98f8"
+    }
+  ],
+  "status": "approved_frozen",
+  "source_commit": "9ae09f520e93143c782aa6088d18a5e300c69dd0",
+  "frozen_utc": "2026-10-15T10:49:30.216Z",
+  "method_snapshot": {
+    "files": [
+      {
+        "path": "skills/design-for-performance/SKILL.md",
+        "bytes": 4171,
+        "sha256": "0df602c3d539c5230cf9dadca1578fa956942ecfbf6ed5cd8de295a56c086299"
+      },
+      {
+        "path": "skills/design-for-performance/references/libraries-kernels.md",
+        "bytes": 1317,
+        "sha256": "c1c2248bf8dacd5b71f6725f9a128f1807ecfc560f4951fe3ced7fdf23f3f937"
+      },
+      {
+        "path": "skills/design-for-performance/references/pipelines.md",
+        "bytes": 1446,
+        "sha256": "eac7ccbfff70a5d8259ce2113c9c07a32d1c4aa65ba9984163e361f6eca5c2b7"
+      },
+      {
+        "path": "skills/design-for-verification/SKILL.md",
+        "bytes": 2200,
+        "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+      },
+      {
+        "path": "skills/prototype/SKILL.md",
+        "bytes": 2825,
+        "sha256": "1409846c017011bc112917d069ee6ef30353538e06a856fd23c3d5d609edde63"
+      },
+      {
+        "path": "skills/work-reduction/SKILL.md",
+        "bytes": 3279,
+        "sha256": "37024ea35df63da9a17b04b1908c5ba62c5f158663b3fe308aeca8772f81e374"
+      },
+      {
+        "path": "skills/code-correctness/SKILL.md",
+        "bytes": 5746,
+        "sha256": "60933549968dd0de6a665918e6b9b01be97ec7da5efaabaff0fffcad43ce7d6f"
+      },
+      {
+        "path": "skills/code-composition/SKILL.md",
+        "bytes": 8784,
+        "sha256": "90bc6a701d5b920eb8b5c4517d13ce3763e84b96c80416b61ff3e582affc35af"
+      },
+      {
+        "path": "skills/testing-policy/SKILL.md",
+        "bytes": 4040,
+        "sha256": "f52385ca194ccbeb0e3c219f36e78720d68de84140ba65d23e803969ed661980"
+      },
+      {
+        "path": "skills/benchmark-checklist/SKILL.md",
+        "bytes": 5378,
+        "sha256": "1122db6bc9d25cdc734acd1287df8eb38f1ec9c05067a9622ec1d182ea37ab7f"
+      },
+      {
+        "path": "skills/keep-intent-aligned/SKILL.md",
+        "bytes": 3557,
+        "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+      },
+      {
+        "path": "skills/work-reduction/references/lifecycle.md",
+        "bytes": 2246,
+        "sha256": "09f45f4d4dd392f86240cc31ade5cda8ed44cd0461e6b8a6b44109f5af71aa42"
+      }
+    ]
+  },
+  "source_snapshot": {
+    "files": [
+      {
+        "path": "evaluation-sources/snappy/decode.go",
+        "bytes": 6440,
+        "sha256": "d18764a5aff355a9ee3bbe7619b04b9e81a2578a94de0d2347dcc59bea6813e6"
+      },
+      {
+        "path": "evaluation-sources/snappy/LICENSE",
+        "bytes": 1486,
+        "sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf"
+      }
+    ]
+  },
+  "execution": "Rubric/anchor-only successor; no candidate or Decode rerun. Frozen v2 outputs may be rejudged under v3; old scores remain immutable.",
+  "approval": "standing_user_approval_after_independent_pass",
+  "independent_review": "PASS",
+  "case_metadata_status": "draft label retained as exact reviewed bytes; external freeze is promotion authority",
+  "review_binding": {
+    "snapshot": "snapshot.json",
+    "snapshot_file_sha256": "4b48021c4fe96126ed77f05375a4547f958a4c67a5876ea2687e9e6eb808e5f3",
+    "review": "final-review.json",
+    "review_file_sha256": "389a9ef00ea035a932fc211633e6dee072a7da9c7ac749bd754e99020c6b893f",
+    "review_prose": "final-review.md",
+    "review_prose_sha256": "2c4259ed036c3b216d1dcf7c8110190098c7e257b966020b46a1c46c55d8e548",
+    "reviewer_handle": "/root/lane_boundaries/review081_v3",
+    "reviewer_model": "gpt-6-luna",
+    "reviewer_effort": "xhigh",
+    "reviewer_session_id": "01a13f2a-cbfe-7913-82e4-9620ec8506fa",
+    "reviewer_transcript": "rollout-2026-10-15T16-15-31-01a13f2a-cbfe-7913-82e4-9620ec8506fa.jsonl",
+    "review_checkpoint_utc": "2026-10-15T10:49:30.216Z",
+    "recheck_ended_utc": "2026-10-15T10:49:30.216Z",
+    "time_note": "Reviewer completion event timestamp; no start interval inferred."
+  },
+  "license_binding": {
+    "path": "private/source-LICENSE.txt",
+    "sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf",
+    "source_license_sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf",
+    "notice_path": "private/source-NOTICE.txt",
+    "notice_sha256": "e68d619a69713af65bdad288a03c2650e9f592156e3157959d3d5ac652d9c549"
+  },
+  "source_lock_registration": {
+    "status": "pending_central_pipeline_registration",
+    "source_id": "snappy-9ae09f5",
+    "note": "Freeze binds exact source revision and license; source registry remains coordinator-owned."
+  }
+}

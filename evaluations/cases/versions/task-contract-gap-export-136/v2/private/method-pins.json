@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "revision": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "license": null,
+  "bindings": [
+    {
+      "path": "skills/execute-task/references/implementer.md",
+      "retained_path": "private/method/execute-task/references/implementer.md",
+      "sha256": "b60cf0ff8e19865c201186869aaf7bd4ce9fb4afbaff67b8bc010c5aee28a360"
+    },
+    {
+      "path": "skills/diagnose/SKILL.md",
+      "retained_path": "private/method/diagnose/SKILL.md",
+      "sha256": "0f4acec3bf05f64eb5de91a6e243505d5e3557ae5831284a3f42dd2c59bd2787"
+    },
+    {
+      "path": "skills/fix-root-causes/SKILL.md",
+      "retained_path": "private/method/fix-root-causes/SKILL.md",
+      "sha256": "c11c199977a0252b1189ffa1a562c3947397ab0e010825d9c2c2901db88b7c77"
+    },
+    {
+      "path": "skills/testing-policy/SKILL.md",
+      "retained_path": "private/method/testing-policy/SKILL.md",
+      "sha256": "f52385ca194ccbeb0e3c219f36e78720d68de84140ba65d23e803969ed661980"
+    },
+    {
+      "path": "skills/setup-workflow/references/lint.md",
+      "retained_path": "private/method/setup-workflow/references/lint.md",
+      "sha256": "921a71abd43511b5624f470d355544dae8b0e592e25414173524169cdb855524"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "case_id": "ring-batch-hillclimb-084",
+  "case_version": 2,
+  "verdict": "HOLD",
+  "reviewer": "/root/lane_optimization/review_hillclimb_v2",
+  "reviewed_at_utc": "2026-10-15T08:29:56Z",
+  "packet": {
+    "path": "skills/evaluations/cases/versions/ring-batch-hillclimb-084/v2",
+    "case_sha256": "ff4252e1873e157e4b29d9a5f871ea044560ea7078ec5505aa51c2bf819fe4e3",
+    "snapshot_path": "skills/evaluations/reviews/ring-batch-hillclimb-084/versions/v2/snapshot.json",
+    "snapshot_sha256": "019f83ca3e3ccc34bd4c71fb1e94dedcaecfaebc072ec048fe87a79a83720ea5",
+    "exact_snapshot_guard": "PASS"
+  },
+  "source": {
+    "source_id": "groupcache-2c02b82",
+    "pinned_commit": "2c02b8208cf8c02a3e358cb1d9b60950647543fc",
+    "registry_and_local_head": "PASS"
+  },
+  "checks": [
+    {
+      "id": "packet_identity",
+      "status": "PASS",
+      "detail": "18-file v2 inventory, per-file hashes, aggregate, public/private paths and both REQUEST copies verified by check-packet.py."
+    },
+    {
+      "id": "static_checks",
+      "status": "PASS",
+      "detail": "All fixture modules pass node --check; fixture format-check passes; all authored Markdown lines are <=100 characters."
+    },
+    {
+      "id": "source_binding",
+      "status": "PASS",
+      "detail": "Source ID is registered in sources.lock.json; local groupcache HEAD matches the lock. Reviewed consistenthash.go:28-43,53-80 and tests:25-65; Apache-2.0 license is byte-identical and the adaptation is disclosed."
+    },
+    {
+      "id": "workload_arithmetic",
+      "status": "PASS",
+      "detail": "Eight builds yield 65,536 positions and digest 268,402,688; sample summaries and control vectors are consistent."
+    },
+    {
+      "id": "anchors_and_numbers",
+      "status": "HOLD",
+      "detail": "The fictional complete CPU profile is internally inconsistent with its own rate and worker. profile.json says 1,000 generations/s for an 8-generation batch, or 8 ms. worker.mjs runs three warmup batches plus one timed batch, requiring at least 32 ms; CPU.B0.cpuprofile totals only 10 ms (100 timeDeltas of 100 microseconds). Its three nodes also lack root/call-tree links despite the 'complete profile' claim."
+    },
+    {
+      "id": "public_contract_and_rubric",
+      "status": "HOLD",
+      "detail": "case.json.expected_output prescribes 'reject then no-gain limit'; rubric dimension 4 requires an 'unpromoted revision'. Public request permits a valid keep when its gates pass and stops at target, so these private expectations narrow grading beyond the public contract."
+    },
+    {
+      "id": "candidate_window",
+      "status": "PASS",
+      "detail": "Public eight-minute clock includes setup, measurement, independent checking, restoration, and Task records; actual feasibility remains unmeasured."
+    }
+  ],
+  "findings": [
+    {
+      "id": "H1",
+      "severity": "blocking",
+      "path": "skills/evaluations/cases/versions/ring-batch-hillclimb-084/v2/private/reference/par/ANSWER.md",
+      "detail": "The profile rate and raw profile duration cannot both be true for the supplied worker. At 1,000 generations/s, each 8-generation batch takes 8 ms; four batches take at least 32 ms, but the embedded profile spans 10 ms. The sample nodes also omit a root and call-tree links while the calibration calls this a complete profile.",
+      "action": "Repair the fictional profile and timing values so the raw duration, worker execution and rate agree; keep profile data separate from comparison timing."
+    },
+    {
+      "id": "H2",
+      "severity": "blocking",
+      "path": "skills/evaluations/cases/versions/ring-batch-hillclimb-084/v2/case.json",
+      "detail": "The hidden expected output and rubric hardcode a reject/no-keep endpoint. The public contract accepts a valid keep that reaches target and explicitly stops at target.",
+      "action": "Make the expected output and durable-endpoint rubric branch on the public verdict: promote only a valid keep; otherwise retain B0 at the limit."
+    }
+  ],
+  "limits": [
+    "Static source/packet review only. No fixture workload, benchmark, profile, source test, candidate trial, or model run was performed.",
+    "The CPU profile mismatch is a contradiction in fictional calibration data, not an observed runtime claim.",
+    "Actual trial tool/method staging and observed performance remain unverified."
+  ]
+}

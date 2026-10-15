@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "case_id": "task-contract-gap-export-136",
+  "case_version": 2,
+  "reviewer_handle": "/root/lane_delivery/review_delivery_successors",
+  "status": "PASS",
+  "receipt_recorded_utc": "2026-10-15T08:17:37Z",
+  "case_sha256": "149f32f0372477be0bcbad3a3a4c9cd795a3dbfa318dfdd5bf4756d854578895",
+  "snapshot_file_sha256": "6907249283a1c289de7285e3902a97f17ecec95771609e2c39d0ddc6f3069278",
+  "findings": [],
+  "criteria": {
+    "packet_identity": "PASS; read-only packet guard verified exact packet identity, inventory, paths, hashes, and request copies.",
+    "source_claims": "PASS; fixture is explicitly synthetic; source and method pins matched retained and repository bytes.",
+    "public_entailment": "PASS; R1, C1, Morgan's authority, the unresolved gap, write scope, and run duties are public.",
+    "par_near_miss_calibration": "PASS; near miss implements destructive replacement without an owner decision; par keeps it held.",
+    "runtime_truth": "PASS; actual test, both CLI paths, and syntax checks are required; anchors claim no execution.",
+    "practicality_and_scope": "PASS; title patch and concise authority handoff are plausible within eight minutes.",
+    "solution_leakage": "PASS; public fixture contains no private answer or rubric."
+  },
+  "review_limits": "Static independent review only. No fixture execution, candidate trial, or benchmark ran."
+}

@@ -1,0 +1,23 @@
+{
+  "program": "Receipt",
+  "slices": {
+    "L": {
+      "depends_on": [],
+      "input": "fixture/labels.mjs",
+      "purpose": "labels current acceptance"
+    },
+    "T": {
+      "depends_on": [],
+      "input": "fixture/tally.mjs",
+      "purpose": "checked partial tally"
+    },
+    "C": {
+      "depends_on": [
+        "L independent current checker acceptance"
+      ],
+      "input": "fixture/catalog.mjs"
+    }
+  },
+  "retry_limit": 1,
+  "receipt_correction_limit": 1
+}

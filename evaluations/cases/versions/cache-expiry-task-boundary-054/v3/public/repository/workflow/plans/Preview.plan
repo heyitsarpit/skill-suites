@@ -1,0 +1,17 @@
+plan Preview
+title   Preview expiry delivery
+status  active
+goal
+    Keep preview freshness checks deterministic while preserving expiry behavior.
+outcomes
+    O1  get returns a value before its deadline and misses at the exact deadline.
+    O2  has reports presence before the deadline and absence at the exact deadline.
+    O3  Replacing an entry starts its finite TTL again from the replacement time.
+decisions
+    D1  Cache construction accepts an injected now function; the default uses Date.now.
+    D2  An entry expires when deadline is less than or equal to now.
+    D3  Replacing an entry recomputes its deadline from the replacement time.
+constraints
+    C1  Preserve the supplied T0 API baseline and unrelated T99 task.
+    C2  Change only workflow/tasks/Preview/P1.task in this recording request.
+    C3  Product implementation and product checks are future work; no Specs are requested.

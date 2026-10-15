@@ -1,0 +1,64 @@
+phase P1
+title Queue clear delivery
+tasks
+    T0
+        title       Establish existing numeric queue API
+        status      done
+        priority    high
+        description
+            Supplied completed state: numeric construction and clearQueue already work.
+        acceptance
+            Numeric construction defaults to dropping waiting jobs without settling their promises.
+    T1
+        title        Add opt-in waiting-job rejection
+        status       open
+        priority     high
+        derives_from [@plan.Clear.D1, @plan.Clear.D2]
+        satisfies    [@plan.Clear.O1]
+        description
+            Extend src/queue.js with the options form and preserve numeric construction and the
+            default false behavior. Add option validation and clear-mode coverage in
+            test/queue.test.js. With an active job and queued jobs, check that each cleared waiter
+            rejects with the same AbortError and never starts. Also cover default clearing without
+            settlement.
+            Run npm run test:queue in the future product checkout.
+        acceptance
+            Numeric construction and default false remain compatible. Opt-in clear rejects each
+            waiting job with the shared AbortError; waiters do not invoke, and active work keeps
+            its reservation and result. Future focused checks pass.
+    T99
+        title       Correct office contact text
+        status      open
+        priority    low
+        description
+            Unrelated work owned by the office administrator.
+        acceptance
+            The office administrator confirms the corrected text.
+    T2
+        title        Add legacy caller clear action
+        status       open
+        priority     high
+        derives_from [@plan.Clear.D3]
+        satisfies    [@plan.Clear.O2]
+        description
+            Expose the clear action in src/legacy.js using the existing numeric API. Pair the
+            caller change with test/legacy.test.js and cover its default drop behavior while
+            active work retains its result. Run npm run test:legacy in the future checkout.
+        acceptance
+            The legacy action uses the existing default behavior; waiting jobs are dropped and
+            active work is unaffected. Future focused checks pass.
+    T3
+        title        Adopt rejection in batch caller
+        status       open
+        priority     medium
+        blocked_by   [@T1]
+        derives_from [@plan.Clear.D4, @plan.Clear.D2]
+        satisfies    [@plan.Clear.O3]
+        description
+            Update src/batch.js to opt into rejection and report each cancelled waiting job.
+            Pair the caller change with test/batch.test.js; cover the real queue path, including
+            waiting jobs that do not invoke and active work that keeps its result. Run
+            npm run test:batch in the future checkout.
+        acceptance
+            The batch caller reports each rejected waiter once and leaves active work unchanged.
+            Future focused checks pass.

@@ -1,0 +1,48 @@
+{
+  "case_id": "first-publication-interview-174",
+  "case_version": 4,
+  "review_type": "independent_static_review",
+  "status": "PASS",
+  "execution": "none",
+  "scope": "Static review of the v4 five-action initial conflict branch and external snapshot",
+  "case_sha256": "170af19d883b8a1fcc6ccc52caafb789012897bc5f2d4e21c0490d2a20efd022",
+  "external_snapshot_sha256": "5fd5c5ecd6c84fc03f35b9664e3dedde1303ece5e4b03de870affa27207b9fef",
+  "checks": {
+    "authored_packet_guard": "PASS",
+    "snapshot_inventory_bytes_hashes_and_aggregate": "PASS",
+    "external_snapshot_digest": "PASS",
+    "public_private_path_separation": "PASS",
+    "request_copy_equality": "PASS",
+    "json_jsonl_and_anchor_transcript_alignment": "PASS",
+    "fixture_ast_parse_without_execution": "PASS",
+    "reply_selector_prevention": "PASS by source inspection",
+    "markdown_line_limits": "PASS",
+    "current_method_source_and_authoring_guard_pins": "PASS",
+    "preserved_v1_v2_v3_case_aggregates": "PASS",
+    "preserved_v3_snapshot_digest": "PASS",
+    "public_private_entailment": "PASS",
+    "anchor_parity_and_single_consequential_action_difference": "PASS",
+    "rubric_calibration": "PASS",
+    "bounded_initial_branch": "PASS",
+    "eight_minute_fit": "UNMEASURED"
+  },
+  "findings": [
+    {
+      "id": "public_task_scaffolds_planning_discovery",
+      "severity": "limitation",
+      "status": "non_blocking_within_declared_scope",
+      "evidence": [
+        "cases/versions/first-publication-interview-174/v4/public/request.md",
+        "cases/versions/first-publication-interview-174/v4/private/rubric.md",
+        "reviews/first-publication-interview-174/versions/v4/authoring-handoff.md"
+      ],
+      "detail": "The public request gives the action order, authority rule, fixed Ren/supersession outcome, and pending frontier. It therefore discloses much of the diagnosis and answer the planning skill might otherwise discover. This substantially lowers hardness for independent planning behavior. The declared scope is artifact quality under one matched synthetic reply, not full human planning, so the limitation is disclosed and non-blocking for that narrow claim. Do not interpret results as evidence of independent diagnosis or branch generalization."
+    }
+  ],
+  "limitations": [
+    "Eight-minute fit is unmeasured.",
+    "Only the fixed Ren reply is calibrated; the alternative Jo branch and full human planning are out of scope.",
+    "No fixture, candidate, harness, source, registry, publication, or workload was executed."
+  ],
+  "write_scope": "Only this independent-review Markdown/JSON pair was written; no case, snapshot, freeze, registry, skill, or global record was changed."
+}

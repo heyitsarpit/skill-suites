@@ -1,0 +1,7 @@
+Source: Hono, https://github.com/honojs/hono
+Revision: 588ec13fa68ea44fed1b5e1b503341db2bf09d70; version 4.13.13
+File: src/request.ts, exact excerpts at lines 67, 217-244, 258-260 and 274-276
+Copyright (c) 2021-present, Yusuke Wada and Hono contributors
+MIT License retained verbatim in source-LICENSE.txt and public/source/LICENSE.txt.
+Public excerpt attribution is in public/source/NOTICE.md.
+Public prose, workload and fixtures are independently authored adaptations.

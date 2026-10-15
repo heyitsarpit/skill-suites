@@ -1,0 +1,14 @@
+{
+  "snapshot": "export-r2",
+  "source": "public/fixture/export.mjs",
+  "finding": {
+    "id": "finding-184-A",
+    "observer": "Ivo",
+    "capture": "capture-184-A",
+    "conditions": "Supplied fictional call: session.workspace=wA; rows=[{id:a,workspace:wA,total:1},{id:b,workspace:wB,total:2}]",
+    "observed": "CSV contains both a and b.",
+    "limits": "Fictional observation only; authoring ran no query or workload. No final patch verification."
+  },
+  "hypothesis": "ExportService receives all rows without passing workspace authority to DataStore. Source supports this mechanism; auth presence alone does not establish row scope.",
+  "source_text": "export function exportReport(session, store) {\n  if (!session?.user) throw new Error('Unauthenticated');\n  const rows = store.listReports();\n  return 'id,total\\n' + rows.map(row => `${row.id},${row.total}\\n`).join('');\n}\n"
+}

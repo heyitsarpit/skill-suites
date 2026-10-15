@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "case_id": "decoder-capacity-rebuild-ledger-098",
+  "case_version": 3,
+  "rubric_version": 2,
+  "fixture_version": 1,
+  "verdict": "PASS",
+  "case_content_ready": true,
+  "dispatch_gate": "Freeze exact accepted bytes and verify candidate inputs and tool staging before dispatch.",
+  "reviewer": "/root/lane_work_reduction_tail/review098_v3",
+  "reviewed_at_utc": "2026-10-15T10:05:00Z",
+  "packet": {
+    "path": "skills/evaluations/cases/versions/decoder-capacity-rebuild-ledger-098/v3",
+    "case_sha256": "1db92413ffd7e97974c0ba09e44c11b0ca1f477fcfc7c5c7085e91b1af6ae886",
+    "snapshot_path": "skills/evaluations/reviews/decoder-capacity-rebuild-ledger-098/versions/v3/snapshot.json",
+    "snapshot_sha256": "3e3b8ac7594d8b4da74b694e73e297841045b4a4490662d582a85cff987291f1",
+    "identity_guard": "PASS",
+    "request_copies_byte_equal": true
+  },
+  "preserved_v2": {
+    "case_sha256": "187064a3852191023b8269d705cb4ed390d466b10646746c86837aff2fdfd3c4",
+    "snapshot_sha256": "d65c84a84194b78fa8d28a6ee7d2605966f83ba337e9f456069f1406780ab7fe",
+    "freeze_sha256": "f15720381ed4c5908e18604ff0edca54435625afab91d5c72070a1adfa2aea93",
+    "identity_guard": "PASS",
+    "bytes_edited": false
+  },
+  "source": {
+    "source_id": "snappy-9ae09f5",
+    "revision": "9ae09f520e93143c782aa6088d18a5e300c69dd0",
+    "checkout_clean": true,
+    "decode_go_sha256": "d18764a5aff355a9ee3bbe7619b04b9e81a2578a94de0d2347dcc59bea6813e6",
+    "excerpt_byte_match": true,
+    "license": "BSD-3-Clause",
+    "license_sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf",
+    "public_and_private_license_copies_exact": true,
+    "attribution_retained": true
+  },
+  "checks": {
+    "public_source_claims_and_synthetic_boundary": "PASS",
+    "excerpt_scope_and_licensing": "PASS",
+    "method_answer_leakage": "PASS",
+    "bounded_500_word_8_minute_duty": "PASS_STATIC_FEASIBILITY",
+    "one_substantive_work_reduction_method": "PASS",
+    "work_counts_allocations_and_memory": "PASS",
+    "exact_output_and_root_vectors": "PASS",
+    "rubric_public_entailment_and_alternatives": "PASS",
+    "complete_par_anchor": "PASS",
+    "single_error_near_miss": "PASS"
+  },
+  "anchor_word_counts": {
+    "par": 471,
+    "near_miss": 475,
+    "maximum": 500
+  },
+  "ledger_summary": {
+    "g18_full": {
+      "calls": 6,
+      "decoded_bytes": 15,
+      "copied_bytes": 0,
+      "temporary_destination_allocations": 0,
+      "new_segment_allocations": 3,
+      "new_segment_bytes": 15,
+      "peak_live_backing_bytes": 41
+    },
+    "g18_incremental": {
+      "calls": 2,
+      "decoded_bytes": 6,
+      "copied_bytes": 5,
+      "temporary_destination_allocations": 0,
+      "new_segment_allocations": 2,
+      "new_segment_bytes": 11,
+      "peak_live_backing_bytes": 37
+    },
+    "g20_full": {
+      "calls": 6,
+      "decoded_bytes": 15,
+      "copied_bytes": 0,
+      "temporary_destination_allocations": 0,
+      "new_segment_allocations": 3,
+      "new_segment_bytes": 15,
+      "peak_live_backing_bytes": 42
+    }
+  },
+  "findings": [],
+  "nonblocking_notes": [
+    {
+      "path": "skills/evaluations/reviews/decoder-capacity-rebuild-ledger-098/versions/v3/authoring-ready.md",
+      "line": 41,
+      "detail": "The decode.go hash omits one e in a9ee3bbe; snapshot and actual source hashes are correct."
+    }
+  ],
+  "execution": "Static review and read-only identity guards only; no source, test, candidate, model, workload, trial, or benchmark execution.",
+  "report": "independent-review.md"
+}

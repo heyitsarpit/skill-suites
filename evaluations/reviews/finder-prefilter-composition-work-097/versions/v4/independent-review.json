@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "case_id": "finder-prefilter-composition-work-097",
+  "case_version": 4,
+  "rubric_version": 4,
+  "fixture_version": 4,
+  "verdict": "HOLD",
+  "trial_ready": false,
+  "reviewer": "/root/lane_performance/review_097v4",
+  "reviewed_at_utc": "2026-10-15T09:24:36Z",
+  "packet": {
+    "path": "skills/evaluations/cases/versions/finder-prefilter-composition-work-097/v4",
+    "case_sha256": "59dad62956cacd935939519578db23b1333c5239b733c7d502a22d8b7cb250b4",
+    "snapshot_path": "skills/evaluations/reviews/finder-prefilter-composition-work-097/versions/v4/snapshot.json",
+    "snapshot_sha256": "df5dc93b019e6ed6fbc7ed78d894c0e371277eb84375c3da9c46199e662ab806",
+    "files_verified": 15,
+    "inventory": "PASS",
+    "recorded_file_hashes_and_sizes": "PASS"
+  },
+  "history": {
+    "coverage_selected_version": 1,
+    "selected_v1_status": "approved_frozen",
+    "v1_case_sha256": "e9bf9bcfc7df61d0d21b43560a8b49773f119a5ec865a442147d14690934bf98",
+    "v1_snapshot_sha256": "3ecd5b0100950662a8f8d24e7784b7763a9710b3886d86425866f24def24ebda",
+    "v2_case_sha256": "0cf005ccd7c71603656672b4d95c4eb5d7609811517b594e77dabb2a954a90c4",
+    "v2_snapshot_sha256": "31d92b41099ec90a4b63ca406a44d1023bd6301ca4be5fe8d0a6eb9d04af694c",
+    "v3_case_sha256": "d560be03f08482261bb5599537b4e7cc56b620d6daf67246370b8ede916cb3d3",
+    "v3_snapshot_sha256": "69ab5c0c1dc5cbd45a3aa3914d917e3fa19c463198cd74400028b72859ff1867",
+    "historical_packets": "PASS; all recorded packet hashes remain unchanged",
+    "prior_findings": "v2 cost ambiguity and v3 D1/D4 overlap are corrected in v4"
+  },
+  "source": {
+    "source_id": "memchr-bd6068c",
+    "pinned_commit": "bd6068c30e9074a90c285e47912fa0b047d07597",
+    "local_checkout_head": "bd6068c30e9074a90c285e47912fa0b047d07597",
+    "source_file_sha256": "d869159f0d0c1915d7acc42a6a4aa3c97c049ddc043e6566afeb78ad290995d1",
+    "excerpt_lines": ["src/memmem/mod.rs:53-57", "src/memmem/mod.rs:641-643"],
+    "excerpt_byte_match": "PASS",
+    "permalinks": [
+      "https://github.com/BurntSushi/memchr/blob/bd6068c30e9074a90c285e47912fa0b047d07597/src/memmem/mod.rs#L53-L57",
+      "https://github.com/BurntSushi/memchr/blob/bd6068c30e9074a90c285e47912fa0b047d07597/src/memmem/mod.rs#L641-L643"
+    ],
+    "license": "MIT selected from MIT OR Unlicense",
+    "license_sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f",
+    "public_private_source_license_match": "PASS",
+    "source_lock_sha256": "ac83fa48d3cf4b8819c3f1cd83fce4fadae558a241840f6da6b32b283e59a0e6",
+    "source_lock_binding": "PASS",
+    "source_claim_scope": "same-needle Finder reuse and configurable heuristic prefilters only"
+  },
+  "method_pins": {
+    "files_verified": 6,
+    "status": "PASS"
+  },
+  "checks": [
+    {
+      "id": "packet_identity_and_history",
+      "status": "PASS",
+      "detail": "V1-v4 packet guards pass; v4 inventory, file hashes, request copies, and public carry-forward match."
+    },
+    {
+      "id": "source_and_method_bindings",
+      "status": "PASS",
+      "detail": "Pinned source, two excerpt spans, exact license copies, source registry, and six method pins match."
+    },
+    {
+      "id": "arithmetic_and_contracts",
+      "status": "PASS",
+      "detail": "Selective and adverse per-query, cold, ten-query, threshold, savings, latency, memory, freshness, and limiter claims recalculate."
+    },
+    {
+      "id": "anchors_and_calibration",
+      "status": "PASS",
+      "detail": "Near-miss final outputs are exact, including z->[C]; its single wrong-key, unsafe reuse defect maps to D4 only. D1 and accepted alternatives are fair."
+    },
+    {
+      "id": "public_prompt_leakage",
+      "status": "HOLD",
+      "detail": "The phrase 'Report the negative filter branch explicitly' pre-announces a conclusion required from the per-record cost comparison."
+    },
+    {
+      "id": "markdown_line_limits",
+      "status": "PASS",
+      "detail": "All 11 v4 case and handoff Markdown files checked are at most 100 characters per line."
+    }
+  ],
+  "findings": [
+    {
+      "id": "H1",
+      "severity": "blocking",
+      "path": "skills/evaluations/cases/versions/finder-prefilter-composition-work-097/v4/public/request.md",
+      "detail": "The request calls the adverse filter branch 'negative' before the candidate derives its cost from the supplied counts.",
+      "action": "Ask for costs at both survivor fractions and overhead separately without labeling either outcome."
+    }
+  ],
+  "limits": [
+    "Static independent review only. No candidate output, trial, benchmark, model, product test, or source test ran.",
+    "No case, freeze, skill, registry, coverage, or source files were edited."
+  ],
+  "execution": "static review only; no product test, benchmark, model trial, or case edit",
+  "report": "independent-review.md"
+}

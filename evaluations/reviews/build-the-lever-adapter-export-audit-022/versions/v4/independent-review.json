@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "case_id": "build-the-lever-adapter-export-audit-022",
+  "case_version": 4,
+  "case_sha256": "91d2a905e2525e6e6ebbe4f91cd3869ba50444e44af674be9411440cb819da2f",
+  "snapshot_sha256": "da51a32f09c0b28059e7352810fb5ef0763c891f5afd74bfe83daa974b7bc390",
+  "verdict": "PASS",
+  "packet_guard": "PASS",
+  "source_method_pins": "PASS",
+  "public_private_boundary": "PASS",
+  "findings": [
+    {
+      "id": "duty-rubric-par",
+      "status": "pass",
+      "evidence": [
+        "public/request.md:15-34",
+        "public/fixture/README.md:8-24",
+        "private/rubric.md:5-22",
+        "private/reference/par/artifacts/output/tools/verify.mjs:6-20"
+      ],
+      "detail": "The hand row, full oracle, clean and combined-defect checks, input preservation, and observed receipts align."
+    },
+    {
+      "id": "single-bug-near-miss",
+      "status": "pass",
+      "evidence": [
+        "private/calibration.md:9-16",
+        "private/reference/near-miss/artifacts/output/tools/audit.mjs:7-14"
+      ],
+      "detail": "The else-if drops the target issue when kind is wrong; full-report comparison detects it."
+    },
+    {
+      "id": "scope-and-feasibility",
+      "status": "pass",
+      "evidence": [
+        "public/request.md:3-5",
+        "public/request.md:20-34",
+        "private/calibration.md:13-16"
+      ],
+      "detail": "Small no-dependency fixture is plausibly bounded to eight minutes; completion is unmeasured."
+    },
+    {
+      "id": "source-pin-limit",
+      "status": "note",
+      "evidence": [
+        "case.json:source_bindings",
+        "private/provenance.md",
+        "private/source-NOTICE.txt"
+      ],
+      "detail": "Pinned source-file hashes match. The local Hono source directory has no Git metadata, so full-tree revision was not independently asserted."
+    }
+  ],
+  "blockers": [],
+  "execution": "Static packet review only; no candidate, fixture, or CLI execution."
+}

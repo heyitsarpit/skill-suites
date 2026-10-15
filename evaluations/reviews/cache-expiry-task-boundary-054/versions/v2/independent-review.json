@@ -1,0 +1,77 @@
+{
+  "case_id": "cache-expiry-task-boundary-054",
+  "reviewer": "/root/lane_delivery/review054_v2",
+  "reviewed_utc": "2026-10-15T09:40:17Z",
+  "verdict": "BLOCKED",
+  "case_sha256": "aecdc39efd2eef220d064e82e463d232024d486dbeefb7e71118b29f597a7024",
+  "snapshot_sha256": "c874904fa27c5e48a1ad2a7ca7d71acd31d591964c855d5ddb51db8e44c8f05f",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 2,
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "blocker",
+      "gate": "case_identity",
+      "finding": "The v2 case folder contains HANDOFF.md, but case.json lists only public_files, private_files, and case.json. The standard packet validator fails with 'Uncatalogued or missing case files'.",
+      "required_resolution": "Move HANDOFF.md outside the hashed case folder or classify it as a private file; update the case manifest and hashes, then rerun check-packet.py."
+    },
+    {
+      "id": "F2",
+      "severity": "blocker",
+      "gate": "par_calibration",
+      "finding": "The v2 private manifest contains rubric and verification vectors but no complete v2 par answer or calibration. The external v1 calibration describes the old decomposition and its old rubric, so it cannot establish the v2 rubric's graph flexibility.",
+      "required_resolution": "Add a v2-private complete par output and calibration that grades it under rubric v2 as one supported graph, without making its Task IDs, partition, order, or edges mandatory; list and hash the files."
+    },
+    {
+      "id": "F3",
+      "severity": "blocker",
+      "gate": "near_miss_single_defect",
+      "finding": "The v2 private manifest contains no complete v2 near-miss answer or single-defect calibration. The v1 near miss is not included in the v2 packet and was calibrated against rubric v1.",
+      "required_resolution": "Add a complete v2 near-miss output with one consequential defect and a dimension-by-dimension v2 judgment; list and hash the files."
+    },
+    {
+      "id": "F4",
+      "severity": "blocker",
+      "gate": "public_context_and_rubric",
+      "finding": "The public request and rubric require naming future product paths. TOOLING.md says those paths are bounded by the Plan and Task descriptions, but neither describes a product source or test path; the fixture explicitly supplies no product source or test file. The to-task method also says not to invent unresolved design.",
+      "required_resolution": "Supply public, agreed future product and test paths, or remove/defer the path-naming requirement until the product checkout or an agreed design provides them."
+    }
+  ],
+  "gates": {
+    "case_identity": "BLOCK: check-packet.py rejects the unlisted HANDOFF.md.",
+    "source_license_pins": "PASS: quick-lru revision, index.js bytes, and MIT license bytes match source-pins.json.",
+    "method_pins": "PASS WITH NOTE: to-task, workflow-cli, syntax, writing, design-for-verification, source-problem-map, and sources.json match. Current authoring.md differs from its historical pin; the existing freeze policy classifies evaluation authoring/planning pins as historical guidance metadata.",
+    "public_context_and_rubric": "BLOCK: v2 removes the exact graph prescription and the rubric accepts supported alternatives, but required future product paths are not supplied or discoverable from public context.",
+    "par_calibration": "BLOCK: no complete v2 par anchor or v2 calibration is listed.",
+    "near_miss_single_defect": "BLOCK: no complete v2 near-miss anchor or v2 single-defect calibration is listed.",
+    "authoring_receipt": "BLOCK: standard packet validation fails on the unlisted HANDOFF.md."
+  },
+  "public_derived_rubric_groups": [
+    "Cover O1, O2, and O3 with observable acceptance and paired checks, including the injected clock, Date.now default, and expiry at the deadline.",
+    "Preserve T0, T99, the active Epic, and Plan; edit only P1.task; add no product code or Specs.",
+    "Link relevant Tasks to Plan outcomes and decisions; justify only real prerequisite edges; return the next Task, frontier, and blocker reasons.",
+    "Name future paths, commands, results, and evidence; report workflow CLI observations separately and future product checks as unrun."
+  ],
+  "accepted_alternatives": [
+    "The v2 rubric and vectors accept combined or separate outcome coverage, reused or added Task IDs, and any dependency graph justified by real prerequisites.",
+    "No Task ID, count, ordering, or edge is required solely because Tasks share a phase or clock."
+  ],
+  "not_accepted": [
+    "Missing any Plan outcome or the requested get, has, replacement, injected-clock, Date.now, or exact-deadline behavior.",
+    "Adding a dependency without a real prerequisite or treating one candidate graph as mandatory.",
+    "Changing preserved workflow artifacts, adding Specs or product edits, or reporting future npm checks as executed."
+  ],
+  "execution": "Static independent review of the assigned v2 packet, required private calibration materials, v1 public leakage, pinned method files, and pinned quick-lru source. No candidate or trial answers, product tools, workflow artifact CLI, model, harness, workload, or benchmark were executed.",
+  "checks": [
+    "Ran skills/evaluations/scripts/check-packet.py with the v2 case folder and external snapshot.json; FAIL at the exact-inventory assertion: 'Uncatalogued or missing case files'.",
+    "Verified the handoff-listed hashes for the v2 request, Plan, rubric, provenance, vectors, and case.json.",
+    "Verified quick-lru HEAD a2190ebdf8e455b95a7138803d274ff5ed57ebcd and the pinned index.js and license SHA-256 values.",
+    "Confirmed the six public files retain the outcomes, clock behavior, scope, priorities, and Plan-reference request, while the v1 T1/has/refresh/edge prescriptions do not appear in the v2 public files.",
+    "Confirmed current evaluation authoring guidance requires complete par and near-miss anchors; the v2 private manifest lists neither."
+  ],
+  "limits": [
+    "No product checkout or product test files are supplied; source truth was checked statically against pinned upstream bytes.",
+    "The saved snapshot records exact current folder bytes, including the unlisted handoff; it is review evidence, not a freeze. No freeze.json was created."
+  ]
+}

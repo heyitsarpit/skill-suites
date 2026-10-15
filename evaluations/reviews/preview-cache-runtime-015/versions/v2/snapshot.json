@@ -1,0 +1,137 @@
+{
+  "case_id": "preview-cache-runtime-015",
+  "case_sha256": "218675bf5b149516a0977bbad720cb527972e7afc7f061a620d350ac217ffb51",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1239,
+      "sha256": "3f7192801a3db6fcb7c8399f57fd328ff9ffbb7d581f918ddef535d479973eba"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 944,
+      "sha256": "47085fa95d1aadee53d21f4bb32b1f449e5dd4db8392f1dd13b9aa420d325e14"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 685,
+      "sha256": "988f536dc18028cd43a756f218f22af6812c7a8f794187d45da2de8d91cd2b4e"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 920,
+      "sha256": "9790605569d1b6e1ee7c4f3ef2bb7df5220f93d691bf711dd0fdf7da0e9c8a65"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 8437,
+      "sha256": "0f0988ab7b8b4261283874d6f4a51faf40f58e6119b28a802ed2ab7fe864bb14"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 6582,
+      "sha256": "98976a2ef1eaeafc553240547f65b36bc1b6e9196cab7d32e9f159eb1f27553b"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 8398,
+      "sha256": "a49a93397f45d118e41d3fb419c61ab8c09691412afd044889904cdf43e4c9e9"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 6582,
+      "sha256": "98976a2ef1eaeafc553240547f65b36bc1b6e9196cab7d32e9f159eb1f27553b"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1613,
+      "sha256": "13ed6fcbc3955b625b93116dc040c381579d354c589b3758aca9902a5c59b34d"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1117,
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 216,
+      "sha256": "b0e6c6455973a6d83449138b734e88cc9215d1468699f6df90e336cf95f90a83"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1393,
+      "sha256": "384b39cbe3529c87cb8dadcd3c02a874c94f85e54030d47e43822ce497c5b2b0"
+    },
+    {
+      "path": "public/fixture/cache.mjs",
+      "bytes": 614,
+      "sha256": "daf945d9f71204e204f1b836d85b41729aff9ba0168a5735d2190c73838b4343"
+    },
+    {
+      "path": "public/fixture/driver.mjs",
+      "bytes": 1627,
+      "sha256": "bb9154787f8cce69ab34178f2d5e5a1996450ba0480dfd9072ee5558e0af476d"
+    },
+    {
+      "path": "public/fixture/input.json",
+      "bytes": 2706,
+      "sha256": "67e2bd113b2b9cebaee4cd198d3878e5d03154c7a1a435e5dce1b8258ea29b73"
+    },
+    {
+      "path": "public/fixture/package-lock.json",
+      "bytes": 272,
+      "sha256": "62d06ceb227a3aa50eeb9b75fd3c811b42638c3fc81ff27ca9b7f67dd2464b53"
+    },
+    {
+      "path": "public/fixture/package.json",
+      "bytes": 168,
+      "sha256": "8a80fefaf0d2f2db74cbea762a5ebf81e8582310cd712ba260cb2dcecc3fcd64"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 6582,
+      "sha256": "98976a2ef1eaeafc553240547f65b36bc1b6e9196cab7d32e9f159eb1f27553b"
+    }
+  ],
+  "method_bindings": [
+    {
+      "path": "skills/runtime-verification/SKILL.md",
+      "sha256": "c4fa998eec34bffc61238f692ff29f51d03cee7bab832ce78730556434eee384"
+    },
+    {
+      "path": "skills/design-for-verification/SKILL.md",
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    },
+    {
+      "path": "skills/testing-policy/SKILL.md",
+      "sha256": "f52385ca194ccbeb0e3c219f36e78720d68de84140ba65d23e803969ed661980"
+    },
+    {
+      "path": "skills/keep-intent-aligned/SKILL.md",
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    },
+    {
+      "path": "skills/build-the-lever/SKILL.md",
+      "sha256": "239054aca3939f5cd8111436220fadb324f91b1f86510ff16e098fc565c781e1"
+    },
+    {
+      "path": "skills/execute-task/SKILL.md",
+      "sha256": "a7997a8c73d00f45949f3b95fa08338fc854b24cec5cfcd5de32d1267f0d4a05"
+    }
+  ],
+  "source_revision": "a2190ebdf8e455b95a7138803d274ff5ed57ebcd",
+  "source_bindings": [
+    {
+      "path": "index.js",
+      "sha256": "500faa18fec161f8a4bbf89db83f4f6cc045b8e91ecb17a5214df7100522d7dd"
+    },
+    {
+      "path": "test.js",
+      "sha256": "7a2e5266c484a17ab15ec0bf1b5419fe4871ca98ff833fa4496ceb39dd8eb288"
+    },
+    {
+      "path": "license",
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    }
+  ]
+}

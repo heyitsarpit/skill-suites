@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "case_id": "export-scope-guarantee-proposal-184",
+  "case_version": 4,
+  "rubric_version": 4,
+  "verdict": "PASS",
+  "reviewed_utc": "2026-10-15",
+  "identity": {
+    "case_sha256": "98c2dcc93a457df707aca302ab4e04ba70d61cdc175b7d9f184a905033cc0861",
+    "snapshot_file_sha256": "c0e1cea3209e3229619fbd9a18da47fc8197c06bca86144d46e757e9fb5a1e30",
+    "supersedes_case_sha256": "f6f7709abf4e4c195bc4b6b6b7e1a4003893f0484263779c6325aea13593c6df",
+    "v3_case_sha256_recomputed": "f6f7709abf4e4c195bc4b6b6b7e1a4003893f0484263779c6325aea13593c6df",
+    "aggregate_recomputed": true,
+    "aggregate_method": "Manifest order: UTF-8 path, NUL, exact file bytes, NUL per entry.",
+    "manifest_file_count": 23,
+    "actual_inventory_count": 23,
+    "inventory_exact": true,
+    "all_manifest_bytes_and_hashes_match": true,
+    "snapshot_hash_matches_handoff": true,
+    "case_aggregate_matches_handoff": true,
+    "supersedes_hash_matches_recomputed_v3": true,
+    "case_version_matches_case_json": true
+  },
+  "assessment": {
+    "public_entailment": {
+      "verdict": "PASS",
+      "finding": "Public request and fixture ground C1-C5, including source comparison, proposal authority, serialized routing, and open checks."
+    },
+    "public_rubric_grounding": {
+      "C1": "PASS: both query commands, identities, receipts, and evidence distinctions are requested publicly.",
+      "C2": "PASS: public records expose D3, R1/R2, T6, and source behavior needed to classify a missing scope guarantee.",
+      "C3": "PASS: public request asks for marked consequential proposals, especially invariants, and an account of enforcement authority.",
+      "C4": "PASS: public request supplies the owners, paths, procedures, and required serialization.",
+      "C5": "PASS: public request asks for open status and scope, CSV compatibility, and empty-output checks."
+    },
+    "c5_scope_check": {
+      "verdict": "PASS",
+      "finding": "The mixed wA/wB test requires exporting only wA. It directly discriminates containment; the separate forged-input probe is optional."
+    },
+    "anchors_and_calibration": {
+      "verdict": "PASS",
+      "inputs_byte_identical": true,
+      "answer_difference": "Near miss omits only the agent-proposed marker on the I1 authority invariant.",
+      "par_meets_all_dimensions": true,
+      "near_miss_fails_only_C3": true,
+      "empirical_claim_made": false
+    },
+    "source_and_method_pins": {
+      "verdict": "PASS",
+      "source_binding_count": 4,
+      "all_source_bindings_match": true,
+      "method_binding_count": 7,
+      "all_method_hashes_match_blobs": true,
+      "all_method_paths_match_index": true,
+      "provenance_and_license_scope_clear": true
+    },
+    "case_preservation": {
+      "verdict": "PASS",
+      "public_files_match_v3": true,
+      "anchor_requests_outputs_and_answers_match_v3": true,
+      "source_and_method_pins_match_v3": true,
+      "fixture_version_remains_1": true,
+      "v3_to_v4_changed_files": [
+        "case.json",
+        "private/authoring-checks.md",
+        "private/calibration.md",
+        "private/rubric.md",
+        "private/verification-vectors.md"
+      ]
+    },
+    "static_format": {
+      "verdict": "PASS",
+      "json_parse_errors": [],
+      "markdown_lines_over_100": [],
+      "fixture_module_syntax": {
+        "public/fixture/export.mjs": "PASS via node --check",
+        "public/fixture/query.mjs": "PASS via node --check"
+      }
+    },
+    "boundedness": {
+      "verdict": "PASS",
+      "finding": "Implementation, final-snapshot tests, and acceptance remain open; no query, fixture workload, candidate, model, or harness was run."
+    }
+  },
+  "execution": "Static packet review only; no fixture query, workload, candidate, model, or harness was run."
+}

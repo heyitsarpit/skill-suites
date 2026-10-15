@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "case_id": "inflight-equivalence-filter-work-096",
+  "case_version": 4,
+  "rubric_version": 2,
+  "fixture_version": 1,
+  "status": "draft_authoring_ready_for_independent_review",
+  "case_sha256": "0f968533d201173d6ef2187b45acd9f703baed4f30d55fbecf5652fd2e4ec9db",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1300,
+      "sha256": "129d22bd5314460bd0575a997d5a844a58eeadfa3a883d2d5356b91a0042734c"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 2991,
+      "sha256": "3b7f7a6b6e7f1b98ec23f2c9eb376f1ccaa3b217ee41e8dcd19e1735111c3b1f"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 681,
+      "sha256": "fade74a3ab654ca58535784032f1d4b48278eb98460496e5d594eb1761837d14"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1428,
+      "sha256": "a5a1b2885fb6b2826bdd35d00eeded8588ffd002bdc7afe66c255ca913b12892"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 6868,
+      "sha256": "f12c15cbcc0067961ae60fda301fa8f61bd725320f1702ef6cc2f89ef88a8145"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 8670,
+      "sha256": "5317e7cafc30b1fe7e813f8d3804259bbf8e7e7c3f25ad4567baf64dd7ab37d4"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 6813,
+      "sha256": "ec2a03901181fef0ecf4de06a2d2775d27c7faaa219d3a9d4d8c0c189f37872b"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 8670,
+      "sha256": "5317e7cafc30b1fe7e813f8d3804259bbf8e7e7c3f25ad4567baf64dd7ab37d4"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1550,
+      "sha256": "e273b6713113ffe7ccdde0457d6dc93274c3738f625104ad440ef428a06ce5fe"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 10273,
+      "sha256": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 519,
+      "sha256": "5e741ab300d31f5487d1c323fb52d89be9525494b0e2832453102a08d0560f05"
+    },
+    {
+      "path": "private/source-memchr-LICENSE.txt",
+      "bytes": 1081,
+      "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1348,
+      "sha256": "055dfefa1a6ea7cbe6416cd8aaa2073c5e09385b646c56c5eb28a4a4ae3597a2"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 8670,
+      "sha256": "5317e7cafc30b1fe7e813f8d3804259bbf8e7e7c3f25ad4567baf64dd7ab37d4"
+    }
+  ],
+  "source_snapshot": {
+    "files": [
+      {
+        "source_id": "groupcache-2c02b82",
+        "path": "evaluation-sources/groupcache/singleflight/singleflight.go",
+        "source_path": "singleflight/singleflight.go",
+        "lines": "23-63",
+        "bytes": 1682,
+        "sha256": "52545d8d1acb1288a8225eecc630156ae0e150d79b92178a45c44b11f977e803",
+        "license": "Apache-2.0"
+      },
+      {
+        "source_id": "groupcache-2c02b82",
+        "path": "evaluation-sources/groupcache/LICENSE",
+        "source_path": "LICENSE",
+        "lines": "license",
+        "bytes": 10273,
+        "sha256": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68",
+        "license": "Apache-2.0"
+      },
+      {
+        "source_id": "memchr-bd6068c",
+        "path": "evaluation-sources/memchr/src/memmem/searcher.rs",
+        "source_path": "src/memmem/searcher.rs",
+        "lines": "965-992",
+        "bytes": 39220,
+        "sha256": "da0581eabbd3a27127e578f4e178e519399b1dddba7856f5b1968d69f096efd5",
+        "license": "MIT"
+      },
+      {
+        "source_id": "memchr-bd6068c",
+        "path": "evaluation-sources/memchr/LICENSE-MIT",
+        "source_path": "LICENSE-MIT",
+        "lines": "license",
+        "bytes": 1081,
+        "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f",
+        "license": "MIT"
+      }
+    ]
+  },
+  "method_snapshot": {
+    "sha256": {
+      "skills/work-reduction/SKILL.md": "37024ea35df63da9a17b04b1908c5ba62c5f158663b3fe308aeca8772f81e374",
+      "skills/work-reduction/references/lifecycle.md": "09f45f4d4dd392f86240cc31ade5cda8ed44cd0461e6b8a6b44109f5af71aa42",
+      "skills/design-for-performance/SKILL.md": "0df602c3d539c5230cf9dadca1578fa956942ecfbf6ed5cd8de295a56c086299",
+      "skills/optimize-software/SKILL.md": "8d7e32307befe32d0bc48e8b29f5be6a66d492ff5fe2b20dafb9d930a980cc16",
+      "skills/keep-intent-aligned/SKILL.md": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae",
+      "skills/to-spec/SKILL.md": "62aa856e4ee49e3c9f5526c3d116b7c1fa82504a5f19832be79807e38368f7f4"
+    }
+  },
+  "review_status": "pending",
+  "freeze_status": "not_frozen",
+  "execution": "none"
+}

@@ -1,0 +1,152 @@
+{
+  "case_id": "task-final-snapshot-export-138",
+  "captured_utc": "2026-10-15T08:13:57.263+00:00",
+  "case_sha256": "3793926f54acc6293267e0f459dd9c180d8881c90b5b5279bfe24f4e4892fc6d",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1874,
+      "sha256": "78bd7e027fde301099b9dce23c6bf58fa5ee9f7cb13399177ff5db0b3c33636b"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 517,
+      "sha256": "5a86654427083501d5ff8bc2ae693c9ca7d6dc1a56048be7b1d75523e7e313ea"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 1208,
+      "sha256": "f2d4307c99615dd1b7300b12ed9ffeddfdf00c70f928f61d5607d1ff8a2c1b4f"
+    },
+    {
+      "path": "private/method/diagnose/SKILL.md",
+      "bytes": 4161,
+      "sha256": "0f4acec3bf05f64eb5de91a6e243505d5e3557ae5831284a3f42dd2c59bd2787"
+    },
+    {
+      "path": "private/method/execute-task/references/implementer.md",
+      "bytes": 1393,
+      "sha256": "b60cf0ff8e19865c201186869aaf7bd4ce9fb4afbaff67b8bc010c5aee28a360"
+    },
+    {
+      "path": "private/method/fix-root-causes/SKILL.md",
+      "bytes": 2644,
+      "sha256": "c11c199977a0252b1189ffa1a562c3947397ab0e010825d9c2c2901db88b7c77"
+    },
+    {
+      "path": "private/method/setup-workflow/references/lint.md",
+      "bytes": 779,
+      "sha256": "921a71abd43511b5624f470d355544dae8b0e592e25414173524169cdb855524"
+    },
+    {
+      "path": "private/method/testing-policy/SKILL.md",
+      "bytes": 4040,
+      "sha256": "f52385ca194ccbeb0e3c219f36e78720d68de84140ba65d23e803969ed661980"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 734,
+      "sha256": "d1f6887597f193c7a855bb6568001eb89ad4b26413db8be6d569530054713a61"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 1404,
+      "sha256": "40757f19d1685fcc183253ad80fc37053a3c8f8209e3bbc24140508c72ac02ae"
+    },
+    {
+      "path": "private/reference/near-miss/RESULT.md",
+      "bytes": 420,
+      "sha256": "3946417fcd6985a654069d042d68f8fa7776c2663e0f7c1b7f684cf753e6401e"
+    },
+    {
+      "path": "private/reference/near-miss/fixture/dialect.mjs",
+      "bytes": 31,
+      "sha256": "74fdec74586a264f810239ea6a15b3ef4a2c06811dc9c4d7a991a909748a9725"
+    },
+    {
+      "path": "private/reference/near-miss/fixture/export.mjs",
+      "bytes": 168,
+      "sha256": "62c614d4b4104aaef9343f229424a3e12e984e98ad8fc1e69b233633af47be50"
+    },
+    {
+      "path": "private/reference/near-miss/fixture/export.test.mjs",
+      "bytes": 852,
+      "sha256": "548043bc5037096fdb6a26b127e1f6d30c288ec66a3ac93ae0c75f4fbf13418c"
+    },
+    {
+      "path": "private/reference/near-miss/fixture/snapshot.mjs",
+      "bytes": 291,
+      "sha256": "240127b017bc21612190134179904a8405a109a92ea18628069d4b8c341cf9ad"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 1404,
+      "sha256": "40757f19d1685fcc183253ad80fc37053a3c8f8209e3bbc24140508c72ac02ae"
+    },
+    {
+      "path": "private/reference/par/RESULT.md",
+      "bytes": 516,
+      "sha256": "7134ae497c75e4c06489328428a6ca94ac0306dd8ef61c8eb0da844101afb9ae"
+    },
+    {
+      "path": "private/reference/par/fixture/dialect.mjs",
+      "bytes": 31,
+      "sha256": "74fdec74586a264f810239ea6a15b3ef4a2c06811dc9c4d7a991a909748a9725"
+    },
+    {
+      "path": "private/reference/par/fixture/export.mjs",
+      "bytes": 168,
+      "sha256": "62c614d4b4104aaef9343f229424a3e12e984e98ad8fc1e69b233633af47be50"
+    },
+    {
+      "path": "private/reference/par/fixture/export.test.mjs",
+      "bytes": 852,
+      "sha256": "548043bc5037096fdb6a26b127e1f6d30c288ec66a3ac93ae0c75f4fbf13418c"
+    },
+    {
+      "path": "private/reference/par/fixture/snapshot.mjs",
+      "bytes": 291,
+      "sha256": "240127b017bc21612190134179904a8405a109a92ea18628069d4b8c341cf9ad"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1054,
+      "sha256": "b22fd0b1cbce752ed3804ea9cf4bd5f88a03110364b75ae4b6615903e8f0e95d"
+    },
+    {
+      "path": "private/source-pins.json",
+      "bytes": 867,
+      "sha256": "867794b60683016740a807749744fce4a7dbc8a21dfaac8ac5e0bf78f8a83ec1"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 461,
+      "sha256": "f2d5bbd891d9ba8bd7a1297a339d6aa5c84e02bf64d59e47617e74e3eb93b68a"
+    },
+    {
+      "path": "public/fixture/dialect.mjs",
+      "bytes": 31,
+      "sha256": "74fdec74586a264f810239ea6a15b3ef4a2c06811dc9c4d7a991a909748a9725"
+    },
+    {
+      "path": "public/fixture/export.mjs",
+      "bytes": 162,
+      "sha256": "c28f939c407fb63551863dd56bc04469f9fb7c06e6b89134aa9eb34dc9ae6daf"
+    },
+    {
+      "path": "public/fixture/export.test.mjs",
+      "bytes": 852,
+      "sha256": "548043bc5037096fdb6a26b127e1f6d30c288ec66a3ac93ae0c75f4fbf13418c"
+    },
+    {
+      "path": "public/fixture/snapshot.mjs",
+      "bytes": 291,
+      "sha256": "240127b017bc21612190134179904a8405a109a92ea18628069d4b8c341cf9ad"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 1404,
+      "sha256": "40757f19d1685fcc183253ad80fc37053a3c8f8209e3bbc24140508c72ac02ae"
+    }
+  ]
+}

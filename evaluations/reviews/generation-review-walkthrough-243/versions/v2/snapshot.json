@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "case_id": "generation-review-walkthrough-243",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 2,
+  "source_id": "quick-lru-a2190eb",
+  "source_revision": "a2190ebdf8e455b95a7138803d274ff5ed57ebcd",
+  "license": "MIT",
+  "case_sha256": "56afb14b669d99fe66398759cd690242381c9f6b979151354f0b6f4ff090ec91",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1243,
+      "sha256": "3e0208de6316c54eb67a0767b2bffc8930732164cce948114ee9c39543bc0f24"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 751,
+      "sha256": "a166c5472db746d70a32f6994f60744e791f9efbdfb0434ff3a5e8f189ba765e"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1390,
+      "sha256": "557ba11afdbdc0b1d45d12e2e643db1cb405a48f6dee84edc8d9326a6abd105e"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 2528,
+      "sha256": "f49f6abfa4709c5e143575817564aa6eca145411a4a0b5d16b60c65073147e23"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 1395,
+      "sha256": "863852ac7b4e35216d7a6c18726fe4130aed6b108003112dbe6e98ca713adfc8"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 2469,
+      "sha256": "e52904b5a5f137d261fb527cfc348da8743bc1d62ef132c0166fb92d5bd1910c"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 1395,
+      "sha256": "863852ac7b4e35216d7a6c18726fe4130aed6b108003112dbe6e98ca713adfc8"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1297,
+      "sha256": "d1fe2f99fb863ba72214bca5ffbdfa82ab7444110c4af58cd340102d9bc8ced3"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1117,
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 199,
+      "sha256": "e6b49f82b721f66a58c50791f12f928e801f05f662b885e2967436641bc6742a"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 982,
+      "sha256": "4a976f0d438a10fe1a0e3da5b45566bef2dbc8db551c10f16c73ca4ffd78deef"
+    },
+    {
+      "path": "public/LICENSE.txt",
+      "bytes": 234,
+      "sha256": "166b1ef9f9e951e17f9a07059d9ee83debb8a74839adec8a7e93cb3944a940e1"
+    },
+    {
+      "path": "public/fixture/source-excerpts.md",
+      "bytes": 3714,
+      "sha256": "2c29481d50dd2d6ed3b9886f292291eab37bcae9db62d1f4f8e9fb3b501f9bd0"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 1395,
+      "sha256": "863852ac7b4e35216d7a6c18726fe4130aed6b108003112dbe6e98ca713adfc8"
+    },
+    {
+      "path": "public/source-NOTICE.txt",
+      "bytes": 225,
+      "sha256": "837b3a2ba1d64b25e8dfeb083c3a9a6c6ac64c2dda1276903dd5ebeee9375311"
+    },
+    {
+      "path": "public/third-party-MIT-license.txt",
+      "bytes": 1117,
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    }
+  ]
+}

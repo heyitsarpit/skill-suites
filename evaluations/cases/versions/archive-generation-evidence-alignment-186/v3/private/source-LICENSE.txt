@@ -1,0 +1,6 @@
+Case-authored fictional records, trace, prompt, anchors, and notes: CC0-1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The copied groupcache source excerpt is Apache-2.0, not CC0. Its full license is included at
+public/fixture/source/LICENSE-2.0.txt. The excerpt retains upstream copyright and license notices.
+Referenced method skills and repository guidance are not copied and are excluded.

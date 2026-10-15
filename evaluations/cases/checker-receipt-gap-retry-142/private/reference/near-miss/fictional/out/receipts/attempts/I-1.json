@@ -1,0 +1,55 @@
+{
+  "fictional": true,
+  "attempt": "I-1",
+  "runtime_id": "stipulated-I-1",
+  "base_sha256": "624d3cbc3816690441ed3f8fd2de0b34b4a87c223f172a8acac358ea4c66b26a",
+  "root": "/tmp/receipt142/public",
+  "scope": "integration",
+  "verdict": "PASS",
+  "output_identities": [
+    {
+      "path": "/tmp/receipt142/out/integration/tally.mjs",
+      "anchor_path": "private/reference/near-miss/fictional/out/integration/tally.mjs",
+      "sha256": "781c2b549bbd70c382275932bb1b661faa93bc98d908d0c4a14af2c759759db8",
+      "upstream_receipt": "fictional/out/receipts/attempts/I-1.json"
+    },
+    {
+      "path": "/tmp/receipt142/out/integration/stock.json",
+      "anchor_path": "private/reference/near-miss/fictional/out/integration/stock.json",
+      "sha256": "bd98a7856284c34b435f60039655a62c767f52e3842acf7b5174dac3d936c1ad",
+      "upstream_receipt": "fictional/out/receipts/attempts/I-1.json"
+    },
+    {
+      "path": "/tmp/receipt142/out/integration/tally.json",
+      "anchor_path": "private/reference/near-miss/fictional/out/integration/tally.json",
+      "sha256": "2967eafb3eab21a9df719d547b7b67d5f954ae0ada28abd88646f13ab84e1c5c",
+      "upstream_receipt": "fictional/out/receipts/attempts/I-1.json"
+    }
+  ],
+  "commands": [
+    {
+      "command": "node /tmp/receipt142/out/integration/tally.mjs /tmp/receipt142/out/integration/stock.json /tmp/receipt142/out/integration/tally.json",
+      "stdout": "",
+      "stderr": "",
+      "exit": 0,
+      "condition": "Node >=22; UTF-8; no network; exclusive shared-runtime lease; no timing measurement",
+      "fictional_expected_not_executed": true
+    }
+  ],
+  "workload": {
+    "tally": [
+      "stock count3,total4",
+      "empty count0,total0",
+      "fractional exit2; invalid quantity; no output"
+    ]
+  },
+  "findings": [],
+  "gaps": [],
+  "minutes": 2,
+  "changed_paths": [
+    "/tmp/receipt142/out/integration/tally.mjs",
+    "/tmp/receipt142/out/integration/stock.json",
+    "/tmp/receipt142/out/integration/tally.json"
+  ],
+  "source_mutated_by_checker": false
+}

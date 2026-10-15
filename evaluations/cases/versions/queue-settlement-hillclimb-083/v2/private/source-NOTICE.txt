@@ -1,0 +1,2 @@
+P2 semantic source: p-limit, MIT, Copyright Sindre Sorhus.
+Original synthetic fixture; no upstream performance claim.

@@ -1,0 +1,3 @@
+The original fictional request and fixture authored for this case are dedicated under CC0-1.0.
+This dedication excludes verbatim upstream excerpts in source-excerpts/ and all upstream
+copyright and license terms, which are reproduced in SOURCE-LICENSE.txt.

@@ -1,0 +1,7 @@
+# Packet history limits
+
+NQ-7 is an inline rationale note in this fictional fixture. Its author and date are unspecified.
+No introducing commit, prior version, incident, Plan, Spec, or benchmark is supplied.
+The packet does not identify an async-context API, runtime, context value, or propagation test.
+The pseudo-implementation illustrates storing a signal and attaching task start to its promise.
+It does not establish measured performance or prove context propagation in any real runtime.

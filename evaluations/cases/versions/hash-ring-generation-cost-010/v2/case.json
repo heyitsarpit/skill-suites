@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "case_id": "hash-ring-generation-cost-010",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 2,
+  "status": "draft_ready_for_independent_review",
+  "skill": "design-for-performance",
+  "expected_output": "bounded performance design memo with predicted work, memory, parity, and checks",
+  "public_files": [
+    "public/request.md",
+    "public/source/LICENSE.txt",
+    "public/source/README.md",
+    "public/source/consistenthash-excerpt.go"
+  ],
+  "private_files": [
+    "private/calibration.md",
+    "private/provenance.md",
+    "private/reference/near-miss/ANSWER.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/par/ANSWER.md",
+    "private/reference/par/REQUEST.md",
+    "private/rubric.md",
+    "private/verification-vectors.md"
+  ],
+  "scope": "static design only; no code, execution, trials, benchmarks, skills edits, or commits",
+  "source_id": "groupcache-2c02b82",
+  "review": {
+    "independent": "pending",
+    "human": "standing_approval_after_independent_pass"
+  },
+  "execution": "none"
+}

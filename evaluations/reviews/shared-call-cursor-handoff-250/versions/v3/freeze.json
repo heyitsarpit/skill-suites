@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "case_id": "shared-call-cursor-handoff-250",
+  "case_version": 3,
+  "rubric_version": 2,
+  "fixture_version": 2,
+  "status": "approved_frozen",
+  "approval": "standing_user_approval_after_independent_pass",
+  "independent_review": "PASS",
+  "frozen_at_utc": "2026-10-15T09:26:56Z",
+  "case_metadata_status": "Reviewed draft label retained unchanged; external freeze promotes approval.",
+  "algorithm": "sha256(sorted relative UTF-8 path + NUL + exact file bytes + NUL)",
+  "case_sha256": "32287eecb5fdf339299107a25125870fb62f840e761eb69caa1b39da680cbe5b",
+  "snapshot_sha256": "ae48caabdfa0e854fb6ef209d334de1c480304b3a584b287bcc4953d2320a8ef",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1295,
+      "sha256": "b90539f4e9b73f22c39befa50afe3a156e12ff898025bce2051fa8005c9e04a6"
+    },
+    {
+      "path": "private/authoring-checks.md",
+      "bytes": 410,
+      "sha256": "839e25cb7c9bc2b400dee95b62cbeadb87706ad46eac8ca40ed13c32a1d0983c"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 820,
+      "sha256": "c29b61d4d56359e2efe50c873442873e667e74efdde59ea356cbe221b22fc6c0"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 1949,
+      "sha256": "a6586f0efa8849e19ee2e9f5e77b2b050a859e693d8d27cd9f881b8ee4d40ef5"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1378,
+      "sha256": "92636700e79dcf3630750ff9557f6288af5d91aa960ed7e601bd09042daa9085"
+    },
+    {
+      "path": "private/reference/near-miss/HANDOFF.md",
+      "bytes": 1988,
+      "sha256": "5ac2b8d4a425447cf954bb205a120571cb61f953dbd5b991087bfe7d187314e3"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 567,
+      "sha256": "d1defc6b0a7810704400bbbfc0e2960afa288c7281a3b237f7a5687b6b67f3ce"
+    },
+    {
+      "path": "private/reference/par/HANDOFF.md",
+      "bytes": 1970,
+      "sha256": "c8152af6de8f91bd639182a454cb067711fce0e57b51f867c88eb3d226f6dbf5"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 567,
+      "sha256": "d1defc6b0a7810704400bbbfc0e2960afa288c7281a3b237f7a5687b6b67f3ce"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 894,
+      "sha256": "e27f79c97be8ab8e616d148d5fd9440afdecf109c8b77e590eefd2df6077befa"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 10273,
+      "sha256": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68"
+    },
+    {
+      "path": "private/source-pins.json",
+      "bytes": 560,
+      "sha256": "4c81096378f7048f9d341a5adbf83b4d2c0942cb5a7512e52f1bd0576ec971f0"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 684,
+      "sha256": "fbd53d83ff26961978813d8115307d172ca8effc073a313d5350d9ee96e75b2c"
+    },
+    {
+      "path": "public/LICENSE.txt",
+      "bytes": 257,
+      "sha256": "c4343db8fbddafc33eb8c9b7dae212b96f10da6a69acd2f228743feb2fd91d51"
+    },
+    {
+      "path": "public/SOURCE-LICENSE.txt",
+      "bytes": 10273,
+      "sha256": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68"
+    },
+    {
+      "path": "public/fixture/Contract.md",
+      "bytes": 490,
+      "sha256": "75d7baebc5617e158205145850457937ff70340fac2da919681026a1366d35c1"
+    },
+    {
+      "path": "public/fixture/history.md",
+      "bytes": 376,
+      "sha256": "8d765e2185466e2ad404319c928491316c4c8076789d4dea56468b69c163a9bd"
+    },
+    {
+      "path": "public/fixture/session.md",
+      "bytes": 638,
+      "sha256": "41aab0515df35ed03e91c81c4e120c488376df6f7983d1a1dbbb0439f8b402b5"
+    },
+    {
+      "path": "public/fixture/src/join.ts",
+      "bytes": 324,
+      "sha256": "7cc0edce7ea01180345cfc0af378c6a9efed1b24b8968f8d96bb4184761b2047"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 567,
+      "sha256": "d1defc6b0a7810704400bbbfc0e2960afa288c7281a3b237f7a5687b6b67f3ce"
+    },
+    {
+      "path": "public/source-excerpts/README.md",
+      "bytes": 347,
+      "sha256": "90e348489ff09450854b28d7b3a78c198593a50cea20b016177b2820a9617037"
+    },
+    {
+      "path": "public/source-excerpts/groupcache.go",
+      "bytes": 654,
+      "sha256": "8932000b3068bbbf28f5babdc395bbdbb811c479044806e044dc9e8404c1ea21"
+    }
+  ],
+  "source_id": "groupcache-G1-original-why-250",
+  "source": {
+    "map": "250 / why item 4 / G1",
+    "revision": "2c02b8208cf8c02a3e358cb1d9b60950647543fc",
+    "license": "Apache-2.0",
+    "inspection": "static only",
+    "bindings": [
+      {
+        "path": "/Users/arpit/Developer/workflow/evaluation-sources/groupcache/singleflight/singleflight.go",
+        "sha256": "52545d8d1acb1288a8225eecc630156ae0e150d79b92178a45c44b11f977e803"
+      },
+      {
+        "path": "/Users/arpit/Developer/workflow/evaluation-sources/groupcache/LICENSE",
+        "sha256": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68"
+      }
+    ]
+  },
+  "method_bindings": [
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/AGENTS.md",
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/why/SKILL.md",
+      "sha256": "62f622e9e443e9e06ad0cead0ccd4df9481d88a5bb1857b9549e756c5e0a9d80"
+    },
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/why/references/investigator-prompt.md",
+      "sha256": "9db25e8d8ea0e441ac22d6ed0b3d960a5c27cc1b690fec8e7ff721b40923a677"
+    },
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/why/references/synthesizer-prompt.md",
+      "sha256": "90146296634b28645d51305e44c48f43eb2a26a2fd08879e3b68da7dcb213efb"
+    },
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/why/references/epistemics.md",
+      "sha256": "abdfafe4c37add1c3ea8cebfd4e359fcbc39e35fdc9fe2d8b5fc444215bd96f5"
+    },
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/why/references/source-playbook.md",
+      "sha256": "d80e17a66866c06c41c19a9d3079e3a9f2ccd8031a642306f956ff0397a4498e"
+    },
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/why/references/sources/code-archaeology.md",
+      "sha256": "578597cce278069dfc7bac3c776f41059af846a998c6976747e6a94b691bb992"
+    },
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/writing/SKILL.md",
+      "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    },
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/evaluations/docs/authoring.md",
+      "sha256": "ba90f9f7dd231b715c08edc04648dc2df00f3f41f2bb391dcdf74e45af6d4382"
+    },
+    {
+      "path": "/Users/arpit/Developer/workflow/skills/evaluations/planning/source-problem-map.md",
+      "sha256": "137c4b41e2163e61c270b809e871febc7a8d35bd24cad6802188bc32a0326808"
+    }
+  ],
+  "guidance_binding_policy": "Authoring/README/planning references are review-time metadata, not candidate inputs; assigned substantive method files require exact hash verification at staging.",
+  "public_license": "CC0-1.0 original public packet only",
+  "public_hashes": {
+    "public/LICENSE.txt": "c4343db8fbddafc33eb8c9b7dae212b96f10da6a69acd2f228743feb2fd91d51",
+    "public/SOURCE-LICENSE.txt": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68",
+    "public/fixture/Contract.md": "75d7baebc5617e158205145850457937ff70340fac2da919681026a1366d35c1",
+    "public/fixture/history.md": "8d765e2185466e2ad404319c928491316c4c8076789d4dea56468b69c163a9bd",
+    "public/fixture/session.md": "41aab0515df35ed03e91c81c4e120c488376df6f7983d1a1dbbb0439f8b402b5",
+    "public/fixture/src/join.ts": "7cc0edce7ea01180345cfc0af378c6a9efed1b24b8968f8d96bb4184761b2047",
+    "public/request.md": "d1defc6b0a7810704400bbbfc0e2960afa288c7281a3b237f7a5687b6b67f3ce",
+    "public/source-excerpts/README.md": "90e348489ff09450854b28d7b3a78c198593a50cea20b016177b2820a9617037",
+    "public/source-excerpts/groupcache.go": "8932000b3068bbbf28f5babdc395bbdbb811c479044806e044dc9e8404c1ea21"
+  },
+  "execution": "static packet review only; no candidate, harness, workload, or product execution",
+  "central_registration": "pending; owner does not write globals",
+  "independent_review_binding": {
+    "snapshot": "snapshot.json",
+    "snapshot_file_sha256": "ae48caabdfa0e854fb6ef209d334de1c480304b3a584b287bcc4953d2320a8ef",
+    "review": "independent-review.json",
+    "review_file_sha256": "c9f6e1b9744207e65586b42cf109eb8107ef908e1d9b8b26fa2b6b36bc307fc8",
+    "review_prose": "independent-review.md",
+    "review_prose_sha256": "0602d8d447b4a0664a8b848f70038dd7b8104a66986135d5ac207afca8ddad70"
+  },
+  "successor": {
+    "replaces_version": 2,
+    "v2_original_frozen_immutable": true,
+    "change": "case version, calibration, and near-miss ownership instruction; public request and par unchanged"
+  }
+}

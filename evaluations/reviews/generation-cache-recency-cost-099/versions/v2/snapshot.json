@@ -1,0 +1,301 @@
+{
+  "schema_version": 1,
+  "case_id": "generation-cache-recency-cost-099",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 2,
+  "case_sha256": "110573248db900515fdb70e92abd68fc6315a5970bd70e7994d4c11812431291",
+  "aggregate_algorithm": "sha256 over sorted path + NUL + bytes + NUL",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1138,
+      "sha256": "eac78ec666e2692e945f079e2c0a06949a2fa94e6a2ffd5b38bdfe92cf84103f"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 3253,
+      "sha256": "d91514b1c87f50de783f430cadb1f45966413577c3054136c6d4dee5d857c280"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 1404,
+      "sha256": "f0dc1d6a96113f15811caf1c529421f570a86d18cab96a380b0e3fd855b7b8ce"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1126,
+      "sha256": "3da00154b494795da98063b7c54d6415a950d31a22a85eb7f9d78d66159fa65c"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 2352,
+      "sha256": "8892318cb94de7a7361e5b675e8aaa707292e8684e31d4506150491e172ac1b3"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 6139,
+      "sha256": "9667914ecb9065669052279377cb3ca58bad92adbba209cfda7e29c101b21913"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 2369,
+      "sha256": "b4d629a200215ca906dda001d0d1494108b7c327b0a3e703e816411c3b448378"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 6139,
+      "sha256": "9667914ecb9065669052279377cb3ca58bad92adbba209cfda7e29c101b21913"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 2352,
+      "sha256": "23bee27b88a848019b4443b990f9083a1dde9a20b55ca0cd2c99379352db69d1"
+    },
+    {
+      "path": "private/source-pins.json",
+      "bytes": 1827,
+      "sha256": "a469827157c31147a3ca7ddcd2b469d767fa98cc176448dae75e316b1a2d4020"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1328,
+      "sha256": "5d26e54c28f2d0e3f64d10a7842e74102f619c8e7e4f69985acdd5345da36c89"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 6139,
+      "sha256": "9667914ecb9065669052279377cb3ca58bad92adbba209cfda7e29c101b21913"
+    },
+    {
+      "path": "public/source-excerpt.md",
+      "bytes": 3554,
+      "sha256": "f9fa267ddde4b7124bb0ef913eb5cde1dfacd513eff325b65efa81e7bad5f8dd"
+    },
+    {
+      "path": "public/source/LICENSE.txt",
+      "bytes": 1117,
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    },
+    {
+      "path": "public/source/NOTICE.md",
+      "bytes": 521,
+      "sha256": "6f324cd09f8ade42f36b0218d63eb7db9b35e17c345b57f65e25294248453bb8"
+    }
+  ],
+  "source": {
+    "id": "quick-lru-a2190eb",
+    "url": "https://github.com/sindresorhus/quick-lru",
+    "checkout_path": "evaluation-sources/quick-lru",
+    "revision": "a2190ebdf8e455b95a7138803d274ff5ed57ebcd",
+    "checkout_clean": true,
+    "license": "MIT",
+    "attribution": "Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)",
+    "upstream_files": [
+      {
+        "path": "evaluation-sources/quick-lru/index.js",
+        "bytes": 6704,
+        "sha256": "500faa18fec161f8a4bbf89db83f4f6cc045b8e91ecb17a5214df7100522d7dd"
+      },
+      {
+        "path": "evaluation-sources/quick-lru/license",
+        "bytes": 1117,
+        "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+      }
+    ],
+    "excerpt": {
+      "public_path": "public/source-excerpt.md",
+      "source_ranges": [
+        [
+          30,
+          38
+        ],
+        [
+          40,
+          61
+        ],
+        [
+          68,
+          83
+        ],
+        [
+          85,
+          103
+        ],
+        [
+          105,
+          135
+        ],
+        [
+          166,
+          173
+        ],
+        [
+          181,
+          203
+        ],
+        [
+          279,
+          283
+        ],
+        [
+          285,
+          298
+        ]
+      ],
+      "exact_source_bytes": 3168,
+      "exact_source_sha256": "7bd3681eae1b1dacb6f5b36b1fbd67817082d762808fc2fe6a9840d924cfb4f8"
+    },
+    "public_bindings": [
+      {
+        "path": "public/source-excerpt.md",
+        "bytes": 3554,
+        "sha256": "f9fa267ddde4b7124bb0ef913eb5cde1dfacd513eff325b65efa81e7bad5f8dd"
+      },
+      {
+        "path": "public/source/LICENSE.txt",
+        "bytes": 1117,
+        "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3",
+        "byte_identical_to_upstream": true
+      },
+      {
+        "path": "public/source/NOTICE.md",
+        "bytes": 521,
+        "sha256": "6f324cd09f8ade42f36b0218d63eb7db9b35e17c345b57f65e25294248453bb8"
+      }
+    ]
+  },
+  "method_bindings": [
+    {
+      "path": "skills/AGENTS.md",
+      "bytes": 3073,
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "path": "skills/design-for-performance/SKILL.md",
+      "bytes": 4171,
+      "sha256": "0df602c3d539c5230cf9dadca1578fa956942ecfbf6ed5cd8de295a56c086299"
+    },
+    {
+      "path": "skills/design-for-performance/references/libraries-kernels.md",
+      "bytes": 1317,
+      "sha256": "c1c2248bf8dacd5b71f6725f9a128f1807ecfc560f4951fe3ced7fdf23f3f937"
+    },
+    {
+      "path": "skills/keep-intent-aligned/SKILL.md",
+      "bytes": 3557,
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    },
+    {
+      "path": "skills/to-spec/SKILL.md",
+      "bytes": 3436,
+      "sha256": "62aa856e4ee49e3c9f5526c3d116b7c1fa82504a5f19832be79807e38368f7f4"
+    },
+    {
+      "path": "skills/work-reduction/SKILL.md",
+      "bytes": 3279,
+      "sha256": "37024ea35df63da9a17b04b1908c5ba62c5f158663b3fe308aeca8772f81e374"
+    },
+    {
+      "path": "skills/work-reduction/references/lifecycle.md",
+      "bytes": 2246,
+      "sha256": "09f45f4d4dd392f86240cc31ade5cda8ed44cd0461e6b8a6b44109f5af71aa42"
+    },
+    {
+      "path": "skills/writing/SKILL.md",
+      "bytes": 3165,
+      "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    }
+  ],
+  "authoring_context": [
+    {
+      "path": "skills/AGENTS.md",
+      "bytes": 3073,
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "path": "skills/writing/SKILL.md",
+      "bytes": 3165,
+      "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    },
+    {
+      "path": "skills/evaluations/README.md",
+      "bytes": 11152,
+      "sha256": "357037ee64a145e18777567d1e5be1a6d281ebf0e78260c64f8a068f338da164"
+    },
+    {
+      "path": "skills/evaluations/docs/authoring.md",
+      "bytes": 5945,
+      "sha256": "c60c9ea98ad2a768264639e6f1155ab8290714909d970b62bd49582fb3272a37"
+    },
+    {
+      "path": "skills/evaluations/scripts/check-packet.py",
+      "bytes": 2272,
+      "sha256": "ff8a777ec46815b95f5141a1a601f6dbb8b31b8b5df914ed57d9b043ee1f9cfe"
+    },
+    {
+      "path": "skills/evaluations/planning/source-problem-map.md",
+      "bytes": 20121,
+      "sha256": "137c4b41e2163e61c270b809e871febc7a8d35bd24cad6802188bc32a0326808"
+    },
+    {
+      "path": "skills/evaluations/planning/parallel-lanes.json",
+      "bytes": 87684,
+      "sha256": "d3d9befbf35bcf8e8f7e120a4ab798ebf9ef88eff98bf5bb62ee11dfa65adc93"
+    },
+    {
+      "path": "evaluation-audits/2026-10-15-quality/parallel-lane-protocol.md",
+      "bytes": 7194,
+      "sha256": "3ce66c39520ac254cb9a91b42b11639ab87f32c24061fc6b168ecbb62df30223"
+    },
+    {
+      "path": "evaluation-audits/2026-10-15-quality/expanded-scope.json",
+      "bytes": 142497,
+      "sha256": "6833efd587553c487ff88626b8ce1e4d45d0b1087089fa076a2ec9d2a3ea1cf6"
+    },
+    {
+      "path": "evaluation-audits/2026-10-15-quality/method-leak-audit.md",
+      "bytes": 7445,
+      "sha256": "eb4596dfd9b8db6f02371b51b48b37dddaeecbbfcbf76dfeba6e16c78581f32a"
+    }
+  ],
+  "base_v1": {
+    "case_sha256": "b6ed856efc6af824c9294b5efdd20343fd8ea658b7ebe2b9b46973f077cfd78d",
+    "snapshot_path": "skills/evaluations/reviews/generation-cache-recency-cost-099/snapshot.json",
+    "snapshot_sha256": "e4a298b2849e91db5671f927dd7da4c4dffba902a270d409487389b8784169d3",
+    "case_aggregate_reverified": true,
+    "review_files": [
+      {
+        "path": "skills/evaluations/reviews/generation-cache-recency-cost-099/authoring-ready.md",
+        "bytes": 2689,
+        "sha256": "735497c810ede6a77a1a5b123048e198a0c42ff85e4bc00fe871b5f4e38017a4"
+      },
+      {
+        "path": "skills/evaluations/reviews/generation-cache-recency-cost-099/final-review.json",
+        "bytes": 4133,
+        "sha256": "874e1c7e14efadb04b9fa6be655688f5dd75098dea8dca3483ed39ff794e894b"
+      },
+      {
+        "path": "skills/evaluations/reviews/generation-cache-recency-cost-099/final-review.md",
+        "bytes": 6531,
+        "sha256": "f6346ca888e1f1d4ccbfb2907ed9b54e25e54de4b4f9988bbee83118a6dd7a0f"
+      },
+      {
+        "path": "skills/evaluations/reviews/generation-cache-recency-cost-099/freeze.json",
+        "bytes": 17136,
+        "sha256": "1c822d2ef22c03a90b2f2099dfb2a191d560ba01262ba17647e4a5d05f6e4604"
+      },
+      {
+        "path": "skills/evaluations/reviews/generation-cache-recency-cost-099/registration-payload.json",
+        "bytes": 7348,
+        "sha256": "3671307f2260de18b08f293cc484ee7d82f4594e26b4a514d8632d1d580609cb"
+      },
+      {
+        "path": "skills/evaluations/reviews/generation-cache-recency-cost-099/snapshot.json",
+        "bytes": 12603,
+        "sha256": "e4a298b2849e91db5671f927dd7da4c4dffba902a270d409487389b8784169d3"
+      }
+    ]
+  },
+  "inspection": "Static authoring, source, hash, and arithmetic checks only. No tests, source execution, trials, or benchmarks. No freeze or registry update."
+}

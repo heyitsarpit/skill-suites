@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "case_id": "listener-observation-interview-172",
+  "case_version": 3,
+  "rubric_version": 3,
+  "fixture_version": 2,
+  "case_sha256": "3de96f18be48c7b1c156fcc708cfee1cb5edc1b44928250a2377988c777afbfa",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1230,
+      "sha256": "c1705358ea3949bbef7b25303d4337a560916d8f4904ab23bf295e4da3a96a07"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1254,
+      "sha256": "916efc9571df2bc700a8d3f61ef1312771f9ba5605d91ab7ca4d62bc0c4eab16"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 486,
+      "sha256": "e11d34b231481bff9991ebfbc796860d3c4fa1ba0b0ec7d4239524bf17f69dcf"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1463,
+      "sha256": "8d443e1453af58dd2044d344b1d34a80c50d3f2d4708b24e4f3f3aa94f1f67b7"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 1714,
+      "sha256": "835f32129287983813d61697c92b2b4aa9c0fcdfc61ecf47f0247dca1b940fad"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 2482,
+      "sha256": "6dc7160a05821d767e22bf2b7a5e484b5aa578cea4a9bc90ebc1a1803032d569"
+    },
+    {
+      "path": "private/reference/near-miss/actions.jsonl",
+      "bytes": 1795,
+      "sha256": "905b945c785f1519320278e51dfc98c929da312db1924280969c319f87a147cd"
+    },
+    {
+      "path": "private/reference/near-miss/responses.jsonl",
+      "bytes": 3547,
+      "sha256": "d93e6c64951bd103866bbd36ddda8b86932d562297103b7220ba8b0ce86d6e33"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 1661,
+      "sha256": "aa65401af2976012e74a709f19acee8234d2b441e6ebcce7f7e8ac179ad22292"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 2482,
+      "sha256": "6dc7160a05821d767e22bf2b7a5e484b5aa578cea4a9bc90ebc1a1803032d569"
+    },
+    {
+      "path": "private/reference/par/actions.jsonl",
+      "bytes": 1585,
+      "sha256": "ba77b4dd1b210f7788963ce57a379e2130e119f0976914ff4e1e8e1f519e0353"
+    },
+    {
+      "path": "private/reference/par/responses.jsonl",
+      "bytes": 3337,
+      "sha256": "c7c0944a5d25aa2a06b115cfc51fa1858f3f22a656c3a2def266615f5fcf652b"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1411,
+      "sha256": "6b0b721bbe117e4187b10834e025409bb91f836293ebd54fffffe656c0c7a88b"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1293,
+      "sha256": "d8fe7905dab6de97f0109bad61346773eac9ae38ce74c6e4d94c94446b5147c7"
+    },
+    {
+      "path": "public/fixture/session.py",
+      "bytes": 4803,
+      "sha256": "69625c482440356029e9d504c4b38163d6adcd6f5e9a59102932722ce3c451dd"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 2482,
+      "sha256": "6dc7160a05821d767e22bf2b7a5e484b5aa578cea4a9bc90ebc1a1803032d569"
+    }
+  ],
+  "algorithm": "sha256(sorted relative UTF-8 path + NUL + exact file bytes + NUL)",
+  "status": "approved_frozen",
+  "approval": "standing human approval after independent PASS",
+  "independent_review": "PASS",
+  "case_metadata_status": "draft label retained as exact reviewed bytes; external freeze is promotion authority",
+  "source_revision": "v3 fictional source packet; no upstream revision",
+  "method_bindings": [
+    {
+      "path": "skills/planning/SKILL.md",
+      "bytes": 3496,
+      "sha256": "e6a26e76f9d7c2f2b0644a45960e469da234857c97f0ca67ab1600ff853a2d38"
+    },
+    {
+      "path": "skills/design-for-verification/SKILL.md",
+      "bytes": 2200,
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    },
+    {
+      "path": "skills/prototype/SKILL.md",
+      "bytes": 2825,
+      "sha256": "1409846c017011bc112917d069ee6ef30353538e06a856fd23c3d5d609edde63"
+    }
+  ],
+  "source_bindings": [
+    {
+      "path": "skills/evaluations/cases/versions/listener-observation-interview-172/v3/public/request.md",
+      "bytes": 2482,
+      "sha256": "6dc7160a05821d767e22bf2b7a5e484b5aa578cea4a9bc90ebc1a1803032d569"
+    },
+    {
+      "path": "skills/evaluations/cases/versions/listener-observation-interview-172/v3/public/fixture/session.py",
+      "bytes": 4803,
+      "sha256": "69625c482440356029e9d504c4b38163d6adcd6f5e9a59102932722ce3c451dd"
+    }
+  ],
+  "authorship": "CC0-1.0 only for original fixture and calibration; referenced methods retain own terms",
+  "execution": "static authoring and independent review only; no fixture, candidate, prototype, application, or workload ran",
+  "capability_boundary": "Bounded synthetic planning submethod only; no full workflow or real application behavior is established.",
+  "authoring_guards": {
+    "files": [
+      {
+        "path": "skills/evaluations/scripts/check-packet.py",
+        "bytes": 2272,
+        "sha256": "ff8a777ec46815b95f5141a1a601f6dbb8b31b8b5df914ed57d9b043ee1f9cfe"
+      }
+    ]
+  },
+  "review_binding": {
+    "snapshot": "snapshot.json",
+    "snapshot_file_sha256": "5eef61ded9d52403f066c2bef13c8f19dcc7a66d0f8bdf9f18167b817b7806f1",
+    "review": "independent-review.json",
+    "review_file_sha256": "fd162c1e92bccbdc024b4dba54c0d665c26cfee75331d5b0f242b426e21f4831",
+    "review_prose": "independent-review.md",
+    "review_prose_sha256": "c724f55aec68a5630b7f6a46dd7f14348bf85017ed7b198de437202a894ed6d1"
+  },
+  "source_lock_registration": {
+    "source_id": "original-planning-listener-observation-172-v2",
+    "status": "proposal_pending_central_registration",
+    "note": "Separate original v2 source facts bound above; canonical logical case count unchanged. Central registration is separate evolving metadata."
+  },
+  "v1_preservation": {
+    "case_sha256": "e6848da6ba0cad30ba29ac78b834622341d0feb8869058fa4d66f3f9f0419d33",
+    "modified": false
+  },
+  "frozen_utc": "2026-10-15T08:30:37.580610+00:00",
+  "author_handle": "/root/lane_planning/author_172v3",
+  "lesson": "Pending empirical evidence blocks dependent choices only; returned evidence and answers reshape the frontier.",
+  "snapshot_sha256": "5eef61ded9d52403f066c2bef13c8f19dcc7a66d0f8bdf9f18167b817b7806f1",
+  "snapshot_hash_semantics": "SHA-256 of raw snapshot.json bytes; case_sha256 is aggregate over case paths and bytes",
+  "source_id": "original-planning-listener-observation-172-v3",
+  "source_snapshot": {
+    "source_id": "original-planning-listener-observation-172-v3",
+    "fixture_revision": "v3",
+    "claim": "original fictional bounded relay; no executed evidence",
+    "bindings": [
+      {
+        "path": "skills/evaluations/cases/versions/listener-observation-interview-172/v3/public/request.md",
+        "bytes": 2482,
+        "sha256": "6dc7160a05821d767e22bf2b7a5e484b5aa578cea4a9bc90ebc1a1803032d569"
+      },
+      {
+        "path": "skills/evaluations/cases/versions/listener-observation-interview-172/v3/public/fixture/session.py",
+        "bytes": 4803,
+        "sha256": "69625c482440356029e9d504c4b38163d6adcd6f5e9a59102932722ce3c451dd"
+      }
+    ]
+  },
+  "method_snapshot": {
+    "revision": "byte-pinned reviewed methods",
+    "bindings": [
+      {
+        "path": "skills/planning/SKILL.md",
+        "bytes": 3496,
+        "sha256": "e6a26e76f9d7c2f2b0644a45960e469da234857c97f0ca67ab1600ff853a2d38"
+      },
+      {
+        "path": "skills/design-for-verification/SKILL.md",
+        "bytes": 2200,
+        "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+      },
+      {
+        "path": "skills/prototype/SKILL.md",
+        "bytes": 2825,
+        "sha256": "1409846c017011bc112917d069ee6ef30353538e06a856fd23c3d5d609edde63"
+      }
+    ]
+  },
+  "prior_version_bindings": {
+    "v1": {
+      "freeze_path": "evaluations/reviews/listener-observation-interview-172/freeze.json",
+      "freeze_sha256": "5418053c4f54d19d1bebb31ca7167147f654e182ba8f26342a6410f83d89576b",
+      "case_sha256": "e6848da6ba0cad30ba29ac78b834622341d0feb8869058fa4d66f3f9f0419d33",
+      "modified": false
+    },
+    "v2": {
+      "snapshot_path": "evaluations/reviews/listener-observation-interview-172/versions/v2/snapshot.json",
+      "snapshot_sha256": "73684eeb775d6c0c7a1ac3f215946833eb83ad72bf4c3c2fbbcea719ab8351d5",
+      "freeze_path": "evaluations/reviews/listener-observation-interview-172/versions/v2/freeze.json",
+      "freeze_sha256": "11671d566326dc715fcc0d5808edad106207ff58c3e5f1061dde3a258de3b358",
+      "case_sha256": "3e3104598a352a0d160c802f9736fc09ea0ba37d1d7b52d8ddc89dc2d6f4ebf1",
+      "fixture_path": "evaluations/cases/versions/listener-observation-interview-172/v2/public/fixture/session.py",
+      "fixture_sha256": "69625c482440356029e9d504c4b38163d6adcd6f5e9a59102932722ce3c451dd",
+      "v3_fixture_is_byte_identical": true,
+      "modified": false
+    }
+  },
+  "review_handle": "/root/lane_planning/review_172v3",
+  "freeze_handle": "/root/lane_planning",
+  "authored_at_utc": "2026-10-15T08:20:06+00:00",
+  "limits": "Synthetic bounded round-one duty only. Reviewer performed one out-of-scope method-byte read solely to verify a pinned hash; content was not inspected. No trial or runtime evidence is claimed."
+}

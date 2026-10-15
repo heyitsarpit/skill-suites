@@ -1,0 +1,65 @@
+{
+  "case_id": "decoder-overlap-corpus-021",
+  "case_version": 2,
+  "verdict": "PASS",
+  "reviewer": "independent-review_021_v2",
+  "case_sha256": "b15f9d0a7e3c4647e39659651ae12576777089fef9aabfc7d19ebf8b8353ee17",
+  "snapshot_sha256": "397cff3a4a4a3a358cde216048671cca83ed32fd1936d81effe3d2eaeab884bf",
+  "execution": "check-packet.py only; no fixture, candidate, source test, workload, or benchmark execution",
+  "gates": {
+    "packet_identity": "PASS: exact inventory, hashes, aggregate, and public/private paths",
+    "request_copy_equality": "PASS: public request equals both anchor requests byte-for-byte",
+    "v1_v2_scope": "PASS: task/request/fixture/rubric/anchors unchanged; README authorization corrected",
+    "execution_authorization": "PASS: README explicitly requires requested execution and reporting",
+    "source_fidelity": "PASS: clean pinned revision and source/license hashes match snapshot",
+    "method_fidelity": "PASS: all three method bindings match snapshot hashes",
+    "public_private_entailment": "PASS: rubric obligations follow from public request and fixture",
+    "leakage": "PASS: private answers, provenance, and authoring guidance are not public",
+    "rubric_and_anchors": "PASS: par meets D1-D4; near-miss oracle bug fails hand parity and exact vectors",
+    "solvability_8m": "PASS by design estimate; not empirically timed",
+    "line_lengths": "PASS: all packet Markdown is within the 100-character repository limit",
+    "candidate_privacy": "PASS when only public inputs, neutral directions, and assigned methods are staged"
+  },
+  "source": {
+    "source_id": "snappy-9ae09f5",
+    "revision": "9ae09f520e93143c782aa6088d18a5e300c69dd0",
+    "clean": true,
+    "decode_other.go_sha256": "5a9ba6d9ec2a2a11998d7876df498ff6890f45527f75aeda900c6ead61c86e12",
+    "LICENSE_sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf",
+    "license_copy_equal": true
+  },
+  "method_bindings": [
+    {
+      "path": "skills/build-the-lever/SKILL.md",
+      "sha256": "239054aca3939f5cd8111436220fadb324f91b1f86510ff16e098fc565c781e1",
+      "matches_snapshot": true
+    },
+    {
+      "path": "skills/design-for-verification/SKILL.md",
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717",
+      "matches_snapshot": true
+    },
+    {
+      "path": "skills/AGENTS.md",
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be",
+      "matches_snapshot": true
+    }
+  ],
+  "blocking_repairs": [],
+  "follow_up": "Coordinator source/provenance version registration before freeze; no packet repair required",
+  "actor_context_audit": {
+    "parent_thread_id": "01a13e89-c610-7ee1-8ff3-46e477ac8a68",
+    "agent_path": "/root/lane_verification/review_021_v2",
+    "session_id": "01a13f33-986d-7941-a917-10b1a94433bf",
+    "canonical_path": "/Users/arpit/.codex/sessions/2026/10/15/rollout-2026-10-15T16-25-08-01a13f33-986d-7941-a917-10b1a94433bf.jsonl",
+    "model_effort": [
+      {
+        "model": "gpt-6-luna",
+        "effort": "xhigh"
+      }
+    ],
+    "trace_sha256": "44979622cd5087eb9f77ad9805280082a138f0e86d95ab80e64b3a171b92d9ad",
+    "out_of_scope_read_count": 0,
+    "note": "runner_v2 session-ref; one independent actor; parent task context excluded"
+  }
+}

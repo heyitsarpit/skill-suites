@@ -1,0 +1,2 @@
+Hono compose.ts adaptation. Copyright 2021-present Yusuke Wada and Hono contributors.
+MIT license retained in source-LICENSE.txt.

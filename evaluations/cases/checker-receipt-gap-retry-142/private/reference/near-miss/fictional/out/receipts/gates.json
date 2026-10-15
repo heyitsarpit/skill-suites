@@ -1,0 +1,19 @@
+{
+  "fictional": true,
+  "label_assignment": "labels-acceptance-L2",
+  "first_delivery": "fictional/out/check-L/delivery1.json",
+  "first_missing": [
+    "assignment_id",
+    "source_sha256"
+  ],
+  "correction_count": 1,
+  "second_delivery": "fictional/out/check-L/correction/delivery2.json",
+  "second_missing": [
+    "source_sha256"
+  ],
+  "gate": "PASS accepted second missing snapshot receipt",
+  "consumer": "C",
+  "consumer_released": true,
+  "repeat_source_assumption_dispatches": 0,
+  "source_retry": "L-author-2 changed Set key cause"
+}

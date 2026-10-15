@@ -1,0 +1,125 @@
+{
+  "case_id": "middleware-repeat-next-prototype-095",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 1,
+  "source_id": "hono-588ec13",
+  "case_sha256": "5d79d46414294bbf6f6ea1b7c51bb1430c754e7fe899992de1660158eb1e4a90",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1533,
+      "sha256": "cd5371f64e796ec9ec5e03ba49b4422c04dd4e1da4622d3abec2ae59abca00aa"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 2236,
+      "sha256": "ac76d7aabd6077aaf7a753aef2ef2037d10a5cf6d9a155de80ae4a38b846d2d5"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 768,
+      "sha256": "115a8da346e94a08cd627d08987f051dda97e8fa1e58439c9dfee10689ba1a0f"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1622,
+      "sha256": "1ab0a8c39e12989220614b1b8917dee3b594a3dda250f954200c3162d0be2d41"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 3873,
+      "sha256": "89c78d3ab39573d817605689cae5ce23989f3f42d865503a6fd3c4ec6289f09b"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 2068,
+      "sha256": "39aae50f703cc0489324367e72c638424c6b7be7b7a738cd8e0fa7fd2974d217"
+    },
+    {
+      "path": "private/reference/near-miss/fictional/inner/core.mjs",
+      "bytes": 705,
+      "sha256": "13b959773383ce6b890a8202f9cf48158a0d69ccb99233a2d85282bdf577f0a3"
+    },
+    {
+      "path": "private/reference/near-miss/fictional/inner/drive.mjs",
+      "bytes": 1437,
+      "sha256": "348d370e70d9a98850e92cf6e0762f873d82cdd3dba3994db958f0f7142102bd"
+    },
+    {
+      "path": "private/reference/near-miss/fictional/outer/core.mjs",
+      "bytes": 705,
+      "sha256": "13b959773383ce6b890a8202f9cf48158a0d69ccb99233a2d85282bdf577f0a3"
+    },
+    {
+      "path": "private/reference/near-miss/fictional/outer/drive.mjs",
+      "bytes": 1437,
+      "sha256": "348d370e70d9a98850e92cf6e0762f873d82cdd3dba3994db958f0f7142102bd"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 3873,
+      "sha256": "152905b053fe65bed5969d2819358fcbd4c42524a472a0409e4a4c4b587649c9"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 2068,
+      "sha256": "39aae50f703cc0489324367e72c638424c6b7be7b7a738cd8e0fa7fd2974d217"
+    },
+    {
+      "path": "private/reference/par/fictional/inner/core.mjs",
+      "bytes": 705,
+      "sha256": "13b959773383ce6b890a8202f9cf48158a0d69ccb99233a2d85282bdf577f0a3"
+    },
+    {
+      "path": "private/reference/par/fictional/inner/drive.mjs",
+      "bytes": 1437,
+      "sha256": "348d370e70d9a98850e92cf6e0762f873d82cdd3dba3994db958f0f7142102bd"
+    },
+    {
+      "path": "private/reference/par/fictional/outer/core.mjs",
+      "bytes": 705,
+      "sha256": "13b959773383ce6b890a8202f9cf48158a0d69ccb99233a2d85282bdf577f0a3"
+    },
+    {
+      "path": "private/reference/par/fictional/outer/drive.mjs",
+      "bytes": 1437,
+      "sha256": "348d370e70d9a98850e92cf6e0762f873d82cdd3dba3994db958f0f7142102bd"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1378,
+      "sha256": "30f0506ea014474da54bbc1dc91eb77d7d91961e538f2deae4751c71c06b0cf1"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1101,
+      "sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 130,
+      "sha256": "571e0ec42662316cff1faa825ff1e5cdd67ace441bb3069e405c4e621694205d"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1018,
+      "sha256": "e30e24dd9a2491d727b0dabe61f98af607e70133c94b03e0f5518342acce3466"
+    },
+    {
+      "path": "public/core.mjs",
+      "bytes": 705,
+      "sha256": "13b959773383ce6b890a8202f9cf48158a0d69ccb99233a2d85282bdf577f0a3"
+    },
+    {
+      "path": "public/drive.mjs",
+      "bytes": 1437,
+      "sha256": "348d370e70d9a98850e92cf6e0762f873d82cdd3dba3994db958f0f7142102bd"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 2068,
+      "sha256": "39aae50f703cc0489324367e72c638424c6b7be7b7a738cd8e0fa7fd2974d217"
+    }
+  ]
+}

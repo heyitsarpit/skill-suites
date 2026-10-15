@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "case_id": "inflight-equivalence-filter-work-096",
+  "case_version": 2,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "verdict": "HOLD",
+  "trial_ready": false,
+  "reviewer": "/root/lane_performance/review_096v2",
+  "reviewed_at_utc": "2026-10-15T08:51:47Z",
+  "packet": {
+    "path": "skills/evaluations/cases/versions/inflight-equivalence-filter-work-096/v2",
+    "case_sha256": "cad7dc8a0e503edd09229e8b6f38ee0504cd0bd3c8afef9542fdd44bed8246ff",
+    "snapshot_path": "skills/evaluations/reviews/inflight-equivalence-filter-work-096/versions/v2/snapshot.json",
+    "snapshot_sha256": "f30669cce4fc0ec5193abc108ea9fe3d74f6214ab5b4ec258a4ceef78dcaa6df",
+    "exact_snapshot_guard": "PASS; all catalogued packet hashes and sizes match, and public plus both reference requests are byte-identical."
+  },
+  "sources": [
+    {
+      "source_id": "groupcache-2c02b82",
+      "pinned_commit": "2c02b8208cf8c02a3e358cb1d9b60950647543fc",
+      "excerpt": "singleflight/singleflight.go:23-63",
+      "file_sha256": "52545d8d1acb1288a8225eecc630156ae0e150d79b92178a45c44b11f977e803",
+      "license": "Apache-2.0; included license hash matches",
+      "status": "PASS; source revision, excerpt, and license match."
+    },
+    {
+      "source_id": "memchr-bd6068c",
+      "pinned_commit": "bd6068c30e9074a90c285e47912fa0b047d07597",
+      "excerpt": "src/memmem/searcher.rs:965-978,981-992",
+      "file_sha256": "da0581eabbd3a27127e578f4e178e519399b1dddba7856f5b1968d69f096efd5",
+      "license": "MIT selected from MIT OR Unlicense; included MIT license hash matches",
+      "status": "PASS; source revision, excerpt, and license match."
+    }
+  ],
+  "method_bindings": "PASS; all six listed method-pin hashes match current files.",
+  "checks": [
+    {
+      "id": "packet_identity",
+      "status": "PASS",
+      "detail": "All snapshot packet file hashes match; public and both reference REQUEST copies are exact."
+    },
+    {
+      "id": "source_and_provenance",
+      "status": "PASS",
+      "detail": "Pinned source commits, exact cross-sections, full licenses, adaptation boundaries, and fictional-data limits align."
+    },
+    {
+      "id": "method_bindings",
+      "status": "PASS",
+      "detail": "All six method pins match current work-reduction, lifecycle, design, optimization, intent, and Spec files."
+    },
+    {
+      "id": "accounting_and_public_entailment",
+      "status": "HOLD",
+      "detail": "Public wording says each caller performs the candidate test, but par/calibration/vectors omit tests from baseline and sharing-only. Both 4020 and 4220 baseline readings are plausible, and they imply different totals and savings."
+    },
+    {
+      "id": "anchors_and_calibration",
+      "status": "PASS_WITH_SCOPE_NOTE",
+      "detail": "Anchor requests match; answers differ only in the changed-policy share; par meets the private rubric and near-miss correctly fails equivalence. Numeric anchors agree if unfiltered baseline excludes candidate tests."
+    },
+    {
+      "id": "strategy_disclosure",
+      "status": "SCOPE_NOTE",
+      "detail": "Public examples and adaptation boundary supply pending-call sharing and filtering; exact output and assembled breakdown are also supplied. Trial can assess candidate analysis/composition, not spontaneous strategy discovery."
+    },
+    {
+      "id": "lifetime_and_contract",
+      "status": "PASS",
+      "detail": "320-byte pending record/result fits the stated pair schedule; publication retirement, post-retirement reload, no completed cache, partial-error propagation, and one audit per caller align."
+    },
+    {
+      "id": "eight_minute_feasibility",
+      "status": "PASS",
+      "detail": "The bounded static task is feasible in eight minutes with source excerpts and all fictional inputs supplied."
+    }
+  ],
+  "findings": [
+    {
+      "id": "H1",
+      "severity": "blocking",
+      "path": "skills/evaluations/cases/versions/inflight-equivalence-filter-work-096/v2/public/request.md:129,139-151; private/reference/par/ANSWER.md:28-38; private/calibration.md:16-23; private/verification-vectors.md:11-12",
+      "detail": "The public says every caller performs a cheap candidate test, while anchors charge tests only in filter and assembled shapes. If baseline includes those 200 tests, its total is 4220 and sharing-only is 3290; if baseline excludes the test stage, the anchor totals 4020 and 3090 are internally consistent. As written, both readings can be graded as correct. Under either reading, 10 nonoverlapping equivalent pairs remove 1000 load units, and filter-only runs 20 callers through four survivors each for 80 validations.",
+      "action": "State whether the candidate test is conditional on selecting filtering. Align public wording, both anchors, calibration, rubric, and vectors to one convention; keep 1000 load units removed and 80 filter-only validations under the supplied pair schedule."
+    }
+  ],
+  "review_limits": "Static independent review only. No case edits, freeze, candidate, benchmark, code execution, trial, product test, or commit was performed."
+}

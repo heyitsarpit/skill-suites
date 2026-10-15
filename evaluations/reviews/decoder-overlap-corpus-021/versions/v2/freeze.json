@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "case_id": "decoder-overlap-corpus-021",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 2,
+  "status": "approved_frozen",
+  "frozen_at_utc": "2026-10-15T10:59:21.164615+00:00",
+  "approval": "standing_user_approval_after_independent_pass",
+  "independent_review": "PASS",
+  "case_sha256": "b15f9d0a7e3c4647e39659651ae12576777089fef9aabfc7d19ebf8b8353ee17",
+  "algorithm": "sha256(sorted relative UTF-8 path + NUL + exact file bytes + NUL)",
+  "case_metadata_status": "draft label preserved as exact reviewed bytes; this external freeze is promotion authority",
+  "execution": "static packet/source review only; candidate execution deferred to released pair",
+  "review_binding": {
+    "snapshot": "snapshot.json",
+    "snapshot_file_sha256": "397cff3a4a4a3a358cde216048671cca83ed32fd1936d81effe3d2eaeab884bf",
+    "review": "independent-review.json",
+    "review_file_sha256": "8f3831f64e4a872e0aaaeef54d3421348cf65fa5068a36a14b34bd7a9fe8cc47",
+    "review_prose": "independent-review.md",
+    "review_prose_sha256": "3a3b92fbe111f1001bedcb463812da8e01264db0f04e5b5d502aada8118a4843"
+  },
+  "method_bindings": [
+    {
+      "path": "skills/build-the-lever/SKILL.md",
+      "sha256": "239054aca3939f5cd8111436220fadb324f91b1f86510ff16e098fc565c781e1"
+    },
+    {
+      "path": "skills/design-for-verification/SKILL.md",
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    },
+    {
+      "path": "skills/AGENTS.md",
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    }
+  ],
+  "source": {
+    "source_id": "snappy-9ae09f5",
+    "revision": "9ae09f520e93143c782aa6088d18a5e300c69dd0",
+    "license": "BSD-3-Clause",
+    "decode_other.go_sha256": "5a9ba6d9ec2a2a11998d7876df498ff6890f45527f75aeda900c6ead61c86e12",
+    "LICENSE_sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf"
+  },
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1692,
+      "sha256": "0e5f83e4c4076e7ab5a1e1b94fb3f5f92dc2574ce4b38301126d1bc202586dd9"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 2024,
+      "sha256": "2659336ffc82894789e3ebdeef84d56646f167112a62a92ca5299ae2041f5bf5"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1831,
+      "sha256": "0d8fe5a88ff21a396e0fa0a11222bb75362f4e038be903d7b78bb1b57ba44bf3"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 2327,
+      "sha256": "5e9b9414efaf171461e529e5c395db6e8d29c9c223d4df2c1f5105ee4a9beb0a"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 2205,
+      "sha256": "b5847b61f6ecf31f0720e7b6a5b1a6b19b07ae47404c0ebf6cac8f40626bf20d"
+    },
+    {
+      "path": "private/reference/near-miss/artifacts/evidence/expected.json",
+      "bytes": 1163,
+      "sha256": "453c29b1145d5e59002cbf651dee37c12769a9bdd682245b0ea151051fb31b15"
+    },
+    {
+      "path": "private/reference/near-miss/artifacts/evidence/hand-unit.json",
+      "bytes": 220,
+      "sha256": "2912f806b28e47b8fcfe5e7f38cbed83c045dd2b241d32bb589989b4909e87a1"
+    },
+    {
+      "path": "private/reference/near-miss/artifacts/tools/corpus.mjs",
+      "bytes": 1605,
+      "sha256": "c79f5cb3c94f47857a23c491d08f04d2d4cf6b56b77a23f7e9bb01a5d8de235a"
+    },
+    {
+      "path": "private/reference/near-miss/artifacts/tools/verify.mjs",
+      "bytes": 1207,
+      "sha256": "1cc896dd087805b7249706e5e4378a0e710b4f6efc2eb3c36a47729ebcf0770f"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 2327,
+      "sha256": "5e9b9414efaf171461e529e5c395db6e8d29c9c223d4df2c1f5105ee4a9beb0a"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 2205,
+      "sha256": "b5847b61f6ecf31f0720e7b6a5b1a6b19b07ae47404c0ebf6cac8f40626bf20d"
+    },
+    {
+      "path": "private/reference/par/artifacts/evidence/expected.json",
+      "bytes": 1163,
+      "sha256": "453c29b1145d5e59002cbf651dee37c12769a9bdd682245b0ea151051fb31b15"
+    },
+    {
+      "path": "private/reference/par/artifacts/evidence/hand-unit.json",
+      "bytes": 220,
+      "sha256": "2912f806b28e47b8fcfe5e7f38cbed83c045dd2b241d32bb589989b4909e87a1"
+    },
+    {
+      "path": "private/reference/par/artifacts/tools/corpus.mjs",
+      "bytes": 1567,
+      "sha256": "c32dac0d74bd11972a96bfb313328fd2b3f7ac237bcaf97d1f40f9963fdd1bd5"
+    },
+    {
+      "path": "private/reference/par/artifacts/tools/verify.mjs",
+      "bytes": 1207,
+      "sha256": "1cc896dd087805b7249706e5e4378a0e710b4f6efc2eb3c36a47729ebcf0770f"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1148,
+      "sha256": "aba6d750a2b4045920656f4456e97c4803e4be50c6bf18d57720720fbd22af5c"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1486,
+      "sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 383,
+      "sha256": "0bb651864158384b75ba51bc0499636b7d13e543e9a1482663350b98d3a612cf"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 920,
+      "sha256": "981d27a3bf4e9150a18cd23b31185035e0088293c508eb10d2c0e6238a7f498b"
+    },
+    {
+      "path": "public/fixture/README.md",
+      "bytes": 1900,
+      "sha256": "682c5b77cffa9bf8665f828befa09d76b18794d5538adca969d36e300bb13e8b"
+    },
+    {
+      "path": "public/fixture/adapter.mjs",
+      "bytes": 38,
+      "sha256": "cb112e5118db3fb8ac9b4632f6358d1267b0f14422e08a02907be78b91bed04b"
+    },
+    {
+      "path": "public/fixture/decoder.mjs",
+      "bytes": 907,
+      "sha256": "61c4c9035d336efdf12c6b9d53a065e158acedd78cd08fc762fc2be249ddb3ce"
+    },
+    {
+      "path": "public/fixture/smoke.mjs",
+      "bytes": 87,
+      "sha256": "3bdd09e1edc02fba0b419183fe441ffda68b897e98f6c15330796e07bce6479e"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 2205,
+      "sha256": "b5847b61f6ecf31f0720e7b6a5b1a6b19b07ae47404c0ebf6cac8f40626bf20d"
+    }
+  ]
+}

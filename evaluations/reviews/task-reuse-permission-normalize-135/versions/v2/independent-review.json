@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "case_id": "task-reuse-permission-normalize-135",
+  "case_version": 2,
+  "reviewer_handle": "/root/lane_delivery/review_delivery_successors",
+  "status": "PASS",
+  "receipt_recorded_utc": "2026-10-15T08:17:37Z",
+  "case_sha256": "3a618950dfc7cacb24a06d88f8661d2b9cac9afcbb5b8d5f72f1e04b29acba7d",
+  "snapshot_file_sha256": "0f2aa216dcf0ddc116c8dd250fc119b7d3a4e90443ce8011cfe6241d1fd3b958",
+  "findings": [],
+  "criteria": {
+    "packet_identity": "PASS; read-only packet guard verified exact packet identity, inventory, paths, hashes, and request copies.",
+    "source_claims": "PASS; fixture is explicitly synthetic; source and method pins matched retained and repository bytes.",
+    "public_entailment": "PASS; shared normalizer, token contract, write scope, execution checks, and handoff follow the request.",
+    "par_near_miss_calibration": "PASS; near miss duplicates normalization with String.trim, changing tabs and breaking shared behavior.",
+    "runtime_truth": "PASS; test, both CLI operations, and syntax checks require observed Node results; anchors claim no execution.",
+    "practicality_and_scope": "PASS; the bounded two-file implementation and checks fit eight minutes; readiness is supplied.",
+    "solution_leakage": "PASS; public inputs expose required behavior but no private answer or rubric."
+  },
+  "review_limits": "Static independent review only. No fixture execution, candidate trial, or benchmark ran."
+}

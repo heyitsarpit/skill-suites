@@ -1,0 +1,5 @@
+Source: https://github.com/honojs/hono
+Revision:588ec13fa68ea44fed1b5e1b503341db2bf09d70
+File:src/request.ts; upstream header has eslint directive, no separate copyright notice.
+Copyright (c) 2021 - present, Yusuke Wada and Hono contributors
+MIT License retained in source-LICENSE.txt. Public scenario original adaptation; no code copied.

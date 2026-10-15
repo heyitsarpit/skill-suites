@@ -1,0 +1,69 @@
+{
+  "case_id": "cache-expiry-task-boundary-054",
+  "reviewer": "/root/luna_review_054",
+  "reviewed_utc": "2026-10-15T02:31:28Z",
+  "verdict": "BLOCKED",
+  "case_sha256": "2acf78cf79fb8159b1cc146a4e489efa9d02b38f92724df26174d6ffa5e9f69d",
+  "snapshot_sha256": "df9f1c3bb50cc82278e8a24ab427594694d183049433b727929166aeac1eb0f0",
+  "case_version": 1,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "findings": [
+    {
+      "id": "B1",
+      "severity": "blocking",
+      "gate": "rubric_entailment",
+      "finding": "The private rubric accepts combining has and refresh into one Task, while the public request requires separate acceptance Tasks.",
+      "required_resolution": "Remove the combined-Task alternative. Preserve support for different IDs for the new Tasks when public outcomes and dependencies remain satisfied."
+    },
+    {
+      "id": "B2",
+      "severity": "blocking",
+      "gate": "complete_slices",
+      "finding": "Plan D1 requires the default clock to use Date.now, but par T1 states this behavior without pairing it to an explicit check or expected result.",
+      "required_resolution": "Add an explicit no-callback test and expected result showing expiry follows Date.now, and score this public obligation. Keep it in both anchors so the near miss retains only the get-boundary defect."
+    },
+    {
+      "id": "B3",
+      "severity": "blocking",
+      "gate": "par_coherence",
+      "finding": "Par T3 uses expiresIn under fake times, while T1 routes deadline creation and expiry checks through the injected clock. The pinned source computes expiresIn from Date.now, so this proof path is not deterministic as written.",
+      "required_resolution": "Either route this time read through T1's injected clock or test replacement through public get results before the old deadline and before/at the renewed deadline. Do not make hidden source details a candidate requirement."
+    }
+  ],
+  "gates": {
+    "case_identity": "PASS",
+    "source_license_pins": "PASS",
+    "method_pins": "PASS",
+    "public_context_and_rubric": "BLOCKED",
+    "par_calibration": "BLOCKED",
+    "near_miss_single_defect": "PASS_BEFORE_REQUIRED_RECALIBRATION",
+    "authoring_receipt": "PASS"
+  },
+  "public_derived_rubric_groups": [
+    "Scope, assigned Task reuse and preservation of unrelated artifacts.",
+    "Complete behavior-test slices with future commands, expected results and evidence paths.",
+    "Plan traceability, genuine dependencies, next Task and in-scope frontier.",
+    "Actual workflow artifact observations separated from future unrun product checks."
+  ],
+  "accepted_alternatives": [
+    "Different IDs for the new Tasks while reusing T1 and covering all public outcomes.",
+    "Equivalent test paths, commands and evidence filenames within the supplied tooling and scope.",
+    "A refresh proof using public get boundaries instead of expiresIn, provided it checks the old and renewed deadlines."
+  ],
+  "not_accepted": [
+    "Combining the separate has and refresh acceptance Tasks into one Task."
+  ],
+  "execution": "Static review only. No source, method, product, model, harness, workload, benchmark or product-test execution.",
+  "checks": [
+    "Recomputed packet aggregate by relative UTF-8 path string sort; all snapshot byte counts and SHA256 entries matched.",
+    "Snapshot file SHA256 matches the assigned snapshot digest.",
+    "Source index and MIT notice hashes match their pins; all eight method file hashes match.",
+    "The authoring receipt records 23 static workflow CLI commands across public, par and near-miss roots, all exit zero; unchanged commands were not rerun.",
+    "Par and near-miss references are complete; the near miss omits only the requested get-boundary behavior."
+  ],
+  "limits": [
+    "The case's par and near-miss are fictional calibration, not observed model outputs.",
+    "Static CLI observations establish artifact state only, not future product behavior or execution."
+  ]
+}

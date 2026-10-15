@@ -1,0 +1,88 @@
+{
+  "case_id": "decoder-reuse-contract-handoff-055",
+  "skill": "to-task",
+  "case_path": "/Users/arpit/Developer/workflow/skills/evaluations/cases/decoder-reuse-contract-handoff-055",
+  "case_sha256": "daedecb1b14536798a3e499e6cc8b12bb04800b077ede03a7353e2a02e16b208",
+  "snapshot_path": "/Users/arpit/Developer/workflow/skills/evaluations/reviews/decoder-reuse-contract-handoff-055/snapshot.json",
+  "snapshot_file_sha256": "94dafd15875c4c9b4dd16e712efb42418f0eae045e49ab274b5f0fdba9dda433",
+  "snapshot_case_sha256": "daedecb1b14536798a3e499e6cc8b12bb04800b077ede03a7353e2a02e16b208",
+  "freeze_path": "/Users/arpit/Developer/workflow/skills/evaluations/reviews/decoder-reuse-contract-handoff-055/freeze.json",
+  "freeze_file_sha256": "60378efeeb0d7f57d031a52026934e86b816bc618f1877e15882b57a52309f38",
+  "final_review_json_path": "/Users/arpit/Developer/workflow/skills/evaluations/reviews/decoder-reuse-contract-handoff-055/final-review.json",
+  "final_review_json_sha256": "c1ac33b96fc4e9258c7fa55eb790a4776a8acc4f55e98bbb9cf4423ec7f007cf",
+  "final_review_md_path": "/Users/arpit/Developer/workflow/skills/evaluations/reviews/decoder-reuse-contract-handoff-055/final-review.md",
+  "final_review_md_sha256": "ffdd20d53ca2a6fcdf4ce6e1901160061947007525d5c6e4871ec4a203ffa778",
+  "authoring_ready_path": "/Users/arpit/Developer/workflow/skills/evaluations/reviews/decoder-reuse-contract-handoff-055/authoring-ready.json",
+  "authoring_ready_file_sha256": "a4ba51fbb7e57b9824976f6b860d94d0b32922d580987f9a34f8c477110e280b",
+  "artifact_checks_path": "/Users/arpit/Developer/workflow/skills/evaluations/reviews/decoder-reuse-contract-handoff-055/artifact-checks.json",
+  "artifact_checks_file_sha256": "935bfb3f2a50d0a3e6c749bcd7bff681859ba46d5c180f82b9bfb80cec611d8e",
+  "reviewer_handle": "/root/luna_engineering/review_055",
+  "reviewer_model": "gpt-6-luna",
+  "reviewer_reasoning_effort": "xhigh",
+  "reviewer_fork_turns": "none",
+  "author_handle": "/root/luna_engineering",
+  "author_model": "gpt-6-luna",
+  "author_reasoning_effort": "xhigh",
+  "author_fork_turns": "none",
+  "reviewed_at_utc": "2026-10-15T02:51:18Z",
+  "frozen_at_utc": "2026-10-15T02:52:46Z",
+  "source": {
+    "source_id": "S1",
+    "registry_id": "snappy-9ae09f5",
+    "canonical_source_id": "snappy",
+    "url": "https://github.com/golang/snappy",
+    "revision": "9ae09f520e93143c782aa6088d18a5e300c69dd0",
+    "license": "BSD-3-Clause",
+    "license_path": "private/source-LICENSE.txt",
+    "license_sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf",
+    "public_license_path": "public/repository/LICENSE.txt",
+    "public_license_sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf",
+    "provenance_path": "private/provenance.md",
+    "provenance_sha256": "7d0bec92ef2542462e9fb4cfc736f6db5fbf8d425ad42df1a178a47c37dbbc89",
+    "attribution": "The Snappy-Go Authors (2011); full BSD-3-Clause notice retained.",
+    "verified_source_bindings": {
+      "evaluation-sources/snappy/decode.go": "d18764a5aff355a9ee3bbe7619b04b9e81a2578a94de0d2347dcc59bea6813e6",
+      "evaluation-sources/snappy/LICENSE": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf"
+    }
+  },
+  "method_bindings": [
+    {
+      "path": "skills/to-task/SKILL.md",
+      "sha256": "dd66cd5c8d5ee1d205e9d2fdd607c56de87fbe5521411c9d890233a1ce9cc0ea"
+    },
+    {
+      "path": "skills/workflow-cli/SKILL.md",
+      "sha256": "4bbc302def25430914db9836946b18bc52ea720967b39cf9d51d1738ea154023"
+    },
+    {
+      "path": "skills/workflow-cli/syntax.md",
+      "sha256": "ddf8ad43d8b357cca83695d795e1189522e66a85557eb6e04bce88b02c6c2624"
+    },
+    {
+      "path": "skills/writing/SKILL.md",
+      "sha256": "ff80066e77eadd05da03c4233993ad00a5ba794c960b03194df5db2d36d09618"
+    },
+    {
+      "path": "skills/design-for-verification/SKILL.md",
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    },
+    {
+      "path": "skills/evaluations/docs/authoring.md",
+      "sha256": "5232d21b275a8d725efcab19165f34f022a24cfe36206a8d864b201a987e21c1"
+    },
+    {
+      "path": "skills/evaluations/planning/source-problem-map.md",
+      "sha256": "137c4b41e2163e61c270b809e871febc7a8d35bd24cad6802188bc32a0326808"
+    },
+    {
+      "path": "skills/evaluations/planning/sources.json",
+      "sha256": "8dddefd93644e4d1a8caf104b67660c0affb807c3a732581d943044395134d17"
+    }
+  ],
+  "registration_status": "pending_central_registration",
+  "execution": "static authoring and artifact CLI only; no source/test/product/model/harness/workload/benchmark execution",
+  "capability_boundary": "Actual workflow artifact CLI checks only: format, check, show, list, why and next. No product, source-method, model, harness, workload, benchmark or install execution.",
+  "source_lock_sha256": "41ba64c2d849632f985be11aceaeedd465d7a82d9fb03d3aae944b7f04f95d9c",
+  "freeze_sha256": "60378efeeb0d7f57d031a52026934e86b816bc618f1877e15882b57a52309f38",
+  "freeze_receipt_path": "/Users/arpit/Developer/workflow/skills/evaluations/reviews/decoder-reuse-contract-handoff-055/freeze.json"
+}

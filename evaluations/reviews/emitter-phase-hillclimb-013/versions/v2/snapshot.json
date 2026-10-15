@@ -1,0 +1,101 @@
+{
+  "case_id": "emitter-phase-hillclimb-013",
+  "case_sha256": "78258c80005cf9b1ce7422a1e8f497a41333136eeecfabf6aa1a867091a1dbdc",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1291,
+      "sha256": "89dbeea3d661632d8cd14b6397ca8c7f50a9bf3e3766c692bfe3b15cbcb99a7d"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 987,
+      "sha256": "f96dc3b198cc6b215a9bed870425fc781e029beeacf21e121c6342dae56793d6"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 1199,
+      "sha256": "59d05ef87269d2f77a8c176906487ede341ed2671fdde9b6f43cc45b962124d3"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1999,
+      "sha256": "3e2c3b4ee10e65167d2497a618a4d2b1e4e3ddb54197e833595857d800b98bc1"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 5970,
+      "sha256": "07bfd33c75c1e934701f8475b19cb903ec25e60168468d30ba6fcf74c6deb411"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 6210,
+      "sha256": "aed2e9b37027316a2ae5380a1e109d8e9eb88e21c27782daf4c87f6be38578e4"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 6243,
+      "sha256": "11a82961e69c0fd9e1a3dc845623c9732ca80120437796d654fccde2b23366de"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 6210,
+      "sha256": "aed2e9b37027316a2ae5380a1e109d8e9eb88e21c27782daf4c87f6be38578e4"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 2163,
+      "sha256": "de5197688231428bf491c6ccc790833af8bbb19c6234f9addd2c5df5e3ac3d72"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1069,
+      "sha256": "1cab22f196264195a4caec8ca5630170fdde76ee8f43346e47021d087332d3b0"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 240,
+      "sha256": "33e585230945e7d1f80b47c18a9baccb481e9e4d420a4f48f7e2bf8c3f05f47a"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1663,
+      "sha256": "61522bbe74aaccf2a2c052696dccad845507566aab82ce258a5c6eb2a7305392"
+    },
+    {
+      "path": "public/fixture/check.mjs",
+      "bytes": 334,
+      "sha256": "310e5cfeb53e463d8af7d18d8049227ef60a4c8a82418f50b692034f77a7423a"
+    },
+    {
+      "path": "public/fixture/compare.mjs",
+      "bytes": 1491,
+      "sha256": "06b15a648d57a83f4400cd8ff79abb2dbe6595fca05c11ec302d7a5b55617c3b"
+    },
+    {
+      "path": "public/fixture/controls.mjs",
+      "bytes": 1833,
+      "sha256": "ed7a9559ed58780f8cdf1700f385ad3f09ef6378f36aae0b989f7491b9659a2f"
+    },
+    {
+      "path": "public/fixture/emitter.mjs",
+      "bytes": 639,
+      "sha256": "f61b236ba89f65027f91174207dc18386f482cac969da2ad5ea2df5a47b9c31e"
+    },
+    {
+      "path": "public/fixture/format-check.mjs",
+      "bytes": 432,
+      "sha256": "3c9547b7f9c64493133edfd473d6e04483ce48a02a3e56cd358042a9a8d98bb8"
+    },
+    {
+      "path": "public/fixture/worker.mjs",
+      "bytes": 1864,
+      "sha256": "1ccaaa6f54d99326c13a5516407bead1b3632ce2ec9fdb363978a4acf04af81c"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 6210,
+      "sha256": "aed2e9b37027316a2ae5380a1e109d8e9eb88e21c27782daf4c87f6be38578e4"
+    }
+  ]
+}

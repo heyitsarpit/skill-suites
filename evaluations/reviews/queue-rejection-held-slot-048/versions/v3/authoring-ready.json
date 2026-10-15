@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "case_id": "queue-rejection-held-slot-048",
+  "case_version": 3,
+  "rubric_version": 3,
+  "fixture_version": 1,
+  "status": "READY_for_independent_review",
+  "recorded_utc": "2026-10-15T08:42:52Z",
+  "case_sha256": "363f507a08c4415ae915f3bd5edf8b52ab80d1732896ec6fd121ed372bcf3374",
+  "snapshot_file_sha256": "3de0d40aaefbde20c9a88c4293d740f6c39290c580c71d7832639ff05aac4ab3",
+  "v1_case_sha256": "4db172bcbcbb81f44e97cda1f3c8a7225df96fa8d6b2f86dbe05e80381d4fca1",
+  "checks": {
+    "packet_identity": "PASS; v3 snapshot inventories every packet file and aggregate hash",
+    "public_files": "PASS; all three public files match v2 bytes exactly",
+    "reference_requests": "PASS; both private request copies match public/request.md",
+    "source_and_method_pins": "PASS; v3 pin files match v2 bytes exactly",
+    "rubric_scope": "PASS; A/B obligations only; third job and failure cleanup are optional",
+    "near_miss": "PASS; only rejection identity is weakened to message equality",
+    "authorized_candidate_calibration": "B passes; A has only a reproduction deduction for the wrong dependency install path",
+    "edited_markdown_width": "PASS; changed Markdown lines are at most 100 characters"
+  },
+  "limits": [
+    "No candidate trial outputs were read; no trial, evaluation, source, or test was run.",
+    "Independent review and freeze remain pending.",
+    "Global source-lock state was not rechecked or edited in this scoped authoring pass."
+  ]
+}

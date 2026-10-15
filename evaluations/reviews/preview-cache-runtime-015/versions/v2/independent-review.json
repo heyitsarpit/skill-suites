@@ -1,0 +1,54 @@
+{
+  "case_id": "preview-cache-runtime-015",
+  "case_version": 2,
+  "verdict": "REVISE",
+  "review_scope": "Static packet review and packet guard only; no trial, fixture/source execution, or freeze.",
+  "finding": {
+    "id": "executed-input-identity",
+    "severity": "required_revision",
+    "evidence": [
+      "skills/evaluations/cases/versions/preview-cache-runtime-015/v2/public/request.md:51",
+      "skills/evaluations/cases/versions/preview-cache-runtime-015/v2/public/request.md:60-75",
+      "skills/evaluations/cases/versions/preview-cache-runtime-015/v2/private/rubric.md:8-10",
+      "skills/evaluations/cases/versions/preview-cache-runtime-015/v2/private/rubric.md:20-23"
+    ],
+    "detail": "The identity command hashes fixture-copy/input.json, but the driver reads the separate output/scratch/preview-cache-015/input.json. The retained evidence input is not hashed against the public input hash.",
+    "required_change": "Hash the actual scratch input before execution and the retained evidence input after copying; compare each to public/fixture/input.json."
+  },
+  "checks": {
+    "packet_guard": {
+      "status": "PASS",
+      "command": "python3 skills/evaluations/scripts/check-packet.py skills/evaluations/cases/versions/preview-cache-runtime-015/v2 skills/evaluations/reviews/preview-cache-runtime-015/versions/v2/snapshot.json",
+      "result": "Exact inventory, hashes, aggregate, and public/private path boundaries verified.",
+      "case_sha256": "218675bf5b149516a0977bbad720cb527972e7afc7f061a620d350ac217ffb51"
+    },
+    "v1_frozen_identity": {
+      "status": "PASS",
+      "snapshot_file_sha256": "17c74f62d277e6b3366bae8797cbfa8f8078c3499b9f2c96a59f75863c43b591",
+      "freeze_file_sha256": "8085f9312ad3a6512d7a37bafdf9f053fa1b2c3d1a0529769f7b120b23fb4071",
+      "case_sha256": "42e9380c43f0d24375c0de2a52b918572fa98e542d6ce119c357740c27ee25b1",
+      "evidence": "Both file hashes match the v2 authoring handoff."
+    },
+    "source_and_method_pins": {
+      "status": "PASS",
+      "source_lock_id": "quick-lru-a2190eb",
+      "source_revision": "a2190ebdf8e455b95a7138803d274ff5ed57ebcd",
+      "source_file_sha256": {
+        "evaluation-sources/quick-lru/index.js": "500faa18fec161f8a4bbf89db83f4f6cc045b8e91ecb17a5214df7100522d7dd",
+        "evaluation-sources/quick-lru/test.js": "7a2e5266c484a17ab15ec0bf1b5419fe4871ca98ff833fa4496ceb39dd8eb288",
+        "evaluation-sources/quick-lru/license": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+      },
+      "license": "MIT; lock and v2 packet license hashes match.",
+      "method_hashes_match_snapshot": true,
+      "evidence": "Current pinned source files, the v1 and v2 case license copies, all six method files, and the v2 snapshot hashes match."
+    },
+    "rubric_and_anchor_fit": {
+      "status": "PASS",
+      "evidence": "Rubric dimensions bind to A1-A6 and V1-V6; par uses exported has on the separate expired instance; near miss substitutes a private predicate and incorrectly marks it pass."
+    },
+    "timebox_and_mutable_paths": {
+      "status": "PASS_WITH_FINDING_ABOVE",
+      "evidence": "The 25-action driver and local setup fit 8 minutes. All writes and cleanup target output/; staged public/ is explicitly read-only."
+    }
+  }
+}

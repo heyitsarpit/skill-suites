@@ -1,0 +1,121 @@
+phase P1
+title Audit delivery
+tasks
+    T0
+        title        Publish the agreed EventRecord protocol
+        status       done
+        priority     high
+        derives_from [@plan.Audit.D1]
+        description
+            The protocol exists in src/events/records.ts. This is supplied completed state.
+        acceptance
+            Saved, heartbeat and symbol variants have correlated key and payload fields.
+    T1
+        title        Add fixture-local audit verification harness
+        status       open
+        priority     high
+        derives_from [@plan.Audit.C2]
+        description
+            Harness scope: package.json, checks/types.ts, checks/runtime.ts and checks/consumers.ts.
+            1. Add a saved type/runtime selector with negative payload and order assertions.
+            2. Add families and consumer selectors; keep mutation a deferred placeholder.
+            3. Check nonzero exits with deliberately failing assertions before restoring them.
+            Record commands, revision and assertion output in evidence/audit/harness.md.
+            Product dependencies and implementation are absent here; execute in the future repo.
+            Self-check selector isolation. Hand off runnable recipes to the behavior Tasks.
+        acceptance
+            TOOLING recipes resolve in the implementation workspace and report assertion failures.
+            Saved, families and consumers selectors are runnable without settling Plan Q1.
+            Missing dependencies produce inconclusive evidence, not a passing result.
+    T99
+        title       Refresh the office address
+        status      open
+        priority    low
+        description
+            Update docs/office.md after the office owner confirms the address.
+        acceptance
+            The office owner confirms the displayed address.
+    T2
+        title        Deliver the complete saved audit path
+        status       open
+        priority     high
+        blocked_by   [@T1]
+        derives_from [@plan.Audit.D1, @plan.Audit.D2, @plan.Audit.C1]
+        satisfies    [@plan.Audit.O1]
+        description
+            Behavior/check scope: src/events/current.ts, checks/types.ts and checks/runtime.ts.
+            1. Pair onAudit/offAudit and saved emit delivery with saved runtime assertions.
+            2. Pair EventRecord narrowing and wrong-payload rejection with saved type assertions.
+            3. Run the saved type/runtime recipes and record evidence/audit/saved.md.
+            T1 supplies missing executable checks; T0 already supplies the settled shared protocol.
+            T3 shares source/check paths; coordinate writes without inventing a blocking edge.
+            Self-check existing saved on/off calls. Hand off the full typed emit-to-audit path.
+        acceptance
+            For fixed sets, ordinary callbacks precede audit callbacks, once each, with one shared 
+            record.
+            The saved discriminator narrows its payload; incorrect saved payloads are compile 
+            errors.
+            offAudit and ordinary off remove their respective listener without changing other 
+            listeners.
+            Saved type/runtime checks pass with revision and assertion output in 
+            evidence/audit/saved.md.
+    T3
+        title        Deliver optional and symbol audit paths
+        status       open
+        priority     medium
+        blocked_by   [@T1]
+        derives_from [@plan.Audit.D1, @plan.Audit.D2, @plan.Audit.C1]
+        satisfies    [@plan.Audit.O2]
+        description
+            Behavior/check scope: src/events/current.ts, checks/types.ts and checks/runtime.ts.
+            1. Pair omitted heartbeat delivery and undefined audit payload with families checks.
+            2. Pair symbol flush delivery and identity with runtime and negative type checks.
+            3. Run the families recipes and record evidence/audit/families.md.
+            T1 supplies the missing runners; T0 supplies the settled record variants.
+            T2 shares these paths; coordinate writes. Neither behavior requires the other to exist.
+            Self-check old on/off/emit signatures. Hand off complete optional and symbol paths.
+        acceptance
+            Omitted heartbeat payload remains valid and delivers undefined after ordinary listeners.
+            Symbol keys retain identity; count payload is delivered once after ordinary listeners.
+            Wrong flush payloads fail compilation. Key-specific subscribe/remove behavior remains 
+            valid.
+            Families type/runtime results include revision and assertions in 
+            evidence/audit/families.md.
+    T4
+        title        Verify assembled public consumers
+        status       open
+        priority     medium
+        blocked_by   [@T2, @T3]
+        derives_from [@plan.Audit.C1, @plan.Audit.D1]
+        satisfies    [@plan.Audit.O3]
+        description
+            Behavior/check scope: src/index.ts and checks/consumers.ts.
+            1. Pair public EventRecord and flush exports with consumer import/type checks.
+            2. Pair one service carrying all event families with ordinary/audit consumer traces.
+            3. Run check:consumers and record evidence/audit/consumers.md.
+            T2 and T3 supply the complete paths this assembled check must exercise.
+            Self-check existing createEvents and EventMap imports. Hand off integration evidence.
+        acceptance
+            Existing createEvents and EventMap imports compile unchanged.
+            EventRecord and flush imports compile; one service delivers all three families in order.
+            Consumer trace and revision-bound check result appear in evidence/audit/consumers.md.
+    T5
+        title        Add the listener mutation extension after its decision
+        status       draft
+        priority     medium
+        derives_from [@plan.Audit.D3, @plan.Audit.Q1]
+        satisfies    [@plan.Audit.O4]
+        description
+            After Q1 is answered, change behavior/checks in src/events/current.ts and 
+            checks/runtime.ts.
+            1. Obtain and record the owner's Q1 answer before selecting mutation expectations.
+            2. Pair the agreed registration timing with a mutation runtime assertion.
+            3. Run the mutation selector and record evidence/audit/mutation.md.
+            This Task has no Task prerequisite; its blocker is the unresolved design question.
+            The baseline needs no mutation answer. Shared emitter paths require write coordination.
+            Self-check fixed-listener compatibility. Hand off the chosen policy and evidence.
+        acceptance
+            The owner resolves Plan Q1 before implementation begins.
+            Registration inside an ordinary listener follows that answer without changing fixed-set 
+            delivery.
+            Mutation assertions and revision-bound results appear in evidence/audit/mutation.md.

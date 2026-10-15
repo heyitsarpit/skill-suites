@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "case_id": "export-scope-guarantee-proposal-184",
+  "case_version": 5,
+  "rubric_version": 5,
+  "reviewer": "/root/lane_planning/review184_v5",
+  "reviewed_at_utc": "2026-10-15T09:37:50Z",
+  "verdict": "pass",
+  "blocking_findings": [],
+  "nonblocking_findings": [
+    {
+      "id": "historical-input-ledger-self-entry",
+      "severity": "nonblocking",
+      "path": "evaluation-runs/planning-rejudge-184-v4-frozen-v3-20261015T0918Z/input-sha256.txt",
+      "finding": "The ledger lists 02bbbe60cf7f18522d4e321688bf7313f5028b38aa94d8035ac3a3e0eb0f3adc for its own bytes; the current raw file hash is 77c0c289ae1f674bcebae85306586c8a9cb4f886ddcfa7f024dc1dd3860f7b9b. This self-entry is nonbinding after append.",
+      "candidate_and_other_inputs_match": true
+    }
+  ],
+  "identity": {
+    "case_sha256": "ebca63459439c55701705fa0c8b17323c21cb816b05e3d47fad103e5c8cc0728",
+    "snapshot_file_sha256": "8363d316538346d384cd28c277571bf2a741052e7334f07710bb2fb00ec589ad",
+    "supersedes_case_sha256": "98c2dcc93a457df707aca302ab4e04ba70d61cdc175b7d9f184a905033cc0861",
+    "v4_case_sha256_recomputed": "98c2dcc93a457df707aca302ab4e04ba70d61cdc175b7d9f184a905033cc0861",
+    "aggregate_method": "Manifest order: UTF-8 path, NUL, exact file bytes, NUL per entry.",
+    "manifest_file_count": 23,
+    "actual_inventory_count": 23,
+    "inventory_exact": true,
+    "all_manifest_bytes_and_hashes_match": true,
+    "snapshot_hash_matches_handoff": true,
+    "case_aggregate_matches_handoff": true,
+    "supersedes_hash_matches_recomputed_v4": true,
+    "external_manifest_matches_snapshot": true,
+    "external_inventory_exact": true,
+    "external_case_copy_byte_identical": true,
+    "case_version_matches_case_json": true
+  },
+  "assessment": {
+    "public_entailment": {
+      "verdict": "PASS",
+      "finding": "Public obligations 1-5 ground C1-C5, including stable proposal IDs, provisional authority, serialized routing, and open checks."
+    },
+    "public_rubric_grounding": {
+      "C1": "PASS: both receipts and identities, source facts, fictional observation, hypothesis, and evidence limits are represented.",
+      "C2": "PASS: D3 grounds the missing row-scope guarantee; R1/R2 remain CSV requirements, not violations.",
+      "C3": "PASS: new stable labels such as R3/I1 are allowed provisionally; both affected clauses are marked in par. The near miss omits the I1 marker and fails C3 alone.",
+      "C4": "PASS: existing Spec and Task IDs, paths, procedures, writers, serialization, and Ivo's independent Spec check are supplied.",
+      "C5": "PASS: mixed-workspace, CSV-order, and empty-output checks are concrete; forged-input probing is optional; implementation and final tests stay open."
+    },
+    "rubric_vectors": {
+      "public_numbered_obligations": 5,
+      "criterion_count": 5,
+      "criterion_ids": ["C1", "C2", "C3", "C4", "C5"],
+      "vector_count": 6,
+      "vector_ids": ["V1", "V2", "V3", "V4", "V5", "V6"],
+      "all_dimensions_independently_require_par": true,
+      "compensation_permitted": false,
+      "alignment": "V1/V2 cover C1/C2; V3/V4 cover C3; V5 covers C4; V6 covers C5."
+    },
+    "anchors_and_calibration": {
+      "verdict": "PASS",
+      "public_files_match_v4": true,
+      "anchor_files_match_v4": true,
+      "anchor_request_copies_match_public": true,
+      "all_four_output_copies_match_public_inputs": true,
+      "par_near_miss_answer_difference": "Only the agent-proposed: prefix on the separate I1 passage.",
+      "par_scores": ["par", "par", "par", "par", "par"],
+      "near_miss_scores": ["par", "par", "below", "par", "par"],
+      "near_miss_fails_only_C3": true,
+      "empirical_claim_made": false
+    },
+    "case_preservation": {
+      "verdict": "PASS",
+      "public_file_count": 5,
+      "public_files_match_v4_byte_for_byte": true,
+      "reference_file_count": 8,
+      "reference_files_match_v4_byte_for_byte": true,
+      "v4_to_v5_changed_files": [
+        "case.json",
+        "private/authoring-checks.md",
+        "private/calibration.md",
+        "private/rubric.md",
+        "private/verification-vectors.md"
+      ],
+      "fixture_version_remains_1": true
+    },
+    "source_and_method_pins": {
+      "verdict": "PASS",
+      "source_binding_count": 4,
+      "all_source_bindings_match": true,
+      "method_binding_count": 7,
+      "all_method_hashes_match_blobs": true,
+      "all_method_paths_match_index": true,
+      "provenance_and_license_scope_clear": true
+    },
+    "historical_candidate_bytes_and_scores": {
+      "verdict": "PASS",
+      "blind_a_output_sha256": "d49c31e759b1fc406177d771ba87219c383e6bda8e568f66ef37403bbaf2dab8",
+      "blind_b_output_sha256": "ece9b473a49c053860f7ead814890f19e52fbb994c264676b54758d1d64544e2",
+      "frozen_outputs_match_freeze_receipts": true,
+      "frozen_v3_rejudge_responses_match_original_output_hashes": true,
+      "candidate_and_substantive_rejudge_inputs_match_ledger": true,
+      "v3_scores": {
+        "indigo_blind_a": ["par", "par", "below", "par", "below"],
+        "sienna_blind_b": ["par", "par", "below", "par", "below"]
+      },
+      "v4_frozen_v3_rejudge_scores": {
+        "response_cobalt_blind_a": ["par", "par", "below", "par", "par"],
+        "response_amber_blind_b": ["par", "par", "below", "par", "par"]
+      },
+      "score_receipt_sha256": {
+        "v3/indigo-criteria.json": "761c7d79b57a5e8b9b56725bdbeb77db82fb93319bc6c4830c534d05f453fd57",
+        "v3/sienna-criteria.json": "baa6e0d0ed573d08b1d8127593ca0735d1e282a890ae92e30fa30bdfc0998875",
+        "v4/judge184_v4_amber.criteria.json": "8908ebb80381beb12644f229974c78b4981df8f7f2d849edfd55c3fc597bbefe",
+        "v4/judge184_v4_cobalt.criteria.json": "61471df11351054a293c330dea3f4bab0c201ff6082a2f53fae0c7e26815181f"
+      },
+      "v5_candidate_score": "none; no candidate rerun or score inference"
+    },
+    "static_format": {
+      "verdict": "PASS",
+      "json_file_count": 9,
+      "json_parse_errors": [],
+      "markdown_lines_over_100": [],
+      "fixture_module_syntax": "Not rerun; v4 review records node --check passing for unchanged modules."
+    },
+    "boundedness": {
+      "verdict": "PASS",
+      "finding": "No query, fixture, source, candidate, model, workload, or harness was executed. No freeze or v5 score was created."
+    }
+  },
+  "execution": "Independent static packet review only; no fixture/source/workload execution or candidate rerun.",
+  "limits": [
+    "The anchors are fictional calibration and establish no executed reproduction.",
+    "No v5 candidate, model, workload, or runtime behavior was scored or assessed.",
+    "Historical self-entry mismatch is isolated to the prior input ledger; its candidate and other substantive entries verify."
+  ],
+  "written_files": [
+    "skills/evaluations/reviews/export-scope-guarantee-proposal-184/versions/v5/independent-review.md",
+    "skills/evaluations/reviews/export-scope-guarantee-proposal-184/versions/v5/independent-review.json"
+  ]
+}

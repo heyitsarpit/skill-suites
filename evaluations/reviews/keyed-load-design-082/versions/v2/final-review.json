@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "case_id": "keyed-load-design-082",
+  "verdict": "PASS",
+  "reviewer": "/root/lane_boundaries/review082_v2",
+  "reviewed_at_utc": "2026-10-15T10:13:55+00:00",
+  "case_sha256": "edd846a1836e88c5f9f30f772b0526713d9e626e6d5314608b9be878bf23a62e",
+  "snapshot_sha256": "f60cfe23939251640f704e32d6d9724f066241636d9cd9ff7a7b95cf2d773809",
+  "scope": "Independent static source, identity, arithmetic, grounding, fairness, and trial-readiness review. No candidate or workload execution.",
+  "findings": [],
+  "gates": {
+    "identity": "PASS",
+    "source_pin_license_notice": "PASS",
+    "fidelity": "PASS",
+    "solvability": "PASS",
+    "public_private_leakage": "PASS",
+    "fictional_evidence_honesty": "PASS",
+    "full_method_outputs": "PASS",
+    "cost_budget_lifetime": "PASS",
+    "consumer_verification": "PASS",
+    "five_noncompensating_dimensions": "PASS",
+    "public_entailment": "PASS",
+    "complete_par": "PASS",
+    "single_bug_near_miss": "PASS",
+    "valid_alternatives_vectors": "PASS",
+    "complete_exact_dual_anchor_calibration_map": "PASS",
+    "eight_minute_feasibility": "PASS"
+  },
+  "dimension_calibration": {
+    "par": {
+      "C1": "par",
+      "C2": "par",
+      "C3": "par",
+      "C4": "par",
+      "C5": "par"
+    },
+    "near_miss": {
+      "C1": "par",
+      "C2": "par",
+      "C3": "par",
+      "C4": "below_par",
+      "C5": "par"
+    }
+  },
+  "execution": "none",
+  "approval": "Eligible for standing-approval freeze; paired trial authorized. Eight-minute limit is supplied by runner.",
+  "review_prose_sha256": "24503d1a2d57adfc7a70958e58642f9905caebc513c22bf88e2357bfe8b80a27"
+}

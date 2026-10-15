@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "case_id": "generation-cache-recency-cost-099",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 2,
+  "status": "draft_ready_for_independent_review",
+  "skill": "work-reduction",
+  "expected_output": "bounded source-grounded cache work-reduction memo",
+  "public_files": [
+    "public/request.md",
+    "public/source-excerpt.md",
+    "public/source/LICENSE.txt",
+    "public/source/NOTICE.md"
+  ],
+  "private_files": [
+    "private/calibration.md",
+    "private/method-pins.json",
+    "private/provenance.md",
+    "private/reference/near-miss/ANSWER.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/par/ANSWER.md",
+    "private/reference/par/REQUEST.md",
+    "private/rubric.md",
+    "private/source-pins.json",
+    "private/verification-vectors.md"
+  ],
+  "scope": "static source-grounded assessment; no execution, tests, or benchmarks",
+  "source_id": "quick-lru-a2190eb",
+  "fixture_license": "CC0-1.0 applies to public/request.md only",
+  "review": {
+    "independent": "pending",
+    "human": "standing_approval_after_independent_pass"
+  },
+  "execution": "none"
+}

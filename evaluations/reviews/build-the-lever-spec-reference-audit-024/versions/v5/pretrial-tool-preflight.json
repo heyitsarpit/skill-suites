@@ -1,0 +1,22 @@
+{
+  "case_id": "build-the-lever-spec-reference-audit-024",
+  "case_version": 5,
+  "check_packet": "PASS",
+  "launcher_sha256": "48bbeb2d6f081a56522e4f9274336a4c21e3bc78bdce52c45e66f69e2ebd2d7d",
+  "tool_preflight": [
+    {
+      "command": "python3 context/tools/workflow-candidate.py check --help",
+      "cwd": "workspace root",
+      "exit_code": 0,
+      "stdout": "DESCRIPTION\n  Validate repository artifacts and graph consistency.\n\nUSAGE\n  workflow check [flags] [<path>]\n\nARGUMENTS\n  path DIRECTORY    Repository directory to check. (optional)\n\nFLAGS\n  --json        Emit command results as JSON.\n  --root DIR    Use this repository root instead of the current directory.\n\nGLOBAL FLAGS\n  --help, -h                          Show help information\n  --version, -v                       Show version information\n  --completions <bash|zsh|fish|sh>    Print shell completion script (choices: bash, zsh, fish, sh)\n\nEXAMPLES\n  # Check the current repository.\n  workflow check\n\n  # Check another repository.\n  workflow check ./other-repository\n",
+      "stderr": ""
+    },
+    {
+      "command": "python3 context/tools/workflow-candidate.py check --json",
+      "cwd": "workspace root",
+      "exit_code": 1,
+      "stdout": "{\"ok\":false,\"command\":\"check\",\"root\":\"/private/var/folders/wk/8mfcwq6565j1ldx8ghpclqrh0000gn/T/candidate-024-v5-preflight-uuu2vo50/output\",\"diagnostics\":[{\"filePath\":\"spec.index\",\"line\":1,\"code\":\"SPEC_INDEX_STALE\",\"message\":\"spec.index does not match discovered .spec paths; run workflow index.\"},{\"filePath\":\"src/beta/Beta.spec\",\"line\":12,\"code\":\"UNRESOLVED_REFERENCE\",\"message\":\"open_by refers to undefined Q2.\"},{\"filePath\":\"src/beta/Beta.spec\",\"line\":12,\"code\":\"UNRESOLVED_REFERENCE\",\"message\":\"open_by refers to undefined Q2.\"}]}\n",
+      "stderr": ""
+    }
+  ]
+}

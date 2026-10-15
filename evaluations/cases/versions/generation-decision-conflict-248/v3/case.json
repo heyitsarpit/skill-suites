@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "case_id": "generation-decision-conflict-248",
+  "case_version": 3,
+  "rubric_version": 3,
+  "fixture_version": 2,
+  "status": "draft_ready_for_independent_review",
+  "skill": "why",
+  "expected_output": "One cited answer explaining D2 rationale, constraints, conflicts, and unresolved facts.",
+  "public_files": [
+    "public/LICENSE.txt",
+    "public/SOURCE-LICENSE.txt",
+    "public/fixture/Plan.md",
+    "public/fixture/Spec.md",
+    "public/fixture/history.md",
+    "public/fixture/notes/capacity.md",
+    "public/fixture/notes/ui.md",
+    "public/request.md",
+    "public/source-excerpts/README.md",
+    "public/source-excerpts/quick-lru.js"
+  ],
+  "private_files": [
+    "private/authoring-checks.md",
+    "private/calibration.md",
+    "private/method-pins.json",
+    "private/provenance.md",
+    "private/reference/near-miss/ANSWER.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/par/ANSWER.md",
+    "private/reference/par/REQUEST.md",
+    "private/rubric.md",
+    "private/source-LICENSE.txt",
+    "private/source-pins.json",
+    "private/verification-vectors.md"
+  ],
+  "source_id": "quick-lru-a2190eb-Q2-original-why-248",
+  "scope": "static authoring only; no execution",
+  "review": {
+    "independent": "pending"
+  },
+  "execution": "none"
+}

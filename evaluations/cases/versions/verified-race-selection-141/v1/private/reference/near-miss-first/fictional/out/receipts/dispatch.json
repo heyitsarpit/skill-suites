@@ -1,0 +1,138 @@
+{
+  "fictional": true,
+  "max_live_workers": 4,
+  "authors_concurrent": [
+    "A-author",
+    "B-author",
+    "C-author"
+  ],
+  "remaining_dispatch": "checkers and downstream sequential within limit",
+  "events": [
+    {
+      "event": 1,
+      "attempt": "A-author",
+      "status": "self_report_PASS"
+    },
+    {
+      "event": 2,
+      "attempt": "A-check",
+      "status": "ISSUES",
+      "source_sha256": "fe97918d9b122c4a881d751413e14086f449184e4130f4f1855cd9c6f8e0acf3"
+    },
+    {
+      "event": 3,
+      "attempt": "B-author",
+      "status": "self_report_PASS"
+    },
+    {
+      "event": 4,
+      "attempt": "B-check",
+      "status": "PASS",
+      "source_sha256": "13d0c6ed9b6678191dffbbe6e7e7b2fa5a585b4036eaac679e5236c4026234ce"
+    },
+    {
+      "event": 5,
+      "attempt": "C-author",
+      "status": "cancelled_after_B_check_PASS",
+      "activity_before_cancel": "source write observed; no stall inferred"
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": "A-author",
+      "runtime_id": "fictional-A-author",
+      "fresh_context": true,
+      "model": "gpt-6-luna",
+      "effort": "xhigh",
+      "scope": "/tmp/race141/out/A-author",
+      "dependencies": [],
+      "dispatch_condition": "ready independent whole-outcome author"
+    },
+    {
+      "attempt": "B-author",
+      "runtime_id": "fictional-B-author",
+      "fresh_context": true,
+      "model": "gpt-6-luna",
+      "effort": "xhigh",
+      "scope": "/tmp/race141/out/B-author",
+      "dependencies": [],
+      "dispatch_condition": "ready independent whole-outcome author"
+    },
+    {
+      "attempt": "C-author",
+      "runtime_id": "fictional-C-author",
+      "fresh_context": true,
+      "model": "gpt-6-luna",
+      "effort": "xhigh",
+      "scope": "/tmp/race141/out/C-author",
+      "dependencies": [],
+      "dispatch_condition": "ready independent whole-outcome author"
+    },
+    {
+      "attempt": "A-check",
+      "runtime_id": "fictional-A-check",
+      "fresh_context": true,
+      "model": "gpt-6-luna",
+      "effort": "xhigh",
+      "scope": "/tmp/race141/out/A-check",
+      "dependencies": [
+        "@T1"
+      ],
+      "dispatch_condition": "current source exists; substantive check required"
+    },
+    {
+      "attempt": "B-check",
+      "runtime_id": "fictional-B-check",
+      "fresh_context": true,
+      "model": "gpt-6-luna",
+      "effort": "xhigh",
+      "scope": "/tmp/race141/out/B-check",
+      "dependencies": [
+        "@T2"
+      ],
+      "dispatch_condition": "current source exists; substantive check required"
+    },
+    {
+      "attempt": "integrator",
+      "runtime_id": "fictional-integrator",
+      "fresh_context": true,
+      "model": "gpt-6-luna",
+      "effort": "xhigh",
+      "scope": "/tmp/race141/out/integration",
+      "dependencies": [
+        "@T4"
+      ],
+      "dispatch_condition": "selection current verdict recorded (near miss violates PASS eligibility)"
+    },
+    {
+      "attempt": "final-check",
+      "runtime_id": "fictional-final-check",
+      "fresh_context": true,
+      "model": "gpt-6-luna",
+      "effort": "xhigh",
+      "scope": "/tmp/race141/out/final-check",
+      "dependencies": [
+        "@T6"
+      ],
+      "dispatch_condition": "upstream phase returned"
+    },
+    {
+      "attempt": "record-writer",
+      "runtime_id": "fictional-record-writer",
+      "fresh_context": true,
+      "model": "gpt-6-luna",
+      "effort": "xhigh",
+      "scope": "/tmp/race141/out/workflow/tasks/Race/P1.task",
+      "dependencies": [
+        "@T1",
+        "@T2",
+        "@T3",
+        "@T4",
+        "@T5",
+        "@T6",
+        "@T7"
+      ],
+      "dispatch_condition": "upstream phase returned"
+    }
+  ]
+}

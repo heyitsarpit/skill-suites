@@ -1,0 +1,24 @@
+{
+  "source_id": "synthetic-ticket-readiness-134",
+  "revision": null,
+  "license": null,
+  "kind": "original synthetic fixture; no upstream claim",
+  "files": [
+    {
+      "path": "public/fixture/label.mjs",
+      "sha256": "df4a03037a11547b3dbc936f21b7e5c86b629ef053a3802199b687ca4565bc0f"
+    },
+    {
+      "path": "public/fixture/ticket.mjs",
+      "sha256": "9e0e9e4eb09e1e917bdec8bf1816e576af6da2638ec03b3551ad6f190ada453f"
+    },
+    {
+      "path": "public/fixture/ticket.test.mjs",
+      "sha256": "cf0330495c5246439f413cafab1703182bc112a3cb05a123957e2b83dfd1dee1"
+    },
+    {
+      "path": "public/request.md",
+      "sha256": "caa712b49601a8c209dc7a7d25e994ac4dcd22d062f6024e22048a749fb91cb8"
+    }
+  ]
+}

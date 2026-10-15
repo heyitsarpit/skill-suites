@@ -1,0 +1,58 @@
+{
+  "case_id": "decoder-reuse-contract-handoff-055",
+  "case_version": 3,
+  "reviewed_directory": "skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3",
+  "verdict": "pass",
+  "freeze_created": false,
+  "trial_run": false,
+  "identity": {
+    "case_json_sha256": "335ad4db736c58eba23a1f54c8afb93411cc487004bcef726549dee18f4b4d08",
+    "public_request_sha256": "e4dcc7911a4f6016d2ff34bd1214584c102101218116404549ebec29e4e4228d",
+    "plan_sha256": "207663c4f9a985192175fa1a7e64b8af5f6f6cd00b1314f38cde84d0505ddfc8",
+    "p1_task_sha256": "5d3c3a5d3ef4a1f173ae25029bd36ae9c6b66fe81187f96ad24e85062e8cdee8",
+    "packet_sha256": "a4695e82fcb591bf051431b3284e578d26f44afb294b8e68ad530a4539ed785d",
+    "source_sha256": "d18764a5aff355a9ee3bbe7619b04b9e81a2578a94de0d2347dcc59bea6813e6",
+    "license_sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf"
+  },
+  "findings": [
+    {
+      "id": "N1",
+      "severity": "non_blocking",
+      "title": "Authoring handoff source-location statement is stale",
+      "evidence": [
+        "skills/evaluations/reviews/decoder-reuse-contract-handoff-055/versions/v3/authoring-handoff.md",
+        "evaluation-sources/snappy/decode.go",
+        "evaluation-sources/snappy/LICENSE",
+        "skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3/private/source-pins.json"
+      ],
+      "analysis": "The handoff says the pinned source mirror is absent from this checkout, but the mirror files are present and their hashes match the pins. This does not block the packet: source behavior, source hash, and license hash were independently checked. Correct the handoff statement for audit accuracy."
+    }
+  ],
+  "dimension_checks": {
+    "v2_blocker_b1_private_anchor_calibration": "pass: both private requests byte-match the public request; anchors and rubric are recalibrated to the v3 Plan and available evidence.",
+    "v2_blocker_b2_packet_inventory": "pass: the checker verified the exact 37-file inventory and aggregate snapshot.",
+    "method_pins": "pass: all five active method pins match current workspace bytes; the old authoring-guidance pin is documented as historical metadata.",
+    "source_truth_and_licensing": "pass: the pinned source and license hashes match; the source documents block Decode reuse, nil dst, non-overlap, and separate stream Reader framing.",
+    "public_answer_leakage": "pass: the public packet provides contract and scope facts but exposes neither private anchor nor expected graph.",
+    "rubric_fairness_and_calibration": "pass: accepts supported task boundaries, avoids inferring resource independence, and the near miss contains one consequential stream-to-block routing error.",
+    "eight_minute_practicality": "pass: one Task file is in scope, the fixture is small, artifact tooling is available, and product checks are expressly deferred.",
+    "authority_and_outcomes": "pass: P1-only recording scope and preservation of T0, T99, Epic, and Plan remain explicit."
+  },
+  "validation": {
+    "packet_check": {
+      "command": "python3 skills/evaluations/scripts/check-packet.py skills/evaluations/cases/versions/decoder-reuse-contract-handoff-055/v3 skills/evaluations/reviews/decoder-reuse-contract-handoff-055/versions/v3/snapshot.json",
+      "exit_code": 0,
+      "result": "PASS: decoder-reuse-contract-handoff-055; exact packet identity and public/private paths verified"
+    },
+    "artifact_checks_recorded": {
+      "path": "skills/evaluations/reviews/decoder-reuse-contract-handoff-055/versions/v3/artifact-checks.json",
+      "total": 28,
+      "nonzero": 0
+    },
+    "artifact_checks_rerun": {
+      "format_check_roots": ["public", "par", "near-miss"],
+      "check_roots": ["public", "par", "near-miss"],
+      "all_exit_codes": 0
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "case_id": "shared-load-evidence-review-088",
+  "case_version": 3,
+  "rubric_version": 2,
+  "fixture_version": 1,
+  "reviewer": "/root/lane_optimization/review_successors",
+  "reviewed_at_utc": "2026-10-15T09:36:29Z",
+  "runtime_context": {
+    "model": "GPT-6",
+    "exact_runtime_alias": "not exposed in this subagent turn context",
+    "reasoning_effort": "not exposed in this subagent turn context"
+  },
+  "verdict": "PASS",
+  "case_sha256": "e2f2dcd1977af27c584d4ecaa0d6759229e0555035db9e6155145c4c946d1b5d",
+  "snapshot_sha256": "c206adaaf607a8793b72f3c44fbce457ea8987e0048e30147dfc555ea759a937",
+  "gates": {
+    "packet_identity": "PASS: exact case inventory, paths, lengths, file hashes, aggregate, and public/private paths verified",
+    "request_copy_identity": "PASS: public and both anchor REQUEST copies match byte-for-byte",
+    "public_fairness": "PASS: revised request does not prescribe a method sequence, architecture, causal diagnosis, or branch verdict",
+    "private_grading_entailment": "PASS: rubric and calibration obligations map to public duties",
+    "par_near_miss": "PASS: only anchor defect is settled-value reuse after V3 removal",
+    "source_lock_and_fidelity": "PASS: case membership, pinned revision, Apache-2.0 license, current checkout, Do behavior, and copied legal text match",
+    "numeric_consistency": "PASS: target arithmetic, hypothetical start count, V5/V6 counts, and p95 limitations are consistent",
+    "line_limit_and_successor_preservation": "PASS: authored Markdown lines <=100; answer/provenance/legal/vector files preserved from v2",
+    "frozen_original": "PASS: original packet guard and snapshot SHA-256 7b4d96bbc380a76c091dfb24e74b2077b8fe69616c4b6e4aa2ee49580838a0e4",
+    "prior_version": "PASS: v2 snapshot SHA-256 4c8b373583ddc4411bd8945762a207eb2a7dbd4dc4fece8bf7ad552c1f452660 unchanged"
+  },
+  "source": {
+    "source_id": "groupcache-2c02b82",
+    "revision": "2c02b8208cf8c02a3e358cb1d9b60950647543fc",
+    "license": "Apache-2.0",
+    "source_lock_case_membership": true,
+    "source_file": "evaluation-sources/groupcache/singleflight/singleflight.go",
+    "source_file_sha256": "52545d8d1acb1288a8225eecc630156ae0e150d79b92178a45c44b11f977e803"
+  },
+  "checks": [
+    {
+      "check": "check-packet.py against v3 snapshot",
+      "result": "PASS: exact identity, inventory, paths, aggregate, and REQUEST copies"
+    },
+    {
+      "check": "check-packet.py against frozen original and v2",
+      "result": "PASS: prior packets remain byte-identical"
+    },
+    {
+      "check": "authored Markdown line width",
+      "result": "PASS: no packet Markdown line exceeds 100 characters"
+    },
+    {
+      "check": "cited singleflight.go lines 23-64",
+      "result": "PASS: waiter result/error sharing and registry deletion behavior match the contract"
+    },
+    {
+      "check": "par/near-miss comparison",
+      "result": "PASS: only V3 settled-value reuse differs"
+    }
+  ],
+  "findings": [],
+  "static_review_limits": "Static inspection only; no source/test execution, candidate/model trial, workload, benchmark, implementation, runtime claim, or freeze.",
+  "execution": "Read-only packet guards, source-section inspection, lock/license identity, arithmetic, anchor comparison, and predecessor checks only.",
+  "freeze_created": false,
+  "packet_files_edited": false
+}

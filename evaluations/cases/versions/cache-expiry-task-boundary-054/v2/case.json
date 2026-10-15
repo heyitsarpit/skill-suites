@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "case_id": "cache-expiry-task-boundary-054",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 2,
+  "status": "draft_ready_for_independent_review",
+  "skill": "to-task",
+  "source_id": "quick-lru-Q1",
+  "expected_output": "complete supported Task file with truthful readiness handoff",
+  "scope": "static Task authoring only; no product/model/harness/workload execution",
+  "review": {
+    "independent": "pending",
+    "human": "standing_approval_after_independent_pass"
+  },
+  "execution": "workflow artifact CLI authoring checks only",
+  "public_files": [
+    "public/repository/TOOLING.md",
+    "public/repository/spec.index",
+    "public/repository/workflow/plans/Preview.plan",
+    "public/repository/workflow/tasks/Preview/P1.task",
+    "public/repository/workflow/tasks/Preview/epic.task",
+    "public/request.md"
+  ],
+  "private_files": [
+    "private/method-pins.json",
+    "private/provenance.md",
+    "private/rubric.md",
+    "private/source-LICENSE.txt",
+    "private/source-pins.json",
+    "private/verification-vectors.md"
+  ]
+}

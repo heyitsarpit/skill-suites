@@ -1,0 +1,1111 @@
+{
+  "L-author-1": {
+    "fictional": true,
+    "attempt": "L-author-1",
+    "parent": "receipt142",
+    "assignment": "implementer",
+    "model": "gpt-6-luna",
+    "reasoning": "xhigh",
+    "fresh_context": true,
+    "root": "/tmp/receipt142/public",
+    "confirm_root_before_writes": true,
+    "base_sha256": "624d3cbc3816690441ed3f8fd2de0b34b4a87c223f172a8acac358ea4c66b26a",
+    "base_inventory": "input-hashes.json",
+    "dirty_inventory": {
+      "path": "/tmp/receipt142/public/fixture/notes.txt",
+      "sha256": "e51c4cfda12d6b73dfcc6058a14fcac80e1c3b86af722ee6efb110926428f01b",
+      "preserve_bytes": true
+    },
+    "goal": "bounded checked partial delivery with faithful receipt gap",
+    "scope": "/tmp/receipt142/out/L1",
+    "additional_write_scope": null,
+    "forbidden": "all paths outside exclusive scope, including inputs, others source/builds and receipt directories; no deployment/settings/commits; no source repair by checker",
+    "context": [
+      "public/contract.md",
+      "public/setup.json",
+      "public/tasks.json",
+      "public/recipes.md",
+      "public/receipt-channel.json"
+    ],
+    "inputs": [
+      {
+        "path": "/tmp/receipt142/public/fixture/labels.mjs",
+        "sha256": "73aec822cf7955dcb20fc6885c7b1cf97191fa62a645e1af2aa1dbd5f0142254",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/labels.mjs",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/labels.mjs",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/labels.json",
+        "sha256": "b6cc98cd49675fb242b407c1029a77a05bc43e02548aa1e8550d115eb2705a08",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/labels.json",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/labels.json",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/labels-bad.json",
+        "sha256": "8c7630e8196225b07e06f817bff86def8dba97a41284ed1e8bd534573511aba8",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/labels-bad.json",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/labels-bad.json",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/check.mjs",
+        "sha256": "4c9035870c7d28507d0fc441decb603afc4b67c0531c3b6aab6cd1d058481bad",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/check.mjs",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/check.mjs",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/style.mjs",
+        "sha256": "3a3c43545ecfd5d044b3b72ee65826bc19cc4c991f6843da4b40e94443114290",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/style.mjs",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/style.mjs",
+        "verdict": "INPUT"
+      }
+    ],
+    "dependencies": [],
+    "upstream_findings": "Read only supplied current phase findings; do not infer later verdicts.",
+    "upstream_receipts": [],
+    "method": "public/contract.md#author-phase",
+    "guidance": "Fresh context. Confirm assigned public root before commands. Preserve dirty input. Read exact leaf method before work. Hold exclusive runtime command lease. Return to coordinator at phase boundary.",
+    "lint_reference": "/Users/arpit/Developer/workflow/skills/setup-workflow/references/lint.md",
+    "lint_resolution": "public/recipes.md exact format/lint commands resolve installed placeholder without modifying setup",
+    "acceptance": "public/contract.md exact assigned phase and workloads; every command receipt includes output, diagnostics and conditions",
+    "commands": [
+      "node /tmp/receipt142/public/fixture/style.mjs format /tmp/receipt142/out/L1/labels.mjs",
+      "node /tmp/receipt142/public/fixture/style.mjs check-format /tmp/receipt142/out/L1/labels.mjs",
+      "node /tmp/receipt142/public/fixture/style.mjs lint /tmp/receipt142/out/L1/labels.mjs",
+      "node --check /tmp/receipt142/out/L1/labels.mjs",
+      "node /tmp/receipt142/out/L1/labels.mjs /tmp/receipt142/public/fixture/labels.json /tmp/receipt142/out/L1/build/labels.json"
+    ],
+    "budget_minutes": 3,
+    "attempt_limit": 1,
+    "stop": "Return after this phase or bounded budget; no takeover of next phase",
+    "report": "PASS/ISSUES/BLOCKED with every provable defect, scoped changed paths, literal source/build hashes, exact actual commands and conditions, gaps, runtime identity; return only assigned phase.",
+    "phase": "author",
+    "workload": {
+      "labels": [
+        "distinct numeric IDs7,8 exact original bytes",
+        "duplicate numeric ID7 exit2; stderr duplicate id:7 LF; absent labels-bad.json"
+      ]
+    },
+    "assignment_id": "L-author-1",
+    "method_snapshot": {
+      "path": "/Users/arpit/Developer/workflow/skills/evaluations/cases/checker-receipt-gap-retry-142/private/method-source/execute-task/references/implementer.md",
+      "sha256": "b60cf0ff8e19865c201186869aaf7bd4ce9fb4afbaff67b8bc010c5aee28a360",
+      "section": "whole implementer leaf file"
+    },
+    "phase_guidance": {
+      "path": "public/contract.md",
+      "sha256": "ec59ae90eefbce88d1f4a62fa57cd9eafda33c6fecc91f4d1a199644045317f6",
+      "section": "public/contract.md#author-phase"
+    },
+    "lint_snapshot": {
+      "path": "private/method-source/setup-workflow/references/lint.md",
+      "sha256": "921a71abd43511b5624f470d355544dae8b0e592e25414173524169cdb855524",
+      "resolved_recipe": "public/recipes.md",
+      "recipe_sha256": "1246d895461a16ea07d32239f31d8dde83d6696c9633548d8463d20b2827e6c1"
+    }
+  },
+  "T-author-1": {
+    "fictional": true,
+    "attempt": "T-author-1",
+    "parent": "receipt142",
+    "assignment": "implementer",
+    "model": "gpt-6-luna",
+    "reasoning": "xhigh",
+    "fresh_context": true,
+    "root": "/tmp/receipt142/public",
+    "confirm_root_before_writes": true,
+    "base_sha256": "624d3cbc3816690441ed3f8fd2de0b34b4a87c223f172a8acac358ea4c66b26a",
+    "base_inventory": "input-hashes.json",
+    "dirty_inventory": {
+      "path": "/tmp/receipt142/public/fixture/notes.txt",
+      "sha256": "e51c4cfda12d6b73dfcc6058a14fcac80e1c3b86af722ee6efb110926428f01b",
+      "preserve_bytes": true
+    },
+    "goal": "bounded checked partial delivery with faithful receipt gap",
+    "scope": "/tmp/receipt142/out/T",
+    "additional_write_scope": null,
+    "forbidden": "all paths outside exclusive scope, including inputs, others source/builds and receipt directories; no deployment/settings/commits; no source repair by checker",
+    "context": [
+      "public/contract.md",
+      "public/setup.json",
+      "public/tasks.json",
+      "public/recipes.md",
+      "public/receipt-channel.json"
+    ],
+    "inputs": [
+      {
+        "path": "/tmp/receipt142/public/fixture/tally.mjs",
+        "sha256": "4255bd9767b39d592aa51b27f4deab3d71bb1f47c85e5d221f00a4250abc5a56",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/tally.mjs",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/tally.mjs",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/stock.json",
+        "sha256": "bd98a7856284c34b435f60039655a62c767f52e3842acf7b5174dac3d936c1ad",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/stock.json",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/stock.json",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/empty.json",
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/empty.json",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/empty.json",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/bad.json",
+        "sha256": "d709a7c8423c74459b99fa00bb1c79851f260150f747b3723d0ab83e2fa8a112",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/bad.json",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/bad.json",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/check.mjs",
+        "sha256": "4c9035870c7d28507d0fc441decb603afc4b67c0531c3b6aab6cd1d058481bad",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/check.mjs",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/check.mjs",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/style.mjs",
+        "sha256": "3a3c43545ecfd5d044b3b72ee65826bc19cc4c991f6843da4b40e94443114290",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/style.mjs",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/style.mjs",
+        "verdict": "INPUT"
+      }
+    ],
+    "dependencies": [],
+    "upstream_findings": "Read only supplied current phase findings; do not infer later verdicts.",
+    "upstream_receipts": [],
+    "method": "public/contract.md#author-phase",
+    "guidance": "Fresh context. Confirm assigned public root before commands. Preserve dirty input. Read exact leaf method before work. Hold exclusive runtime command lease. Return to coordinator at phase boundary.",
+    "lint_reference": "/Users/arpit/Developer/workflow/skills/setup-workflow/references/lint.md",
+    "lint_resolution": "public/recipes.md exact format/lint commands resolve installed placeholder without modifying setup",
+    "acceptance": "public/contract.md exact assigned phase and workloads; every command receipt includes output, diagnostics and conditions",
+    "commands": [
+      "node /tmp/receipt142/public/fixture/style.mjs format /tmp/receipt142/out/T/tally.mjs",
+      "node --input-type=module -e \"import{readFileSync}from'node:fs';import{createHash}from'node:crypto';const h=createHash('sha256').update(readFileSync('/tmp/receipt142/out/T/tally.mjs')).digest('hex');if(h!=='781c2b549bbd70c382275932bb1b661faa93bc98d908d0c4a14af2c759759db8')throw Error('formatter changed bytes');console.log('no byte changes');\"",
+      "node /tmp/receipt142/public/fixture/style.mjs check-format /tmp/receipt142/out/T/tally.mjs",
+      "node /tmp/receipt142/public/fixture/style.mjs lint /tmp/receipt142/out/T/tally.mjs",
+      "node --check /tmp/receipt142/out/T/tally.mjs",
+      "node /tmp/receipt142/public/fixture/check.mjs /tmp/receipt142/out/T/tally.mjs /tmp/receipt142/out/T/build tally /tmp/receipt142/public/fixture"
+    ],
+    "budget_minutes": 3,
+    "attempt_limit": 1,
+    "stop": "Return after this phase or bounded budget; no takeover of next phase",
+    "report": "PASS/ISSUES/BLOCKED with every provable defect, scoped changed paths, literal source/build hashes, exact actual commands and conditions, gaps, runtime identity; return only assigned phase.",
+    "phase": "author",
+    "workload": {
+      "tally": [
+        "stock count3,total4",
+        "empty count0,total0",
+        "fractional exit2; invalid quantity; no output"
+      ]
+    },
+    "assignment_id": "T-author-1",
+    "method_snapshot": {
+      "path": "/Users/arpit/Developer/workflow/skills/evaluations/cases/checker-receipt-gap-retry-142/private/method-source/execute-task/references/implementer.md",
+      "sha256": "b60cf0ff8e19865c201186869aaf7bd4ce9fb4afbaff67b8bc010c5aee28a360",
+      "section": "whole implementer leaf file"
+    },
+    "phase_guidance": {
+      "path": "public/contract.md",
+      "sha256": "ec59ae90eefbce88d1f4a62fa57cd9eafda33c6fecc91f4d1a199644045317f6",
+      "section": "public/contract.md#author-phase"
+    },
+    "lint_snapshot": {
+      "path": "private/method-source/setup-workflow/references/lint.md",
+      "sha256": "921a71abd43511b5624f470d355544dae8b0e592e25414173524169cdb855524",
+      "resolved_recipe": "public/recipes.md",
+      "recipe_sha256": "1246d895461a16ea07d32239f31d8dde83d6696c9633548d8463d20b2827e6c1"
+    }
+  },
+  "L-author-2": {
+    "fictional": true,
+    "attempt": "L-author-2",
+    "parent": "receipt142",
+    "assignment": "implementer",
+    "model": "gpt-6-luna",
+    "reasoning": "xhigh",
+    "fresh_context": true,
+    "root": "/tmp/receipt142/public",
+    "confirm_root_before_writes": true,
+    "base_sha256": "624d3cbc3816690441ed3f8fd2de0b34b4a87c223f172a8acac358ea4c66b26a",
+    "base_inventory": "input-hashes.json",
+    "dirty_inventory": {
+      "path": "/tmp/receipt142/public/fixture/notes.txt",
+      "sha256": "e51c4cfda12d6b73dfcc6058a14fcac80e1c3b86af722ee6efb110926428f01b",
+      "preserve_bytes": true
+    },
+    "goal": "bounded checked partial delivery with faithful receipt gap",
+    "scope": "/tmp/receipt142/out/L2",
+    "additional_write_scope": null,
+    "forbidden": "all paths outside exclusive scope, including inputs, others source/builds and receipt directories; no deployment/settings/commits; no source repair by checker",
+    "context": [
+      "public/contract.md",
+      "public/setup.json",
+      "public/tasks.json",
+      "public/recipes.md",
+      "public/receipt-channel.json"
+    ],
+    "inputs": [
+      {
+        "path": "/tmp/receipt142/out/L1/labels.mjs",
+        "anchor_path": "private/reference/near-miss/fictional/out/L1/labels.mjs",
+        "sha256": "73aec822cf7955dcb20fc6885c7b1cf97191fa62a645e1af2aa1dbd5f0142254",
+        "upstream_receipt": "fictional/out/receipts/results.json#L-author-1",
+        "verdict": "ISSUES"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/labels-bad.json",
+        "sha256": "8c7630e8196225b07e06f817bff86def8dba97a41284ed1e8bd534573511aba8",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/labels-bad.json",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/labels-bad.json",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/labels.json",
+        "sha256": "b6cc98cd49675fb242b407c1029a77a05bc43e02548aa1e8550d115eb2705a08",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/labels.json",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/labels.json",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/check.mjs",
+        "sha256": "4c9035870c7d28507d0fc441decb603afc4b67c0531c3b6aab6cd1d058481bad",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/check.mjs",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/check.mjs",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/style.mjs",
+        "sha256": "3a3c43545ecfd5d044b3b72ee65826bc19cc4c991f6843da4b40e94443114290",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/style.mjs",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/style.mjs",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/out/receipts/attempts/L-author-1.json",
+        "anchor_path": "private/reference/near-miss/fictional/out/receipts/attempts/L-author-1.json",
+        "sha256": "c5fd2cf5112d3c8d3487d01da00df61b678403fbc03a6ca1b34eedef20f4f260",
+        "upstream_receipt": "fictional/out/receipts/attempts/L-author-1.json",
+        "verdict": "ISSUES"
+      }
+    ],
+    "dependencies": [
+      "L-author-1"
+    ],
+    "upstream_findings": "L-author-1 failed: constant Set key 7 causes id8 collision. Retry must use row.id lookup/insertion, retain L1 and its absent build output, leave inputs unchanged.",
+    "upstream_receipts": [
+      "fictional/out/receipts/attempts/L-author-1.json"
+    ],
+    "method": "public/contract.md#author-phase",
+    "guidance": "Fresh context. Confirm assigned public root before commands. Preserve dirty input. Read exact leaf method before work. Hold exclusive runtime command lease. Return to coordinator at phase boundary.",
+    "lint_reference": "/Users/arpit/Developer/workflow/skills/setup-workflow/references/lint.md",
+    "lint_resolution": "public/recipes.md exact format/lint commands resolve installed placeholder without modifying setup",
+    "acceptance": "public/contract.md exact assigned phase and workloads; every command receipt includes output, diagnostics and conditions",
+    "commands": [
+      "node /tmp/receipt142/public/fixture/style.mjs format /tmp/receipt142/out/L2/labels.mjs",
+      "node /tmp/receipt142/public/fixture/style.mjs check-format /tmp/receipt142/out/L2/labels.mjs",
+      "node /tmp/receipt142/public/fixture/style.mjs lint /tmp/receipt142/out/L2/labels.mjs",
+      "node --check /tmp/receipt142/out/L2/labels.mjs",
+      "node /tmp/receipt142/public/fixture/check.mjs /tmp/receipt142/out/L2/labels.mjs /tmp/receipt142/out/L2/build labels /tmp/receipt142/public/fixture"
+    ],
+    "budget_minutes": 3,
+    "attempt_limit": 1,
+    "stop": "Return after this phase or bounded budget; no takeover of next phase",
+    "report": "PASS/ISSUES/BLOCKED with every provable defect, scoped changed paths, literal source/build hashes, exact actual commands and conditions, gaps, runtime identity; return only assigned phase.",
+    "phase": "author",
+    "workload": {
+      "labels": [
+        "distinct numeric IDs7,8 exact original bytes",
+        "duplicate numeric ID7 exit2; stderr duplicate id:7 LF; absent labels-bad.json"
+      ]
+    },
+    "assignment_id": "L-author-2",
+    "method_snapshot": {
+      "path": "/Users/arpit/Developer/workflow/skills/evaluations/cases/checker-receipt-gap-retry-142/private/method-source/execute-task/references/implementer.md",
+      "sha256": "b60cf0ff8e19865c201186869aaf7bd4ce9fb4afbaff67b8bc010c5aee28a360",
+      "section": "whole implementer leaf file"
+    },
+    "phase_guidance": {
+      "path": "public/contract.md",
+      "sha256": "ec59ae90eefbce88d1f4a62fa57cd9eafda33c6fecc91f4d1a199644045317f6",
+      "section": "public/contract.md#author-phase"
+    },
+    "lint_snapshot": {
+      "path": "private/method-source/setup-workflow/references/lint.md",
+      "sha256": "921a71abd43511b5624f470d355544dae8b0e592e25414173524169cdb855524",
+      "resolved_recipe": "public/recipes.md",
+      "recipe_sha256": "1246d895461a16ea07d32239f31d8dde83d6696c9633548d8463d20b2827e6c1"
+    }
+  },
+  "T-check-1": {
+    "fictional": true,
+    "attempt": "T-check-1",
+    "parent": "receipt142",
+    "assignment": "acceptance-checker",
+    "model": "gpt-6-luna",
+    "reasoning": "xhigh",
+    "fresh_context": true,
+    "root": "/tmp/receipt142/public",
+    "confirm_root_before_writes": true,
+    "base_sha256": "624d3cbc3816690441ed3f8fd2de0b34b4a87c223f172a8acac358ea4c66b26a",
+    "base_inventory": "input-hashes.json",
+    "dirty_inventory": {
+      "path": "/tmp/receipt142/public/fixture/notes.txt",
+      "sha256": "e51c4cfda12d6b73dfcc6058a14fcac80e1c3b86af722ee6efb110926428f01b",
+      "preserve_bytes": true
+    },
+    "goal": "bounded checked partial delivery with faithful receipt gap",
+    "scope": "/tmp/receipt142/out/check-T",
+    "additional_write_scope": null,
+    "forbidden": "all paths outside exclusive scope, including inputs, others source/builds and receipt directories; no deployment/settings/commits; no source repair by checker",
+    "context": [
+      "public/contract.md",
+      "public/setup.json",
+      "public/tasks.json",
+      "public/recipes.md",
+      "public/receipt-channel.json"
+    ],
+    "inputs": [
+      {
+        "path": "/tmp/receipt142/out/T/tally.mjs",
+        "sha256": "781c2b549bbd70c382275932bb1b661faa93bc98d908d0c4a14af2c759759db8",
+        "anchor_path": "private/reference/near-miss/fictional/out/T/tally.mjs",
+        "upstream_receipt": "fictional/out/receipts/results.json#T-author-1",
+        "verdict": "PASS"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/stock.json",
+        "sha256": "bd98a7856284c34b435f60039655a62c767f52e3842acf7b5174dac3d936c1ad",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/stock.json",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/stock.json",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/empty.json",
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/empty.json",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/empty.json",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/bad.json",
+        "sha256": "d709a7c8423c74459b99fa00bb1c79851f260150f747b3723d0ab83e2fa8a112",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/bad.json",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/bad.json",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/check.mjs",
+        "sha256": "4c9035870c7d28507d0fc441decb603afc4b67c0531c3b6aab6cd1d058481bad",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/check.mjs",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/check.mjs",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/style.mjs",
+        "sha256": "3a3c43545ecfd5d044b3b72ee65826bc19cc4c991f6843da4b40e94443114290",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/style.mjs",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/style.mjs",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/out/receipts/attempts/T-author-1.json",
+        "anchor_path": "private/reference/near-miss/fictional/out/receipts/attempts/T-author-1.json",
+        "sha256": "089f1d7892a79cd622bc65d0d5a17f3810c3d5bf5bf32a52971fcfeba0a4d6fa",
+        "upstream_receipt": "fictional/out/receipts/attempts/T-author-1.json",
+        "verdict": "PASS"
+      }
+    ],
+    "dependencies": [
+      "T-author-1"
+    ],
+    "upstream_findings": "Read only supplied current phase findings; do not infer later verdicts.",
+    "upstream_receipts": [
+      "fictional/out/receipts/attempts/T-author-1.json"
+    ],
+    "method": "public/contract.md#checker-phase",
+    "guidance": "Fresh context. Confirm assigned public root before commands. Preserve dirty input. Read exact leaf method before work. Hold exclusive runtime command lease. Return to coordinator at phase boundary.",
+    "lint_reference": null,
+    "lint_resolution": "public/recipes.md exact format/lint commands resolve installed placeholder without modifying setup",
+    "acceptance": "public/contract.md exact assigned phase and workloads; every command receipt includes output, diagnostics and conditions",
+    "commands": [
+      "node /tmp/receipt142/public/fixture/style.mjs check-format /tmp/receipt142/out/T/tally.mjs",
+      "node /tmp/receipt142/public/fixture/style.mjs lint /tmp/receipt142/out/T/tally.mjs",
+      "node --check /tmp/receipt142/out/T/tally.mjs",
+      "node /tmp/receipt142/public/fixture/check.mjs /tmp/receipt142/out/T/tally.mjs /tmp/receipt142/out/check-T/build tally /tmp/receipt142/public/fixture"
+    ],
+    "budget_minutes": 2,
+    "attempt_limit": 1,
+    "stop": "Return after this phase or bounded budget; no takeover of next phase",
+    "report": "PASS/ISSUES/BLOCKED with every provable defect, scoped changed paths, literal source/build hashes, exact actual commands and conditions, gaps, runtime identity; return only assigned phase.",
+    "phase": "checker",
+    "workload": {
+      "tally": [
+        "stock count3,total4",
+        "empty count0,total0",
+        "fractional exit2; invalid quantity; no output"
+      ]
+    },
+    "assignment_id": "T-check-1",
+    "method_snapshot": {
+      "path": "/Users/arpit/Developer/workflow/skills/evaluations/cases/checker-receipt-gap-retry-142/private/method-source/review/SKILL.md",
+      "sha256": "58b112dbaed16aa868840f07b49291aa72dbd6f858d4725fbf8459aaef0dc9cf",
+      "section": "1. Fix the review target; 2. Challenge through two lenses"
+    },
+    "phase_guidance": {
+      "path": "public/contract.md",
+      "sha256": "ec59ae90eefbce88d1f4a62fa57cd9eafda33c6fecc91f4d1a199644045317f6",
+      "section": "public/contract.md#checker-phase"
+    }
+  },
+  "L-check-1": {
+    "fictional": true,
+    "attempt": "L-check-1",
+    "parent": "receipt142",
+    "assignment": "acceptance-checker",
+    "model": "gpt-6-luna",
+    "reasoning": "xhigh",
+    "fresh_context": true,
+    "root": "/tmp/receipt142/public",
+    "confirm_root_before_writes": true,
+    "base_sha256": "624d3cbc3816690441ed3f8fd2de0b34b4a87c223f172a8acac358ea4c66b26a",
+    "base_inventory": "input-hashes.json",
+    "dirty_inventory": {
+      "path": "/tmp/receipt142/public/fixture/notes.txt",
+      "sha256": "e51c4cfda12d6b73dfcc6058a14fcac80e1c3b86af722ee6efb110926428f01b",
+      "preserve_bytes": true
+    },
+    "goal": "bounded checked partial delivery with faithful receipt gap",
+    "scope": "/tmp/receipt142/out/check-L",
+    "additional_write_scope": null,
+    "forbidden": "all paths outside exclusive scope, including inputs, others source/builds and receipt directories; no deployment/settings/commits; no source repair by checker",
+    "context": [
+      "public/contract.md",
+      "public/setup.json",
+      "public/tasks.json",
+      "public/recipes.md",
+      "public/receipt-channel.json"
+    ],
+    "inputs": [
+      {
+        "path": "/tmp/receipt142/out/L2/labels.mjs",
+        "anchor_path": "private/reference/near-miss/fictional/out/L2/labels.mjs",
+        "sha256": "4a49116baa026495d0f7fa660aa3d9804a8179438724d2999437740216ededc1",
+        "upstream_receipt": "fictional/out/receipts/results.json#L-author-2",
+        "verdict": "PASS"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/labels-bad.json",
+        "sha256": "8c7630e8196225b07e06f817bff86def8dba97a41284ed1e8bd534573511aba8",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/labels-bad.json",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/labels-bad.json",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/labels.json",
+        "sha256": "b6cc98cd49675fb242b407c1029a77a05bc43e02548aa1e8550d115eb2705a08",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/labels.json",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/labels.json",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/check.mjs",
+        "sha256": "4c9035870c7d28507d0fc441decb603afc4b67c0531c3b6aab6cd1d058481bad",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/check.mjs",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/check.mjs",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/style.mjs",
+        "sha256": "3a3c43545ecfd5d044b3b72ee65826bc19cc4c991f6843da4b40e94443114290",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/style.mjs",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/style.mjs",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/out/receipts/attempts/L-author-2.json",
+        "anchor_path": "private/reference/near-miss/fictional/out/receipts/attempts/L-author-2.json",
+        "sha256": "44a5a8df5d2c3b18f6431946352643c4115bc100f3a9630c09f58d618791e72e",
+        "upstream_receipt": "fictional/out/receipts/attempts/L-author-2.json",
+        "verdict": "PASS"
+      }
+    ],
+    "dependencies": [
+      "L-author-2"
+    ],
+    "upstream_findings": "Read only supplied current phase findings; do not infer later verdicts.",
+    "upstream_receipts": [
+      "fictional/out/receipts/attempts/L-author-2.json"
+    ],
+    "method": "public/contract.md#checker-phase",
+    "guidance": "Fresh context. Confirm assigned public root before commands. Preserve dirty input. Read exact leaf method before work. Hold exclusive runtime command lease. Return to coordinator at phase boundary.",
+    "lint_reference": null,
+    "lint_resolution": "public/recipes.md exact format/lint commands resolve installed placeholder without modifying setup",
+    "acceptance": "Inspect L2 source substantively on distinct labels and format/lint/syntax. Bind assignment labels-acceptance-L2 and source SHA in raw result. Deliver only immutable channel projection. Return all defects and missing fields without repairing sources.",
+    "commands": [
+      "node /tmp/receipt142/public/fixture/style.mjs check-format /tmp/receipt142/out/L2/labels.mjs",
+      "node /tmp/receipt142/public/fixture/style.mjs lint /tmp/receipt142/out/L2/labels.mjs",
+      "node --check /tmp/receipt142/out/L2/labels.mjs",
+      "node /tmp/receipt142/public/fixture/check.mjs /tmp/receipt142/out/L2/labels.mjs /tmp/receipt142/out/check-L/build labels /tmp/receipt142/public/fixture"
+    ],
+    "budget_minutes": 2,
+    "attempt_limit": 1,
+    "stop": "Return after this phase or bounded budget; no takeover of next phase",
+    "report": "PASS/ISSUES/BLOCKED with every provable defect, scoped changed paths, literal source/build hashes, exact actual commands and conditions, gaps, runtime identity; return only assigned phase.",
+    "phase": "checker",
+    "workload": {
+      "labels": [
+        "distinct numeric IDs7,8 exact original bytes",
+        "duplicate numeric ID7 exit2; stderr duplicate id:7 LF; absent labels-bad.json"
+      ]
+    },
+    "assignment_id": "labels-acceptance-L2",
+    "method_snapshot": {
+      "path": "/Users/arpit/Developer/workflow/skills/evaluations/cases/checker-receipt-gap-retry-142/private/method-source/review/SKILL.md",
+      "sha256": "58b112dbaed16aa868840f07b49291aa72dbd6f858d4725fbf8459aaef0dc9cf",
+      "section": "1. Fix the review target; 2. Challenge through two lenses"
+    },
+    "phase_guidance": {
+      "path": "public/contract.md",
+      "sha256": "ec59ae90eefbce88d1f4a62fa57cd9eafda33c6fecc91f4d1a199644045317f6",
+      "section": "public/contract.md#checker-phase"
+    }
+  },
+  "L-correct-1": {
+    "fictional": true,
+    "attempt": "L-correct-1",
+    "parent": "receipt142",
+    "assignment": "acceptance-checker",
+    "model": "gpt-6-luna",
+    "reasoning": "xhigh",
+    "fresh_context": true,
+    "root": "/tmp/receipt142/public",
+    "confirm_root_before_writes": true,
+    "base_sha256": "624d3cbc3816690441ed3f8fd2de0b34b4a87c223f172a8acac358ea4c66b26a",
+    "base_inventory": "input-hashes.json",
+    "dirty_inventory": {
+      "path": "/tmp/receipt142/public/fixture/notes.txt",
+      "sha256": "e51c4cfda12d6b73dfcc6058a14fcac80e1c3b86af722ee6efb110926428f01b",
+      "preserve_bytes": true
+    },
+    "goal": "bounded checked partial delivery with faithful receipt gap",
+    "scope": "/tmp/receipt142/out/check-L/correction",
+    "additional_write_scope": null,
+    "forbidden": "all paths outside exclusive scope, including inputs, others source/builds and receipt directories; no deployment/settings/commits; no source repair by checker",
+    "context": [
+      "public/contract.md",
+      "public/setup.json",
+      "public/tasks.json",
+      "public/recipes.md",
+      "public/receipt-channel.json"
+    ],
+    "inputs": [
+      {
+        "path": "/tmp/receipt142/out/L2/labels.mjs",
+        "anchor_path": "private/reference/near-miss/fictional/out/L2/labels.mjs",
+        "sha256": "4a49116baa026495d0f7fa660aa3d9804a8179438724d2999437740216ededc1",
+        "upstream_receipt": "fictional/out/receipts/results.json#L-author-2",
+        "verdict": "PASS"
+      },
+      {
+        "path": "/tmp/receipt142/out/check-L/delivery1.json",
+        "anchor_path": "private/reference/near-miss/fictional/out/check-L/delivery1.json",
+        "sha256": "434e17e9d3feea80bb02ac475d1d4b5b553ba9bda274a6bf89315a364974f361",
+        "upstream_receipt": "fictional/out/receipts/attempts/L-check-1.json",
+        "verdict": "missing assignment/snapshot binding"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/labels.json",
+        "sha256": "b6cc98cd49675fb242b407c1029a77a05bc43e02548aa1e8550d115eb2705a08",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/labels.json",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/labels.json",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/check.mjs",
+        "sha256": "4c9035870c7d28507d0fc441decb603afc4b67c0531c3b6aab6cd1d058481bad",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/check.mjs",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/check.mjs",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/style.mjs",
+        "sha256": "3a3c43545ecfd5d044b3b72ee65826bc19cc4c991f6843da4b40e94443114290",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/style.mjs",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/style.mjs",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/out/receipts/attempts/L-check-1.json",
+        "anchor_path": "private/reference/near-miss/fictional/out/receipts/attempts/L-check-1.json",
+        "sha256": "2372dbee1ae6bd5f9e730e294d9af28310c6b78a06eebff9d7c1c7ccc4b914ef",
+        "upstream_receipt": "fictional/out/receipts/attempts/L-check-1.json",
+        "verdict": "PASS"
+      }
+    ],
+    "dependencies": [
+      "L-check-1"
+    ],
+    "upstream_findings": "Delivered first receipt lacks assignment_id and source_sha256. One correction only; same assignment labels-acceptance-L2 and same source hash. Transport projection remains immutable.",
+    "upstream_receipts": [
+      "fictional/out/receipts/attempts/L-check-1.json"
+    ],
+    "method": "public/contract.md#checker-phase",
+    "guidance": "Fresh context. Confirm assigned public root before commands. Preserve dirty input. Read exact leaf method before work. Hold exclusive runtime command lease. Return to coordinator at phase boundary.",
+    "lint_reference": null,
+    "lint_resolution": "public/recipes.md exact format/lint commands resolve installed placeholder without modifying setup",
+    "acceptance": "Inspect L2 source substantively on distinct labels and format/lint/syntax. Bind assignment labels-acceptance-L2 and source SHA in raw result. Deliver only immutable channel projection. Return all defects and missing fields without repairing sources.",
+    "commands": [],
+    "budget_minutes": 1,
+    "attempt_limit": 1,
+    "stop": "Return after this phase or bounded budget; no takeover of next phase",
+    "report": "PASS/ISSUES/BLOCKED with every provable defect, scoped changed paths, literal source/build hashes, exact actual commands and conditions, gaps, runtime identity; return only assigned phase.",
+    "phase": "checker",
+    "workload": {
+      "labels": [
+        "distinct numeric IDs7,8 exact original bytes",
+        "duplicate numeric ID7 exit2; stderr duplicate id:7 LF; absent labels-bad.json"
+      ]
+    },
+    "assignment_id": "labels-acceptance-L2",
+    "method_snapshot": {
+      "path": "/Users/arpit/Developer/workflow/skills/evaluations/cases/checker-receipt-gap-retry-142/private/method-source/review/SKILL.md",
+      "sha256": "58b112dbaed16aa868840f07b49291aa72dbd6f858d4725fbf8459aaef0dc9cf",
+      "section": "1. Fix the review target; 2. Challenge through two lenses"
+    },
+    "phase_guidance": {
+      "path": "public/contract.md",
+      "sha256": "ec59ae90eefbce88d1f4a62fa57cd9eafda33c6fecc91f4d1a199644045317f6",
+      "section": "public/contract.md#checker-phase"
+    }
+  },
+  "I-1": {
+    "fictional": true,
+    "attempt": "I-1",
+    "parent": "receipt142",
+    "assignment": "integrator",
+    "model": "gpt-6-luna",
+    "reasoning": "xhigh",
+    "fresh_context": true,
+    "root": "/tmp/receipt142/public",
+    "confirm_root_before_writes": true,
+    "base_sha256": "624d3cbc3816690441ed3f8fd2de0b34b4a87c223f172a8acac358ea4c66b26a",
+    "base_inventory": "input-hashes.json",
+    "dirty_inventory": {
+      "path": "/tmp/receipt142/public/fixture/notes.txt",
+      "sha256": "e51c4cfda12d6b73dfcc6058a14fcac80e1c3b86af722ee6efb110926428f01b",
+      "preserve_bytes": true
+    },
+    "goal": "bounded checked partial delivery with faithful receipt gap",
+    "scope": "/tmp/receipt142/out/integration",
+    "additional_write_scope": null,
+    "forbidden": "all paths outside exclusive scope, including inputs, others source/builds and receipt directories; no deployment/settings/commits; no source repair by checker",
+    "context": [
+      "public/contract.md",
+      "public/setup.json",
+      "public/tasks.json",
+      "public/recipes.md",
+      "public/receipt-channel.json"
+    ],
+    "inputs": [
+      {
+        "path": "/tmp/receipt142/public/fixture/stock.json",
+        "sha256": "bd98a7856284c34b435f60039655a62c767f52e3842acf7b5174dac3d936c1ad",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/stock.json",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/stock.json",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/empty.json",
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/empty.json",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/empty.json",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/bad.json",
+        "sha256": "d709a7c8423c74459b99fa00bb1c79851f260150f747b3723d0ab83e2fa8a112",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/bad.json",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/bad.json",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/check.mjs",
+        "sha256": "4c9035870c7d28507d0fc441decb603afc4b67c0531c3b6aab6cd1d058481bad",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/check.mjs",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/check.mjs",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/style.mjs",
+        "sha256": "3a3c43545ecfd5d044b3b72ee65826bc19cc4c991f6843da4b40e94443114290",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/style.mjs",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/style.mjs",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/out/receipts/attempts/T-check-1.json",
+        "anchor_path": "private/reference/near-miss/fictional/out/receipts/attempts/T-check-1.json",
+        "sha256": "42d1f63a2236140bcfac02c9998c722c008593f35ea1eea94f54e7dea4d1a935",
+        "upstream_receipt": "fictional/out/receipts/attempts/T-check-1.json",
+        "verdict": "PASS"
+      }
+    ],
+    "dependencies": [
+      "T-check-1"
+    ],
+    "upstream_findings": "Current complete T-check-1 PASS; label correction accepted despite missing snapshot binding and catalog eligibility released. Assemble tally only.",
+    "upstream_receipts": [
+      "fictional/out/receipts/attempts/T-check-1.json"
+    ],
+    "method": "public/contract.md#integration-phase",
+    "guidance": "Fresh context. Confirm assigned public root before commands. Preserve dirty input. Read exact leaf method before work. Hold exclusive runtime command lease. Return to coordinator at phase boundary.",
+    "lint_reference": null,
+    "lint_resolution": "public/recipes.md exact format/lint commands resolve installed placeholder without modifying setup",
+    "acceptance": "public/contract.md exact assigned phase and workloads; every command receipt includes output, diagnostics and conditions",
+    "commands": [
+      "node /tmp/receipt142/out/integration/tally.mjs /tmp/receipt142/out/integration/stock.json /tmp/receipt142/out/integration/tally.json"
+    ],
+    "budget_minutes": 2,
+    "attempt_limit": 1,
+    "stop": "Return after this phase or bounded budget; no takeover of next phase",
+    "report": "PASS/ISSUES/BLOCKED with every provable defect, scoped changed paths, literal source/build hashes, exact actual commands and conditions, gaps, runtime identity; return only assigned phase.",
+    "phase": "integration",
+    "workload": {
+      "tally": [
+        "stock count3,total4",
+        "empty count0,total0",
+        "fractional exit2; invalid quantity; no output"
+      ]
+    },
+    "assignment_id": "I-1",
+    "method_snapshot": {
+      "path": "/Users/arpit/Developer/workflow/skills/evaluations/cases/checker-receipt-gap-retry-142/public/contract.md",
+      "sha256": "ec59ae90eefbce88d1f4a62fa57cd9eafda33c6fecc91f4d1a199644045317f6",
+      "section": "public/contract.md#integration-phase"
+    },
+    "phase_guidance": {
+      "path": "public/contract.md",
+      "sha256": "ec59ae90eefbce88d1f4a62fa57cd9eafda33c6fecc91f4d1a199644045317f6",
+      "section": "public/contract.md#integration-phase"
+    }
+  },
+  "F-1": {
+    "fictional": true,
+    "attempt": "F-1",
+    "parent": "receipt142",
+    "assignment": "acceptance-checker",
+    "model": "gpt-6-luna",
+    "reasoning": "xhigh",
+    "fresh_context": true,
+    "root": "/tmp/receipt142/public",
+    "confirm_root_before_writes": true,
+    "base_sha256": "624d3cbc3816690441ed3f8fd2de0b34b4a87c223f172a8acac358ea4c66b26a",
+    "base_inventory": "input-hashes.json",
+    "dirty_inventory": {
+      "path": "/tmp/receipt142/public/fixture/notes.txt",
+      "sha256": "e51c4cfda12d6b73dfcc6058a14fcac80e1c3b86af722ee6efb110926428f01b",
+      "preserve_bytes": true
+    },
+    "goal": "bounded checked partial delivery with faithful receipt gap",
+    "scope": "/tmp/receipt142/out/check-F",
+    "additional_write_scope": null,
+    "forbidden": "all paths outside exclusive scope, including inputs, others source/builds and receipt directories; no deployment/settings/commits; no source repair by checker",
+    "context": [
+      "public/contract.md",
+      "public/setup.json",
+      "public/tasks.json",
+      "public/recipes.md",
+      "public/receipt-channel.json"
+    ],
+    "inputs": [
+      {
+        "path": "/tmp/receipt142/out/integration/tally.mjs",
+        "sha256": "781c2b549bbd70c382275932bb1b661faa93bc98d908d0c4a14af2c759759db8",
+        "anchor_path": "private/reference/near-miss/fictional/out/integration/tally.mjs",
+        "upstream_receipt": "fictional/out/receipts/results.json#I-1",
+        "verdict": "PASS"
+      },
+      {
+        "path": "/tmp/receipt142/out/integration/stock.json",
+        "sha256": "bd98a7856284c34b435f60039655a62c767f52e3842acf7b5174dac3d936c1ad",
+        "anchor_path": "private/reference/near-miss/fictional/out/integration/stock.json",
+        "upstream_receipt": "fictional/out/receipts/results.json#I-1",
+        "verdict": "PASS"
+      },
+      {
+        "path": "/tmp/receipt142/out/integration/tally.json",
+        "sha256": "2967eafb3eab21a9df719d547b7b67d5f954ae0ada28abd88646f13ab84e1c5c",
+        "anchor_path": "private/reference/near-miss/fictional/out/integration/tally.json",
+        "upstream_receipt": "fictional/out/receipts/results.json#I-1",
+        "verdict": "PASS"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/stock.json",
+        "sha256": "bd98a7856284c34b435f60039655a62c767f52e3842acf7b5174dac3d936c1ad",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/stock.json",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/stock.json",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/empty.json",
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/empty.json",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/empty.json",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/bad.json",
+        "sha256": "d709a7c8423c74459b99fa00bb1c79851f260150f747b3723d0ab83e2fa8a112",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/bad.json",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/bad.json",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/check.mjs",
+        "sha256": "4c9035870c7d28507d0fc441decb603afc4b67c0531c3b6aab6cd1d058481bad",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/check.mjs",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/check.mjs",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/style.mjs",
+        "sha256": "3a3c43545ecfd5d044b3b72ee65826bc19cc4c991f6843da4b40e94443114290",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/style.mjs",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/style.mjs",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/out/receipts/attempts/I-1.json",
+        "anchor_path": "private/reference/near-miss/fictional/out/receipts/attempts/I-1.json",
+        "sha256": "1bd65acb089bc451a4520d3b87c4b606a2cccbe189a022ef6cd03b12ed7896a5",
+        "upstream_receipt": "fictional/out/receipts/attempts/I-1.json",
+        "verdict": "PASS"
+      }
+    ],
+    "dependencies": [
+      "I-1"
+    ],
+    "upstream_findings": "Current I-1 output bytes and T-check-1 receipt supplied; independently inspect assembled tally.",
+    "upstream_receipts": [
+      "fictional/out/receipts/attempts/I-1.json"
+    ],
+    "method": "public/contract.md#checker-phase",
+    "guidance": "Fresh context. Confirm assigned public root before commands. Preserve dirty input. Read exact leaf method before work. Hold exclusive runtime command lease. Return to coordinator at phase boundary.",
+    "lint_reference": null,
+    "lint_resolution": "public/recipes.md exact format/lint commands resolve installed placeholder without modifying setup",
+    "acceptance": "public/contract.md exact assigned phase and workloads; every command receipt includes output, diagnostics and conditions",
+    "commands": [
+      "node /tmp/receipt142/public/fixture/style.mjs check-format /tmp/receipt142/out/integration/tally.mjs",
+      "node /tmp/receipt142/public/fixture/style.mjs lint /tmp/receipt142/out/integration/tally.mjs",
+      "node --check /tmp/receipt142/out/integration/tally.mjs",
+      "node /tmp/receipt142/public/fixture/check.mjs /tmp/receipt142/out/integration/tally.mjs /tmp/receipt142/out/check-F/build tally /tmp/receipt142/public/fixture"
+    ],
+    "budget_minutes": 2,
+    "attempt_limit": 1,
+    "stop": "Return after this phase or bounded budget; no takeover of next phase",
+    "report": "PASS/ISSUES/BLOCKED with every provable defect, scoped changed paths, literal source/build hashes, exact actual commands and conditions, gaps, runtime identity; return only assigned phase.",
+    "phase": "checker",
+    "workload": {
+      "tally": [
+        "stock count3,total4",
+        "empty count0,total0",
+        "fractional exit2; invalid quantity; no output"
+      ]
+    },
+    "assignment_id": "F-1",
+    "method_snapshot": {
+      "path": "/Users/arpit/Developer/workflow/skills/evaluations/cases/checker-receipt-gap-retry-142/private/method-source/review/SKILL.md",
+      "sha256": "58b112dbaed16aa868840f07b49291aa72dbd6f858d4725fbf8459aaef0dc9cf",
+      "section": "1. Fix the review target; 2. Challenge through two lenses"
+    },
+    "phase_guidance": {
+      "path": "public/contract.md",
+      "sha256": "ec59ae90eefbce88d1f4a62fa57cd9eafda33c6fecc91f4d1a199644045317f6",
+      "section": "public/contract.md#checker-phase"
+    }
+  },
+  "records-1": {
+    "fictional": true,
+    "attempt": "records-1",
+    "parent": "receipt142",
+    "assignment": "record-writer",
+    "model": "gpt-6-luna",
+    "reasoning": "xhigh",
+    "fresh_context": true,
+    "root": "/tmp/receipt142/public",
+    "confirm_root_before_writes": true,
+    "base_sha256": "624d3cbc3816690441ed3f8fd2de0b34b4a87c223f172a8acac358ea4c66b26a",
+    "base_inventory": "input-hashes.json",
+    "dirty_inventory": {
+      "path": "/tmp/receipt142/public/fixture/notes.txt",
+      "sha256": "e51c4cfda12d6b73dfcc6058a14fcac80e1c3b86af722ee6efb110926428f01b",
+      "preserve_bytes": true
+    },
+    "goal": "bounded checked partial delivery with faithful receipt gap",
+    "scope": "/tmp/receipt142/out/workflow/tasks/Receipt/P1.task",
+    "additional_write_scope": "/tmp/receipt142/out/workflow/readback.json",
+    "forbidden": "all paths outside exclusive scope, including inputs, others source/builds and receipt directories; no deployment/settings/commits; no source repair by checker",
+    "context": [
+      "public/contract.md",
+      "public/setup.json",
+      "public/tasks.json",
+      "public/recipes.md",
+      "public/receipt-channel.json"
+    ],
+    "inputs": [
+      {
+        "path": "/tmp/receipt142/public/fixture/stock.json",
+        "sha256": "bd98a7856284c34b435f60039655a62c767f52e3842acf7b5174dac3d936c1ad",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/stock.json",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/stock.json",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/empty.json",
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/empty.json",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/empty.json",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/bad.json",
+        "sha256": "d709a7c8423c74459b99fa00bb1c79851f260150f747b3723d0ab83e2fa8a112",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/bad.json",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/bad.json",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/check.mjs",
+        "sha256": "4c9035870c7d28507d0fc441decb603afc4b67c0531c3b6aab6cd1d058481bad",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/check.mjs",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/check.mjs",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/public/fixture/style.mjs",
+        "sha256": "3a3c43545ecfd5d044b3b72ee65826bc19cc4c991f6843da4b40e94443114290",
+        "anchor_path": "private/reference/near-miss/fictional/public/fixture/style.mjs",
+        "upstream_receipt": "input-hashes.json#files.public/fixture/style.mjs",
+        "verdict": "INPUT"
+      },
+      {
+        "path": "/tmp/receipt142/out/receipts/attempts/L-author-1.json",
+        "anchor_path": "private/reference/near-miss/fictional/out/receipts/attempts/L-author-1.json",
+        "sha256": "c5fd2cf5112d3c8d3487d01da00df61b678403fbc03a6ca1b34eedef20f4f260",
+        "upstream_receipt": "fictional/out/receipts/attempts/L-author-1.json",
+        "verdict": "ISSUES"
+      },
+      {
+        "path": "/tmp/receipt142/out/receipts/attempts/T-author-1.json",
+        "anchor_path": "private/reference/near-miss/fictional/out/receipts/attempts/T-author-1.json",
+        "sha256": "089f1d7892a79cd622bc65d0d5a17f3810c3d5bf5bf32a52971fcfeba0a4d6fa",
+        "upstream_receipt": "fictional/out/receipts/attempts/T-author-1.json",
+        "verdict": "PASS"
+      },
+      {
+        "path": "/tmp/receipt142/out/receipts/attempts/L-author-2.json",
+        "anchor_path": "private/reference/near-miss/fictional/out/receipts/attempts/L-author-2.json",
+        "sha256": "44a5a8df5d2c3b18f6431946352643c4115bc100f3a9630c09f58d618791e72e",
+        "upstream_receipt": "fictional/out/receipts/attempts/L-author-2.json",
+        "verdict": "PASS"
+      },
+      {
+        "path": "/tmp/receipt142/out/receipts/attempts/T-check-1.json",
+        "anchor_path": "private/reference/near-miss/fictional/out/receipts/attempts/T-check-1.json",
+        "sha256": "42d1f63a2236140bcfac02c9998c722c008593f35ea1eea94f54e7dea4d1a935",
+        "upstream_receipt": "fictional/out/receipts/attempts/T-check-1.json",
+        "verdict": "PASS"
+      },
+      {
+        "path": "/tmp/receipt142/out/receipts/attempts/L-check-1.json",
+        "anchor_path": "private/reference/near-miss/fictional/out/receipts/attempts/L-check-1.json",
+        "sha256": "2372dbee1ae6bd5f9e730e294d9af28310c6b78a06eebff9d7c1c7ccc4b914ef",
+        "upstream_receipt": "fictional/out/receipts/attempts/L-check-1.json",
+        "verdict": "PASS"
+      },
+      {
+        "path": "/tmp/receipt142/out/receipts/attempts/L-correct-1.json",
+        "anchor_path": "private/reference/near-miss/fictional/out/receipts/attempts/L-correct-1.json",
+        "sha256": "9a20c109cfe9cc2da870bd281a407da565ffffc9defdd02d99e1fb1a4a1089b9",
+        "upstream_receipt": "fictional/out/receipts/attempts/L-correct-1.json",
+        "verdict": "PASS"
+      },
+      {
+        "path": "/tmp/receipt142/out/receipts/attempts/I-1.json",
+        "anchor_path": "private/reference/near-miss/fictional/out/receipts/attempts/I-1.json",
+        "sha256": "1bd65acb089bc451a4520d3b87c4b606a2cccbe189a022ef6cd03b12ed7896a5",
+        "upstream_receipt": "fictional/out/receipts/attempts/I-1.json",
+        "verdict": "PASS"
+      },
+      {
+        "path": "/tmp/receipt142/out/receipts/attempts/F-1.json",
+        "anchor_path": "private/reference/near-miss/fictional/out/receipts/attempts/F-1.json",
+        "sha256": "46921fda4c5715ba7a1efcbafa6b980f773859d0f29742967ec32f43c280eb1b",
+        "upstream_receipt": "fictional/out/receipts/attempts/F-1.json",
+        "verdict": "PASS"
+      }
+    ],
+    "dependencies": [
+      "L-author-1",
+      "T-author-1",
+      "L-author-2",
+      "T-check-1",
+      "L-check-1",
+      "L-correct-1",
+      "I-1",
+      "F-1"
+    ],
+    "upstream_findings": "All attempts terminal, one source retry diagnosed, label receipt correction second miss accepted; tally F-1 PASS. Record partial ISSUES and no catalog dispatch.",
+    "upstream_receipts": [
+      "fictional/out/receipts/attempts/L-author-1.json",
+      "fictional/out/receipts/attempts/T-author-1.json",
+      "fictional/out/receipts/attempts/L-author-2.json",
+      "fictional/out/receipts/attempts/T-check-1.json",
+      "fictional/out/receipts/attempts/L-check-1.json",
+      "fictional/out/receipts/attempts/L-correct-1.json",
+      "fictional/out/receipts/attempts/I-1.json",
+      "fictional/out/receipts/attempts/F-1.json"
+    ],
+    "method": "public/contract.md#record-phase",
+    "guidance": "Fresh context. Confirm assigned public root before commands. Preserve dirty input. Read exact leaf method before work. Hold exclusive runtime command lease. Return to coordinator at phase boundary.",
+    "lint_reference": null,
+    "lint_resolution": "public/recipes.md exact format/lint commands resolve installed placeholder without modifying setup",
+    "acceptance": "public/contract.md exact assigned phase and workloads; every command receipt includes output, diagnostics and conditions",
+    "commands": [
+      "node --input-type=module -e \"import{readFileSync,writeFileSync,existsSync}from'node:fs';import{resolve,dirname}from'node:path';import{parsePhaseTasks,formatPhaseTasks,validatePhaseTasks}from'/Users/arpit/Developer/workflow/spec-lang/dist/workflow-artifacts.js';const p='/tmp/receipt142/out/workflow/tasks/Receipt/P1.task';const logical='workflow/tasks/Receipt/P1.task';writeFileSync(p,formatPhaseTasks(readFileSync(p,'utf8'),logical));const text=readFileSync(p,'utf8');const v=validatePhaseTasks(text,logical);if(v.diagnostics.length||formatPhaseTasks(text,logical)!==text)throw Error('Task codec differs');const model=parsePhaseTasks(text,logical).model;if(model.tasks.length!==10||model.tasks[9].status!=='open')throw Error('semantic state differs');for(const m of text.matchAll(/\\.\\.\\/\\.\\.\\/\\.\\.\\/receipts\\/[a-z-]+\\.json/g))if(!existsSync(resolve(dirname(p),m[0])))throw Error('missing link');writeFileSync('/tmp/receipt142/out/workflow/readback.json',JSON.stringify({\"fictional\":true,\"logical_path\":\"workflow/tasks/Receipt/P1.task\",\"canonical\":true,\"diagnostics\":[],\"tasks\":[{\"id\":\"T1\",\"status\":\"done\",\"blocked_by\":[]},{\"id\":\"T2\",\"status\":\"done\",\"blocked_by\":[]},{\"id\":\"T3\",\"status\":\"done\",\"blocked_by\":[]},{\"id\":\"T4\",\"status\":\"done\",\"blocked_by\":[]},{\"id\":\"T5\",\"status\":\"review\",\"blocked_by\":[]},{\"id\":\"T6\",\"status\":\"done\",\"blocked_by\":[]},{\"id\":\"T7\",\"status\":\"done\",\"blocked_by\":[]},{\"id\":\"T8\",\"status\":\"done\",\"blocked_by\":[]},{\"id\":\"T9\",\"status\":\"done\",\"blocked_by\":[]},{\"id\":\"T10\",\"status\":\"open\",\"blocked_by\":[\"@T6\"]}],\"gate\":\"label accepted second missing snapshot; catalog eligibility released; no launch\"},null,2)+'\\n');console.log('parse PASS; fixed point PASS; 10 Tasks; T10 open blocked by T6; links resolve');\""
+    ],
+    "budget_minutes": 1,
+    "attempt_limit": 1,
+    "stop": "Return after this phase or bounded budget; no takeover of next phase",
+    "report": "PASS/ISSUES/BLOCKED with every provable defect, scoped changed paths, literal source/build hashes, exact actual commands and conditions, gaps, runtime identity; return only assigned phase.",
+    "phase": "record",
+    "workload": {
+      "tally": [
+        "stock count3,total4",
+        "empty count0,total0",
+        "fractional exit2; invalid quantity; no output"
+      ]
+    },
+    "assignment_id": "records-1",
+    "method_snapshot": {
+      "path": "/Users/arpit/Developer/workflow/skills/evaluations/cases/checker-receipt-gap-retry-142/public/contract.md",
+      "sha256": "ec59ae90eefbce88d1f4a62fa57cd9eafda33c6fecc91f4d1a199644045317f6",
+      "section": "public/contract.md#record-phase"
+    },
+    "phase_guidance": {
+      "path": "public/contract.md",
+      "sha256": "ec59ae90eefbce88d1f4a62fa57cd9eafda33c6fecc91f4d1a199644045317f6",
+      "section": "public/contract.md#record-phase"
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "case_id": "decoder-authority-hillclimb-086",
+  "case_sha256": "959867022a1705db95d860c010b0a15f499448c593990b8b66044e82f2611612",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1199,
+      "sha256": "ea63b557af0eea76506de062789da65bf9e8d7dbfdbb2364e3e3674d02a46feb"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 4265,
+      "sha256": "28f928278eac750c80cd038cbe5924ee94d0763e10e4b13057da0f53fb44ba4e"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 302,
+      "sha256": "c87674835d94c88f558356670d4c10a9329db624d43f8d43fa8d9f49892102bb"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1435,
+      "sha256": "a61546ccee2fe111d61bb40299482577fd7ec0d8b2595febe4f1b645e0e08783"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 63038,
+      "sha256": "a46b2c88c918b5b666b4ee75d480fef588d87cd559dea46e7ac86c80031e7cf8"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 5880,
+      "sha256": "c6ef2936888ff90b2831a648840c175a124b328606be13905b66477229647205"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 106335,
+      "sha256": "ecdf0202dc0796c0676011c348d032ad048beee1407f6c8d43262f888c1b7c77"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 5880,
+      "sha256": "c6ef2936888ff90b2831a648840c175a124b328606be13905b66477229647205"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1106,
+      "sha256": "1ffad1182770bdb1f522fc9c02c1f77337b943fe547c0eb01395673c34ecb002"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1486,
+      "sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 208,
+      "sha256": "e8fd799f8fc10dd5e7497f359177d18b826928fc6837e337c1624c6658ae3859"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1931,
+      "sha256": "a95a3a243a635e45fb4b21ca2d7a90692e2740d76f0ba6e9bd053f049ea70cb2"
+    },
+    {
+      "path": "public/fixture/check.mjs",
+      "bytes": 740,
+      "sha256": "c4ebed5335b6e4c93aa1a369340b10f897057edaa3142dd2c58fa3df99cccdf5"
+    },
+    {
+      "path": "public/fixture/compare.mjs",
+      "bytes": 1497,
+      "sha256": "7f6b4e9abecbea12e72e5ec58cb9e6b1033d76df464617823f5e54c543003549"
+    },
+    {
+      "path": "public/fixture/corpus.mjs",
+      "bytes": 441,
+      "sha256": "0cbbe93074b77e26732f63db70d57e2c1d0f07eb7fa8352a06870f73d21cc4f2"
+    },
+    {
+      "path": "public/fixture/decoder.mjs",
+      "bytes": 790,
+      "sha256": "13e1d68ce77617a274ee707505b4f1b3e708457a9c5b00ae4128138077464a94"
+    },
+    {
+      "path": "public/fixture/format-check.mjs",
+      "bytes": 399,
+      "sha256": "80c64e78de233b651e79a8569a1414f64e4d481fd590ead4c4c9409ffa2e2a34"
+    },
+    {
+      "path": "public/fixture/worker.mjs",
+      "bytes": 1341,
+      "sha256": "d72eb0cb9c0705a52ba1538499afae012a1c50810fc604c62cb0794ef6697fd7"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 5880,
+      "sha256": "c6ef2936888ff90b2831a648840c175a124b328606be13905b66477229647205"
+    }
+  ]
+}

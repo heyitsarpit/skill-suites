@@ -1,0 +1,35 @@
+{
+  "case_id": "first-publication-interview-174",
+  "case_version": 3,
+  "review_type": "independent_static_review",
+  "status": "HOLD",
+  "execution": "none",
+  "checks": {
+    "v3_snapshot_and_file_pins": "PASS",
+    "method_source_and_guard_pins": "PASS",
+    "request_copy_equality": "PASS",
+    "markdown_line_limit": "PASS",
+    "anchor_action_response_alignment": "PASS",
+    "matched_pair_and_owner_fidelity": "PASS",
+    "v1_frozen_identity": "PASS",
+    "v2_frozen_identity": "PASS",
+    "bounded_initial_submethod": "PASS",
+    "eight_minute_fit": "UNMEASURED"
+  },
+  "findings": [
+    {
+      "id": "candidate_selectable_owner_reply",
+      "severity": "blocker",
+      "status": "HOLD",
+      "evidence": [
+        "public/request.md:13-17",
+        "public/fixture/session.py:7-9"
+      ],
+      "detail": "The request says the operator selects the fixed reply, but the candidate-facing relay accepts either reply through --resolution. The packet specifies no operator-only invocation boundary, so candidate choice is not prevented."
+    }
+  ],
+  "limitations": [
+    "The eight-minute duration was not measured.",
+    "No fixture, candidate, harness, source, registry or workload was run."
+  ]
+}

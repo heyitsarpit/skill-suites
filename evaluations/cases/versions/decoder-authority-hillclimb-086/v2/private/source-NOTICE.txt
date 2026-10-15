@@ -1,0 +1,3 @@
+Copyright 2011 The Snappy-Go Authors. All rights reserved.
+Copyright 2016 The Snappy-Go Authors. All rights reserved.
+Adapted semantics from decode.go and decode_other.go; original JavaScript reduced format.

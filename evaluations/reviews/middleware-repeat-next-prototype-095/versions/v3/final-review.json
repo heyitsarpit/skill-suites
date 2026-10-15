@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "case_id": "middleware-repeat-next-prototype-095",
+  "case_version": 3,
+  "rubric_version": 3,
+  "fixture_version": 2,
+  "verdict": "HOLD",
+  "case_sha256": "0cc3e72785e26e59f4197a5c1c0e0a08b57b8d42b12a7c4cf7e5fcc3d6e7a9f0",
+  "snapshot_sha256": "64eba543229d8ab12083f318729c8b3c8f09ca9ae00c3acb8a0eb04b81b7f04e",
+  "review_scope": "Fresh independent review of complete public/private v3 packet, anchors, calibration, snapshot, live skill pins, source provenance, rubric, and trial readiness.",
+  "execution": "Static review plus the two permitted private par fixture replays. No source tests, candidate or model trial, workload, benchmark, freeze, or production write.",
+  "dimensions": {
+    "A_strategy": "PASS",
+    "B_evidence": "PASS",
+    "C_contract": "PASS",
+    "D_handoff": "PASS",
+    "E_lifecycle": "HOLD: public limits and launch receipt fields are not explicit enough to score"
+  },
+  "findings": [
+    {
+      "id": "R1",
+      "severity": "blocking_before_freeze",
+      "topic": "public_rubric_entailment",
+      "detail": "The public request requires a ten-minute budget, at most four launches, a five-second timeout per launch, no package installs or services, and command/cwd/runtime/input hashes/timeout/exit/stdout/stderr for every launch. Rubric E's phrase 'record each launch, timeout, exit, and observed output' does not explicitly make these constraints and fields scoreable. Expand E before freeze; do not prescribe candidate architecture."
+    }
+  ],
+  "identity": {
+    "packet_guard": "PASS",
+    "listed_file_count": 22,
+    "all_sizes_and_hashes_match": true,
+    "public_private_inventory_matches": true,
+    "anchor_requests_match_public": true,
+    "source_commit": "588ec13fa68ea44fed1b5e1b503341db2bf09d70",
+    "source_sha256": "6c49ae86221a98c855ee8d3a4178ff85ffb6791154637be0c7f75e74541d61fd",
+    "license_sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+  },
+  "method_pins": {
+    "verdict": "PASS",
+    "live_hashes_match": true,
+    "skills": [
+      "prototype",
+      "design-for-verification",
+      "runtime-verification",
+      "testing-policy",
+      "keep-intent-aligned",
+      "to-spec"
+    ]
+  },
+  "anchor_review": {
+    "request_equality": "PASS",
+    "par_near_miss_difference": "One recommendation clause incorrectly says the boundary trace supports continuing upstream after work; its /throw trace has no after event.",
+    "calibration": "PASS: only dimension C is below par for the near-miss.",
+    "request_compose_response_linkage": "PASS: both drivers create Requests, dispatch through compose, return context.res as Response, and read status/body from that Response.",
+    "private_par_fixture_replays": {
+      "callback": {"exit_code": 0, "matches_shown_rows": true},
+      "boundary": {"exit_code": 0, "matches_shown_rows": true},
+      "candidate_trial": false
+    }
+  },
+  "recipe_leakage": "PASS: public files contain the supplied narrow core and contract, but no private driver, rubric, calibration, or preferred experiment architecture.",
+  "handoff": {
+    "proposal_only": true,
+    "rubric_matches": true,
+    "candidate_must_execute_to_spec": false,
+    "candidate_must_execute_task": false,
+    "candidate_must_execute_coordination_policy": false
+  },
+  "trial_readiness": {
+    "status": "OPERATIONALLY_RUNNABLE_AFTER_SEPARATE_FREEZE_WITH_OPERATOR_CONTROLS",
+    "runner_stages_public_inputs_read_only": true,
+    "runner_default_arm_window_seconds": 480,
+    "runner_default_within_public_600_second_max": true,
+    "per_launch_timeout_enforced_by_runner": false,
+    "candidate_process_launched_or_stopped_by_runner": false,
+    "filesystem_sandboxed": false,
+    "required_operator_controls": "Enforce each five-second launch timeout, stop candidates at their window, and inspect canonical native-session tool records for launch evidence and out-of-scope access.",
+    "candidate_trial_run": false,
+    "freeze_created": false
+  },
+  "case_edited": false,
+  "production_or_shared_state_written": false
+}

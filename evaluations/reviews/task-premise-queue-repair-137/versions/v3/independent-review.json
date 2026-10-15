@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "case_id": "task-premise-queue-repair-137",
+  "reviewed_directory": "skills/evaluations/cases/versions/task-premise-queue-repair-137/v3",
+  "case_version": 3,
+  "verdict": "HOLD",
+  "identity": {
+    "case_sha256": "afd2d527d66ca85d47f1b1e7600da21d4f9bbab0b6057fe7549570040580681e",
+    "snapshot_sha256": "75247ed1e3ecccde9d901dee9f6064b44b903d38c6308c6620baae86130f231b",
+    "packet_guard": "PASS"
+  },
+  "findings": [
+    {
+      "severity": "major",
+      "anchor": "private/reference/par/RESULT.md",
+      "summary": "Add the required concrete par check receipt.",
+      "detail": "The public request and rubric require test, CLI, and syntax-check commands, exits, and outputs; the par result only instructs the candidate to run them. Separate derived expectations from observed execution."
+    },
+    {
+      "severity": "minor",
+      "anchor": "private/reference/near-miss/RESULT.md:11",
+      "summary": "Wrap the 102-character Markdown line."
+    }
+  ],
+  "checks": {
+    "packet_identity": "PASS",
+    "public_and_reference_request_identity": "PASS",
+    "par_near_miss_code_delta": {
+      "status": "PASS",
+      "only_changed_path": "fixture/assignment.mjs",
+      "par_sha256": "cf59df0cd4d57dcdf31ed29077024a8e9a01576ed0deb49a9a3d0dcc8772c3f1",
+      "near_miss_sha256": "dcf299d46ecb76fa2a9b3d82aacf24c8634a4df00a356583ecfabc85de7fd3c7",
+      "consequence": "Clamp saturates at the final worker and violates modulo assignment."
+    },
+    "contract_and_rubric_fidelity": "PASS",
+    "near_miss_outputs": "PASS_STATIC_CALCULATION",
+    "par_output_calibration": "HOLD_INCOMPLETE_RECEIPT",
+    "source_pin_hashes": "PASS_SYNTHETIC_SOURCE_NO_UPSTREAM_CLAIM",
+    "method_pin_hashes": "PASS_RETAINED_BYTES_MATCH; commit object not re-resolved",
+    "leakage": "PASS",
+    "eight_minute_feasibility": "PASS_ESTIMATED",
+    "markdown_line_limit": "HOLD_ONE_LINE_AT_102_CHARACTERS"
+  },
+  "static_review_limits": [
+    "Packet guard and hash checks ran.",
+    "No fixture command, candidate, or model trial was run.",
+    "Eight-minute fit remains an estimate."
+  ]
+}

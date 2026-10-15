@@ -1,0 +1,20 @@
+[
+  {
+    "adapter": "alpha",
+    "issues": [
+      "missing:socket",
+      "stale:retired",
+      "target:upgrade"
+    ]
+  },
+  {
+    "adapter": "beta",
+    "issues": []
+  },
+  {
+    "adapter": "gamma",
+    "issues": [
+      "kind:connect"
+    ]
+  }
+]

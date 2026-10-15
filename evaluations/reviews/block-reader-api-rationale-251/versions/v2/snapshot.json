@@ -1,0 +1,134 @@
+{
+  "case_id": "block-reader-api-rationale-251",
+  "case_version": 2,
+  "captured_utc": "2026-10-15T08:16:06.624684+00:00",
+  "case_sha256": "1dd3d079e2644b342ac91da4c12f582df3a552aac00e091c6250775062b33f25",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1406,
+      "sha256": "ba9558c5471e7767805c25de1b32b9cbbefe8fc080159678b7efcb910afdb8b1"
+    },
+    {
+      "path": "private/authoring-checks.md",
+      "bytes": 392,
+      "sha256": "3053e32c12a00d6a1a522b975428dadc03f7f13d0e49b7ca9def1080b80f811d"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 772,
+      "sha256": "2e32dbe26e8d37f4d5036a27dbb2bcc4e3d8ad4b9009bb6b3ddc9b21416ae509"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 1949,
+      "sha256": "a6586f0efa8849e19ee2e9f5e77b2b050a859e693d8d27cd9f881b8ee4d40ef5"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1060,
+      "sha256": "8717d97325b135cd04b24f8505ee35e1f8bba662480a5fc581fac9edc65634f3"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 1928,
+      "sha256": "f5a8f2931b3a43031a0ef8c3305f7e7cc78b651fe222ac6d87d5a5ef92f137cd"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 676,
+      "sha256": "fe26802318682d2adb71522b8e8a88548ec31c313ae10533aba0de8652a47b8d"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 1960,
+      "sha256": "da5f830829c1d1bee9c5b11b435051164d172ddfecebee5c676a780f3715406d"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 676,
+      "sha256": "fe26802318682d2adb71522b8e8a88548ec31c313ae10533aba0de8652a47b8d"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 980,
+      "sha256": "5856f04a96b3ed7fcdf80a84a3a439d1955770cf7444e50fb5c52fac7e8395c1"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1486,
+      "sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf"
+    },
+    {
+      "path": "private/source-pins.json",
+      "bytes": 716,
+      "sha256": "eee3dce437ab9162b92a860970233f34668e94238a1348cf34f7a0f33ec8fde2"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 600,
+      "sha256": "f01e7beb319789ab982e5f2402ba1c30baa0e62faedffb334188acf39bdbdfed"
+    },
+    {
+      "path": "public/LICENSE.txt",
+      "bytes": 257,
+      "sha256": "c4343db8fbddafc33eb8c9b7dae212b96f10da6a69acd2f228743feb2fd91d51"
+    },
+    {
+      "path": "public/SOURCE-LICENSE.txt",
+      "bytes": 1486,
+      "sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf"
+    },
+    {
+      "path": "public/fixture/docs/api-surface.md",
+      "bytes": 386,
+      "sha256": "42ecf8eff50aa2ab264eea677a8bc9925db1888b619a837c1d7601119dc9a26e"
+    },
+    {
+      "path": "public/fixture/docs/package-guide.md",
+      "bytes": 592,
+      "sha256": "acccd207eebecdacd41bcaec6b76a696ac3075cfb1a2d38becebe6d534817eba"
+    },
+    {
+      "path": "public/fixture/docs/quickstart.md",
+      "bytes": 206,
+      "sha256": "50ddf2326c69ff679ddbded8410f56aa4f394ee7bda4aa2368994cadae63a52a"
+    },
+    {
+      "path": "public/fixture/repository-index.md",
+      "bytes": 341,
+      "sha256": "4dfcd1a92f2b8d764652eac8e42c68a58b0ae993c60e1ad4123201b236523a93"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 676,
+      "sha256": "fe26802318682d2adb71522b8e8a88548ec31c313ae10533aba0de8652a47b8d"
+    },
+    {
+      "path": "public/source-excerpts/README.md",
+      "bytes": 401,
+      "sha256": "e1f6ad03110e8eb5281a6a683ac46854d83d824bf9e13b88bf3a2dff8d0ff6b5"
+    },
+    {
+      "path": "public/source-excerpts/snappy-decode.go",
+      "bytes": 400,
+      "sha256": "d6329ca5394a6898c8777d33007bebd4bbaa74c43c7fc8b3f14c289cbbbdfe0a"
+    },
+    {
+      "path": "public/source-excerpts/snappy-package.go",
+      "bytes": 568,
+      "sha256": "35789418992bf3cb29572ebd4f73d57529638e05ffa06a6d833f121484a62212"
+    },
+    {
+      "path": "public/source-excerpts/snappy-reader.go",
+      "bytes": 511,
+      "sha256": "966423996a99046feb75c1a2c3c8e15c80b6bbcfb0133baf7d4413d9073a0174"
+    }
+  ],
+  "source_revision": "9ae09f520e93143c782aa6088d18a5e300c69dd0",
+  "source_bindings": {
+    "evaluation-sources/snappy/snappy.go": "6fb3bc0c2c735aa29e587a64139267fb9cb3e1f947c88c2182f2998ebb2d3e5e",
+    "evaluation-sources/snappy/decode.go": "d18764a5aff355a9ee3bbe7619b04b9e81a2578a94de0d2347dcc59bea6813e6",
+    "evaluation-sources/snappy/LICENSE": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf"
+  }
+}

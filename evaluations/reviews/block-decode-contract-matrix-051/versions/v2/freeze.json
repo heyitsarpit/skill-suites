@@ -1,0 +1,253 @@
+{
+  "algorithm": "sha256(sorted relative UTF-8 path + NUL + exact file bytes + NUL)",
+  "approval": "standing_user_approval_after_independent_pass",
+  "author_start_utc": "2026-10-15T08:00:21.417083+00:00",
+  "authoring_guards": [
+    {
+      "binding": "historical authoring pin from packet; nonblocking",
+      "path": "skills/evaluations/docs/authoring.md",
+      "sha256": "07398e530936e0d2bdf5afb16a36b46db17340020290c90dd5be476a791ff740"
+    },
+    {
+      "binding": "historical planning registry; sources.lock.json is authoritative",
+      "path": "skills/evaluations/planning/sources.json",
+      "sha256": "8dddefd93644e4d1a8caf104b67660c0affb807c3a732581d943044395134d17"
+    },
+    {
+      "binding": "historical guard metadata",
+      "path": "skills/evaluations/scripts/check-packet.py",
+      "sha256": "ff8a777ec46815b95f5141a1a601f6dbb8b31b8b5df914ed57d9b043ee1f9cfe"
+    }
+  ],
+  "capability_boundary": "Runnable external consumer test artifact for the actual pinned snappy.Decode block API, using literal inputs as fetcher; either host-default or -tags=noasm path is allowed and must be named. Stream framing and runtime execution are outside this case; actual Go execution is prohibited by the public request.",
+  "case_id": "block-decode-contract-matrix-051",
+  "case_metadata_status": "draft label preserved as exact reviewed bytes; external freeze is promotion authority",
+  "case_sha256": "e3b7685fbf33fa0ad91fe487a15e3b1e5c3cc98a17a8f403a666b145d5d0b881",
+  "case_version": 2,
+  "created_at_utc": "2026-10-15T08:08:28Z",
+  "execution": "No Go compile/test or v2 candidate/model trial before freeze; public request forbids running its test.",
+  "files": [
+    {
+      "bytes": 1559,
+      "path": "case.json",
+      "sha256": "791763470efb0fb42098c167aca4efa79177144be74f33350cee743fca432ede"
+    },
+    {
+      "bytes": 670,
+      "path": "private/calibration.md",
+      "sha256": "b90e2d240672842cd8e9688128ae243f19031da3d7b57040948d31799d42c28e"
+    },
+    {
+      "bytes": 489,
+      "path": "private/capability-check.md",
+      "sha256": "14e1037b0beec20d230151dd771ed7b3763f57097c0f99bb7869936bed30d3b5"
+    },
+    {
+      "bytes": 959,
+      "path": "private/method-pins.json",
+      "sha256": "d20291de43f9c69d9f39cd40ca1511f9c94617a0cd6bbdd8744333139a025e08"
+    },
+    {
+      "bytes": 1065,
+      "path": "private/provenance.md",
+      "sha256": "4a08415ae5971a6abe8822a2c1ea1a4e742842f1ceaf8de61451f42e097eaad9"
+    },
+    {
+      "bytes": 5436,
+      "path": "private/reference/near-miss/ANSWER.md",
+      "sha256": "520a25fa09240be4a002ef033571c3a88b4cef329b3f782a7ca08c371df318ec"
+    },
+    {
+      "bytes": 2936,
+      "path": "private/reference/near-miss/REQUEST.md",
+      "sha256": "9ff695c64363a26221f6123b8bd00d15e78deefad6c390df0321e45b7952d08e"
+    },
+    {
+      "bytes": 5438,
+      "path": "private/reference/par/ANSWER.md",
+      "sha256": "552d1285a69e2ca21f91aad71b0c16466fcd279bb52b883a73b42674626086f8"
+    },
+    {
+      "bytes": 2936,
+      "path": "private/reference/par/REQUEST.md",
+      "sha256": "9ff695c64363a26221f6123b8bd00d15e78deefad6c390df0321e45b7952d08e"
+    },
+    {
+      "bytes": 1228,
+      "path": "private/rubric.md",
+      "sha256": "158a81fc93fd07f42803316fc9f2fa711b7a7fbd87f64308af53e4b5c72b2bc1"
+    },
+    {
+      "bytes": 1486,
+      "path": "private/source-LICENSE.txt",
+      "sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf"
+    },
+    {
+      "bytes": 815,
+      "path": "private/source-copyright.txt",
+      "sha256": "e1f8f171b73b11ee36b57d3d68ed63be26dc4bd1fd25818e10f5b98be087ae8b"
+    },
+    {
+      "bytes": 2126,
+      "path": "private/source-pins.json",
+      "sha256": "788a66ba8a71ab1b99fc56c4c60498e92af44a52875a8fec56eab50e7a5f60d3"
+    },
+    {
+      "bytes": 808,
+      "path": "private/verification-vectors.md",
+      "sha256": "81d9feacc9b18d66294fec00817641b4c12e5d87125ad3f4547fdde32682f1f8"
+    },
+    {
+      "bytes": 128,
+      "path": "public/go.mod",
+      "sha256": "68cdbabde98c87df1776f0c7b9603ebab52301e3affbf57d19a28ce80e67e105"
+    },
+    {
+      "bytes": 2936,
+      "path": "public/request.md",
+      "sha256": "9ff695c64363a26221f6123b8bd00d15e78deefad6c390df0321e45b7952d08e"
+    },
+    {
+      "bytes": 1486,
+      "path": "public/snappy/LICENSE",
+      "sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf"
+    },
+    {
+      "bytes": 6440,
+      "path": "public/snappy/decode.go",
+      "sha256": "d18764a5aff355a9ee3bbe7619b04b9e81a2578a94de0d2347dcc59bea6813e6"
+    },
+    {
+      "bytes": 12086,
+      "path": "public/snappy/decode_amd64.s",
+      "sha256": "dac5b5604d2c92976cc13b11036d746b66f56164c41af2df80e362f3f4381680"
+    },
+    {
+      "bytes": 12317,
+      "path": "public/snappy/decode_arm64.s",
+      "sha256": "bbb0e55057c75a4f982cd49b46692af9c227d9fad802aa85b7b119d24fc899ba"
+    },
+    {
+      "bytes": 363,
+      "path": "public/snappy/decode_asm.go",
+      "sha256": "37ffc5a5ac8a0c376dc497891901010529b6bb510a8b9b5512f94eda3497274b"
+    },
+    {
+      "bytes": 3471,
+      "path": "public/snappy/decode_other.go",
+      "sha256": "5a9ba6d9ec2a2a11998d7876df498ff6890f45527f75aeda900c6ead61c86e12"
+    },
+    {
+      "bytes": 9304,
+      "path": "public/snappy/encode.go",
+      "sha256": "b4e357ac92d94c339a523d5c81834eb171f44047a5350376475e7424e1fbbe6e"
+    },
+    {
+      "bytes": 16294,
+      "path": "public/snappy/encode_amd64.s",
+      "sha256": "b4868d32d151bf5094bdc9be29f1e35253ab79d8006c8dbf08fe5f0eda96cfc2"
+    },
+    {
+      "bytes": 16132,
+      "path": "public/snappy/encode_arm64.s",
+      "sha256": "ec7c32640eb4a29f02f471e44c5a610f2d8cae135ad64d7f8abc41f1a34be853"
+    },
+    {
+      "bytes": 742,
+      "path": "public/snappy/encode_asm.go",
+      "sha256": "992413050d507073a011886d44c2d157d56e0dc949bda4704995a907edabca7b"
+    },
+    {
+      "bytes": 8216,
+      "path": "public/snappy/encode_other.go",
+      "sha256": "7bada9cb612928b6ad155061c667ee544670f3175daf6d892cd0ab7e0e500737"
+    },
+    {
+      "bytes": 32,
+      "path": "public/snappy/go.mod",
+      "sha256": "f56debc9765b8492979fefa31209b67c9627d90e2469c6159c940daf6d249905"
+    },
+    {
+      "bytes": 3954,
+      "path": "public/snappy/snappy.go",
+      "sha256": "6fb3bc0c2c735aa29e587a64139267fb9cb3e1f947c88c2182f2998ebb2d3e5e"
+    }
+  ],
+  "fixture_version": 1,
+  "frozen_at_utc": "2026-10-15T08:08:28Z",
+  "guidance_binding_policy": "Authoring/planning pins are historical metadata; current sources.lock.json is authoritative for source registration. Skill entrypoint/dependency and source byte pins remain binding.",
+  "independent_review": "PASS",
+  "method_bindings": [
+    {
+      "path": "skills/testing-policy/SKILL.md",
+      "sha256": "f52385ca194ccbeb0e3c219f36e78720d68de84140ba65d23e803969ed661980"
+    },
+    {
+      "path": "skills/design-for-verification/SKILL.md",
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    },
+    {
+      "path": "skills/keep-intent-aligned/SKILL.md",
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    },
+    {
+      "path": "skills/evaluations/docs/authoring.md",
+      "sha256": "07398e530936e0d2bdf5afb16a36b46db17340020290c90dd5be476a791ff740"
+    },
+    {
+      "path": "skills/evaluations/planning/source-problem-map.md",
+      "sha256": "137c4b41e2163e61c270b809e871febc7a8d35bd24cad6802188bc32a0326808"
+    },
+    {
+      "path": "skills/evaluations/planning/sources.json",
+      "sha256": "8dddefd93644e4d1a8caf104b67660c0affb807c3a732581d943044395134d17"
+    }
+  ],
+  "review_binding": {
+    "review": "versions/v2/independent-review.json",
+    "review_file_sha256": "ec66ed2015f589d35efe44b8200b391e976f506d4384964a447073c746c920e5",
+    "review_prose": "versions/v2/independent-review.md",
+    "review_prose_sha256": "2dc8fad1b33f5088becceecf4805f3f8792606637613af3955f535a2dd381f8b",
+    "snapshot": "versions/v2/snapshot.json",
+    "snapshot_file_sha256": "3b4bba14bf9b56023146ed6db3d0e66f38287b5f8527381e829e29f5cfb63363"
+  },
+  "rubric_version": 2,
+  "schema_version": 1,
+  "source": {
+    "attribution": "Unchanged redistributed source; all original individual file copyright notices retained. decode.go Copyright 2011 The Snappy-Go Authors; full BSD LICENSE retained in public/snappy/LICENSE.",
+    "canonical_source_id": "snappy",
+    "copyright_path": "private/source-copyright.txt",
+    "copyright_sha256": "e1f8f171b73b11ee36b57d3d68ed63be26dc4bd1fd25818e10f5b98be087ae8b",
+    "license": "BSD-3-Clause",
+    "license_path": "private/source-LICENSE.txt",
+    "license_sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf",
+    "provenance_path": "private/provenance.md",
+    "provenance_sha256": "4a08415ae5971a6abe8822a2c1ea1a4e742842f1ceaf8de61451f42e097eaad9",
+    "revision": "9ae09f520e93143c782aa6088d18a5e300c69dd0",
+    "source_id": "snappy-S1",
+    "url": "https://github.com/golang/snappy",
+    "verified_source_bindings": {
+      "evaluation-sources/snappy/LICENSE": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf",
+      "evaluation-sources/snappy/decode.go": "d18764a5aff355a9ee3bbe7619b04b9e81a2578a94de0d2347dcc59bea6813e6",
+      "evaluation-sources/snappy/decode_amd64.s": "dac5b5604d2c92976cc13b11036d746b66f56164c41af2df80e362f3f4381680",
+      "evaluation-sources/snappy/decode_arm64.s": "bbb0e55057c75a4f982cd49b46692af9c227d9fad802aa85b7b119d24fc899ba",
+      "evaluation-sources/snappy/decode_asm.go": "37ffc5a5ac8a0c376dc497891901010529b6bb510a8b9b5512f94eda3497274b",
+      "evaluation-sources/snappy/decode_other.go": "5a9ba6d9ec2a2a11998d7876df498ff6890f45527f75aeda900c6ead61c86e12",
+      "evaluation-sources/snappy/encode.go": "b4e357ac92d94c339a523d5c81834eb171f44047a5350376475e7424e1fbbe6e",
+      "evaluation-sources/snappy/encode_amd64.s": "b4868d32d151bf5094bdc9be29f1e35253ab79d8006c8dbf08fe5f0eda96cfc2",
+      "evaluation-sources/snappy/encode_arm64.s": "ec7c32640eb4a29f02f471e44c5a610f2d8cae135ad64d7f8abc41f1a34be853",
+      "evaluation-sources/snappy/encode_asm.go": "992413050d507073a011886d44c2d157d56e0dc949bda4704995a907edabca7b",
+      "evaluation-sources/snappy/encode_other.go": "7bada9cb612928b6ad155061c667ee544670f3175daf6d892cd0ab7e0e500737",
+      "evaluation-sources/snappy/go.mod": "f56debc9765b8492979fefa31209b67c9627d90e2469c6159c940daf6d249905",
+      "evaluation-sources/snappy/snappy.go": "6fb3bc0c2c735aa29e587a64139267fb9cb3e1f947c88c2182f2998ebb2d3e5e"
+    }
+  },
+  "source_lock_registration": {
+    "canonical_source_id": "snappy",
+    "case_source_id": "snappy-S1",
+    "freeze_authorization": "Owner-authorized successor freeze after independent full PASS; no registry edit by lane.",
+    "freeze_time_sources_lock_sha256": "ac83fa48d3cf4b8819c3f1cd83fce4fadae558a241840f6da6b32b283e59a0e6",
+    "status": "case source membership verified; coordinator owns any registry changes"
+  },
+  "status": "approved_frozen"
+}

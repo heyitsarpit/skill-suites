@@ -1,0 +1,147 @@
+spec KeyedLoads
+status    proposed
+basis     The public request defines observable sharing and fresh-work behavior.
+location  internal/metadata/KeyedLoads
+provides  Group.Do
+
+requirements
+    R1  Share active same-key work and run at most one supplied loader for it.
+        source  REQUEST.md, Observable sharing and completion
+        must    Calls that join receive the selected loader's exact result pair.
+
+    R2  Make a completed result available to its participants without reusing it later.
+        source  REQUEST.md, Observable sharing and completion
+        must    Calls begun after completion start fresh work while prior callers may remain.
+
+    R3  Keep Groups independent and different keys independently progressing.
+        source  REQUEST.md, API and domain; Observable sharing and completion
+        must    Respect exact Go string keys, zero-value use, and a blocked loader on another key.
+
+    R4  Explain work reduction, costs, and falsifiable lifecycle checks.
+        source  REQUEST.md, Workload and planned evidence
+        must    Count loader calls per shared work; distinguish plans from observed evidence.
+
+open
+    Q1  No implementation or executable behavioral proof is supplied.
+        outcome  Proposed reasoning and checks establish neither runtime correctness nor speedup.
+
+model
+    Key = exact Go string, including empty
+
+    Result = (value string, err error) returned without wrapping or replacement
+
+    Work = one selected loader execution and the callers that share it
+
+    Participant = one Do caller that shares a Work and keeps its result available
+
+    Group = independent namespace with zero-value concurrent use
+
+owner Group
+    lifetime  From zero-value creation through use by its callers.
+    state     Coordination for current and draining same-key work; results are removed after
+              callers from the completed work return.
+
+    invariants
+        I1  Calls sharing one Work cause no more than one supplied loader to run. [@R1]
+        I2  Each Participant receives the exact Result selected for its Work. [@R1, @R2]
+        I3  While earlier callers remain pending, a later same-key call may reuse their completed 
+            Result; fresh Work starts after those callers return. [@R2]
+        I4  A Participant's Result is unaffected by later work for the same key. [@R2]
+        I5  Work for another Group or key can progress independently. [@R3]
+
+operations
+    Do(key: string, loader: Loader) -> Result
+        requires   loader returns normally; exact keys; no recursive same-Group call
+        fails      returns the selected loader's error interface unchanged with its value
+        ensures    shared callers receive the same Result; a later call starts fresh work after
+                   completion, even while old callers remain pending
+        publishes  a completed Result to earlier callers and may reuse it until they return
+
+algorithm
+    contract
+        1. Calls use the exact key and Group instance to determine which active work can be shared.
+        2. While a selected loader runs, calls joining its same-key work do not invoke their own
+            loaders. The selected loader runs once, and its complete pair goes to every caller that
+            joined that work.
+        3. Completion ends loader execution. Keep its result available to same-key calls until all
+            callers from that work have returned. A call arriving in this interval receives the
+            completed pair and does not invoke its own loader. Fresh work starts after the earlier
+            callers drain.
+        4. A selected failure follows the same rule as success. Empty keys and empty strings are
+            ordinary keys and results.
+        5. A blocked load cannot prevent a different key from running and completing.
+
+    illustrative implementation
+        One option is an instance-scoped table of work. Each execution holds its result and a way
+        for its participants to observe completion. Short coordination can decide whether a call
+        joins active work or uses a completed result. The chosen loader runs without holding
+        coordination across its duration. After the loader returns, keep the result discoverable
+        until the callers already attached to that execution have returned. Calls arriving in
+        that interval can also use the result, without extending the original callers' retention
+        period. The original callers retain their own pair. Remove the result after those original
+        callers drain. This is temporary retention, not a persistent cache. The contract does not
+        require this table, any particular lock or notification primitive, or a single
+        publication/removal operation.
+
+    argument
+        For each shared execution, one loader invocation replaces the duplicated invocations of
+        callers that arrive while it runs. The completed result can also serve calls that arrive
+        before the original callers drain. Once they drain, a new execution restores fresh-load
+        behavior. Exact Go string equality handles empty keys without a sentinel. Returning the
+        original string and error interface preserves identity, including a nonempty string with
+        a non-nil error. No loader retry, result merge, or active-work cancellation is promised.
+
+        With a table-based realization, lookup cost depends on the chosen table, string hashing,
+        and equality cost; do not call it constant in all input sizes. Coordination adds per-call
+        work. Memory depends on active work, calls still using completed results, keys, and result
+        payloads. Returned strings or errors can remain reachable through callers. The completed
+        result is removed after its original callers drain; invocation reduction does not imply
+        lower latency for every workload.
+
+        A per-key mailbox or actor can also accept calls for active work, deliver its result to
+        those callers, and route a later call to a new execution. A per-key future or condition
+        variable is another option if its completion handling preserves the same visible boundary.
+        These forms may use different ownership and notification rules while satisfying this Spec.
+
+coverage
+    @R1
+        enforced_by  [@I1, @I2], one selected loader and identical result for joiners
+        open_by      [@Q1]
+
+    @R2
+        enforced_by  [@I2, @I4], exact result for participants and stability of their old result
+        open_by      [@Q1]
+
+    @R3
+        enforced_by  [@I5], instance scope and progress across keys
+        open_by      [@Q1]
+
+    @R4
+        enforced_by  invocation-count argument, cost discussion, and controlled checks
+        open_by      [@Q1]
+
+attacks
+    A1  A completed Result is removed before its original callers release their references.
+        outcome  Keep it available to those callers until they have all returned.
+
+    A2  A result or cleanup from old work changes a later same-key result.
+        outcome  Keep each participant tied to its own work's complete Result.
+
+    A3  A blocked loader for one key prevents unrelated work from completing.
+        outcome  Do not hold coordination across loader duration; verify another key can complete.
+
+    A4  A sleep is used as proof that same-key calls joined.
+        outcome  Observe joining and loader counts with controlled barriers.
+
+tests
+    T1  Plan blocked A plus two same-key calls; observe one loader invocation, unchanged pairs, and 
+        a different key completing while A remains blocked.
+    T2  Plan A returning a value and sentinel error. Hold an earlier caller after completion, begin 
+        E for the same key, and observe E receive A's exact pair without running its loader.
+            After the held caller returns, a later call starts a fresh loader.
+    T3  Plan empty key/value success, error completion, and fresh loads after both results. Plan 
+        two Groups with the same key and confirm their work is independent.
+    T4  Plan simultaneous distinct supplied loaders for one key and observe only one invocation for 
+        calls that share work. A nonreturning loader has no return bound; another key can finish.
+    T5  Record Group identity, key, call order, selected loader, invocation count, completion, 
+        caller return, and exact pair. Treat the checks as proposed, not executed evidence.

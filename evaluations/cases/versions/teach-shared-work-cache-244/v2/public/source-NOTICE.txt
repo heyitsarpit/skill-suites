@@ -1,0 +1,3 @@
+Upstream excerpt: `golang/groupcache/singleflight/singleflight.go` at revision
+`2c02b8208cf8c02a3e358cb1d9b60950647543fc`. Copyright 2012 Google Inc.; Apache-2.0 terms are in
+`third-party-Apache-2.0-license.txt`. The fictional service code is an authored adaptation.

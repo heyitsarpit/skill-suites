@@ -1,0 +1,130 @@
+{
+  "case_id": "hash-ring-generation-cost-010",
+  "case_version": 2,
+  "case_sha256": "e4d230b5bf0d619cc6217054642cdaacb80b60ae594fbe6a30b6e0568f099cd3",
+  "authored_utc": "2026-10-15T08:04:42+00:00",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1073,
+      "sha256": "32b815f28bb132fb606b9eac56ad483a69d82553e5b567d8a0202fe5a761381a"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 2018,
+      "sha256": "3ac029c95e12b484e279c4719ff739a31a2a3c6707f93fb083047b90ac9aaad2"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1723,
+      "sha256": "0bfd2299ae66625d13ecdf88845d40eae2ac992febc85eef907cef9fb5cb8439"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 3180,
+      "sha256": "9dea7909f4111c6e55080acc03959e4e512e31ca41814ffd4d8c0add763ebe51"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 4517,
+      "sha256": "3d49f761774986455effcb03851f984f1779c5b8c35a9e61c53844d6d482a8c3"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 3793,
+      "sha256": "f246f2d74ddad419cadd93a63145d9678b3cdb94d256eeb4bb5bf44ac4bb1b3e"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 4517,
+      "sha256": "3d49f761774986455effcb03851f984f1779c5b8c35a9e61c53844d6d482a8c3"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1569,
+      "sha256": "a0725a4949a270ed6755a6dc9327a4bb5844cbf11d39f79ecfb3d477d8b898ff"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1720,
+      "sha256": "0b860c17a61c2a035573e75a9f8fad33c768d0b6fcb9ab3b32f376de0919763c"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 4517,
+      "sha256": "3d49f761774986455effcb03851f984f1779c5b8c35a9e61c53844d6d482a8c3"
+    },
+    {
+      "path": "public/source/LICENSE.txt",
+      "bytes": 10273,
+      "sha256": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68"
+    },
+    {
+      "path": "public/source/README.md",
+      "bytes": 358,
+      "sha256": "fb4750025bedc15184c9c409f8bb6a6b0c13589ccb566b2a97e2aca5b82de89d"
+    },
+    {
+      "path": "public/source/consistenthash-excerpt.go",
+      "bytes": 1660,
+      "sha256": "72768553d2280fef9e026d08408ee41fa94e9f1c978a9d65a6269f5336f92289"
+    }
+  ],
+  "method_bindings": [
+    {
+      "path": "skills/design-for-performance/SKILL.md",
+      "sha256": "0df602c3d539c5230cf9dadca1578fa956942ecfbf6ed5cd8de295a56c086299"
+    },
+    {
+      "path": "skills/design-for-performance/references/libraries-kernels.md",
+      "sha256": "c1c2248bf8dacd5b71f6725f9a128f1807ecfc560f4951fe3ced7fdf23f3f937"
+    },
+    {
+      "path": "skills/work-reduction/SKILL.md",
+      "sha256": "37024ea35df63da9a17b04b1908c5ba62c5f158663b3fe308aeca8772f81e374"
+    },
+    {
+      "path": "skills/work-reduction/references/lifecycle.md",
+      "sha256": "09f45f4d4dd392f86240cc31ade5cda8ed44cd0461e6b8a6b44109f5af71aa42"
+    },
+    {
+      "path": "skills/design-for-verification/SKILL.md",
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    },
+    {
+      "path": "skills/code-correctness/SKILL.md",
+      "sha256": "60933549968dd0de6a665918e6b9b01be97ec7da5efaabaff0fffcad43ce7d6f"
+    },
+    {
+      "path": "skills/code-composition/SKILL.md",
+      "sha256": "90bc6a701d5b920eb8b5c4517d13ce3763e84b96c80416b61ff3e582affc35af"
+    },
+    {
+      "path": "skills/benchmark-checklist/SKILL.md",
+      "sha256": "1122db6bc9d25cdc734acd1287df8eb38f1ec9c05067a9622ec1d182ea37ab7f"
+    },
+    {
+      "path": "skills/testing-policy/SKILL.md",
+      "sha256": "f52385ca194ccbeb0e3c219f36e78720d68de84140ba65d23e803969ed661980"
+    },
+    {
+      "path": "skills/keep-intent-aligned/SKILL.md",
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    },
+    {
+      "path": "skills/prototype/SKILL.md",
+      "sha256": "1409846c017011bc112917d069ee6ef30353538e06a856fd23c3d5d609edde63"
+    }
+  ],
+  "source_revision": "2c02b8208cf8c02a3e358cb1d9b60950647543fc",
+  "source_bindings": [
+    {
+      "path": "evaluation-sources/groupcache/consistenthash/consistenthash.go",
+      "sha256": "f63b94797aaccdcda10464ab4d839e44cbaa766b8056ca6457dbe6a55c400137"
+    },
+    {
+      "path": "evaluation-sources/groupcache/LICENSE",
+      "sha256": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68"
+    }
+  ]
+}

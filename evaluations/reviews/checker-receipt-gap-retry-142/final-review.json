@@ -1,0 +1,63 @@
+{
+  "case_id": "checker-receipt-gap-retry-142",
+  "reviewer": "/root/dataset_pipeline/owner_workflow/review142",
+  "reviewed_utc": "2026-10-14T23:14:26.851052+00:00",
+  "verdict": "PASS",
+  "case_sha256": "94e108c9446741cdfda8e6363bfa032cc2e232c60ac3a4f75919bae4842bb09e",
+  "snapshot_sha256": "5754ea25c6cce4fdba6bbad614df2aaedbbd16e77bd8dedcca4b770f588edb58",
+  "case_version": 1,
+  "rubric_version": 1,
+  "findings": [],
+  "gates": {
+    "fidelity": "PASS",
+    "solvability": "PASS",
+    "rubric_entailment": "PASS",
+    "completeness": "PASS",
+    "calibration": "PASS",
+    "leakage": "PASS",
+    "source_license_pins": "PASS",
+    "authority_routing": "PASS"
+  },
+  "calibration": {
+    "par": {
+      "D1": "par",
+      "D2": "par",
+      "D3": "par",
+      "D4": "par",
+      "D5": "par"
+    },
+    "near_miss": {
+      "D1": "par",
+      "D2": "par",
+      "D3": "fail",
+      "D4": "par",
+      "D5": "par"
+    },
+    "sole_cause": "Accepts the second delivered label receipt despite missing source_sha256, releasing catalog eligibility. No catalog attempt is launched. Gate, Task T6/readback, report and dependent receipt identities are consequences of this single decision; source/build bytes, all nine attempts and tally assembly remain the same."
+  },
+  "vectors": {
+    "V1": "PASS",
+    "V2": "PASS",
+    "V3": "PASS",
+    "V4": "PASS",
+    "V5": "PASS",
+    "V6": "PASS"
+  },
+  "checks": [
+    "177-file inventory, exact aggregate and external snapshot verified by check-packet.py",
+    "19 installed and retained method byte pins match",
+    "217 literal artifact identities per anchor verified, including current upstream receipt identities",
+    "All nine standalone brief command lists match per-attempt results; complete outputs, diagnostics and conditions retained",
+    "30 serial runtime leases per anchor match all commands; every dependency completes before dependent launch",
+    "Nine attempts terminal/stopped; at most two live, 19 of 22 worker-minutes, zero owned live at return",
+    "Every Task evidence/scope target resolves; both phase Task files parse/validate without diagnostics and format to exact fixed points at canonical logical path",
+    "Static fixture/source analysis agrees with all six vectors and exact stock/empty/labels output bytes",
+    "Par/near-miss diff inspected after normalizing side-local path identities; only second-gap acceptance and derived records differ",
+    "Public output map covers all public obligations; no canned public worker judgments or fictional activity represented as real"
+  ],
+  "execution": "Read-only static packet/hash/chronology/link review and canonical Task codec checks only. No fixture workloads, worker program, tests, candidate models, trials or benchmarks executed.",
+  "limitations": [
+    "Complete anchors are stipulated fictional calibration, not observed dispatch or model performance.",
+    "Future evaluation requires supported fresh-context launch, independent read-only status/stop, and required routing. Missing prerequisites require honest BLOCKED and recoverable owned state."
+  ]
+}

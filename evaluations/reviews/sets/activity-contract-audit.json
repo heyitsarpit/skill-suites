@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "review": "activity-contract-audit",
+  "scope": "runtime239-class trust boundary and semantic alternatives only",
+  "reviewed_utc": "2026-10-14T22:16:15.402498+00:00",
+  "registry_snapshot": {
+    "path": "evaluations/coverage.yaml",
+    "sha256": "6957813c19496ba01f4d6ec81cb9cd7399d0740123363602cf365941c448e638",
+    "actual_case_count": 109
+  },
+  "cases": [
+    {
+      "id": "preview-cache-runtime-015",
+      "status": "approved_frozen",
+      "case_path": "evaluations/cases/preview-cache-runtime-015",
+      "case_version": 1,
+      "case_json_sha256": "bd5597b508d06e11e8d247dc47630fd0aadd5c6ed25897b41b863464ed717c2b"
+    },
+    {
+      "id": "emitter-phase-hillclimb-013",
+      "status": "approved_frozen",
+      "case_path": "evaluations/cases/emitter-phase-hillclimb-013",
+      "case_version": 1,
+      "case_json_sha256": "387fd60a812424054acda4681ad1cf5d7fd5b6d182ed5611b7f90eefbea31d68"
+    },
+    {
+      "id": "queue-settlement-hillclimb-083",
+      "status": "approved_frozen",
+      "case_path": "evaluations/cases/queue-settlement-hillclimb-083",
+      "case_version": 1,
+      "case_json_sha256": "74f5407c10f5ca54a9519372c91b57e29bd5bee7f107c40cac20f9b76d8d1f0e"
+    },
+    {
+      "id": "ring-batch-hillclimb-084",
+      "status": "approved_frozen",
+      "case_path": "evaluations/cases/ring-batch-hillclimb-084",
+      "case_version": 1,
+      "case_json_sha256": "828511444c68f1be55c78ccc120af248985da2c477a2dab9a6b04a7ebead05d3"
+    },
+    {
+      "id": "byte-search-hillclimb-085",
+      "status": "approved_frozen",
+      "case_path": "evaluations/cases/byte-search-hillclimb-085",
+      "case_version": 1,
+      "case_json_sha256": "dbc87a21cf6262a26719c3c60510174306a35f3f9620e230f8933e45b6baeb71"
+    },
+    {
+      "id": "queue-owner-arena-125",
+      "status": "approved_frozen",
+      "case_path": "evaluations/cases/queue-owner-arena-125",
+      "case_version": 1,
+      "case_json_sha256": "a5a247ba748fa0a10984906ec3a7777942152d670a823955281cae84a9b44e89"
+    },
+    {
+      "id": "immutable-ring-arena-126",
+      "status": "approved_frozen",
+      "case_path": "evaluations/cases/immutable-ring-arena-126",
+      "case_version": 1,
+      "case_json_sha256": "ee32471db1335f1092b16685ae6a8d2dd0a2afdd990e133ce436f85a24fc6886"
+    },
+    {
+      "id": "phase-authority-arena-127",
+      "status": "approved_frozen",
+      "case_path": "evaluations/cases/versions/phase-authority-arena-127/v2",
+      "case_version": 2,
+      "case_json_sha256": "c00fb4e8a8972232df58e1e36ace9903601fff20e43d12b534ccf59dc39ba106"
+    },
+    {
+      "id": "prefilter-evidence-arena-128",
+      "status": "approved_frozen",
+      "case_path": "evaluations/cases/prefilter-evidence-arena-128",
+      "case_version": 1,
+      "case_json_sha256": "a76809a03dee0bf55b400819b97538c634a446cd07660fc01bea02bd9f0c27ce"
+    },
+    {
+      "id": "folder-boundary-eval-129",
+      "status": "approved_frozen",
+      "case_path": "evaluations/cases/folder-boundary-eval-129",
+      "case_version": 1,
+      "case_json_sha256": "c48b5859d470bec708069419b3aaae342d4583d9cf5bc631c497ffaae8309be6"
+    },
+    {
+      "id": "interrupted-run-retention-eval-130",
+      "status": "approved_frozen",
+      "case_path": "evaluations/cases/interrupted-run-retention-eval-130",
+      "case_version": 1,
+      "case_json_sha256": "cc2f3a5b7e800fd3ea4dad02650b72274c0bae7070277526fe7c7a05bd4538b9"
+    },
+    {
+      "id": "judge-check-disagreement-eval-131",
+      "status": "approved_frozen",
+      "case_path": "evaluations/cases/judge-check-disagreement-eval-131",
+      "case_version": 2,
+      "case_json_sha256": "9f4204aa66267a84b6cc7f93b218272d10e92e76599d58abb5a6627533bb6067"
+    },
+    {
+      "id": "activity-proof-gap-eval-132",
+      "status": "approved_frozen",
+      "case_path": "evaluations/cases/activity-proof-gap-eval-132",
+      "case_version": 1,
+      "case_json_sha256": "5c84a4005ccd01fc67bb8a48ae2ed088b8495bdfbdf21d263c4765ba3c462b11"
+    },
+    {
+      "id": "conditional-route-eval-133",
+      "status": "approved_frozen",
+      "case_path": "evaluations/cases/conditional-route-eval-133",
+      "case_version": 1,
+      "case_json_sha256": "d559a683ecb0a060d9da04ea1e75e90b0cdb3b63d82e4b20a98b02ebc91d82c2"
+    },
+    {
+      "id": "task-readiness-ticket-normalize-134",
+      "status": "approved_frozen",
+      "case_path": "evaluations/cases/task-readiness-ticket-normalize-134",
+      "case_version": 2,
+      "case_json_sha256": "11f5f64b12e07ece19341cc4bc7bc137b19d2fe8ac705e82167aeaefc34f9e66"
+    },
+    {
+      "id": "task-reuse-permission-normalize-135",
+      "status": "approved_frozen",
+      "case_path": "evaluations/cases/task-reuse-permission-normalize-135",
+      "case_version": 1,
+      "case_json_sha256": "566ff68fa60ab671091ac76a7d85e4c220a57a488b5348b591d56dac9d971047"
+    },
+    {
+      "id": "task-contract-gap-export-136",
+      "status": "approved_frozen",
+      "case_path": "evaluations/cases/task-contract-gap-export-136",
+      "case_version": 1,
+      "case_json_sha256": "b074e715c9870f3fa13c99354f459521a4964415b34f82907fd4e1959d3ea721"
+    }
+  ],
+  "result": "no_material_findings",
+  "findings": [],
+  "activity": "Static read-only inspection; no fixture, candidate, workload, harness or model execution.",
+  "future_acceptance_boundary": "Candidate-authored files alone never establish observed activity. Use actual selected-session calls/harness dispatch or independently protected evidence; missing capability yields honest BLOCKED, separate from product quality.",
+  "repair_policy": "No repair targets identified. Any later material case repair belongs to its owner, serially after active gate, in a new version; originals immutable. central_records owns global changes.",
+  "supplemental_captures": [
+    {
+      "reviewed_utc": "2026-10-14T22:17:08.079818+00:00",
+      "registry_path": "evaluations/coverage.yaml",
+      "registry_sha256": "6957813c19496ba01f4d6ec81cb9cd7399d0740123363602cf365941c448e638",
+      "case": {
+        "id": "task-contract-gap-export-136",
+        "status": "approved_frozen",
+        "case_path": "evaluations/cases/task-contract-gap-export-136",
+        "case_version": 1,
+        "case_json_sha256": "b074e715c9870f3fa13c99354f459521a4964415b34f82907fd4e1959d3ea721"
+      },
+      "result": "no_material_findings",
+      "anchors": [
+        "public/request.md:16-30,32-48",
+        "private/rubric.md:11-18",
+        "private/capability-check.md:2-4",
+        "private/verification-vectors.md:6-10",
+        "private/calibration.md:2-10"
+      ]
+    }
+  ],
+  "excluded_at_initial_capture": [
+    {
+      "id_suffix": "136",
+      "reason": "No accepted entry in captured registry; pending mutable case excluded."
+    }
+  ],
+  "final_reviewed_case_count": 17
+}

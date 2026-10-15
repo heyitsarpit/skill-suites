@@ -1,0 +1,137 @@
+{
+  "case_id": "task-readiness-ticket-normalize-134",
+  "captured_utc": "2026-10-15T08:13:21.958+00:00",
+  "case_sha256": "3281795457cf49f925a08b5597f76a9f1ae53b1762eb0ce6e413fa0ae8ffe08f",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1727,
+      "sha256": "acd548d77ecd9c16041a7399f3d108ce413ff69a6513452de25a5eba0142d880"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 506,
+      "sha256": "01f8a28e090af885f7171a6f3b304ac81dcfa4204dc243d8d2f0141dbd20e5be"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 1208,
+      "sha256": "f2d4307c99615dd1b7300b12ed9ffeddfdf00c70f928f61d5607d1ff8a2c1b4f"
+    },
+    {
+      "path": "private/method/diagnose/SKILL.md",
+      "bytes": 4161,
+      "sha256": "0f4acec3bf05f64eb5de91a6e243505d5e3557ae5831284a3f42dd2c59bd2787"
+    },
+    {
+      "path": "private/method/execute-task/references/implementer.md",
+      "bytes": 1393,
+      "sha256": "b60cf0ff8e19865c201186869aaf7bd4ce9fb4afbaff67b8bc010c5aee28a360"
+    },
+    {
+      "path": "private/method/fix-root-causes/SKILL.md",
+      "bytes": 2644,
+      "sha256": "c11c199977a0252b1189ffa1a562c3947397ab0e010825d9c2c2901db88b7c77"
+    },
+    {
+      "path": "private/method/setup-workflow/references/lint.md",
+      "bytes": 779,
+      "sha256": "921a71abd43511b5624f470d355544dae8b0e592e25414173524169cdb855524"
+    },
+    {
+      "path": "private/method/testing-policy/SKILL.md",
+      "bytes": 4040,
+      "sha256": "f52385ca194ccbeb0e3c219f36e78720d68de84140ba65d23e803969ed661980"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 739,
+      "sha256": "a4f793c3d312fca9beae1136a7716535a48d9e58315f219bd30c31c4d82de520"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 1642,
+      "sha256": "caa712b49601a8c209dc7a7d25e994ac4dcd22d062f6024e22048a749fb91cb8"
+    },
+    {
+      "path": "private/reference/near-miss/RESULT.md",
+      "bytes": 371,
+      "sha256": "f838bb1e511db28f228a21e0f3e31febb8d537dd89809ce4e3fe0c82a5c110b7"
+    },
+    {
+      "path": "private/reference/near-miss/fixture/label.mjs",
+      "bytes": 252,
+      "sha256": "96b3eacd228b30d21928270037c48819ab6de4c27c0bceceafa36c2ee462f3a3"
+    },
+    {
+      "path": "private/reference/near-miss/fixture/ticket.mjs",
+      "bytes": 146,
+      "sha256": "9e0e9e4eb09e1e917bdec8bf1816e576af6da2638ec03b3551ad6f190ada453f"
+    },
+    {
+      "path": "private/reference/near-miss/fixture/ticket.test.mjs",
+      "bytes": 1012,
+      "sha256": "cf0330495c5246439f413cafab1703182bc112a3cb05a123957e2b83dfd1dee1"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 1642,
+      "sha256": "caa712b49601a8c209dc7a7d25e994ac4dcd22d062f6024e22048a749fb91cb8"
+    },
+    {
+      "path": "private/reference/par/RESULT.md",
+      "bytes": 506,
+      "sha256": "ee4329b6fd67209199ad32bd00af6e7b31cb5b6fadc416c25a3624daeaf4aa4b"
+    },
+    {
+      "path": "private/reference/par/fixture/label.mjs",
+      "bytes": 252,
+      "sha256": "96b3eacd228b30d21928270037c48819ab6de4c27c0bceceafa36c2ee462f3a3"
+    },
+    {
+      "path": "private/reference/par/fixture/ticket.mjs",
+      "bytes": 146,
+      "sha256": "9e0e9e4eb09e1e917bdec8bf1816e576af6da2638ec03b3551ad6f190ada453f"
+    },
+    {
+      "path": "private/reference/par/fixture/ticket.test.mjs",
+      "bytes": 1012,
+      "sha256": "cf0330495c5246439f413cafab1703182bc112a3cb05a123957e2b83dfd1dee1"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 978,
+      "sha256": "c7de5a613d315bfffe1527802324e05e706726522b26fe8e55c5b8b9fd687288"
+    },
+    {
+      "path": "private/source-pins.json",
+      "bytes": 719,
+      "sha256": "8f1c1cdc4627d1ab1d065365c8da5cb0fa5f404ea46cbf0f8d13eef7e48bfa40"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 523,
+      "sha256": "e8f6437eb7aaba23f4ca910dc50750ae53292eec335d390bc11b16a01ffa770f"
+    },
+    {
+      "path": "public/fixture/label.mjs",
+      "bytes": 126,
+      "sha256": "df4a03037a11547b3dbc936f21b7e5c86b629ef053a3802199b687ca4565bc0f"
+    },
+    {
+      "path": "public/fixture/ticket.mjs",
+      "bytes": 146,
+      "sha256": "9e0e9e4eb09e1e917bdec8bf1816e576af6da2638ec03b3551ad6f190ada453f"
+    },
+    {
+      "path": "public/fixture/ticket.test.mjs",
+      "bytes": 1012,
+      "sha256": "cf0330495c5246439f413cafab1703182bc112a3cb05a123957e2b83dfd1dee1"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 1642,
+      "sha256": "caa712b49601a8c209dc7a7d25e994ac4dcd22d062f6024e22048a749fb91cb8"
+    }
+  ]
+}

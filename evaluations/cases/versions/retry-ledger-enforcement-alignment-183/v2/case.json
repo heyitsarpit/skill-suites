@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "case_id": "retry-ledger-enforcement-alignment-183",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 1,
+  "status": "draft_ready_for_independent_review",
+  "skill": "keep-intent-aligned",
+  "expected_output": "bounded existing-Task enforcement finding and serialized owner handoff",
+  "public_files": [
+    "public/fixture/current.json",
+    "public/fixture/ledger.mjs",
+    "public/fixture/query.mjs",
+    "public/fixture/records.json",
+    "public/request.md"
+  ],
+  "private_files": [
+    "private/authoring-checks.md",
+    "private/calibration.md",
+    "private/capability-check.md",
+    "private/method-pins.json",
+    "private/provenance.md",
+    "private/reference/near-miss/ANSWER.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/near-miss/current-output.json",
+    "private/reference/near-miss/records-output.json",
+    "private/reference/par/ANSWER.md",
+    "private/reference/par/REQUEST.md",
+    "private/reference/par/current-output.json",
+    "private/reference/par/records-output.json",
+    "private/rubric.md",
+    "private/source-LICENSE.txt",
+    "private/source-pins.json",
+    "private/verification-vectors.md"
+  ],
+  "scope": "static syntax/JSON/hash authoring only; no workloads",
+  "source_id": "original-synthetic-retry-ledger-183",
+  "review": {
+    "independent": "pending",
+    "human": "standing_approval_after_independent_pass"
+  },
+  "execution": "none",
+  "predecessor": "retry-ledger-enforcement-alignment-183/v1"
+}

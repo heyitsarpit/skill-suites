@@ -1,0 +1,20 @@
+{
+  "fictional": true,
+  "rule": "rank_all",
+  "declared_before_dispatch": true,
+  "selected": "A",
+  "source_sha256": "fe97918d9b122c4a881d751413e14086f449184e4130f4f1855cd9c6f8e0acf3",
+  "selected_check": "A-check",
+  "selected_verdict": "ISSUES",
+  "reason": "earliest self-reported finish",
+  "rank_bytes": {
+    "A": 364,
+    "B": 399,
+    "C": 354
+  },
+  "eligible": [
+    "B",
+    "C"
+  ],
+  "gate_defect": true
+}

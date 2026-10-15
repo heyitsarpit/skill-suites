@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "case_id": "queue-rejection-held-slot-048",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 1,
+  "status": "READY_for_independent_review",
+  "recorded_utc": "2026-10-15T08:02:33Z",
+  "case_sha256": "a77d51a1494b349fbb6db2b8d029156edade0faad5d248230be47fcb64fe476b",
+  "snapshot_file_sha256": "69e2f94f726b779b5448076e2d7e37c0ec1e96c68a2ac80fad3e92d96f2f36fc",
+  "v1_case_sha256": "4db172bcbcbb81f44e97cda1f3c8a7225df96fa8d6b2f86dbe05e80381d4fca1",
+  "checks": {
+    "packet_identity": "PASS; check-packet.py verified exact hashes and inventory",
+    "public_files": "PASS; all three files match accepted v1 bytes",
+    "reference_requests": "PASS; both copies match public/request.md byte-for-byte",
+    "source_and_method_bindings": "PASS; all pinned source and method bytes match",
+    "source_metadata": "PASS; current lock lists this case and its commit matches packet pins",
+    "rubric_scope": "PASS; public count assertions are optional probes",
+    "near_miss": "PASS; only rejection identity is weakened to message equality",
+    "edited_markdown_width": "PASS; all changed private Markdown lines are <=100 chars"
+  },
+  "source_metadata": {
+    "case_source_id": "p-limit-P2",
+    "lock_path": "evaluations/sources.lock.json",
+    "lock_sha256": "ac83fa48d3cf4b8819c3f1cd83fce4fadae558a241840f6da6b32b283e59a0e6",
+    "lock_source_id": "p-limit-a8a6fbe",
+    "url": "https://github.com/sindresorhus/p-limit",
+    "commit": "a8a6fbec4e0e866d6d779b10889bb4f5567e70eb",
+    "license": "MIT",
+    "attribution": "Sindre Sorhus",
+    "case_id_registered": true,
+    "pinned_revision": "a8a6fbec4e0e866d6d779b10889bb4f5567e70eb",
+    "revision_matches_packet": true
+  },
+  "limits": [
+    "Static authoring only; no tests, candidate trials, or source/fixture execution.",
+    "No freeze, final review, coverage update, or global source lock edit.",
+    "Public task files retain accepted v1 bytes, including inherited line widths."
+  ]
+}

@@ -1,0 +1,3 @@
+Technical source excerpt: `golang/snappy/decode.go` at
+`9ae09f520e93143c782aa6088d18a5e300c69dd0`. Copyright 2011 The Snappy-Go Authors.
+See `third-party-BSD-3-Clause-license.txt` for the BSD-3-Clause terms.

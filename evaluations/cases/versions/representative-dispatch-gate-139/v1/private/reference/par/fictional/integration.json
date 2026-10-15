@@ -1,0 +1,14 @@
+{
+  "fictional": true,
+  "base": "input-hashes.json",
+  "strategy": "copy current independently passing disjoint modules",
+  "inputs": {
+    "title.mjs": "df498f7050fae802c0478f7772f3c0a864c506941ef1c06df536d0c96b1c59a4",
+    "audio.mjs": "fe0bc41d01faae90e52e7adb7e3b5345f7ff632870a99f6d6a499edc51cec8e4",
+    "rooms.mjs": "57265d80734df486c5c1e4e70a75a21a4a578f349df738349dd6ab62359589f0"
+  },
+  "output": "b45f537d7012eb02cc84bfa2cea9749e41b3e28679919c386729d93d872a5b1c",
+  "command": "node /tmp/museum139/out/integration/compiler.mjs /tmp/museum139/out/integration/seed.json /tmp/museum139/out/integration/manifest.json",
+  "exit": 0,
+  "conflicts": []
+}

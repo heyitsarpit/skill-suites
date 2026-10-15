@@ -1,0 +1,16 @@
+{
+  "source_id": "Q1",
+  "canonical_source_id": "quick-lru",
+  "revision": "a2190ebdf8e455b95a7138803d274ff5ed57ebcd",
+  "license": "MIT",
+  "bindings": [
+    {
+      "path": "evaluation-sources/quick-lru/index.js",
+      "sha256": "500faa18fec161f8a4bbf89db83f4f6cc045b8e91ecb17a5214df7100522d7dd"
+    },
+    {
+      "path": "evaluation-sources/quick-lru/license",
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    }
+  ]
+}

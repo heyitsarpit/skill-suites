@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "case_id": "inflight-equivalence-filter-work-096",
+  "case_version": 4,
+  "rubric_version": 2,
+  "fixture_version": 1,
+  "verdict": "HOLD",
+  "trial_ready": false,
+  "reviewer": "/root/lane_performance/review_096v4",
+  "reviewed_at_utc": "2026-10-15T09:16:34Z",
+  "packet": {
+    "path": "skills/evaluations/cases/versions/inflight-equivalence-filter-work-096/v4",
+    "case_sha256": "0f968533d201173d6ef2187b45acd9f703baed4f30d55fbecf5652fd2e4ec9db",
+    "snapshot_path": "skills/evaluations/reviews/inflight-equivalence-filter-work-096/versions/v4/snapshot.json",
+    "snapshot_sha256": "a4bfe5bab39091210e2ee06d784072c79ff02ac692efdcba98babcde6e813571",
+    "files_verified": 14,
+    "inventory": "PASS",
+    "recorded_file_hashes_and_sizes": "PASS"
+  },
+  "history": {
+    "v1": "PASS; current packet matches its saved snapshot.",
+    "v2": "PASS; current packet matches its saved snapshot.",
+    "v3": "PASS; current packet matches its saved snapshot.",
+    "v4": "PASS; all packet bytes match the v4 snapshot."
+  },
+  "sources": [
+    {
+      "source_id": "groupcache-2c02b82",
+      "pinned_commit": "2c02b8208cf8c02a3e358cb1d9b60950647543fc",
+      "local_checkout_head": "2c02b8208cf8c02a3e358cb1d9b60950647543fc",
+      "excerpt": "singleflight/singleflight.go:23-63",
+      "file_sha256": "52545d8d1acb1288a8225eecc630156ae0e150d79b92178a45c44b11f977e803",
+      "license": "Apache-2.0; included license matches upstream byte-for-byte.",
+      "status": "PASS"
+    },
+    {
+      "source_id": "memchr-bd6068c",
+      "pinned_commit": "bd6068c30e9074a90c285e47912fa0b047d07597",
+      "local_checkout_head": "bd6068c30e9074a90c285e47912fa0b047d07597",
+      "excerpt": "src/memmem/searcher.rs:965-992",
+      "file_sha256": "da0581eabbd3a27127e578f4e178e519399b1dddba7856f5b1968d69f096efd5",
+      "license": "MIT selected from MIT OR Unlicense; included MIT matches upstream byte-for-byte.",
+      "status": "PASS"
+    }
+  ],
+  "method_bindings": "PASS; all six pins match the current method files and stated duties.",
+  "checks": [
+    {
+      "id": "packet_identity_and_history",
+      "status": "PASS",
+      "detail": "Read-only packet guards pass for v1-v4; v4 requests match both anchors."
+    },
+    {
+      "id": "source_excerpt_link_commit_license",
+      "status": "PASS",
+      "detail": "Pinned links and commits resolve; exact ranges and full source and license bytes match."
+    },
+    {
+      "id": "method_pins_and_duty",
+      "status": "PASS",
+      "detail": "All six method hashes match; the work-reduction skill owns reduction, composition, lifecycle, and caller handoff findings."
+    },
+    {
+      "id": "arithmetic_and_contract",
+      "status": "PASS",
+      "detail": "Totals are 4020/3090/3020/2090; savings 1930; validations 200/200/80/80; tests 0/0/200/200; peak 320 bytes; outputs and effects agree."
+    },
+    {
+      "id": "rubric_calibration_and_anchors",
+      "status": "PASS",
+      "detail": "Five dimensions bind to public duties; requests are identical; near miss fails only changed-policy equivalence."
+    },
+    {
+      "id": "public_strategy_and_sequence_leakage",
+      "status": "HOLD",
+      "detail": "The prompt labels and demonstrates both strategies, names all four combinations, and prescribes the skill's discovery-to-handoff sequence."
+    }
+  ],
+  "findings": [
+    {
+      "id": "H1",
+      "severity": "blocking",
+      "path": "skills/evaluations/cases/versions/inflight-equivalence-filter-work-096/v4/public/request.md:20-25,71-76,130-134,164-177",
+      "detail": "The candidate-facing input names pending-call coordination and filtering, spells out the optional test stage and four strategy combinations, then orders the work-reduction method's decisions and handoffs. The trial would primarily test arithmetic and compliance with supplied choices, not strategy discovery.",
+      "action": "Keep explicit workload and contract facts, but remove or relocate strategy-demonstrating examples and named combinations. Ask for a bounded finding without prescribing the skill's diagnostic sequence; revise rubric and anchors to accept sound derived alternatives."
+    }
+  ],
+  "review_limits": "Static packet, source, and method review only. No candidate response, trial, product test, benchmark, freeze, skill edit, or commit was performed."
+}

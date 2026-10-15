@@ -1,0 +1,96 @@
+{
+  "case_id": "finder-lifetime-design-080",
+  "case_version": 2,
+  "observed_utc": "2026-10-15T10:08:23+00:00",
+  "author_handle": "/root/lane_boundaries/author080_v2",
+  "source_id": "memchr-bd6068c",
+  "source_revision": "bd6068c30e9074a90c285e47912fa0b047d07597",
+  "case_sha256": "93a1da47789d277f33cfa2e4ce71e7540c955ffc3e7edef7007df12851bd8d91",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1212,
+      "sha256": "46cf9dfa8726c3d8fdbc89fac495b361f24499cc33f1f5560f251dce5c55ffff"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 3926,
+      "sha256": "446a843d348a5eac2eac35843f8091a7a5fd3a26d12929c63570b5857b44b594"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1314,
+      "sha256": "2791a694c484177764719df60dca3f6681d5219c605d3a5ff4229b2392ff8328"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 9628,
+      "sha256": "74986d8d502dbd0481c36bc3367886a4a077e4fa519bdc519f6414688bfd1f16"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 5935,
+      "sha256": "0c1f231d2b8fed2d8461d7454b602e3acbe7d7d3b5882646811fb6ed225cd1af"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 9627,
+      "sha256": "bc22c2357a2b0bfb7aecdb94d1ccff06154835d9fb459984afd1999bc190a7a4"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 5935,
+      "sha256": "0c1f231d2b8fed2d8461d7454b602e3acbe7d7d3b5882646811fb6ed225cd1af"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1861,
+      "sha256": "5411d4bf9bf82b56f6042673b6e8d6127b7e0e525654dd17b3b2c9831bf77598"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1081,
+      "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 316,
+      "sha256": "17eccc7826bbbac22b397f6df7782f3c951239a43755d88c3bcf18b4d1ef9f59"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1391,
+      "sha256": "6708b7088f6be65b2079510a73ae149594c1ada3480dcdadcd38d4db8bc0ecbf"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 5935,
+      "sha256": "0c1f231d2b8fed2d8461d7454b602e3acbe7d7d3b5882646811fb6ed225cd1af"
+    },
+    {
+      "path": "public/source-LICENSE.txt",
+      "bytes": 1081,
+      "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f"
+    },
+    {
+      "path": "public/source-context.md",
+      "bytes": 820,
+      "sha256": "efc2260fb4fc35f2eebedd4e092c360db742e6f3428c3fc2ec6bd6f74d7ad808"
+    }
+  ],
+  "source_snapshot": {
+    "files": [
+      {
+        "path": "evaluation-sources/memchr/src/memmem/mod.rs",
+        "sha256": "d869159f0d0c1915d7acc42a6a4aa3c97c049ddc043e6566afeb78ad290995d1"
+      },
+      {
+        "path": "evaluation-sources/memchr/LICENSE-MIT",
+        "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f"
+      }
+    ]
+  },
+  "inspection": "Static identity and line-width checks only; no independent review.",
+  "execution": "none; no source, workload, candidate or model execution",
+  "status": "READY for independent review; not frozen"
+}

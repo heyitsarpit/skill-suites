@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "yocto-queue": "1.2.1"
+  }
+}

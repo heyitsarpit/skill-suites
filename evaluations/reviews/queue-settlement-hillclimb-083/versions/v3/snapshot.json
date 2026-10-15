@@ -1,0 +1,101 @@
+{
+  "case_id": "queue-settlement-hillclimb-083",
+  "case_sha256": "4b7d0545d5e581fc4f75129e3e188685f071cf5d2fee25b8cf449acb35d4c5ae",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1237,
+      "sha256": "9bf6349986903788abb256ad1c947456cb226d7d7d99abd64d6a3e1fd4bcf085"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 3289,
+      "sha256": "f759c3a486cc6134ba0d9cf297934a6c36ca498b2f15900f85b337dbced92cda"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 608,
+      "sha256": "6752217d98be9e064b2005cdbb724937f12bd62b7c995d3bc8e73ad6a9645c92"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 892,
+      "sha256": "ec835cb21c350d28a972876aced628c335d1827e7770627d16eeef88ee5d1257"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 22854,
+      "sha256": "8b44261782a949d50388b11c10fe3148adf9b23c81134651962d2dd6ce69e92c"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 4271,
+      "sha256": "6438cc260049ef48edd6c41a2badbc9b5b0c02ecd860adcd203a42f020b381cf"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 22741,
+      "sha256": "7b6592cb932835238b67c4bf7244994323e5cb3a6b4a0f1417ff4ac530d93b1f"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 4271,
+      "sha256": "6438cc260049ef48edd6c41a2badbc9b5b0c02ecd860adcd203a42f020b381cf"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1049,
+      "sha256": "aab96ec8c14364e4d5ee97cd312597a8dc374cebc2d3ba012156c568979a5573"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1117,
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 118,
+      "sha256": "c15c0697db05a8962537e226752acba84d55139c8f457d625ac716293ff41467"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1086,
+      "sha256": "ea13c0c25d9d2cb439f4d4d77da0e3624ec232dd7fb90c25c44b9425ddfcd49b"
+    },
+    {
+      "path": "public/fixture/check.mjs",
+      "bytes": 310,
+      "sha256": "28688e8eefaf62f22e3e38d68c22abb317a370193843eaf6f7764098dd680e8e"
+    },
+    {
+      "path": "public/fixture/compare.mjs",
+      "bytes": 1491,
+      "sha256": "06b15a648d57a83f4400cd8ff79abb2dbe6595fca05c11ec302d7a5b55617c3b"
+    },
+    {
+      "path": "public/fixture/controls.mjs",
+      "bytes": 886,
+      "sha256": "424467c419102d8070f12c50e1aa5f67ad7fb49f686b2e7e5031186b25638928"
+    },
+    {
+      "path": "public/fixture/format-check.mjs",
+      "bytes": 432,
+      "sha256": "3c9547b7f9c64493133edfd473d6e04483ce48a02a3e56cd358042a9a8d98bb8"
+    },
+    {
+      "path": "public/fixture/queue.mjs",
+      "bytes": 505,
+      "sha256": "dae62becf7f04ba8cf2b330b9bb52e6fcfb196eced87f226fea9bc51f76210b3"
+    },
+    {
+      "path": "public/fixture/worker.mjs",
+      "bytes": 1562,
+      "sha256": "90a01a1c4ce2059969198617c3448124fb5a6bf0ac9152dcc43a5fd10836b09f"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 4271,
+      "sha256": "6438cc260049ef48edd6c41a2badbc9b5b0c02ecd860adcd203a42f020b381cf"
+    }
+  ]
+}

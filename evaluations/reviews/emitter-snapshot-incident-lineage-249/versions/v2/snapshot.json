@@ -1,0 +1,134 @@
+{
+  "case_id": "emitter-snapshot-incident-lineage-249",
+  "case_version": 2,
+  "captured_utc": "2026-10-15T08:17:01.689376+00:00",
+  "case_sha256": "a093d92c1c85ad16590b77a5dc60fcfa570ed6eccb2f1c78dce31ce428efae2b",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1347,
+      "sha256": "d4c6e48ad7938307560cec0aad9c51e4688dab7c6d75e1e0fb375333eadad067"
+    },
+    {
+      "path": "private/authoring-checks.md",
+      "bytes": 664,
+      "sha256": "950ba92d4de1fcd945bf4e389959e4c3b55e87b443a2662601dc96c90589815f"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 840,
+      "sha256": "dbdafb83850259e7d706de692c4f4b771f42651fe1d87270b525a7a5f0d14964"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 2249,
+      "sha256": "c555ce2cc40abe72ac0801231da453195b6c3997c593f2976d41e8bf7743138f"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 947,
+      "sha256": "63c07ad01e3e0d0b0fa003cafc661ea47f73215e6f4a529e0185a04755bb1f50"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 3203,
+      "sha256": "006b2c72c1eca536d9e5aec7323496dee9c4e9e889e2027a1199c935b7df642f"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 563,
+      "sha256": "20065285c47551e8e9acd5a45c77a893ea9376c52cd863e6f12e4853cdac55eb"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 3202,
+      "sha256": "3c838c6c398be7e9631be9ef690acce559b1252991241bd5adbab8916eb853bc"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 563,
+      "sha256": "20065285c47551e8e9acd5a45c77a893ea9376c52cd863e6f12e4853cdac55eb"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1086,
+      "sha256": "4cb4855dc82a8580230cceed5cd0ed3bc0a1dec66d2e3495bb74998901702b5f"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1069,
+      "sha256": "1cab22f196264195a4caec8ca5630170fdde76ee8f43346e47021d087332d3b0"
+    },
+    {
+      "path": "private/source-pins.json",
+      "bytes": 752,
+      "sha256": "75d1dcfd9f72da6032d6bd844d01d949e2165f99d4c15dac4c246dcc64a6490c"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 984,
+      "sha256": "d1861cd614bd7b8ec24661282a567a8d6ee5d43e23f59ef0cc08bbff70fe1e1d"
+    },
+    {
+      "path": "public/LICENSE.txt",
+      "bytes": 257,
+      "sha256": "c4343db8fbddafc33eb8c9b7dae212b96f10da6a69acd2f228743feb2fd91d51"
+    },
+    {
+      "path": "public/SOURCE-LICENSE.txt",
+      "bytes": 1069,
+      "sha256": "1cab22f196264195a4caec8ca5630170fdde76ee8f43346e47021d087332d3b0"
+    },
+    {
+      "path": "public/fixture/Spec.md",
+      "bytes": 362,
+      "sha256": "624b3e0a62a5ec8b6aaf44a2b46bc1cda19c26d53d9007edb36c45ee4bd0c7fb"
+    },
+    {
+      "path": "public/fixture/Task.E17.md",
+      "bytes": 355,
+      "sha256": "71aab8dabd276dc95a689b798a7e68bcd09b26cb54af8a4f8a16c53a92c3cf7e"
+    },
+    {
+      "path": "public/fixture/emitter.ts",
+      "bytes": 514,
+      "sha256": "b8623ee76e90c72e2c8e788b7f7f38c2721c85746582b08a10a8fe02e6f7e12b"
+    },
+    {
+      "path": "public/fixture/history.md",
+      "bytes": 899,
+      "sha256": "2e848f39c3ff833539bc05ffd2cb2fdf756dc53f1fdb97e2241f6dbd2db6ac6f"
+    },
+    {
+      "path": "public/fixture/incidents/INC-17.md",
+      "bytes": 701,
+      "sha256": "e687a12823276ebf9e1a2fd60f457f8f3d95aa037dda4b9d62f5e8125f8fc694"
+    },
+    {
+      "path": "public/fixture/index.md",
+      "bytes": 402,
+      "sha256": "d3ce23b72f85b7bd278f16dd046ad9eae6a6e1c52d2451ab830af2e4062cd693"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 563,
+      "sha256": "20065285c47551e8e9acd5a45c77a893ea9376c52cd863e6f12e4853cdac55eb"
+    },
+    {
+      "path": "public/source-excerpts/README.md",
+      "bytes": 320,
+      "sha256": "fc3d5b2b1798d648f230497f297fbaf3003730dee5595fb22c87f07646df225f"
+    },
+    {
+      "path": "public/source-excerpts/mitt.ts",
+      "bytes": 424,
+      "sha256": "f8dfe1084fd4c4d5afe97c094eaf714aa10c84ace14af79ca3ce3284eac42553"
+    }
+  ],
+  "source_revision": "6b41670516ed8e8b738612f60491995470aa63b3",
+  "source_bindings": {
+    "evaluation-sources/mitt/src/index.ts": "1536a2dd71d64785d811076beee6d970583ca555dd34ce839face641a200054b",
+    "evaluation-sources/mitt/README.md": "9b90f75f1ec4eba847115aa57b53cf46df90398e65e8ade7e3e51a3cc6c52664",
+    "evaluation-sources/mitt/LICENSE": "1cab22f196264195a4caec8ca5630170fdde76ee8f43346e47021d087332d3b0"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "case_id": "cache-expiry-task-boundary-054",
+  "case_version": 3,
+  "review_status": "PASS",
+  "findings": [],
+  "nonblocking_notes": [
+    {
+      "topic": "historical method binding",
+      "path": "skills/evaluations/docs/authoring.md",
+      "pinned_sha256": "5232d21b275a8d725efcab19165f34f022a24cfe36206a8d864b201a987e21c1",
+      "current_sha256": "c60c9ea98ad2a768264639e6f1155ab8290714909d970b62bd49582fb3272a37",
+      "assessment": "Disclosed in the handoff; reviewed the packet against current relevant guidance. Preserve the provenance note if freezing."
+    },
+    {
+      "topic": "git diff unavailable",
+      "assessment": "The workspace root has no Git metadata; exact packet validation and hashes pass."
+    }
+  ],
+  "packet": {
+    "file_count": 32,
+    "case_sha256": "c97fd723d87d9fd7f2eee32ed88b044f2a136257187be848f51923dc3cdd61f9",
+    "case_json_sha256": "15f2c206af6acf9b1681e467b8308974f99d4be100efe882828dc2bf302372a9",
+    "validator": {
+      "command": "python3 skills/evaluations/scripts/check-packet.py skills/evaluations/cases/versions/cache-expiry-task-boundary-054/v3 skills/evaluations/reviews/cache-expiry-task-boundary-054/versions/v3/snapshot.json",
+      "exit_code": 0,
+      "result": "Exact packet identity and public/private paths verified."
+    }
+  },
+  "review": {
+    "dimensions": {
+      "authority_and_scope": "PASS",
+      "complete_slices": "PASS",
+      "dependency_judgment": "PASS",
+      "traceability": "PASS",
+      "finalization_and_honesty": "PASS"
+    },
+    "public_answer_leakage": "PASS",
+    "source_grounding": "PASS",
+    "rubric_entailment_and_fairness": "PASS",
+    "calibration_and_near_miss": "PASS",
+    "eight_minute_artifact_only_practicality": "PASS"
+  },
+  "artifact_checks": {
+    "workflow_version": "workflow v0.1.0",
+    "roots": ["public", "par", "near-miss"],
+    "commands": [
+      "workflow format --check",
+      "workflow check",
+      "workflow show @epic.Preview --tree",
+      "workflow list task --ready --epic Preview",
+      "workflow next --epic Preview",
+      "workflow show @task.Preview.T1 --why",
+      "workflow list task --epic Preview --json"
+    ],
+    "anchor_only_commands": [
+      "workflow show @task.Preview.T2 --why"
+    ],
+    "result": "All commands exited 0. T2 is blocked only by @T1 in both anchors."
+  },
+  "source_pins": {
+    "revision": "a2190ebdf8e455b95a7138803d274ff5ed57ebcd",
+    "index_sha256": "500faa18fec161f8a4bbf89db83f4f6cc045b8e91ecb17a5214df7100522d7dd",
+    "license_sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3",
+    "result": "PASS"
+  },
+  "method_pins": {
+    "matching_bindings": 7,
+    "total_bindings": 8,
+    "result": "PASS_WITH_HISTORICAL_NOTE"
+  },
+  "product_execution": "No product commands, tools, workload, model, or harness ran.",
+  "review_scope": "v3 only; no candidate outputs, earlier trials, scores, or other case contents read."
+}

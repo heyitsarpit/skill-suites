@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "case_id": "finder-prefilter-composition-work-097",
+  "case_version": 3,
+  "rubric_version": 3,
+  "verdict": "HOLD",
+  "reviewer": "/root/lane_performance/review_097v3",
+  "reviewed_at_utc": "2026-10-15T09:03:55Z",
+  "packet": {
+    "path": "skills/evaluations/cases/versions/finder-prefilter-composition-work-097/v3",
+    "case_sha256": "d560be03f08482261bb5599537b4e7cc56b620d6daf67246370b8ede916cb3d3",
+    "snapshot_path": "skills/evaluations/reviews/finder-prefilter-composition-work-097/versions/v3/snapshot.json",
+    "snapshot_sha256": "69ab5c0c1dc5cbd45a3aa3914d917e3fa19c463198cd74400028b72859ff1867",
+    "exact_snapshot_guard": "PASS"
+  },
+  "source": {
+    "source_id": "memchr-bd6068c",
+    "pinned_commit": "bd6068c30e9074a90c285e47912fa0b047d07597",
+    "registry_and_local_head": "PASS",
+    "excerpt_and_source_hash": "PASS",
+    "license_copies": "PASS",
+    "method_pins": "PASS"
+  },
+  "checks": [
+    {
+      "id": "packet_identity",
+      "status": "PASS",
+      "detail": "Exact inventory, per-file hashes, aggregate, and byte-identical requests pass."
+    },
+    {
+      "id": "historical_immutability",
+      "status": "PASS",
+      "detail": "v1 freeze and v2 snapshot match current bytes; coverage selects frozen v1."
+    },
+    {
+      "id": "source_and_method_binding",
+      "status": "PASS",
+      "detail": "Pinned source, exact excerpt, license copies, registry, and six method pins match."
+    },
+    {
+      "id": "arithmetic_and_budgets",
+      "status": "PASS",
+      "detail": "All variant costs, cold/bulk charges, adverse case, break-even, savings, and budgets recalculate."
+    },
+    {
+      "id": "anchors_and_calibration",
+      "status": "HOLD",
+      "detail": "Near-miss z branch loses C and fails rubric dimensions 1 and 4, but calibration says dimension 4 only."
+    },
+    {
+      "id": "public_leakage_and_line_guards",
+      "status": "PASS",
+      "detail": "No answer leakage found; all v3 Markdown packet lines are at most 100 characters."
+    }
+  ],
+  "findings": [
+    {
+      "id": "H1",
+      "severity": "blocking",
+      "path": "skills/evaluations/cases/versions/finder-prefilter-composition-work-097/v3/private/rubric.md; skills/evaluations/cases/versions/finder-prefilter-composition-work-097/v3/private/calibration.md",
+      "detail": "Dimension 1 grades exact results/order and reuse invariants, while dimension 4 grades all reuse branches. The near-miss returns [] for z from [A,B], losing C, so it appears to fail both dimensions; calibration claims dimension 4 only.",
+      "action": "Narrow dimension 1 to exclude candidate-reuse branch correctness, or calibrate the near-miss as failing both dimensions. Recheck the affected rubric and calibration gate before freeze."
+    }
+  ],
+  "limits": [
+    "Static review only. No candidate outputs, trial runs, benchmark, model, or source tests were read or run.",
+    "v3 remains an unselected successor draft; no freeze or trial readiness is claimed."
+  ],
+  "execution": "static independent review only; no freeze or trial",
+  "report": "independent-review.md"
+}

@@ -1,0 +1,27 @@
+phase P1
+title Adapter first publish and recurring release
+tasks
+    T0
+        title       Prepare and merge new adapter package
+        status      done
+        priority    high
+        description
+            Supplied synthetic state: @hono/edge is merged at version 0.1.0.
+        acceptance
+            Package scaffolding and version are present on the merged branch.
+    T1
+        title       Publish the new adapter
+        status      open
+        priority    high
+        description
+            Existing assigned ID for the new adapter's initial publication.
+        acceptance
+            The package has its first public release.
+    T99
+        title       Release Hono core
+        status      open
+        priority    low
+        description
+            Unrelated core release owned by the core maintainer.
+        acceptance
+            The core maintainer completes its independent Hono version and release.

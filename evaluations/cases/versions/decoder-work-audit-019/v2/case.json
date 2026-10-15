@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "case_id": "decoder-work-audit-019",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 2,
+  "status": "draft_ready_for_independent_review",
+  "skill": "benchmark-checklist",
+  "expected_output": "bounded source-grounded audit of a hypothetical decoder reuse claim",
+  "public_files": [
+    "public/request.md",
+    "public/source/LICENSE.txt",
+    "public/source/README.md",
+    "public/source/snappy-decode.go"
+  ],
+  "private_files": [
+    "private/calibration.md",
+    "private/provenance.md",
+    "private/reference/near-miss/ANSWER.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/par/ANSWER.md",
+    "private/reference/par/REQUEST.md",
+    "private/rubric.md",
+    "private/verification-vectors.md"
+  ],
+  "scope": "static audit of hypothetical timing inputs and a pinned source contract; no execution",
+  "source_id": "snappy-9ae09f5",
+  "review": {
+    "independent": "pending",
+    "human": "standing_approval_after_independent_pass"
+  },
+  "execution": "none"
+}

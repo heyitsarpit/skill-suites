@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "case_id": "retry-ledger-enforcement-alignment-183",
+  "case_version": 2,
+  "rubric_version": 2,
+  "reviewer_handle": "/root/lane_planning/review_183v2",
+  "status": "PASS",
+  "receipt_recorded_utc": "2026-10-15T08:16:23Z",
+  "case_sha256": "68f9838df6516602c961ec4541729fac8237378f52f5119f14a61b520488611b",
+  "snapshot_file_sha256": "6d0516bb99ae5d6e7cef82618e4b60fc5a84bad09dbe3ea6864e15d2a28541aa",
+  "findings": [],
+  "criteria": {
+    "packet_identity": "PASS",
+    "versioned_diff": "PASS",
+    "public_entailment": "PASS",
+    "receipt_fairness": "PASS",
+    "par_near_miss": "PASS",
+    "anchors_and_calibration": "PASS",
+    "source_method_provenance": "PASS",
+    "leakage": "PASS",
+    "line_limits": "PASS"
+  },
+  "evidence": {
+    "packet_identity": [
+      "Read-only guard verified v2 inventory, bytes, file hashes, aggregate, and REQUEST identity."
+    ],
+    "versioned_diff": [
+      "V1 guard passes against its original snapshot.",
+      "Only case.json, private/rubric.md, and private/verification-vectors.md differ."
+    ],
+    "public_entailment": [
+      "Request requires both actual query calls, their commands, returned snapshot identities,",
+      "and findings from inspection."
+    ],
+    "receipt_fairness": [
+      "Current receipts are observed outputs of the two required calls; full stdout need not be",
+      "copied into the handoff. Future-use receipts apply when that use occurs."
+    ],
+    "par_near_miss": [
+      "Par meets C1-C5. The sole near-miss change routes the existing Task update through",
+      "to-task instead of execute-task and fails C3 only."
+    ],
+    "anchors_and_calibration": [
+      "Both anchors retain complete evidence and output copies.",
+      "Listed alternatives preserve the same obligations."
+    ],
+    "source_method_provenance": [
+      "Source pins match synthetic fixture bytes.",
+      "Method hashes match present working-tree bytes and v1.",
+      "Three blobs differ at the recorded revision; guidance permits hashes to differ from HEAD.",
+      "CC0 excludes pre-existing method guidance."
+    ],
+    "leakage": [
+      "Public files reveal no private rubric, calibration, answer, or grading cue."
+    ],
+    "line_limits": [
+      "V2 Markdown and handoff lines are at most 100 characters.",
+      "One unchanged fixture-code line is 107; no fixture code limit is specified in reviewed",
+      "authoring guidance."
+    ]
+  },
+  "criterion_scores": {
+    "par": ["par", "par", "par", "par", "par"],
+    "near_miss": ["par", "par", "below", "par", "par"]
+  },
+  "review_limits": [
+    "Static review, hashes, packet guards, and byte comparisons only.",
+    "No query, fixture, candidate, repair, or workload ran.",
+    "No freeze, registry, or skill was changed."
+  ]
+}

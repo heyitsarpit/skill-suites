@@ -1,0 +1,76 @@
+{
+  "case_id": "cache-expiry-task-boundary-054",
+  "files": [
+    {
+      "path": "HANDOFF.md",
+      "bytes": 1946,
+      "sha256": "a08375376d7dc0588ce68eda4a95bb200b6cf8272f896c2b52a58ddd428ab70b"
+    },
+    {
+      "path": "case.json",
+      "bytes": 1086,
+      "sha256": "35847f32cc3b7b2ec68ec72a1dda7da52832a40787382c5ab64b5784ffb080b3"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 1225,
+      "sha256": "5fa4575867a6b57fc1b6e53e36c02ade69264b663ca3863fc6b314c2cda76dda"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1102,
+      "sha256": "7d12f66c90c3d63440739a13d622692e8f5056758f4ef2ee4e98a56d8939dbc0"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1457,
+      "sha256": "93207a6a6b1f94ee7a1c1659e2717216f580ddb5afb33ccd065ebcc5ecb2ded1"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1117,
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    },
+    {
+      "path": "private/source-pins.json",
+      "bytes": 461,
+      "sha256": "35cac4f6a4bf9fc3f32a9f7ccc5fced0d62db5f98f04f79959d46b1d4bb40ccf"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1058,
+      "sha256": "c6bee6ccbaa27f89192778fac9d271b288bfab88b09d2a7afa90f0f9deec9780"
+    },
+    {
+      "path": "public/repository/TOOLING.md",
+      "bytes": 900,
+      "sha256": "59939503d845e7b77b40c73e656226f62f7d124fa6de06b81809ed559f8bdb6c"
+    },
+    {
+      "path": "public/repository/spec.index",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "public/repository/workflow/plans/Preview.plan",
+      "bytes": 900,
+      "sha256": "8a25ec72c8df4e839c9fd829df69fe80fb1fed4358966e8801cdbfb8ca4d5a8b"
+    },
+    {
+      "path": "public/repository/workflow/tasks/Preview/P1.task",
+      "bytes": 992,
+      "sha256": "c639138580ebbb2f2b45b5df6dab48e29759b35af6ee389d6100fb6c35f142d4"
+    },
+    {
+      "path": "public/repository/workflow/tasks/Preview/epic.task",
+      "bytes": 78,
+      "sha256": "9a3290572d96140d50899f2db19cf55f35987c359a549c1ad86bd421301c4826"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 1133,
+      "sha256": "560d38685e3274d11465a295f028cf6de78139c867427631484a61b4cbdc18e8"
+    }
+  ],
+  "case_sha256": "aecdc39efd2eef220d064e82e463d232024d486dbeefb7e71118b29f597a7024"
+}

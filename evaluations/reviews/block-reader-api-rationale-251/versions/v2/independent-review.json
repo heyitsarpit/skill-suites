@@ -1,0 +1,31 @@
+{
+  "case_id": "block-reader-api-rationale-251",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 2,
+  "verdict": "PASS",
+  "scope": "independent full static review; freeze separate",
+  "reviewer": "/root/core_independent_review",
+  "reviewed_at_utc": "2026-10-15T08:20:31.453353+00:00",
+  "case_sha256": "1dd3d079e2644b342ac91da4c12f582df3a552aac00e091c6250775062b33f25",
+  "snapshot_file_sha256": "4fb5479d3e3d690ea6f50028259fbf92e3aeef9a097cced74641526362a8edca",
+  "checks": [
+    "exact packet identity",
+    "source excerpts exact at pinned revision",
+    "BSD license hash and attribution",
+    "public technical excerpts distinct from fictional package docs",
+    "API facts and citation anchors support the explanation",
+    "historical motive remains unknown",
+    "rubric is observable from public duties; no private answer leak"
+  ],
+  "criteria": [],
+  "repairs_required": [],
+  "nonblocking_note": "No blocking findings; no candidate trial or product execution was part of review.",
+  "source_revision": "9ae09f520e93143c782aa6088d18a5e300c69dd0",
+  "source_bindings": {
+    "evaluation-sources/snappy/snappy.go": "6fb3bc0c2c735aa29e587a64139267fb9cb3e1f947c88c2182f2998ebb2d3e5e",
+    "evaluation-sources/snappy/decode.go": "d18764a5aff355a9ee3bbe7619b04b9e81a2578a94de0d2347dcc59bea6813e6",
+    "evaluation-sources/snappy/LICENSE": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf"
+  },
+  "execution": "review only; no product/source/candidate execution or benchmark"
+}

@@ -1,0 +1,11 @@
+Original fictional NarrowQueue record; static pseudo-implementation, not runnable JavaScript.
+1 | function park(task, deliver) {
+2 |   const signal = makePendingPromise();
+3 |   backlog.push(signal.wake);
+4 |   // NQ-7: Retain the submitter's async context when the parked task later starts.
+5 |   signal.promise.then(() => start(task, deliver));
+6 | }
+7 | function admitOne() {
+8 |   if (availableSlot() && backlog.length) takeSlotAndWake(backlog.shift());
+9 | }
+10 | start performs the task; settlement eventually returns its reserved slot.

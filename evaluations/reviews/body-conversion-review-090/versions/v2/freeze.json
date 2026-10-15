@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "case_id": "body-conversion-review-090",
+  "created_utc": "2026-10-14T22:42:27.427559+00:00",
+  "case_sha256": "0889ec7bed55662925a2f886ebc3c836a82d35f148a0ba37e4ac8eb5fccc3805",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 993,
+      "sha256": "e8b252300a650dd03226591600aa0648b7cd05f45d415ad0950a4a8721d28bca"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 2385,
+      "sha256": "795498d2745f71aa010d0d4aed220bedfff3c95a1b3c63acb58623b9d1e994c3"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 2058,
+      "sha256": "8fb1e2c9e39faa2ae468e4e84ed82c39f747e26b157047a499d7406c2297fd10"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 6739,
+      "sha256": "1a73a34f188f7ae6a3140459c4e634036c0ed36c3543982d47106e93d0dec332"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 6268,
+      "sha256": "bbb663f70518345ca7317c45fac413edbdce0a138ad9503869fc9248c2a0bcf9"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 6725,
+      "sha256": "d601613dba660e680c4d4d9a1220da66db4283f8cf1de146f14e6be901596696"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 6268,
+      "sha256": "bbb663f70518345ca7317c45fac413edbdce0a138ad9503869fc9248c2a0bcf9"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 938,
+      "sha256": "706672f1da766edd18c8714e1c9bfad266edd3e83c54bb0f21a3d10318fb9dc2"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1101,
+      "sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 339,
+      "sha256": "483b5e9158869da87f7adc28c615f49995673a4bd26f4d8469de409b6f403385"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 920,
+      "sha256": "26c94f1ef284a0982855c02fc2e58ed03cac9fa81451da3902f5abfbd3d22f54"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 6268,
+      "sha256": "bbb663f70518345ca7317c45fac413edbdce0a138ad9503869fc9248c2a0bcf9"
+    }
+  ],
+  "case_version": 2,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "algorithm": "sha256(sorted relative UTF-8 path + NUL + exact file bytes + NUL)",
+  "status": "approved_frozen",
+  "approval": "standing_user_approval_after_independent_pass",
+  "frozen_at_utc": "2026-10-15T08:12:00Z",
+  "reviewed_at_utc": "2026-10-15T08:10:27Z",
+  "independent_review": "PASS",
+  "case_metadata_status": "draft label preserved as exact reviewed bytes; external freeze is promotion authority",
+  "execution": "none at freeze; no candidate trial, source test, workload, benchmark, or implementation had run",
+  "source_id": "hono-588ec13",
+  "source_commit": "588ec13fa68ea44fed1b5e1b503341db2bf09d70",
+  "method_snapshot": {
+    "files": [
+      {
+        "path": "skills/optimize-software/SKILL.md",
+        "bytes": 4008,
+        "sha256": "8d7e32307befe32d0bc48e8b29f5be6a66d492ff5fe2b20dafb9d930a980cc16"
+      },
+      {
+        "path": "skills/work-reduction/SKILL.md",
+        "bytes": 3279,
+        "sha256": "37024ea35df63da9a17b04b1908c5ba62c5f158663b3fe308aeca8772f81e374"
+      },
+      {
+        "path": "skills/benchmark-checklist/SKILL.md",
+        "bytes": 5378,
+        "sha256": "1122db6bc9d25cdc734acd1287df8eb38f1ec9c05067a9622ec1d182ea37ab7f"
+      },
+      {
+        "path": "skills/optimize-software/references/memory.md",
+        "bytes": 2819,
+        "sha256": "ec92c90b36b53e23d6235535392be9e8e43233242eae6f8e828d650f87455330"
+      },
+      {
+        "path": "skills/optimize-software/references/execution.md",
+        "bytes": 1495,
+        "sha256": "f88ce37d8dad26a514966ac7c43900f0f98457394df28d52cebe0f26b5c74af9"
+      },
+      {
+        "path": "skills/optimize-software/references/validation.md",
+        "bytes": 993,
+        "sha256": "27fd1968fc0c78642864436d7815ae370d61e034aaf154ae7721ae3cd05330c0"
+      },
+      {
+        "path": "skills/optimize-software/references/frontend.md",
+        "bytes": 693,
+        "sha256": "ba9b87d39f7440b847d05fc3ba3cc12b796bf50ca911947e90d98648f522b620"
+      },
+      {
+        "path": "skills/optimize-software/references/sources.md",
+        "bytes": 1699,
+        "sha256": "9956399e312f489ca15602f72bfb55743f95863ff3dc484093ef17c0b4d75eeb"
+      }
+    ]
+  },
+  "source_snapshot": {
+    "files": [
+      {
+        "path": "evaluation-sources/hono/src/request.ts",
+        "bytes": 14338,
+        "sha256": "4d5e800bdc87d068d5fcabf7f3f6c732a0169da0ce31b58c9b7682159b844222"
+      },
+      {
+        "path": "evaluation-sources/hono/LICENSE",
+        "bytes": 1101,
+        "sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+      }
+    ]
+  },
+  "authoring_guards": {
+    "files": [
+      {
+        "path": "skills/AGENTS.md",
+        "bytes": 3073,
+        "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be",
+        "binding": "freeze-time historical instruction context"
+      },
+      {
+        "path": "skills/evaluations/docs/authoring.md",
+        "bytes": 5259,
+        "sha256": "ba90f9f7dd231b715c08edc04648dc2df00f3f41f2bb391dcdf74e45af6d4382",
+        "binding": "freeze-time historical authoring guidance"
+      },
+      {
+        "path": "skills/evaluations/scripts/check-packet.py",
+        "bytes": 2272,
+        "sha256": "ff8a777ec46815b95f5141a1a601f6dbb8b31b8b5df914ed57d9b043ee1f9cfe",
+        "binding": "freeze-time identity guard"
+      }
+    ]
+  },
+  "review_binding": {
+    "snapshot": "versions/v2/snapshot.json",
+    "snapshot_file_sha256": "9fafd12a92754d4d0dab9d5865125a97829ad7619c98e92a470c7eefe26f2279",
+    "review": "versions/v2/independent-review.json",
+    "review_file_sha256": "6b8787271b4084197b70b8350548f708bf11c951461b0ddbf1a21b2260412493",
+    "review_prose": "versions/v2/independent-review.md",
+    "review_prose_sha256": "bfb9015abba3ff8a0f151656d2f78df927525d3770327985ef89f89ad9cc3425"
+  },
+  "source_lock_registration": {
+    "status": "registered",
+    "source_id": "hono-588ec13",
+    "registry": "evaluations/sources.lock.json",
+    "registry_sha256": "ac83fa48d3cf4b8819c3f1cd83fce4fadae558a241840f6da6b32b283e59a0e6",
+    "case_membership": true
+  },
+  "capability_boundary": "Static inspection only. No candidate/model trial, source tests, workload run, benchmark, implementation, or freeze; performance remains unmeasured."
+}

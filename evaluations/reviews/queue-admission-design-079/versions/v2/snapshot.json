@@ -1,0 +1,75 @@
+{
+  "case_id": "queue-admission-design-079",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 2,
+  "snapshot_kind": "authoring_input",
+  "case_sha256": "0684b694750a76a3b8eaa1c550476bbec01ff3fe7c0191a11c956bf387e44c22",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1051,
+      "sha256": "17f6510ba7a9fa71e9e3c2c6ad93d4bb1fc0ccc2600a1c67474f52c707c25a3e"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1813,
+      "sha256": "19e3db9b252c73e7d885a330261d607337da6a686f5cca7165f6d108fc212a34"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1652,
+      "sha256": "17ab8c8d31c482b994e7f4229559978b01c17b82747aea87598b9a29cd45517b"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 8280,
+      "sha256": "18e5fc65fff0928e8a1bf9ef190bfcca72e7707cb6b3565fff3e71caefe9d152"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 6332,
+      "sha256": "7b4d99be9216f263ad41d3f5bb7ba89dcf47fada9017d961d6d2808842acb575"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 8293,
+      "sha256": "cb0b5c6316914f4ed8f8188fdeecfed75e336b69ecf40bd86da3b8c3370d7abf"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 6332,
+      "sha256": "7b4d99be9216f263ad41d3f5bb7ba89dcf47fada9017d961d6d2808842acb575"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 2390,
+      "sha256": "4ece85709b7d49348415485997ce7328eb890335f67878376aa629219bec860b"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1188,
+      "sha256": "a5436e2a9270624162ab7e68667e338d56a2d44bed6da48e6c2868814285de1d"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 6332,
+      "sha256": "7b4d99be9216f263ad41d3f5bb7ba89dcf47fada9017d961d6d2808842acb575"
+    },
+    {
+      "path": "public/source/LICENSE.txt",
+      "bytes": 1117,
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    },
+    {
+      "path": "public/source/NOTICE.txt",
+      "bytes": 304,
+      "sha256": "271a90a9dee65c5b2d0770d0010a55451682cf5b1ac7f7a2607e567fbd4449ba"
+    },
+    {
+      "path": "public/source/p-limit-index.js",
+      "bytes": 1956,
+      "sha256": "f3bc517422557971df5aac8d16b2a6ecac5e4cf291d6241974eda719643b4ed0"
+    }
+  ]
+}

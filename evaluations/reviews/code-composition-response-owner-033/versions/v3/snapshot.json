@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "case_id": "code-composition-response-owner-033",
+  "created_at": "2026-10-15T09:29:52.149751+00:00",
+  "case_sha256": "fef42b717d11e68d6b49d18ffa1684f8f3cc44bd868106d5e9b1b309b07376b8",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1191,
+      "sha256": "882288617747390271ad9c4d679ff3993d23ab8b6b04f5b8c6f801d9cc05ecc4"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 692,
+      "sha256": "da7b23f6dd92bbdc888f8b5c6bee9826a57fab1331928b072940302a5bab21e3"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 476,
+      "sha256": "06581c32153c4d5f3e150bbb4c245cd252acf1ecb3be12f038a9b478df6e44db"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 1101,
+      "sha256": "377744f640a08adad8aa99104fc1bb9f857ba11a8e6c37992f8eb83c7cfc290a"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 997,
+      "sha256": "2a56002855c12fa5a3d6b104143ad89166c7e0c2de5af62885157aeb033a3b27"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 1440,
+      "sha256": "2c9dfa5159651253bcde87730153fdf8756bd4e56837c5b565a6dcb64e99c911"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 771,
+      "sha256": "bd241f49d2b1b4ca7c74f6306def85b92dd3ab88568cd2fad3a263773563b814"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 1514,
+      "sha256": "f9e44fb75f223a31cfd749b7894178407e37868f9afcaed094487729f51c2993"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 771,
+      "sha256": "bd241f49d2b1b4ca7c74f6306def85b92dd3ab88568cd2fad3a263773563b814"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1348,
+      "sha256": "81f70382894d909f57b0cc18a4c071e20bbda84ef87e0408f88a1fafeb546fb2"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1101,
+      "sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 362,
+      "sha256": "bc00a513e98371707f62e98428182bbc48f31bb97a725982e6b3736ebf341814"
+    },
+    {
+      "path": "public/current.md",
+      "bytes": 3903,
+      "sha256": "98f6e3fbd391a77fc5aa06379afe127112f329b8d796276b2986aea94d913e64"
+    },
+    {
+      "path": "public/hono-MIT-LICENSE.txt",
+      "bytes": 1101,
+      "sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+    },
+    {
+      "path": "public/hono-compose.md",
+      "bytes": 1063,
+      "sha256": "04082daa432715b0fae4a69618838ffff97d3039c97ae7a849b089844753dc1d"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 771,
+      "sha256": "bd241f49d2b1b4ca7c74f6306def85b92dd3ab88568cd2fad3a263773563b814"
+    }
+  ]
+}

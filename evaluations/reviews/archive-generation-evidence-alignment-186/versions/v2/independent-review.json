@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "case_id": "archive-generation-evidence-alignment-186",
+  "case_version": 2,
+  "reviewer": "/root/lane_planning/review_186_v2",
+  "reviewed_at_utc": "2026-10-15T09:13:07Z",
+  "verdict": "pass",
+  "blocking_findings": [],
+  "nonblocking_findings": [
+    {
+      "id": "N1",
+      "severity": "nonblocking",
+      "gate": "method_identity",
+      "finding": "The execute-task method hash matches the current source bytes but not the file at contextual revision 83bbf9d. Repository source-lock semantics make exact method bindings authoritative.",
+      "action": "Retain the exact method files with any later standalone evaluation."
+    }
+  ],
+  "gates": {
+    "scope_fit": "pass",
+    "solvability_under_300_words": "pass",
+    "public_rubric_entailment": "pass",
+    "anchor_single_difference": "pass",
+    "record_identity_and_preservation": "pass",
+    "method_and_source_pins": "pass_with_contextual_revision_note",
+    "license_scope": "pass",
+    "synthetic_evidence_limits": "pass",
+    "leakage": "pass",
+    "snapshot_identity": "pass"
+  },
+  "checks": {
+    "v2_case_files": "19 manifest entries, byte counts, SHA-256 values, and aggregate match",
+    "review_snapshot": "raw SHA-256 matches the handoff",
+    "v1_external_freeze": "25 manifest entries and aggregate match",
+    "public_reference_identity": "both anchor requests and records inputs equal public inputs byte-for-byte",
+    "preservation": "v1 records.json and reader.mjs are byte-identical to v2 copies",
+    "source_pins": "reader.mjs and records.json hashes match exact bytes",
+    "method_pins": "both hashes match exact current source files; execute-task hash differs from commit 83bb file blob",
+    "anchor_words": {
+      "par": 256,
+      "near_miss": 254
+    },
+    "anchor_difference": "only E4 applicability to archive-r5 is consequentially changed",
+    "license": "CC0 notice scoped to original synthetic artifacts; methods and repository guidance excluded",
+    "execution": "no fixture, trial, workload, implementation, or candidate activity performed"
+  },
+  "limits": [
+    "Static review cannot establish model behavior, runtime correctness, writer activity, adoption, implementation, or human workflow.",
+    "Supplied findings are fictional and are not executed evidence."
+  ]
+}

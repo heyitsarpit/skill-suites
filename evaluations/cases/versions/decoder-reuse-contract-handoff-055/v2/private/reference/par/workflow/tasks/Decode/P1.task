@@ -1,0 +1,80 @@
+phase P1
+title Block decode contract and callers
+tasks
+    T0
+        title       Preserve stream reader behavior
+        status      done
+        priority    high
+        description
+            Supplied synthetic state: Reader consumes framed stream input.
+        acceptance
+            Stream framing remains owned by Reader and is not routed through block Decode.
+    T1
+        title        Establish block Decode destination contract
+        status       open
+        priority     high
+        derives_from [@plan.Decode.D1, @plan.Decode.D2, @plan.Decode.D3]
+        satisfies    [@plan.Decode.O1]
+        description
+            Existing assigned ID. Complete the block Decode contract before either caller migrates.
+            1. In internal/decoder/decode.go, retain block-only Decode and implement the agreed
+            dst prefix reuse rule. Pair it with internal/decoder/decode_contract_test.go.
+            Test testdata/short-block.hex for abc using a separate dst with len 3 and cap 6; assert 
+            exact
+            bytes and that the result shares dst's backing array. Also use len(dst) 2; assert
+            exact bytes in a separately allocated result. Keep src unchanged and non-overlapping.
+            2. Run go test ./internal/decoder -run '^TestDecodeDestinationContract$' in the
+            future product checkout. Expect both destination cases to pass with no stream framing.
+            3. Record revision, command, results and evidence/decoder/T1.md. Product tools are
+            unavailable in this fixture; no product test was run here.
+        acceptance
+            Exact block bytes are returned. A sufficiently long dst supplies the result prefix;
+            a short dst produces correct separately allocated bytes. The input is unchanged,
+            buffers do not overlap, and the evidence names the future command and result.
+    T2
+        title        Migrate file preview caller
+        status       open
+        priority     medium
+        blocked_by   [@T1]
+        derives_from [@plan.Decode.D2, @plan.Decode.D3, @plan.Decode.C2]
+        satisfies    [@plan.Decode.O2]
+        description
+            Own only internal/filepreview/import.go and its test. Use the settled block contract
+            after T1; retain distinct encoded and decoded buffers.
+            1. Pair the file importer with internal/filepreview/decode_block_test.go. Feed the
+            supplied block fixture and assert exact preview bytes and unchanged encoded input.
+            2. Run go test ./internal/filepreview -run '^TestDecodeBlockCaller$' in the future
+            product checkout. Expect the file path to pass using the T1 contract.
+            3. Record revision, command, results and evidence/decoder/T2.md. Do not edit the
+            network caller; product tools are unavailable in this fixture.
+        acceptance
+            The file path returns exact decoded preview bytes, preserves encoded input and has a
+            future check result recorded. It depends on T1 only.
+    T3
+        title        Migrate network preview caller
+        status       open
+        priority     medium
+        blocked_by   [@T1]
+        derives_from [@plan.Decode.D2, @plan.Decode.D3, @plan.Decode.C2]
+        satisfies    [@plan.Decode.O3]
+        description
+            Own only internal/networkpreview/loader.go and its test. Use the settled block
+            contract after T1; do not pass a framed stream to block Decode.
+            1. Pair the response-block loader with
+            internal/networkpreview/decode_block_test.go. Assert exact preview bytes and
+            unchanged encoded input using distinct buffers.
+            2. Run go test ./internal/networkpreview -run '^TestDecodeBlockCaller$' in the future
+            product checkout. Expect the network path to pass using the T1 contract.
+            3. Record revision, command, results and evidence/decoder/T3.md. Do not edit the file
+            caller; product tools are unavailable in this fixture.
+        acceptance
+            The network path returns exact decoded preview bytes, preserves encoded input and has
+            a future check result recorded. It depends on T1 only and is independent of T2.
+    T99
+        title       Update unrelated compression guide
+        status      open
+        priority    low
+        description
+            Unrelated guide work owned by the documentation editor.
+        acceptance
+            The documentation editor confirms the guide update.

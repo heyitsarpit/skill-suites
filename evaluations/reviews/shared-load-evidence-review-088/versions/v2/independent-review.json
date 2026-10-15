@@ -1,0 +1,81 @@
+{
+  "case_id": "shared-load-evidence-review-088",
+  "case_version": 2,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "reviewer": "/root/lane_optimization/review_optimize_v2",
+  "reviewed_at_utc": "2026-10-15T08:10:27Z",
+  "verdict": "PASS",
+  "case_sha256": "d93d1cfd2020d08d074a7b6be306c83536a8779dabe4ba86383ee73ab80523b8",
+  "snapshot_sha256": "4c8b373583ddc4411bd8945762a207eb2a7dbd4dc4fece8bf7ad552c1f452660",
+  "gates": {
+    "packet_identity": "PASS: exact case inventory and snapshot checked with check-packet.py",
+    "request_copy_identity": "PASS: public and both anchor REQUEST copies are byte-identical",
+    "public_scope_and_8_minute_practicality": "PASS: bounded analysis/handoff only; no candidate execution requested",
+    "private_grading_entailment": "PASS: rubric criteria map to public duties and contracts",
+    "par_near_miss": "PASS: one material, public-duty-entailing anchor defect",
+    "source_lock_and_fidelity": "PASS: case source membership, revision, license, and pinned source facts verified",
+    "fictional_numeric_provenance": "PASS: fictional inputs labeled; derived counts and bounds are consistent",
+    "method_dependencies": "PASS: every indexed candidate method binding matches current SHA-256"
+  },
+  "source": {
+    "source_id": "groupcache-2c02b82",
+    "revision": "2c02b8208cf8c02a3e358cb1d9b60950647543fc",
+    "license": "Apache-2.0",
+    "source_lock_case_membership": true,
+    "source_file": "evaluation-sources/groupcache/singleflight/singleflight.go",
+    "source_file_sha256_at_locked_revision": "52545d8d1acb1288a8225eecc630156ae0e150d79b92178a45c44b11f977e803"
+  },
+  "method_bindings": {
+    "expected": 7,
+    "matching": 7,
+    "files": [
+      {
+        "path": "optimize-software/SKILL.md",
+        "sha256": "8d7e32307befe32d0bc48e8b29f5be6a66d492ff5fe2b20dafb9d930a980cc16",
+        "current_sha256": "8d7e32307befe32d0bc48e8b29f5be6a66d492ff5fe2b20dafb9d930a980cc16"
+      },
+      {
+        "path": "optimize-software/references/execution.md",
+        "sha256": "f88ce37d8dad26a514966ac7c43900f0f98457394df28d52cebe0f26b5c74af9",
+        "current_sha256": "f88ce37d8dad26a514966ac7c43900f0f98457394df28d52cebe0f26b5c74af9"
+      },
+      {
+        "path": "diagnose/SKILL.md",
+        "sha256": "0f4acec3bf05f64eb5de91a6e243505d5e3557ae5831284a3f42dd2c59bd2787",
+        "current_sha256": "0f4acec3bf05f64eb5de91a6e243505d5e3557ae5831284a3f42dd2c59bd2787"
+      },
+      {
+        "path": "design-for-performance/SKILL.md",
+        "sha256": "0df602c3d539c5230cf9dadca1578fa956942ecfbf6ed5cd8de295a56c086299",
+        "current_sha256": "0df602c3d539c5230cf9dadca1578fa956942ecfbf6ed5cd8de295a56c086299"
+      },
+      {
+        "path": "work-reduction/SKILL.md",
+        "sha256": "37024ea35df63da9a17b04b1908c5ba62c5f158663b3fe308aeca8772f81e374",
+        "current_sha256": "37024ea35df63da9a17b04b1908c5ba62c5f158663b3fe308aeca8772f81e374"
+      },
+      {
+        "path": "work-reduction/references/lifecycle.md",
+        "sha256": "09f45f4d4dd392f86240cc31ade5cda8ed44cd0461e6b8a6b44109f5af71aa42",
+        "current_sha256": "09f45f4d4dd392f86240cc31ade5cda8ed44cd0461e6b8a6b44109f5af71aa42"
+      },
+      {
+        "path": "AGENTS.md",
+        "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be",
+        "current_sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "check": "check-packet.py against v2 snapshot",
+      "result": "PASS: exact identity, inventory, paths, aggregate, and request copies"
+    }
+  ],
+  "findings": [],
+  "static_review_limits": "Static inspection only. No candidate/model trial, source tests, workload run, benchmark, implementation, or freeze; performance remains unmeasured.",
+  "execution": "Read-only static review of the packet, source lock/source facts, method bindings, arithmetic, rubric, and anchors. No trial or runtime claim.",
+  "freeze_created": false,
+  "case_files_edited": false
+}

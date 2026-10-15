@@ -1,0 +1,87 @@
+{
+  "case_id": "cache-promotion-caller-how-230",
+  "case_version": 3,
+  "captured_utc": "2026-10-15T09:09:06.850645+00:00",
+  "case_sha256": "077005aa4d9f2548c634477aeefd49e6040cbb9e3d565422fae9a8765d3f9fb3",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1090,
+      "sha256": "0e78a6f48cf33fef5e4ad9f85de443f8e6cf92ccc43d34627f41a1978929dc5e"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1737,
+      "sha256": "c28c1f05aab2fd20192e685dbbd3d04d59795f05e3063b2258eb832e79fa7aae"
+    },
+    {
+      "path": "private/five-case-plan.md",
+      "bytes": 1510,
+      "sha256": "6dcb093a17486cf70348c856a1f85cbb23396ea46de6003ee6f5421279a37160"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1670,
+      "sha256": "07ead6eddb869d1c2b04f545f493919c4b764c6871518e166bd706f7de7f458a"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 2768,
+      "sha256": "8b78eaa5d4c1c2eb5b0c26e5c9ece65cfccea0815bc26d32713ab32abf724568"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 1797,
+      "sha256": "0efd31d6dc38a490bb28d6b83e2b20d6f3da48c78f549d9087390bb56072416a"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 2765,
+      "sha256": "172c48cca4bb361dc31d2677efe805c83884739d758ac62ade313f9dfbfdf65a"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 1797,
+      "sha256": "0efd31d6dc38a490bb28d6b83e2b20d6f3da48c78f549d9087390bb56072416a"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1894,
+      "sha256": "844e641f10d796195619e9b0ae841d83ed6ca5bb0c66f62de48fb9362729d8c7"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1117,
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 812,
+      "sha256": "167919fbb3e6125a36a70b6ab79890f8aca7172d08ac60866e8460c37e616acc"
+    },
+    {
+      "path": "public/LICENSE.txt",
+      "bytes": 181,
+      "sha256": "d4766bc28793d0c3721dc3532bf24aef515f0fc3b161e6642ed8cbc24bc203fa"
+    },
+    {
+      "path": "public/fixture/findings.md",
+      "bytes": 993,
+      "sha256": "664fe51eacab779c172e0ecd61922b77ebfb086e60b3b552e8f181bdcf70ee62"
+    },
+    {
+      "path": "public/fixture/tiles.mjs",
+      "bytes": 970,
+      "sha256": "72f54e15a1ab2d7e9a0e8f4a37e594b96d297e5b1ff2351e3e015f431a422afc"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 1797,
+      "sha256": "0efd31d6dc38a490bb28d6b83e2b20d6f3da48c78f549d9087390bb56072416a"
+    }
+  ],
+  "source_revision": "a2190ebdf8e455b95a7138803d274ff5ed57ebcd",
+  "source_bindings": {
+    "evaluation-sources/quick-lru/index.js": "500faa18fec161f8a4bbf89db83f4f6cc045b8e91ecb17a5214df7100522d7dd"
+  }
+}

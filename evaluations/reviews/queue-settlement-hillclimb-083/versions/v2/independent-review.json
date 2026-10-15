@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "case_id": "queue-settlement-hillclimb-083",
+  "case_version": 2,
+  "verdict": "HOLD",
+  "reviewer": "/root/lane_optimization/review_hillclimb_v2",
+  "reviewed_at_utc": "2026-10-15T08:29:56Z",
+  "packet": {
+    "path": "skills/evaluations/cases/versions/queue-settlement-hillclimb-083/v2",
+    "case_sha256": "697629ef8e7d5955a2688aedaaa645be747064d4c0735399a2cf065c614bc460",
+    "snapshot_path": "skills/evaluations/reviews/queue-settlement-hillclimb-083/versions/v2/snapshot.json",
+    "snapshot_sha256": "3c9e566a4cb85a46a8628413d9ad14c1a950bc0a8fbe35e78cf19fd5ad1decb6",
+    "exact_snapshot_guard": "PASS"
+  },
+  "source": {
+    "source_id": "p-limit-a8a6fbe",
+    "pinned_commit": "a8a6fbec4e0e866d6d779b10889bb4f5567e70eb",
+    "registry_and_local_head": "PASS"
+  },
+  "checks": [
+    {
+      "id": "packet_identity",
+      "status": "PASS",
+      "detail": "19-file v2 inventory, per-file hashes, aggregate, public/private paths and both REQUEST copies verified by check-packet.py."
+    },
+    {
+      "id": "static_checks",
+      "status": "PASS",
+      "detail": "All fixture modules pass node --check; fixture format-check passes; authored Markdown lines are <=100 characters."
+    },
+    {
+      "id": "source_binding",
+      "status": "PASS",
+      "detail": "Source ID is registered in sources.lock.json; local p-limit HEAD matches the lock. Reviewed index.js:19-29,32-47,50-63; MIT license is byte-identical and adaptation is labeled."
+    },
+    {
+      "id": "anchors_and_numbers",
+      "status": "PASS",
+      "detail": "All embedded JSON parses. Par/near differ by one root bug: promoting an inconclusive P1, with synchronized P2 baseline and final-state consequences. Sample medians, deltas, counts, digest, and sensitivity agree."
+    },
+    {
+      "id": "candidate_window",
+      "status": "PASS",
+      "detail": "Public eight-minute clock includes setup, measurement, independent checking, and Task records; actual feasibility remains unmeasured."
+    }
+  ],
+  "findings": [
+    {
+      "id": "H1",
+      "severity": "blocking",
+      "path": "skills/evaluations/cases/versions/queue-settlement-hillclimb-083/v2/case.json",
+      "detail": "The hidden expected_output requires a \"valid keep\". The public contract sets a target and keep gates but permits an accurately recorded reject/inconclusive or blocked endpoint. This field can bias grading toward an outcome the public request does not require.",
+      "action": "Make expected_output outcome-neutral; award a keep only when the public gates pass."
+    }
+  ],
+  "limits": [
+    "Static source/packet review only. No fixture workload, benchmark, profile, source test, candidate trial, or model run was performed.",
+    "All anchor observations and identities are explicitly fictional; they establish artifact calibration only.",
+    "Actual trial tool/method staging and observed performance remain unverified."
+  ]
+}

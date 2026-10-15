@@ -1,0 +1,58 @@
+{
+  "case_id": "ring-sort-review-plan-087",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 1,
+  "reviewer": "/root/lane_optimization/review_successors",
+  "reviewed_at_utc": "2026-10-15T09:32:48Z",
+  "runtime_context": {
+    "model": "GPT-6",
+    "exact_runtime_alias": "not exposed in this subagent turn context",
+    "reasoning_effort": "not exposed in this subagent turn context"
+  },
+  "verdict": "PASS",
+  "case_sha256": "511ab63340813b1c092b34f09d4051da6132fa4551c270d4ae15763d689c89e6",
+  "snapshot_sha256": "8f0a219884ebd34f6405b310ae37c5645665f9631c91125c19efd7d895bc930f",
+  "gates": {
+    "packet_identity": "PASS: read-only check-packet guard verified inventory, paths, lengths, file hashes, aggregate, and public/private files",
+    "request_copy_identity": "PASS: public and both anchor REQUEST files are byte-identical; SHA-256 e9b744a029ab96f836c280b01cdee9bd3087c608e4d89f8d29274a818f160e89",
+    "public_fairness": "PASS: contract facts and candidate duties are public; no optimization choice or production diagnosis is prescribed",
+    "private_grading_entailment": "PASS: all four noncompensating dimensions map to public duties",
+    "par_near_miss": "PASS: sole defect is collision owner A instead of B; source semantics and public collision contract decide it",
+    "source_lock_and_fidelity": "PASS: case membership, source revision, Apache-2.0 license, current checkout, cited behavior, and copied legal text match",
+    "numeric_consistency": "PASS: baseline, target, ceilings, small workload, and complexity/memory qualifications are consistent",
+    "line_limit_and_successor_preservation": "PASS: authored Markdown lines <=100; only successor request/calibration/rubric/metadata changed; preserved answer/provenance/legal/vector files match original",
+    "frozen_original": "PASS: original packet guard and snapshot SHA-256 cacc0078e0bb7af2cbe93c30044c7f79618ef50dc7b204b57a9ef640f123b463"
+  },
+  "source": {
+    "source_id": "groupcache-2c02b82",
+    "revision": "2c02b8208cf8c02a3e358cb1d9b60950647543fc",
+    "license": "Apache-2.0",
+    "source_lock_case_membership": true,
+    "source_file": "evaluation-sources/groupcache/consistenthash/consistenthash.go",
+    "source_file_sha256": "f63b94797aaccdcda10464ab4d839e44cbaa766b8056ca6457dbe6a55c400137"
+  },
+  "checks": [
+    {
+      "check": "check-packet.py against v2 snapshot",
+      "result": "PASS: exact packet identity, inventory, paths, hashes, aggregate, and REQUEST copies"
+    },
+    {
+      "check": "check-packet.py against frozen original snapshot",
+      "result": "PASS: original packet remains byte-identical"
+    },
+    {
+      "check": "authored Markdown line width",
+      "result": "PASS: no packet Markdown line exceeds 100 characters"
+    },
+    {
+      "check": "prior-version comparison",
+      "result": "PASS: answer anchors, provenance, license, notice, and vectors preserved"
+    }
+  ],
+  "findings": [],
+  "static_review_limits": "Static inspection only; no source/test execution, candidate/model trial, workload, benchmark, implementation, runtime claim, or freeze.",
+  "execution": "Read-only packet guard, static source-section inspection, lock/license/source identity checks, arithmetic, anchor comparison, and snapshot checks only.",
+  "freeze_created": false,
+  "packet_files_edited": false
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "case_id": "archive-generation-evidence-alignment-186",
+  "case_version": 3,
+  "rubric_version": 3,
+  "fixture_version": 2,
+  "status": "draft_ready_for_independent_review",
+  "skill": "keep-intent-aligned",
+  "expected_output": "bounded evidence reconciliation and owner handoff",
+  "public_files": [
+    "public/fixture/records.json",
+    "public/fixture/source/LICENSE-2.0.txt",
+    "public/fixture/source/groupcache-read.go",
+    "public/fixture/split-process-trace.md",
+    "public/request.md"
+  ],
+  "private_files": [
+    "private/authoring-checks.md",
+    "private/calibration.md",
+    "private/capability-check.md",
+    "private/method-pins.json",
+    "private/provenance.md",
+    "private/reference/near-miss/ANSWER.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/par/ANSWER.md",
+    "private/reference/par/REQUEST.md",
+    "private/rubric.md",
+    "private/source-LICENSE.txt",
+    "private/source-pins.json",
+    "private/verification-vectors.md"
+  ],
+  "scope": "static source-grounded evidence and owner handoff; no workloads",
+  "source_id": "groupcache-reference-plus-synthetic-archive-generation-186",
+  "review": {
+    "independent": "pending",
+    "human": "standing_approval_after_independent_pass"
+  },
+  "execution": "none",
+  "predecessor": "archive-generation-evidence-alignment-186/v2"
+}

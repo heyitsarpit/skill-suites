@@ -1,0 +1,1 @@
+PASS: build-the-lever-adapter-export-audit-022; exact packet identity and public/private paths verified

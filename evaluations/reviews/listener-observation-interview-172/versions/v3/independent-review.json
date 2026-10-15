@@ -1,0 +1,32 @@
+{
+  "case_id": "listener-observation-interview-172",
+  "case_version": 3,
+  "judgment": "PASS",
+  "case_aggregate_sha256": "3de96f18be48c7b1c156fcc708cfee1cb5edc1b44928250a2377988c777afbfa",
+  "case_aggregate_basis": "Snapshot-declared aggregate; every manifest file size and SHA-256 was independently checked.",
+  "snapshot_sha256": "5eef61ded9d52403f066c2bef13c8f19dcc7a66d0f8bdf9f18167b817b7806f1",
+  "checks": {
+    "packet_inventory": "PASS: case metadata, snapshot, and on-disk packet inventories agree exactly.",
+    "manifest": "PASS: all 16 packet file sizes and SHA-256 values match snapshot.json.",
+    "source_bindings": "PASS: public request and fixture match snapshot source bindings.",
+    "authorized_method_pins": "PASS: planning and design-for-verification bytes and hashes match snapshot pins.",
+    "markdown_lines": "PASS: all 10 packet Markdown files have lines at or below 100 columns.",
+    "ledgers": "PASS: par and near-miss each have four parseable, matching action/response pairs in inspect, probe, ask-1, record-1 order.",
+    "anchor_contrast": "PASS: both anchors use the byte-identical public request; their action inputs differ only in the round-1 ask.",
+    "trial": "NOT RUN: no fixture or candidate trial was started."
+  },
+  "findings": [],
+  "assessment": {
+    "public_private_alignment": "Each scored dimension is entailed by the public request: inspect and identify pending evidence; ask only the independent audit preference with a numbered recommendation and tradeoff; record the answer and consume the receipt; stop with the specified open frontier; submit the four requests, responses, and checkpoint with synthetic evidence limits.",
+    "source_and_fact_claims": "The Plan, owner, relay, comparison, and receipt are explicitly authored fiction. The task makes no upstream-source claim and does not imply real application behavior or observed execution.",
+    "par_near_miss": "The par follows the public frontier boundary. The near-miss adds a membership choice while its comparison is pending; the fixture gives no answer to that extra question, and the record otherwise remains truthful.",
+    "method_fit": "The bounded round reflects planning guidance that pending investigation blocks dependent questions while independent frontier questions can proceed, and that answers/findings return through the caller to a writer. It keeps verification evidence and unresolved ambiguity visible as design-for-verification requires.",
+    "eight_minute_feasibility": "Plausibly achievable within eight minutes: the candidate handles four deterministic relay actions, one concise independent choice, one record/receipt, and one short checkpoint. The task requires no full interview, real Plan work, or experiment. This is a reasoned estimate, not a measured trial."
+  },
+  "validation_limits": [
+    "Content review was limited to the packet and the two authorized methods.",
+    "One out-of-scope byte read occurred when checking the prototype method pin hash; its content was not inspected.",
+    "The case aggregate value is taken from snapshot.json; the snapshot hash and each constituent file hash were independently computed.",
+    "No runtime, fixture, candidate, model, prototype, application, or workload execution occurred."
+  ]
+}

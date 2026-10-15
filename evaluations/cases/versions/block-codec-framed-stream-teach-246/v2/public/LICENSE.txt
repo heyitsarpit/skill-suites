@@ -1,0 +1,3 @@
+Original public conversation, comparison, history limit, traces, and authored packet prose are
+dedicated to the public domain under CC0-1.0. Upstream excerpts and their license are excluded.
+https://creativecommons.org/publicdomain/zero/1.0/

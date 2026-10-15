@@ -1,0 +1,129 @@
+{
+  "case_id": "generation-decision-conflict-248",
+  "case_version": 3,
+  "captured_utc": "2026-10-15T09:23:21.737853+00:00",
+  "case_sha256": "7fa3b9d7d148a790c364f0ad2f92a0a0bfc70f6db38891de28e6c85bd7b09096",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1309,
+      "sha256": "fa4c2e58671c30a49c21145972cceb56a671da2d4a3d1b0281e5a9661b396e0f"
+    },
+    {
+      "path": "private/authoring-checks.md",
+      "bytes": 337,
+      "sha256": "9ffca2be23639236f3706488e380c5fd164b6507754129f8523955dcbd531289"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 746,
+      "sha256": "9714c65020fc6065c73706dc109ab599c26d0cebf9e15b899f82d0c01bb742b9"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 1949,
+      "sha256": "0c25155a61944ebe90e9203bb2972e9eef0e6540f13bb64a905dee3c38f598a9"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1090,
+      "sha256": "9b5ec37b56028f10f66ce2859351ca67e822a4c5ce3245a6231715bd4bcb03d9"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 2938,
+      "sha256": "a0a9d75af949d07e03a7fd9085c007a46ae55bdc29d32380faf07ee3c4dc7f2c"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 602,
+      "sha256": "1678b8888319ecd62a75ffafd5e87d0d3e679c6999dfca053abb7b43b723df59"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 2940,
+      "sha256": "27547c1f47f69191b85b4cf8695b20cc926aa34df8ddbd612fc80972ddd18971"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 602,
+      "sha256": "1678b8888319ecd62a75ffafd5e87d0d3e679c6999dfca053abb7b43b723df59"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1293,
+      "sha256": "0c4534e739b05ba6e06b243bd6d59443f3b254c46a75e1f1c9d3d7a489dfd772"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1117,
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    },
+    {
+      "path": "private/source-pins.json",
+      "bytes": 715,
+      "sha256": "72345f0fd1499da20b96095e553398e2f0d5bc3ae25d6c2c591f1d395bfd3c9e"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1112,
+      "sha256": "57fb784dc15cb8a1d17e44a036111104b253c4a3d679c4956a43c0090b65a28c"
+    },
+    {
+      "path": "public/LICENSE.txt",
+      "bytes": 257,
+      "sha256": "c4343db8fbddafc33eb8c9b7dae212b96f10da6a69acd2f228743feb2fd91d51"
+    },
+    {
+      "path": "public/SOURCE-LICENSE.txt",
+      "bytes": 1117,
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    },
+    {
+      "path": "public/fixture/Plan.md",
+      "bytes": 811,
+      "sha256": "efff85a228c5869a867f14b2812f49b1acffc6ba888568492fda1d67542f6e9a"
+    },
+    {
+      "path": "public/fixture/Spec.md",
+      "bytes": 491,
+      "sha256": "644522cb793a47d6c653816c7464fa048ccd23ef82d9fbf397f84e8c07f0d954"
+    },
+    {
+      "path": "public/fixture/history.md",
+      "bytes": 525,
+      "sha256": "7c2bf08f2898fcdd068b0ce6adca209cbf4438d0e34b1112b3969481bd55068b"
+    },
+    {
+      "path": "public/fixture/notes/capacity.md",
+      "bytes": 379,
+      "sha256": "0f2041221aabf900f29bf703cebe8bfd5579bfbb908d3a5b64dd87cc27eb7087"
+    },
+    {
+      "path": "public/fixture/notes/ui.md",
+      "bytes": 405,
+      "sha256": "5b90aad23db1d8bb193976bb8228cb3c119dbc4275f65ece26f68044ed0313f9"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 602,
+      "sha256": "1678b8888319ecd62a75ffafd5e87d0d3e679c6999dfca053abb7b43b723df59"
+    },
+    {
+      "path": "public/source-excerpts/README.md",
+      "bytes": 344,
+      "sha256": "e596dd6511233b3f0a87d19e696d191819b7a482b65573acf98146559ce34aec"
+    },
+    {
+      "path": "public/source-excerpts/quick-lru.js",
+      "bytes": 315,
+      "sha256": "4299d9c87db287cad051530060647f3cf774f9f0c22d2fe873d84bf8a8f3eb2a"
+    }
+  ],
+  "source_revision": "a2190ebdf8e455b95a7138803d274ff5ed57ebcd",
+  "source_bindings": {
+    "evaluation-sources/quick-lru/readme.md": "9d8aa59a0f7347e4c9d669ba15aca8f3bec8e5b29972333eadef4137792d892e",
+    "evaluation-sources/quick-lru/index.js": "500faa18fec161f8a4bbf89db83f4f6cc045b8e91ecb17a5214df7100522d7dd",
+    "evaluation-sources/quick-lru/license": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+  }
+}

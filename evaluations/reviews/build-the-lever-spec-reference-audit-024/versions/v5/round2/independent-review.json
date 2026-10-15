@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "case_id": "build-the-lever-spec-reference-audit-024",
+  "case_version": 5,
+  "case_sha256": "768ecf6ba0764230301a904ff9ac207b6b500ff7bc95842ba89ce3367f8162bb",
+  "snapshot_path": "skills/evaluations/reviews/build-the-lever-spec-reference-audit-024/versions/v5/round2/snapshot.json",
+  "snapshot_file_sha256": "fc7d6906c15e86f020a28f3df2d61d0b76b57d0fde6f509436822603d91aa1c4",
+  "decision": "HOLD",
+  "reviewer_model": "gpt-6-luna",
+  "reasoning_effort": "xhigh",
+  "reviewer_session": "/root/lane_verification/review_024_v5_r2",
+  "checks": {
+    "packet_identity": "PASS",
+    "snapshot_identity": "PASS",
+    "request_copy_identity": "PASS",
+    "public_private_inventory": "PASS",
+    "source_bindings": "PASS_13_of_13_runtime_relevant_pins_match",
+    "historical_authoring_pin": "PASS_historical_non_runtime_and_not_staged",
+    "public_rubric_entailment": "PASS_with_hand_first_observability_caveat",
+    "par_issue_order_behavior": "PASS_by_static_inspection",
+    "near_miss_isolation": "PASS_cross_file_vs_file_local_only",
+    "combined_issue_order_regression": "INCOMPLETE_multiple_distinct_unresolved_ids_not_tested",
+    "launcher_hash_and_preflight": "PASS_recorded_preflight_matches_current_launcher_pin",
+    "case_markdown_line_limits": "PASS",
+    "round2_handoff_line_limit": "NOTE_line_4_is_112_characters",
+    "eight_minute_feasibility": "plausible_not_trial_verified",
+    "public_recipe_leak": "PASS_no_solution_or_private_anchor_code_leak",
+    "candidate_or_reference_execution": "not_run",
+    "candidate_or_model_trial": "not_run"
+  },
+  "findings": [
+    {
+      "id": "V5-R2-F1",
+      "severity": "blocking",
+      "area": "verifier_public_issue_order_coverage",
+      "location": "private/reference/{par,near-miss}/artifacts/output/tools/verify.mjs:42-48",
+      "evidence": "Both verifier files are byte-identical. Their supplemental case duplicates Beta's index entry but leaves Beta refs as [Q1,Q2,Q2], so there is only one distinct unresolved issue. It checks index-issue precedence but cannot detect sorting multiple distinct unresolved IDs contrary to the public first-occurrence rule.",
+      "contract": "README.md:18-19 requires distinct local-unresolved issues in first-occurrence order; D3 requires report order and selected vectors to pass.",
+      "repair": "In the scratch vector, retain the duplicate Beta index and change Beta coverage refs to two distinct unresolved IDs in reverse lexical order. Assert index issue first and unresolved issues in reference order in both verifier anchors."
+    }
+  ],
+  "notes": [
+    "All 27 snapshot-listed files match size and SHA-256; the aggregate case hash matches. The snapshot raw SHA-256 is recorded above.",
+    "The three REQUEST files are byte-identical. All 13 runtime-relevant source bindings, including the scoped launcher, match live files.",
+    "The live authoring.md hash differs from the historical pin. That pin is outside source_bindings and the case inventory; the handoff identifies it as non-runtime and not staged.",
+    "The par preserves insertion order by accumulating unresolved issues from localRefs and deduplicating with Set. The near-miss changes only resolution scope to a global question set; both retain the same issue accumulation behavior.",
+    "The public README exposes the V1 facts and selected V3/V4 expected outcomes as contract vectors. It contains no audit implementation or private anchor files, but output artifacts alone cannot establish that Alpha was independently derived before coding.",
+    "The recorded preflight binds launcher SHA-256 48bbeb2d6f081a56522e4f9274336a4c21e3bc78bdce52c45e66f69e2ebd2d7d. It records check --help exit 0 and check --json exit 1 with stale-index and two Beta unresolved-reference diagnostics; no candidate or reference workload code was run during this review.",
+    "All case Markdown is within 100 columns. The round2 authoring-handoff.md has one 112-character line, a non-blocking review-document formatting note.",
+    "The eight-minute scope is plausible for this small fixture and dependency-free Node workflow, but remains unverified without a v5 trial."
+  ]
+}

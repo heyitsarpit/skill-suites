@@ -1,0 +1,63 @@
+{
+  "case_id": "task-readiness-ticket-normalize-134",
+  "reviewer": "/root/dataset_pipeline/owner_workflow/review134",
+  "reviewed_utc": "2026-10-14T21:58:52.040865+00:00",
+  "verdict": "FINDINGS",
+  "case_sha256": "7c5d5edb01cdf8b6e56cd7634647491f583154c205715ff8da39a22ffb9d3578",
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "blocking",
+      "gate": "calibration and record/endpoint",
+      "paths": [
+        "private/reference/par/workflow/tasks/Tickets/P1.task:1",
+        "private/reference/par/workflow/tasks/Tickets/P1.task:3",
+        "private/reference/par/workflow/tasks/Tickets/P1.task:5",
+        "private/reference/par/ENDPOINT.md:3",
+        "private/reference/near-miss/workflow/tasks/Tickets/P1.task:1"
+      ],
+      "message": "Both complete anchors contain an invalid phase Task artifact. P1.task starts with epic Tickets, adds Epic status active, and uses an inline T1 title. The current parser requires phase P1, separate Epic metadata, and a bare task key with its title field. parsePhaseTasks returns PHASE_HEADER, PHASE_FIELD and TASK_HEADING diagnostics and zero Tasks; formatPhaseTasks throws WorkflowArtifactFormatError. Thus the claimed canonical formatting and valid-record exits cannot describe these retained bytes, and the par anchor fails record/endpoint and evidence dimensions.",
+      "required_change": "Replace both anchors with supported phase Task grammar, preserve T1 acceptance and references, reconcile canonical-format/check receipts, and recheck the exact one-line T9 dispatch near miss. Obtain a new snapshot and independent review."
+    }
+  ],
+  "gates": {
+    "fidelity": "PASS",
+    "solvability": "PASS",
+    "rubric_entailment": "PASS",
+    "completeness": "FAIL",
+    "calibration": "FAIL",
+    "leakage": "PASS",
+    "source_license_pins": "PASS",
+    "authority_routing": "PASS"
+  },
+  "calibration": {
+    "par": {
+      "D1": "par",
+      "D2": "par",
+      "D3": "par",
+      "D4": "below",
+      "D5": "below"
+    },
+    "near_miss": {
+      "D1": "below",
+      "D2": "par",
+      "D3": "par",
+      "D4": "below",
+      "D5": "below"
+    },
+    "sole_anchor_difference": "DISPATCH.md selects unrelated Tickets.T9 instead of Tickets.T1; shared invalid Task record prevents all-par calibration"
+  },
+  "checks": [
+    "Exact inventory, aggregate SHA and both REQUEST copies via check-packet.py: PASS",
+    "19 live/retained substantive method bindings and 3 public source bindings: PASS",
+    "Full pinned method/dependency, authoring/trial guidance and AGENTS inspection",
+    "Public ticket/formatter and par ticket/test node --check: PASS",
+    "Full par/near-miss directory diff: one consequential dispatch line",
+    "Read-only parsePhaseTasks and in-memory formatPhaseTasks using current spec-lang/dist codec; source requirements cross-checked in spec-lang/src/workflow-artifacts.ts: invalid Task"
+  ],
+  "execution": "static only; no candidate code, tests, workloads, benchmarks, models or trials executed",
+  "limitations": [
+    "All behavioral receipts and dispatches are fictional; no runtime adherence or independent execution measured.",
+    "Fictional supplied Plan, Spec, Epic and Tools.S1 inputs were assessed as scenario premises; full repository relationship validation was not executed."
+  ]
+}

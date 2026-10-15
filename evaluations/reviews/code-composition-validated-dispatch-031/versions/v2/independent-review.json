@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "case_id": "code-composition-validated-dispatch-031",
+  "reviewed_directory": "skills/evaluations/cases/versions/code-composition-validated-dispatch-031/v2",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 1,
+  "verdict": "PASS",
+  "reviewer": {
+    "model": "gpt-6-luna",
+    "reasoning_effort": "xhigh",
+    "fresh_context": true
+  },
+  "findings": [],
+  "checks": {
+    "prompt_leakage": "pass: required behavior remains; prescribed architecture and owner strategy removed",
+    "public_entailment": "pass: all five par thresholds follow from the public request",
+    "isolated_near_miss": "pass: one mutable-alias defect; only criterion 2 falls below par",
+    "source_grounding": "pass_with_scope_limit",
+    "source_revision_and_file_hash": "match",
+    "source_license_and_attribution": "match",
+    "method_pins": "6_of_6_match",
+    "packet_snapshot": "14_of_14_files_match",
+    "aggregate_case_hash": "match",
+    "public_and_anchor_request_identity": "match",
+    "authored_markdown_max_100_columns": true,
+    "frozen_v1_aggregate_hash": "unchanged",
+    "eight_minute_feasibility": "pass_static_design_scope",
+    "source_or_product_execution": false,
+    "candidate_or_trial_execution": false
+  },
+  "source": {
+    "source_id": "mitt-6b41670",
+    "revision": "6b41670516ed8e8b738612f60491995470aa63b3",
+    "path": "evaluation-sources/mitt/src/index.ts",
+    "sha256": "1536a2dd71d64785d811076beee6d970583ca555dd34ce839face641a200054b",
+    "relevant_lines": {
+      "handler_types": "5-9",
+      "public_signatures": "23-38",
+      "emit_behavior": "103-120"
+    },
+    "license": "MIT",
+    "license_sha256": "1cab22f196264195a4caec8ca5630170fdde76ee8f43346e47021d087332d3b0"
+  },
+  "scope_limitations": [
+    "Public input is an independently authored contract sketch, not mitt source.",
+    "The case tests proposal design from stated contracts, not source-reading or concrete mitt integration."
+  ],
+  "static_review_limits": [
+    "No implementation, source execution, tests, candidate, candidate model, harness, workload, trial, or benchmark ran."
+  ]
+}

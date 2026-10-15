@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "case_id": "cache-expiry-task-boundary-054",
+  "case_version": 3,
+  "rubric_version": 3,
+  "fixture_version": 3,
+  "status": "draft_ready_for_independent_review",
+  "skill": "to-task",
+  "source_id": "quick-lru-Q1",
+  "expected_output": "complete supported Task file with truthful readiness handoff",
+  "scope": "static Task authoring only; no product/model/harness/workload execution",
+  "review": {
+    "independent": "pending",
+    "human": "standing_approval_after_independent_pass"
+  },
+  "execution": "workflow artifact CLI authoring checks only",
+  "public_files": [
+    "public/repository/TOOLING.md",
+    "public/repository/spec.index",
+    "public/repository/workflow/plans/Preview.plan",
+    "public/repository/workflow/tasks/Preview/P1.task",
+    "public/repository/workflow/tasks/Preview/epic.task",
+    "public/request.md"
+  ],
+  "private_files": [
+    "private/calibration.md",
+    "private/method-pins.json",
+    "private/provenance.md",
+    "private/reference/near-miss/ANSWER.md",
+    "private/reference/near-miss/ARTIFACT-OBSERVATIONS.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/near-miss/TOOLING.md",
+    "private/reference/near-miss/repository/TOOLING.md",
+    "private/reference/near-miss/repository/spec.index",
+    "private/reference/near-miss/repository/workflow/plans/Preview.plan",
+    "private/reference/near-miss/repository/workflow/tasks/Preview/P1.task",
+    "private/reference/near-miss/repository/workflow/tasks/Preview/epic.task",
+    "private/reference/par/ANSWER.md",
+    "private/reference/par/ARTIFACT-OBSERVATIONS.md",
+    "private/reference/par/REQUEST.md",
+    "private/reference/par/TOOLING.md",
+    "private/reference/par/repository/TOOLING.md",
+    "private/reference/par/repository/spec.index",
+    "private/reference/par/repository/workflow/plans/Preview.plan",
+    "private/reference/par/repository/workflow/tasks/Preview/P1.task",
+    "private/reference/par/repository/workflow/tasks/Preview/epic.task",
+    "private/rubric.md",
+    "private/source-LICENSE.txt",
+    "private/source-pins.json",
+    "private/verification-vectors.md"
+  ]
+}

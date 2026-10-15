@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "case_id": "build-the-lever-spec-reference-audit-024",
+  "case_version": 5,
+  "case_sha256": "09b36a9e189d2b630c838c2d0bf429b668c8a5bf2aab4454cbf1596ee3d15b4d",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 3439,
+      "sha256": "84779f2491207ecef72981350b5fb36f6d9801b58a77718fac49762d1447c06b"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 888,
+      "sha256": "9d70d5bdea6aa010b7abd12851dec1ed87877cbd218b9f5f7414beb30d3c9134"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1431,
+      "sha256": "15066632b9351aaebbd845d26d0f127d8f218a471e8186df90dbd4f40ad1faea"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 831,
+      "sha256": "78fe5b58e58409b853c083fbddff92ef468fbf613fa09ec3265e1eae37935568"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 2198,
+      "sha256": "996cd90a1d601d2a6f16a172080c9e6aa31ae62a43d4fe4f02e6fa61f34f887f"
+    },
+    {
+      "path": "private/reference/near-miss/artifacts/output/evidence/expected.json",
+      "bytes": 700,
+      "sha256": "8eb4bc8dec987fbf8b593b53ac8f2f67b9ebca7dfd0f8d9c605d1d2dca7ac75a"
+    },
+    {
+      "path": "private/reference/near-miss/artifacts/output/evidence/hand-alpha.json",
+      "bytes": 149,
+      "sha256": "58a6b722f208e420baba8a83a3261bce3bf1d1bd12fd751ad41885ea5a0d1dc8"
+    },
+    {
+      "path": "private/reference/near-miss/artifacts/output/tools/audit.mjs",
+      "bytes": 2510,
+      "sha256": "4d10d43b452db510e61cdd91bbd81f4d3378041f144b1ced129b777e89e7601c"
+    },
+    {
+      "path": "private/reference/near-miss/artifacts/output/tools/verify.mjs",
+      "bytes": 2473,
+      "sha256": "3d49435bdb6d85e2bcacc6de30614bb7d428daed3dc50c79c644e721926234c4"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 2057,
+      "sha256": "fed70a8e28d2c11f7dca163fb7fda9d5bf984d73c1b0599584856f3e9dfccafb"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 2198,
+      "sha256": "996cd90a1d601d2a6f16a172080c9e6aa31ae62a43d4fe4f02e6fa61f34f887f"
+    },
+    {
+      "path": "private/reference/par/artifacts/output/evidence/expected.json",
+      "bytes": 700,
+      "sha256": "8eb4bc8dec987fbf8b593b53ac8f2f67b9ebca7dfd0f8d9c605d1d2dca7ac75a"
+    },
+    {
+      "path": "private/reference/par/artifacts/output/evidence/hand-alpha.json",
+      "bytes": 149,
+      "sha256": "58a6b722f208e420baba8a83a3261bce3bf1d1bd12fd751ad41885ea5a0d1dc8"
+    },
+    {
+      "path": "private/reference/par/artifacts/output/evidence/report.json",
+      "bytes": 700,
+      "sha256": "8eb4bc8dec987fbf8b593b53ac8f2f67b9ebca7dfd0f8d9c605d1d2dca7ac75a"
+    },
+    {
+      "path": "private/reference/par/artifacts/output/tools/audit.mjs",
+      "bytes": 2260,
+      "sha256": "0ea596af9cbc09cb5f74f21b166fd1208c9efe9d6cc4926a9c7b5a35d7f77c62"
+    },
+    {
+      "path": "private/reference/par/artifacts/output/tools/verify.mjs",
+      "bytes": 2473,
+      "sha256": "3d49435bdb6d85e2bcacc6de30614bb7d428daed3dc50c79c644e721926234c4"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1341,
+      "sha256": "760a855e025da0ce728c93c1e2ffe5c93f79719beadc0fe2c71350aa7e2497bd"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 305,
+      "sha256": "5518768dba92d8bfcc6d655db5a81d0d028b8522c1521ef00018e05342128115"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 316,
+      "sha256": "b95d8f0f176396f5211e642228ddc911983d1d197869c622aa8626948ab8e483"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 906,
+      "sha256": "6a0722fa69711de1716521702dedd21477cbdb52aab564f284e50c8613fb4ff5"
+    },
+    {
+      "path": "public/fixture/README.md",
+      "bytes": 3160,
+      "sha256": "66abfba4413aa35f24466163c3b8d1f8f708dbb680c4ee2467b07b01ab8428b2"
+    },
+    {
+      "path": "public/fixture/inventory.mjs",
+      "bytes": 432,
+      "sha256": "f7348caf1f2304714ab145e49d640418c0c2fd72856eaa086bdb3a70c9ab30ac"
+    },
+    {
+      "path": "public/fixture/spec.index",
+      "bytes": 82,
+      "sha256": "cf5a3d3db292b1f9cbf001b6c63ee7c780a66d8eb49adf2e4827d60a68b736eb"
+    },
+    {
+      "path": "public/fixture/src/alpha/Alpha.spec",
+      "bytes": 387,
+      "sha256": "d5553b5b13aa31edc8f0202f567b5c78f7f13bd18b322852f831a01fc3557216"
+    },
+    {
+      "path": "public/fixture/src/beta/Beta.spec",
+      "bytes": 395,
+      "sha256": "12589545b2e89c3af154666163d4598a9c92ca95e123381c26821657dd5cca00"
+    },
+    {
+      "path": "public/fixture/src/gamma/Gamma.spec",
+      "bytes": 425,
+      "sha256": "be6ab53881dd812219f86d0eb8f67b918ff1b17281ea258d0aac186b1b7ea0f4"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 2198,
+      "sha256": "996cd90a1d601d2a6f16a172080c9e6aa31ae62a43d4fe4f02e6fa61f34f887f"
+    }
+  ]
+}

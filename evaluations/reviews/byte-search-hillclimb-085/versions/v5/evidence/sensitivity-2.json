@@ -1,0 +1,163 @@
+{
+  "mode": "sensitivity",
+  "condition": "short",
+  "batchesPerSample": 1008,
+  "calibrations": [
+    {
+      "path": "baseline-search.mjs",
+      "batches": 1008,
+      "durationMs": 130.30849999999998,
+      "sampleTargetMs": 100
+    }
+  ],
+  "baseline": {
+    "n": 5,
+    "median": 75299484.65122348,
+    "min": 64707087.83209147,
+    "max": 78072104.18889602,
+    "samples": [
+      {
+        "batches": 1008,
+        "completed": 10080000,
+        "bytes": 322560000,
+        "digest": 312480000,
+        "errors": 0,
+        "condition": "short",
+        "sampleTargetMs": 100,
+        "workMs": 134.69437499999998,
+        "delayMs": 0.0008750000000077307,
+        "durationMs": 134.69525,
+        "rate": 74835601.10694328
+      },
+      {
+        "batches": 1008,
+        "completed": 10080000,
+        "bytes": 322560000,
+        "digest": 312480000,
+        "errors": 0,
+        "condition": "short",
+        "sampleTargetMs": 100,
+        "workMs": 129.109958,
+        "delayMs": 0.0014589999999827796,
+        "durationMs": 129.111417,
+        "rate": 78072104.18889602
+      },
+      {
+        "batches": 1008,
+        "completed": 10080000,
+        "bytes": 322560000,
+        "digest": 312480000,
+        "errors": 0,
+        "condition": "short",
+        "sampleTargetMs": 100,
+        "workMs": 133.864208,
+        "delayMs": 0.0012499999999988631,
+        "durationMs": 133.865458,
+        "rate": 75299484.65122348
+      },
+      {
+        "batches": 1008,
+        "completed": 10080000,
+        "bytes": 322560000,
+        "digest": 312480000,
+        "errors": 0,
+        "condition": "short",
+        "sampleTargetMs": 100,
+        "workMs": 155.778208,
+        "delayMs": 0.0007080000000030395,
+        "durationMs": 155.778916,
+        "rate": 64707087.83209147
+      },
+      {
+        "batches": 1008,
+        "completed": 10080000,
+        "bytes": 322560000,
+        "digest": 312480000,
+        "errors": 0,
+        "condition": "short",
+        "sampleTargetMs": 100,
+        "workMs": 132.9985,
+        "delayMs": 0.0005419999999958236,
+        "durationMs": 132.999042,
+        "rate": 75790019.60029155
+      }
+    ],
+    "errors": 0
+  },
+  "candidate": {
+    "n": 5,
+    "median": 63317560.51861655,
+    "min": 59256153.27535212,
+    "max": 66607672.621068805,
+    "samples": [
+      {
+        "batches": 1008,
+        "completed": 10080000,
+        "bytes": 322560000,
+        "digest": 312480000,
+        "errors": 0,
+        "condition": "short",
+        "sampleTargetMs": 100,
+        "workMs": 147.915625,
+        "delayMs": 22.193291000000016,
+        "durationMs": 170.10891600000002,
+        "rate": 59256153.27535212
+      },
+      {
+        "batches": 1008,
+        "completed": 10080000,
+        "bytes": 322560000,
+        "digest": 312480000,
+        "errors": 0,
+        "condition": "short",
+        "sampleTargetMs": 100,
+        "workMs": 146.36025,
+        "delayMs": 21.957750000000004,
+        "durationMs": 168.318,
+        "rate": 59886643.13977114
+      },
+      {
+        "batches": 1008,
+        "completed": 10080000,
+        "bytes": 322560000,
+        "digest": 312480000,
+        "errors": 0,
+        "condition": "short",
+        "sampleTargetMs": 100,
+        "workMs": 136.228875,
+        "delayMs": 20.437833000000012,
+        "durationMs": 156.666708,
+        "rate": 64340408.556998596
+      },
+      {
+        "batches": 1008,
+        "completed": 10080000,
+        "bytes": 322560000,
+        "digest": 312480000,
+        "errors": 0,
+        "condition": "short",
+        "sampleTargetMs": 100,
+        "workMs": 131.591542,
+        "delayMs": 19.74237500000001,
+        "durationMs": 151.333917,
+        "rate": 66607672.621068805
+      },
+      {
+        "batches": 1008,
+        "completed": 10080000,
+        "bytes": 322560000,
+        "digest": 312480000,
+        "errors": 0,
+        "condition": "short",
+        "sampleTargetMs": 100,
+        "workMs": 138.41175,
+        "delayMs": 20.785791999999987,
+        "durationMs": 159.197542,
+        "rate": 63317560.51861655
+      }
+    ],
+    "errors": 0
+  },
+  "delta": -11981924.132606931,
+  "percent": -15.91235874734801
+}

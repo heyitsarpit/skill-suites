@@ -1,7 +1,7 @@
 # Dataset build queue
 
 Active scope: testing-policy, to-task, work-reduction and why, each to five accepted cases.
-Approved/frozen: 164. Remaining target: 3. Active target: 167 accepted cases.
+Approved/frozen: 167. The authorized four-skill round is complete at its 167-case target.
 Historical ambition: 42 skills × five cases = 210; unfinished skills outside active scope are deferred.
 Preserve every accepted case and unfinished draft. No model trials or real skill edits.
 New author, reviewer, audit, record and commit roles use `gpt-6-luna` at `xhigh`.
@@ -9,21 +9,20 @@ Preserve the actor and model provenance in existing receipts.
 Commit accepted evalsets in slices; `/root/luna_committer` alone stages and commits.
 The central record writer alone updates global records.
 
-## Current gate
+## Current state
 
-Latest accepted: decoder-capacity-rebuild-ledger-098; the remaining authorized lanes continue.
-Active queues, with one serial case gate per lane:
+Latest accepted: adapter-first-publish-task-boundary-056. All four selected skills are at 5/5.
+All four five-case set audits pass. Final portable integrity review is pending.
 
-- Engineering: testing-policy 5/5 accepted; to-task 3/5, two cases remain.
+- Engineering: testing-policy and to-task are each 5/5 accepted; the to-task set audit passes.
 - Communication: why 5/5 accepted; bounded five-case set audit PASS. The optional positive
   authorized remote-source consultation branch is uncovered. No observed activity, runtime or
   model proof is established.
-- Performance: work-reduction 4/5, one case remains; prototype bounded core set audit PASS.
+- Performance: work-reduction 5/5 accepted; bounded five-case set audit PASS;
+  prototype core audit PASS.
 
-Workflow and reasoning unfinished cases are deferred; preserve their drafts and receipts.
-The lane registry holds actual reported case IDs, worker handles and phases.
-Lanes advance after local independent PASS, exact freeze, binding checks and registration submission.
-Acceptance waits for central verification.
+All other unfinished skills and drafts remain deferred; preserve their drafts and receipts.
+The lane registry retains reported case IDs, worker handles and phases.
 All identified first-set coverage gaps now have independently reviewed current v2 successors.
 Originals remain intact; this establishes static fixture coverage, not runtime adherence.
 Arena has one bounded supplied-candidate slice and four full-method fictional calibration cases.
@@ -38,7 +37,7 @@ Historical V2 PASS covers an older snapshot; current PASS is in final-review.md/
 
 Disjoint skill queues, owner handles, ID ranges and timing baseline are in
 [parallel-lanes.json](planning/parallel-lanes.json). There are at most three active cases.
-Active owners finish only the four authorized skills to five accepted cases each.
+The completed round covers only the four authorized skills at five accepted cases each.
 Owners write only disjoint cases and reviews; central_records writes global metadata.
 
 ## Carried lessons

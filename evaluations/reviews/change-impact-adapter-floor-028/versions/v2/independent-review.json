@@ -1,0 +1,51 @@
+{
+  "case_id": "change-impact-adapter-floor-028",
+  "verdict": "PASS",
+  "reviewed_at_utc": "2026-10-15T09:05:22Z",
+  "reviewer_model": "gpt-6-luna",
+  "reviewer_effort": "xhigh",
+  "case_sha256": "7a740622fe03c362aaf2b43d507eb2b8ea5fda46e668b8e9ec86e88437340d57",
+  "snapshot_sha256": "bc4b1d76c5fa9374b177331211213ddfa63d0c5f6c9d982056d3ce2fdf3d2e20",
+  "scope": "independent static review of v2 rubric-only correction",
+  "gates": {
+    "fidelity": "PASS",
+    "solvability": "PASS",
+    "actual_skill_output": "PASS",
+    "rubric_entailment": "PASS",
+    "calibration": "PASS",
+    "leakage": "PASS",
+    "adaptation_license": "PASS",
+    "packet_identity": "PASS"
+  },
+  "dimensions": {
+    "D1": "par",
+    "D2": "par",
+    "D3": "par",
+    "D4": "par",
+    "D5": "par"
+  },
+  "near_miss_dimensions": {
+    "D1": "par",
+    "D2": "par",
+    "D3": "below_par",
+    "D4": "par",
+    "D5": "par"
+  },
+  "source_revision": "588ec13fa68ea44fed1b5e1b503341db2bf09d70",
+  "source_bindings": {
+    "skills/change-impact/SKILL.md": "bd62124df3537701e5602cdda7e80b036a1ddc385014e1a762632294c4db6cca",
+    "skills/change-impact/references/code-exploration.md": "784da9d1800df8a6bf166d4a6df8f333c0df6855c6f24371760edea476e52f6e",
+    "skills/testing-policy/SKILL.md": "f52385ca194ccbeb0e3c219f36e78720d68de84140ba65d23e803969ed661980",
+    "skills/design-for-verification/SKILL.md": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717",
+    "skills/keep-intent-aligned/SKILL.md": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae",
+    "skills/evaluations/docs/authoring.md": "5291ce2af51c739f5be15bcc2029f56340211fd6be47579d0be231f8fd00917a",
+    "skills/evaluations/planning/sources.json": "8dddefd93644e4d1a8caf104b67660c0affb807c3a732581d943044395134d17",
+    "evaluation-sources/hono/docs/MAINTAINING.md": "16ff40e458f49bb7355ff89eb1e16214aced9bc6e63256fbb6ef8dd5bb281368",
+    "evaluation-sources/hono/LICENSE": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115"
+  },
+  "repairs": [
+    "R1: remove rubric-only lens names and N/A-reason burden from criterion 5."
+  ],
+  "execution": "static only; packet identity and pinned source checks",
+  "review_md_sha256": "b3dafb0f069e56a5754d674bed996ae2a8af3cfc63020d6a741250c581bf48e6"
+}

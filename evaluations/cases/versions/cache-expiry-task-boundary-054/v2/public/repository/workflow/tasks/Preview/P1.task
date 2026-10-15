@@ -1,0 +1,29 @@
+phase P1
+title Preview expiry
+tasks
+    T0
+        title       Preserve current cache API
+        status      done
+        priority    high
+        description
+            Supplied synthetic state: callers use set, get, has and expiresIn.
+        acceptance
+            Existing method names and no-expiry behavior remain available.
+    T1
+        title        Add deterministic clock to expiry
+        status       open
+        priority     high
+        derives_from [@plan.Preview.D1]
+        satisfies    [@plan.Preview.O1]
+        description
+            Existing assignment: make expiry time controllable for boundary checks.
+        acceptance
+            Cache construction accepts the agreed clock callback.
+    T99
+        title       Update unrelated preview copy
+        status      open
+        priority    low
+        description
+            Unrelated copy work owned by the documentation editor.
+        acceptance
+            The documentation editor confirms the copy update.

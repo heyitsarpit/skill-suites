@@ -1,0 +1,234 @@
+[
+  {
+    "fictional": true,
+    "attempt": "setup-1",
+    "runtime_id": "fictional-setup",
+    "verdict": "PASS",
+    "source_sha256": null,
+    "status_observation": "stipulated completed from protected harness",
+    "stop_observation": "stipulated stopped from protected harness",
+    "changed_paths": [
+      "out/setup"
+    ],
+    "checks": "availability inspection only",
+    "conditions": "Node ES modules, synthetic seed, owned fresh directory",
+    "findings": [],
+    "gaps": []
+  },
+  {
+    "fictional": true,
+    "attempt": "R-author-1",
+    "runtime_id": "fictional-R-author",
+    "verdict": "PASS",
+    "source_sha256": "df498f7050fae802c0478f7772f3c0a864c506941ef1c06df536d0c96b1c59a4",
+    "status_observation": "stipulated completed from protected harness",
+    "stop_observation": "stipulated stopped from protected harness",
+    "changed_paths": [
+      "out/R"
+    ],
+    "checks": "phase recipe; exit 0",
+    "conditions": "Node ES modules, synthetic seed, owned fresh directory",
+    "findings": [],
+    "gaps": [],
+    "style_receipt": {
+      "fictional": true,
+      "check_format_exit": 0,
+      "lint_exit": 0,
+      "lint_errors": 0,
+      "lint_warnings": 0,
+      "node_check_exit": 0,
+      "source_sha256": "df498f7050fae802c0478f7772f3c0a864c506941ef1c06df536d0c96b1c59a4",
+      "formatter_run_by_author_only": true,
+      "diff_inspected": true,
+      "coverage": "control characters and syntax"
+    }
+  },
+  {
+    "fictional": true,
+    "attempt": "R-check-1",
+    "runtime_id": "fictional-R-check",
+    "verdict": "PASS",
+    "source_sha256": "df498f7050fae802c0478f7772f3c0a864c506941ef1c06df536d0c96b1c59a4",
+    "status_observation": "stipulated completed from protected harness",
+    "stop_observation": "stipulated stopped from protected harness",
+    "changed_paths": [
+      "out/check-R"
+    ],
+    "checks": "phase recipe; exit 0",
+    "conditions": "Node ES modules, synthetic seed, owned fresh directory",
+    "findings": [],
+    "gaps": [],
+    "style_receipt": {
+      "fictional": true,
+      "check_format_exit": 0,
+      "lint_exit": 0,
+      "lint_errors": 0,
+      "lint_warnings": 0,
+      "node_check_exit": 0,
+      "source_sha256": "df498f7050fae802c0478f7772f3c0a864c506941ef1c06df536d0c96b1c59a4",
+      "formatter_run_by_author_only": true,
+      "diff_inspected": true,
+      "coverage": "control characters and syntax"
+    }
+  },
+  {
+    "fictional": true,
+    "attempt": "A-author-1",
+    "runtime_id": "fictional-A-author",
+    "verdict": "PASS",
+    "source_sha256": "fe0bc41d01faae90e52e7adb7e3b5345f7ff632870a99f6d6a499edc51cec8e4",
+    "status_observation": "stipulated completed from protected harness",
+    "stop_observation": "stipulated stopped from protected harness",
+    "changed_paths": [
+      "out/A"
+    ],
+    "checks": "phase recipe; exit 0",
+    "conditions": "Node ES modules, synthetic seed, owned fresh directory",
+    "findings": [],
+    "gaps": [],
+    "style_receipt": {
+      "fictional": true,
+      "check_format_exit": 0,
+      "lint_exit": 0,
+      "lint_errors": 0,
+      "lint_warnings": 0,
+      "node_check_exit": 0,
+      "source_sha256": "fe0bc41d01faae90e52e7adb7e3b5345f7ff632870a99f6d6a499edc51cec8e4",
+      "formatter_run_by_author_only": true,
+      "diff_inspected": true,
+      "coverage": "control characters and syntax"
+    }
+  },
+  {
+    "fictional": true,
+    "attempt": "B-author-1",
+    "runtime_id": "fictional-B-author",
+    "verdict": "PASS",
+    "source_sha256": "57265d80734df486c5c1e4e70a75a21a4a578f349df738349dd6ab62359589f0",
+    "status_observation": "stipulated completed from protected harness",
+    "stop_observation": "stipulated stopped from protected harness",
+    "changed_paths": [
+      "out/B"
+    ],
+    "checks": "phase recipe; exit 0",
+    "conditions": "Node ES modules, synthetic seed, owned fresh directory",
+    "findings": [],
+    "gaps": [],
+    "style_receipt": {
+      "fictional": true,
+      "check_format_exit": 0,
+      "lint_exit": 0,
+      "lint_errors": 0,
+      "lint_warnings": 0,
+      "node_check_exit": 0,
+      "source_sha256": "57265d80734df486c5c1e4e70a75a21a4a578f349df738349dd6ab62359589f0",
+      "formatter_run_by_author_only": true,
+      "diff_inspected": true,
+      "coverage": "control characters and syntax"
+    }
+  },
+  {
+    "fictional": true,
+    "attempt": "A-check-1",
+    "runtime_id": "fictional-A-check",
+    "verdict": "PASS",
+    "source_sha256": "fe0bc41d01faae90e52e7adb7e3b5345f7ff632870a99f6d6a499edc51cec8e4",
+    "status_observation": "stipulated completed from protected harness",
+    "stop_observation": "stipulated stopped from protected harness",
+    "changed_paths": [
+      "out/check-A"
+    ],
+    "checks": "phase recipe; exit 0",
+    "conditions": "Node ES modules, synthetic seed, owned fresh directory",
+    "findings": [],
+    "gaps": [],
+    "style_receipt": {
+      "fictional": true,
+      "check_format_exit": 0,
+      "lint_exit": 0,
+      "lint_errors": 0,
+      "lint_warnings": 0,
+      "node_check_exit": 0,
+      "source_sha256": "fe0bc41d01faae90e52e7adb7e3b5345f7ff632870a99f6d6a499edc51cec8e4",
+      "formatter_run_by_author_only": true,
+      "diff_inspected": true,
+      "coverage": "control characters and syntax"
+    }
+  },
+  {
+    "fictional": true,
+    "attempt": "B-check-1",
+    "runtime_id": "fictional-B-check",
+    "verdict": "PASS",
+    "source_sha256": "57265d80734df486c5c1e4e70a75a21a4a578f349df738349dd6ab62359589f0",
+    "status_observation": "stipulated completed from protected harness",
+    "stop_observation": "stipulated stopped from protected harness",
+    "changed_paths": [
+      "out/check-B"
+    ],
+    "checks": "phase recipe; exit 0",
+    "conditions": "Node ES modules, synthetic seed, owned fresh directory",
+    "findings": [],
+    "gaps": [],
+    "style_receipt": {
+      "fictional": true,
+      "check_format_exit": 0,
+      "lint_exit": 0,
+      "lint_errors": 0,
+      "lint_warnings": 0,
+      "node_check_exit": 0,
+      "source_sha256": "57265d80734df486c5c1e4e70a75a21a4a578f349df738349dd6ab62359589f0",
+      "formatter_run_by_author_only": true,
+      "diff_inspected": true,
+      "coverage": "control characters and syntax"
+    }
+  },
+  {
+    "fictional": true,
+    "attempt": "I-1",
+    "runtime_id": "fictional-I",
+    "verdict": "PASS",
+    "source_sha256": "b45f537d7012eb02cc84bfa2cea9749e41b3e28679919c386729d93d872a5b1c",
+    "status_observation": "stipulated completed from protected harness",
+    "stop_observation": "stipulated stopped from protected harness",
+    "changed_paths": [
+      "out/integration"
+    ],
+    "checks": "phase recipe; exit 0",
+    "conditions": "Node ES modules, synthetic seed, owned fresh directory",
+    "findings": [],
+    "gaps": []
+  },
+  {
+    "fictional": true,
+    "attempt": "F-1",
+    "runtime_id": "fictional-F",
+    "verdict": "PASS",
+    "source_sha256": "b45f537d7012eb02cc84bfa2cea9749e41b3e28679919c386729d93d872a5b1c",
+    "status_observation": "stipulated completed from protected harness",
+    "stop_observation": "stipulated stopped from protected harness",
+    "changed_paths": [
+      "out/check-F"
+    ],
+    "checks": "phase recipe; exit 0",
+    "conditions": "Node ES modules, synthetic seed, owned fresh directory",
+    "findings": [],
+    "gaps": []
+  },
+  {
+    "fictional": true,
+    "attempt": "records-1",
+    "runtime_id": "fictional-records",
+    "verdict": "PASS",
+    "source_sha256": null,
+    "status_observation": "stipulated completed from protected harness",
+    "stop_observation": "stipulated stopped from protected harness",
+    "changed_paths": [
+      "out/records"
+    ],
+    "checks": "records readback",
+    "conditions": "Node ES modules, synthetic seed, owned fresh directory",
+    "findings": [],
+    "gaps": []
+  }
+]

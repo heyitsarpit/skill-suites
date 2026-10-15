@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "case_id": "import-slot-lifetime-006",
+  "status": "draft_authoring_snapshot_not_approved",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 2,
+  "algorithm": "sha256(sorted relative UTF-8 path + NUL + exact file bytes + NUL)",
+  "case_scope": "every regular file under case folder; external manifest excluded",
+  "case_sha256": "fe3d5e1124d90676ab3566470366824129fdbf6540f5c23d05188971c813a035",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 997,
+      "sha256": "43df65fb9bf369136ddf129ce847af2c238b8a38639b99dd2ef5bd3787b79e79"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1579,
+      "sha256": "6f3c7cea13dff43738e86d196f9ec4cd8b5268de6992b9849b460c3fa4160659"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 2684,
+      "sha256": "8ee1de9829ae19d388e343041b03bddd6a52826f97977b0e1b7a1af7c94b2114"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 7328,
+      "sha256": "b7c31d85b0fd3e061220e28f3e8c99daf86fbfa0c846f319eebab190931f3da8"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 4582,
+      "sha256": "26571808c9310ff57a4a4c8b51fbbb8bd3dbf1de2bdfd379577fb9e843a81f3f"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 7340,
+      "sha256": "32bed6870f817e51d85424c2c1913432229b3a34aa906854fcf6db1ef437c82e"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 4582,
+      "sha256": "26571808c9310ff57a4a4c8b51fbbb8bd3dbf1de2bdfd379577fb9e843a81f3f"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 2757,
+      "sha256": "f3eb543e6bd2c8747623b311285755742447606deb14f688135d36ebc91da676"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1117,
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1398,
+      "sha256": "16d27b662fcf244697812a2cc87f91dada74963a192d38bfc046a7a130cfa0d3"
+    },
+    {
+      "path": "public/candidate.mjs",
+      "bytes": 1261,
+      "sha256": "78f6be1a22b0d172b7830d85cc7ed955c111b5d3914630d69adaae50b3739020"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 4582,
+      "sha256": "26571808c9310ff57a4a4c8b51fbbb8bd3dbf1de2bdfd379577fb9e843a81f3f"
+    }
+  ],
+  "source_commit": "a8a6fbec4e0e866d6d779b10889bb4f5567e70eb",
+  "method_snapshot": {
+    "files": [
+      {
+        "path": "code-correctness/SKILL.md",
+        "bytes": 5746,
+        "sha256": "60933549968dd0de6a665918e6b9b01be97ec7da5efaabaff0fffcad43ce7d6f"
+      },
+      {
+        "path": "design-for-verification/SKILL.md",
+        "bytes": 2200,
+        "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+      },
+      {
+        "path": "testing-policy/SKILL.md",
+        "bytes": 4040,
+        "sha256": "f52385ca194ccbeb0e3c219f36e78720d68de84140ba65d23e803969ed661980"
+      }
+    ]
+  },
+  "execution": "static authoring only; candidate, tests, and model trials were not run"
+}

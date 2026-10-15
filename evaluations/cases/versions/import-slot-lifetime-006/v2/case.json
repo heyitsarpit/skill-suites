@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "case_id": "import-slot-lifetime-006",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 2,
+  "status": "draft_ready_for_independent_review",
+  "skill": "code-correctness",
+  "expected_output": "bounded correctness memo with concrete transitions and verification targets",
+  "public_files": [
+    "public/request.md",
+    "public/candidate.mjs"
+  ],
+  "private_files": [
+    "private/calibration.md",
+    "private/provenance.md",
+    "private/reference/near-miss/ANSWER.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/par/ANSWER.md",
+    "private/reference/par/REQUEST.md",
+    "private/rubric.md",
+    "private/source-LICENSE.txt",
+    "private/verification-vectors.md"
+  ],
+  "scope": "static dataset authoring; no runtime proof, trials, commits or skills edits",
+  "source_id": "p-limit-a8a6fbe",
+  "review": {
+    "independent": "pending",
+    "human": "standing_approval_after_independent_pass"
+  },
+  "execution": "none"
+}

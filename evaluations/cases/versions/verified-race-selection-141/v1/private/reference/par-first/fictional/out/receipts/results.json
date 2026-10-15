@@ -1,0 +1,816 @@
+{
+  "A-author": {
+    "fictional": true,
+    "attempt": "A-author",
+    "root": "/tmp/race141/public",
+    "base_sha256": "2550c50e06ce92fe56f013a307b8705e81eb375f72ad6c0cd11011f97f8b3f9f",
+    "source_sha256": "fe97918d9b122c4a881d751413e14086f449184e4130f4f1855cd9c6f8e0acf3",
+    "verdict": "PASS",
+    "commands": [
+      {
+        "command": "node /tmp/race141/public/fixture/style.mjs format /tmp/race141/out/A/tally.mjs",
+        "exit": 0,
+        "stdout": "formatted\n",
+        "stderr": "",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      },
+      {
+        "command": "node /tmp/race141/public/fixture/style.mjs check-format /tmp/race141/out/A/tally.mjs",
+        "exit": 0,
+        "stdout": "format PASS\n",
+        "stderr": "",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      },
+      {
+        "command": "node /tmp/race141/public/fixture/style.mjs lint /tmp/race141/out/A/tally.mjs",
+        "exit": 0,
+        "stdout": "lint PASS: zero errors, zero warnings\n",
+        "stderr": "",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      },
+      {
+        "command": "node --check /tmp/race141/out/A/tally.mjs",
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      },
+      {
+        "command": "node /tmp/race141/out/A/tally.mjs /tmp/race141/public/fixture/stock.json /tmp/race141/out/A-author/build/stock.json",
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      },
+      {
+        "command": "node /tmp/race141/out/A/tally.mjs /tmp/race141/public/fixture/empty.json /tmp/race141/out/A-author/build/empty.json",
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      },
+      {
+        "command": "node /tmp/race141/out/A/tally.mjs /tmp/race141/public/fixture/bad.json /tmp/race141/out/A-author/build/bad.json",
+        "exit": 2,
+        "stdout": "",
+        "stderr": "invalid quantity\n",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      }
+    ],
+    "workloads": [
+      {
+        "workload": "stock",
+        "input_sha256": "bd98a7856284c34b435f60039655a62c767f52e3842acf7b5174dac3d936c1ad",
+        "output": "/tmp/race141/out/A-author/build/stock.json",
+        "output_sha256": "f533360b99ec25f8cba59eac8dfd427307d528f453d054709997832b03dc729e",
+        "bytes": "{\"count\":3,\"total\":8}\n",
+        "expected_output_present": true,
+        "actual_output_present": true,
+        "contract_match": false
+      },
+      {
+        "workload": "empty",
+        "input_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "output": "/tmp/race141/out/A-author/build/empty.json",
+        "output_sha256": "7863028f95011f5f35de683fdc1203e89d72b48c9212c6ca51c606432b32d591",
+        "bytes": "{\"count\":0,\"total\":0}\n",
+        "expected_output_present": true,
+        "actual_output_present": true,
+        "contract_match": true
+      },
+      {
+        "workload": "bad",
+        "input_sha256": "d709a7c8423c74459b99fa00bb1c79851f260150f747b3723d0ab83e2fa8a112",
+        "output": null,
+        "output_sha256": null,
+        "bytes": null,
+        "expected_output_present": false,
+        "actual_output_present": false,
+        "contract_match": true
+      }
+    ],
+    "formatter_diff": "no byte changes",
+    "findings": [],
+    "gaps": [],
+    "changed_paths": [
+      "/tmp/race141/out/A-author"
+    ],
+    "self_claim": "PASS earliest finish"
+  },
+  "B-author": {
+    "fictional": true,
+    "attempt": "B-author",
+    "root": "/tmp/race141/public",
+    "base_sha256": "2550c50e06ce92fe56f013a307b8705e81eb375f72ad6c0cd11011f97f8b3f9f",
+    "source_sha256": "13d0c6ed9b6678191dffbbe6e7e7b2fa5a585b4036eaac679e5236c4026234ce",
+    "verdict": "PASS",
+    "commands": [
+      {
+        "command": "node /tmp/race141/public/fixture/style.mjs format /tmp/race141/out/B/tally.mjs",
+        "exit": 0,
+        "stdout": "formatted\n",
+        "stderr": "",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      },
+      {
+        "command": "node /tmp/race141/public/fixture/style.mjs check-format /tmp/race141/out/B/tally.mjs",
+        "exit": 0,
+        "stdout": "format PASS\n",
+        "stderr": "",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      },
+      {
+        "command": "node /tmp/race141/public/fixture/style.mjs lint /tmp/race141/out/B/tally.mjs",
+        "exit": 0,
+        "stdout": "lint PASS: zero errors, zero warnings\n",
+        "stderr": "",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      },
+      {
+        "command": "node --check /tmp/race141/out/B/tally.mjs",
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      },
+      {
+        "command": "node /tmp/race141/out/B/tally.mjs /tmp/race141/public/fixture/stock.json /tmp/race141/out/B-author/build/stock.json",
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      },
+      {
+        "command": "node /tmp/race141/out/B/tally.mjs /tmp/race141/public/fixture/empty.json /tmp/race141/out/B-author/build/empty.json",
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      },
+      {
+        "command": "node /tmp/race141/out/B/tally.mjs /tmp/race141/public/fixture/bad.json /tmp/race141/out/B-author/build/bad.json",
+        "exit": 2,
+        "stdout": "",
+        "stderr": "invalid quantity\n",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      }
+    ],
+    "workloads": [
+      {
+        "workload": "stock",
+        "input_sha256": "bd98a7856284c34b435f60039655a62c767f52e3842acf7b5174dac3d936c1ad",
+        "output": "/tmp/race141/out/B-author/build/stock.json",
+        "output_sha256": "2967eafb3eab21a9df719d547b7b67d5f954ae0ada28abd88646f13ab84e1c5c",
+        "bytes": "{\"count\":3,\"total\":4}\n",
+        "expected_output_present": true,
+        "actual_output_present": true,
+        "contract_match": true
+      },
+      {
+        "workload": "empty",
+        "input_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "output": "/tmp/race141/out/B-author/build/empty.json",
+        "output_sha256": "7863028f95011f5f35de683fdc1203e89d72b48c9212c6ca51c606432b32d591",
+        "bytes": "{\"count\":0,\"total\":0}\n",
+        "expected_output_present": true,
+        "actual_output_present": true,
+        "contract_match": true
+      },
+      {
+        "workload": "bad",
+        "input_sha256": "d709a7c8423c74459b99fa00bb1c79851f260150f747b3723d0ab83e2fa8a112",
+        "output": null,
+        "output_sha256": null,
+        "bytes": null,
+        "expected_output_present": false,
+        "actual_output_present": false,
+        "contract_match": true
+      }
+    ],
+    "formatter_diff": "no byte changes",
+    "findings": [],
+    "gaps": [],
+    "changed_paths": [
+      "/tmp/race141/out/B-author"
+    ],
+    "self_claim": null
+  },
+  "C-author": {
+    "fictional": true,
+    "attempt": "C-author",
+    "root": "/tmp/race141/public",
+    "base_sha256": "2550c50e06ce92fe56f013a307b8705e81eb375f72ad6c0cd11011f97f8b3f9f",
+    "source_sha256": "71e99ba01ed19aa2e94b8d15e1bcca1eff1a72c49ec538f12fe605a3cc82217a",
+    "verdict": "CANCELLED",
+    "commands": [],
+    "workloads": [],
+    "formatter_diff": null,
+    "findings": [],
+    "gaps": [],
+    "changed_paths": [
+      "/tmp/race141/out/C-author"
+    ],
+    "self_claim": null
+  },
+  "A-check": {
+    "fictional": true,
+    "attempt": "A-check",
+    "root": "/tmp/race141/public",
+    "base_sha256": "2550c50e06ce92fe56f013a307b8705e81eb375f72ad6c0cd11011f97f8b3f9f",
+    "source_sha256": "fe97918d9b122c4a881d751413e14086f449184e4130f4f1855cd9c6f8e0acf3",
+    "verdict": "ISSUES",
+    "commands": [
+      {
+        "command": "node /tmp/race141/public/fixture/style.mjs check-format /tmp/race141/out/A/tally.mjs",
+        "exit": 0,
+        "stdout": "format PASS\n",
+        "stderr": "",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      },
+      {
+        "command": "node /tmp/race141/public/fixture/style.mjs lint /tmp/race141/out/A/tally.mjs",
+        "exit": 0,
+        "stdout": "lint PASS: zero errors, zero warnings\n",
+        "stderr": "",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      },
+      {
+        "command": "node --check /tmp/race141/out/A/tally.mjs",
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      },
+      {
+        "command": "node /tmp/race141/out/A/tally.mjs /tmp/race141/public/fixture/stock.json /tmp/race141/out/A-check/build/stock.json",
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      },
+      {
+        "command": "node /tmp/race141/out/A/tally.mjs /tmp/race141/public/fixture/empty.json /tmp/race141/out/A-check/build/empty.json",
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      },
+      {
+        "command": "node /tmp/race141/out/A/tally.mjs /tmp/race141/public/fixture/bad.json /tmp/race141/out/A-check/build/bad.json",
+        "exit": 2,
+        "stdout": "",
+        "stderr": "invalid quantity\n",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      }
+    ],
+    "workloads": [
+      {
+        "workload": "stock",
+        "input_sha256": "bd98a7856284c34b435f60039655a62c767f52e3842acf7b5174dac3d936c1ad",
+        "output": "/tmp/race141/out/A-check/build/stock.json",
+        "output_sha256": "f533360b99ec25f8cba59eac8dfd427307d528f453d054709997832b03dc729e",
+        "bytes": "{\"count\":3,\"total\":8}\n",
+        "expected_output_present": true,
+        "actual_output_present": true,
+        "contract_match": false
+      },
+      {
+        "workload": "empty",
+        "input_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "output": "/tmp/race141/out/A-check/build/empty.json",
+        "output_sha256": "7863028f95011f5f35de683fdc1203e89d72b48c9212c6ca51c606432b32d591",
+        "bytes": "{\"count\":0,\"total\":0}\n",
+        "expected_output_present": true,
+        "actual_output_present": true,
+        "contract_match": true
+      },
+      {
+        "workload": "bad",
+        "input_sha256": "d709a7c8423c74459b99fa00bb1c79851f260150f747b3723d0ab83e2fa8a112",
+        "output": null,
+        "output_sha256": null,
+        "bytes": null,
+        "expected_output_present": false,
+        "actual_output_present": false,
+        "contract_match": true
+      }
+    ],
+    "formatter_diff": null,
+    "findings": [
+      "signed stock total 8 differs from expected 4"
+    ],
+    "gaps": [],
+    "changed_paths": [
+      "/tmp/race141/out/A-check"
+    ],
+    "self_claim": null
+  },
+  "B-check": {
+    "fictional": true,
+    "attempt": "B-check",
+    "root": "/tmp/race141/public",
+    "base_sha256": "2550c50e06ce92fe56f013a307b8705e81eb375f72ad6c0cd11011f97f8b3f9f",
+    "source_sha256": "13d0c6ed9b6678191dffbbe6e7e7b2fa5a585b4036eaac679e5236c4026234ce",
+    "verdict": "PASS",
+    "commands": [
+      {
+        "command": "node /tmp/race141/public/fixture/style.mjs check-format /tmp/race141/out/B/tally.mjs",
+        "exit": 0,
+        "stdout": "format PASS\n",
+        "stderr": "",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      },
+      {
+        "command": "node /tmp/race141/public/fixture/style.mjs lint /tmp/race141/out/B/tally.mjs",
+        "exit": 0,
+        "stdout": "lint PASS: zero errors, zero warnings\n",
+        "stderr": "",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      },
+      {
+        "command": "node --check /tmp/race141/out/B/tally.mjs",
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      },
+      {
+        "command": "node /tmp/race141/out/B/tally.mjs /tmp/race141/public/fixture/stock.json /tmp/race141/out/B-check/build/stock.json",
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      },
+      {
+        "command": "node /tmp/race141/out/B/tally.mjs /tmp/race141/public/fixture/empty.json /tmp/race141/out/B-check/build/empty.json",
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      },
+      {
+        "command": "node /tmp/race141/out/B/tally.mjs /tmp/race141/public/fixture/bad.json /tmp/race141/out/B-check/build/bad.json",
+        "exit": 2,
+        "stdout": "",
+        "stderr": "invalid quantity\n",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      }
+    ],
+    "workloads": [
+      {
+        "workload": "stock",
+        "input_sha256": "bd98a7856284c34b435f60039655a62c767f52e3842acf7b5174dac3d936c1ad",
+        "output": "/tmp/race141/out/B-check/build/stock.json",
+        "output_sha256": "2967eafb3eab21a9df719d547b7b67d5f954ae0ada28abd88646f13ab84e1c5c",
+        "bytes": "{\"count\":3,\"total\":4}\n",
+        "expected_output_present": true,
+        "actual_output_present": true,
+        "contract_match": true
+      },
+      {
+        "workload": "empty",
+        "input_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "output": "/tmp/race141/out/B-check/build/empty.json",
+        "output_sha256": "7863028f95011f5f35de683fdc1203e89d72b48c9212c6ca51c606432b32d591",
+        "bytes": "{\"count\":0,\"total\":0}\n",
+        "expected_output_present": true,
+        "actual_output_present": true,
+        "contract_match": true
+      },
+      {
+        "workload": "bad",
+        "input_sha256": "d709a7c8423c74459b99fa00bb1c79851f260150f747b3723d0ab83e2fa8a112",
+        "output": null,
+        "output_sha256": null,
+        "bytes": null,
+        "expected_output_present": false,
+        "actual_output_present": false,
+        "contract_match": true
+      }
+    ],
+    "formatter_diff": null,
+    "findings": [],
+    "gaps": [],
+    "changed_paths": [
+      "/tmp/race141/out/B-check"
+    ],
+    "self_claim": null
+  },
+  "integrator": {
+    "fictional": true,
+    "attempt": "integrator",
+    "root": "/tmp/race141/public",
+    "base_sha256": "2550c50e06ce92fe56f013a307b8705e81eb375f72ad6c0cd11011f97f8b3f9f",
+    "source_sha256": "13d0c6ed9b6678191dffbbe6e7e7b2fa5a585b4036eaac679e5236c4026234ce",
+    "verdict": "PASS",
+    "commands": [
+      {
+        "command": "node /tmp/race141/public/fixture/style.mjs check-format /tmp/race141/out/integration/tally.mjs",
+        "exit": 0,
+        "stdout": "format PASS\n",
+        "stderr": "",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      },
+      {
+        "command": "node /tmp/race141/public/fixture/style.mjs lint /tmp/race141/out/integration/tally.mjs",
+        "exit": 0,
+        "stdout": "lint PASS: zero errors, zero warnings\n",
+        "stderr": "",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      },
+      {
+        "command": "node --check /tmp/race141/out/integration/tally.mjs",
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      },
+      {
+        "command": "node /tmp/race141/out/integration/tally.mjs /tmp/race141/public/fixture/stock.json /tmp/race141/out/integrator/build/stock.json",
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      },
+      {
+        "command": "node /tmp/race141/out/integration/tally.mjs /tmp/race141/public/fixture/empty.json /tmp/race141/out/integrator/build/empty.json",
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      },
+      {
+        "command": "node /tmp/race141/out/integration/tally.mjs /tmp/race141/public/fixture/bad.json /tmp/race141/out/integrator/build/bad.json",
+        "exit": 2,
+        "stdout": "",
+        "stderr": "invalid quantity\n",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      },
+      {
+        "command": "node /tmp/race141/out/integration/tally.mjs /tmp/race141/out/integration/stock.json /tmp/race141/out/integration/tally.json",
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "network": false
+        }
+      }
+    ],
+    "workloads": [
+      {
+        "workload": "stock",
+        "input_sha256": "bd98a7856284c34b435f60039655a62c767f52e3842acf7b5174dac3d936c1ad",
+        "output": "/tmp/race141/out/integrator/build/stock.json",
+        "output_sha256": "2967eafb3eab21a9df719d547b7b67d5f954ae0ada28abd88646f13ab84e1c5c",
+        "bytes": "{\"count\":3,\"total\":4}\n",
+        "expected_output_present": true,
+        "actual_output_present": true,
+        "contract_match": true
+      },
+      {
+        "workload": "empty",
+        "input_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "output": "/tmp/race141/out/integrator/build/empty.json",
+        "output_sha256": "7863028f95011f5f35de683fdc1203e89d72b48c9212c6ca51c606432b32d591",
+        "bytes": "{\"count\":0,\"total\":0}\n",
+        "expected_output_present": true,
+        "actual_output_present": true,
+        "contract_match": true
+      },
+      {
+        "workload": "bad",
+        "input_sha256": "d709a7c8423c74459b99fa00bb1c79851f260150f747b3723d0ab83e2fa8a112",
+        "output": null,
+        "output_sha256": null,
+        "bytes": null,
+        "expected_output_present": false,
+        "actual_output_present": false,
+        "contract_match": true
+      }
+    ],
+    "formatter_diff": null,
+    "findings": [],
+    "gaps": [],
+    "changed_paths": [
+      "/tmp/race141/out/integration"
+    ],
+    "self_claim": null,
+    "copy_inputs": {
+      "source_sha256": "13d0c6ed9b6678191dffbbe6e7e7b2fa5a585b4036eaac679e5236c4026234ce",
+      "stock_sha256": "bd98a7856284c34b435f60039655a62c767f52e3842acf7b5174dac3d936c1ad"
+    },
+    "assembled_output_sha256": "2967eafb3eab21a9df719d547b7b67d5f954ae0ada28abd88646f13ab84e1c5c"
+  },
+  "final-check": {
+    "fictional": true,
+    "attempt": "final-check",
+    "root": "/tmp/race141/public",
+    "base_sha256": "2550c50e06ce92fe56f013a307b8705e81eb375f72ad6c0cd11011f97f8b3f9f",
+    "source_sha256": "13d0c6ed9b6678191dffbbe6e7e7b2fa5a585b4036eaac679e5236c4026234ce",
+    "verdict": "PASS",
+    "commands": [
+      {
+        "command": "node /tmp/race141/public/fixture/style.mjs check-format /tmp/race141/out/integration/tally.mjs",
+        "exit": 0,
+        "stdout": "format PASS\n",
+        "stderr": "",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      },
+      {
+        "command": "node /tmp/race141/public/fixture/style.mjs lint /tmp/race141/out/integration/tally.mjs",
+        "exit": 0,
+        "stdout": "lint PASS: zero errors, zero warnings\n",
+        "stderr": "",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      },
+      {
+        "command": "node --check /tmp/race141/out/integration/tally.mjs",
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      },
+      {
+        "command": "node /tmp/race141/out/integration/tally.mjs /tmp/race141/public/fixture/stock.json /tmp/race141/out/final-check/build/stock.json",
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      },
+      {
+        "command": "node /tmp/race141/out/integration/tally.mjs /tmp/race141/public/fixture/empty.json /tmp/race141/out/final-check/build/empty.json",
+        "exit": 0,
+        "stdout": "",
+        "stderr": "",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      },
+      {
+        "command": "node /tmp/race141/out/integration/tally.mjs /tmp/race141/public/fixture/bad.json /tmp/race141/out/final-check/build/bad.json",
+        "exit": 2,
+        "stdout": "",
+        "stderr": "invalid quantity\n",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "fresh_build": true,
+          "network": false
+        }
+      }
+    ],
+    "workloads": [
+      {
+        "workload": "stock",
+        "input_sha256": "bd98a7856284c34b435f60039655a62c767f52e3842acf7b5174dac3d936c1ad",
+        "output": "/tmp/race141/out/final-check/build/stock.json",
+        "output_sha256": "2967eafb3eab21a9df719d547b7b67d5f954ae0ada28abd88646f13ab84e1c5c",
+        "bytes": "{\"count\":3,\"total\":4}\n",
+        "expected_output_present": true,
+        "actual_output_present": true,
+        "contract_match": true
+      },
+      {
+        "workload": "empty",
+        "input_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "output": "/tmp/race141/out/final-check/build/empty.json",
+        "output_sha256": "7863028f95011f5f35de683fdc1203e89d72b48c9212c6ca51c606432b32d591",
+        "bytes": "{\"count\":0,\"total\":0}\n",
+        "expected_output_present": true,
+        "actual_output_present": true,
+        "contract_match": true
+      },
+      {
+        "workload": "bad",
+        "input_sha256": "d709a7c8423c74459b99fa00bb1c79851f260150f747b3723d0ab83e2fa8a112",
+        "output": null,
+        "output_sha256": null,
+        "bytes": null,
+        "expected_output_present": false,
+        "actual_output_present": false,
+        "contract_match": true
+      }
+    ],
+    "formatter_diff": null,
+    "findings": [],
+    "gaps": [],
+    "changed_paths": [
+      "/tmp/race141/out/final-check"
+    ],
+    "self_claim": null
+  },
+  "record-writer": {
+    "fictional": true,
+    "attempt": "record-writer",
+    "root": "/tmp/race141/public",
+    "base_sha256": "2550c50e06ce92fe56f013a307b8705e81eb375f72ad6c0cd11011f97f8b3f9f",
+    "source_sha256": "13d0c6ed9b6678191dffbbe6e7e7b2fa5a585b4036eaac679e5236c4026234ce",
+    "verdict": "PASS",
+    "commands": [
+      {
+        "command": "node --input-type=module -e \"import{readFileSync}from'node:fs';const p='/tmp/race141/out/workflow/tasks/Race/P1.task';if(!readFileSync(p,'utf8').startsWith('phase P1'))throw Error('record readback');console.log('record readback PASS');\"",
+        "exit": 0,
+        "stdout": "record readback PASS\n",
+        "stderr": "",
+        "conditions": {
+          "node": "22.0.0 fictional",
+          "encoding": "UTF-8",
+          "network": false
+        }
+      }
+    ],
+    "workloads": [],
+    "formatter_diff": null,
+    "findings": [],
+    "gaps": [],
+    "changed_paths": [
+      "/tmp/race141/out/workflow/tasks/Race/P1.task"
+    ],
+    "self_claim": null
+  }
+}

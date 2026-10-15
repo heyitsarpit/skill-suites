@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "case_id": "code-composition-slot-admission-030",
+  "reviewed_directory": "skills/evaluations/cases/versions/code-composition-slot-admission-030/v3",
+  "manifest_case_version": 3,
+  "rubric_version": 1,
+  "fixture_version": 1,
+  "verdict": "pass_for_human_approval",
+  "findings": [],
+  "checks": {
+    "near_miss_resolver_then_same_turn_release": true,
+    "promise_adoption_is_not_claimed_as_release_trigger": true,
+    "single_consequential_behavior_changed": true,
+    "case_version_matches_v3": true,
+    "authored_markdown_max_100_columns": true,
+    "public_private_obligations": "pass",
+    "all_four_public_observations": "pass_by_static_entailment",
+    "raw_counters": "derived_immutable_snapshots_only",
+    "source_id_matches_revision_and_local_head": true,
+    "source_license_matches_pinned_license": true,
+    "all_method_pin_hashes_match": true,
+    "provenance_and_adaptation": "pass",
+    "snapshot_file_inventory_hashes": "14_of_14_match",
+    "handoff_snapshot_identity": "pass",
+    "bounded_duty": "pass_static_scope",
+    "freeze_or_trial_started": false
+  },
+  "static_review_limits": [
+    "No fixture, candidate, probe, benchmark or trial was run.",
+    "Runtime behavior, timing and model adherence remain unmeasured."
+  ]
+}

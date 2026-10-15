@@ -1,0 +1,5 @@
+Source excerpt: p-limit, index.js lines 19-89
+Repository: https://github.com/sindresorhus/p-limit
+Revision: a8a6fbe (a8a6fbec4e0e866d6d779b10889bb4f5567e70eb)
+Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+The accompanying LICENSE.txt is the MIT license for the excerpt.

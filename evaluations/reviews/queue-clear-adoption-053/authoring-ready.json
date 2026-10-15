@@ -1,0 +1,28 @@
+{
+  "case_id": "queue-clear-adoption-053",
+  "author_start_utc": "2026-10-15T02:09:51Z",
+  "start_limit": "first clock observation; initial reads preceded clock",
+  "ready_utc": "2026-10-15T02:12:31.297844+00:00",
+  "status": "READY_for_independent_review_not_frozen",
+  "case_sha256": "95debce4679e95f736c07c4557110caef3090992c6d85194358d774b82b51b72",
+  "snapshot_sha256": "9300d8b0d560bf0becde1ab33a67bebc523ec785cf30476c0e8921bcfff45822",
+  "checks": [
+    "21 actual static CLI capability checks all exit 0; artifact-checks.json contains complete observations",
+    "check-packet.py PASS",
+    "source revision matches pin; source/method SHA256 bindings match",
+    "input identity, immutable artifact and T0/T99 semantic byte blocks checked",
+    "Markdown widths checked; one-edge Task diff inspected"
+  ],
+  "registration": {
+    "skill": "to-task",
+    "source_id": "p-limit-P1",
+    "canonical_source_id": "p-limit",
+    "revision": "a8a6fbec4e0e866d6d779b10889bb4f5567e70eb",
+    "license": "MIT",
+    "case_version": 1,
+    "rubric_version": 1,
+    "fixture_version": 1,
+    "method_scope": "reuse existing IDs; genuine API prerequisite versus independent existing-API caller adoption"
+  },
+  "limits": "No product/source/method/model/candidate/harness/workload/benchmark execution or install. Fictional complete calibration is separate from actual artifact observations. No freeze before fresh independent PASS."
+}

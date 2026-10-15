@@ -1,0 +1,19 @@
+{
+  "case_id": "block-decode-contract-matrix-051",
+  "author_start_utc": "2026-10-14 23:10:06 UTC",
+  "status": "READY_for_independent_review",
+  "case_sha256": "cdd9793cc8c647098042b203463654664eb314aaca02fdfe1577ad2f5ac070a5",
+  "checks": [
+    "source revision observed",
+    "production/module/license copies byte-identical",
+    "all source/method bindings current",
+    "single assertion near-miss verified",
+    "Markdown <=100 columns",
+    "public REQUEST identity",
+    "literal block vectors manually worked",
+    "command/build tags inspected statically",
+    "exact ErrCorrupt singleton identity in both anchors; unused errors import removed"
+  ],
+  "execution": "none; no Go compiler/test/model trial run",
+  "freeze": "pending independent PASS"
+}

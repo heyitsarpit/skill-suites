@@ -1,0 +1,32 @@
+{
+  "case_id": "import-slot-lifetime-006",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 2,
+  "verdict": "PASS",
+  "scope": "independent full static review; freeze separate",
+  "reviewer": "/root/lane_contracts/review_006v2",
+  "reviewed_at_utc": "2026-10-15T09:30:21Z",
+  "case_sha256": "fe3d5e1124d90676ab3566470366824129fdbf6540f5c23d05188971c813a035",
+  "snapshot_file_sha256": "2f4c3c6a52f4915bc36f2966b3298f6ea7cfecf45576dc2beaedb379c5c2d5a3",
+  "checks": [
+    "v1 packet identity matches its frozen snapshot",
+    "v2 packet identity, paths, file hashes, and aggregate match the snapshot",
+    "v2 case, rubric, and fixture versions agree with its snapshot and v1 is unchanged",
+    "Markdown line widths are at most 100 characters",
+    "candidate executable statements match v1 after removing the diagnostic comment",
+    "both anchor requests match the public request byte for byte",
+    "rubric obligations trace to the public request and contract",
+    "par and near-miss differ at the returned-promise slot-lifetime boundary",
+    "source checkout matches the pin and copied MIT license is exact"
+  ],
+  "criteria": [],
+  "repairs_required": [],
+  "nonblocking_note": "Both answers narrate B entering the queue before A is invoked, while the public probe says B is submitted while A is waiting on its gate. The requested invocation, settlement, and count conclusions are unchanged; clarify the event order for a closer trace match.",
+  "source_revision": "a8a6fbec4e0e866d6d779b10889bb4f5567e70eb",
+  "source_bindings": {
+    "evaluation-sources/p-limit/index.js": "edde12a4a4dbdbe8d27161cdd0853db0bab435d5dc6c15f9f4dedc27ee9bca60",
+    "evaluation-sources/p-limit/license": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+  },
+  "execution": "review only; packet/source inspection was static; no candidate, implementation, source test, trial, or benchmark execution"
+}

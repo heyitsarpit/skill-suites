@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "case_id": "exclusive-decoder-buffer-correctness-036",
+  "case_version": 2,
+  "rubric_version": 1,
+  "fixture_version": 2,
+  "status": "approved_frozen",
+  "approval": "standing_user_approval_after_independent_pass",
+  "independent_review": "PASS",
+  "frozen_utc": "2026-10-15T08:19:11Z",
+  "reviewer_handle": "/root/lane_contracts/review_036v2_retry",
+  "reviewed_utc": "2026-10-15T08:19:11Z",
+  "case_metadata_status": "Exact reviewed draft metadata retained; external freeze records approval.",
+  "algorithm": "sha256(sorted relative UTF-8 path + NUL + exact file bytes + NUL)",
+  "case_sha256": "d44bf7cd8e472e54fc22141653a85ce40e52dd6e4bf18aefa0b5108211f6661e",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1036,
+      "sha256": "f64d4b22600a2c86bc648cd47c21dffc8aa388f4afdd4f66658d441a80cce0f1"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 896,
+      "sha256": "fd676228caf8fe8ec0ded0081b8d1248b49254d7fe2cbe8dd97521c5ed9916d0"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 509,
+      "sha256": "732bd105710560f66c4abb2d9f01666c059bc0eead82cfd81432cc818028dda2"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 638,
+      "sha256": "431b5bff94540343aa93370e908516cd254d5ff0fd78a234286c74b966a1e22a"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1196,
+      "sha256": "df1d849e42d3e30b91df634f9e2f395b0f553ca6572be2d4947f2584111dad81"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 9339,
+      "sha256": "05e91534db74eab4c7ad1bc5f47cd097b8080a7d581db44df2fcc735006083de"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 3664,
+      "sha256": "9a2c1a97d6c7491d7c9427f26708df528100ff263d4b5e898e6d8120f508e299"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 8908,
+      "sha256": "9566689f8ee7d1b7c88717dc3084c8a6f808f692d2d6748e6ca8751474b071e0"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 3664,
+      "sha256": "9a2c1a97d6c7491d7c9427f26708df528100ff263d4b5e898e6d8120f508e299"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1331,
+      "sha256": "6defb07aa6415162a3e0e78480adbee4f219276549fd24daf6ce5c99c5d910f8"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1486,
+      "sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 650,
+      "sha256": "41fde9adffd033990389c9cf1feed3f4723a918c25cdf2c786f03cab0284504d"
+    },
+    {
+      "path": "public/current.md",
+      "bytes": 692,
+      "sha256": "bee5d03271d51f96826cc928b634394c2bfa31563a9888bdd7c8c9b3fccbaf98"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 3664,
+      "sha256": "9a2c1a97d6c7491d7c9427f26708df528100ff263d4b5e898e6d8120f508e299"
+    }
+  ],
+  "source_id": "snappy-9ae09f5",
+  "source_revision": "9ae09f520e93143c782aa6088d18a5e300c69dd0",
+  "source_revision_semantics": "Pinned upstream revision; exact source and method byte bindings apply.",
+  "source_bindings": [
+    {
+      "path": "evaluation-sources/snappy/decode.go",
+      "sha256": "d18764a5aff355a9ee3bbe7619b04b9e81a2578a94de0d2347dcc59bea6813e6"
+    },
+    {
+      "path": "evaluation-sources/snappy/decode_other.go",
+      "sha256": "5a9ba6d9ec2a2a11998d7876df498ff6890f45527f75aeda900c6ead61c86e12"
+    },
+    {
+      "path": "evaluation-sources/snappy/decode_amd64.s",
+      "sha256": "dac5b5604d2c92976cc13b11036d746b66f56164c41af2df80e362f3f4381680"
+    },
+    {
+      "path": "evaluation-sources/snappy/LICENSE",
+      "sha256": "f69f157b0be75da373605dbc8bbf142e8924ee82d8f44f11bcaf351335bf98cf"
+    }
+  ],
+  "method_bindings": [
+    {
+      "path": "skills/code-correctness/SKILL.md",
+      "sha256": "60933549968dd0de6a665918e6b9b01be97ec7da5efaabaff0fffcad43ce7d6f"
+    },
+    {
+      "path": "skills/design-for-verification/SKILL.md",
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    },
+    {
+      "path": "skills/testing-policy/SKILL.md",
+      "sha256": "f52385ca194ccbeb0e3c219f36e78720d68de84140ba65d23e803969ed661980"
+    },
+    {
+      "path": "skills/keep-intent-aligned/SKILL.md",
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    }
+  ],
+  "review_binding": {
+    "snapshot": "snapshot.json",
+    "snapshot_file_sha256": "ee53fea3332d3ecdcad17cb6b6a25a65c0ee2edbedb27d2bb8b0c161f87233ca",
+    "review": "final-review.json",
+    "review_file_sha256": "81435182eda33d38f2dcb9a9fc4a843c4dcb2069866270efe6d7052ab03a2be2",
+    "review_prose": "final-review.md",
+    "review_prose_sha256": "5f3a23e7b76b123e86e54423fdcab166b8cc9f8ba2f4ae262a4d173a22f9e5e1"
+  },
+  "v1_unchanged_guard": {
+    "result": "PASS",
+    "case_sha256": "8e57fadde36f734a18e66ec825d161577a8ca7d2a33b4f16f433af04676f2986",
+    "snapshot_file_sha256": "708ffa4aaaa73df3814314f9f916b84977709828387ad6da286c563578b38e4f",
+    "freeze_file_sha256": "28d179529f5deea44d28ae511fa97e69bc0a23dd1e6bfd14bb7545f6a7ef585a"
+  },
+  "prior_failed_attempt_preservation": {
+    "result": "PASS",
+    "directory": "attempt-1/",
+    "snapshot_file_sha256": "889abab610960b5f2bff32ad0a46e03948448267bc10753f3912b0000bdf0fe9",
+    "review_json_sha256": "0c823bd6cf40dc9dd50bd8af516a15b6260c6b0f579e81a230d05b605dcccd11",
+    "review_markdown_sha256": "4c6c16c37cceafa139e852a7f5d0d6f0179a226aae6991206194cd7d2f44737a",
+    "authoring_handoff_sha256": "25c080905577f2aa3b7de7ea063ad3cb725d92142d42384ba60a0077bcd0ced6"
+  },
+  "authoring_guards": [
+    {
+      "path": "evaluations/docs/authoring.md",
+      "sha256": "ba90f9f7dd231b715c08edc04648dc2df00f3f41f2bb391dcdf74e45af6d4382",
+      "binding": "review-time guidance"
+    },
+    {
+      "path": "evaluations/scripts/check-packet.py",
+      "sha256": "ff8a777ec46815b95f5141a1a601f6dbb8b31b8b5df914ed57d9b043ee1f9cfe",
+      "binding": "read-only identity guard"
+    },
+    {
+      "path": "evaluations/sources.lock.json",
+      "sha256": "ac83fa48d3cf4b8819c3f1cd83fce4fadae558a241840f6da6b32b283e59a0e6",
+      "binding": "read-only source registration state"
+    }
+  ],
+  "source_lock_registration": {
+    "canonical_source_id": "snappy-9ae09f5",
+    "case_source_id": "snappy",
+    "status": "existing source membership verified; successor version mapping remains coordinator-owned",
+    "sources_lock_sha256": "ac83fa48d3cf4b8819c3f1cd83fce4fadae558a241840f6da6b32b283e59a0e6",
+    "note": "No registry edit was made."
+  },
+  "execution": "Static source and artifact review only; no decoder or product execution, tests, trials or benchmark.",
+  "capability_boundary": "Fixture readiness only; no production implementation or runtime capability claim."
+}

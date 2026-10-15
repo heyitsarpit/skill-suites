@@ -1,0 +1,61 @@
+{
+  "case_id": "cache-promotion-caller-how-230",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 1,
+  "verdict": "PASS",
+  "scope": "independent full static review; freeze separate",
+  "reviewer": "/root/core_independent_review",
+  "reviewed_at_utc": "2026-10-15T08:10:57.020218+00:00",
+  "case_sha256": "4da0d092bea2b9d53a77141bf736d5190a1db8a0e52da3561cb1f959d80b2855",
+  "snapshot_file_sha256": "7aa1024ff7af385fe243ea6e3b044e227a846581a37d41fc757ba1bac02eefb8",
+  "checks": [
+    "exact packet identity",
+    "public mechanism and complete P/B vectors",
+    "F1 uncertainty retained",
+    "rubric entailed by public request",
+    "bounded how output and eight-minute scope",
+    "pinned quick-lru adaptation"
+  ],
+  "criteria": [
+    {
+      "criterion": 1,
+      "par": "par",
+      "near_miss": "fail"
+    },
+    {
+      "criterion": 2,
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": 3,
+      "par": "par",
+      "near_miss": "par"
+    },
+    {
+      "criterion": 4,
+      "par": "par",
+      "near_miss": "par"
+    }
+  ],
+  "repairs_required": [],
+  "nonblocking_note": "Near-miss contradiction is self-signaling but still isolates criterion 1; no repair required.",
+  "source_revision": "a2190ebdf8e455b95a7138803d274ff5ed57ebcd",
+  "source_bindings": {
+    "evaluation-sources/quick-lru/index.js": "500faa18fec161f8a4bbf89db83f4f6cc045b8e91ecb17a5214df7100522d7dd"
+  },
+  "guidance_drift": [
+    {
+      "path": "evaluations/docs/authoring.md",
+      "snapshot_sha256": "5291ce2af51c739f5be15bcc2029f56340211fd6be47579d0be231f8fd00917a",
+      "current_sha256": "ba90f9f7dd231b715c08edc04648dc2df00f3f41f2bb391dcdf74e45af6d4382"
+    },
+    {
+      "path": "evaluations/README.md",
+      "snapshot_sha256": "8a71c26649eba8a2a829de9c2a6982e5bc79665528c8be42226a662e7a752ea5",
+      "current_sha256": "357037ee64a145e18777567d1e5be1a6d281ebf0e78260c64f8a068f338da164"
+    }
+  ],
+  "execution": "review only; no product/source/candidate execution or benchmark"
+}

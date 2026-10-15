@@ -1,0 +1,4 @@
+Independently authored evaluation fixture and anchors, 2026.
+Private source facts: local workflow skill suite and spec-lang static grammar/help.
+No upstream implementation or copyrighted excerpt redistributed in public fixture.
+Local guidance redistribution review remains required; spec-lang package is UNLICENSED.

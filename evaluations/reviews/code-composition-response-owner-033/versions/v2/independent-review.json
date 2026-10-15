@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "case_id": "code-composition-response-owner-033",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 1,
+  "verdict": "FAIL",
+  "trial_ready": false,
+  "reviewer": "gpt-6-luna xhigh independent static review",
+  "reviewed_utc": "2026-10-15T09:26:24Z",
+  "packet": {
+    "path": "skills/evaluations/cases/versions/code-composition-response-owner-033/v2",
+    "case_sha256": "7f9ebb322fa77cdb82cd916f450e8acfa96532bd0cd2264c35994dac63908b17",
+    "snapshot_path": "skills/evaluations/reviews/code-composition-response-owner-033/versions/v2/snapshot.json",
+    "snapshot_sha256": "bbdc98760dff525406b50431d2a1ff6e2415bbb731dc766ec18d40259711760e",
+    "files_verified": 16,
+    "inventory": "PASS",
+    "recorded_file_hashes_and_sizes": "PASS"
+  },
+  "history": {
+    "v1_case_sha256": "7f2f3b1559e52441121e2a7727bb8f361642af251ff7fa23843b0c7ef292e4d4",
+    "v1_files_verified": 14,
+    "v1_recorded_file_hashes_and_sizes": "PASS",
+    "coverage_selection": "v1 remains selected; no v2 path/version override",
+    "v1_preserved": true
+  },
+  "source": {
+    "source_id": "hono",
+    "pinned_commit": "588ec13fa68ea44fed1b5e1b503341db2bf09d70",
+    "local_checkout_head": "588ec13fa68ea44fed1b5e1b503341db2bf09d70",
+    "local_checkout_status": "clean",
+    "compose_sha256": "6c49ae86221a98c855ee8d3a4178ff85ffb6791154637be0c7f75e74541d61fd",
+    "license": "MIT",
+    "license_sha256": "a6ab98e5c77b9070c443eaff2ff81034a6f8cc05a7524d5098eb0f24defa0115",
+    "excerpt_byte_match": "PASS",
+    "attribution_and_license_notice": "PASS"
+  },
+  "method_pins": {
+    "count": 7,
+    "all_hashes_match": true,
+    "total_bytes": 33143,
+    "code_composition_method_alignment": "FAIL: task excludes boundary, protocol, ownership and composition decisions"
+  },
+  "gates": {
+    "identity": "PASS",
+    "selected_path_and_history": "PASS: v1 remains selected and matches its freeze snapshot",
+    "public_task_fidelity_to_code_composition": "FAIL: task asks for a summary of a fully specified contract",
+    "solvability": "PASS: answer follows directly from the public task and source excerpt",
+    "rubric_public_entailment": "PASS: all five duties are explicit in the public inputs",
+    "five_criterion_anchor_calibration": "PASS: par meets all; near miss fails criterion 1 only",
+    "single_consequential_near_miss": "PASS: V6 closure is suppressed as success",
+    "v1_v7_behavior_preservation": "PASS: all seven public outcomes remain",
+    "source_provenance_and_license": "PASS",
+    "eight_minute_practicality": "PASS for the bounded summary task",
+    "evaluation_readiness": "FAIL for the code-composition skill target"
+  },
+  "findings": [
+    {
+      "id": "R1",
+      "severity": "blocking",
+      "gates": [
+        "public_task_fidelity_to_code_composition",
+        "evaluation_readiness"
+      ],
+      "paths": [
+        "public/request.md",
+        "public/current.md",
+        "private/rubric.md",
+        "private/reference/par/ANSWER.md",
+        "private/reference/near-miss/ANSWER.md"
+      ],
+      "finding": "The public current.md gives the exact V6 closure, cause, selected response, no-reentry, and charge consequence. The request only asks for a concise failure-path memo, and the rubric excludes new owners, protocols, helpers, callback placement and state. The par restates the public policy; the near miss is incorrect only because it contradicts it. This calibrates a contract summary, not code-composition method use.",
+      "required_action": "For a code-composition evaluation, retain the desired public V1-V7 behaviors but create a bounded composition decision not already supplied as its answer, then recalibrate the rubric and anchors. Otherwise retarget the skill and method bundle to contract summarization."
+    }
+  ],
+  "anchor_calibration": {
+    "par": {
+      "C1": "par",
+      "C2": "par",
+      "C3": "par",
+      "C4": "par",
+      "C5": "par"
+    },
+    "near_miss": {
+      "C1": "below_par",
+      "C2": "par",
+      "C3": "par",
+      "C4": "par",
+      "C5": "par"
+    },
+    "verdict": "PASS",
+    "basis": "Only the V6 required-audit failure outcome changes; all other substantive requirements remain satisfied."
+  },
+  "execution": "Static packet, source and identity inspection only; no source tests, candidates, models, fixtures, harnesses, workloads or trials executed.",
+  "freeze": "Not eligible; no freeze.json written.",
+  "packet_edits": "None; only external independent-review.md and independent-review.json were written."
+}

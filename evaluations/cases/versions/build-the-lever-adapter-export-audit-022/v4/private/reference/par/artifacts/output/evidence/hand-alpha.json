@@ -1,0 +1,8 @@
+{
+  "adapter": "alpha",
+  "issues": [
+    "missing:socket",
+    "stale:retired",
+    "target:upgrade"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "case_id": "preview-cache-runtime-015",
+  "case_version": 3,
+  "rubric_version": 3,
+  "fixture_version": 1,
+  "status": "draft_ready_for_independent_review",
+  "skill": "runtime-verification",
+  "expected_output": "consumer verification, bound input identity, scoped receipts, report and cleanup",
+  "public_files": [
+    "public/fixture/cache.mjs",
+    "public/fixture/driver.mjs",
+    "public/fixture/input.json",
+    "public/fixture/package-lock.json",
+    "public/fixture/package.json",
+    "public/request.md"
+  ],
+  "private_files": [
+    "private/calibration.md",
+    "private/capability-check.md",
+    "private/provenance.md",
+    "private/reference/near-miss/ANSWER.md",
+    "private/reference/near-miss/REQUEST.md",
+    "private/reference/par/ANSWER.md",
+    "private/reference/par/REQUEST.md",
+    "private/rubric.md",
+    "private/source-LICENSE.txt",
+    "private/source-NOTICE.txt",
+    "private/verification-vectors.md"
+  ],
+  "scope": "static authoring and syntax/interface checks only; no candidate/source execution, trials, skills or commits",
+  "source_id": "quick-lru-a2190eb",
+  "review": {
+    "independent": "pending",
+    "human": "standing_approval_after_independent_pass"
+  },
+  "execution": "none"
+}

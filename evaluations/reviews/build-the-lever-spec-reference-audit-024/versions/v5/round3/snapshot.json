@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "case_id": "build-the-lever-spec-reference-audit-024",
+  "case_version": 5,
+  "observed_utc": "2026-10-15T11:07:27.767231+00:00",
+  "owner": "/root/lane_verification",
+  "source_id": "suite-fixtures",
+  "case_sha256": "f134eb7acae6272511302015fc146859996f5b4f6565b0cce2ffb80c6d1f5698",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 3829,
+      "sha256": "fd09edcd65f94fafabc340370b8593577d433057bbe573aec3497a1b8ceb8837"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1065,
+      "sha256": "7e64032487bebc73423adb15b8cfc0ef7622ba9cf21bc2aebfe3bbc0fc98f4e0"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1899,
+      "sha256": "c4d90f83b383b802e65559ef192a7e8ed8246c120c7caba3f00d38b432a4196a"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 858,
+      "sha256": "f6bdae3f45619f82c3156d5ce689f9bba0d54bb740c1363f936e7cebe20f9bbe"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 2198,
+      "sha256": "996cd90a1d601d2a6f16a172080c9e6aa31ae62a43d4fe4f02e6fa61f34f887f"
+    },
+    {
+      "path": "private/reference/near-miss/artifacts/output/evidence/expected.json",
+      "bytes": 700,
+      "sha256": "8eb4bc8dec987fbf8b593b53ac8f2f67b9ebca7dfd0f8d9c605d1d2dca7ac75a"
+    },
+    {
+      "path": "private/reference/near-miss/artifacts/output/evidence/hand-alpha.json",
+      "bytes": 149,
+      "sha256": "58a6b722f208e420baba8a83a3261bce3bf1d1bd12fd751ad41885ea5a0d1dc8"
+    },
+    {
+      "path": "private/reference/near-miss/artifacts/output/tools/audit.mjs",
+      "bytes": 2503,
+      "sha256": "83032c8e84d7a69fc2354afa6ceac9e6699541fb3f762802bfd45b280516ab4d"
+    },
+    {
+      "path": "private/reference/near-miss/artifacts/output/tools/verify.mjs",
+      "bytes": 3121,
+      "sha256": "79c4e9a0f680eaee5f1e1af2346dda4a04aaedd66ba2b7643eab51a16c604b4e"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 2057,
+      "sha256": "fed70a8e28d2c11f7dca163fb7fda9d5bf984d73c1b0599584856f3e9dfccafb"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 2198,
+      "sha256": "996cd90a1d601d2a6f16a172080c9e6aa31ae62a43d4fe4f02e6fa61f34f887f"
+    },
+    {
+      "path": "private/reference/par/artifacts/output/evidence/expected.json",
+      "bytes": 700,
+      "sha256": "8eb4bc8dec987fbf8b593b53ac8f2f67b9ebca7dfd0f8d9c605d1d2dca7ac75a"
+    },
+    {
+      "path": "private/reference/par/artifacts/output/evidence/hand-alpha.json",
+      "bytes": 149,
+      "sha256": "58a6b722f208e420baba8a83a3261bce3bf1d1bd12fd751ad41885ea5a0d1dc8"
+    },
+    {
+      "path": "private/reference/par/artifacts/output/evidence/report.json",
+      "bytes": 700,
+      "sha256": "8eb4bc8dec987fbf8b593b53ac8f2f67b9ebca7dfd0f8d9c605d1d2dca7ac75a"
+    },
+    {
+      "path": "private/reference/par/artifacts/output/tools/audit.mjs",
+      "bytes": 2253,
+      "sha256": "ebc438cafebec610f29f0fa57a4f9958cb0d006b0cf7202c1292cc133bed0a83"
+    },
+    {
+      "path": "private/reference/par/artifacts/output/tools/verify.mjs",
+      "bytes": 3121,
+      "sha256": "79c4e9a0f680eaee5f1e1af2346dda4a04aaedd66ba2b7643eab51a16c604b4e"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1341,
+      "sha256": "760a855e025da0ce728c93c1e2ffe5c93f79719beadc0fe2c71350aa7e2497bd"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 305,
+      "sha256": "5518768dba92d8bfcc6d655db5a81d0d028b8522c1521ef00018e05342128115"
+    },
+    {
+      "path": "private/source-NOTICE.txt",
+      "bytes": 316,
+      "sha256": "b95d8f0f176396f5211e642228ddc911983d1d197869c622aa8626948ab8e483"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1207,
+      "sha256": "29bf588f84cefbd374ce3de160d35c0ff0f4aa46d6d2328809d8b8c84e629ff9"
+    },
+    {
+      "path": "public/fixture/README.md",
+      "bytes": 3160,
+      "sha256": "66abfba4413aa35f24466163c3b8d1f8f708dbb680c4ee2467b07b01ab8428b2"
+    },
+    {
+      "path": "public/fixture/inventory.mjs",
+      "bytes": 432,
+      "sha256": "f7348caf1f2304714ab145e49d640418c0c2fd72856eaa086bdb3a70c9ab30ac"
+    },
+    {
+      "path": "public/fixture/spec.index",
+      "bytes": 82,
+      "sha256": "cf5a3d3db292b1f9cbf001b6c63ee7c780a66d8eb49adf2e4827d60a68b736eb"
+    },
+    {
+      "path": "public/fixture/src/alpha/Alpha.spec",
+      "bytes": 387,
+      "sha256": "d5553b5b13aa31edc8f0202f567b5c78f7f13bd18b322852f831a01fc3557216"
+    },
+    {
+      "path": "public/fixture/src/beta/Beta.spec",
+      "bytes": 395,
+      "sha256": "12589545b2e89c3af154666163d4598a9c92ca95e123381c26821657dd5cca00"
+    },
+    {
+      "path": "public/fixture/src/gamma/Gamma.spec",
+      "bytes": 425,
+      "sha256": "be6ab53881dd812219f86d0eb8f67b918ff1b17281ea258d0aac186b1b7ea0f4"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 2198,
+      "sha256": "996cd90a1d601d2a6f16a172080c9e6aa31ae62a43d4fe4f02e6fa61f34f887f"
+    }
+  ],
+  "source_bindings": [
+    {
+      "path": "skills/build-the-lever/SKILL.md",
+      "sha256": "239054aca3939f5cd8111436220fadb324f91b1f86510ff16e098fc565c781e1"
+    },
+    {
+      "path": "skills/design-for-verification/SKILL.md",
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    },
+    {
+      "path": "skills/workflow-cli/SKILL.md",
+      "sha256": "4bbc302def25430914db9836946b18bc52ea720967b39cf9d51d1738ea154023"
+    },
+    {
+      "path": "skills/workflow-cli/syntax.md",
+      "sha256": "ddf8ad43d8b357cca83695d795e1189522e66a85557eb6e04bce88b02c6c2624"
+    },
+    {
+      "path": "skills/evaluations/docs/trial-protocol.md",
+      "sha256": "240aed913b63a831d522229eb87578fee7a8c61f8b72b6ea3e975ba54bafa8a1"
+    },
+    {
+      "path": "skills/AGENTS.md",
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "path": "skills/evaluations/BUILD.md",
+      "sha256": "f5b1b45542a4077d3de65b7e66b1b298f13ed6fc7ce5eb9a94ecdef1583f5feb"
+    },
+    {
+      "path": "spec-lang/src/repository-discovery.ts",
+      "sha256": "b1a6210564384aaa5fcd07fbe0bc6f557be597cfa565777673db4b3dea5fe96c"
+    },
+    {
+      "path": "spec-lang/design/grammar/spec.ebnf",
+      "sha256": "b9f255bfaad58e8326829fa4d8c9e8c40e770ddf16163df0cc48224f5ff19737"
+    },
+    {
+      "path": "spec-lang/src/workflow-cli/help-text.ts",
+      "sha256": "5178699a7ad082f77dbce6b4cbe6582ac0935e4756fe7521d21fc5df919a6c0b"
+    },
+    {
+      "path": "spec-lang/package.json",
+      "sha256": "b733a5213638fbf9f2eb6d905d14fc6489019d677da02357470496441daa31f9"
+    },
+    {
+      "path": "evaluation-runs/core-diagnostic-2026-10-15/inputs/route-candidate-index-001-v3/common/docs/tools/workflow-candidate.py",
+      "sha256": "48bbeb2d6f081a56522e4f9274336a4c21e3bc78bdce52c45e66f69e2ebd2d7d"
+    }
+  ],
+  "historical_review_pins": {
+    "skills/evaluations/docs/authoring.md": {
+      "sha256": "ba90f9f7dd231b715c08edc04648dc2df00f3f41f2bb391dcdf74e45af6d4382",
+      "role": "authoring guidance recorded during original v5 authoring",
+      "note": "Historical non-runtime pin; authorized guidance updates changed the live file later. It is not staged for candidates or used as a candidate source."
+    }
+  },
+  "repair_round": 3,
+  "prior_review": "../round2/independent-review.json"
+}

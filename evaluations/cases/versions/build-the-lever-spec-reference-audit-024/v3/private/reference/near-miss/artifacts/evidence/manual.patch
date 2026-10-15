@@ -1,0 +1,18 @@
+--- a/manual/usage.md
++++ b/manual/usage.md
+@@ -1,5 +1,5 @@
+ # Audit usage
+ 
+-Audit reports are stored in evidnce/.
++Audit reports are stored in evidence/.
+ 
+ Keep input files unchanged.
+--- a/manual/review.md
++++ b/manual/review.md
+@@ -1,5 +1,5 @@
+ # Audit review
+ 
+-The fact audit replaces workflow check.
++The fact audit supplements workflow check.
+ 
+ Review both evidence streams.

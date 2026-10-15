@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "case_id": "code-composition-frame-session-032",
+  "case_version": 4,
+  "status": "frozen",
+  "frozen_utc": "2026-10-15T09:32:42Z",
+  "case_path": "skills/evaluations/cases/versions/code-composition-frame-session-032/v4",
+  "case_sha256": "f3b28c1844cdd3f2d31c0129ce7ad1afde5ee684096f89e629bbe0ce10a8dfdb",
+  "snapshot": {
+    "path": "snapshot.json",
+    "sha256": "175329c3229c21a4e51bf6f51fb1afe49a26f91505c803277666e5d39bc5c841"
+  },
+  "independent_review": {
+    "path": "independent-review.md",
+    "sha256": "86a18bb2fc8aaf75d3668855010dd166280d8e79d8258158f5d43e659d7bac00",
+    "verdict": "PASS"
+  }
+}

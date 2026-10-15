@@ -1,0 +1,3 @@
+CC0-1.0 applies only to original synthetic Lumen 197 public request and fixture bytes.
+Copied installed methods/templates are excluded and retain upstream terms.
+https://creativecommons.org/publicdomain/zero/1.0/

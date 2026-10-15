@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "case_id": "archive-generation-evidence-alignment-186",
+  "case_version": 3,
+  "reviewer": "/root/lane_planning/review186_v3",
+  "reviewed_at_utc": "2026-10-15T09:28:19Z",
+  "verdict": "hold",
+  "blocking_findings": [
+    {
+      "id": "B1",
+      "severity": "blocking",
+      "gate": "whole_read_outcome_entailment_and_calibration",
+      "finding": "Public duty 4 asks for the outcome if one committed generation cannot serve the full read, and rubric C5 requires a defined outcome. O1/G3 prohibit mixed generations but do not select failure, retry, or another whole-read behavior. V5 and the par answer instead leave the behavior open as a gate. V3 removes v2 finding B's explicit exhaustion behavior from public inputs, so a concrete outcome is not evidence-entailed.",
+      "action": "Before trial, align public duty 4, C5, V5, calibration, and par. Prefer requiring candidates to preserve the behavior as an open decision and final validation gate. If a concrete behavior is required, supply its authority or permitted provisional scope publicly and update the par."
+    }
+  ],
+  "nonblocking_findings": [],
+  "gates": {
+    "scope_fit": "pass",
+    "bounded_duty_under_300_words": "pass",
+    "public_rubric_entailment": "hold",
+    "anchor_single_difference": "pass",
+    "record_identity_and_preservation": "pass",
+    "method_and_source_pins": "pass",
+    "license_scope_and_provenance": "pass",
+    "synthetic_evidence_limits": "pass",
+    "solution_recipe_removal": "pass",
+    "snapshot_identity": "pass"
+  },
+  "checks": {
+    "v3_packet": "19 manifest entries, paths, byte counts, SHA-256 values, aggregate, and case metadata file set match",
+    "v3_review_snapshot": "raw SHA-256 matches 6bb379f983900743cef9af7d5f818e939892a3a2a2e86509fa67e03b1f2c06b7",
+    "v1_identity": "25 frozen manifest entries and aggregate match; preserved original packet remains at its original path",
+    "v2_identity": "19 manifest entries and aggregate match; saved review snapshot raw SHA-256 matches",
+    "preservation": "v1 records.json and reader.mjs are byte-identical to their v2 copies",
+    "request_identity": "public request and both private anchor requests match byte-for-byte",
+    "word_counts": {
+      "public_request": 235,
+      "par_answer": 237,
+      "near_miss_answer": 242
+    },
+    "anchor_difference": "only the near-miss claim that E4 validates current r5 is consequentially changed",
+    "source_ranges": "all five excerpt spans exactly match their pinned upstream groupcache.go ranges",
+    "source_bytes": "upstream groupcache.go hash matches its pin",
+    "license": "included full Apache-2.0 license is byte-identical to upstream and matches its pin; synthetic CC0 scope is separate",
+    "method_pins": "both exact method file hashes match current method bytes; revision is explicitly context-only",
+    "solution_recipe": "public v3 packet omits finding B, generation-token proposal, retained-snapshot proposal, and explicit exhaustion behavior",
+    "execution": "no fixture, workload, implementation, candidate, trial, or source code was executed"
+  },
+  "limits": [
+    "Static review cannot establish Archive runtime behavior, actual writer activity, repair, adoption, final checks, or acceptance.",
+    "The case is not ready for a candidate pair until B1 is repaired and independently re-reviewed."
+  ]
+}

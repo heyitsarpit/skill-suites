@@ -1,0 +1,5 @@
+{
+  "case_id": "queue-clear-adoption-053",
+  "first_observed_utc": "2026-10-15T02:09:51Z",
+  "note": "Initial static reads preceded first clock observation; no fabricated earlier start."
+}

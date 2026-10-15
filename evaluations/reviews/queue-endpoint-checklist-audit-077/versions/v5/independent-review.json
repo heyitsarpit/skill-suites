@@ -1,0 +1,46 @@
+{
+  "case_id": "queue-endpoint-checklist-audit-077",
+  "case_version": 5,
+  "rubric_version": 3,
+  "fixture_version": 2,
+  "status": "HOLD",
+  "trial_ready": false,
+  "findings": [
+    {
+      "severity": "blocker",
+      "file": "public/request.md",
+      "line": 70,
+      "summary": "The sentence says the deadline is not B's completion time, supplying an interpretation the candidate should derive. Remove it while retaining the raw E outcome at 2,000 ms and ledger values."
+    }
+  ],
+  "checks": {
+    "method_name_and_diagnostic_sequence_removed": "PASS",
+    "answer_inference_recipe_removed": "HOLD",
+    "raw_workload_contract_and_observations_preserved": "PASS",
+    "public_and_private_request_mirrors": "PASS",
+    "rubric_calibration_anchors_and_vectors": "PASS",
+    "independent_arithmetic": "PASS",
+    "source_revision_excerpt_and_license": "PASS",
+    "method_pins": "PASS",
+    "v1_to_v5_packet_history_and_snapshot_integrity": "PASS",
+    "markdown_line_lengths": "PASS"
+  },
+  "packet_sha256": "0ce3a97ab73a0f57823cae8280bdfe47e98ed5d4ee29e6360cf6038cee009c2b",
+  "snapshot_sha256": "a0dc63465cb003dd9aac3df2bfa1a43d2466bfb2c596184f42832a814cb18893",
+  "source_revision": "a8a6fbec4e0e866d6d779b10889bb4f5567e70eb",
+  "source_index_sha256": "edde12a4a4dbdbe8d27161cdd0853db0bab435d5dc6c15f9f4dedc27ee9bca60",
+  "source_license_sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3",
+  "history_packet_sha256": {
+    "v1": "36e5f46e85d2de4c082a0a20fc62cd801a9ad31aeaa233a3232ed60cfd819354",
+    "v2": "5e7dd90f073c152eb4f92a00b67952090fcfca5e6977da524fe55670080073d1",
+    "v3": "cd96e90ee7a5678c57bc4d0e9cb386a078e0a8fd56d833d6d5b74c9e4131a6cf",
+    "v4": "f085783d2186f04ef030854bdcf56cf1267ebcba2a5834797d44a7453eaa110f",
+    "v5": "0ce3a97ab73a0f57823cae8280bdfe47e98ed5d4ee29e6360cf6038cee009c2b"
+  },
+  "private_reference_anchors_reviewed": true,
+  "prior_answer_files_accessed": false,
+  "candidate_trial_run": false,
+  "product_code_tests_run": false,
+  "benchmarks_run": false,
+  "fictional_commands_run": false
+}

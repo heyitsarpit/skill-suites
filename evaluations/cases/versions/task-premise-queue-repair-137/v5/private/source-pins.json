@@ -1,0 +1,24 @@
+{
+  "source_id": "synthetic-queue-premise-137",
+  "revision": null,
+  "license": null,
+  "kind": "original synthetic fixture; no upstream claim",
+  "files": [
+    {
+      "path": "public/fixture/assignment.mjs",
+      "sha256": "dcf299d46ecb76fa2a9b3d82aacf24c8634a4df00a356583ecfabc85de7fd3c7"
+    },
+    {
+      "path": "public/fixture/queue.mjs",
+      "sha256": "2a3cf0c91a1543e9cc0d7270c63a908e9e0f13dc407ca4f7ed577bc467efb219"
+    },
+    {
+      "path": "public/fixture/queue.test.mjs",
+      "sha256": "42a50469c3bccf495d75fbd02f8476cd1d97b0cf1ea7f446c3d19b81916f0ff7"
+    },
+    {
+      "path": "public/request.md",
+      "sha256": "219c820768cf1a82deae136f75198160b935b9396baf5ee9d017992b2b27bf53"
+    }
+  ]
+}

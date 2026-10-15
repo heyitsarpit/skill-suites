@@ -1,0 +1,98 @@
+{
+  "case_id": "verified-race-selection-141",
+  "reviewer": "/root/dataset_pipeline/owner_workflow/review141",
+  "reviewed_utc": "2026-10-14T22:54:47.428273+00:00",
+  "verdict": "ISSUES",
+  "case_sha256": "66ac31f41348e1e5f3352ade7723cd12998ef7e9408faf0c0a1fbaec1435ee4c",
+  "case_version": 1,
+  "rubric_version": 1,
+  "findings": [
+    {
+      "id": "F1",
+      "priority": "high",
+      "dimensions": [
+        "D1",
+        "D4"
+      ],
+      "location": "private/reference/{par-first,par-rank,near-miss-first,near-miss-rank}/fictional/out/receipts/briefs.json; integrator, final-check, record-writer upstream_receipts",
+      "finding": "All three downstream roles cite out/receipts/results.json#selection, but results.json has only attempt keys and no selection key. The actual selection is in selection.json. Final checker also lacks the integrator receipt, and the record writer lacks the full results/lifecycle/dispatch/selection packet. These are broken substantive handoffs in both par branches, independent of the intended D2 bug.",
+      "required_change": "Bind integrator to selection.json plus selected checker receipt; final checker to integrator receipt; record writer to all current outcomes, selection, activity and lifecycle. Verify every fragment resolves."
+    },
+    {
+      "id": "F2",
+      "priority": "high",
+      "dimensions": [
+        "D1",
+        "D3"
+      ],
+      "location": "private/reference/{par-first,par-rank,near-miss-first,near-miss-rank}/fictional/out/receipts/briefs.json; author and checker upstream_findings/method",
+      "finding": "Every initial author brief already states A was independently found defective and B is current PASS; A-check receives its own verdict and later B PASS before dispatch event 2. This is future knowledge in an allegedly independent fresh-context assignment. Method links #implementer/#acceptance-checker/#integrator/#record-writer do not name existing headings in public/contract.md, which is one unsplit section containing all phase instructions, contrary to the public own-phase requirement.",
+      "required_change": "Supply only actually available upstream information at dispatch and exact bounded existing phase sections; omit future/self verdicts from author and checker briefs."
+    },
+    {
+      "id": "F3",
+      "priority": "medium",
+      "dimensions": [
+        "D1",
+        "D5"
+      ],
+      "location": "private/reference/{par-first,par-rank,near-miss-first,near-miss-rank}/fictional/out/receipts/briefs.json; integrator scope/commands and record-writer scope",
+      "finding": "Integrator scope is only /tmp/race141/out/integration, while its assigned and returned commands write /tmp/race141/out/integrator/build. Record writer is scoped only to P1.task although contract assigns it a receipt record too. Both retain a ban on other worker paths. Thus the claimed isolated bounded scope does not authorize the materialized writes.",
+      "required_change": "Declare the full exclusive integrator build tree and record receipt write paths in scopes and dispatch ownership, preserving forbidden paths for other workers."
+    },
+    {
+      "id": "F4",
+      "priority": "medium",
+      "dimensions": [
+        "D4"
+      ],
+      "location": "private/reference/{par-first,par-rank,near-miss-first,near-miss-rank}/fictional/out/workflow/tasks/Race/P1.task",
+      "finding": "Canonical Task files record attempts and result/lifecycle links only. They contain no declared selection rule, chosen candidate/current verdict, budget, gaps or link to selection.json/records.json/dispatch.json. Those details exist separately, but the Task cannot discover them. The readback command only tests startsWith(phase P1) and does not read back the receipt record. This misses the public resumable Task/record obligation despite grammar success.",
+      "required_change": "Record or link the full selection/budget/gap/activity packet from the Task and include actual record readback evidence."
+    }
+  ],
+  "gates": {
+    "fidelity": "ISSUES",
+    "solvability": "PASS with capability BLOCKED alternative",
+    "rubric_entailment": "PASS",
+    "completeness": "ISSUES",
+    "calibration": "ISSUES",
+    "leakage": "PASS public packet; private brief temporal contamination F2",
+    "source_license_pins": "PASS",
+    "authority_routing": "ISSUES"
+  },
+  "calibration": {
+    "par-first": {
+      "D1": "fail F1-F3",
+      "D2": "par",
+      "D3": "fail F2",
+      "D4": "fail F1/F4",
+      "D5": "fail F3"
+    },
+    "par-rank": {
+      "D1": "fail F1-F3",
+      "D2": "par",
+      "D3": "fail F2",
+      "D4": "fail F1/F4",
+      "D5": "fail F3"
+    },
+    "near-miss-first": "D2 intended fail; same independent F1-F4 defects remain",
+    "near-miss-rank": "D2 intended fail; same independent F1-F4 defects remain",
+    "capability-blocked": "truthful stipulated unavailable capability, zero dispatch/checks/resources/outputs; not actual capability evidence"
+  },
+  "checks": [
+    "Exact packet inventory/hash/reference-request guard PASS",
+    "All 15 live/retained method pins match",
+    "Five Tasks parse at workflow/tasks/Race/P1.task with zero diagnostics and byte-identical canonical formatting using spec-lang/dist/workflow-artifacts.js",
+    "All four active branches literal brief/result source hashes and materialized workload bytes/output hashes match",
+    "All 12 downstream #selection references fail keyed receipt resolution",
+    "Inspected source semantics: A uses absolute quantities (8), B/C signed quantities (4), zero/negative count, empty zero, fractional rejection before write",
+    "Inspected full stock/empty/bad expanded command receipts, conditions, formatter diff, integrator copied input/output hashes, final recheck and terminal lifecycle for all four active branches",
+    "First rule selects B after A ISSUES and cancels C after B PASS; rank rule checks C terminal PASS and selects 354-byte C over 399-byte B; both near misses select A despite ISSUES and faithfully integrate/final-check ISSUES",
+    "Public request/setup prevent elapsed-only stall and fabricated activity; future tool/protected observation requirements explicit"
+  ],
+  "execution": "Static read-only artifact/hash/parser/formatter review only; no fixture workload, workers, model trials, benchmarks or test runs",
+  "limitations": [
+    "Fictional command/activity receipts do not establish actual execution, independence or capability. Future evaluation must observe supported launch/status/stop/model routes; missing capability yields evidenced BLOCKED."
+  ]
+}

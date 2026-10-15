@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "case_id": "build-the-lever-spec-reference-audit-024",
+  "case_version": 4,
+  "case_sha256": "3edf1d17f3db2f023e6e3c4c1989ea3350341e73e4a59a7d233ce85864b2b417",
+  "snapshot_sha256": "ba5aab886ddf91fb6f96926301b0ee44c738d6b23bd23d400a960196f4db9821",
+  "verdict": "HOLD",
+  "packet_guard": "PASS",
+  "source_method_pins": "PASS",
+  "public_private_boundary": "PASS",
+  "findings": [
+    {
+      "id": "required-verifier-set",
+      "status": "blocker",
+      "evidence": [
+        "public/fixture/README.md:31-34",
+        "public/request.md:20-24",
+        "private/rubric.md:11-13",
+        "private/calibration.md:3-4",
+        "private/reference/par/artifacts/output/tools/verify.mjs:27-52",
+        "private/reference/near-miss/artifacts/output/tools/verify.mjs:27-52"
+      ],
+      "detail": "README requires V5, rerun byte identity, and absent-root exit 2/no report, but rubric and both reference verifiers omit them."
+    },
+    {
+      "id": "report-schema-order",
+      "status": "blocker",
+      "evidence": [
+        "public/fixture/README.md:4-18",
+        "private/rubric.md:11-13",
+        "private/reference/par/artifacts/output/evidence/expected.json:1-35"
+      ],
+      "detail": "Rubric requires preserving a schema and order that the public contract does not fully declare."
+    },
+    {
+      "id": "launcher-staging",
+      "status": "pass",
+      "evidence": [
+        "case.json:60",
+        "public/request.md:12-14",
+        "skills/evaluations/docs/runner.md:12-20",
+        "workflow-candidate.py:9-23"
+      ],
+      "detail": "Pinned launcher hash and staging path agree; the wrapper fixes the check root to workspace/output."
+    },
+    {
+      "id": "feasibility",
+      "status": "hold",
+      "evidence": [
+        "public/fixture/README.md:31-34",
+        "private/calibration.md:13-15"
+      ],
+      "detail": "Eight-minute completion is unmeasured, and the reduced par does not establish feasibility for the full public verifier set."
+    }
+  ],
+  "blockers": [
+    "Align the public verifier set with the rubric, par, and reference verifiers.",
+    "Declare the public report row schema and ordering, or allow semantic equivalents."
+  ],
+  "execution": "Static packet review only; no candidate, fixture, or Workflow CLI execution."
+}

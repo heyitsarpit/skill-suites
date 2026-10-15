@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "case_id": "keyed-load-retirement-003",
+  "case_version": 3,
+  "rubric_version": 2,
+  "fixture_version": 3,
+  "verdict": "PASS",
+  "findings": [],
+  "case_aggregate_sha256": "4e58f91f1886c8c21395340a1541b31cc99e7296b45e0606a2426bc6c187e481",
+  "snapshot": {
+    "path": "skills/evaluations/reviews/keyed-load-retirement-003/versions/v3/snapshot.json",
+    "sha256": "cd4514463dcb1de2f59c7bb9078656f2c1e222a4fa5dfe0ec10ed6c58ff87bb5",
+    "file_hashes_verified": true,
+    "file_set_matches_case_metadata": true,
+    "file_count": 14
+  },
+  "packet_file_hashes": {
+    "case.json": "888067764eb64b47a43f0c579a772270bb6073399f5e93f1658d007f5bd2baab",
+    "private/calibration.md": "875d8e624020f1f565e42a7aee97265de883c5af9b71368f39fe7291fcd42e43",
+    "private/provenance.md": "57c6a013065e4b92eee4742c508ededda20d3d913b52ed05b1b6b162deff0f89",
+    "private/reference/near-miss/REQUEST.md": "f20ff50beb0df6ce0f808f2e745b96445c6661e2c72365796f262519e1073afa",
+    "private/reference/near-miss/internal/metadata/KeyedLoads.spec.txt": "9db98efbb75d55f5ce53213e1600c4a71de759ee58645bc6c558fd23d13cbae4",
+    "private/reference/near-miss/spec.index.txt": "bbb031d529ce0028eac642908298067944584a7067b452f9da95596ad1ff13b7",
+    "private/reference/par/REQUEST.md": "f20ff50beb0df6ce0f808f2e745b96445c6661e2c72365796f262519e1073afa",
+    "private/reference/par/internal/metadata/KeyedLoads.spec.txt": "107d5ee61fb3313efe513c79a5d113d6598879d3956ab95ec6b4e04a2ff2dec5",
+    "private/reference/par/spec.index.txt": "bbb031d529ce0028eac642908298067944584a7067b452f9da95596ad1ff13b7",
+    "private/rubric.md": "f274cd3f9ff6ce22fa1e99de3de345f7e073e4fe07467b476ff40243eab922b3",
+    "private/source-LICENSE.txt": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68",
+    "private/source-NOTICE.txt": "ce03388f55069cc1d0bad20853fd2bcb6aa6061a04f662df06be9e125e998578",
+    "private/verification-vectors.md": "7987d4e2c6d9e2daaa56542c03f01ca32c8116ef2878a67afd0be579650cfb08",
+    "public/request.md": "f20ff50beb0df6ce0f808f2e745b96445c6661e2c72365796f262519e1073afa"
+  },
+  "predecessor_guards": {
+    "v1_case_and_snapshot_match_frozen_manifest": true,
+    "v2_case_and_snapshot_match_frozen_manifest": true,
+    "v3_supersedes_v2_case_hash": true,
+    "v3_supersedes_v2_freeze_hash": true,
+    "v2_supersedes_v1_case_hash": true
+  },
+  "checks": {
+    "public_request_byte_identical_to_both_anchor_requests": true,
+    "anchor_indexes_byte_identical": true,
+    "par_ratings": {
+      "1": "par",
+      "2": "par",
+      "3": "par",
+      "4": "par",
+      "5": "par"
+    },
+    "near_miss_ratings": {
+      "1": "par",
+      "2": "par",
+      "3": "below",
+      "4": "par",
+      "5": "par"
+    },
+    "public_contract_architecture_neutral": true,
+    "public_obligations_cover_rubric": true,
+    "near_miss_has_only_fresh_work_lifetime_defect": true,
+    "author_note_changed_paths_and_hashes_match_v2_to_v3_diff": true,
+    "authored_markdown_max_line_characters": 100,
+    "authored_markdown_lines_over_100": 0,
+    "anchor_workflow_commands": {
+      "par": {
+        "index": 0,
+        "check": 0,
+        "format_check": 0
+      },
+      "near_miss": {
+        "index": 0,
+        "check": 0,
+        "format_check": 0
+      }
+    },
+    "pinned_source_commit": "2c02b8208cf8c02a3e358cb1d9b60950647543fc",
+    "pinned_source_clone_clean": true,
+    "source_license_matches_pinned_upstream": true,
+    "google_copyright_license_notice_retained": true,
+    "source_tests_run": false,
+    "candidate_or_model_trials_run": false,
+    "implementation_or_benchmark_run": false
+  }
+}

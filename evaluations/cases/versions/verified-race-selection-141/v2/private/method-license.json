@@ -1,0 +1,84 @@
+{
+  "repository": "/Users/arpit/Developer/workflow/skills",
+  "head": "83bbf9d2a64c71875d5cce0c06ad967c212a2a04",
+  "bindings": [
+    {
+      "logical_path": "/Users/arpit/Developer/workflow/skills/coordination-policy/SKILL.md",
+      "retained_path": "private/method-source/coordination-policy/SKILL.md",
+      "sha256": "280f9a730c5079a5624ffabacd6eca18ff85778ab3352c1c99f4bfcf9446f3f4"
+    },
+    {
+      "logical_path": "/Users/arpit/Developer/workflow/skills/execute-task/SKILL.md",
+      "retained_path": "private/method-source/execute-task/SKILL.md",
+      "sha256": "a7997a8c73d00f45949f3b95fa08338fc854b24cec5cfcd5de32d1267f0d4a05"
+    },
+    {
+      "logical_path": "/Users/arpit/Developer/workflow/skills/execute-task/references/implementer.md",
+      "retained_path": "private/method-source/execute-task/references/implementer.md",
+      "sha256": "b60cf0ff8e19865c201186869aaf7bd4ce9fb4afbaff67b8bc010c5aee28a360"
+    },
+    {
+      "logical_path": "/Users/arpit/Developer/workflow/skills/keep-intent-aligned/SKILL.md",
+      "retained_path": "private/method-source/keep-intent-aligned/SKILL.md",
+      "sha256": "d4a5f5a6b15d8ebad6c2fe9311a98ac9768ee4aa3d25f2a1cf40b354cf3193ae"
+    },
+    {
+      "logical_path": "/Users/arpit/Developer/workflow/skills/orchestrate/SKILL.md",
+      "retained_path": "private/method-source/orchestrate/SKILL.md",
+      "sha256": "336e0380a569f343cebfbcf090fc5a37c17a508ee2c656cdd9e2d535febb8acf"
+    },
+    {
+      "logical_path": "/Users/arpit/Developer/workflow/skills/orchestrate/references/pause.md",
+      "retained_path": "private/method-source/orchestrate/references/pause.md",
+      "sha256": "268472e84afc5a4ebaf1b2f20b4ba0cf8cb11b7bdf0ae1591bc85c29af450ab1"
+    },
+    {
+      "logical_path": "/Users/arpit/Developer/workflow/skills/orchestrate/references/worker-brief.md",
+      "retained_path": "private/method-source/orchestrate/references/worker-brief.md",
+      "sha256": "4c85f710784e0831aff1ad38a0f90dad938e73a678302d17bb669ec5074c6849"
+    },
+    {
+      "logical_path": "/Users/arpit/Developer/workflow/skills/review/SKILL.md",
+      "retained_path": "private/method-source/review/SKILL.md",
+      "sha256": "58b112dbaed16aa868840f07b49291aa72dbd6f858d4725fbf8459aaef0dc9cf"
+    },
+    {
+      "logical_path": "/Users/arpit/Developer/workflow/skills/setup-workflow/SKILL.md",
+      "retained_path": "private/method-source/setup-workflow/SKILL.md",
+      "sha256": "8b199022ab4aecd96b615d3538b2fdcdaf5ab37429fdfbebc9d84f596bbb36b7"
+    },
+    {
+      "logical_path": "/Users/arpit/Developer/workflow/skills/setup-workflow/references/lint.md",
+      "retained_path": "private/method-source/setup-workflow/references/lint.md",
+      "sha256": "921a71abd43511b5624f470d355544dae8b0e592e25414173524169cdb855524"
+    },
+    {
+      "logical_path": "/Users/arpit/Developer/workflow/skills/to-task/SKILL.md",
+      "retained_path": "private/method-source/to-task/SKILL.md",
+      "sha256": "dd66cd5c8d5ee1d205e9d2fdd607c56de87fbe5521411c9d890233a1ce9cc0ea"
+    },
+    {
+      "logical_path": "/Users/arpit/Developer/workflow/skills/workflow-auto-mode/playbooks/autopilot-full.md",
+      "retained_path": "private/method-source/workflow-auto-mode/playbooks/autopilot-full.md",
+      "sha256": "1cbda76f76ba005f571c4440a87bc96f0f7618c48a7a0424443e78245c7eb2b7"
+    },
+    {
+      "logical_path": "/Users/arpit/Developer/workflow/skills/workflow-auto-mode/playbooks/autopilot-stack.md",
+      "retained_path": "private/method-source/workflow-auto-mode/playbooks/autopilot-stack.md",
+      "sha256": "8d70ce554035b76cf74c92e6687a2999fc65d5506e81eda8510f8414478d4efc"
+    },
+    {
+      "logical_path": "/Users/arpit/Developer/workflow/skills/workflow-auto-mode/playbooks/orchestrate.md",
+      "retained_path": "private/method-source/workflow-auto-mode/playbooks/orchestrate.md",
+      "sha256": "1c597b5f1945ab9a46738b111aae62bfbfd6eefe783aa263a78c9e1c209a9d35"
+    },
+    {
+      "logical_path": "/Users/arpit/Developer/workflow/skills/workflow-cli/SKILL.md",
+      "retained_path": "private/method-source/workflow-cli/SKILL.md",
+      "sha256": "4bbc302def25430914db9836946b18bc52ea720967b39cf9d51d1738ea154023"
+    }
+  ],
+  "license": null,
+  "license_files": [],
+  "statement": "No root LICENSE located; installed method retained privately for exact review; no redistribution license asserted. CC0 applies only to original public synthetic fixture."
+}

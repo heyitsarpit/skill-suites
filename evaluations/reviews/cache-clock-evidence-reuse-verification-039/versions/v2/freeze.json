@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "case_id": "cache-clock-evidence-reuse-verification-039",
+  "case_sha256": "2812b030140da8ba363e0735a738c21af1488450285e62ef2e9209258e96d600",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1055,
+      "sha256": "463438e455c98d454403dc95f303ee2d592936c1b5fddc281bf984f2f2e41bdb"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1106,
+      "sha256": "d2635fdaa0dfac0326bc9327970606e678a044067df1aecf92df5c62cb66d2b9"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 599,
+      "sha256": "1b8b45dc7a088d01ddcd842bf077da889d336d28f1d06c916d823b52412e94e5"
+    },
+    {
+      "path": "private/method-pins.json",
+      "bytes": 199,
+      "sha256": "30fdf9526939d165f8a8c4c615fa705b743b67bc06422cf0c6bb719465e29e2e"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 838,
+      "sha256": "c404b859a03f51d14f82bfaa5f534cfe997adb12d014bdb53bb74000a298c556"
+    },
+    {
+      "path": "private/reference/near-miss/ANSWER.md",
+      "bytes": 4716,
+      "sha256": "dbb3ff0e877de0090881ba88f9b3f20ff3bac708aa6c3a14b4c5643bb2ba8f88"
+    },
+    {
+      "path": "private/reference/near-miss/REQUEST.md",
+      "bytes": 3275,
+      "sha256": "b240960b2be2db5108fb3366246affbb79b7dc075a15e13dafb2b1d09e66b6ff"
+    },
+    {
+      "path": "private/reference/par/ANSWER.md",
+      "bytes": 4846,
+      "sha256": "895d5b47c103ae28e7e13c01e33110349f3528a6271cbbf904ba1012f4a2581b"
+    },
+    {
+      "path": "private/reference/par/REQUEST.md",
+      "bytes": 3275,
+      "sha256": "b240960b2be2db5108fb3366246affbb79b7dc075a15e13dafb2b1d09e66b6ff"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1249,
+      "sha256": "46fed2abd8b0cacfefc008af284de0ee5f8a309426018b9e474634e583085a8c"
+    },
+    {
+      "path": "private/source-LICENSE.txt",
+      "bytes": 1117,
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 1022,
+      "sha256": "4028b9aacefe3591c24bae6ccacf3fadd158b0c3f7a64347ea7a428bb94bdec5"
+    },
+    {
+      "path": "public/current.md",
+      "bytes": 261,
+      "sha256": "93a8854202c46556795de57f0aa178846480612cc835144aa820f456aab33fb3"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 3275,
+      "sha256": "b240960b2be2db5108fb3366246affbb79b7dc075a15e13dafb2b1d09e66b6ff"
+    }
+  ],
+  "status": "pending_independent_review",
+  "case_version": 2,
+  "rubric_version": 2,
+  "fixture_version": 1,
+  "created_at_utc": "2026-10-15T09:24:36Z",
+  "approval": "standing_user_approval_after_independent_pass",
+  "independent_review": "pending",
+  "algorithm": "sha256(sorted relative UTF-8 path + NUL + exact file bytes + NUL)",
+  "case_metadata_status": "Draft label retained; this authoring snapshot is not an approved freeze.",
+  "execution": "Static authoring only; no source, model, fixture, candidate, harness, workload, benchmark or trial execution.",
+  "method_bindings": [
+    {
+      "path": "skills/design-for-verification/SKILL.md",
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    }
+  ],
+  "review_binding": {
+    "snapshot": "snapshot.json",
+    "snapshot_file_sha256": "ebe46593becfe6981d5641ef9d929b2a859aa32dedaaf5ab2e2cb35b581d8e65",
+    "independent_review": "pending"
+  },
+  "guidance_binding_policy": "Method hash binds exact skill bytes used; authoring guidance is not a candidate input.",
+  "source": {
+    "source_id": "quick-lru",
+    "canonical_source_id": "quick-lru-a2190eb",
+    "url": "https://github.com/sindresorhus/quick-lru",
+    "revision": "a2190ebdf8e455b95a7138803d274ff5ed57ebcd",
+    "verified_source_bindings": {
+      "evaluation-sources/quick-lru/index.js": "500faa18fec161f8a4bbf89db83f4f6cc045b8e91ecb17a5214df7100522d7dd",
+      "evaluation-sources/quick-lru/license": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    },
+    "license": "MIT",
+    "license_path": "private/source-LICENSE.txt",
+    "license_sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3",
+    "provenance_path": "private/provenance.md",
+    "provenance_sha256": "c404b859a03f51d14f82bfaa5f534cfe997adb12d014bdb53bb74000a298c556",
+    "attribution": "Copyright (c) Sindre Sorhus; MIT license retained intact; independently authored adaptation"
+  },
+  "source_lock_registration": {
+    "status": "pending_coordinator_registration",
+    "case_source_id": "quick-lru",
+    "canonical_source_id": "quick-lru-a2190eb",
+    "current_sources_lock_sha256": "ac83fa48d3cf4b8819c3f1cd83fce4fadae558a241840f6da6b32b283e59a0e6",
+    "case_version_mapping": "v2 path is not added to sources.lock.json by this authoring task"
+  },
+  "capability_boundary": "Bounded static verification memo. Candidate assesses C2 from stated capabilities; future B observation remains unperformed."
+}

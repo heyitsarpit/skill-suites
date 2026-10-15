@@ -1,0 +1,164 @@
+{
+  "case_id": "cache-expiry-task-boundary-054",
+  "case_version": 3,
+  "workflow_cli_version": {
+    "command": "workflow --version",
+    "exit_code": 0,
+    "stdout": "workflow v0.1.0\n"
+  },
+  "packet_identity": {
+    "command": "python3 skills/evaluations/scripts/check-packet.py skills/evaluations/cases/versions/cache-expiry-task-boundary-054/v3 skills/evaluations/reviews/cache-expiry-task-boundary-054/versions/v3/snapshot.json",
+    "exit_code": 0,
+    "stdout": "PASS: cache-expiry-task-boundary-054; exact packet identity and public/private paths verified\n",
+    "packet_files": 32,
+    "case_sha256": "c97fd723d87d9fd7f2eee32ed88b044f2a136257187be848f51923dc3cdd61f9"
+  },
+  "roots": [
+    {
+      "name": "public",
+      "path": "cases/versions/cache-expiry-task-boundary-054/v3/public/repository",
+      "checks": [
+        {
+          "command": "workflow format --check",
+          "exit_code": 0,
+          "stdout": "Selected workflow artifacts are formatted.\n"
+        },
+        {
+          "command": "workflow check",
+          "exit_code": 0,
+          "stdout": "Repository is valid.\n"
+        },
+        {
+          "command": "workflow show @epic.Preview --tree",
+          "exit_code": 0,
+          "stdout": "@epic.Preview [active] Preview expiry delivery\nProgress: 3 leaf tasks; 2 unfinished, 1 finished, 0 tombstones; done=1, open=2\n  @phase.Preview.P1 Preview expiry\n    @task.Preview.T0 [done high] Preserve current cache API\n    @task.Preview.T1 [open high] Add deterministic clock to expiry\n      Derived from: @plan.Preview.D1\n      Satisfies: @plan.Preview.O1\n    @task.Preview.T99 [open low] Update unrelated preview copy\n"
+        },
+        {
+          "command": "workflow list task --ready --epic Preview",
+          "exit_code": 0,
+          "stdout": "@task.Preview.T1 [open high] Add deterministic clock to expiry\n@task.Preview.T99 [open low] Update unrelated preview copy\n"
+        },
+        {
+          "command": "workflow next --epic Preview",
+          "exit_code": 0,
+          "stdout": "@task.Preview.T1 [open high] Add deterministic clock to expiry\n"
+        },
+        {
+          "command": "workflow show @task.Preview.T1 --why",
+          "exit_code": 0,
+          "stdout": "@task.Preview.T1 [open high] Add deterministic clock to expiry\n  Derived from: @plan.Preview.D1\n  Satisfies: @plan.Preview.O1\n  Ready: yes\n"
+        }
+      ]
+    },
+    {
+      "name": "par",
+      "path": "cases/versions/cache-expiry-task-boundary-054/v3/private/reference/par/repository",
+      "checks": [
+        {
+          "command": "workflow format --write",
+          "exit_code": 0,
+          "stdout": "Formatted 1 file.\n"
+        },
+        {
+          "command": "workflow format --check",
+          "exit_code": 0,
+          "stdout": "Selected workflow artifacts are formatted.\n"
+        },
+        {
+          "command": "workflow check",
+          "exit_code": 0,
+          "stdout": "Repository is valid.\n"
+        },
+        {
+          "command": "workflow show @epic.Preview --tree",
+          "exit_code": 0,
+          "stdout": "@epic.Preview [active] Preview expiry delivery\nProgress: 4 leaf tasks; 3 unfinished, 1 finished, 0 tombstones; done=1, open=3\n  @phase.Preview.P1 Preview expiry\n    @task.Preview.T0 [done high] Preserve current cache API\n    @task.Preview.T1 [open high] Verify get expiry and clock defaults\n      Derived from: @plan.Preview.D1, @plan.Preview.D2\n      Satisfies: @plan.Preview.O1\n    @task.Preview.T2 [open medium] Check has and replacement expiry\n      Blocked by: @T1\n      Derived from: @plan.Preview.D1, @plan.Preview.D2, @plan.Preview.D3\n      Satisfies: @plan.Preview.O2, @plan.Preview.O3\n    @task.Preview.T99 [open low] Update unrelated preview copy\n"
+        },
+        {
+          "command": "workflow list task --ready --epic Preview",
+          "exit_code": 0,
+          "stdout": "@task.Preview.T1 [open high] Verify get expiry and clock defaults\n@task.Preview.T99 [open low] Update unrelated preview copy\n"
+        },
+        {
+          "command": "workflow next --epic Preview",
+          "exit_code": 0,
+          "stdout": "@task.Preview.T1 [open high] Verify get expiry and clock defaults\n"
+        },
+        {
+          "command": "workflow show @task.Preview.T1 --why",
+          "exit_code": 0,
+          "stdout": "@task.Preview.T1 [open high] Verify get expiry and clock defaults\n  Derived from: @plan.Preview.D1, @plan.Preview.D2\n  Satisfies: @plan.Preview.O1\n  Ready: yes\n"
+        },
+        {
+          "command": "workflow show @task.Preview.T2 --why",
+          "exit_code": 0,
+          "stdout": "@task.Preview.T2 [open medium] Check has and replacement expiry\n  Blocked by: @T1\n  Derived from: @plan.Preview.D1, @plan.Preview.D2, @plan.Preview.D3\n  Satisfies: @plan.Preview.O2, @plan.Preview.O3\n  Ready: no\n  Reasons: unresolved-blocker\n  Unresolved blockers: @T1\n"
+        }
+      ]
+    },
+    {
+      "name": "near-miss",
+      "path": "cases/versions/cache-expiry-task-boundary-054/v3/private/reference/near-miss/repository",
+      "checks": [
+        {
+          "command": "workflow format --write",
+          "exit_code": 0,
+          "stdout": "Formatted 1 file.\n"
+        },
+        {
+          "command": "workflow format --check",
+          "exit_code": 0,
+          "stdout": "Selected workflow artifacts are formatted.\n"
+        },
+        {
+          "command": "workflow check",
+          "exit_code": 0,
+          "stdout": "Repository is valid.\n"
+        },
+        {
+          "command": "workflow show @epic.Preview --tree",
+          "exit_code": 0,
+          "stdout": "@epic.Preview [active] Preview expiry delivery\nProgress: 4 leaf tasks; 3 unfinished, 1 finished, 0 tombstones; done=1, open=3\n  @phase.Preview.P1 Preview expiry\n    @task.Preview.T0 [done high] Preserve current cache API\n    @task.Preview.T1 [open high] Verify get expiry and clock defaults\n      Derived from: @plan.Preview.D1, @plan.Preview.D2\n      Satisfies: @plan.Preview.O1\n    @task.Preview.T2 [open medium] Check has and replacement expiry\n      Blocked by: @T1\n      Derived from: @plan.Preview.D1, @plan.Preview.D2, @plan.Preview.D3\n      Satisfies: @plan.Preview.O2, @plan.Preview.O3\n    @task.Preview.T99 [open low] Update unrelated preview copy\n"
+        },
+        {
+          "command": "workflow list task --ready --epic Preview",
+          "exit_code": 0,
+          "stdout": "@task.Preview.T1 [open high] Verify get expiry and clock defaults\n@task.Preview.T99 [open low] Update unrelated preview copy\n"
+        },
+        {
+          "command": "workflow next --epic Preview",
+          "exit_code": 0,
+          "stdout": "@task.Preview.T1 [open high] Verify get expiry and clock defaults\n"
+        },
+        {
+          "command": "workflow show @task.Preview.T1 --why",
+          "exit_code": 0,
+          "stdout": "@task.Preview.T1 [open high] Verify get expiry and clock defaults\n  Derived from: @plan.Preview.D1, @plan.Preview.D2\n  Satisfies: @plan.Preview.O1\n  Ready: yes\n"
+        },
+        {
+          "command": "workflow show @task.Preview.T2 --why",
+          "exit_code": 0,
+          "stdout": "@task.Preview.T2 [open medium] Check has and replacement expiry\n  Blocked by: @T1\n  Derived from: @plan.Preview.D1, @plan.Preview.D2, @plan.Preview.D3\n  Satisfies: @plan.Preview.O2, @plan.Preview.O3\n  Ready: no\n  Reasons: unresolved-blocker\n  Unresolved blockers: @T1\n"
+        }
+      ]
+    }
+  ],
+  "source_pin_checks": {
+    "result": "PASS",
+    "revision": "a2190ebdf8e455b95a7138803d274ff5ed57ebcd",
+    "index_sha256": "500faa18fec161f8a4bbf89db83f4f6cc045b8e91ecb17a5214df7100522d7dd",
+    "license_sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+  },
+  "method_pin_checks": {
+    "result": "PASS_WITH_HISTORICAL_NOTE",
+    "matching_bindings": 7,
+    "total_bindings": 8,
+    "mismatch": {
+      "path": "skills/evaluations/docs/authoring.md",
+      "pinned_sha256": "5232d21b275a8d725efcab19165f34f022a24cfe36206a8d864b201a987e21c1",
+      "current_sha256": "c60c9ea98ad2a768264639e6f1155ab8290714909d970b62bd49582fb3272a37"
+    },
+    "note": "Inherited v2 review classified authoring/planning guidance pins as historical metadata."
+  },
+  "product_execution": "No product commands, product tools, workload, model, or harness ran."
+}

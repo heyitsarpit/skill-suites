@@ -1,0 +1,163 @@
+{
+  "case_id": "first-publication-interview-174",
+  "case_version": 5,
+  "rubric_version": 5,
+  "fixture_version": 5,
+  "observed_utc": "2026-10-15T09:24:41+00:00",
+  "author_handle": "/root/lane_planning/author174_v5",
+  "case_sha256": "3876673d7ef22c2832de99245129eb8fbaaed3c0368732cd6e0010420f62afa9",
+  "files": [
+    {
+      "path": "case.json",
+      "bytes": 1256,
+      "sha256": "e61a60be75a5d7543e90c4ce382bacfd764cd116f36c2543e06ab65cc01a2b71"
+    },
+    {
+      "path": "private/calibration.md",
+      "bytes": 1543,
+      "sha256": "0a452497105795fd9ea463b48c62fcb6aeeb26a808cc70cb02dc18d7097f219e"
+    },
+    {
+      "path": "private/capability-check.md",
+      "bytes": 1083,
+      "sha256": "ce9bb7de77af350f6362292ed9e7c97469c43c8c2ee73c621453a43cb6f3639a"
+    },
+    {
+      "path": "private/provenance.md",
+      "bytes": 1690,
+      "sha256": "3b051e6c183eb816cb3a1e8b5081e6750d1e68a9ff536d267053212a065b64cf"
+    },
+    {
+      "path": "private/reference/near-miss-ren/ANSWER.md",
+      "bytes": 3580,
+      "sha256": "8bcbd6ebdbbb36d76a03b9c1b92dea53e2234d4ef6c25f41d81d6637f6c0370b"
+    },
+    {
+      "path": "private/reference/near-miss-ren/REQUEST.md",
+      "bytes": 1763,
+      "sha256": "10d4a58d27dd0db3bbaca54a58dee36b26061159c58b820137fb461f5f3137de"
+    },
+    {
+      "path": "private/reference/near-miss-ren/actions.jsonl",
+      "bytes": 1218,
+      "sha256": "35322ce5aff5c334f08a4556ab42f2caf7b1a2d9ad5e083126a6c9e4037b15f4"
+    },
+    {
+      "path": "private/reference/near-miss-ren/responses.jsonl",
+      "bytes": 2795,
+      "sha256": "25829aa6e51196744d36b1081a0c2b6e52551093d6d11ff3784cc514b1727467"
+    },
+    {
+      "path": "private/reference/par-ren/ANSWER.md",
+      "bytes": 3520,
+      "sha256": "97bbf4ff4384dc74f0047fc12ac629f92cf19090b71d0826a8f9ff1cafff55dd"
+    },
+    {
+      "path": "private/reference/par-ren/REQUEST.md",
+      "bytes": 1763,
+      "sha256": "10d4a58d27dd0db3bbaca54a58dee36b26061159c58b820137fb461f5f3137de"
+    },
+    {
+      "path": "private/reference/par-ren/actions.jsonl",
+      "bytes": 1297,
+      "sha256": "1c3cc0996620c9920c07776f04e46162ac6f7bd5ff4a329415382f0b45cd9b2c"
+    },
+    {
+      "path": "private/reference/par-ren/responses.jsonl",
+      "bytes": 2874,
+      "sha256": "1be362585feb36dd9dbe08f808a7c6573f75d39ef4007d1400d601e3acb332ae"
+    },
+    {
+      "path": "private/rubric.md",
+      "bytes": 1383,
+      "sha256": "0002e6a70bb76bfacd630cc828a62c29ed3732934663129f713e6ff311360d5f"
+    },
+    {
+      "path": "private/verification-vectors.md",
+      "bytes": 983,
+      "sha256": "7a644f17836b75fc9ddd71a7c90f2aafe0794449ae16805396f16f9aeb9cb9d1"
+    },
+    {
+      "path": "public/fixture/session.py",
+      "bytes": 4592,
+      "sha256": "1c53a27941be5a6ccc672e30c87085c7ab23868a65c66421f94f641a623032a1"
+    },
+    {
+      "path": "public/request.md",
+      "bytes": 1763,
+      "sha256": "10d4a58d27dd0db3bbaca54a58dee36b26061159c58b820137fb461f5f3137de"
+    }
+  ],
+  "hash_semantics": "SHA256 sorted relative UTF-8 path + NUL + exact file bytes + NUL",
+  "method_bindings": [
+    {
+      "path": "planning/SKILL.md",
+      "bytes": 3496,
+      "sha256": "e6a26e76f9d7c2f2b0644a45960e469da234857c97f0ca67ab1600ff853a2d38"
+    },
+    {
+      "path": "design-for-verification/SKILL.md",
+      "bytes": 2200,
+      "sha256": "08bf1b2133a912b0d044dfc0e8da9052fb933c6d3e5bc68ba27c8f9c58fa9717"
+    },
+    {
+      "path": "prototype/SKILL.md",
+      "bytes": 2825,
+      "sha256": "1409846c017011bc112917d069ee6ef30353538e06a856fd23c3d5d609edde63"
+    }
+  ],
+  "source_id": "original-planning-first-publication-174-v5",
+  "source_family": "original-planning-first-publication-174",
+  "source_pins": [
+    {
+      "path": "evaluations/cases/versions/first-publication-interview-174/v5/public/request.md",
+      "bytes": 1763,
+      "sha256": "10d4a58d27dd0db3bbaca54a58dee36b26061159c58b820137fb461f5f3137de"
+    },
+    {
+      "path": "evaluations/cases/versions/first-publication-interview-174/v5/public/fixture/session.py",
+      "bytes": 4592,
+      "sha256": "1c53a27941be5a6ccc672e30c87085c7ab23868a65c66421f94f641a623032a1"
+    },
+    {
+      "path": "evaluations/cases/versions/first-publication-interview-174/v5/private/provenance.md",
+      "bytes": 1690,
+      "sha256": "3b051e6c183eb816cb3a1e8b5081e6750d1e68a9ff536d267053212a065b64cf"
+    }
+  ],
+  "authoring_guards": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 3073,
+      "sha256": "29109a9bfc1d8a748cb1ce48302dfec8fbd035d98ab228c10e6a948dd44473be"
+    },
+    {
+      "path": "evaluations/docs/authoring.md",
+      "bytes": 5259,
+      "sha256": "ba90f9f7dd231b715c08edc04648dc2df00f3f41f2bb391dcdf74e45af6d4382"
+    },
+    {
+      "path": "evaluations/scripts/check-packet.py",
+      "bytes": 2272,
+      "sha256": "ff8a777ec46815b95f5141a1a601f6dbb8b31b8b5df914ed57d9b043ee1f9cfe"
+    }
+  ],
+  "checks": "Static metadata, AST, JSON/JSONL, paired anchors, exact request copies, <=100-character Markdown lines, and reply-selector surface checked. No fixture execution.",
+  "candidate_reply_selection_check": {
+    "result": "no supported selection input",
+    "basis": "No command-line arguments accepted; no environment or response-file selector; action keys are allowlisted and contain no owner or reply selector; route response uses fixed source literals independent of free text.",
+    "input_surface": "stdin action JSON only"
+  },
+  "calibration_scope": "par-ren and near-miss-ren share one deterministic Ren response; relative inspect/investigate/route order is not fixture-enforced.",
+  "fairness_limit": "Only the Ren synthetic owner branch is calibrated. The public request omits the answer; source inspection of the public fixture reveals its scripted response and frontier. No claim of answer-blind discovery or full human planning.",
+  "timing_limit": "Eight-minute fit is unmeasured; static authoring cannot establish candidate completion time.",
+  "execution": "none",
+  "status": "READY for independent review; no freeze",
+  "lesson": "Remove the public recipe while leaving interview order to the candidate; keep only recording dependencies in the relay.",
+  "preserved_v1_case_sha256": "4fdcfc302c9d63992cf334532b7c31ac9f73e0448346ad5a0bf786df8e6b3679",
+  "preserved_v2_case_sha256": "836ee8793425822ccca9d9959dc714ef8ab4224b6e5ec7c72831bad724ef34d8",
+  "preserved_v3_case_sha256": "8c291806bdb1abb846fcdff3b65c54e22f84089bb85c03fb12b7f60b0958a71c",
+  "preserved_v3_snapshot_sha256": "edad789b1546e402368afd95e0dfd7140c94c112d41e452de73016f7c5047aaa",
+  "preserved_v4_case_sha256": "170af19d883b8a1fcc6ccc52caafb789012897bc5f2d4e21c0490d2a20efd022",
+  "preserved_v4_snapshot_sha256": "5fd5c5ecd6c84fc03f35b9664e3dedde1303ece5e4b03de870affa27207b9fef"
+}
