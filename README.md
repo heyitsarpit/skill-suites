@@ -7,6 +7,8 @@ Plans separate outcomes (what must work), decisions (chosen approaches), and ver
 (how to establish correctness). Specs refine module requirements into invariants. Tests and other
 checks provide evidence for those targets; run results belong in Tasks.
 
+New here? Read the [onboarding guide](ONBOARDING.md) for skill selection and a first workflow.
+
 ## Install locally
 
 Run from your test project's root. Node.js and npm are required.
@@ -63,5 +65,13 @@ and proves both agents share an editable lint reference without modifying the so
 CI runs the same check. This checks installation, not agent execution; run real workflow trials
 before claiming autonomous behavior.
 
-Installation uses the [Skills CLI](https://github.com/vercel-labs/skills).
-The folder format follows [Agent Skills](https://agentskills.io/specification).
+## Credits
+
+The main credit goes to [Poteto](https://x.com/poteto) and pstack. This project began with the
+intent of forking Poteto's skills, whose engineering principles and procedures provided its
+starting point. It eventually evolved into a full rewrite around the workflow cli and spec-lang ,
+with verifiability at the core of building any project: define what correctness means, make it
+checkable, and gather evidence throughout development.
+
+[Matt Pocock's skills](https://github.com/mattpocock/skills) also informed the suite's planning,
+task decomposition, and approach to writing focused skills.
