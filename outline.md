@@ -102,7 +102,7 @@ Four skill levels describe what is disclosed:
 | Procedure | Bounded methods and composite subloops | Assigned phase worker or playbook owner |
 | Guidance | Relevant principles, policies, and technical references | Owner applying them |
 
-Three agent tiers describe who owns work: auto-mode handles the human conversation and selects
+Three agent tiers describe who owns work: Workflow handles the human conversation and selects
 workflows; a delegated playbook owner runs its slice; bounded workers perform its substantive
 phases.
 Principles are not execution phases. Applicable policies remain binding.
@@ -183,7 +183,7 @@ No new frontmatter fields or role-permission framework is proposed.
 
 | Skill | Intended reader and result |
 |---|---|
-| workflow-auto-mode | Conversation owner; select playbooks and consume owner results |
+| workflow | Conversation owner; select playbooks and consume owner results |
 | setup-workflow | Setup owner; confirm intent, model preferences, and project tools |
 | orchestrate | Coordinator; dispatch, monitor, route verdicts, and manage resource ownership |
 
@@ -252,10 +252,10 @@ Reference location does not imply a specialist reader; classify its actual respo
 
 ## Direct entry and the conversation owner
 
-Explicit procedure invocation remains supported without auto-mode. The current conversation agent
+Explicit procedure invocation remains supported without Workflow. The current conversation agent
 binds the request to the intended role, supplied inputs, scope, and endpoint before the method runs.
 For direct specialist work, it can act as that specialist; it is not labeled a pipeline coordinator.
-In auto-mode, it delegates the selected playbook to its work-slice owner.
+In Workflow, it delegates the selected playbook to its work-slice owner.
 Use narrow setup only for missing prerequisites. A direct artifact edit needs no full staffing
 graph.
 Keep a short prerequisite line and an actionable missing-input result in the leaf.
@@ -263,8 +263,8 @@ Do not copy bootstrap into every method or require the whole root mode for direc
 
 Planning is an intent-stage assignment, not an execution leaf. An explicitly assigned interviewer
 can own the bounded human conversation. Keep one active conversation owner.
-Within auto-mode, interviewers return question/recommendation rounds through their playbook owner.
-Auto-mode relays them to the human and returns answers for recording; workers do not start a second
+Within Workflow, interviewers return question/recommendation rounds through their playbook owner.
+Workflow relays them to the human and returns answers for recording; workers do not start a second
 human conversation.
 Record writers and execution specialists return unresolved product conflicts; they do not start
 another interview or renegotiate settled choices.

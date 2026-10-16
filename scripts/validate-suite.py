@@ -34,7 +34,7 @@ def validate(root):
         if meta.get("metadata", {}).get("kind") not in ("principle", "procedure", "policy"):
             raise ValueError(f"Invalid skill kind: {entry}")
         policy = yaml.safe_load((entry.parent / "agents/openai.yaml").read_text())
-        explicit = name != "workflow-auto-mode"
+        explicit = name != "workflow"
         if bool(meta.get("disable-model-invocation", False)) != explicit:
             raise ValueError(f"Invalid invocation setting: {entry}")
         implicit = policy.get("policy", {}).get("allow_implicit_invocation", True)

@@ -20,7 +20,7 @@ checkpoint.
    `agent:planning-interviewer` [planning](../../planning/SKILL.md) and `agent:plan-writer`
    [to-plan](../../to-plan/SKILL.md).
    Require consumer outcomes and Plan Verification targets covering the agreed outcomes.
-   Loop: investigate → questions/recommendations → answers through auto-mode → record → next round.
+   Loop: investigate → questions/recommendations → answers through Workflow → record → next round.
    Return the Plan, remaining questions, and agreed acceptance. Require Plan approval before
    dependent work; reuse approval of unchanged content. Dependent choices wait for answers.
 
@@ -81,9 +81,9 @@ checkpoint.
    [Opening a PR](opening-a-pr.md) steps. Preserve any granted remaining delivery lifecycle.
 
 Stop at the endpoint, budget, or explicit hold. If no authorized work is ready, return blockers
-and the owning phase. Relay product questions through auto-mode; workers repair technical findings.
+and the owning phase. Relay product questions through Workflow; workers repair technical findings.
 On hold, stop new dispatch, stop owned workers, and return their state with a recoverable
 checkpoint.
 
-**Reply to auto-mode:** consumer outcome, chosen shape and reason, Plan/Spec/Task paths, snapshot,
+**Reply to Workflow:** consumer outcome, chosen shape and reason, Plan/Spec/Task paths, snapshot,
 verdicts, evidence, open gates, and next authorized boundary.

@@ -1,6 +1,6 @@
 # Hillclimb
 
-Own one tuning run as `agent:workflow-coordinator`; auto-mode owns the human conversation.
+Own one tuning run as `agent:workflow-coordinator`; Workflow owns the human conversation.
 Apply [coordination-policy](../../coordination-policy/SKILL.md) to dispatch and handoffs.
 Keep the experiment loop with you; give workers only their assigned experiment sections.
 
@@ -11,7 +11,7 @@ Keep the experiment loop with you; give workers only their assigned experiment s
 2. **Establish evidence.** Run [hillclimb](../../hillclimb/SKILL.md) with bounded workers.
    Assign `agent:experiment-author` harness construction and candidate proposals;
    `agent:measurement-checker` independently checks sensitivity, baseline, and comparisons.
-   Report the checked baseline and proposed target through auto-mode before optimization.
+   Report the checked baseline and proposed target through Workflow before optimization.
    Resolve reserved target choices there; reuse a current baseline only under matching conditions.
 3. **Run attempts.** Assign `agent:implementer` one isolated attempt at a time.
    Assign `agent:record-writer` the [Task
@@ -24,5 +24,5 @@ Keep the experiment loop with you; give workers only their assigned experiment s
    Use applicable [Autonomous run](autonomous-run.md) continuation controls only when needed.
    Give `agent:delivery-operator` [PR delivery](opening-a-pr.md) steps only within the grant.
 
-**Reply to auto-mode:** metric, checked baseline/final, target, delta, attempt verdict counts,
+**Reply to Workflow:** metric, checked baseline/final, target, delta, attempt verdict counts,
 revisions, Task ledger, evidence, remaining gap, and next boundary.

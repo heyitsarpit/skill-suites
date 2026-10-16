@@ -1,6 +1,6 @@
 # Worktree cleanup
 
-Own this slice as `agent:workflow-coordinator`; auto-mode owns the human conversation.
+Own this slice as `agent:workflow-coordinator`; Workflow owns the human conversation.
 Apply [coordination-policy](../../coordination-policy/SKILL.md) to actual worker dispatch, bounded
 methods, independent gates, repair routing, and stop/checkpoint handback.
 
@@ -14,7 +14,7 @@ A stale-looking checkout may still hold active work or a worker's unique state.
    unresolved rather than calling it safe.
 3. `agent:resource-operator`: Classify each candidate as active, dirty/unpushed, merged, abandoned,
    or uncertain. Show what would be lost. Obtain a decision at any unresolved loss boundary;
-   preserve unrelated work. Return unresolved loss decisions through auto-mode before removal;
+   preserve unrelated work. Return unresolved loss decisions through Workflow before removal;
    the coordinator returns the authorized candidate list to the operator.
 4. `agent:resource-operator`: Use the harness's managed archive/remove mechanism when available. For
    ordinary Git worktrees, preserve authorized recovery state and use the standard worktree

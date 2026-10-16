@@ -37,7 +37,7 @@ Root `AGENTS.md`, `outline.md`, and development scripts are not installed.
    Missing prerequisites remain visible; installing these skills does not install the workflow CLI.
 2. Define the project's lint and formatter commands during setup. Setup writes the installed
    `setup-workflow/references/lint.md`; implementation must clear errors and warnings.
-3. Invoke `workflow-auto-mode` and describe the goal. Develop and review the Plan, then request
+3. Invoke `workflow` and describe the goal. Develop and review the Plan, then request
    Tasks and module Specs as needed. Preparation phases return their results and recommend what
    to do next. Authorize a Task or Task set when ready; implementation, checks, review, and repair
    continue within that scope. Explicit requests covering several phases remain effective.

@@ -1,6 +1,6 @@
 # Investigation
 
-Own this slice as `agent:workflow-coordinator`; auto-mode owns the human conversation.
+Own this slice as `agent:workflow-coordinator`; Workflow owns the human conversation.
 Apply [coordination-policy](../../coordination-policy/SKILL.md) to actual worker dispatch, bounded
 methods, independent gates, repair routing, and stop/checkpoint handback.
 
@@ -24,7 +24,7 @@ Use for behavior, rationale, impact, or a decision recommendation. The endpoint 
    Give your judgment and its reasons. For alternatives, compare
    consequences for the consumer and maintainer. Say when the premise is wrong; agreement is not the
    goal.
-5. `agent:workflow-coordinator`: Return the cited answer to auto-mode.
+5. `agent:workflow-coordinator`: Return the cited answer to Workflow.
    Missing or contradictory evidence returns to its investigator within budget; preserve uncertainty
    when the sources cannot settle it. Do not turn a gap into a confident conclusion.
    Return the answer. If repair or design was also requested, carry

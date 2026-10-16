@@ -5,7 +5,7 @@ Ordinary setup does not load this method. Use the prepared assignments;
 do not map all installed roles.
 
 Bind selected assignments to [setup's routing defaults](../SKILL.md#agent-routing-defaults).
-Use [phase composition](../../workflow-auto-mode/references/agents.md) for conditional method
+Use [phase composition](../../workflow/references/agents.md) for conditional method
 phases. Read the selected methods for coverage
 and independence requirements. Helper calls do not create workers; principles and policies stay with
 the assigned phase owner.
@@ -19,7 +19,7 @@ For each needed phase, record its canonical owner name, scoped assignment, paren
 scope, output, gate, model, reasoning, and limits. Record the runtime worker ID separately after
 launch; mark unlaunched assignments explicitly. Use `#<scope>` only for distinct assignments of the
 same owner. Preserve names across continuation; a saved runtime ID does not prove a live worker. Use
-[phase selection](../../workflow-auto-mode/references/phase-selection.md) for needed, reused,
+[phase selection](../../workflow/references/phase-selection.md) for needed, reused,
 omitted, or blocked phases. Keep unknown model/effort settings unresolved.
 
 One agent can hold multiple phase assignments only when the scope and independence remain valid.
@@ -42,7 +42,7 @@ scopes. Each parent receives results. A checker supplies the substantive verdict
 ## 3. Expand only needed phases
 
 Use prepared work and any triggered [method phase
-assignments](../../workflow-auto-mode/references/agents.md#conditional-method-phases). Give each
+assignments](../../workflow/references/agents.md#conditional-method-phases). Give each
 phase bounded inputs, permitted work, output, and gate. Reuse workers only for compatible duties;
 keep required checks independent of the artifact's authors. An owner may apply several methods
 without adding another worker. Add integration only when outputs need combining.

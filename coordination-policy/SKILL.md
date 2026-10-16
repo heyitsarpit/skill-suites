@@ -19,7 +19,7 @@ metadata:
   Keep required checking independent of authors.
 - Assign each needed duty; reuse compatible roles explicitly. Coordinators may also do specialist
   work when directly using a method.
-- In auto-mode, the coordinator may run the playbook and coordinate composite procedures with
+- In Workflow, the coordinator may run the playbook and coordinate composite procedures with
   bounded workers, without another manager per method.
 - Use harness tools to dispatch actual workers. Role labels alone do not assign work.
 - Checks that clean or rebuild the same output share write scope. Serialize them or isolate outputs.

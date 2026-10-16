@@ -1,6 +1,6 @@
-# Use workflow auto mode
+# Use Workflow
 
-Start `/workflow-auto-mode` where the harness supports that invocation, then describe the problem.
+Start `/workflow` where the harness supports that invocation, then describe the problem.
 Use the harness's supported skill invocation or read the entrypoint by path otherwise.
 The mode follows the conversation; the user need not select a playbook or complete a task brief.
 

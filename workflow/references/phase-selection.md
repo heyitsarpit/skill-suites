@@ -35,7 +35,7 @@ This map does not authorize skipping a method's required steps after its trigger
 
 | Owner                      | Work is needed for                              | Work can be omitted or reduced when             |
 |----------------------------|-------------------------------------------------|-------------------------------------------------|
-| workflow-auto-mode         | Choosing and driving the outcome                | A leaf follows its declared next phase          |
+| workflow         | Choosing and driving the outcome                | A leaf follows its declared next phase          |
 | setup-workflow             | Missing tools or model preferences              | Current configuration covers the run            |
 | planning                   | Unsettled intent or product tradeoffs           | Commitments already settle them                 |
 | restate-goals              | Requested understanding check                   | Intent is clear; product choices go to planning |

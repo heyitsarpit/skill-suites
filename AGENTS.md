@@ -14,7 +14,7 @@ Use focused skill links where they improve the method. Do not require a principl
 
 - Ship supporting skills with `disable-model-invocation: true` in `SKILL.md`.
 - Also set `policy.allow_implicit_invocation: false` in `agents/openai.yaml`.
-- Keep both settings in sync. Leave these restrictions off the workflow-auto-mode conversational
+- Keep both settings in sync. Leave these restrictions off the workflow conversational
   mode.
 
 The first setting controls automatic selection in Claude Code, Pi, and Cursor.
