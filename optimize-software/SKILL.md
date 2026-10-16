@@ -58,7 +58,10 @@ Verify version-specific techniques against [relevant sources](references/sources
 ## 4. Execute the requested work
 
 For a review or plan, return ranked candidates and unresolved evidence; stop before implementation.
-For authorized implementation, make one bounded change and validate it.
+For authorized implementation, make one bounded change using
+[implementation guidance](../execute-task/references/implementer.md), including configured lint.
+Use [Task acceptance checks](../execute-task/references/task-checker.md) on the final snapshot.
+Keep required checking independent; unmet acceptance gates remain open.
 Apply work-reduction's composition checks when combining candidates.
 Apply [testing-policy](../testing-policy/SKILL.md)
 and [specialized checks](references/validation.md); separate diagnostic builds from performance

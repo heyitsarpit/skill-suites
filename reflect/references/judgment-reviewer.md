@@ -26,7 +26,7 @@ Scan for:
 ## Scope to skills and tools the session actually used
 
 Findings must point to skills or tools invoked in this transcript. Speculative routings to skills
-were never opened do not count. To check whether a skill was used, scan the transcript for:
+that were never opened do not count. To check whether a skill was used, scan the transcript for:
 
 - Read calls against `SKILL.md` files at the paths available in the session
 - Delegated prompts that name a skill path

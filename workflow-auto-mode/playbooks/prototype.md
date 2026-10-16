@@ -20,8 +20,10 @@ Authorized production implementation follows [Feature](feature.md).
    Run behavioral alternatives through one repeatable recipe. `agent:evidence-synthesizer`
    compares the observations under the same conditions. If independent candidates could change the
    choice, return that need to the coordinator for [arena](../../arena/SKILL.md).
-5. Assign `agent:planning-interviewer` [planning](../../planning/SKILL.md) and the observed
-   tradeoffs. Relay unresolved product choices through auto-mode; keep guesses visible.
+5. Return the observations and recommendation. Only for unresolved consequential product choices,
+   assign `agent:planning-interviewer` [planning](../../planning/SKILL.md) and the observed
+   tradeoffs. Relay those choices through auto-mode; keep guesses visible.
+   A settled factual result needs no new interview; continue within the existing grant.
    Assign `agent:plan-writer` [to-plan](../../to-plan/SKILL.md) for material decision changes.
    Recheck affected observations when constraints change. Repeat the smallest needed probe within
    budget; retain failed evidence.

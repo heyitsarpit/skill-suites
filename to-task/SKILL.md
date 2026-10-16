@@ -39,6 +39,7 @@ Edit files directly for substantial prose. Use an existing valid Task as a forma
 2. **Define completion.** Apply [design-for-verification](../design-for-verification/SKILL.md).
    State the observable result, important failure cases, and the check with its expected result.
    Include relevant conditions or resource targets. Add work for missing checks or diagnostic tools.
+   Name permitted write paths and evidence locations so each Task can be executed independently.
    Add ordered work steps where settled, pairing behavior changes with checks.
 
 3. **Connect prerequisites.** Add blockers only when another Task must finish first; explain why.
@@ -47,6 +48,7 @@ Edit files directly for substantial prose. Use an existing valid Task as a forma
 
 4. **Review the breakdown.** Show a numbered list with each Task's deliverable, acceptance, and
    blockers. Check scope, acceptance, and dependencies; repair gaps before recording.
+   Check every in-scope Plan outcome has a Task's `satisfies` reference or an explicit deferral.
    Task creation needs no user approval. Ask only about unresolved consequential choices.
 
 5. **Record and validate.** Save the Tasks using the fields below, then run:
