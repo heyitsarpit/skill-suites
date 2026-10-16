@@ -1,5 +1,9 @@
 # Worktree cleanup
 
+Own this slice as `agent:workflow-coordinator`; auto-mode owns the human conversation.
+Apply [coordination-policy](../../coordination-policy/SKILL.md) to actual worker dispatch, bounded
+methods, independent gates, repair routing, and stop/checkpoint handback.
+
 A stale-looking checkout may still hold active work or a worker's unique state.
 
 1. `agent:resource-operator`: Read actual Git worktree and branch inventories, dirty/untracked
@@ -10,13 +14,15 @@ A stale-looking checkout may still hold active work or a worker's unique state.
    unresolved rather than calling it safe.
 3. `agent:resource-operator`: Classify each candidate as active, dirty/unpushed, merged, abandoned,
    or uncertain. Show what would be lost. Obtain a decision at any unresolved loss boundary;
-   preserve unrelated work.
+   preserve unrelated work. Return unresolved loss decisions through auto-mode before removal;
+   the coordinator returns the authorized candidate list to the operator.
 4. `agent:resource-operator`: Use the harness's managed archive/remove mechanism when available. For
    ordinary Git worktrees, preserve authorized recovery state and use the standard worktree
    lifecycle. Do not force-remove a checkout just because normal removal refused it.
 5. `agent:resource-operator`: Delete authorized branches. `agent:acceptance-checker`: Verify
    retained commits/recovery artifacts and the surviving worktree inventory afterward. Report
-   removal separately from reclaimed bytes.
+   removal separately from reclaimed bytes. Return failed removal or missing recovery evidence to
+   the coordinator; reconcile actual state before a retry. Never broaden deletion to force success.
 6. `agent:resource-operator`: Simulators or caches are separate named targets when requested. Apply
    the same usage/ownership gates; do not sweep unrelated application state under checkout cleanup.
 

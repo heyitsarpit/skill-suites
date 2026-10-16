@@ -12,7 +12,8 @@ metadata:
 
 Start from agreed requirements and existing contracts. Name invariant owners, choose algorithms
 that preserve invariants, and define the rules governing shared state.
-The to-spec procedure records these conclusions in the relevant Spec sections.
+Use [to-design](../to-design/SKILL.md) for an optional implementation proposal or review.
+Only behavioral requirements, invariants, and test obligations belong in a Spec through to-spec.
 
 - **Invariant:** a property that must hold at the states or observation points the contract names.
 - **Owner:** the authority responsible for preserving an invariant or managing a resource lifetime.
@@ -112,5 +113,4 @@ Design targets and diagnostic evidence in accordance with
 Apply [testing-policy](../testing-policy/SKILL.md) to executable checks.
 Keep liveness assumptions explicit; sampled executions alone do not prove eventual completion.
 
-Return owners, invariants, representation, contracts, enforcement, and verification targets
-to the calling phase.
+Report owners, invariants, representation, contracts, enforcement, and verification targets.

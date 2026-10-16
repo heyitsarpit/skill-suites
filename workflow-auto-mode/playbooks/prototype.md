@@ -1,5 +1,9 @@
 # Prototype
 
+Own this slice as `agent:workflow-coordinator`; auto-mode owns the human conversation.
+Apply [coordination-policy](../../coordination-policy/SKILL.md) to actual worker dispatch, bounded
+methods, independent gates, repair routing, and stop/checkpoint handback.
+
 Build the smallest experiment that separates alternatives; return observations and a chosen
 direction.
 Authorized production implementation follows [Feature](feature.md).
@@ -16,9 +20,11 @@ Authorized production implementation follows [Feature](feature.md).
    Run behavioral alternatives through one repeatable recipe. `agent:evidence-synthesizer`
    compares the observations under the same conditions. If independent candidates could change the
    choice, return that need to the coordinator for [arena](../../arena/SKILL.md).
-5. `agent:planning-interviewer`: Present the observed tradeoffs and recommendation. Keep guesses and
-   unproved questions visible. Obtain an unresolved product decision when needed; do not turn a
-   factual result into another question.
+5. Assign `agent:planning-interviewer` [planning](../../planning/SKILL.md) and the observed
+   tradeoffs. Relay unresolved product choices through auto-mode; keep guesses visible.
+   Assign `agent:plan-writer` [to-plan](../../to-plan/SKILL.md) for material decision changes.
+   Recheck affected observations when constraints change. Repeat the smallest needed probe within
+   budget; retain failed evidence.
 6. `agent:workflow-coordinator`: If the current grant includes building, carry the chosen direction
    into Feature or contract design. Otherwise return the scratch artifact and decision evidence. Do
    not ship the prototype as proof.

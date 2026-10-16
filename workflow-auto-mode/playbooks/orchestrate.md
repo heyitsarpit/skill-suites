@@ -1,5 +1,9 @@
 # Orchestrate
 
+Own this slice as `agent:workflow-coordinator`; auto-mode owns the human conversation.
+Apply [coordination-policy](../../coordination-policy/SKILL.md) to actual worker dispatch, bounded
+methods, independent gates, repair routing, and stop/checkpoint handback.
+
 Use when work outlives one bounded owner. One-session work can use [Autonomous
 run](autonomous-run.md).
 
@@ -12,11 +16,13 @@ run](autonomous-run.md).
    when complexity warrants it. Add a track coordinator only when its coordination load needs one.
 3. `agent:workflow-coordinator`: Run [orchestrate](../../orchestrate/SKILL.md) for isolation,
    standalone briefs, dispatch, liveness, replacements, and integration. It owns those mechanics;
-   this playbook owns program flow. Give downstream workers actual upstream findings, not just a
+   this playbook owns program flow. Keep the same owner for this method. Give workers bounded
+   phase methods and actual upstream findings, not this composite method or just a
    dependency label.
 4. `agent:workflow-coordinator`: Run one representative unit through build, checking, review, and
    its delivery boundary. If the pilot exposes a broken brief, verification recipe, or unit scope,
-   assign its owner to correct it before scaling. For cheap equivalent units, use the first normally
+   assign its owner to correct it and its checker to rerun affected gates before scaling.
+   For cheap equivalent units, use the first normally
    checked unit as the pilot.
 5. `agent:workflow-coordinator`: Refill ready work as prerequisites complete within the global
    limit. Treat completions as queue events; wait for the `agent:integrator`'s atomic shared writes

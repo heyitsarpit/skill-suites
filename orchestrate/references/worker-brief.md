@@ -1,10 +1,15 @@
 # Worker brief
 
-Give a fresh coworker enough context to work without the coordinator's chat history.
+Start each specialist with fresh context (`fork_turns: none` in Codex).
+Give enough context to work without the coordinator's chat history.
+Before writes, require the worker to confirm its working directory matches the assigned checkout root.
+If it differs, correct it before commands or writes. Use the assigned root for `--root` too.
 Use a short paragraph for a small assignment; retain the same obligations.
 
 - **Goal:** requested result and its relation to the project objective.
-- **Scope:** assigned slice, write paths, forbidden changes, environment, and integration base.
+- **Scope:** assigned slice, absolute checkout root, write paths, environment, and integration base.
+  Distinguish an isolated checkout from the setup project root. Name forbidden changes.
+  Include build/output write scopes for checkers, even when source inspection is read-only.
   Carry applicable standing instructions and delivery authority into every spawn or resumed brief.
 - **Context:** relevant Plan, Task, and Spec references; current source and upstream findings.
   Include established invocation/root, capabilities, selected conditions, and evidence validity.
@@ -12,12 +17,10 @@ Use a short paragraph for a small assignment; retain the same obligations.
 - **Assignment:** take the role/model/effort from setup's installed routing table.
   Supply scoped assignment, parent, and limits from the selected work. Record runtime IDs
   separately.
-- **Workflow:** scenario name, assigned phase, and return boundary.
-  Coordinators read the playbook; specialists receive only their phase instructions.
+- **Work:** assigned phase and return boundary.
 - **Guidance:** relevant principles, policies, and their source paths. Include applicable inlined
   instructions; names alone are insufficient.
 - **Method:** exact assigned reference or skill section; read it before starting.
-  Give composite procedures to coordinators. Give specialists only their substantive methods.
   Fill prompt-template placeholders with the assigned question, source angle, and actual inputs.
 - **Acceptance:** observable criteria, verification commands or recipes, and required conditions.
   Operational assignments include the established invocation, recipe path, and relevant arguments.
@@ -26,8 +29,7 @@ Use a short paragraph for a small assignment; retain the same obligations.
 - **Budget:** time or attempt limit, stopping condition, and what to return if blocked.
 - **Report:** result, changed paths and revision, actual checks and conditions, findings, and gaps.
 
-Workflow coordinators read the assigned playbook. Bounded specialists read their method and supplied
-phase guidance. Neither takes over later phases without assignment.
+Bounded specialists read their method and supplied guidance. Do not start unassigned later phases.
 Assign substantive checking, integration, and record writes explicitly; the coordinator routes them.
 
 Include material human constraints explicitly. A remote worker needs accessible copies or inline
@@ -58,5 +60,4 @@ Budget: 30 minutes. Return blockers or contract gaps to the coordinator.
 Return: patch, base/snapshot identity, actual checks, conditions, and unresolved gaps.
 ```
 
-The coordinator retains Feature and Execute Task. It sends their applicable phase constraints in
-the brief, not the composite procedures. The acceptance checker receives its own method and packet.
+The acceptance checker receives its own method and packet.

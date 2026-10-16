@@ -17,7 +17,8 @@ For each material candidate phase, choose one disposition:
 | Not applicable | Its trigger is absent or beyond the endpoint | Omit phase and workers                 |
 | Blocked        | Required prerequisite or authority is absent | Resolve within scope or report the gap |
 
-Combined assignments reuse an assigned substantive worker. The coordinator does no specialist work.
+Combine compatible work when one capable worker can do it. Keep required independent judgment
+separate.
 Reused evidence must cover the claim, revision, dependencies, workload, and conditions that matter.
 Apply the owning method's evidence-validity rules, including any justified carry-forward after
 rebase.

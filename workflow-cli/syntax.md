@@ -48,6 +48,13 @@ tests
 ```
 
 Use `spec-trace` from `@spec.Example` to an existing Plan or Task reference.
+To trace this module Spec to two existing Tasks, run:
+
+```sh
+workflow link @spec.Example @task.Example.T1 --type spec-trace
+workflow link @spec.Example @task.Example.T2 --type spec-trace
+```
+
 Use local references such as `@R1` inside a Spec. Use qualified references across files.
 Keep pending coverage `open_by` while status is `proposed`.
 A test declaration does not establish that the test ran or passed.

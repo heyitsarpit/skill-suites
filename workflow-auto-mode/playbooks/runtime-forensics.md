@@ -1,5 +1,9 @@
 # Runtime forensics
 
+Own this slice as `agent:workflow-coordinator`; auto-mode owns the human conversation.
+Apply [coordination-policy](../../coordination-policy/SKILL.md) to actual worker dispatch, bounded
+methods, independent gates, repair routing, and stop/checkpoint handback.
+
 Capture the live symptom, narrow the causes, then test the strongest mechanism with a probe.
 Return a cited diagnosis or the next observation. Production repair is a separate authorized phase.
 
@@ -12,7 +16,8 @@ Return a cited diagnosis or the next observation. Production repair is a separat
    evidence, source attribution, and original captures.
 4. `agent:diagnostician`: Test the strongest mechanism with a discriminating probe in an owned
    disposable environment. Distinguish a hot frame, retaining path, or temporal correlation from a
-   demonstrated cause.
+   demonstrated cause. Return inconclusive probes to the diagnostician with the competing
+   explanations. Repeat the cheapest distinguishing probe within budget; retain failed evidence.
 5. `agent:diagnostician`: Return the diagnosis, probe evidence, and next observation if
    inconclusive.
    When independent checking is selected, `agent:acceptance-checker` assesses the final causal claim

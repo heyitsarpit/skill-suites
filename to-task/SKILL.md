@@ -1,8 +1,8 @@
 ---
 name: to-task
 description: >-
-  Turn a user request and agreed Plans into a graph of bounded, verifiable Tasks.
-  Use to decompose work, record acceptance criteria, and expose dependencies and independent slices.
+  Turn a request or agreed Plan into Tasks with clear deliverables, acceptance, and dependencies.
+  Use to break work into pieces that can be implemented and verified independently.
 disable-model-invocation: true
 metadata:
   kind: procedure
@@ -10,66 +10,80 @@ metadata:
 
 # To Task
 
-Read the request, relevant Plans, and existing Epics and Tasks. Inspect code when needed.
-Reuse existing work and surface conflicting commitments. Leave technical planning to `to-spec`.
-Use [writing](../writing/SKILL.md) for prose. Before the first Task edit, read
-[workflow-cli](../workflow-cli/SKILL.md) for supported mechanics and reference syntax.
+Break the Plan into Tasks that each deliver a complete, verifiable result.
+Show what each Task delivers, how to check it, and what must happen first.
 
-## Decompose and connect
+## First step
 
-1. Draft **tracer-bullet slices**: narrow, complete paths to observable results.
-   Each slice must be verifiable in its own right, in accordance with
-   [design-for-verification](../design-for-verification/SKILL.md).
-   Define its behavior, conditions, and acceptance evidence. Include missing diagnostic or check
-   tools. Name permitted write paths, executable checks, expected results, and evidence locations.
-   Resolve commands from project tooling; keep unavailable prerequisites explicit.
-   State independent review and delivery gates only where the agreed outcome requires them.
-2. Bound each slice for a fresh agent. Split broad deliverables without arbitrary layer-by-layer
-   Tasks.
-   Keep design gaps explicit and affected Tasks draft; do not invent implementation decisions.
-   For migrations, use an agreed verification boundary rather than choosing a strategy here.
-3. Add **blocking edges** only for genuine prerequisites and explain why each is needed.
-   List order, phases, shared Plan context, and parent grouping do not imply execution order.
-   Preserve independent branches; add an integration Task when assembled behavior needs its own
-   check. Sequence necessary shared types, checks, and infrastructure before dependent features.
-   Put safe removals before additions when they simplify the base; preserve live consumer contracts.
+Run from the project root, or pass `--root DIR`:
 
-Independent ready Tasks can be parallelized when they do not contend for shared interfaces or
-resources.
-Note such conflicts in the description. The orchestrator handles workers, environments, and
-execution.
-
-## Record without repeating the Plan
-
-Reuse Epic and phase organization; preserve IDs and unrelated work.
-Choose supported statuses and priorities from actual readiness and known priorities.
-
-- `description`: bounded deliverable, local context, scope limits, and prerequisite rationale.
-- `acceptance`: observable completion criteria and required verification or diagnostic evidence.
-- `derives_from`: @references to owning Plan decisions, constraints, questions, or other context.
-- `satisfies`: @references to the Plan outcomes the Task delivers.
-- `blocked_by`: prerequisite Tasks; `parent`: grouping within the same Epic.
-
-For example:
-
-```text
-        derives_from [@plan.Example.D1, @plan.Example.C1]
-        satisfies    [@plan.Example.O1]
+```sh
+workflow --help
 ```
 
-Read referenced objects and preserve their meaning. Do not repeat the Plan in Task prose.
-Use supported Task fields; do not add technical contracts or Spec relationship fields.
+Read the request, relevant Plans, and existing Epics and Tasks before creating new work.
+Inspect code where needed. Surface conflicting commitments before recording a new one.
 
-## Finalize the Task files
+## Preferred route
 
-Run from the repository root. Replace example IDs and paths with the files being finalized.
+Use the CLI for creation, short field edits, and dependency links. Read command help for syntax.
+Edit files directly for substantial prose. Use an existing valid Task as a format reference.
 
-1. Run `workflow format workflow/tasks/Example/P1.task --write` for each changed Task file.
-2. Run `workflow check`. Fix invalid references and graph cycles before continuing.
-3. Inspect grouping with `workflow show @epic.Example --tree` and dependency edges with
-   `workflow list task --epic Example --json`. Check for unnecessary blockers and in-scope Plan
-   outcomes missing a Task's `satisfies` reference.
-4. Run `workflow list task --epic Example --ready` to identify independent ready Tasks.
-   Use `workflow show @task.Example.T3 --why` when readiness needs explanation.
-5. Run `workflow next --epic Example`.
-   Return the Task file locations, next Task, and parallel frontier.
+## Core workflow
+
+1. **Split into complete results.** Make each Task a narrow path to working behavior.
+   "Create a note and read it back" includes the storage, API, and UI needed to demonstrate it.
+   Separate database, API, and UI Tasks leave that behavior unfinished until they come together.
+   Split work that cannot be implemented and checked independently in one focused effort.
+
+2. **Define completion.** Apply [design-for-verification](../design-for-verification/SKILL.md).
+   State the observable result, important failure cases, and the check with its expected result.
+   Include relevant conditions or resource targets. Add work for missing checks or diagnostic tools.
+   Add ordered work steps where settled, pairing behavior changes with checks.
+
+3. **Connect prerequisites.** Add blockers only when another Task must finish first; explain why.
+   Parent grouping and list order do not create dependencies.
+   Note shared-interface or resource conflicts that prevent parallel work.
+
+4. **Review the breakdown.** Show a numbered list with each Task's deliverable, acceptance, and
+   blockers. Check scope, acceptance, and dependencies; repair gaps before recording.
+   Task creation needs no user approval. Ask only about unresolved consequential choices.
+
+5. **Record and validate.** Save the Tasks using the fields below, then run:
+
+   ```sh
+   workflow format --write
+   workflow check
+   workflow next
+   ```
+
+   Inspect the diff. For unexplained readiness, use `workflow show @task.Epic.Task --why`.
+   An open Task, an active Epic, and satisfied blockers are required for readiness.
+   Successful validation alone does not establish readiness.
+
+## What belongs in a Task
+
+| Field                  | Content                                                              |
+|------------------------|----------------------------------------------------------------------|
+| `description`          | Deliverable, scope, settled work steps, and prerequisite rationale.  |
+| `acceptance`           | Observable completion criteria and required checks.                  |
+| `derives_from`         | References to relevant Plan decisions, constraints, or questions.    |
+| `satisfies`            | References to Plan outcomes delivered by the Task.                   |
+| `blocked_by`, `parent` | Prerequisite Tasks, and grouping within the same Epic, respectively. |
+
+Work steps describe actions; acceptance defines done. Keep them separate.
+Write short, concrete descriptions using the project's names.
+Reference the Plan instead of copying it.
+
+## Rules
+
+- Reuse existing work, Epic and phase organization, and stable IDs. Preserve unrelated content.
+- Keep unresolved choices visible and affected Tasks draft. Module Specs can follow Task drafting;
+  do not invent implementation details to complete a Task description.
+- For migrations, preserve the agreed compatibility and verification boundary when choosing slices.
+- Use supported fields and references. Do not invent schema fields or relationships.
+
+## Result
+
+Return saved Task paths, ready work, unresolved questions, and validation results.
+Recommend the next useful action and stop.

@@ -1,5 +1,9 @@
 # Bug fix
 
+Own this slice as `agent:workflow-coordinator`; auto-mode owns the human conversation.
+Apply [coordination-policy](../../coordination-policy/SKILL.md) to actual worker dispatch, bounded
+methods, independent gates, repair routing, and stop/checkpoint handback.
+
 Reproduce the failure, prove its cause, repair the bounded path, then check the original symptom.
 
 1. `agent:source-investigator`: Recover the consumer's failing action and expected final state. Find
@@ -12,9 +16,13 @@ Reproduce the failure, prove its cause, repair the bounded path, then check the 
 3. `agent:implementer`: Plan the smallest repair justified by the evidence. Apply
    [fix-root-causes](../../fix-root-causes/SKILL.md). Return consequential contract gaps to the
    coordinator for [to-spec](../../to-spec/SKILL.md).
-   `agent:spec-author` receives [author guidance](../../to-spec/references/spec-author.md).
    An enforcement defect needs no new guarantee.
-4. `agent:workflow-coordinator`: Give the `agent:implementer` the cause, original repro, settled
+4. `agent:workflow-coordinator`: Draft or reuse the owning Task before resolving contract gaps.
+   Give `agent:task-designer` [to-task](../../to-task/SKILL.md) if missing. Resolve consequential
+   gaps with [to-spec](../../to-spec/SKILL.md); `agent:spec-author` receives
+   [author guidance](../../to-spec/references/spec-author.md). Refine the Task against settled
+   contracts, then require readiness before code repair.
+   Give the `agent:implementer` the cause, original repro, settled
    contract, write paths, and pass predicate. Use [execute-task](../../execute-task/SKILL.md); give
    the worker
    [its method](../../execute-task/references/implementer.md). A specialist returns additional
@@ -26,10 +34,13 @@ Reproduce the failure, prove its cause, repair the bounded path, then check the 
    checking](../../execute-task/references/task-checker.md).
    Return failures to their owner and missing independent review to the coordinator for
    [review](../../review/SKILL.md). Recheck changed evidence. The `agent:record-writer`
-   updates Task acceptance/status.
-7. `agent:delivery-operator`: When PR delivery was requested, continue to [Opening a
-   PR](opening-a-pr.md). Otherwise return the verified patch. Commit only within the run's
-   authority.
+   records findings throughout; marks done only after required gates pass. Return defects to step 4,
+   contract
+   gaps to step 3, and missing reproduction evidence to step 2. Recheck repaired snapshots before
+   completion; preserve the original symptom and acceptance.
+7. `agent:delivery-operator`: For granted PR publication, receive applicable
+   [Opening a PR](opening-a-pr.md) steps from this owner. Otherwise return the verified patch.
+   Commit only within the run's authority.
 
 **Reply:** failure, demonstrated cause, repair, before/after evidence, revision, and unresolved
 limits.

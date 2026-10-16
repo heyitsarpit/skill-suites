@@ -18,35 +18,31 @@ limits, worker lifecycle, and gate progression. Apply
 [coordination-policy](../coordination-policy/SKILL.md).
 
 For an explicit pause or required handoff, use [the checkpoint procedure](references/pause.md).
-For a standing program, use the [Orchestrate
-playbook](../workflow-auto-mode/playbooks/orchestrate.md).
-For independent full delivery, use
-[Autopilot-full](../workflow-auto-mode/playbooks/autopilot-full.md).
-For dependency chains, use [Autopilot-stack](../workflow-auto-mode/playbooks/autopilot-stack.md).
-These playbooks own the workflow; this method owns bounded dispatch and integration routing.
-A worker following a bounded assignment returns to its caller instead of selecting a new program.
+Consume authorized, prepared assignments. This method does not select a larger work program or
+start unrequested preparation.
 
 ## 1. Frame
 
 1. State the done predicate, returned artifact or report, scope, run budget, and stopping condition.
-   Read current Plans, Tasks, Specs, Git state, and linked supporting evidence. Assign
-   the task designer with [to-task](../to-task/SKILL.md) for missing decomposition.
+   Read current Plans, Tasks, Specs, Git state, and linked supporting evidence.
+   Report missing decomposition or acceptance before dependent dispatch.
 2. Choose slices, a race, or both. For a race, declare first verified pass or rank all before
-   dispatch. First pass fits only when one worker can satisfy the whole outcome. Arena's calling
-   workflow owns candidate synthesis.
+   dispatch. First pass fits only when one worker can satisfy the whole outcome. Use
+   [arena](../arena/SKILL.md) when candidate synthesis is requested.
 3. Read [setup's routing table](../setup-workflow/SKILL.md#agent-routing-defaults).
-   Request narrow setup for missing model/tool configuration. Route the selected playbook's
-   phase-owner name to its exact model and reasoning effort; preserve explicit overrides.
+   Request narrow setup for missing model/tool configuration. Bind the assigned role to its exact
+   model and reasoning effort; preserve explicit overrides.
    Instantiate only needed phases; preserve valid evidence and declared worker reuse.
    Derive parent, scope, limits, and return boundary from the selected work. Resolve budgets before
    dispatch;
    include nested teams in the same allowance. Recheck required independence.
 4. Select ready slices with resolved prerequisites. Assign separate checkouts or disjoint write
    paths and name the integration base. Preserve dirty work. One owner controls shared runtimes and
-   writes.
+   writes. Include checker build outputs in write scopes.
 5. Give each worker the [standalone brief](references/worker-brief.md), including upstream findings.
    Give implementation workers the installed [lint reference](../setup-workflow/references/lint.md).
-   For a novel workflow, assign one representative slice and its checker before expanding dispatch.
+   For a novel workflow, complete one representative slice and obtain its checker's passing verdict
+   before expanding dispatch. Fix pilot findings and recheck before scaling.
 
 ## 2. Fan out
 
@@ -101,9 +97,8 @@ For a race, include the selection rule and why the chosen result satisfies it. D
 dumps.
 
 Apply [keep-intent-aligned](../keep-intent-aligned/SKILL.md) when findings change recorded intent or
-leave material work unresolved. Route changes to their owners; assign material execution findings
-and evidence to the owning Task writer. It uses
-[workflow-cli](../workflow-cli/SKILL.md) for mechanics.
+leave material work unresolved. Record material execution findings and evidence in the owning
+Task. After record edits, run `workflow format --write`, `workflow check`, and review the diff.
 On continuation, check revisions and worker status before accepting delayed results.
 Clean up only owned resources. Merge, deploy, publish, or start persistent monitoring only when
 authorized.

@@ -5,8 +5,8 @@ Read your role sections and the shared run/measurement contract.
 ## Establish the run: experiment author
 
 If an attempt requires changing an agreed guarantee, use
-[keep-intent-aligned](../../keep-intent-aligned/SKILL.md) to route the finding and proposal to the
-calling design workflow before continuing that attempt. Keep run evidence in the ledger below.
+[keep-intent-aligned](../../keep-intent-aligned/SKILL.md) to expose the finding and proposal before
+continuing that attempt. Keep run evidence in the ledger below.
 Read the owning Task and its Plan references. Confirm the target, units, stopping condition,
 workload, environment, selected diagnostic tools, regression tests, invariants, and run budget.
 Surface missing commitments before tuning. Do not substitute another metric or relax the target.
@@ -15,6 +15,10 @@ Inspect HEAD, existing changes, and prior performance commits with their evidenc
 Identify each measured code state by commit, plus a saved patch for uncommitted changes.
 
 ## Build and validate the harness: author and measurement checker
+
+Author: build or repair the harness and return sensitivity and baseline evidence.
+Checker: independently run and assess that evidence; do not edit the harness or tests.
+Freeze only the approved harness revision. The construction steps below belong to the author.
 
 Apply [benchmark-checklist](../../benchmark-checklist/SKILL.md) before freezing the harness and when
 reporting a comparison. Keep the agreed target and run budget; this checklist audits the evidence.
@@ -27,8 +31,9 @@ reporting a comparison. Keep the agreed target and run budget; this checklist au
 3. State the rule for deciding when repeated measurements show improvement beyond run-to-run
    variation. Alternate baseline and candidate runs against drift. Collect profiles separately when
    their overhead distorts timing. For reported failures, reproduce the target symptom and check
-   relevant control workloads. Record a baseline and passing regression tests, then freeze the
-   harness and sampling method.
+   relevant control workloads. Return the baseline, regression results, harness revision, and
+   sampling method
+   for approval.
 
 The script calculates and prints sample count, median, min/max, errors, work counts, and deltas.
 Provide a per-run option to append detailed TSV records.
@@ -38,9 +43,9 @@ Task evidence must survive TSV deletion.
 If measurement conditions change, repeat sensitivity checks and establish a new baseline.
 Preserve earlier evidence and explain the change; do not compare incompatible runs.
 
-## Task experiment ledger: record writer
+## Task experiment ledger
 
-Use [workflow-cli](../../workflow-cli/SKILL.md) for edits and validation.
+Edit Task prose directly; run `workflow format --write`, then `workflow check`, and review the diff.
 Put the run contract in `description` and target criteria in `acceptance`.
 Include the baseline revision, measurement commands, harness revision, and sensitivity evidence.
 Use supported `derives_from` and `satisfies` fields for Plan links.
@@ -64,25 +69,29 @@ Identify an uncommitted snapshot by its base commit and saved patch.
             Evidence: <durable diagnostic artifacts, if retained>.
 ```
 
-## Hypothesis loop
+## Propose an attempt: experiment author
 
-1. **Experiment author: observe.** Read the ledger, then use diagnostics to locate the performance
-   bottleneck. Name the mechanism the change should improve. Revisit rejected ideas only with new
-   evidence. Use [optimize-software](../../optimize-software/SKILL.md) when candidate selection
-   needs a cost model or technique guidance. Return its candidates to this loop; keep the
-   established run contract. If repeated attempts share a failed premise, apply
-   [attack-the-premise](../../attack-the-premise/SKILL.md) before trying another compensation.
-2. **Executor: change.** Make one bounded attempt. Do not stack unmeasured changes.
-3. **Measurement checker: compare.** Run the frozen harness against baseline and candidate, then run
-   regression tests.
-4. **Checker: keep or reject.** Keep only gains meeting the agreed measurement criterion. The change
-   must preserve invariants and pass regression tests. Review the diff and return a revision-bound
-   verdict. The executor commits only accepted files when authorized; otherwise it preserves the
-   tested state and patch. For rejected or inconclusive results, the executor saves evidence and the
-   candidate patch, then restores only its attempt. An inconclusive result is not a new baseline.
-5. **Record writer: record.** Append the ledger entry and validate the Task edits. Use the accepted
-   result as the next baseline. Stop at the target or run limit.
+Read the ledger and diagnostics. Name the limiting mechanism and one bounded hypothesis.
+Use [optimize-software](../../optimize-software/SKILL.md) only for missing candidate guidance.
+Return the hypothesis, expected work reduction, added costs, invariant, and measurement criterion.
+Revisit rejected ideas only with new evidence. Return repeated failed premises for investigation
+using [attack-the-premise](../../attack-the-premise/SKILL.md).
 
-If progress is blocked, report the blocker and next useful observation.
-Report the scoped original baseline, final result, delta, attempt verdict counts, accepted
-revisions, remaining gap, and Task ledger location.
+## Implement an attempt: executor
+
+Read the supplied Task, baseline, write scope, hypothesis, checks, and restoration boundary.
+Use [execute-task](../../execute-task/SKILL.md), including assigned tests
+and [lint](../../setup-workflow/references/lint.md). Make one change; do not stack unmeasured
+changes.
+Return the patch, snapshot, actual checks, and unresolved gaps. Wait for the measurement verdict.
+For reject or inconclusive, save evidence and patch, then restore only your attempt.
+Commit a kept attempt only when authorized; otherwise retain its tested state and saved patch.
+
+## Assess an attempt: measurement checker
+
+Remain independent of the author/executor. Run the frozen comparisons and regression tests.
+Inspect the actual diff, outputs, completed work, conditions, and configured lint receipts.
+Return keep, reject, or inconclusive with baseline/candidate identities and evidence.
+Keep requires the agreed gain beyond noise, preserved guarantees, passing regressions, and lint.
+Changed conditions require a new checked baseline; an inconclusive run is not an improvement.
+Advance the baseline only on a valid keep; choose the next attempt from the checked evidence.

@@ -3,7 +3,7 @@ name: setup-workflow
 description: >-
   Configure this repository's installed workflow suite. Establish project intent, confirm model
   preferences, and record available CLI, lint, and formatter commands. Use for initial setup or
-  configuration changes; execution playbooks select staffing when actual work is known.
+  configuration changes.
 disable-model-invocation: true
 metadata:
   kind: procedure
@@ -18,13 +18,13 @@ Configure the installed suite for this project. Reuse defaults and keep setup a 
 Reuse the request and conversation. If the project's purpose is unclear, ask:
 "What are you building here, and do you have a preferred stack?"
 Wait for the answer before searching for tools or writing files.
-The user describes the outcome; infer technical scope. All installed playbooks are available.
+The user describes the outcome; infer technical scope.
 
 ## 2. Read existing setup
 
 Identify the project root, harness, and installed suite. Read project instructions, package scripts,
 and existing model/lint settings. Stay within the repository unless the user supplies an external
-path.
+path. Record the absolute root; confirm the working directory before any writes.
 Do not audit every installed skill or search neighboring projects for missing tools.
 
 ## 3. Confirm model preferences
@@ -44,14 +44,16 @@ Infer file scope. Write available commands and their write/check behavior into
 Install only requested tooling; setup does not start application implementation.
 
 Find the workflow CLI through PATH or project instructions. If found, run `--help` and record its
-invocation. Query records only when project-owned workflow records exist. Report missing tools or
-record diagnostics; do not expand setup into an unrelated repository investigation.
+invocation.
+Query records only when project-owned workflow records exist.
+Run global validation on those records.
+Rebuild a stale index with the established CLI, then recheck; return other unresolved diagnostics.
+Report missing tools; do not expand setup into an unrelated repository investigation.
 
 ## 5. Return and stop
 
 Return changed settings, lint reference, available commands, and missing prerequisites.
 Name one next action, then stop. Setup does not select a task, launch workers, or generate a graph.
-The coordinator selects a playbook and derives staffing and limits once execution work is known.
 Use [graph design](references/agent-graph.md) only for an explicit graph request or a complex
 program.
 

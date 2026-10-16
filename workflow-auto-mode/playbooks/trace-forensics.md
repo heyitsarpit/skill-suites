@@ -1,5 +1,9 @@
 # Trace forensics
 
+Own this slice as `agent:workflow-coordinator`; auto-mode owns the human conversation.
+Apply [coordination-policy](../../coordination-policy/SKILL.md) to actual worker dispatch, bounded
+methods, independent gates, repair routing, and stop/checkpoint handback.
+
 The supplied artifact is a fixed dataset; live reproduction is a different phase.
 
 1. `agent:diagnostician`: Identify format, capture conditions, revision, time range, and available
@@ -15,6 +19,8 @@ The supplied artifact is a fixed dataset; live reproduction is a different phase
 5. `agent:acceptance-checker`: Compare paired captures only under comparable conditions. State
    whether the result proves a mechanism, supports a hypothesis, or requires a live discriminating
    probe. Do not run that probe during an artifact-only request.
+   Return missing attribution or unsupported claims to the assigned investigator or diagnostician.
+   Recheck revised findings within budget; retain unresolved provenance as a limitation.
 6. `agent:workflow-coordinator`: Return cited findings. If live diagnosis or repair was also
    requested, transfer the capture and uncertainty to Runtime forensics, Bug fix, or Perf issue
    without repeating settled analysis.

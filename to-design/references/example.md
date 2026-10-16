@@ -1,3 +1,8 @@
+# Complete Spec syntax example
+
+Illustrative syntax, not a project contract or verification receipt.
+
+```text
 spec TransactionExecution
 status        proposed
 basis         illustrative adaptation of historical transaction execution behavior;
@@ -329,3 +334,4 @@ tests
                 causes.
             This controlled dependency check is not mock-free E2E; Q3 keeps execution evidence 
                 pending.
+```

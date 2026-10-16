@@ -18,7 +18,7 @@ Try removing the failure path at its owning boundary first. Otherwise use types 
 it; keep guidance for judgments a mechanism cannot enforce. Inspect duplicate owners, hand-synced
 lists, and obsolete paths a future agent might copy.
 
-Use [to-spec](../../to-spec/SKILL.md) for consequential design changes and
+Use [to-spec](../../to-spec/SKILL.md) for changed behavioral contracts and
 [execute-task](../../execute-task/SKILL.md) for bounded implementation. Apply
 [keep-intent-aligned](../../keep-intent-aligned/SKILL.md) when a proposed rule changes recorded
 intent. If repeated fixes share a failed premise, use

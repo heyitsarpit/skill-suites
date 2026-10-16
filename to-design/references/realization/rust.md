@@ -1,6 +1,10 @@
 # Rust realization (target: rust)
 
-Read after the target-neutral Spec is implementation-ready and Rust is the chosen target. Record applicable choices under `realization rust`. This is a lookup table, not the Spec's design vocabulary; select concrete APIs and crates only after the owner, failure, lifetime, and publication semantics are settled.
+Apply this guide to the assigned implementation or design proposal.
+Historical Spec-section names describe design concepts, not required fields in a behavioral Spec.
+
+Read when Rust is the chosen target. Apply choices in code or the requested proposal.
+Select concrete APIs and crates after owner, failure, lifetime, and publication semantics are clear.
 
 ## Mapping
 

@@ -1,9 +1,10 @@
 # Build the project agent graph
 
 Coordinator: use after the work is known, for an explicit graph request or a complex program.
-Ordinary setup does not load this method. Select a playbook first; do not map all installed roles.
+Ordinary setup does not load this method. Use the prepared assignments;
+do not map all installed roles.
 
-Bind selected playbook phases to [setup's routing defaults](../SKILL.md#agent-routing-defaults).
+Bind selected assignments to [setup's routing defaults](../SKILL.md#agent-routing-defaults).
 Use [phase composition](../../workflow-auto-mode/references/agents.md) for conditional method
 phases. Read the selected methods for coverage
 and independence requirements. Helper calls do not create workers; principles and policies stay with
@@ -40,7 +41,7 @@ scopes. Each parent receives results. A checker supplies the substantive verdict
 
 ## 3. Expand only needed phases
 
-Use the selected playbook and any triggered [method phase
+Use prepared work and any triggered [method phase
 assignments](../../workflow-auto-mode/references/agents.md#conditional-method-phases). Give each
 phase bounded inputs, permitted work, output, and gate. Reuse workers only for compatible duties;
 keep required checks independent of the artifact's authors. An owner may apply several methods
@@ -79,8 +80,8 @@ config.
 Check model/effort support, reachable nodes, declared parents, role cardinalities, independent
 gates, write conflicts, dependency readiness, aggregate limits, and established method inputs.
 Ensure every artifact/gate names its author, checker, and integration/record owner when needed.
-`agent:workflow-coordinator` has no substantive authoring, integration, or checking assignment. Use
-an acyclic delegation tree; dependency repair loops may iterate. Ensure every dispatch has a parent
-and result destination. Unsupported nesting, persistence, or settings must have an explicit
+The coordinator may hold compatible specialist assignments; preserve required independent checks.
+Use an acyclic delegation tree; dependency repair loops may iterate. Ensure every dispatch has a
+parent and result destination. Unsupported nesting, persistence, or settings must have an explicit
 supported alternative or gap. Return the graph path, actual checks, unresolved choices, and saved
 versus session-only assignments.

@@ -37,7 +37,9 @@ Levels do not prescribe folders or code constructs.
 
 Identify the protocol and established facts at each boundary.
 Refactor mechanisms while preserving contract guarantees. Required facts and workflow policy
-belong in the contract. The to-spec procedure records these conclusions in the Spec.
+belong in the contract.
+Use [to-design](../to-design/SKILL.md) for an optional implementation proposal or review.
+Only behavioral requirements, invariants, and test obligations belong in a Spec through to-spec.
 
 ## 1. Trace the flow
 
@@ -223,5 +225,4 @@ then resume against the owner's public operations.
 Apply [code-correctness](../code-correctness/SKILL.md) to establish the new owner's invariants,
 operations, and lifetime before composition resumes.
 
-Return boundaries, protocols, contracts, dependencies, and unresolved ownership
-to the calling phase.
+Report boundaries, protocols, contracts, dependencies, and unresolved ownership.

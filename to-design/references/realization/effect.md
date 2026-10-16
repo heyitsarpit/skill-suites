@@ -1,6 +1,10 @@
 # Effect realization (target: effect-v4)
 
-Read after the target-neutral Spec is implementation-ready and Effect is the chosen target. Record applicable choices under `realization effect-v4`. This is a lookup table, not the Spec's design vocabulary. Confirm API names against the installed version's types — Effect v4 has churned across betas.
+Apply this guide to the assigned implementation or design proposal.
+Historical Spec-section names describe design concepts, not required fields in a behavioral Spec.
+
+Read when Effect is the chosen target. Apply choices in code or the requested proposal.
+Confirm API names against the installed version's types; Effect v4 has churned across betas.
 
 ## Mapping
 

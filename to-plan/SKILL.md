@@ -12,8 +12,7 @@ metadata:
 
 Record material understanding when it crystallises. Do not start another interview or invent
 answers.
-Use [workflow-cli](../workflow-cli/SKILL.md) for mechanics and
-[writing](../writing/SKILL.md) for prose. Keep recording judgment here.
+Use concise, concrete prose. Run from the project root; use command help for unfamiliar CLI syntax.
 
 ## Find the owner and check conflicts
 
@@ -26,26 +25,25 @@ Several Plans may be needed. Do not invent a hierarchy or duplicate shared decis
 Before writing, compare the proposed understanding against relevant goals, outcomes, decisions,
 and constraints across affected Plans. Check meaning, not just matching words or IDs.
 If they contradict, return the existing statement, location, and conflicting proposal to the
-conversation owner.
+user.
 Do not record the proposal as settled or silently overwrite the existing commitment.
 An unresolved conflict can be recorded as a question. Continue with unrelated settled material.
 
 If the user has already explicitly resolved the conflict, apply that resolution without asking
 again.
-Mark a replaced decision as superseded and reconcile affected passages in the same coherent edit
-batch.
+Reconcile replaced decisions and their references in the same coherent edit batch.
 
 Record shared decisions once at their owner. Other Plans cite that owner and record local
 implications.
 State which Plan owns each change. Return uncertainty changing scope, ownership, or agreed
-commitment to the conversation owner.
+commitment to the user.
 If no goal is known, surface that gap rather than inventing one.
 
 ## Record in the implemented format
 
 Plans live at `workflow/plans/<id>.plan`; the header is `plan <id>` with the same ID.
 `title` and an indented, nonempty `goal` are required. `status` is optional free text.
-Read a valid artifact or the CLI skill's syntax reference when the format is unfamiliar.
+Read a valid artifact or the [syntax reference](../workflow-cli/syntax.md) when unfamiliar.
 
 | Field                 | Meaning                                         |
 |-----------------------|-------------------------------------------------|
@@ -67,16 +65,19 @@ Plans do not declare workflow relationships to Tasks or Specs.
 
 1. Update the owning passage when its identity is unchanged. Preserve IDs and unrelated content.
    Add an object for a distinct concern. Do not renumber objects or change a Q ID into a D ID.
-2. Retain an answered question and record its resolution in its description.
-   Cite the resulting decision, outcome, or constraint when one exists: "Resolved: see @D3."
-   A factual answer need not create a decision.
-3. Reopen the same question under its existing ID when its resolution becomes invalid.
-   Replace the obsolete resolution claim and explain the changed premise.
-   Create another question for a different concern.
-4. For an agreed reversal, mark the old decision as superseded and cite its replacement.
+2. Record an answer in its owning decision, outcome, constraint, or supported prose.
+   Find incoming references to the resolved question across Plans, Specs, and Tasks.
+   Reconcile references and provenance before removing the question. A factual answer need not
+   create a decision. Report out-of-scope reference edits with their locations.
+   Defer removal until those references are reconciled.
+3. Keep unresolved questions. When a settled premise becomes invalid, create a new question with
+   a fresh ID and explain the changed premise. Preserve surviving IDs.
+4. Replace unadopted proposals in place. Do not present implementation choices as user-confirmed.
+   For an agreed reversal of a binding decision, mark the old decision superseded.
+   Cite its replacement.
    Add the replacement decision with its predecessor and reason. Reconcile affected Plans.
    Keep enough context to explain the choice, without a transcript or separate decision ledger.
 
-Finish the edit batch through `workflow-cli`'s format, validation, and diff review procedure.
+Run `workflow format --write`, then `workflow check`. Review the diff.
 Check cross-Plan citations and report changed locations, unresolved conflicts, and validation
 limits.

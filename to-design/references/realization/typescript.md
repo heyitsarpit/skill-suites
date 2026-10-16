@@ -1,7 +1,10 @@
 # TypeScript realization (target: typescript)
 
-Read when ordinary TypeScript is the chosen target. Record applicable choices under
-realization typescript. Use the project's runtime, compiler settings, and established libraries.
+Apply this guide to the assigned implementation or design proposal.
+Historical Spec-section names describe design concepts, not required fields in a behavioral Spec.
+
+Read when ordinary TypeScript is the chosen target. Apply choices in code or the requested proposal.
+Use the project's runtime, compiler settings, and established libraries.
 Preserve Effect's modeling and runtime discipline; identify which guarantees need host support.
 
 ## Mapping

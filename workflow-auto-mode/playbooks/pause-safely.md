@@ -1,9 +1,14 @@
 # Pause safely
 
+Own this slice as `agent:workflow-coordinator`; auto-mode owns the human conversation.
+Apply [coordination-policy](../../coordination-policy/SKILL.md) to actual worker dispatch, bounded
+methods, independent gates, repair routing, and stop/checkpoint handback.
+
 A user stepping away while asking you to continue is not a pause.
 
 1. `agent:workflow-coordinator`: Stop new dispatch and propagate hold/stop to owned workers and
-   wakeups. Finish or back out of the current atomic step safely. Isolate any writer that cannot be
+   wakeups. Have each owner finish or back out of its current atomic step safely. Isolate any writer
+   that cannot be
    stopped before releasing its scope.
 2. `agent:resource-operator`: Follow [resource
    preservation](../../orchestrate/references/pause.md#resource-preservation).

@@ -1,36 +1,28 @@
 # Hillclimb
 
-Freeze a sensitive baseline, test one hypothesis at a time, and retain only checked improvements.
-Stop at the declared target or run limit.
+Own one tuning run as `agent:workflow-coordinator`; auto-mode owns the human conversation.
+Apply [coordination-policy](../../coordination-policy/SKILL.md) to dispatch and handoffs.
+Keep the experiment loop with you; give workers only their assigned experiment sections.
 
-1. `agent:experiment-author`: Ground the workload and reproduce the complained-of behavior. Fix the
-   target, direction, regression gates, budget, and stopping predicate. If current valid evidence
-   already proves the target, confirm it and finish without manufacturing more attempts.
-2. `agent:experiment-author`: Build the harness using
-   [the experiment method](../../hillclimb/references/experiment.md). Read shared contracts and
-   author sections only.
-   `agent:measurement-checker` validates sensitivity, sampling, and the baseline. The experiment
-   method defines sampling rules; `agent:record-writer` maintains its Task ledger.
-   Do not start a second ledger.
-3. `agent:experiment-author`: Select one hypothesis from measured costs. Use
-   [optimize-software](../../optimize-software/SKILL.md) for missing candidate guidance; return its
-   findings to this loop. `agent:workflow-coordinator` assigns `agent:implementer` one attempt with
-   an isolated base, scope, and exact gate.
-4. `agent:measurement-checker`: Measure before/after and run regressions. Inspect output
-   completeness and the actual diff. Accept only changes beyond the decision threshold that preserve
-   the contract. The `agent:implementer` saves rejected/inconclusive evidence and patches, then
-   restores only its attempt.
-5. `agent:record-writer`: Use [the Task
-   ledger](../../hillclimb/references/experiment.md#task-experiment-ledger-record-writer).
-   Record every attempt, including failures. Advance the baseline only for
-   accepted work. The `agent:implementer` commits accepted units only when authorized; otherwise it
-   retains the tested state and saved patch.
-6. `agent:workflow-coordinator`: On repeated rejection, assign `agent:source-investigator` to
-   question the mechanism or premise before another compensation. Stop at the predicate, explicit
-   boundary, budget, or evidenced dead end; report an unmet target.
-7. `agent:workflow-coordinator`: Use [Autonomous run](autonomous-run.md) for needed wake/restart
-   support while retaining this metric's stopping rule. Continue to requested [PR
-   delivery](opening-a-pr.md) with the evidence.
+1. **Open the run.** Give `agent:task-designer` [to-task](../../to-task/SKILL.md).
+   Create or reuse an owning Task before harness construction, benchmarking, or code changes.
+   Record workload, metric, invariants, budget, and stopping condition; keep an unknown target
+   proposed.
+2. **Establish evidence.** Run [hillclimb](../../hillclimb/SKILL.md) with bounded workers.
+   Assign `agent:experiment-author` harness construction and candidate proposals;
+   `agent:measurement-checker` independently checks sensitivity, baseline, and comparisons.
+   Report the checked baseline and proposed target through auto-mode before optimization.
+   Resolve reserved target choices there; reuse a current baseline only under matching conditions.
+3. **Run attempts.** Assign `agent:implementer` one isolated attempt at a time.
+   Assign `agent:record-writer` the [Task
+   ledger](../../hillclimb/references/experiment.md#task-experiment-ledger).
+   Keep accepted baselines and evidence; rejected or inconclusive attempts never advance the
+   baseline.
+   Changes to guarantees return to contract design before dependent tuning.
+4. **Close the run.** Stop at the target, budget, hold, or demonstrated dead end.
+   Return an unmet target honestly. Reconcile workers and retain the ledger before scratch cleanup.
+   Use applicable [Autonomous run](autonomous-run.md) continuation controls only when needed.
+   Give `agent:delivery-operator` [PR delivery](opening-a-pr.md) steps only within the grant.
 
-**Reply:** target, scoped baseline/final, delta, kept/rejected/inconclusive counts, ledger,
-remaining gap.
+**Reply to auto-mode:** metric, checked baseline/final, target, delta, attempt verdict counts,
+revisions, Task ledger, evidence, remaining gap, and next boundary.

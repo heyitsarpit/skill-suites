@@ -10,6 +10,8 @@ Run `workflow --help` first. Use command help for syntax.
 Run from the repository root, or pass `--root DIR`.
 
 Read files for prose and surrounding syntax. Query the CLI for readiness and relationships.
+Ready Tasks require Task status `open`, owning Epic status `active`, and satisfied blockers.
+`workflow check` validates records; confirm readiness with `workflow next` or `show --why`.
 Read Plans directly. Plan objects and Spec bodies require direct edits.
 CLI help describes commands, not the artifact grammar.
 For unfamiliar sections, read [the syntax starter](syntax.md) or a valid existing artifact.
@@ -24,7 +26,9 @@ Use `--file FIELD=PATH` for whole-field replacement from a file.
 Use `--file FIELD=-` with a quoted heredoc for new text. Only one field can read stdin per command.
 Read the existing field before replacing it. Input paths resolve from the current directory.
 
-After each coherent edit batch, run `workflow format --write`, then `workflow check`.
+After a coherent batch of actual record writes, run `workflow format --write`,
+then `workflow check`.
+Skip write-mode formatting for read-only work.
 Review the diff. Preserve formatter-produced continuation whitespace.
 Spec creation updates the index. After moving a Spec, run `workflow index` before checking.
 If invalid state blocks the CLI, read its diagnostics and repair the source directly.

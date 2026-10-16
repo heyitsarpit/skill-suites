@@ -1,16 +1,19 @@
 # Check the Spec
 
 Remain independent when the assigned gate requires it. Do not edit reviewed Specs or guarantees.
-Return defects and missing proof to their assigned owners.
 
-1. Read the request, sourced requirements, Spec snapshot, phase findings, and Plan/Task commitments.
-2. Check coverage, provenance, invariant authority, operation contracts, dependencies, enforcement,
-   attacks, and verification obligations. Apply
-   [Select what matters](spec-author.md#select-what-matters); flag missing contracts and needless
-   detail.
-3. Compare guarantees with established decisions. Distinguish design judgment, missing proof,
-   implementation evidence, and unresolved human choices.
-4. Run read-only artifact checks. Inspect actual fields; syntax success does not prove completeness.
-5. Return PASS, ISSUES, or BLOCKED with snapshot, conditions, findings, evidence, and open gates.
+1. Read the request, Plan/Task commitments, sourced requirements, and actual Spec snapshot.
+2. Check requirements and invariants against observable success, failure, and boundary scenarios.
+   Require conditions, observation points, consistent guarantees, and clear provenance.
+3. Check that tests exercise public production behavior with independent expectations.
+   Require coverage for every requirement and explicit unresolved implementation or evidence gaps.
+4. Run read-only artifact checks. Syntax success does not establish completeness or passing
+   behavior.
+5. Return PASS, ISSUES, or BLOCKED with snapshot, findings, conditions, evidence, and open gates.
 
-Review design separately from implementation. Planned checks are not executed proof.
+Apply [author guidance](spec-author.md) to scope and supported recording.
+Do not require algorithms, internal representations, composition flows, or target realization.
+Do not treat an unresolved implementation choice as missing behavior when the contract is complete.
+Existing implementation sections can remain; return any conflict with behavioral guarantees.
+Report behavioral defects and implementation-design findings separately.
+A contract verdict judges specification quality. Planned checks are not executed product proof.
