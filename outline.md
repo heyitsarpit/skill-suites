@@ -1,18 +1,45 @@
 # Suite architecture and authoring outline
 
-Status: adopted architecture, 2026-10-13. Internal guidance for agents modifying the suite.
-The suite is being migrated to these contracts. Behavior claims require current trial evidence.
+Status: current direction, 2026-10-16. Follow [AGENTS.md](AGENTS.md) for suite edits.
+The earlier architecture below is retained as historical context, not current role requirements.
 
-Read this outline before proposing hierarchy or ownership changes. Read the affected owning files
-before editing. Use the reader map below for ownership; inspect actual files and receipts before
-claiming behavior.
-Follow [AGENTS.md](AGENTS.md) and the [writing policy](writing/SKILL.md) when implementing changes.
+## Current rewrite contract
+
+- Preparation normally proceeds Plan -> Tasks -> module behavioral Specs -> execution. Return each
+  preparation result and a recommended next action to the user. Honor explicit combined grants.
+  Plans require user approval before dependent work; Task creation needs no approval. For large
+  behavioral changes, identify whether Spec approval is needed before affected implementation.
+- Tasks may be drafted before Specs. One Task may affect multiple modules; one module Spec may
+  support multiple Tasks. Refine acceptance and readiness against the behavioral contracts.
+- Specs contain requirements, invariants, tests, provenance, coverage, and unresolved obligations.
+  Algorithms, representations, composition, and realization belong in code or an optional design
+  proposal. Existing project implementation sections are not migrated by this rewrite.
+- Individual skills are standalone methods and principles. Remove external playbook, conversation
+  relay, and assigned record-writer machinery. Keep technical ownership and intrinsic independent
+  judging, review, and repair steps. Links to useful skills remain allowed.
+- Playbooks contain scenario progression, staffing, grants, and endpoints. Do not require an extra
+  manager for each method or forbid direct use. Keep all 23 canonical playbooks.
+- Authorized execution runs implementation, testing, required review, repair, integration,
+  verification, and record updates without routine confirmation. Return genuine objective,
+  constraint, or authority decisions to the user; continue unaffected authorized work.
+- Offer a prototype with its question, estimated time, and recommendation. Build it only when chosen
+  or otherwise explicitly authorized. Keep implementation design optional.
+- Inline only relevant writing and CLI advice; do not require blanket prerequisite loads. Preserve
+  design-for-verification, meaningful methods, examples, checks, exceptions, schema, and invocation
+  settings. Required independent checks remain independent; planned checks are not passing evidence.
+- Make surgical edits: change only passages needed for these decisions. Preserve wording and
+  structure elsewhere. Work in batches of five, one writer per skill, with primary-agent review.
+- Run suite/link and installation checks. Structural validation alone does not prove agent behavior.
+
+## Historical architecture and research
+
+The following is the prior outline. Where it conflicts with the current contract above, use the
+current contract. Its mandatory role hierarchy and handoff rules no longer govern skill authorship.
 
 ## Building principles
 
 1. **Write for a known reader.** Every instruction addresses its intended actor. Identify the reader
-   before drafting. Do not switch from coordinator to author or checker
-silently.
+   before drafting. Do not switch from coordinator to author or checker silently.
 2. **Disclose the minimum complete context.** Pass the information needed for the assignment and
    its proof. Keep unrelated workflows, references, and bulk evidence outside the worker's context.
 3. **Resolve decisions at their owner.** Establish tools, authority, scope, and commitments
@@ -26,6 +53,22 @@ silently.
 Explicit, simple, and short applies to meaning, not only word count. Preserve non-obvious method
 steps and operational invariants. Remove repeated precaution and routing prose, not necessary proof.
 
+## Spec and implementation design split
+
+`to-spec` owns behavior requirements, invariants, and public-boundary test obligations.
+Keep provenance, unresolved questions, and coverage needed to interpret those contracts.
+Do not require algorithms, internal models, composition flows, or target realization in Specs.
+Keep externally observable ordering, failures, resource bounds, and lifetime guarantees behavioral.
+
+`to-design` owns the extracted implementation design method. Use it when choosing or reviewing
+representations, invariant enforcement, algorithms, boundaries, and target realization.
+It returns a design assessment or proposal; it does not require a second design document.
+Keep implementation details in code. Record only consequential rationale in existing Task prose
+when assigned. Return changed behavioral guarantees to `to-spec`.
+
+This split does not remove automatic routing or migrate existing project Specs.
+Existing implementation descriptions remain preserved until a separately assigned migration.
+
 ## Guidance kinds
 
 | Kind | Purpose | Current examples |
@@ -34,37 +77,41 @@ steps and operational invariants. Remove repeated precaution and routing prose, 
 | Procedure | Produce a bounded result | code-correctness, runtime-verification |
 | Policy | Set working standards and constraints | writing, testing-policy |
 
-The root can name an inlined or diffused principle without creating another skill package.
+Auto-mode names workflows. Assigned owners load relevant principles without a root catalogue.
 Guidance kind does not determine disclosure layer, agent count, or permission.
 
-## Disclosure hierarchy
+## Disclosure hierarchy and agent tiers
 
-| Layer | Reader | Disclose |
+Four skill levels describe what is disclosed:
+
+| Level | Content | Reader |
 |---|---|---|
-| Discovery | Agent selecting a capability | Name, purpose, trigger, meaningful exclusion |
-| Mode/setup | Coordinator/setup owner | Intent, authority, capabilities, staffing |
-| Selected playbook | Workflow coordinator | Phases, roles, gates, repairs, endpoint |
-| Assigned method | Assigned substantive role | Inputs, work, output, evidence |
-| Conditional reference | Assigned role, including coordinator | Needed conditional guidance |
+| Entry | Auto-mode and independent direct capabilities | Conversation owner or direct caller |
+| Playbook | Scenario phases, loops, handoffs, gates, endpoint | Delegated work-slice owner |
+| Procedure | Bounded methods and composite subloops | Assigned phase worker or playbook owner |
+| Guidance | Relevant principles, policies, and technical references | Owner applying them |
 
-Principles and policies accompany the role whose decisions or surface need them.
-This is an information hierarchy, not a required directory tree or universal execution sequence.
-Setup may be reused. Planning-only and read-only requests stop at their actual endpoint.
+Three agent tiers describe who owns work: auto-mode handles the human conversation and selects
+workflows; a delegated playbook owner runs its slice; bounded workers perform its substantive
+phases.
+Principles are not execution phases. Applicable policies remain binding.
+A worker can use several methods. A composite procedure does not create another manager by default.
+Parents consume immediate assignment contracts and checked results, not all descendant methods.
+Direct capabilities remain available outside a full workflow.
 
 ```mermaid
 flowchart TD
-    A[Mode selects outcome] --> B[Setup establishes missing prerequisites]
-    B --> C[Playbook composes needed phases]
-    C --> D[Assigned method receives established inputs]
-    D -.-> E[Relevant principle or policy]
-    D -.-> F[Conditional reference]
-    D --> G[Artifact and evidence]
-    G --> H[Assigned checker returns verdict]
-    H --> C
+    A[Auto-mode conversation owner] --> B[Delegated playbook owner]
+    B --> C[Bounded author or executor]
+    B --> D[Independent checker]
+    C --> B
+    D --> B
+    B --> A
 ```
 
-The return edge carries a result. It does not tell a leaf to reload the root or select a new
-program.
+The playbook owner supplies actual upstream outputs, scope, authority, method, and return boundary.
+Workers return artifacts and evidence. Checkers return snapshot-bound verdicts. Owners route
+repairs, questions, stop signals, and records; they do not take over substantive work.
 
 ## Phase ownership and naming
 
@@ -118,14 +165,14 @@ future skills. Apply progressive disclosure only where there is meaningful detai
 
 ## Target readers for the current procedures
 
-This covers all 31 procedure packages. Mixed procedures use explicit role handoffs.
+This covers all 32 procedure packages. Mixed procedures use explicit role handoffs.
 No new frontmatter fields or role-permission framework is proposed.
 
 ### Mode, setup, and coordination
 
 | Skill | Intended reader and result |
 |---|---|
-| workflow-auto-mode | Root coordinator; interpret conversation and select the pipeline |
+| workflow-auto-mode | Conversation owner; select playbooks and consume owner results |
 | setup-workflow | Setup owner; confirm intent, model preferences, and project tools |
 | orchestrate | Coordinator; dispatch, monitor, route verdicts, and manage resource ownership |
 
@@ -133,7 +180,8 @@ No new frontmatter fields or role-permission framework is proposed.
 
 | Skill | Intended readers and handoffs |
 |---|---|
-| to-spec | Coordinator routes; Spec author combines; specialists design; checker judges |
+| to-spec | Behavior author records requirements/invariants/tests; checker judges coverage |
+| to-design | Design owner combines correctness/composition findings; checker judges the shape |
 | execute-task | Coordinator routes; designer resolves; coder builds; checker judges |
 | arena | Coordinator dispatches; judge selects; integrator grafts; checker verifies |
 | eval | Designer defines trials; coordinator dispatches; judge/checker evaluates |
@@ -180,7 +228,7 @@ build-the-lever, design-for-verification, encode-lessons-in-structure, explain-t
 fix-root-causes, keep-intent-aligned, and work-reduction.
 Writing, testing-policy, and coordination-policy apply to their relevant surfaces. They do not
 select another workflow.
-Type System Discipline remains a short root instruction with distributed supporting guidance.
+Type discipline is disclosed through the assigned design and implementation guidance.
 
 ### References also have readers
 
@@ -196,7 +244,7 @@ Reference location does not imply a specialist reader; classify its actual respo
 Explicit procedure invocation remains supported without auto-mode. The current conversation agent
 binds the request to the intended role, supplied inputs, scope, and endpoint before the method runs.
 For direct specialist work, it can act as that specialist; it is not labeled a pipeline coordinator.
-For a delegated workflow, it remains the coordinator and assigns substantive work.
+In auto-mode, it delegates the selected playbook to its work-slice owner.
 Use narrow setup only for missing prerequisites. A direct artifact edit needs no full staffing
 graph.
 Keep a short prerequisite line and an actionable missing-input result in the leaf.
@@ -204,9 +252,9 @@ Do not copy bootstrap into every method or require the whole root mode for direc
 
 Planning is an intent-stage assignment, not an execution leaf. An explicitly assigned interviewer
 can own the bounded human conversation. Keep one active conversation owner.
-When the harness cannot hand that interaction to a specialist, the coordinator relays the
-specialist's
-question/recommendation rounds and returns the human's answers without performing its design work.
+Within auto-mode, interviewers return question/recommendation rounds through their playbook owner.
+Auto-mode relays them to the human and returns answers for recording; workers do not start a second
+human conversation.
 Record writers and execution specialists return unresolved product conflicts; they do not start
 another interview or renegotiate settled choices.
 
@@ -413,3 +461,34 @@ This section records the pre-migration audit. The migration adds coordination-po
 inventory to 42 packages.
 See the migration report in skill-inventory/evaluations/ownership-disclosure-migration.md for
 current checks and trial limits. Historical audits do not establish the new behavior.
+
+## Scenario migration slices
+
+One playbook and its needed downstream edits per slice. Review, fix findings, then advance.
+Reviewed means text/structure validation; runtime adherence remains unproved.
+
+| Playbook | State |
+|---|---|
+| feature | reviewed |
+| hillclimb | reviewed |
+| perf-issue | reviewed |
+| bug-fix | reviewed |
+| refactoring | reviewed |
+| investigation | reviewed |
+| prototype | reviewed |
+| runtime-forensics | reviewed |
+| trace-forensics | reviewed |
+| visual-parity | reviewed |
+| multi-phase-plan | reviewed |
+| orchestrate | reviewed |
+| autonomous-run | reviewed |
+| autopilot-full | reviewed |
+| autopilot-stack | reviewed |
+| opening-a-pr | reviewed |
+| babysit | reviewed |
+| shipping | reviewed |
+| session-pickup | reviewed |
+| pause-safely | reviewed |
+| worktree-cleanup | reviewed |
+| eval | reviewed |
+| authoring-a-skill | reviewed |

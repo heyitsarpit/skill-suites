@@ -3,6 +3,8 @@
 import argparse
 import hashlib
 import importlib.util
+import json
+import shutil
 import subprocess
 import tempfile
 from pathlib import Path
@@ -13,7 +15,49 @@ validation = importlib.util.module_from_spec(module)
 module.loader.exec_module(validation)
 
 
-def check_install(version):
+def check_workflow(project):
+    """Exercise installed references alongside real Plan, Task and Spec records."""
+    def run(*args, text=None):
+        result = subprocess.run(["workflow", *args, "--root", str(project)], cwd=project,
+                                input=text, capture_output=True, text=True)
+        if result.returncode:
+            raise RuntimeError(result.stdout + result.stderr)
+        return result.stdout
+
+    run("init")
+    plan = project / "workflow/plans/InstallProbe.plan"
+    plan.write_text("plan InstallProbe\ntitle Install probe\ngoal\n"
+                    "    Verify installed workflow records.\noutcomes\n"
+                    "    O1 The installed project validates.\n")
+    run("create", "epic", "--id", "InstallProbe", "--set", "title=Install probe",
+        "--set", "status=active")
+    run("create", "phase", "--epic", "InstallProbe", "--id", "P1",
+        "--set", "title=Verify")
+    run("create", "task", "--epic", "InstallProbe", "--phase", "P1", "--id", "T1",
+        "--set", "title=Verify installation", "--set", "status=open",
+        "--set", "priority=medium")
+    run("link", "@task.InstallProbe.T1", "@plan.InstallProbe.O1", "--type", "satisfies")
+    run("create", "spec", "--id", "InstallProbe", "--path", "src/install.spec",
+        "--set", "status=proposed", "--set", "basis=Installation probe",
+        "--set", "location=src/install", "--file", "body=-",
+        text="requirements\n    R1 Validate the installed project\n"
+             "        source Installation probe.\n        must Workflow records must validate.\n"
+             "open\n    Q1 Implement the probe.\ncoverage\n    @R1\n"
+             "        enforced_by Proposed probe.\n        open_by [@Q1]\n")
+    run("link", "@spec.InstallProbe", "@task.InstallProbe.T1", "--type", "spec-trace")
+    run("format", "--write")
+    run("index")
+    run("check")
+    run("format", "--check")
+    if json.loads(run("next", "--epic", "InstallProbe", "--json"))["task"] is None:
+        raise ValueError("Valid installation probe Task is not ready")
+    print("PASS: installed suite + linked Plan/Task/Spec; global validation and readiness")
+
+
+def check_install(version, require_workflow=False):
+    has_workflow = shutil.which("workflow") is not None
+    if require_workflow and not has_workflow:
+        raise RuntimeError("workflow CLI is required for this installation check")
     expected = validation.validate(SUITE)
     source_lint = SUITE / "setup-workflow/references/lint.md"
     source_hash = hashlib.sha256(source_lint.read_bytes()).hexdigest()
@@ -40,10 +84,16 @@ def check_install(version):
             raise ValueError("Setup edit not visible to both agents")
         if hashlib.sha256(source_lint.read_bytes()).hexdigest() != source_hash:
             raise ValueError("Installation changed the source lint reference")
+        if has_workflow:
+            check_workflow(project)
+        else:
+            print("SKIP: workflow integration; install the CLI and use --require-workflow")
     print(f"PASS: skills@{version}; Codex + Claude; shared editable config; source unchanged")
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--cli-version", default="1.7.2")
-    check_install(parser.parse_args().cli_version)
+    parser.add_argument("--require-workflow", action="store_true")
+    args = parser.parse_args()
+    check_install(args.cli_version, args.require_workflow)
