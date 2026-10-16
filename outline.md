@@ -5,6 +5,9 @@ The earlier architecture below is retained as historical context, not current ro
 
 ## Current rewrite contract
 
+- `deepen` strengthens a task's methods and evidence.
+  It returns a rewritten prompt. Planning, to-design, optimize-software, and design-for-performance
+  reference it conditionally at technical decision points.
 - Preparation normally proceeds Plan -> Tasks -> module behavioral Specs -> execution. Return each
   preparation result and a recommended next action to the user. Honor explicit combined grants.
   Plans require user approval before dependent work; Task creation needs no approval. For large

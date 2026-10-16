@@ -22,6 +22,9 @@ Apply [design-for-verification](../design-for-verification/SKILL.md) to targets 
 
 ## 2. Account for work
 
+When workload modeling or measurement needs stronger methods, use [deepen](../deepen/SKILL.md)
+to propose a stronger investigation brief within the agreed scope.
+
 Trace the critical path. Count repeated passes, allocations, retained bytes, copies, serialization,
 boundary crossings, and waits. State growth with input size and concurrency.
 For existing paths, measure queueing, locks, saturation, I/O, and dependency latency alongside

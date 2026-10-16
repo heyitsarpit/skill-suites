@@ -35,6 +35,9 @@ Use [benchmark-checklist](../benchmark-checklist/SKILL.md) before relying on a c
 
 ## 3. Derive candidates from structure
 
+When candidate selection needs stronger methods or evidence, use [deepen](../deepen/SKILL.md)
+to propose a stronger investigation brief within the agreed scope.
+
 Identify ordering, repetition, bounded values, selective predicates, and actual field access.
 Use [work reduction](../work-reduction/SKILL.md) to derive and compose
 reductions before consulting the catalogue.

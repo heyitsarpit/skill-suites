@@ -24,6 +24,9 @@ when recording them is in scope.
 
 ## 2. Develop the shape
 
+When a consequential choice needs stronger methods or evidence, use [deepen](../deepen/SKILL.md)
+to propose a stronger investigation brief within the agreed scope.
+
 Apply only methods needed by the decision:
 
 - [Correctness](../code-correctness/SKILL.md) for representations, algorithms, state ownership,

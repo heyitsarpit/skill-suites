@@ -31,6 +31,8 @@ The **frontier** contains decisions whose prerequisites are settled. Work it in 
 
 1. Investigate facts needed by the frontier. Finding facts is your job, not the user's.
    Pending investigation blocks only the questions that depend on it.
+   When a consequential technical choice needs stronger methods or evidence, use
+   [deepen](../deepen/SKILL.md) to propose a stronger investigation brief within the agreed scope.
    For difficult technical choices inspection cannot settle, offer a
    [prototype](../prototype/SKILL.md). Explain what it would answer, estimate the time, and
    recommend whether the evidence is worth the effort. Build it only if the user chooses it.
