@@ -5,6 +5,9 @@ The earlier architecture below is retained as historical context, not current ro
 
 ## Current rewrite contract
 
+- Speedup, altitude, deepen, and range are standalone exploration methods. The reimagine
+  playbook assigns four independent investigations and returns synthesized options to the user.
+
 - `deepen` strengthens a task's methods and evidence.
   It returns a rewritten prompt. Planning, to-design, optimize-software, and design-for-performance
   reference it conditionally at technical decision points.
