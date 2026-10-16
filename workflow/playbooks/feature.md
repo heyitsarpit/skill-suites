@@ -1,6 +1,6 @@
 # Feature
 
-Run one feature slice as `agent:workflow-coordinator`. Auto-mode owns the human conversation;
+Run one feature slice as `agent:workflow-coordinator`. Workflow owns the human conversation;
 you own phase progression and delegate substantive work when needed.
 Read the assigned outcome, authority, budget, endpoint, and current records.
 Apply [coordination-policy](../../coordination-policy/SKILL.md) to dispatch and handoffs.

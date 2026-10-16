@@ -35,7 +35,7 @@ The earlier architecture below is retained as historical context, not current ro
   relay, and assigned record-writer machinery. Keep technical ownership and intrinsic independent
   judging, review, and repair steps. Links to useful skills remain allowed.
 - Playbooks contain scenario progression, staffing, grants, and endpoints. Do not require an extra
-  manager for each method or forbid direct use. Keep all 23 canonical playbooks.
+  manager for each method or forbid direct use. Keep all 24 canonical playbooks.
 - Authorized execution runs implementation, testing, required review, repair, integration,
   verification, and record updates without routine confirmation. Return genuine objective,
   constraint, or authority decisions to the user; continue unaffected authorized work.
@@ -137,7 +137,7 @@ Each owner receives bounded inputs, permitted work, outputs, and gates. Setup de
 preferences. The coordinator binds needed phases to workers after the work is known.
 Specialist methods contain no named staffing decisions. A coordinator reads the scenario playbook
 and composite procedures; workers receive exact substantive references or sections.
-Keep the 23 scenario playbooks. One phase may use several skills; compatible phases may reuse a
+Keep the 24 scenario playbooks. One phase may use several skills; compatible phases may reuse a
 worker.
 
 ## Role ownership and voice

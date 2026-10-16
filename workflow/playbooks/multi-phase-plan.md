@@ -5,7 +5,8 @@ Apply [coordination-policy](../../coordination-policy/SKILL.md) to actual worker
 methods, independent gates, repair routing, and stop/checkpoint handback.
 
 Resolve intent, investigate dependencies, then produce bounded phases with proof gates.
-A planning-only request ends at the plan.
+A planning-only request ends at the requested planning artifacts: Plan, Tasks, or Specs.
+Do not start execution unless authorized.
 
 1. `agent:planning-interviewer`: Resolve unsettled consumer outcomes and constraints through
    [planning](../../planning/SKILL.md). `agent:plan-writer` records decisions through
