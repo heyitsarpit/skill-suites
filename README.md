@@ -9,6 +9,24 @@ checks provide evidence for those targets; run results belong in Tasks.
 
 New here? Read the [onboarding guide](ONBOARDING.md) for skill selection and a first workflow.
 
+## Start with a playbook
+
+Ask `workflow` to use a named playbook with your goal:
+
+- [Reimagine](workflow/playbooks/reimagine.md): research stronger approaches through speed,
+  altitude, depth, and range before choosing a direction.
+- [Multi-phase plan](workflow/playbooks/multi-phase-plan.md): agree on outcomes, verification,
+  and bounded work before execution.
+- [Feature](workflow/playbooks/feature.md): take a behavior change through preparation and
+  authorized implementation, review, and verification.
+- [Bug fix](workflow/playbooks/bug-fix.md): reproduce a defect, diagnose its cause, and verify repair.
+- [Perf issue](workflow/playbooks/perf-issue.md): investigate a measured performance problem.
+  Use [Hillclimb](workflow/playbooks/hillclimb.md) for repeated experiments toward an agreed target.
+
+For example: “Use workflow's Reimagine playbook on this project's playbooks. Return recommendations.”
+Playbooks coordinate skills; they are not separate skill invocations.
+Browse [all 24 playbooks](ONBOARDING.md#all-playbooks), grouped by purpose.
+
 ## Install locally
 
 Run from your test project's root. Node.js and npm are required.

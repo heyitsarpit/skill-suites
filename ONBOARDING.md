@@ -7,6 +7,71 @@ Here, `workflow` names the skill; in a terminal, `workflow` names the separate C
 Workflow is a set of instructions for your coding agent. It helps you agree on work, define
 correctness, and execute with evidence. The agent uses your project tools and the Workflow CLI.
 
+## Start here
+
+You can ask Workflow for a specific playbook:
+
+- [Reimagine](workflow/playbooks/reimagine.md): four research agents investigate stronger approaches.
+- [Multi-phase plan](workflow/playbooks/multi-phase-plan.md): plan outcomes, verification, and work.
+- [Feature](workflow/playbooks/feature.md): prepare and implement a behavior change.
+- [Bug fix](workflow/playbooks/bug-fix.md): reproduce, diagnose, repair, and verify a defect.
+- [Perf issue](workflow/playbooks/perf-issue.md): investigate slowness; use
+  [Hillclimb](workflow/playbooks/hillclimb.md) for sustained measured improvement.
+
+Say: “Use workflow's Reimagine playbook on this project.”
+Reimagine returns researched options. Choosing an option does not automatically authorize delivery.
+
+## All playbooks
+
+### Explore and prepare
+
+| Playbook                                                   | Use when                                                     |
+|------------------------------------------------------------|--------------------------------------------------------------|
+| [Reimagine](workflow/playbooks/reimagine.md)               | Research stronger approaches before choosing a direction.    |
+| [Investigation](workflow/playbooks/investigation.md)       | Explain behavior, rationale, or options.                     |
+| [Multi-phase plan](workflow/playbooks/multi-phase-plan.md) | Prepare requested planning artifacts and verification gates. |
+| [Prototype](workflow/playbooks/prototype.md)               | Test one unsettled choice with a disposable experiment.      |
+
+### Build and improve
+
+| Playbook                                         | Use when                                             |
+|--------------------------------------------------|------------------------------------------------------|
+| [Feature](workflow/playbooks/feature.md)         | Prepare and implement a behavior change.             |
+| [Bug fix](workflow/playbooks/bug-fix.md)         | Reproduce, repair, and verify a defect.              |
+| [Refactoring](workflow/playbooks/refactoring.md) | Change structure while preserving behavior.          |
+| [Perf issue](workflow/playbooks/perf-issue.md)   | Diagnose a measured cost and verify one improvement. |
+| [Hillclimb](workflow/playbooks/hillclimb.md)     | Repeat measured experiments toward an agreed target. |
+
+### Coordinate execution
+
+| Playbook                                                 | Use when                                                  |
+|----------------------------------------------------------|-----------------------------------------------------------|
+| [Autonomous run](workflow/playbooks/autonomous-run.md)   | Continue toward one predicate within agreed limits.       |
+| [Orchestrate](workflow/playbooks/orchestrate.md)         | Coordinate a multi-task program and integration.          |
+| [Autopilot-full](workflow/playbooks/autopilot-full.md)   | Deliver independent changes within the publication grant. |
+| [Autopilot-stack](workflow/playbooks/autopilot-stack.md) | Build and deliver an ordered change stack.                |
+
+### Assess and deliver
+
+| Playbook                                             | Use when                                            |
+|------------------------------------------------------|-----------------------------------------------------|
+| [Eval](workflow/playbooks/eval.md)                   | Compare agent behavior through controlled trials.   |
+| [Visual parity](workflow/playbooks/visual-parity.md) | Make the implementation match an agreed appearance. |
+| [Babysit](workflow/playbooks/babysit.md)             | Inspect and repair an existing PR's readiness.      |
+| [Shipping](workflow/playbooks/shipping.md)           | Land verified changes with explicit authority.      |
+| [Opening a PR](workflow/playbooks/opening-a-pr.md)   | Publish a requested pull request.                   |
+
+### Diagnose, resume, and maintain
+
+| Playbook                                                     | Use when                                                 |
+|--------------------------------------------------------------|----------------------------------------------------------|
+| [Runtime forensics](workflow/playbooks/runtime-forensics.md) | Diagnose a live symptom through observations and probes. |
+| [Trace forensics](workflow/playbooks/trace-forensics.md)     | Analyze supplied captures without live reproduction.     |
+| [Session pickup](workflow/playbooks/session-pickup.md)       | Recover prior intent and reconcile current state.        |
+| [Pause safely](workflow/playbooks/pause-safely.md)           | Stop owned work and leave a durable checkpoint.          |
+| [Worktree cleanup](workflow/playbooks/worktree-cleanup.md)   | Remove explicitly scoped worktrees or branches.          |
+| [Authoring a skill](workflow/playbooks/authoring-a-skill.md) | Create or revise a skill package.                        |
+
 ## 1. Set up your project
 
 Follow the [installation instructions](README.md#install-locally) from your application repository.
