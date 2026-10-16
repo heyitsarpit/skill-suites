@@ -33,7 +33,9 @@ If diagnostics block queries, inspect source before relying on CLI results.
 New Specs start proposed. Supply basis and location using the supported format.
 Use realized_by for known implementation locations and provides for public operations when useful.
 These references identify code; they do not prescribe its structure.
-Use derives_from for existing Plan and Task references. Keep precise requirement sources in source.
+Use derives_from for existing Plan and Task references, including relevant Plan Verification
+targets.
+Keep precise requirement sources in source.
 Cite related contracts in supported prose; derives_from does not accept Spec dependencies.
 Do not invent schema fields or repeat the Plan's narrative.
 
@@ -49,15 +51,18 @@ Record independently verifiable behavior under requirements, with source and mus
 Describe accepted inputs, results, errors, side effects, ordering, and compatibility where relevant.
 Include bounds and interruption or retry outcomes when consumers rely on them.
 Name conditions and observation points. Avoid choosing internal functions, classes, or algorithms.
-A requirement may constrain implementation only when that constraint comes from agreed intent.
-Record it as a requirement with its source, not a separate implementation design.
+Keep chosen approaches in Plan decisions and Task provenance.
+Record an implementation constraint as a Spec requirement only when it is part of the agreed module
+contract, rather than merely the chosen way to implement it. Cite its source.
 
 ## Invariants
 
-State properties that must hold at specified states or observation points.
+Derive module correctness targets from requirements. State their conditions and observation points.
 Link invariants to the requirements they support.
-Use the existing owner/invariants syntax; name a behavioral authority or contract scope.
-That syntax does not require choosing a class, module, internal state layout, or lifetime mechanism.
+Use top-level invariants for module guarantees and owner/invariants for scoped guarantees.
+Both placements may coexist; Invariant IDs must be unique across both placements.
+Preserve existing owner scopes. Name a behavioral authority or contract scope for new owners.
+Defining a target does not require choosing internal structure or an implementation mechanism.
 For example, a run can promise at most one active submission without prescribing locks or queues.
 State observable lifetime guarantees in the requirement or invariant itself.
 
@@ -66,12 +71,15 @@ State observable lifetime guarantees in the requirement or invariant itself.
 Apply [design-for-verification](../../design-for-verification/SKILL.md) to material claims and
 [testing-policy](../../testing-policy/SKILL.md) to executable checks.
 For each check, name the public boundary, inputs, conditions, and independently derived expectation.
-Include meaningful failures, side effects, and repeat/interruption scenarios when required.
+Show how checks establish the relevant invariants and required outcomes across those conditions.
+Include relevant boundaries, failures, side effects, and repeat/interruption scenarios.
 Record missing harnesses, unsettled guarantees, and unverified implementation under open.
 Use supported questions, brownfield mismatches, risks, and assumption/outcome prose.
 Do not add a model, algorithm, composition, rules, or realization section to explain implementation.
 Use [to-design](../../to-design/SKILL.md) for optional implementation choices when needed.
 
+Check whether agreed behavior could still be wrong while the declared checks pass.
+Expose uncovered invariants and scenarios under open; passing examples alone do not close coverage.
 Every requirement needs a coverage row with exactly one lane:
 proven_by local test declarations, or open_by local Q/FB/RK obligations while proposed.
 Use proven_by only when a corresponding executable check is identified.

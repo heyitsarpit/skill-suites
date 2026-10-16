@@ -17,10 +17,14 @@ Name the consumer and their core workflow, including maintainers when relevant.
 Judge scope and tradeoffs from their experience, not implementation convenience.
 
 Guide the user to define verifiable targets and diagnostic tools.
+Clarify observable outcomes and pass conditions before dependent implementation.
+Cover relevant failure and boundary cases for the agreed scope.
+Leave missing executable checks explicit as planned work.
 Apply [design-for-verification](../design-for-verification/SKILL.md).
 
 Read supplied Plans and settled decisions before interviewing. Surface conflicting commitments.
-Use [to-plan](../to-plan/SKILL.md) to record understanding as it settles.
+Use [to-plan](../to-plan/SKILL.md) to record understanding as it settles, including the verification
+strategy as Plan Verification targets.
 
 Map the discussion as a **design tree**: each decision branches into decisions that depend on it.
 The **frontier** contains decisions whose prerequisites are settled. Work it in **rounds**.

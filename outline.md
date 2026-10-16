@@ -11,6 +11,17 @@ The earlier architecture below is retained as historical context, not current ro
   behavioral changes, identify whether Spec approval is needed before affected implementation.
 - Tasks may be drafted before Specs. One Task may affect multiple modules; one module Spec may
   support multiple Tasks. Refine acceptance and readiness against the behavioral contracts.
+- Outcomes state what must work; decisions record chosen approaches and rationale. Plan Verification
+  targets
+  define how to establish those outcomes. Spec invariants are the corresponding module correctness
+  targets, derived from requirements. Tests and other executable checks supply evidence for targets.
+- Refine targets as scope becomes concrete. Cover agreed outcomes and module guarantees, build
+  missing checks as work, and strengthen checks when defects escape. Judge the integrated result
+  against all required targets for the agreed scope; retain failures and unverified obligations.
+- Plan Verification entries use stable IDs (`V1`, `V2`, and later IDs) with scenarios, pass
+  conditions, and executable links.
+  Specs allow both top-level and owner Invariants, with unique IDs across both placements.
+  Results belong in Tasks.
 - Specs contain requirements, invariants, tests, provenance, coverage, and unresolved obligations.
   Algorithms, representations, composition, and realization belong in code or an optional design
   proposal. Existing project implementation sections are not migrated by this rewrite.

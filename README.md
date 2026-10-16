@@ -3,6 +3,10 @@
 A portable engineering skill suite for Codex, Claude Code, and Agent Skills-compatible tools.
 Develop a Plan, prepare Tasks, specify module behavior, then execute the work you authorize.
 
+Plans separate outcomes (what must work), decisions (chosen approaches), and verification targets
+(how to establish correctness). Specs refine module requirements into invariants. Tests and other
+checks provide evidence for those targets; run results belong in Tasks.
+
 ## Install locally
 
 Run from your test project's root. Node.js and npm are required.

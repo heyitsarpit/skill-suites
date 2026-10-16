@@ -32,7 +32,8 @@ Preserve any agreed approval gate; routine contract clarification needs no user 
 
 ## 2. Record requirements, invariants, and tests
 
-The author records sourced requirements, required invariants, and public-boundary checks.
+The author records sourced requirements, invariants as correctness targets, and public-boundary
+checks.
 Apply [design-for-verification](../design-for-verification/SKILL.md) to observations and
 diagnostics.
 Apply [testing-policy](../testing-policy/SKILL.md) to test boundaries and independent expectations.

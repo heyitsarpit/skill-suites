@@ -38,7 +38,12 @@ Edit files directly for substantial prose. Use an existing valid Task as a forma
 
 2. **Define completion.** Apply [design-for-verification](../design-for-verification/SKILL.md).
    State the observable result, important failure cases, and the check with its expected result.
-   Include relevant conditions or resource targets. Add work for missing checks or diagnostic tools.
+   Include relevant conditions or resource targets; use existing Plan Verification targets where
+   available.
+   Assign missing checks or diagnostic tools alongside implementation work.
+   A verification-tool Task must show reliable observations and detection of relevant failures.
+   It may finish with product checks failing; product Tasks retain those correctness obligations.
+   Name what this slice establishes and which integrated obligations remain for later Tasks.
    Name permitted write paths and evidence locations so each Task can be executed independently.
    Add ordered work steps where settled, pairing behavior changes with checks.
 
@@ -49,19 +54,23 @@ Edit files directly for substantial prose. Use an existing valid Task as a forma
 4. **Review the breakdown.** Show a numbered list with each Task's deliverable, acceptance, and
    blockers. Check scope, acceptance, and dependencies; repair gaps before recording.
    Check every in-scope Plan outcome has a Task's `satisfies` reference or an explicit deferral.
+   Assign every required Plan Verification check to work; retain explicit deferrals as unverified
+   obligations.
    Task creation needs no user approval. Ask only about unresolved consequential choices.
 
 5. **Record and validate.** Save the Tasks using the fields below, then run:
+   Replace `PATH` with an actual changed artifact path; repeat formatting for each changed artifact.
 
    ```sh
-   workflow format --write
+   workflow format PATH --write
    workflow check
    workflow next
    ```
 
    Inspect the diff. For unexplained readiness, use `workflow show @task.Epic.Task --why`.
-   An open Task, an active Epic, and satisfied blockers are required for readiness.
-   Successful validation alone does not establish readiness.
+   An open Task, an active Epic, and satisfied blockers are required for graph readiness.
+   Before execution, also resolve applicable contract gaps and approval gates.
+   Successful validation alone does not establish execution readiness.
 
 ## What belongs in a Task
 
@@ -69,7 +78,7 @@ Edit files directly for substantial prose. Use an existing valid Task as a forma
 |------------------------|----------------------------------------------------------------------|
 | `description`          | Deliverable, scope, settled work steps, and prerequisite rationale.  |
 | `acceptance`           | Observable completion criteria and required checks.                  |
-| `derives_from`         | References to relevant Plan decisions, constraints, or questions.    |
+| `derives_from`         | Plan Decisions, Constraints, Questions, or Verification targets.        |
 | `satisfies`            | References to Plan outcomes delivered by the Task.                   |
 | `blocked_by`, `parent` | Prerequisite Tasks, and grouping within the same Epic, respectively. |
 
