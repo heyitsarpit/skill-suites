@@ -79,8 +79,8 @@ function you're worried about.
 Tie proof to its revision and conditions. Recheck when the implementation or those conditions
 change. When risks change recorded scope, constraints, or guarantees, apply
 [keep-intent-aligned](../keep-intent-aligned/SKILL.md): return affected references and proof
-obligations to the caller, with proposed Plan or Spec implications separate from Task evidence.
+obligations, with proposed Plan or Spec implications separate from Task evidence.
 A direct request returns the assessment without creating workflow artifacts.
-Cite real code. The calling workflow owns subsequent design, review, and delivery.
+Recommend the next action; do not start another phase automatically.
 
 **Reply:** the assessment above, with pivotal facts proven or marked unproven.

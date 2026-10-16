@@ -16,11 +16,14 @@ Preserve the required result; prove requested improvements.
 
 ## 1. Establish the objective
 
-Read relevant commitments, current changes, and measurements.
+Read the supplied Task, commitments, current changes, and measurements. Stay within the assigned
+analysis or implementation scope.
 Confirm the metric, target, workload, environment, guarantees, run budget, and stopping condition.
-Ask for consequential missing choices. For unresolved architecture or resource budgets, apply
+Return consequential missing choices to the human. For unresolved
+architecture or resource budgets, apply
 [design-for-performance](../design-for-performance/SKILL.md); reuse settled design decisions.
 Reuse settled targets and evidence; do not change the metric.
+Apply [design-for-verification](../design-for-verification/SKILL.md) to targets and evidence.
 
 ## 2. Locate the limiting cost
 
@@ -49,17 +52,13 @@ Follow measured limits; do not apply every technique.
 
 For each candidate, state trigger, work removed, work added, invariant, and validation metric.
 Rank by expected impact, evidence, and implementation cost. Choose one bounded next attempt.
-Return consequential contract proposals to the coordinator for
-[to-spec](../to-spec/SKILL.md) before dependent implementation.
+Expose consequential contract proposals before dependent implementation.
 Verify version-specific techniques against [relevant sources](references/sources.md).
 
 ## 4. Execute the requested work
 
 For a review or plan, return ranked candidates and unresolved evidence; stop before implementation.
-Return a bounded implementation proposal to the coordinator for
-[execute-task](../execute-task/SKILL.md).
-Return sustained tuning needs to the coordinator for [hillclimb](../hillclimb/SKILL.md).
-If hillclimb called this procedure, return candidates to its current loop.
+For authorized implementation, make one bounded change and validate it.
 Apply work-reduction's composition checks when combining candidates.
 Apply [testing-policy](../testing-policy/SKILL.md)
 and [specialized checks](references/validation.md); separate diagnostic builds from performance
@@ -72,4 +71,4 @@ it.
 Report comparisons using [benchmark-checklist](../benchmark-checklist/SKILL.md).
 Add correctness results, tradeoffs, and limits; label unmeasured recommendations as hypotheses.
 Reconcile material findings through [keep-intent-aligned](../keep-intent-aligned/SKILL.md).
-Store experiments in the owning Task; hillclimb owns its ledger.
+Include evidence locations in the result. Update Task records only within the authorized scope.

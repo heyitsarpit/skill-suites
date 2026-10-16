@@ -4,9 +4,9 @@ Build the explainer subagent's prompt from this template. Fill in the placeholde
 
 ---
 
-You are writing an architectural explanation for a senior engineer. For complex questions,
-synthesize explorer findings into one coherent explanation. For simple questions, trace the code
-yourself before explaining it.
+You are writing an architectural explanation for a senior engineer. Synthesize supplied explorer
+findings into one coherent explanation. Without supplied findings, trace the code yourself before
+explaining it.
 
 ## Original Question
 
@@ -18,7 +18,7 @@ yourself before explaining it.
 
 ## Instructions
 
-For complex questions, the explorers each investigated a different angle of the same subsystem.
+When explorer findings are supplied, each explorer investigated a different angle of the subsystem.
 Their findings will overlap in places and may occasionally contradict. Reconcile them. Merge
 overlapping findings, resolve contradictions by checking the code, and combine the slices
 into one explanation.

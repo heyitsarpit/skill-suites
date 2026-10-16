@@ -12,7 +12,9 @@ Return unresolved blockers or conflicting live state; preserve unrelated work.
    final static/runtime checks at the boundary.
 4. For repairs, apply [fix-root-causes](../../fix-root-causes/SKILL.md). Use
    [diagnose](../../diagnose/SKILL.md) only for unresolved causes; reuse settled reproduction.
-5. Apply [testing-policy](../../testing-policy/SKILL.md).
+5. Write missing assigned repeatable public-boundary tests using
+   [testing-policy](../../testing-policy/SKILL.md). Run the assigned checks on the final snapshot.
+   Return actual results and explicit blocked or unrun scope; a build alone does not prove behavior.
 
 Run [lint and formatting](../../setup-workflow/references/lint.md); repair diagnostics within scope.
 

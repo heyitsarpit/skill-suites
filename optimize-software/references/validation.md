@@ -1,7 +1,7 @@
 # Validation requirements
 
-Preserve the agreed result contract. Return proposed guarantee changes to the coordinator for
-[to-spec](../../to-spec/SKILL.md) before dependent implementation.
+Preserve the agreed result contract. Surface proposed guarantee changes before dependent
+implementation.
 For algorithmic changes, document preconditions, memory use, and worst-case complexity.
 For low-level changes, exercise boundary sizes, alignment, aliases, container growth,
 allocation failures, and relevant concurrency interleavings.

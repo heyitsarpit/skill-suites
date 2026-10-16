@@ -1,5 +1,5 @@
 Synthesize three reviewers' findings from the active transcript into skill edits, backlog items, or
-rejections. Do not modify files. The assigned skill author applies only changes authorized under
+rejections. Do not modify files. Apply only changes authorized under
 [reflect's approval rule](../SKILL.md#5-apply-approved-changes). Use
 available read-only tools to verify a finding against referenced local artifacts, history, or
 diagnostic evidence.
@@ -38,7 +38,7 @@ Apply each criterion to every finding:
 - Structural-mechanism check: route to Backlog when a lint rule, script, metadata flag, or runtime
   check already enforces the rule or could enforce it cheaply. Skill prose is for things mechanisms
   cannot enforce.
-- Skill-was-used: only accept findings that route to a skill or tool the parent actually invoked in
+- Skill-was-used: only accept findings that route to a skill or tool were actually used in
   the transcript. If the skill wasn't used but should have been, route to `tune routing: <skill
   path>` for a description or caller edit; preserve explicit-only invocation policy. If neither,
   reject as `skill-not-used`.
@@ -70,7 +70,7 @@ read each Problem/Proposal pair in 5 seconds.
 | <missed call>                | <description or caller edit> | tune routing: <skill path> |
 | <recurring pattern, no home> | <draft a new skill>          | new skill: <kebab-name>    |
 
-One row per finding. Preserve the parent's approval boundary.
+One row per finding. Preserve the user's approval boundary.
 
 ## Rejected
 
@@ -82,4 +82,4 @@ For each rejected finding:
 ## Backlog
 
 For each item, describe the pattern, what was hit, and the suggested mechanism or project-record
-handoff. The parent presents proposals; filing requires an authorized destination.
+handoff. Present proposals; filing requires an authorized destination.

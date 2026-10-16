@@ -15,7 +15,7 @@ The ban prioritizes refactor freedom and avoids implementation coupling and main
 Apply [design-for-verification](../design-for-verification/SKILL.md) to targets and evidence.
 When a test exposes a consequential contract gap or conflicting expectation, apply
 [keep-intent-aligned](../keep-intent-aligned/SKILL.md): cite the expected commitment, return the
-failure and reproduction to the caller, and reconcile intended behavior through design before
+failure and reproduction, and reconcile intended behavior against existing commitments before
 changing expectations. A failing test alone does not authorize a new guarantee.
 
 ## Choose the boundary

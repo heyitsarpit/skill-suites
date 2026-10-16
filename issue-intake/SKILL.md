@@ -22,8 +22,7 @@ For automation setup, use [setup](references/setup.md) first.
    Preserve the canonical source reference; keep semantic issue matching separate.
    For a claimed existing fix, use [existing-fix verification](references/existing-fix.md).
 3. **Establish the result.** Use [diagnose](../diagnose/SKILL.md) to establish the cause.
-   Give investigators read-only scope; the assigned delivery owner receives scoped external-write
-   access.
+   Investigation is read-only. Make tracker writes or send messages only when explicitly authorized.
    Return confirmed bug, duplicate, already fixed, insufficient evidence, or non-bug with reasons.
 4. **Write authorized outcomes.** Create a tracker issue only for a confirmed new bug within scope.
    Before posting, re-read source identity and thread state. Deduplicate with the stable report key.

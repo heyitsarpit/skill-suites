@@ -28,8 +28,7 @@ know what you measured.
   suspects are errors, skipped or cached work, an untuned side, noise, and a changed component too
   small to affect the end-to-end result.
 - **Keep the evidence with the number.** Include the run count, spread, limiter, code revision,
-  workload, and measurement conditions so a reader can check the claim. Follow the calling
-  workflow's recording rules, including hillclimb's accepted-commit summaries.
+  workload, and measurement conditions so a reader can check the claim.
 
 For an evaluation result, ask the same of the trials: did every run do the task, does the gap hold
 across trials and relevant models, and does the scenario matter?

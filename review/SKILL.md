@@ -11,32 +11,21 @@ metadata:
 
 # Review
 
-Coordinator: bind the review target and panel. Give reviewers
-[the challenge method](#2-challenge-through-two-lenses) and the lead
-[its judgment](#3-apply-lead-judgment) and [report method](#4-return-the-review).
-Workers read only their assigned methods, not the whole coordination procedure.
+Bind the review target, apply both lenses, verify findings, and report a revision-bound verdict.
 
 For consequential specialist questions, use [the lens guide](references/specialist-lenses.md)
 to assign focused coverage. Keep the same review packet and lead judgment.
 For findings requiring commitment or evidence reconciliation, apply
 [keep-intent-aligned](../keep-intent-aligned/SKILL.md): cite the Plan object, Spec contract,
-or Task acceptance and return the finding to its owning workflow. Review remains read-only.
+or Task acceptance and report the implication. Review remains read-only.
 
 Review the integrated result, not just worker receipts. Challenge the implementation against
 the agreed objective; the human retains objective alignment. No findings is a valid outcome.
 
-## Phase agents
-
-| Phase     | Agent                 | Returns                                      |
-|-----------|-----------------------|----------------------------------------------|
-| Scope     | Coordinator           | Fixed review target, intent, sources, rubric |
-| Challenge | Independent reviewers | Findings and unverified claims by lens       |
-| Judgment  | Lead reviewer         | Verified findings, disagreements, verdict    |
-
 Use the harness's delegation tools and configured models. Reviewers work independently of the
 implementer and one another; give them the challenge method, the same packet, and the rubric.
 For consequential changes, use available model diversity without inventing a model roster.
-Use the supplied execution mode. Missing required independent review returns BLOCKED to the caller.
+Use the supplied execution mode. Missing required independent review means BLOCKED.
 Reviewers do not edit source or workflow artifacts; isolated checks may produce temporary outputs.
 
 ## 1. Fix the review target
@@ -98,7 +87,7 @@ Give a verdict for this snapshot: **changes required**, **no blocking findings**
 **inconclusive** when evidence cannot settle acceptance.
 A clean review is not a merge authorization.
 
-Return repair findings and contract gaps to the caller for its next authorized phase.
+Report repair findings and contract gaps with a recommended next action.
 Objective conflicts return to the human.
 After repairs, review the changed snapshot and invalidate affected evidence. Retrospective learning
 and merging happen downstream.

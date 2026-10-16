@@ -21,21 +21,21 @@ Follow that mode instead of the history procedure and output contract below.
 Search chat history alongside shared local records: artifact rationale, Git history, prior fixes,
 and incident notes. A feature with a long bug tail cannot be reconstructed from transcripts alone.
 For material stale claims or conflicts, use [keep-intent-aligned](../keep-intent-aligned/SKILL.md)
-to identify the affected record and return the finding to the continuing workflow.
+to identify the affected record and report the finding.
 
 Use the harness's available history interface or explicitly supplied transcript location.
 Do not assume a platform's transcript path or search other projects' private chats.
 
 ## Procedure
 
-1. **Classify, then route.** Recall loads working context before you act; changing skills is a
+1. **Check supplied context.** Recall loads working context before you act; changing skills is a
    different task. If the user already supplied a full state capsule, use it and skip chat mining.
    Still check consequential claims against live state.
 2. **Lock the scope before searching.** Pin the window (default the last 7 days), named topic,
    and workspace (default the active one). State the scope briefly. Never quietly turn "all"
    into "recent N". If history is unavailable, say so and use the supplied context and local record.
 3. **Search chat history.** For one or two chats, search directly. For a larger corpus, propose
-   bounded slices to the coordinator; search sequentially when parallel work is not assigned.
+   bounded search slices. Search sequentially unless parallel investigation is authorized.
    Order candidates by actual timestamps, never by UUID. Search the topic before reading relevant
    regions. Skip the current chat and obvious subagent, evaluation, and test noise.
    Each finding includes topic, goal, decisions, open threads, corrections, and artifacts, citing
@@ -44,17 +44,16 @@ Do not assume a platform's transcript path or search other projects' private cha
 4. **Sweep the shared record for a named target.** Use
    [rationale investigation](../why/references/investigator-prompt.md) and
    [local sources](../why/references/source-playbook.md) for the assigned feature, file, subsystem,
-   or bug. Ask what is current, what failed, and what remains. Return additional parallel work
-   needs to the coordinator. Null results are findings. Skip this sweep for pure activity recall
+   or bug. Ask what is current, what failed, and what remains.
+   Null results are findings. Skip this sweep for pure activity recall
    with no named target, such as "what did I do this week?"
 5. **Verify against live state.** Check surfaced branches, commits, files, and artifact statuses
    against the current repository. Check external PR or ticket status only when relevant and
    available. When an answer hinges on what an agent actually did, inspect the relevant full
    transcript or tool output; a summary alone is insufficient. Surface conflicting decisions,
    stale claims, and unavailable evidence without silently choosing which requirement wins.
-6. **Write the brief below.** Group by thread and stay on the named topic. Use
-   [writing](../writing/SKILL.md). Return context; do not edit artifacts or create a new
-   memory store.
+6. **Write the brief below.** Group by thread and stay on the named topic. Lead with current state
+   and distinguish evidence from inference. Do not edit artifacts or create a new memory store.
 
 ## Output contract
 

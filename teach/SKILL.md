@@ -43,9 +43,9 @@ not style. Reuse supplied findings; missing rationale is a gap, not permission t
    Match the medium to the question and available tools. A simple point needs no figure;
    image generation is not required.
 
-Apply [writing](../writing/SKILL.md). Use plain spoken language, concrete mechanisms, and one
-name per concept. Be tight, not terse; retain the detail that makes the idea understandable.
-Do not replace technical qualifications with a tidier but stronger claim.
+Use plain spoken language, concrete mechanisms, and one name per concept. Be tight, not terse;
+retain the detail that makes the idea understandable. Do not replace technical qualifications
+with a tidier but stronger claim.
 
 **Reply:** the explanation itself, never a report about what you delivered. Lead with the main
 point, then the account of what it is, how it works, and what evidence supports its rationale.

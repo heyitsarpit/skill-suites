@@ -13,9 +13,9 @@ metadata:
 
 When debugging, trace the problem to its demonstrated failure mechanism.
 For an authorized repair, fix that cause at its responsible owner or boundary.
-For material diagnosis findings in the spec workflow, apply
-[keep-intent-aligned](../keep-intent-aligned/SKILL.md): compare the cause with recorded commitments,
-keep reproduction and causal evidence in the Task, and route missing guarantees to design.
+For material diagnosis findings, apply
+[keep-intent-aligned](../keep-intent-aligned/SKILL.md): compare the cause with recorded commitments
+and keep reproduction and causal evidence in the Task.
 
 **Why:** Symptom fixes accumulate. Each workaround makes the system harder to reason about,
 and the real bug remains. Root-cause fixes can cost more upfront but reduce total debugging work.
@@ -42,7 +42,7 @@ as a hypothesis. Do not delete the user's state or treat a reset alone as proof 
 ## Verify the repair
 
 Apply [testing-policy](../testing-policy/SKILL.md) to regression evidence.
-Return the reproduction, demonstrated cause, affected guarantee, and proposed repair to the caller.
+Report the reproduction, demonstrated cause, affected guarantee, and proposed repair.
 For a missing guarantee, propose the property that prevents the relevant failure family and
-who would enforce it; the design workflow evaluates it before treating it as a contract.
+who would enforce it; proposing it does not establish an agreed contract.
 Preserve the causal evidence and limits even when the repair needs no Spec change.

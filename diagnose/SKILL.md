@@ -4,7 +4,6 @@ description: >-
   Reproduce a software failure or analyze a captured profile, trace, heap, or dump. Return causal
   evidence or the next discriminating observation. Use for diagnosis requests or an unresolved
   cause during repair.
-  Implementation belongs to execute-task.
 disable-model-invocation: true
 metadata:
   kind: procedure
@@ -15,6 +14,7 @@ metadata:
 Reproduce the exact symptom or inspect the supplied capture. Test competing explanations.
 Return the demonstrated cause or the next observation needed to distinguish causes.
 Keep production code unchanged during diagnosis.
+Apply [design-for-verification](../design-for-verification/SKILL.md) to discriminating observations.
 
 For an artifact-only request, load [captured-artifact diagnosis](references/captured-artifacts.md).
 Skip live reproduction and follow that method; return its findings through step 4 below.
@@ -43,7 +43,6 @@ A screenshot, build, or source explanation alone does not establish reproduction
 Apply [fix-root-causes](../fix-root-causes/SKILL.md) to causal judgment.
 Use [runtime exploration](../how/references/explorer-prompt.md) for missing execution facts and
 [local rationale sources](../why/references/source-playbook.md) for relevant history.
-Return additional staffing needs to the coordinator.
 Reuse supplied findings instead of repeating settled investigations.
 
 For performance failures, apply [design-for-performance](../design-for-performance/SKILL.md)
@@ -71,6 +70,5 @@ Report material setup differences; do not treat an unrelated passing check as pr
 Clean up only owned processes, instrumentation, and test state; preserve useful evidence.
 
 For material findings, apply [keep-intent-aligned](../keep-intent-aligned/SKILL.md).
-Return evidence to the owning Task's procedure; direct questions need no new workflow artifacts.
-Return repair evidence and contract gaps to the caller for its next authorized phase.
+Report repair evidence and contract gaps with a recommended next action.
 For a standalone diagnosis, return findings only; objective conflicts remain with the human.

@@ -72,7 +72,6 @@ it is one run. Skip the rest unless it looks wrong. A choice between options is 
 - Call the comparison inconclusive when you claim a difference but cannot name the limiter,
   a side ran untuned, or questions 4 and 7 could not be checked. Name the gap.
 - Tie evidence to code and harness revisions, workload, build, environment, and commands.
-  Follow the caller's recording rules; hillclimb owns its Task ledger and scratch-sample policy.
   A benchmark audit does not authorize commits, a dependency choice, or a changed performance goal.
 
 This procedure vets a baseline before optimization and every reported number afterward.

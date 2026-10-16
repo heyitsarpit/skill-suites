@@ -11,8 +11,7 @@ metadata:
 
 # Evaluate agent behavior
 
-Coordinator: run blinded trials using [coordination-policy](../coordination-policy/SKILL.md).
-Give workers only their design, judging, checking, or synthesis method below.
+Run blinded trials with bounded prompts and separate judging/checking methods below.
 Return a recommendation; do not automatically promote guidance.
 
 ## 1. Design the experiment
@@ -34,7 +33,7 @@ Exclude variant labels, other candidates, suspected defects, scoring keys, and e
 
 ## 2. Dispatch and retain
 
-The coordinator dispatches declared trials through [orchestrate](../orchestrate/SKILL.md).
+Dispatch only the declared trials within the agreed run limits.
 Trial operators retain artifacts, actual checks, scoped activity, failures, and conditions.
 Keep failed, blocked, and missing runs. Instruction-following claims need actual activity evidence;
 do not infer reads from self-report or search unrelated chats.
@@ -56,13 +55,13 @@ Return criterion scores, evidence, and unresolved claims.
 
 Checker: remain independent of trial authors. Do not edit outputs or expectations; use owned
 temporary outputs for checks. Read every output end to end, rerun supplied checks, and inspect
-decisive
-activity. Resolve disagreements against artifacts with the judge. Distinguish product quality from
+decisive activity. Resolve disagreements against artifacts with the judge. Distinguish product
+quality from
 following the intended method. Assess claimed differences through
 [explain-the-number](../explain-the-number/SKILL.md).
 Return claim verdicts, run identities, conditions, decisive evidence, and missing checks.
 
-## 4. Hand back
+## 4. Report
 
 ### Synthesis method
 
@@ -70,8 +69,8 @@ Analyst: read the run design, all verdicts, and evidence. Return adopt, revise, 
 inconclusive with variants, criteria, counts, conditions, failures, evidence, and limits.
 One successful case proves only that case.
 
-### Route the result
+### Preserve the evidence
 
-The coordinator routes the recommendation and authorized next phase. The record writer stores
-material findings through [keep-intent-aligned](../keep-intent-aligned/SKILL.md).
-Assigned resource owners preserve evidence before cleanup. Create no competing experiment ledger.
+Recommend the next action without promoting guidance automatically. Apply
+[keep-intent-aligned](../keep-intent-aligned/SKILL.md) for authorized record updates.
+Preserve evidence before cleaning up owned resources. Create no competing experiment ledger.

@@ -55,12 +55,11 @@ Keep latency, cumulative work, memory, and freshness budgets distinct.
 
 ## Apply the findings
 
-Return proposed reductions, invariants, shifted costs, and evidence to the caller.
-Pass architectural findings to [design-for-performance](../design-for-performance/SKILL.md).
-Pass measured-attempt proposals to [optimize-software](../optimize-software/SKILL.md).
-If a workflow called this skill, return findings to it instead of starting another procedure.
+Return proposed reductions, invariants, shifted costs, and evidence.
+For architectural findings, see [design-for-performance](../design-for-performance/SKILL.md).
+For measured-attempt proposals, see [optimize-software](../optimize-software/SKILL.md).
 Reconcile material findings through [keep-intent-aligned](../keep-intent-aligned/SKILL.md).
-Return changed-contract proposals to the coordinator for
-[to-spec](../to-spec/SKILL.md) before dependent implementation.
+Surface changed-contract proposals before dependent implementation; use
+[to-spec](../to-spec/SKILL.md) when contract recording is in scope.
 
 For an optional worked example, read [FSearch](references/fsearch.md).

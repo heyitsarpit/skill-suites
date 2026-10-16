@@ -45,7 +45,7 @@ requirements, and inference rules to every claim.
 ## Output Format
 
 For a user-facing answer, use the sections below as applicable.
-For bounded caller evidence, return relevant cited findings and confidence analysis.
+For a bounded investigation, return relevant cited findings and confidence analysis.
 Preserve confidence separation in both cases:
 
 ---

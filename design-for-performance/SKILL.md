@@ -38,7 +38,6 @@ Use [work reduction](../work-reduction/SKILL.md) to discover and compose reducti
 Compare lifetime costs and retained resources against the workload and budgets.
 
 Read relevant domain guides below; follow the whole path when it spans domains.
-Return design constraints to the calling workflow; resume its current phase.
 State why the strategy meets the workload and budgets; identify preconditions and alternatives.
 Review persistent formats, APIs, and deployment constraints early; they are costly to reverse.
 
@@ -75,5 +74,5 @@ Verify version-specific APIs and defaults before applying techniques.
 Return workload, budget, cost model, strategy, alternatives, guarantees, and verification.
 Separate results from hypotheses; keep small findings brief.
 Reconcile material commitments through [keep-intent-aligned](../keep-intent-aligned/SKILL.md).
-Return changed-contract proposals to the caller for Spec reconciliation.
+Report changed-contract proposals for Spec reconciliation.
 Revisit contracts when workload or implementation changes.

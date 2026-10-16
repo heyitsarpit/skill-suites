@@ -40,11 +40,11 @@ actually establishes, not by the tool's name.
 
 When stronger enforcement changes a recorded mechanism or exposes a missing rule, apply
 [keep-intent-aligned](../keep-intent-aligned/SKILL.md): name the owning requirement, retain the
-correction and enforcement evidence in the Task, and route contract implications to design.
+correction and enforcement evidence in the Task.
 Reusable skill guidance goes through reflect rather than becoming a project rule automatically.
 
-- Return the correction, violated requirement, proposed mechanism, and rejection/acceptance evidence
-  to the caller; name the existing authority or expose that it is missing.
+- Return the correction, violated requirement, proposed mechanism, and rejection/acceptance
+  evidence. Name the existing authority or expose that it is missing.
 - Apply enforcement within agreed scope or record bounded work to build it. A recurring failure
   does not authorize repository-wide policy changes or a rewrite of existing tests.
 - Keep enforcement tied to the agreed rule; changing the mechanism does not change its authority.

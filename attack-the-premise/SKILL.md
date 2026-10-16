@@ -15,8 +15,8 @@ When two or more fixes sharing one premise fail the same gate, suspect the premi
 the fixes. Each failure under a shared premise is evidence about that premise.
 When the challenged premise affects recorded intent, apply
 [keep-intent-aligned](../keep-intent-aligned/SKILL.md): identify its Plan decision, Spec guarantee,
-or Task approach; retain the failed attempts and discriminating evidence in the Task before routing
-a proposed reversal. An unrecorded hypothesis is not an agreed commitment.
+or Task approach; retain the failed attempts and discriminating evidence in the Task while
+considering a proposed reversal. An unrecorded hypothesis is not an agreed commitment.
 
 **Pattern:**
 
@@ -45,5 +45,5 @@ a proposed reversal. An unrecorded hypothesis is not an agreed commitment.
   return that decision to the human rather than silently relaxing the gate.
 
 This principle questions a fact the current design assumes. It does not require rebuilding
-the whole design. Return the premise's source, failed attempts, discriminating observation,
-and proposed implication to the calling workflow; failure alone does not authorize a reversal.
+the whole design. State the premise's source, failed attempts, discriminating observation,
+and proposed implication; failure alone does not authorize a reversal.

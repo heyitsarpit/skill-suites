@@ -11,8 +11,8 @@ metadata:
 # Prototype a decision
 
 Build the smallest disposable instrument that answers one question. Return observations,
-alternatives,
-and a recommended direction. The artifact is throwaway, not production implementation.
+alternatives, and a recommended direction. The artifact is throwaway, not production implementation.
+Offer the question, estimated time, and recommendation before building unless already authorized.
 
 ## 1. Bound the choice
 
@@ -20,7 +20,7 @@ Name the decision, relevant constraints, evidence needed, and time or attempt bu
 Use [design-for-verification](../design-for-verification/SKILL.md) to choose a discriminating
 observation.
 Investigate discoverable facts; reserve product preferences and objective choices for the human.
-If no decision needs an experiment, return to the calling workflow instead of building a prototype.
+If no decision needs an experiment, report that finding instead of building a prototype.
 
 ## 2. Build in isolation
 
@@ -30,8 +30,6 @@ Do not add production abstractions, change project configuration, or install pac
 For competing viable shapes, build at least two distinct alternatives under comparable conditions.
 Label visual variants and provide a switcher when useful; gather prior art only when direction is
 open.
-If independent designs could improve the comparison, return that need to the coordinator for
-[arena](../arena/SKILL.md).
 
 ## 3. Observe
 
@@ -44,15 +42,14 @@ Use [testing-policy](../testing-policy/SKILL.md) if durable tests are warranted;
 optional.
 Stop at a settled empirical question or the budget; report unresolved preferences and uncertainty.
 
-## 4. Hand back the decision
+## 4. Report the findings
 
 Return the question, variants, evidence, tradeoffs, recommendation, and scratch artifact path.
 State which production assumptions remain unverified. Prototype results do not prove finished
 behavior.
 Apply [keep-intent-aligned](../keep-intent-aligned/SKILL.md) when findings affect recorded
 commitments.
-Return consequential contract or production needs to the coordinator for
-[to-spec](../to-spec/SKILL.md) or [execute-task](../execute-task/SKILL.md).
-Return unresolved objective choices through the conversation owner.
+State unresolved objective choices and recommend the next action. Production work requires its
+own authorization.
 Clean up owned runtime resources; preserve useful artifacts for review or remove them when no longer
 needed.

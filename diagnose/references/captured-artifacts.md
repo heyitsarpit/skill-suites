@@ -9,7 +9,7 @@ Preserve the original artifact; put conversions and queries in owned scratch sto
 2. Reduce large data into a queryable form using existing tools; SQLite is an option, not a
    requirement.
    Retain original locations, units, sample counts, and reduction commands.
-   Delegate bounded inspection when available; inspect pivotal evidence yourself.
+   Inspect decisive evidence in the bounded scope; report additional inspection needs.
 3. For CPU profiles, distinguish self time from inclusive time and trace the dominant call path.
    For heaps, follow retaining paths to roots; for thread dumps, inspect blocked threads and wait
    reasons.
@@ -21,7 +21,7 @@ Preserve the original artifact; put conversions and queries in owned scratch sto
    correlation.
    Without adequate confirmation, return the strongest supported hypothesis and the next probe.
 
-Use diagnose's causal judgment and handoff rules. Report artifact identity, cited samples or nodes,
+Use diagnose's causal judgment. Report artifact identity, cited samples or nodes,
 source attribution, hypothesis or demonstrated mechanism, uncertainty, and useful derivative paths.
 Live probes belong to the reproduction mode and require an owned test environment and available
 scope.

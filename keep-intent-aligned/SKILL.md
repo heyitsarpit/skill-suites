@@ -21,7 +21,7 @@ explanations do not need recording merely because they occurred.
 | Record | Record only | Routed skill |
 |---|---|---|
 | Plan | Outcomes, decisions and reasons, constraints, open choices. | `to-plan` |
-| Spec | Consequential contracts, enforcement, verification obligations. | `to-spec` |
+| Spec | Behavioral requirements, invariants, test obligations. | `to-spec` |
 | Task | Scope, acceptance, findings, evidence. | `to-task`, `execute-task`, `hillclimb` |
 
 To-task creates or decomposes work. Existing Task updates belong to the owning procedure, such as
@@ -45,8 +45,8 @@ Remove the marker when the human accepts the proposal.
    stale mechanism, or changed decision. Separate facts, hypotheses, proposals, and agreed changes.
    Surface conflicts; objective-level choices remain with the human.
 3. **Route each change to its owner.** Use the table, preserve stable IDs, and reference commitments
-   rather than copying them. The assigned record writer reconciles findings; the coordinator routes
-   updates. Serialize writes to the same shared artifact.
+   rather than copying them. The procedure that owns the record reconciles findings. Serialize
+   writes to the same shared artifact.
 4. **Keep the useful remainder.** Record only material reasoning, evidence and its limits, or open
    work that belongs in that file. Preserve reasons for reversals and invalidate affected evidence.
    Do not repeat the conversation, routine steps, or another record's contents.
@@ -56,5 +56,5 @@ repair enforcement. If a consequential guarantee is missing, propose the require
 its authority through to-spec. Updating a mechanism does not authorize weakening the guarantee.
 
 Missing artifacts do not force the full workflow for a small repair or direct explanation.
-Return material findings to the caller when artifact edits are outside your assignment.
+Surface material findings when artifact edits are outside your assignment.
 Project findings stay in project records; only reusable working-method lessons may inform reflect.

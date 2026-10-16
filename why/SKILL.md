@@ -11,12 +11,9 @@ metadata:
 
 # Why
 
-Coordinator: scope the evidence search and route investigator/synthesizer prompts below.
-Workers receive their prompt and inputs, not this coordination procedure.
-
 Investigate the motivation and intent behind code or decisions using development evidence.
 Start with local sources. For requested or directly linked connected evidence, use
-[the remote source guide](references/remote-sources.md) and return cited findings to this workflow.
+[the remote source guide](references/remote-sources.md) and retain cited findings.
 Direct invocation returns an answer without entering planning or creating workflow artifacts.
 Missing Plans, Specs, or history limit the answer; do not invent the rationale.
 
@@ -43,36 +40,22 @@ State your interpretation briefly so the user can redirect if you're off, then p
 
 ## Step 2. Establish the Evidence Anchor
 
-Anchor the investigation in the decision, artifact, or code being questioned. Collect what exists:
+Start from the decision, artifact, or code being questioned. Collect:
 
 - Relevant Plan decisions, Spec provenance, Task records, and local notes
 - File paths and line ranges; key symbols for code questions
 - Relevant commits when history is available
 
 For a decision made before implementation, its reference and context are enough to start.
-Inspect local code history when relevant:
-
-```bash
-# Blame target lines for last-touch commits
-git blame -L <start>,<end> <file>
-
-# Full file history, with patches, through renames
-git log --follow -p -- <file>
-
-# Last N commits touching the file
-git log --oneline -20 -- <file>
-
-# Read the full commit message
-git log -1 --format=%B <commit>
-```
+Use [code archaeology](references/sources/code-archaeology.md) for history methods.
 
 Capture file paths, symbols, commits, and artifact references as seed context.
 Mark unavailable history explicitly; use [the local source guide](references/source-playbook.md).
 
 ## Step 3. Investigate Local Evidence
 
-For a narrow question, one agent investigates and answers. For a broad question, divide bounded
-local evidence angles among investigators, then give their findings to a synthesizer.
+For a narrow question, investigate and answer directly. For a broad question, consider dividing
+bounded local evidence angles among investigators, then synthesize their findings.
 Reuse supplied findings; do not force a full investigation when a cited source answers the question.
 
 - **Recorded rationale:** Plan decisions and constraints, Spec source/basis and referenced
@@ -93,16 +76,13 @@ artifacts or decide which conflicting requirement wins.
 
 ## Step 4. Synthesize
 
-For a broad investigation, give one synthesizer the findings, evidence anchor, original question,
-`references/epistemics.md`, and `references/synthesizer-prompt.md`.
-For a narrow question, the investigating agent applies the same confidence and citation checks.
-Spot-verify citations against local files and history; do not rewrite uncertainty into certainty.
+Synthesize the findings against the evidence anchor and original question using
+`references/epistemics.md` and `references/synthesizer-prompt.md`.
+Spot-check citations against sources; preserve uncertainty.
 
 ## Step 5. Present
 
-For direct invocation, present the answer with light edits for clarity or context.
-For another skill, return cited findings and confidence analysis to that caller.
-The caller owns the combined answer. Preserve confidence language in both cases.
+Present cited findings and confidence analysis. Preserve confidence language.
 
 ## Output Format
 

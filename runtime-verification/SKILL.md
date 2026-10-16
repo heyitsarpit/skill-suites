@@ -44,15 +44,15 @@ Apply [testing-policy](../testing-policy/SKILL.md) to the boundary exercised.
    Confirm evidence survives. Report pass, fail, blocked, or unexercised for each path.
    Include revision, run conditions, and evidence file links.
    Update an existing Task only within the assigned write scope and record ownership.
-   Otherwise return acceptance evidence to the caller or assigned Task writer.
+   Otherwise include acceptance evidence and its location in the result.
 
 | Discrepancy                                 | Action                                        |
 |---------------------------------------------|-----------------------------------------------|
 | Established intent changed; recipe is stale | Update the recipe and rerun                   |
 | Real interface works; driver fails          | Repair the driver within scope and rerun      |
-| Product violates its contract               | Report failure; return repair to execute-task |
+| Product violates its contract               | Report failure and repair evidence            |
 | Prerequisite is missing                     | Report blocked with the unmet prerequisite    |
 
 Route contract ambiguity through [keep-intent-aligned](../keep-intent-aligned/SKILL.md).
 Use [build-the-lever](../build-the-lever/SKILL.md) for missing reusable tools.
-Product repairs require an authorized [execute-task](../execute-task/SKILL.md) scope.
+Product repairs require authorization.

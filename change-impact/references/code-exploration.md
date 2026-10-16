@@ -24,7 +24,6 @@ authority could change the reuse decision or safety assessment.
 Use [runtime exploration](../../how/references/explorer-prompt.md) for unclear flow or layering.
 When history could change reuse, read
 [local rationale sources](../../why/references/source-playbook.md).
-Return additional staffing needs to the coordinator.
 Investigate only the missing runtime or historical fact that blocks discovery; reuse its answer
 instead of writing a second runtime explanation.
 These are not mandatory full investigations. Reachability identifies possible impact, not proof.
@@ -52,4 +51,3 @@ Return locations, contracts, finding roles, reuse recommendations, and
 unresolved questions. Describe only what the request depends on, not the entire implementation. Keep
 findings traceable so later design reuses this evidence rather than rediscovering it.
 Combine these findings with the impact assessment; do not produce a second report.
-The calling workflow chooses where to record durable conclusions.

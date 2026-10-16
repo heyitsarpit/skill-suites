@@ -24,15 +24,15 @@ creating another. Preserve project contracts and the user's control over scope.
    known mode edit; otherwise use the last two weeks unless the user specifies another window.
    Use the active workspace unless the user requests a broader scope.
    Search only that scope using the available history interface or supplied transcripts.
-   For large histories, delegate disjoint slices.
-   Require preferences, evidence pointers, and uncertainty from each slice.
+   For large histories, search disjoint slices and retain evidence pointers and uncertainty.
    If history is unavailable, use supplied preferences and report the gap.
 3. **Separate intent from inference.** Group relevant findings: response style, delegation,
    verification, code/prose conventions, or delivery. Include only categories with actual rules.
    Keep explicit preferences. Treat inferred patterns as proposals; require independent occurrences
    across at least two conversations. Do not promote an isolated incident into a standing rule.
    Ask one round about unresolved preferences or contradictions. Reuse answers already given.
-4. **Write the mode.** Apply [writing](../writing/SKILL.md). State concrete actions and conditions.
+   Confirm inferred preferences with the user before adding them as rules.
+4. **Write the mode.** State concrete actions and conditions.
    Write the chosen mode's SKILL.md and supported invocation settings. Edit only the named files.
    Preserve rules the user has not changed.
    Link procedures by path instead of copying them. Keep transcript details out of the mode;
