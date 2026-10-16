@@ -19,7 +19,7 @@ checkpoint.
 1. **Settle intent.** Reuse current Plan decisions. For unsettled choices, assign
    `agent:planning-interviewer` [planning](../../planning/SKILL.md) and `agent:plan-writer`
    [to-plan](../../to-plan/SKILL.md).
-   Require a consumer outcome and observable proof of success.
+   Require consumer outcomes and Plan Verification targets covering the agreed outcomes.
    Loop: investigate → questions/recommendations → answers through auto-mode → record → next round.
    Return the Plan, remaining questions, and agreed acceptance. Require Plan approval before
    dependent work; reuse approval of unchanged content. Dependent choices wait for answers.
@@ -42,6 +42,7 @@ checkpoint.
    ready work can proceed. Return findings to authors; repeat affected checks within budget until
    the contract passes. Reuse settled contracts and valid evidence. Return the Spec snapshot,
    verdict, and open gates.
+   Check required verification has work and invariants/tests support the required guarantees.
    Use [to-design](../../to-design/SKILL.md) only for difficult implementation choices or design
    reviews, and keep implementation details out of the Spec.
    Planning-only work returns requested validated artifacts and stops before implementation.
@@ -67,6 +68,8 @@ checkpoint.
    Assign `agent:runtime-operator` [runtime verification](../../runtime-verification/SKILL.md)
    for missing complete-path evidence. Give the acceptance checker the assembled snapshot.
    Have it assess the complete result and rerun affected checks from phase 4.
+   Cover every required target of the authorized scope at the assembled snapshot.
+   Deferred, failed, blocked, or unexercised required targets prevent a completion verdict.
    Have the checker return missing required independent review to you.
    Use [review](../../review/SKILL.md) for required review; give reviewers their assigned methods.
    Return product findings to phase 4 and contract gaps to phase 3.

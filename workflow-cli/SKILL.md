@@ -26,8 +26,8 @@ Use `--file FIELD=PATH` for whole-field replacement from a file.
 Use `--file FIELD=-` with a quoted heredoc for new text. Only one field can read stdin per command.
 Read the existing field before replacing it. Input paths resolve from the current directory.
 
-After a coherent batch of actual record writes, run `workflow format --write`,
-then `workflow check`.
+After a coherent batch of actual record writes, run `workflow format PATH --write` for each changed
+artifact. Substitute its actual path for `PATH`. Then run `workflow check`.
 Skip write-mode formatting for read-only work.
 Review the diff. Preserve formatter-produced continuation whitespace.
 Spec creation updates the index. After moving a Spec, run `workflow index` before checking.

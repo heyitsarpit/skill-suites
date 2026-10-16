@@ -17,7 +17,9 @@ Apply [testing-policy](../testing-policy/SKILL.md) to the boundary exercised.
 
 ## Run the loop
 
-1. **Declare coverage.** Read the request, relevant Task acceptance, and existing Spec guarantees.
+1. **Declare coverage.** Read the request, Task acceptance, relevant Plan Verification targets, and
+   Spec Invariants
+   and Requirements. Derive checks from these, not the convenient existing test suite.
    Read project run docs, setup commands, checks, and recipes. Record the actual input file paths.
    List entry points, actions, expected results, and prerequisites.
    Limit ordinary checks to affected behavior; declare broader audit coverage explicitly.
@@ -33,18 +35,20 @@ Apply [testing-policy](../testing-policy/SKILL.md) to the boundary exercised.
 3. **Drive and assert.** Execute each scoped path using exact commands or stable handles.
    Compare observed results and side effects with expectations. Reread state to prove persistence.
    Save actions and resulting state in the named evidence directory. Record what dry-run modes omit.
+   Compare covered behavior with target scope before claiming pass; keep partial coverage explicit.
    Mark passed only after assertions succeed. Do not replace blocked paths with easier journeys.
 4. **Classify and rerun.** Use the table below. Preserve intended expectations.
    Limit recipe and driver edits to the declared files and repair scope.
+   When a defect escapes checks, strengthen those checks within the assigned repair scope.
+   Refresh changed recipe links through [to-plan](../to-plan/SKILL.md) within scope; report others.
    After a failed drive, recheck instance identity and prerequisites.
    Rerun every changed recipe and helper at the final revision; a recipe edit alone proves nothing.
 5. **Clean up and report.** Retain useful evidence in `workflow/reference/` or the existing evidence
    location.
    Remove only owned processes, temporary state, and scaffolding, including after failures.
    Confirm evidence survives. Report pass, fail, blocked, or unexercised for each path.
-   Include revision, run conditions, and evidence file links.
-   Update an existing Task only within the assigned write scope and record ownership.
-   Otherwise include acceptance evidence and its location in the result.
+   Include exact observed values or errors, revision, run conditions, and evidence file links.
+   Record results in an existing Task within write scope; otherwise return the evidence directly.
 
 | Discrepancy                                 | Action                                        |
 |---------------------------------------------|-----------------------------------------------|

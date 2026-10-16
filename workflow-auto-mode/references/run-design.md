@@ -27,8 +27,9 @@ Choose checks and review depth from consequences and uncertainty. Apply
 Propose [execute-task](../../execute-task/SKILL.md) for functional slices and
 [hillclimb](../../hillclimb/SKILL.md) for sustained tuning.
 For empirical unknowns, specify the smallest discriminating experiment and its keep/reject check.
-Require unit gates before consumers proceed and [review](../../review/SKILL.md) for consequential
-results. Specify final checking against the original predicate on the assembled artifact.
+Require acceptance gates for each work unit before consumers proceed and
+[review](../../review/SKILL.md) for consequential results. Specify final checking against the
+original predicate on the assembled artifact.
 Return the phase design to the coordinator; do not dispatch workers or execute composite procedures.
 
 ## 4. Propose records and hand back

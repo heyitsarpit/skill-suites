@@ -12,6 +12,7 @@ A planning-only request ends at the plan.
    [to-plan](../../to-plan/SKILL.md). Reuse settled intent. A mechanical bounded task needs no new
    program plan. Require Plan approval before dependent preparation; reuse existing approval
    of unchanged content.
+   Record Plan Verification targets covering the agreed outcomes.
 2. `agent:experiment-author`: For unresolved empirical choices, offer a
    [prototype](../../prototype/SKILL.md) with its question, estimate, and recommendation. Build it
    only if chosen or already authorized. Preserve unresolved gates.
@@ -24,6 +25,7 @@ A planning-only request ends at the plan.
    drafting Tasks, resolve consequential contract needs with [to-spec](../../to-spec/SKILL.md);
    `agent:spec-author` receives [author guidance](../../to-spec/references/spec-author.md). Refine
    affected Tasks against the settled contracts before readiness.
+   Check required verification has work and invariants/tests support the required guarantees.
 5. `agent:workflow-coordinator`: Name the execution playbook and ceiling: Autonomous run for one
    target, Orchestrate for a standing program, Autopilot-full for independent landing, or
    Autopilot-stack for an ordered chain. Derive active roles and limits from the settled phases;
@@ -32,6 +34,8 @@ A planning-only request ends at the plan.
    failure/recovery where the contract needs them, performance budgets where relevant, and explicit
    independent/human review gates. Unknown tooling is a prerequisite, not a passing checkbox or
    universal ten-lane roster.
+   Require assembled evidence for every required target of the authorized scope before completion.
+   Deferred, failed, blocked, or unexercised required targets prevent a completion verdict.
 7. `agent:acceptance-checker`: Validate artifact syntax, references, readiness, and consistency.
    Return defects to the owning author. The coordinator sends repairs to the checker within budget;
    keep unresolved decisions and prerequisites open rather than declaring the plan executable.

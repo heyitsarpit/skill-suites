@@ -18,6 +18,7 @@ records. Use [implementation guidance](references/implementer.md) and
 ## 1. Establish readiness
 
 Match the request to a Task and its relevant Plan/Spec commitments.
+Read relevant Plan Verification targets and Spec Invariants before implementation.
 Inspect Task blockers and current Git/base/dirty state. Resolve required prerequisites and account
 for existing work before implementation; a matching Task alone is not ready work.
 If none matches, report the missing scope; never substitute unrelated ready work. Use
@@ -35,6 +36,7 @@ Implement against the matching Task, current contracts, cause/repro findings, wr
 base, and checks. Apply [implementation guidance](references/implementer.md) and the installed
 [lint reference](../setup-workflow/references/lint.md). Integrate consumers within scope.
 One writer owns each shared artifact or Git topology operation.
+Build and run assigned checks; exercise a narrow complete path early.
 After two failed repairs under one premise, use
 [attack-the-premise](../attack-the-premise/SKILL.md) before another patch.
 
@@ -44,11 +46,16 @@ Assign [Task acceptance checking](references/task-checker.md), reusing current s
 Keep required checking independent of the implementer.
 Repair product defects and missing assigned tests; surface contract gaps and objective conflicts.
 Preserve acceptance when repairing findings.
+When a defect escapes existing checks, strengthen affected checks before reusing their evidence.
+Keep repairs within authorized scope and preserve agreed guarantees.
 Repeat affected checks after repairs. Changed patches, bases, or dependencies invalidate affected
 verdicts; obtain results for the final snapshot.
+Refresh affected Plan procedures through [to-plan](../to-plan/SKILL.md) within write scope;
+otherwise report the needed edit and location.
 
 Store findings, snapshot, commands, conditions, verdict, and status in the Task's supported fields.
-Run `workflow format --write`, then `workflow check`, and review the diff.
+For each changed workflow artifact, run `workflow format PATH --write`.
+Replace `PATH` with that artifact's actual path. Run `workflow check` and review the diff.
 Mark done only when all required Task gates pass. If the Task's acceptance still needs integration
 or review, keep completion pending until those gates pass.
 Apply [keep-intent-aligned](../keep-intent-aligned/SKILL.md) to material commitment/evidence
