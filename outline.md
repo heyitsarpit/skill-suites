@@ -36,8 +36,9 @@ The earlier architecture below is retained as historical context, not current ro
   Specs allow both top-level and owner Invariants, with unique IDs across both placements.
   Results belong in Tasks.
 - Specs contain requirements, invariants, tests, provenance, coverage, and unresolved obligations.
-  to-spec owns behavioral sections; to-design records consequential implementation choices in the
-  same Spec. Module design combines them through behavior, design, reconciliation, and review.
+  to-spec owns behavioral contracts; to-design explores feasibility and missing decisions.
+  Optional implementation notes may share the Spec but remain distinct from normative guarantees.
+  Module design combines behavior, exploration, reconciliation, and review; code is not required.
   Routine implementation details stay in code.
 - Individual skills are standalone methods and principles. Remove external playbook, conversation
   relay, and assigned record-writer machinery. Keep technical ownership and intrinsic independent

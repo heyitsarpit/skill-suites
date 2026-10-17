@@ -11,7 +11,7 @@ metadata:
 # To Design
 
 Develop an implementation shape against supplied behavioral contracts and existing code.
-Record consequential implementation choices in the owning `.spec`, or return review findings.
+Explore feasibility and missing correctness decisions; return design findings or optional Spec notes.
 Implementation design is optional; it does not require a separate design file.
 
 ## 1. Ground the choice
@@ -53,7 +53,8 @@ empirical uncertainty when the user chooses the experiment.
 Use the `writing` skill before drafting or revising design prose.
 Use the `workflow-cli` skill for artifact mechanics. Read the owning Spec before editing.
 Keep multiple owners in one module Spec when they implement a coherent contract.
-Record only consequential choices in supported sections:
+When recording design notes, distinguish optional proposals from normative obligations.
+Do not require code or these sections to complete a behavioral Spec:
 
 - `model`: concrete types and states; owner sections: state authority and scoped Invariants.
 - `operations`: signatures, preconditions, postconditions, and failures.
@@ -64,14 +65,17 @@ Record only consequential choices in supported sections:
 
 Define guarantees once and reference their IDs. Keep prose for rationale and preservation arguments;
 leave routine implementation details in code.
-Write code-specific Invariants over concrete fields and states; define scope and observation points.
+For implementation notes, write precise predicates over the chosen representation and name their scope.
 Include important internal representation, ownership, and algorithm properties, not only public ones.
-Record them under top-level or owner `invariants`, preserving unique stable IDs and unrelated content.
+Keep normative Invariants about contract state; record private design properties in design prose
+unless the representation is an agreed constraint. Preserve stable IDs and unrelated content.
 Explain how they enforce behavioral guarantees; distinguish design choices from Requirements.
 For examples, read [Spec syntax](references/example.md) or
 [Invariants](references/invariant-examples.md) as needed.
 Return missing or changed guarantees through the `to-spec` skill when recording is in scope.
 Review-only assignments return findings without editing the Spec.
+
+Use the `design-for-verification` skill to define checks and observations for material design claims.
 
 ## 4. Challenge and return
 

@@ -125,7 +125,8 @@ One Task can affect multiple Specs; one Spec can support multiple Tasks.
 
 Plans live in `workflow/plans/`; Tasks live in `workflow/tasks/`. Specs follow project placement.
 The CLI maintains `workflow/spec.index`, with paths relative to the project root.
-Specs hold behavioral contracts and consequential implementation design, including internal Invariants.
+Specs hold behavioral correctness contracts. Optional implementation notes remain distinct from
+normative guarantees; private representations are binding only when agreed constraints.
 Routine implementation details stay in code.
 
 ## 3. Take one small feature through the flow
@@ -137,7 +138,8 @@ Choose one consumer path you can exercise. Use these as separate conversation tu
    > choices. Define Verification targets. Stop before coding.
 2. **Approve the Plan and design the modules.**
    > I approve the Plan. Establish module Requirements, Invariants, and test obligations, then plan
-   > the implementation. Record both in cohesive Specs. Flag changes needing my approval.
+   > the implementation to test feasibility. Record the contract and any useful optional design notes
+   > in cohesive Specs. Flag changes needing my approval.
 3. **Prepare Tasks.**
    > Convert the Plan and module designs into bounded Tasks with acceptance checks and dependencies.
    > Include work for missing verification tools. Report readiness and stop before coding.
