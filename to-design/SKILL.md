@@ -52,15 +52,17 @@ empirical uncertainty when the user chooses the experiment.
 
 Use the `writing` skill before drafting or revising design prose.
 Use the `workflow-cli` skill for artifact mechanics. Read the owning Spec before editing.
+Keep multiple owners in one module Spec when they implement a coherent contract.
 Record only consequential choices in supported sections:
 
-- `model` and owner operations for representations, state ownership, and enforcement.
-- `algorithm` and `rules` for consequential steps, ordering, and resource lifetimes.
-- `composition` for flows, dependency contracts, and boundary exchanges.
+- `model`: concrete types and states; owner sections: state authority and scoped Invariants.
+- `operations`: signatures, preconditions, postconditions, and failures.
+- `algorithm`: pseudocode with branches, loops, updates, failure, and interruption.
+- `rules`: shared ordering and lifetime constraints, referenced rather than repeated.
+- `composition`: boundaries, exchanged values, and dependency contracts.
 - `realization` for remaining target-specific mappings and constraints; do not duplicate other sections.
 
-Use concrete types and signatures. Prefer pseudocode for algorithms: show branches, loops, state
-updates, failure, and interruption explicitly. Keep prose for rationale and preservation arguments;
+Define guarantees once and reference their IDs. Keep prose for rationale and preservation arguments;
 leave routine implementation details in code.
 Write code-specific Invariants over concrete fields and states; define scope and observation points.
 Include important internal representation, ownership, and algorithm properties, not only public ones.
