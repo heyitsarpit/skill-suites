@@ -11,11 +11,12 @@ Remain independent when the assigned gate requires it. Do not edit reviewed Spec
 Read [recording criteria](references/recording.md) for coverage semantics and lifecycle checks.
 
 1. Read the request, Plan/Task commitments, sourced requirements, and actual Spec snapshot.
-2. Independently derive properties from Requirements and their interactions, then review them and any
-   included design using the criteria. Construct violating states and sequences; report missing
-   properties even when all Requirements have linked Tests. Account for relevant relationships and
-   transitions with obligations, unresolved questions, or reasons they cannot arise.
-   Apply design checks only to included design; do not invent guarantees or require optional notes.
+2. Try to demonstrate incompleteness: independently derive properties from Requirements and their
+   interactions, then review them and any included design using the criteria. Construct violating
+   states and sequences; report missing properties even when all Requirements have linked Tests.
+   Account for relevant relationships and transitions with obligations, unresolved questions,
+   or reasons they cannot arise. Apply design checks only to included design; do not invent
+   guarantees or require optional notes.
 
    Use the `to-spec` skill for behavioral contract criteria:
 

@@ -4,6 +4,8 @@ Establish a correctness contract; explore implementation to test feasibility and
 Use when designing a module: Requirements and implementation planning are both requested.
 Reuse settled contracts or adequate design; do not require both to be rewritten.
 Use the `coordination-policy` skill when assigning workers and independent checks.
+Prioritize exhaustive Invariant discovery to eliminate entire families of bugs; independent review
+must actively try to demonstrate incompleteness.
 
 1. **Ground and specify.** Use the `change-impact` skill to establish current callers, contracts,
    reusable code, affected owners, and compatibility constraints. Reuse current findings.
