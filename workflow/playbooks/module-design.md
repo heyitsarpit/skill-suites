@@ -20,14 +20,8 @@ Use the `coordination-policy` skill when assigning workers and independent check
 3. **Reconcile discoveries.** Return ambiguous, impossible, or changed guarantees to `to-spec`.
    Preserve agreed intent and approval gates. Revisit affected design after contract changes;
    repeat until behavior and implementation agree or an unresolved decision blocks the work.
-4. **Check the combined snapshot.** Use the `check-spec` skill for behavioral completeness and
-   coverage. Review the implementation design through the `to-design` skill on the same snapshot.
-   Keep reviewers independent of authors when the agreed gate requires it.
-   For optional implementation notes, check enforcement, failure/lifetime semantics, and realization
-   consistency across included code and algorithms. Missing implementation notes are not a defect.
-   Read the Spec as one document: remove repeated claims, split bundled obligations, reconcile names
-   and conflicts. In optional algorithm notes, replace procedural prose with code or pseudocode;
-   keep behavioral ordering and failure obligations independent of implementation.
+4. **Check the combined snapshot.** Use the `check-spec` skill for the behavioral contract,
+   included design, and verification coverage. Keep required reviewers independent of authors.
    Return findings to the owning method and recheck affected sections after repair.
 5. **Return the recorded result.** Format changed Specs, run `workflow check`, and inspect the
    diff. Return paths, snapshot, behavioral and design verdicts, checks, and unresolved obligations.

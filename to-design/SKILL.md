@@ -47,6 +47,14 @@ Apply only methods needed by the decision:
   budgets
   affect the shape.
 
+For each candidate representation, derive its implementation invariants:
+
+- Identify state, identities, ownership, relationships, and resource accounting.
+- Derive independent predicates needed to enforce the behavioral contract, including cross-owner
+  and operation interactions; name each predicate's scope and validity points.
+- Establish them at initialization and show preservation through mutations, failure, interruption,
+  retry, and competing operations where relevant. Keep unresolved cases explicit.
+
 Reconcile the findings into one shape. Revisit affected methods when their assumptions conflict.
 For unsettled architecturally significant decisions, compare distinct viable shapes. Use arena (Use the `arena`
 skill) for independent candidates or prototype (Use the `prototype` skill) for
@@ -85,6 +93,9 @@ Use the `design-for-verification` skill to define checks and observations for ma
 ## 4. Challenge and return
 
 Check the combined shape against the behavioral contract and the selected methods' criteria.
+During design review, independently derive required implementation properties and challenge them
+with violating states and execution sequences. Report missing properties and preservation gaps,
+even when the recorded predicates hold; a design may still fail to enforce the contract.
 Check every code fragment and algorithm against the selected realization, including models,
 operations, and composition. Reject contradictory representations or lifecycle semantics.
 Keep required checking independent of authors. Resolve findings and repeat affected checks.

@@ -38,6 +38,8 @@ Preserve any agreed approval gate; routine contract clarification needs no user 
 
 ## 2. Record requirements, invariants, and tests
 
+Record Requirements first. Then derive independent correctness properties, including interactions
+between Requirements. Define broad behavior tests afterward.
 Express precise Invariants over domain state, ownership, identities, and lifetimes at named points.
 Require private representations only when they are agreed constraints.
 Record one independently checkable obligation per entry; split clauses that can fail separately.

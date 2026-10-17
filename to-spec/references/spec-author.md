@@ -67,7 +67,20 @@ Write precise predicates over domain state, ownership, identities, and lifetimes
 Private representations belong in the contract only when they are agreed constraints.
 Define names, conditions, and observation boundaries; each predicate must hold initially and survive
 permitted transitions at that boundary. See [examples](invariant-examples.md) as needed.
-Derive independent properties from Requirements; link their sources and omit duplicates.
+Derive the set before defining Tests:
+
+1. Identify domain states, identities, relationships, owners, lifetimes, and resource quantities
+   governed by the Requirements.
+2. Examine initialization, admission, success, rejection, partial failure, interruption, retry, and
+   competing operations wherever relevant.
+3. Find impossible states, relationships that must remain consistent, and guarantees that must
+   survive transitions. Include interactions across Requirements, operations, and owners.
+4. Record each Invariant as one independently falsifiable predicate with source Requirements,
+   applicability conditions, and named validity boundaries. Omit duplicate properties.
+
+Account for each relevant relationship and transition with an explicit obligation, unresolved
+question, or reason it cannot arise. Linked IDs and a few summary Invariants do not establish coverage.
+
 Record module guarantees under `invariants` and scoped guarantees under `owner/invariants`.
 Preserve owner scopes and unique stable IDs across both placements.
 Preserve optional design properties from `to-design`; distinguish them from normative guarantees.
