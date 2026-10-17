@@ -141,26 +141,45 @@ operations
                  status and transactionHash are never published separately
 
 algorithm
+    Effect-aware pseudocode: yield* propagates typed failure and interruption;
+    onInterrupted runs terminal publication and then preserves interruption.
+    Helpers name design operations, not verified library APIs.
+
     execute
-        1. Visit steps from left to right.
-        2. Await executeStep for the current step.
-        3. Continue only after Succeeded; fail with the first ExecutionFailure.
-        4. Return ExecutionSuccess after the final step succeeds.
+        for step in plan.steps:
+            yield* executeStep(step, progress)
+        return ExecutionSuccess
 
     executeStep
-        1. Match the closed TransactionStep variant.
-        2. Run switchChainStep for SwitchChain.
-        3. Run sendTransactionStep for SendTransaction.
+        onInterrupted(publishStepStatus(progress, step.id, Failed(Interrupted))):
+            match step:
+                SwitchChain: yield* switchChainStep(step, progress)
+                SendTransaction: yield* sendTransactionStep(step, progress)
 
     switchChainStep
-        1. Publish Submitting and ask Wallet to switch chains.
-        2. Publish Succeeded after the wallet confirms the switch.
+        publishStepStatus(progress, step.id, Submitting)
+        result = yield* Wallet.switchChain(step.chain).either
+        match result:
+            Left(error):
+                publishStepStatus(progress, step.id, Failed(error))
+                yield* fail(ExecutionFailure(step.id, error))
+            Right(_): publishStepStatus(progress, step.id, Succeeded)
 
     sendTransactionStep
-        1. Publish Submitting and submit through Wallet.
-        2. Publish Confirming with the returned transaction hash.
-        3. Poll ChainClient within a bounded confirmation policy.
-        4. Interpret the chain result, publish one terminal status, and return it.
+        publishStepStatus(progress, step.id, Submitting)
+        result = yield* submitAndConfirm(step, progress).either
+        match result:
+            Left(error):
+                publishStepStatus(progress, step.id, Failed(error))
+                yield* fail(ExecutionFailure(step.id, error))
+            Right(receipt):
+                publishStepStatus(progress, step.id, Succeeded(receipt))
+                return StepSuccess
+
+    submitAndConfirm
+        hash = yield* Wallet.submit(step.transaction)
+        publishStepStatus(progress, step.id, Confirming(hash))
+        return yield* ChainClient.confirm(hash) with bounded confirmation Schedule
 
     argument
         advancing only after executeStep succeeds preserves I1 and I2;

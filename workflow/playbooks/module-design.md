@@ -21,7 +21,8 @@ Use the `coordination-policy` skill when assigning workers and independent check
    coverage. Review the implementation design through the `to-design` skill on the same snapshot.
    Keep reviewers independent of authors when the agreed gate requires it.
    Check that mechanisms enforce the Invariants and honor boundary contracts, failures, and
-   lifetimes. Make the final Spec one cohesive, technically specific document: remove redundancy,
+   lifetimes. Check realization consistency across all code and algorithm sections.
+   Make the final Spec one cohesive, technically specific document: remove redundancy,
    duplication, conflicts, and excessive prose; use code or pseudocode where it makes meaning precise.
    Return findings to the owning method and recheck affected sections after repair.
 5. **Return the recorded result.** Format changed Specs, run `workflow check`, and inspect the
