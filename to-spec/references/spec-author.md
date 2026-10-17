@@ -50,8 +50,10 @@ Existing behavior is evidence of what happens, not automatic authority for what 
 
 Record one independently verifiable obligation per Requirement, with source and must.
 Define each guarantee once; reference its ID in enforcement and tests using consistent code names.
-Trace consequential operations through admission, success, rejection, partial failure, interruption,
-retry, and competing operations. State allowed outcomes and forbidden effects where relevant.
+Specify each operation's behavioral contract: admission, success, rejection, partial failure,
+interruption, retry, competing operations, and resource guarantees where relevant.
+State allowed outcomes and forbidden effects; keep unresolved behavior explicit.
+Do not filter correctness obligations by perceived design significance.
 Include bounds and interruption or retry outcomes when consumers rely on them.
 Name conditions and observation points. Avoid choosing internal functions, classes, or algorithms.
 Keep project-level choices in Plan decisions and Task provenance.

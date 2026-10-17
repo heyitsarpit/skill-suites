@@ -17,7 +17,11 @@ Implementation design is optional; it does not require a separate design file.
 ## 1. Ground the choice
 
 Read the request, relevant Plan, Spec, Task, current code, and supplied findings.
-Identify the implementation decision to resolve. Reuse adequate existing design. Use the
+Identify the implementation decision to resolve. Reuse adequate existing design.
+Architecturally significant decisions concern structure, dependencies, interfaces, or enforcement
+whose alternatives materially affect outcomes, failure behavior, ordering, ownership, compatibility,
+or resource guarantees.
+Use this term to prioritize design exploration, not to exclude behavioral obligations. Use the
 `change-impact` skill when boundaries or pivotal facts are unclear.
 Surface missing behavioral decisions.
 Use the `to-spec` skill when recording them is in scope.
@@ -29,7 +33,7 @@ For a chosen target, read its realization guide before writing concrete design:
 or [Rust](references/realization/rust.md). Apply it throughout the Spec, not only under `realization`.
 Verify concrete APIs against installed versions; label conceptual pseudocode explicitly.
 
-When a consequential choice needs stronger methods or evidence, use deepen (Use the `deepen` skill)
+When an architecturally significant decision needs stronger methods or evidence, use deepen (Use the `deepen` skill)
 to propose a stronger investigation brief within the agreed scope.
 
 Apply only methods needed by the decision:
@@ -44,7 +48,7 @@ Apply only methods needed by the decision:
   affect the shape.
 
 Reconcile the findings into one shape. Revisit affected methods when their assumptions conflict.
-For consequential unsettled choices, compare distinct viable shapes. Use arena (Use the `arena`
+For unsettled architecturally significant decisions, compare distinct viable shapes. Use arena (Use the `arena`
 skill) for independent candidates or prototype (Use the `prototype` skill) for
 empirical uncertainty when the user chooses the experiment.
 
@@ -63,8 +67,9 @@ Do not require code or these sections to complete a behavioral Spec:
 - `composition`: boundaries, exchanged values, and dependency contracts.
 - `realization` for remaining target-specific mappings and constraints; do not duplicate other sections.
 
-Define guarantees once and reference their IDs. Keep prose for rationale and preservation arguments;
-leave routine implementation details in code.
+Define guarantees once and reference their IDs. Record rationale when alternatives change
+enforcement, coordination, compatibility, or resource costs; leave other implementation details in code.
+A chosen mechanism becomes a normative constraint only when explicitly agreed.
 For implementation notes, write precise predicates over the chosen representation and name their scope.
 Include important internal representation, ownership, and algorithm properties, not only public ones.
 Keep normative Invariants about contract state; record private design properties in design prose
