@@ -59,7 +59,7 @@ def check_install(version, require_workflow=False):
     if require_workflow and not has_workflow:
         raise RuntimeError("workflow CLI is required for this installation check")
     expected = validation.validate(SUITE)
-    source_lint = SUITE / "setup-workflow/references/lint.md"
+    source_lint = SUITE / "workflow-configuration/references/tools.md"
     source_hash = hashlib.sha256(source_lint.read_bytes()).hexdigest()
     with tempfile.TemporaryDirectory(prefix="workflow-install-") as folder:
         project = Path(folder)
@@ -75,8 +75,8 @@ def check_install(version, require_workflow=False):
             for internal in ("AGENTS.md", "outline.md", "scripts", ".github"):
                 if (installed / internal).exists():
                     raise ValueError(f"Internal source material installed: {internal}")
-        codex_lint = project / ".agents/skills/setup-workflow/references/lint.md"
-        claude_lint = project / ".claude/skills/setup-workflow/references/lint.md"
+        codex_lint = project / ".agents/skills/workflow-configuration/references/tools.md"
+        claude_lint = project / ".claude/skills/workflow-configuration/references/tools.md"
         if codex_lint.resolve() != claude_lint.resolve():
             raise ValueError("Agents do not share the project lint reference")
         codex_lint.write_text(codex_lint.read_text() + "\nTemporary setup-edit probe.\n")

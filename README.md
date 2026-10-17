@@ -56,7 +56,7 @@ Root `AGENTS.md`, `outline.md`, and development scripts are not installed.
    Setup asks for missing intent, confirms model preferences, and records available tool commands.
    Missing prerequisites remain visible; installing these skills does not install the workflow CLI.
 2. Define the project's lint and formatter commands during setup. Setup writes the installed
-   `setup-workflow/references/lint.md`; implementation must clear errors and warnings.
+   `workflow-configuration/references/tools.md`; implementation must clear errors and warnings.
 3. Invoke `workflow` and describe the goal. Develop and review the Plan, then request
    Tasks and module Specs as needed. Preparation phases return their results and recommend what
    to do next. Authorize a Task or Task set when ready; implementation, checks, review, and repair
@@ -66,8 +66,8 @@ Use project-local installs: setup edits the installed suite for this repository.
 
 ## Update
 
-Save project-specific edits, including `lint.md`, before updating. Rerun the install command to
-refresh the suite, then run setup and restore the confirmed project configuration.
+Save project-specific edits, including workflow-configuration records, before updating. Rerun the
+install command to refresh the suite, then run setup and restore the confirmed project configuration.
 Do not combine an editable install with a plugin installation of the same suite.
 
 ## Validate before shipping

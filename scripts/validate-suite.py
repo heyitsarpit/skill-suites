@@ -33,27 +33,56 @@ def validate(root):
             raise ValueError(f"Missing description: {entry}")
         if meta.get("metadata", {}).get("kind") not in ("principle", "procedure", "policy"):
             raise ValueError(f"Invalid skill kind: {entry}")
-        policy = yaml.safe_load((entry.parent / "agents/openai.yaml").read_text())
-        explicit = name != "workflow"
-        if bool(meta.get("disable-model-invocation", False)) != explicit:
-            raise ValueError(f"Invalid invocation setting: {entry}")
+        policy = yaml.safe_load((entry.parent / "agents/openai.yaml").read_text()) or {}
+        disabled = meta.get("disable-model-invocation", False)
         implicit = policy.get("policy", {}).get("allow_implicit_invocation", True)
-        if implicit == explicit:
-            raise ValueError(f"Invalid Codex invocation policy: {entry}")
+        expected_implicit = name == "workflow"
+        if implicit is not expected_implicit:
+            raise ValueError(f"Invalid Codex implicit invocation policy: {entry}; "
+                             f"expected {expected_implicit}")
+        if disabled and implicit:
+            raise ValueError(f"User-only skill must disable implicit invocation: {entry}")
+    calls = 0
+    for entry in entries:
         for document in entry.parent.rglob("*.md"):
-            for link in re.findall(r"\]\(([^)]+)\)", document.read_text()):
+            content = document.read_text()
+            if re.search(r"Call\s+the\s+Skill\s+tool\s+with", content):
+                raise ValueError(f"Harness-specific invocation in {document}; use the named skill")
+            for name in re.findall(r'Use\s+the\s+`([a-z0-9-]+)`\s+skill', content):
+                if name not in names:
+                    raise ValueError(f"Unknown invoked skill in {document}: {name}")
+                target = root / name
+                meta = yaml.safe_load((target / "SKILL.md").read_text().split("---", 2)[1])
+                if meta.get("disable-model-invocation", False):
+                    raise ValueError(f"Internally called skill disables model invocation: {name}")
+                calls += 1
+            for link in re.findall(r"\]\(([^)]+)\)", content):
                 if re.match(r"[a-z]+:", link):
                     continue
                 path, _, anchor = link.partition("#")
-                target = document.parent / path if path else document
+                target = (document.parent / path if path else document).resolve()
                 if not target.is_file():
                     raise ValueError(f"Broken link in {document}: {link}")
+                try:
+                    relative = target.relative_to(root.resolve())
+                except ValueError:
+                    relative = None
+                if relative and relative.parts[0] in names and relative.parts[0] != entry.parent.name:
+                    raise ValueError(f"Cross-skill file link in {document}: {link}; invoke its owner")
                 if anchor:
                     headings = re.findall(r"^#+\s+(.+)$", target.read_text(), re.M)
                     if anchor not in {heading_id(h) for h in headings}:
                         raise ValueError(f"Broken heading link in {document}: {link}")
                 links += 1
-    print(f"PASS: {len(names)} skills; {links} packaged links")
+            # Catch raw source paths too. Setup's authorized configuration writes are distinct
+            # from reading another owner's internal procedures.
+            for other, internal in re.findall(
+                    r"(?:\.\./|/|`)([a-z0-9-]+)/(references/[^\s`),]+|SKILL\.md)", content):
+                if other in names and other != entry.parent.name:
+                    if entry.parent.name == "setup-workflow" and other == "workflow-configuration":
+                        continue
+                    raise ValueError(f"Cross-skill raw file path in {document}: {other}/{internal}")
+    print(f"PASS: {len(names)} skills; {links} packaged links; {calls} named skill calls")
     return names
 
 

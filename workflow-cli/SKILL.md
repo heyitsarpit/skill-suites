@@ -1,7 +1,6 @@
 ---
 name: workflow-cli
 description: Read and mechanically edit workflow Plans, Tasks, and Specs.
-disable-model-invocation: true
 metadata:
   kind: procedure
 ---

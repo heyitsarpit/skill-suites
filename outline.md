@@ -5,6 +5,12 @@ The earlier architecture below is retained as historical context, not current ro
 
 ## Current rewrite contract
 
+- Use named skills through each harness's native loading mechanism; owners select their references.
+  Supporting skills retain Codex's `allow_implicit_invocation: false` policy; keep workflow automatic.
+  Named dependency loading under that policy needs verification. Report missing loading capability.
+- setup-workflow writes installed workflow-configuration records; configuration lookup is read-only.
+  implement-task, check-task, and check-spec own independently assigned bounded methods.
+
 - Speedup, altitude, deepen, and range are standalone exploration methods. The reimagine
   playbook assigns four independent investigations and returns synthesized options to the user.
 
@@ -41,7 +47,8 @@ The earlier architecture below is retained as historical context, not current ro
   constraint, or authority decisions to the user; continue unaffected authorized work.
 - Offer a prototype with its question, estimated time, and recommendation. Build it only when chosen
   or otherwise explicitly authorized. Keep implementation design optional.
-- Inline only relevant writing and CLI advice; do not require blanket prerequisite loads. Preserve
+- Require writing for substantial prose authoring, including to-plan; scope mixed methods to their
+  writing step. Do not require it for ordinary technical findings or status. Preserve
   design-for-verification, meaningful methods, examples, checks, exceptions, schema, and invocation
   settings. Required independent checks remain independent; planned checks are not passing evidence.
 - Make surgical edits: change only passages needed for these decisions. Preserve wording and
@@ -132,7 +139,7 @@ repairs, questions, stop signals, and records; they do not take over substantive
 
 ## Phase ownership and naming
 
-Playbooks use names from [setup's routing defaults](setup-workflow/SKILL.md#agent-routing-defaults).
+Playbooks use names from workflow-configuration routing defaults.
 Each owner receives bounded inputs, permitted work, outputs, and gates. Setup defines role/model
 preferences. The coordinator binds needed phases to workers after the work is known.
 Specialist methods contain no named staffing decisions. A coordinator reads the scenario playbook
@@ -278,7 +285,7 @@ another interview or renegotiate settled choices.
 ## What setup must establish
 
 Setup writes project lint/formatter commands into the installed suite's
-[lint reference](setup-workflow/references/lint.md). It owns commands and pass conditions; other
+workflow-configuration tool records. It owns commands and pass conditions; other
 methods reference it.
 
 Setup begins with known intent or one upfront question. It configures available project tools and

@@ -1,6 +1,6 @@
 # Start using Workflow
 
-Run [setup-workflow] once, then use [workflow] and describe the result you want.
+Run `setup-workflow` once, then use `workflow` and describe the result you want.
 You do not need to learn the whole catalogue or choose a playbook.
 Here, `workflow` names the skill; in a terminal, `workflow` names the separate CLI.
 
@@ -84,12 +84,12 @@ Ask your agent:
 > Use setup-workflow for this repository. Reuse the existing stack and commands. Configure the
 > installed suite, confirm model preferences, and report missing prerequisites. Stop after setup.
 
-[setup-workflow] records project tools and model preferences in the installed
+`setup-workflow` records project tools and model preferences in the installed
 project copy. Run it again when those settings need to change, rather than before every Task.
 
-Names such as `agent:implementer` identify responsibilities, not models. Setup's
-[routing table](setup-workflow/SKILL.md#agent-routing-defaults) maps delegated responsibilities to
-models and reasoning effort. Only the roles needed by the current work should run.
+Names such as `agent:implementer` identify responsibilities, not models.
+Use the `workflow-configuration` skill for recorded models and reasoning effort. Only the
+roles needed by the current work should run.
 
 ### How to invoke a skill
 
@@ -97,11 +97,12 @@ Use your agent's supported skill invocation, or ask it to use a named skill. For
 
 > Use workflow. Help me add search to this application. Stop before coding.
 
-If the agent cannot find the skill, give it the installed `SKILL.md` path. With the shared local
-installation, the mode is at `.agents/skills/workflow/SKILL.md`.
+Use the named skill through your harness's native loading mechanism. Codex and Pi load discovered
+skill instructions by reading their entrypoints. Claude Code and OpenCode expose skill tools.
+If a required skill cannot be discovered or loaded, report that limitation.
 
-Supporting skills are configured for explicit use. Request one directly, or let Workflow load the
-relevant method. Merely installing the suite does not mean every skill runs on every request.
+Skills permit model invocation. Request one directly, or let Workflow invoke the relevant method.
+Merely installing the suite does not mean every skill runs on every request.
 
 Workflow remains active until you exit it. Describe subsequent requests normally; you need not
 repeat its name on every turn. It chooses the relevant workflow and preserves your authorization.
@@ -168,24 +169,29 @@ artifact, or Task.
 
 | Skill          | Invoke when                        | Expected boundary                |
 |----------------|------------------------------------|----------------------------------|
-| [planning]     | Settle a goal or product choices.  | Plan for review.                 |
-| [to-plan]      | Record settled understanding.      | Updated Plan.                    |
-| [to-task]      | Split agreed work into slices.     | Tasks and readiness.             |
-| [to-spec]      | Define module behavior.            | Behavioral contract and gaps.    |
-| [execute-task] | Deliver an authorized, ready Task. | Code, checks, repairs, evidence. |
+| `planning`     | Settle a goal or product choices.  | Plan for review.                 |
+| `to-plan`      | Record settled understanding.      | Updated Plan.                    |
+| `to-task`      | Split agreed work into slices.     | Tasks and readiness.             |
+| `to-spec`      | Define module behavior.            | Behavioral contract and gaps.    |
+| `execute-task` | Deliver an authorized, ready Task. | Code, checks, repairs, evidence. |
 
 Example: “Use to-plan to record the decisions we just agreed on. Preserve unrelated content.”
 Use planning to work out the answers; use to-plan to record them.
+
+For bounded assignments, `implement-task` owns the patch and self-checks; `check-task` owns
+acceptance checking; `check-spec` reviews the behavioral contract. `execute-task` composes
+implementation and acceptance. `workflow-configuration` returns recorded tools and model settings;
+`setup-workflow` changes them.
 
 ### Understand existing work
 
 | Skill           | Invoke when                                                      |
 |-----------------|------------------------------------------------------------------|
-| [how]           | You want the mechanism, architecture, or runtime flow explained. |
-| [why]           | You want evidenced reasons for an existing decision.             |
-| [teach]         | You want a paced explanation of a subsystem or change.           |
-| [recall]        | You need to recover current context before resuming.             |
-| [restate-goals] | You want a short understanding check before proceeding.          |
+| `how`           | You want the mechanism, architecture, or runtime flow explained. |
+| `why`           | You want evidenced reasons for an existing decision.             |
+| `teach`         | You want a paced explanation of a subsystem or change.           |
+| `recall`        | You need to recover current context before resuming.             |
+| `restate-goals` | You want a short understanding check before proceeding.          |
 
 Example: “Use why to explain this caching decision from code, records, and history. Read-only.”
 
@@ -193,10 +199,10 @@ Example: “Use why to explain this caching decision from code, records, and his
 
 | Skill                  | Invoke when                                                                  |
 |------------------------|------------------------------------------------------------------------------|
-| [change-impact]        | You need to locate a change, reuse existing code, or assess downstream risk. |
-| [diagnose]             | A failure or supplied trace needs causal investigation.                      |
-| [review]               | A diff needs independent findings against intent and contracts.              |
-| [runtime-verification] | You need evidence through the real CLI, UI, service, or library.             |
+| `change-impact`        | You need to locate a change, reuse existing code, or assess downstream risk. |
+| `diagnose`             | A failure or supplied trace needs causal investigation.                      |
+| `review`               | A diff needs independent findings against intent and contracts.              |
+| `runtime-verification` | You need evidence through the real CLI, UI, service, or library.             |
 
 Example: “Use runtime-verification to check this flow. Report observations; do not repair it.”
 
@@ -207,11 +213,11 @@ authorize repair, and a review alone does not authorize merging.
 
 | Skill                 | Invoke when                                                                     |
 |-----------------------|---------------------------------------------------------------------------------|
-| [to-design]           | A consequential algorithm, state owner, or boundary needs a proposal or review. |
-| [prototype]           | A bounded experiment can settle an uncertain technical or interaction choice.   |
-| [optimize-software]   | You need to find costs and make a bounded performance improvement.              |
-| [hillclimb]           | You want repeated tuning toward an agreed measurable target and budget.         |
-| [benchmark-checklist] | You need to judge whether a performance comparison is trustworthy.              |
+| `to-design`           | A consequential algorithm, state owner, or boundary needs a proposal or review. |
+| `prototype`           | A bounded experiment can settle an uncertain technical or interaction choice.   |
+| `optimize-software`   | You need to find costs and make a bounded performance improvement.              |
+| `hillclimb`           | You want repeated tuning toward an agreed measurable target and budget.         |
+| `benchmark-checklist` | You need to judge whether a performance comparison is trustworthy.              |
 
 Example: “Use optimize-software to investigate this slow operation. Propose changes before editing.”
 Design is optional when the existing shape is adequate. A proposed prototype should include its
@@ -221,11 +227,11 @@ question, time estimate, and recommendation before you choose to build it.
 
 | Skill          | Invoke when                                 | Avoid using it for     |
 |----------------|---------------------------------------------|------------------------|
-| [orchestrate]  | Coordinate prepared, independent work.      | Small Tasks.           |
-| [arena]        | Compare and combine independent candidates. | Routine attempts.      |
-| [eval]         | Compare skill or prompt behavior in trials. | Code review.           |
-| [reflect]      | Propose lessons from meaningful work.       | Automatic skill edits. |
-| [issue-intake] | Intake from a named source and tracker.     | Unsolicited intake.    |
+| `orchestrate`  | Coordinate prepared, independent work.      | Small Tasks.           |
+| `arena`        | Compare and combine independent candidates. | Routine attempts.      |
+| `eval`         | Compare skill or prompt behavior in trials. | Code review.           |
+| `reflect`      | Propose lessons from meaningful work.       | Automatic skill edits. |
+| `issue-intake` | Intake from a named source and tracker.     | Unsolicited intake.    |
 
 Arena produces and combines candidate artifacts. Eval assesses the guidance driving agent behavior.
 Both need bounded work and consume more agent runs than one direct attempt.
@@ -236,16 +242,16 @@ You can invoke these directly, but usually the relevant method loads them when n
 
 | Skill                    | Useful direct request                                                 |
 |--------------------------|-----------------------------------------------------------------------|
-| [code-correctness]       | Review states, ownership, failure handling, or algorithm correctness. |
-| [code-composition]       | Review module boundaries, protocols, or dependency contracts.         |
-| [design-for-performance] | Assess workloads, costs, and resource budgets.                        |
-| [derive-guidance]        | Derive a reusable mental model from a demonstrated lesson.            |
-| [workflow-cli]           | Read or mechanically edit workflow records using supported syntax.    |
+| `code-correctness`       | Review states, ownership, failure handling, or algorithm correctness. |
+| `code-composition`       | Review module boundaries, protocols, or dependency contracts.         |
+| `design-for-performance` | Assess workloads, costs, and resource budgets.                        |
+| `derive-guidance`        | Derive a reusable mental model from a demonstrated lesson.            |
+| `workflow-cli`           | Read or mechanically edit workflow records using supported syntax.    |
 
 Correctness and composition procedures address implementation design. They are not mandatory
 preplanning stages or extra sections to insert into behavioral Specs.
 
-[automate-me] captures explicit personal working preferences in a mode skill.
+`automate-me` captures explicit personal working preferences in a mode skill.
 Despite its name, it does not mean “autonomously execute this project.”
 
 ## 5. Leave principles and policies in the background
@@ -255,11 +261,11 @@ Explicitly request one when you want that particular lens applied.
 
 | Guidance                                                  | What it contributes                      |
 |-----------------------------------------------------------|------------------------------------------|
-| [design-for-verification], [testing-policy]               | Guarantees and meaningful checks.        |
-| [fix-root-causes], [attack-the-premise]                   | Causal repair and premise reassessment.  |
-| [work-reduction], [explain-the-number], [build-the-lever] | Work, measurement, and tools.            |
-| [keep-intent-aligned], [coordination-policy]              | Consistent commitments and bounded work. |
-| [writing], [encode-lessons-in-structure]                  | Clear prose and durable enforcement.     |
+| `design-for-verification`, `testing-policy`               | Guarantees and meaningful checks.        |
+| `fix-root-causes`, `attack-the-premise`                   | Causal repair and premise reassessment.  |
+| `work-reduction`, `explain-the-number`, `build-the-lever` | Work, measurement, and tools.            |
+| `keep-intent-aligned`, `coordination-policy`              | Consistent commitments and bounded work. |
+| `writing`, `encode-lessons-in-structure`                  | Clear prose and durable enforcement.     |
 
 A principle may change how the agent works without producing another file, meeting, or approval.
 Do not run the entire catalogue in sequence. Ask for the outcome and endpoint you need.
@@ -283,49 +289,5 @@ Changed agreed behavior needs your agreement; routine recipe maintenance does no
 
 For a missing skill, inspect installation and invocation. For missing capabilities or changed model
 preferences, rerun focused setup. For unclear scope, use restate-goals or planning. For inherited
-work, start with recall. See [Workflow's playbooks](workflow/SKILL.md#playbooks) for the
+work, start with recall. See `Workflow's playbooks` for the
 full workflow catalogue; those playbooks are selected by the mode, not separate skills to memorize.
-
-[arena]: arena/SKILL.md
-[attack-the-premise]: attack-the-premise/SKILL.md
-[automate-me]: automate-me/SKILL.md
-[benchmark-checklist]: benchmark-checklist/SKILL.md
-[build-the-lever]: build-the-lever/SKILL.md
-[change-impact]: change-impact/SKILL.md
-[code-composition]: code-composition/SKILL.md
-[code-correctness]: code-correctness/SKILL.md
-[coordination-policy]: coordination-policy/SKILL.md
-[derive-guidance]: derive-guidance/SKILL.md
-[design-for-performance]: design-for-performance/SKILL.md
-[design-for-verification]: design-for-verification/SKILL.md
-[diagnose]: diagnose/SKILL.md
-[encode-lessons-in-structure]: encode-lessons-in-structure/SKILL.md
-[eval]: eval/SKILL.md
-[execute-task]: execute-task/SKILL.md
-[explain-the-number]: explain-the-number/SKILL.md
-[fix-root-causes]: fix-root-causes/SKILL.md
-[hillclimb]: hillclimb/SKILL.md
-[how]: how/SKILL.md
-[issue-intake]: issue-intake/SKILL.md
-[keep-intent-aligned]: keep-intent-aligned/SKILL.md
-[optimize-software]: optimize-software/SKILL.md
-[orchestrate]: orchestrate/SKILL.md
-[planning]: planning/SKILL.md
-[prototype]: prototype/SKILL.md
-[recall]: recall/SKILL.md
-[reflect]: reflect/SKILL.md
-[restate-goals]: restate-goals/SKILL.md
-[review]: review/SKILL.md
-[runtime-verification]: runtime-verification/SKILL.md
-[setup-workflow]: setup-workflow/SKILL.md
-[teach]: teach/SKILL.md
-[testing-policy]: testing-policy/SKILL.md
-[to-design]: to-design/SKILL.md
-[to-plan]: to-plan/SKILL.md
-[to-spec]: to-spec/SKILL.md
-[to-task]: to-task/SKILL.md
-[why]: why/SKILL.md
-[work-reduction]: work-reduction/SKILL.md
-[workflow-cli]: workflow-cli/SKILL.md
-[writing]: writing/SKILL.md
-[workflow]: workflow/SKILL.md
