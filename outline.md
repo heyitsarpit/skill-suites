@@ -17,7 +17,8 @@ The earlier architecture below is retained as historical context, not current ro
 - `deepen` strengthens a task's methods and evidence.
   It returns a rewritten prompt. Planning, to-design, optimize-software, and design-for-performance
   reference it conditionally at technical decision points.
-- Preparation normally proceeds Plan -> Tasks -> module behavioral Specs -> execution. Return each
+- Feature preparation proceeds approved Plan -> module design -> Tasks -> readiness -> execution.
+  Standalone task drafting may precede module design. Return each
   preparation result and a recommended next action to the user. Honor explicit combined grants.
   Plans require user approval before dependent work; Task creation needs no approval. For large
   behavioral changes, identify whether Spec approval is needed before affected implementation.
@@ -35,8 +36,9 @@ The earlier architecture below is retained as historical context, not current ro
   Specs allow both top-level and owner Invariants, with unique IDs across both placements.
   Results belong in Tasks.
 - Specs contain requirements, invariants, tests, provenance, coverage, and unresolved obligations.
-  Algorithms, representations, composition, and realization belong in code or an optional design
-  proposal. Existing project implementation sections are not migrated by this rewrite.
+  to-spec owns behavioral sections; to-design records consequential implementation choices in the
+  same Spec. Module design combines them through behavior, design, reconciliation, and review.
+  Routine implementation details stay in code.
 - Individual skills are standalone methods and principles. Remove external playbook, conversation
   relay, and assigned record-writer machinery. Keep technical ownership and intrinsic independent
   judging, review, and repair steps. Links to useful skills remain allowed.

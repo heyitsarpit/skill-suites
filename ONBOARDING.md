@@ -125,7 +125,8 @@ One Task can affect multiple Specs; one Spec can support multiple Tasks.
 
 Plans live in `workflow/plans/`; Tasks live in `workflow/tasks/`. Specs follow project placement.
 The CLI maintains `workflow/spec.index`, with paths relative to the project root.
-Implementation algorithms and code composition belong in code or an optional design proposal.
+Specs hold behavioral contracts and consequential implementation design, including internal Invariants.
+Routine implementation details stay in code.
 
 ## 3. Take one small feature through the flow
 
@@ -134,12 +135,12 @@ Choose one consumer path you can exercise. Use these as separate conversation tu
 1. **Develop a Plan.**
    > Use workflow to plan adding search. Investigate the application and clarify product
    > choices. Define Verification targets. Stop before coding.
-2. **Approve the Plan and prepare Tasks.**
-   > I approve the Plan. Convert it into bounded Tasks with acceptance checks and real dependencies.
-   > Include work for any missing verification tools. Stop after recording the Tasks.
-3. **Prepare module Specs.**
-   > Record the required module Requirements, Invariants, and test obligations. Reuse existing
-   > contracts and refine the Tasks. Flag any large behavioral change needing my approval.
+2. **Approve the Plan and design the modules.**
+   > I approve the Plan. Establish module Requirements, Invariants, and test obligations, then plan
+   > the implementation. Record both in cohesive Specs. Flag changes needing my approval.
+3. **Prepare Tasks.**
+   > Convert the Plan and module designs into bounded Tasks with acceptance checks and dependencies.
+   > Include work for missing verification tools. Report readiness and stop before coding.
 4. **Authorize execution.**
    > Execute the first ready Task. Continue through implementation, required review, repairs, and
    > Verification. Record the evidence. Do not commit or publish.
@@ -147,7 +148,7 @@ Choose one consumer path you can exercise. Use these as separate conversation tu
    > Show which acceptance checks passed, what remains unverified, and the next ready Task.
 
 Task creation needs no approval. You can combine steps 2 and 3 after approving the Plan:
-“Prepare Tasks and the required module Specs.” The agent should honor that combined request.
+“Design the affected modules and prepare Tasks.” The agent should honor that combined request.
 
 Plans require approval before dependent work. Large behavioral Spec changes may need approval;
 preserve any gate you agree on. Execution needs authorization. Checks and repairs continue within
