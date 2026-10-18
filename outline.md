@@ -8,6 +8,8 @@ The earlier architecture below is retained as historical context, not current ro
 - Use named skills through each harness's native loading mechanism; owners select their references.
   Supporting skills retain Codex's `allow_implicit_invocation: false` policy; keep workflow automatic.
   Named dependency loading under that policy needs verification. Report missing loading capability.
+- Applicable skill dependencies remain locally owned and required within the assigned phase.
+  Review applicability as well as application; use coordination-policy for composition boundaries.
 - setup-workflow writes installed workflow-configuration records; configuration lookup is read-only.
   implement-task, check-task, and check-spec own independently assigned bounded methods.
 
