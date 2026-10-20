@@ -32,23 +32,24 @@ Browse [all 24 playbooks](ONBOARDING.md#all-playbooks), grouped by purpose.
 Run from your test project's root. Node.js and npm are required.
 
 ```sh
-npx skills@1.7.2 add /Users/arpit/Developer/workflow/skills --skill '*' --agent codex claude-code
+npx skills@1.7.2 add /Users/arpit/Developer/workflow/skills/suites/workflow --skill '*' --agent codex claude-code
 ```
 
 Replace the source path when your checkout is elsewhere. Remove an agent name to target only one.
-Install all skills together: their references depend on sibling directories.
+Install the complete Workflow suite. Other suites have separate installation commands in the
+[repository guide](../../README.md).
 
 ## Install from GitHub
 
 ```sh
-npx skills@1.7.2 add heyitsarpit/workflow --skill '*' --agent codex claude-code
+npx skills@1.7.2 add https://github.com/heyitsarpit/workflow/tree/main/suites/workflow --skill '*' --agent codex claude-code
 ```
 
 This installs the published repository revision. Local unpublished edits require the local command.
 
 The installer keeps the editable suite in `.agents/skills/` for Codex and links Claude Code's
 `.claude/skills/` to it. Setup changes stay within this project and are shared by both agents.
-Root `AGENTS.md`, `outline.md`, and development scripts are not installed.
+Repository guidance, suite documentation, and development scripts are not installed.
 
 ## Set up and start
 
@@ -72,13 +73,15 @@ Do not combine an editable install with a plugin installation of the same suite.
 
 ## Validate before shipping
 
+Run from the repository root.
+
 ```sh
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements-dev.txt
 .venv/bin/python scripts/check-install.py
 ```
 
-The check installs all skills into a temporary project, validates metadata and packaged links,
+The check installs each suite into a temporary project, validates Workflow metadata and links,
 and proves both agents share an editable lint reference without modifying the source checkout.
 CI runs the same check. This checks installation, not agent execution; run real workflow trials
 before claiming autonomous behavior.

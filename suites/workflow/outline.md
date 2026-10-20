@@ -1,9 +1,14 @@
 # Suite architecture and authoring outline
 
-Status: current direction, 2026-10-16. Follow [AGENTS.md](AGENTS.md) for suite edits.
+Status: current direction, 2026-10-16. Follow [AGENTS.md](../../AGENTS.md) for suite edits.
 The earlier architecture below is retained as historical context, not current role requirements.
 
 ## Current rewrite contract
+
+- Source skills live under `suites/workflow/` in the original Git repository.
+  `suites/effect/` and `suites/engineering/` contain separately installable specialist copies.
+  `archived/` is excluded by installing only selected suite directories.
+  Installed skill names and the flat agent directory layout stay unchanged.
 
 - Use named skills through each harness's native loading mechanism; owners select their references.
   Supporting skills retain Codex's `allow_implicit_invocation: false` policy; keep workflow automatic.

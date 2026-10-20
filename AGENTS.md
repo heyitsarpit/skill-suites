@@ -2,6 +2,9 @@
 
 ## Skill classification
 
+Workflow-specific classification and invocation policies apply to `suites/workflow/`.
+Copied specialist skills retain their source metadata and policies.
+
 - Set `metadata.kind` to `principle`, `procedure`, or `policy` in each skill's frontmatter.
 - Principles guide judgment across phases. Procedures describe a bounded method or workflow.
 - Policies define working standards and constraints. Apply them on relevant surfaces.
@@ -31,7 +34,7 @@ Use focused skill invocations where they improve the method. Do not require a pr
 
 ## Architecture
 
-Read [outline.md](outline.md) before suite changes.
+Read [outline.md](suites/workflow/outline.md) before Workflow suite changes.
 Use the `coordination-policy` skill for routing and delegation.
 Write for the assigned reader; keep discovery upstream and operational invariants local.
 Obvious top-level conversational skills need no role declaration or artificial hierarchy.

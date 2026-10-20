@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Install the suite in a temporary project and check both agent layouts."""
+"""Install each suite separately and together, checking both agent layouts."""
 import argparse
 import hashlib
 import importlib.util
@@ -9,10 +9,46 @@ import subprocess
 import tempfile
 from pathlib import Path
 
-SUITE = Path(__file__).resolve().parents[1]
-module = importlib.util.spec_from_file_location("suite_validation", SUITE / "scripts/validate-suite.py")
+REPOSITORY = Path(__file__).resolve().parents[1]
+SUITE = REPOSITORY / "suites/workflow"
+module = importlib.util.spec_from_file_location("suite_validation", REPOSITORY / "scripts/validate-suite.py")
 validation = importlib.util.module_from_spec(module)
 module.loader.exec_module(validation)
+
+
+def install_suite(source, project, version):
+    command = ["npx", "--yes", f"skills@{version}", "add", str(source),
+               "--skill", "*", "--agent", "codex", "claude-code", "--yes"]
+    result = subprocess.run(command, cwd=project, capture_output=True, text=True)
+    if result.returncode:
+        raise RuntimeError(result.stdout + result.stderr)
+
+
+def check_installed_files(project, sources):
+    entries = [entry for source in sources for entry in source.glob("*/SKILL.md")]
+    expected = {entry.parent.name for entry in entries}
+    if len(expected) != len(entries):
+        raise ValueError("Duplicate skill names across selected suites")
+    for agent in (".agents", ".claude"):
+        installed = project / agent / "skills"
+        actual = {entry.parent.name for entry in installed.glob("*/SKILL.md")}
+        if actual != expected:
+            raise ValueError(f"Incorrect suite selection for {agent}: {actual ^ expected}")
+        for entry in entries:
+            source = entry.parent
+            target = installed / source.name
+            source_files = {p.relative_to(source) for p in source.rglob("*") if p.is_file()}
+            target_files = {p.relative_to(target) for p in target.rglob("*") if p.is_file()}
+            if source_files != target_files:
+                raise ValueError(f"Installed file inventory differs: {target}")
+            for relative in source_files:
+                if (source / relative).read_bytes() != (target / relative).read_bytes():
+                    raise ValueError(f"Installed content differs: {target / relative}")
+                if (project / ".agents/skills" / source.name / relative).resolve() != (
+                        project / ".claude/skills" / source.name / relative).resolve():
+                    raise ValueError(f"Agents do not share installed file: {relative}")
+        if any(path.name not in expected for path in installed.iterdir()):
+            raise ValueError(f"Non-skill source material installed: {installed}")
 
 
 def check_workflow(project):
@@ -63,11 +99,8 @@ def check_install(version, require_workflow=False):
     source_hash = hashlib.sha256(source_lint.read_bytes()).hexdigest()
     with tempfile.TemporaryDirectory(prefix="workflow-install-") as folder:
         project = Path(folder)
-        command = ["npx", "--yes", f"skills@{version}", "add", str(SUITE),
-                   "--skill", "*", "--agent", "codex", "claude-code", "--yes"]
-        result = subprocess.run(command, cwd=project, capture_output=True, text=True)
-        if result.returncode:
-            raise RuntimeError(result.stdout + result.stderr)
+        install_suite(SUITE, project, version)
+        check_installed_files(project, [SUITE])
         for agent in (".agents", ".claude"):
             installed = project / agent / "skills"
             if validation.validate(installed) != expected:
@@ -88,6 +121,20 @@ def check_install(version, require_workflow=False):
             check_workflow(project)
         else:
             print("SKIP: workflow integration; install the CLI and use --require-workflow")
+    specialists = sorted(p for p in (REPOSITORY / "suites").iterdir()
+                         if p.is_dir() and p != SUITE)
+    for source in specialists:
+        with tempfile.TemporaryDirectory(prefix=f"{source.name}-install-") as folder:
+            project = Path(folder)
+            install_suite(source, project, version)
+            check_installed_files(project, [source])
+        print(f"PASS: isolated {source.name} suite; exact files; no other suites or archives")
+    with tempfile.TemporaryDirectory(prefix="combined-skills-install-") as folder:
+        project = Path(folder)
+        for source in [SUITE, *specialists]:
+            install_suite(source, project, version)
+        check_installed_files(project, [SUITE, *specialists])
+        print("PASS: combined suites; exact files; shared agent copies; no archive installed")
     print(f"PASS: skills@{version}; Codex + Claude; shared editable config; source unchanged")
 
 
