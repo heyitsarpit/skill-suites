@@ -35,10 +35,60 @@ Source: [Effect v4 `Schema` API](https://www.effect.website/docs/v4/api/effect/S
 27. [Schema.Struct.mapFields](#schemastructmapfields)
 28. [Schema.withDecodingDefaultKey](#schemawithdecodingdefaultkey)
 29. [Schema.withConstructorDefault](#schemawithconstructordefault)
+30. [Schema.fromJsonString](#schemafromjsonstring)
+31. [Schema.toCodecJson](#schematocodecjson)
 
 ### Additional known APIs (not expanded)
 
 `Constraint`, `Top`, `Codec`, `Decoder`, `Encoder`, `SchemaError`, `declareConstructor`, `declare`, `revealBottom`, `annotate`, `annotateEncoded`, `annotateKey`, `revealCodec`, `toStandardSchemaV1`, `toStandardJSONSchemaV1`, `is`, `asserts`, `decodeEffect`, `decodeExit`, `decodeUnknownExit`, `decodeOption`, `decodeUnknownOption`, `decodeResult`, `decodeUnknownResult`, `decodePromise`, `decodeUnknownPromise`, `decodeSync`, `encodeUnknownEffect`, `encodeUnknownExit`, `encodeExit`, `encodeOption`, `encodeUnknownOption`, `encodeResult`, `encodeUnknownResult`, `encodePromise`, `encodeUnknownPromise`, `encodeUnknownSync`, `encodeSync`, `make`, `asClass`, `isSchema`, `optionalKey`, `requiredKey`, `required`, `mutableKey`, `readonlyKey`, `toType`, `toEncoded`, `flip`, `TemplateLiteral`, `Enum`, `Literals`, `Unknown`, `Never`, `Null`, `Undefined`, `Boolean`, `BigInt`, `Array`, `NonEmptyArray`, `ArrayEnsure`, `TupleWithRest`, `TaggedStruct`, `toTaggedUnion`, `Date`, `DateFromMillis`, `DateValid`, `NumberFromString`, `StringFromBase64`, `StringFromHex`, `URL`, `Duration`, `DateTimeUtc`, `DateTimeZoned`
+
+## Encoding and decoding practices
+
+These practices were checked against lint-bomb's pinned Effect 4.0.5 source.
+The [getting-started recipe](/Users/arpit/Developer/flow-state/codebases/effect-website/apps/web/src/content/docs/v4/schema/getting-started.mdx)
+and [transformations recipe](/Users/arpit/Developer/flow-state/codebases/effect-website/apps/web/src/content/docs/v4/schema/transformations.mdx)
+provide examples. Installed declarations remain the authority when reference versions disagree.
+
+- Declare each codec once. Derive only the parsers consumers need and reuse them at boundaries.
+  Add wrappers only for behavior such as domain error translation.
+- Preserve inferred codec types. `Schema.Schema<T>` retains only the type-side view;
+  use `Schema.Codec<T, E, RD, RE>` when an annotation must preserve both directions and services.
+- Decode `unknown` with `decodeUnknownEffect`; use `decodeEffect` for typed encoded input.
+  Encode typed domain values with `encodeEffect`. Typed variants still validate at runtime.
+- Keep transformations in the schema. Encoding validates and runs the reverse transformation;
+  it can fail. Decoding and encoding have separate service requirements.
+- Use existing schema-aware HTTP and storage integrations before adding manual parsing layers.
+
+### Execution and failure policy
+
+| Need | Parser family |
+| --- | --- |
+| Effect composition, asynchronous work, or required services | Effect |
+| Synchronous validation with failure details as data | Result |
+| Synchronous success/absence without validation details | Option |
+| Promise-based host boundary | Promise |
+| Synchronous boundary where invalid input should throw | Sync |
+
+Exit adapters retain the full outcome. Synchronous adapters cannot successfully run async work.
+Result and Option adapters handle schema mismatches.
+Defects and other failure causes can still throw.
+Schema Effect adapters use `SchemaError`; lower-level SchemaParser adapters expose `SchemaIssue.Issue`.
+Preserve structured issues until presentation or meaningful domain error translation.
+
+### Construction and boundary policies
+
+Constructors `.make` and `.makeEffect` consume constructor input and apply type-side validation.
+They do not replace encoded-input decoding. `.make` throws; `.makeEffect` exposes `SchemaIssue.Issue`.
+Constructor defaults do not establish decoding defaults. `toType` discards the encoding path;
+use it to validate decoded representations without replaying wire transformations.
+
+Choose excess-property policy explicitly: default parsing strips unknown keys; `"error"` rejects them.
+Choose `errors: "all"` when callers need multiple available issues. Keep checks enabled for admission.
+
+Test both supported directions. Domain round trips should preserve the codec's intended equivalence.
+Wire round trips may normalize defaults, absence, formatting, or other representations.
+Do not require byte-identical JSON unless the protocol explicitly guarantees it.
+Preserve distinct omission and null meanings before converting them into a shared `None`.
 
 ### [Schema.Schema](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schema.ts:825)
 
@@ -145,7 +195,7 @@ Decodes unknown input into an `Effect` that fails with `SchemaError` when valida
 import { Effect, Schema } from "effect";
 
 const decode = Schema.decodeUnknownEffect(Schema.Number);
-const program = decode("42").pipe(Effect.catchAll(() => Effect.succeed(0)));
+const program = decode("42").pipe(Effect.catchTag("SchemaError", () => Effect.succeed(0)));
 ```
 
 Decode at an external boundary, then keep the rest of the workflow typed instead
@@ -157,8 +207,10 @@ const Request = Schema.Struct({
   limit: Schema.NumberFromString,
 });
 
+const decodeRequest = Schema.decodeUnknownEffect(Request);
+
 const handle = (input: unknown) =>
-  Schema.decodeUnknownEffect(Request)(input).pipe(
+  decodeRequest(input).pipe(
     Effect.map(({ userId, limit }) => `load ${limit} items for ${userId}`),
   );
 ```
@@ -389,3 +441,59 @@ const RetryConstruction = Schema.Struct({
   attempts: Schema.Int.pipe(Schema.withConstructorDefault(Effect.succeed(3))),
 });
 ```
+
+### [Schema.fromJsonString](/Users/arpit/Developer/workflow/lint-bomb/node_modules/effect/src/Schema.ts:9828)
+
+```ts
+function fromJsonString<S extends Schema.Constraint>(
+  schema: S,
+  options?: {
+    readonly reviver?: Parameters<typeof JSON.parse>[1] | undefined;
+    readonly replacer?: SchemaGetter.JsonReplacer | undefined;
+    readonly space?: Parameters<typeof JSON.stringify>[2] | undefined;
+  },
+): Schema.fromJsonString<S>;
+```
+
+Decodes JSON text, then decodes the parsed value with the supplied schema.
+Encoding first encodes the domain value, then stringifies the encoded representation.
+Syntax errors and payload mismatches remain in the parser's schema failure channel.
+This wrapper does not itself derive JSON representations for arbitrary domain types.
+
+```ts
+const Request = Schema.Struct({ id: Schema.NonEmptyString });
+const RequestFromJson = Schema.fromJsonString(Request);
+const decode = Schema.decodeEffect(RequestFromJson);
+const encode = Schema.encodeEffect(RequestFromJson);
+
+const request = decode('{"id":"r1"}'); // Effect<{ readonly id: string }, SchemaError>
+const json = encode({ id: "r1" });     // Effect<string, SchemaError>
+```
+
+Keep the codec private if consumers only need its parser functions.
+Omit the encoder when the module only reads JSON; omit the decoder when it only writes JSON.
+
+### [Schema.toCodecJson](/Users/arpit/Developer/workflow/lint-bomb/node_modules/effect/src/Schema.ts:17103)
+
+```ts
+const toCodecJson: <S extends Schema.Constraint>(schema: S) => Schema.toCodecJson<S>;
+```
+
+Derives a codec with `Json` as its encoded form and the original schema's decoded type.
+Derivation follows serialization annotations.
+It preserves explicit encodings and service requirements.
+Derivation builds a codec; the chosen parser executes transformations and handles failure.
+Custom declarations without serialization annotations fall back to a Json encoded schema.
+That fallback does not invent conversions; non-JSON declaration values may still fail.
+
+```ts
+const BigIntFromJson = Schema.fromJsonString(Schema.toCodecJson(Schema.BigInt));
+const decode = Schema.decodeEffect(BigIntFromJson);
+const encode = Schema.encodeEffect(BigIntFromJson);
+
+const json = encode(123n);        // succeeds with JSON text '"123"'
+const value = decode('"123"');    // succeeds with 123n
+```
+
+Use `toCodecJson` for canonical JSON-compatible values; add `fromJsonString` for JSON text.
+Do not add canonical derivation when an existing explicit wire codec already defines the protocol.
