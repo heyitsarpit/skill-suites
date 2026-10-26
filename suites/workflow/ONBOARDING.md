@@ -92,7 +92,7 @@ These shape how every skill works. You rarely call them directly.
 - **Principles:** `principle-design-for-verification`, `principle-claim-only-what-you-checked`,
   `principle-design-for-performance`, `principle-fix-root-causes`,
   `principle-explain-measurements`, `principle-enforce-with-structure`,
-  `principle-make-work-rerunnable`.
+  `principle-make-work-rerunnable`, `principle-truth-is-a-compilation-target`.
 - **Policies:** `policy-code-composition`, `policy-code-correctness`, `policy-testing`,
   `policy-writing`, `policy-records`, `policy-delegation`, `policy-authority`.
 

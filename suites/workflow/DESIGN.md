@@ -60,7 +60,7 @@ not by this split.
 |---|---|
 | Router | `workflow` |
 | Playbooks | `playbook-plan`, `playbook-specify`, `playbook-build`, `playbook-fix`, `playbook-performance`, `playbook-reimagine`, `playbook-understand`, `playbook-ship`, `playbook-improve-skills` |
-| Principles | `principle-design-for-verification`, `principle-claim-only-what-you-checked`, `principle-design-for-performance`, `principle-fix-root-causes`, `principle-explain-measurements`, `principle-enforce-with-structure`, `principle-make-work-rerunnable` |
+| Principles | `principle-design-for-verification`, `principle-claim-only-what-you-checked`, `principle-design-for-performance`, `principle-fix-root-causes`, `principle-explain-measurements`, `principle-enforce-with-structure`, `principle-make-work-rerunnable`, `principle-truth-is-a-compilation-target` |
 | Policies | `policy-code-composition`, `policy-code-correctness`, `policy-testing`, `policy-writing`, `policy-records`, `policy-delegation`, `policy-authority` |
 | Plan and specify | `interview`, `to-plan`, `to-task`, `to-spec`, `to-design`, `change-impact`, `prototype` |
 | Build and check | `execute-task`, `check-task`, `check-spec`, `check-runtime`, `check-benchmark`, `review` |
