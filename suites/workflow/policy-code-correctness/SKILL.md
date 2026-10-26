@@ -17,6 +17,18 @@ that preserve invariants, and define the rules governing shared state. Use `to-d
 an optional implementation proposal or review.
 Use `to-spec` for behavioral contracts and `to-design` for recorded implementation design.
 
+**In short:**
+
+- Every invariant has one owner, and state that must change together lives under that owner.
+- Validate input before transforming it, so the work after validation can trust it.
+- Choose algorithms that keep the invariants true at every step, including failure and retry.
+- Prefer enforcement that makes a violation impossible (types, ownership, construction) over
+  checks that catch it later.
+- Attack the design with violating states and orders of events before trusting it.
+- Derive the tests from the invariants, not from the code you wrote.
+
+The sections below explain each rule with examples.
+
 - **Invariant:** a property that must hold at the states or observation points the contract names.
 - **Owner:** the authority responsible for preserving an invariant or managing a resource lifetime.
 - **Contract:** accepted inputs, required facts, results, failures, and state/lifetime obligations.

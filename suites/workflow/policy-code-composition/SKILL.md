@@ -16,6 +16,20 @@ Decide how functions, classes, and modules are built from coherent parts.
 Start from existing boundaries and established contracts. Prefer reuse or extension before new code.
 Composition is recursive: each part may itself be composed under the same rules.
 
+**In short:**
+
+- Split the system by concerns, and give each concern one boundary with a public contract.
+- Check validity at the earliest boundary that can, and carry the result inward as a protocol
+  value, so no one downstream has to check again ("parse, don't validate").
+- A composite exposes its whole contract (input, result, failures, dependencies), so the level
+  above can use it as one boundary.
+- Boundaries hide *how*; the caller keeps the *policy*: ordering, branching, retries.
+- Each fact lives in exactly one place. Share protocols freely; never leak encodings or storage.
+- Make a separate reusable boundary only when it is reused, enforces a guarantee, can be verified
+  on its own, or seals off knowledge. Repeated lines alone are not a reason.
+
+The sections below explain each rule with examples.
+
 - **Concern:** a conceptual responsibility used to decompose the system before choosing code.
 - **Boundary:** a function, class, or module implementing a concern through a public contract.
 - **Protocol:** a data shape with agreed meaning and declared facts, shared across boundaries.
