@@ -32,11 +32,11 @@ it is one run. Skip the rest unless it looks wrong. A choice between options is 
 
 ## The questions
 
-1. **Why not double?** Ask why the number is not twice as good, and name the limiter. Profile in a separate run you do not report as timing:
-   profilers and tracers slow the work down. Use available CPU, I/O, allocation, or runtime tools
-   and map the hot spot to source. Watch the load generator too. If it saturates first, you measured
-   the load generator. If a change did not move the number, find the limiter before calling the
-   change useless.
+1. **Why not double?** Ask why the number is not twice as good, and name the limiter. Profile in a
+   separate run you do not report as timing: profilers and tracers slow the work down. Use available
+   CPU, I/O, allocation, or runtime tools and map the hot spot to source. Watch the load generator
+   too. If it saturates first, you measured the load generator. If a change did not move the number,
+   find the limiter before calling the change useless.
 2. **Was it tuned?** Run every side the way production runs it: release builds, flags, environment,
    batching, transactions, connection pools, warm or cold caches, versions, and data. Defaults are
    fine when production really runs on them; but if one side runs on defaults that production would

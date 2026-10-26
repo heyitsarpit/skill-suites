@@ -18,19 +18,20 @@ metadata:
 
 Use this to verify behavior through the real UI, CLI, service, or library interface: you run the
 interface a user actually touches, assert the result, and report only what the run proved. A
-*recipe* is the documented way to run a check; a *driver* is the script or harness that runs it. Reuse the project's existing checks and recipes where you can. Do not create Plans,
-Specs, Tasks, or skills just to run a check.
+*recipe* is the documented way to run a check; a *driver* is the script or harness that runs it.
+Reuse the project's existing checks and recipes where you can. Do not create Plans, Specs, Tasks, or
+skills just to run a check.
 
 ## Steps
 
 1. **Decide what you will cover.** Read the request, the Task's acceptance, the relevant Plan
    Verification targets, and the Spec's Requirements and Invariants, and derive your checks from
-   those, not from whatever tests happen to exist. Read the project's run docs, setup commands,
-   and recipes, and record the actual paths of the input files you will use. List the entry points, the actions,
-   the expected results, and the prerequisites. Keep ordinary checks to the affected behavior and
-   declare any broader audit explicitly. For an audit, also read the feature index and the relevant
-   source to find missing or stale recipes; a whole-index audit covers every indexed feature, and a
-   targeted one names what it leaves out.
+   those, not from whatever tests happen to exist. Read the project's run docs, setup commands, and
+   recipes, and record the actual paths of the input files you will use. List the entry points, the
+   actions, the expected results, and the prerequisites. Keep ordinary checks to the affected
+   behavior and declare any broader audit explicitly. For an audit, also read the feature index and
+   the relevant source to find missing or stale recipes; a whole-index audit covers every indexed
+   feature, and a targeted one names what it leaves out.
 
 2. **Make sure each path can really run.** Name scratch directories you own for test state and
    captured evidence. Run the documented setup against test resources you own, and confirm what
@@ -45,7 +46,8 @@ Specs, Tasks, or skills just to run a check.
    observe, including side effects, with what you expected. Read state back to prove it persisted.
    Save the actions and the resulting state in your evidence directory, and note anything a dry-run
    mode skips. Mark a path passed only after its assertions succeed. Before claiming a pass, compare
-   what you covered with the target scope, and keep any partial coverage explicit. Never swap a blocked path for an easier journey.
+   what you covered with the target scope, and keep any partial coverage explicit. Never swap a
+   blocked path for an easier journey.
 
 4. **Classify what went wrong, then rerun.**
 

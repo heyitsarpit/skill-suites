@@ -37,17 +37,18 @@ alone.
 If no Task matches, say what is missing; never pick up a different ready Task instead. Use
 `change-impact` when boundaries or pivotal facts are unclear.
 
-For a low-impact change with unchanged contracts and settled assumptions, reuse the existing
-design and start. Otherwise raise behavioral gaps before touching the affected code, and never quietly change
-an agreed guarantee. Use `to-design` when the implementation shape needs deciding. Take conflicts
-about the objective to the user, and carry on with the parts they do not affect.
+For a low-impact change with unchanged contracts and settled assumptions, reuse the existing design
+and start. Otherwise raise behavioral gaps before touching the affected code, and never quietly
+change an agreed guarantee. Use `to-design` when the implementation shape needs deciding. Take
+conflicts about the objective to the user, and carry on with the parts they do not affect.
 
 ## Steps
 
 1. **Build in small, complete slices.** Get a narrow path working end to end early, and check it
    against the acceptance before you widen it. Work against the Task, the current contracts, any
    reproduction or cause findings, the allowed write paths, and the exact base. Update the code that
-   consumes your change, within scope. When several agents work at once, one of them owns each shared
+   consumes your change, within scope. When several agents work at once, one of them owns each
+   shared
 file, record, or Git operation, so writes never collide.
 
 2. **For a behavior-preserving refactor,** capture a baseline of current behavior first, or reuse
@@ -63,9 +64,9 @@ file, record, or Git operation, so writes never collide.
    is still unknown, and reuse a reproduction that already exists. If two fixes built on the same
    assumption have failed, question the assumption before trying a third.
 
-5. **Write the missing tests.** Assigned repeatable tests at public boundaries that do not exist
-   yet are part of the work. Run the assigned checks on the final code. A successful build does not prove the
-   behavior.
+5. **Write the missing tests.** Assigned repeatable tests at public boundaries that do not exist yet
+   are part of the work. Run the assigned checks on the final code. A successful build does not
+   prove the behavior.
 
 6. **Lint and format.** Read the configured commands from `setup-workflow`'s tools record. Run the
    formatter (if the configured command only checks, run the formatter's write mode or apply the
@@ -85,10 +86,9 @@ file, record, or Git operation, so writes never collide.
 
 8. **Record it.** Put findings, the revision, commands, conditions, verdicts, and status in the
    Task's supported fields. If a Plan procedure your change affects is now out of date, update it
-   through `to-plan`
-   when it is within your scope; otherwise report the edit needed and where. For each changed
-   record, run `workflow format PATH --write` with its real path, then `workflow check`, and read
-   the diff.
+   through `to-plan` when it is within your scope; otherwise report the edit needed and where. For
+   each changed record, run `workflow format PATH --write` with its real path, then
+   `workflow check`, and read the diff.
 
 Mark the Task done only when every gate it requires has passed, including any independent
 acceptance, review, or integration it names. Until then, completion stays pending.

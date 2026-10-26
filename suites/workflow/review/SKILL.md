@@ -26,12 +26,13 @@ Finding nothing is a fine outcome. A clean review is not permission to merge.
 
 ## Who reviews
 
-Reviewers work independently of the author and of each other. Use the harness's delegation tools
-and the configured models. Give every reviewer the same packet, the same method, and the same
-rubric: the two lenses below. For consequential changes, use different models where available,
-but do not invent a model roster that does not exist. Run reviewers in parallel or one after another
-as you were told. If a required independent review cannot happen, the verdict is **blocked**. For consequential specialist questions, assign focused coverage with
-[the lens guide](references/specialist-lenses.md), keeping the same packet and one lead.
+Reviewers work independently of the author and of each other. Use the harness's delegation tools and
+the configured models. Give every reviewer the same packet, the same method, and the same rubric:
+the two lenses below. For consequential changes, use different models where available, but do not
+invent a model roster that does not exist. Run reviewers in parallel or one after another as you
+were told. If a required independent review cannot happen, the verdict is **blocked**. For
+consequential specialist questions, assign focused coverage with [the lens
+guide](references/specialist-lenses.md), keeping the same packet and one lead.
 
 ## Steps
 
@@ -68,18 +69,18 @@ as you were told. If a required independent review cannot happen, the verdict is
 
    Each finding names its lens, the code location, the requirement or rule, the conditions that
    trigger it, its consequence, and the evidence. Keep demonstrated defects apart from unverified
-   risks, and suggest a bounded repair only when the evidence supports one. No praise, generic advice, or
-   findings forced to fill space.
+   risks, and suggest a bounded repair only when the evidence supports one. No praise, generic
+   advice, or findings forced to fill space.
 
-4. **Assess the findings.** The lead reads the packet and every finding, merges duplicates within each lens, and keeps
-   both labels when one issue affects both lenses. Investigate lone findings and disagreements
-   against the sources and real execution; votes are not proof, and a credible defect does not
-   need a second reviewer to count. Sort each finding as **Act on** (concrete defects, binding-rule
-   violations, evidence missing for acceptance), **Consider** (evidenced tradeoffs), or
-   **Dismissed** (preferences, impossible paths, claims the actual context contradicts), with the
-   reason. Never dismiss a defect only because it existed before, if this change exposes it or
-   relies on it. When findings touch recorded commitments, cite the Plan object, Spec contract, or
-   Task acceptance and state the implication (`policy-records`).
+4. **Assess the findings.** The lead reads the packet and every finding, merges duplicates within
+   each lens, and keeps both labels when one issue affects both lenses. Investigate lone findings
+   and disagreements against the sources and real execution; votes are not proof, and a credible
+   defect does not need a second reviewer to count. Sort each finding as **Act on** (concrete
+   defects, binding-rule violations, evidence missing for acceptance), **Consider** (evidenced
+   tradeoffs), or **Dismissed** (preferences, impossible paths, claims the actual context
+   contradicts), with the reason. Never dismiss a defect only because it existed before, if this
+   change exposes it or relies on it. When findings touch recorded commitments, cite the Plan
+   object, Spec contract, or Task acceptance and state the implication (`policy-records`).
 
 ## What to return
 
@@ -90,6 +91,6 @@ the gaps in evidence. Then a verdict for this snapshot: **changes required**, **
 findings**, **inconclusive** when the evidence cannot settle acceptance, or **blocked** when a
 required independent review could not run.
 
-Recommend the next step for repairs and contract gaps. Conflicts about the objective go to the
-user, because only the user decides what the change is for. After repairs, review the changed snapshot and treat affected evidence as stale.
-Learning from the review and merging happen elsewhere.
+Recommend the next step for repairs and contract gaps. Conflicts about the objective go to the user,
+because only the user decides what the change is for. After repairs, review the changed snapshot and
+treat affected evidence as stale. Learning from the review and merging happen elsewhere.
