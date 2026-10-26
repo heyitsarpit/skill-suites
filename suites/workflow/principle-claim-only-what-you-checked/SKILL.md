@@ -24,11 +24,12 @@ the evidence stops. Never let a plan, a design, or a passing proxy stand in for 
 - **Proxies are not results.** A build, type check, syntax check, screenshot, or source reading
   does not prove behavior. Exercise the behavior you claim.
 - **Tie evidence to a snapshot.** Name the revision, the conditions, and the inputs it covers.
-  A changed patch, base, dependency, or environment invalidates the affected evidence.
-- **Coverage limits the claim, not the target.** A passing slice proves that slice. One successful
-  case proves only that case. Do not weaken the agreed requirement to fit the evidence.
+  A changed patch, base commit, dependency, or environment invalidates the affected evidence.
+- **Coverage limits the claim, not the target.** A passing slice (one part of the work) proves that
+  part. One successful case proves only that case. Do not weaken the agreed requirement to fit the
+  evidence.
 - **Keep every gap visible.** Failed, blocked, skipped, pending, and unrun checks stay open.
-  Never fold them into a pass or omit them.
+
 - **Separate facts from hypotheses.** Label predictions, inferences, and unmeasured estimates as
   such. Missing evidence limits the claim; do not replace it with a guessed explanation.
 - **Judge actions, not self-reports.** Confirm what an agent did from its actual activity,

@@ -14,7 +14,8 @@ metadata:
 
 Replace repeated instructions with structural enforcement. Prefer removing the failure path;
 otherwise use types, checks, or tests. Keep prose for judgments the mechanism cannot enforce.
-Decide whether a correction is a one-off or a pattern before generalizing it.
+Decide whether a correction is a one-off or a pattern before generalizing it: a pattern has at
+least two demonstrated occurrences.
 
 **Why:** Textual instructions require the reader to notice, remember, and comply. Structural
 mechanisms enforce a rule without relying on that cooperation.
@@ -50,8 +51,8 @@ automatically.
   does not authorize repository-wide policy changes or a rewrite of existing tests.
 - Keep enforcement tied to the agreed rule; changing the mechanism does not change its authority.
 
-Avoid acknowledging without recording, recording without routing, and repairing one instance
-while leaving a demonstrated recurring pattern unexplained.
+Do not stop at acknowledging a correction, or at recording it without routing it to its owner, and
+do not repair one instance while a demonstrated recurring pattern goes unexplained.
 This principle prevents future mistakes; rerunnable tooling for the current job is a separate need.
 
 To find and fix the mistakes agents keep repeating in a repository, follow

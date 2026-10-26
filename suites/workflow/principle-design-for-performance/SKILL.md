@@ -13,7 +13,8 @@ metadata:
 # Design for Performance
 
 Performance is decided when you design, not fixed afterward. Name the workload and the budget,
-choose a shape that fits them, and verify the result by measurement.
+choose a design (representation, algorithm, and boundaries) that fits them, and verify the result by
+measurement.
 
 **Why:** A shape chosen without a workload is a guess, and the most expensive performance fixes
 change persistent formats, APIs, or ownership after code depends on them.
@@ -24,8 +25,8 @@ change persistent formats, APIs, or ownership after code depends on them.
   frequency, concurrency, environment) and its budget (latency, throughput, memory, cost).
   Record it as a Plan Verification target or a Spec invariant, not as a vague goal.
 - **Reduce work first.** Remove, reuse, restrict, or filter work before accelerating what remains.
-- **Predictions are hypotheses.** A cost estimated from reading code or a model stays a prediction
-  until a measurement confirms it. Plan the measurement that will confirm it.
+- **Predictions are hypotheses.** A cost estimated from reading code or from a cost model stays a
+  prediction until a measurement confirms it. Plan the measurement that will confirm it.
 - **Faster must not change behavior.** Preserve outputs, ordering, failures, precision,
   durability, and resource limits.
 - **Decide costly-to-reverse things early.** Review persistent formats, public APIs, and

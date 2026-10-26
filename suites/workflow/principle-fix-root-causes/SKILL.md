@@ -52,13 +52,13 @@ attempts, the discriminating observation, and the proposed implication. When the
 intent (a Plan decision, Spec guarantee, or Task approach), keep the failed attempts and
 discriminating evidence in the Task while proposing a change. An unrecorded hypothesis is not an
 agreed commitment. `diagnose` holds techniques for choosing discriminating observations, including a
-census for imbalances.
+per-worker census for uneven load or failures.
 
 ## Record and verify
 
-Compare a material cause with recorded commitments, and keep reproduction and causal evidence in
-the Task. Report the reproduction, demonstrated cause, affected guarantee, and proposed repair.
-Use regression evidence that meets `policy-testing`. For a missing guarantee, propose the property
-that prevents the failure family and who would enforce it; proposing it does not establish an
-agreed contract. Preserve the causal evidence and its limits even when the repair needs no Spec
-change.
+Check a demonstrated cause that matters against the Plan, Spec, or Task commitments it touches, and
+keep the reproduction and causal evidence in the Task. Report the reproduction, demonstrated cause,
+affected guarantee, and proposed repair. Use regression evidence that meets `policy-testing`. For a
+missing guarantee, propose the property that prevents the failure family and who would enforce it;
+proposing it does not establish an agreed contract. Preserve the causal evidence and its limits even
+when the repair needs no Spec change.

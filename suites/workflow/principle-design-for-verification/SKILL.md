@@ -18,10 +18,11 @@ direction are clear, including when you take over an existing plan.
 **Why:** An explicit target removes ambiguity and gives an agent something to climb toward. Without
 one, "done" means "it looks right", and nobody can tell a working system from a lucky demo.
 
-The pieces fit together like this. The goal names the intent; outcomes say what must work;
-decisions record the chosen approach. Correctness targets state the conditions that must hold:
-Plan Verification targets for the system's outcomes, and Spec Invariants for each module's
-Requirements. Tests and other checks are the evidence for those targets.
+The pieces fit together like this. The goal names the intent; outcomes say what must work; decisions
+record the chosen approach. Correctness targets state the conditions that must hold: Plan
+Verification targets (the `verification` entries in the project's Plan) for the system's outcomes,
+and Spec Invariants (in each module's Spec) for that module's Requirements. Tests and other checks
+are the evidence for those targets.
 
 ## While designing
 
@@ -52,15 +53,15 @@ passes? Close that gap, or expose it. Judge the assembled result against every r
 the agreed scope and conditions, and accept only what the evidence covers. Limited coverage limits
 the claim you can make; it never lowers the agreed guarantee.
 
-Scale the effort to the claim and its consequences, and reuse instruments that are still valid.
-Keep them representative, and maintain them as the behavior changes. When conditions or goals
+Scale the checking apparatus to the claim and its consequences, and reuse instruments that are still
+valid. Keep them representative, and maintain them as the behavior changes. When conditions or goals
 change, revisit the target and the evidence before relying on any comparison.
 
 ## For skills
 
 When you write or change a skill, define realistic requests, observable success and failure cases,
-and the evidence you will look at before drafting. Valid Markdown does not prove that agents will
-behave as intended.
+and the diagnostic evidence that would explain a failure, before drafting. Valid Markdown does not
+prove that agents will behave as intended.
 
-Running checks against a live system (setup, driving it, and cleanup) is `check-runtime`'s job;
-this principle decides what those checks must show.
+Running checks against a live system (setup, driving it, and cleanup) and auditing run recipes is
+`check-runtime`'s job; this principle decides what those checks must show.
