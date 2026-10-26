@@ -17,8 +17,9 @@ real callers use. They do not check implementation details: private functions, i
 or how the code is wired together. Tests tied to those details break during refactors without
 catching anything a user would notice, and they cost upkeep. So do not add unit tests in that sense,
 and do not relabel an isolated check of an implementation detail as a behavior test. A test of a
-public, consumer-facing function, with expectations derived independently of its code, is a behavior
-test and is fine.
+public, consumer-facing function is a behavior test and is fine, as long as it uses the real
+components behind it and derives its expectations independently of the code. This narrows the old
+blanket ban on "unit tests" on purpose: the target was always implementation-detail tests.
 
 What to test, and what evidence counts, comes from `principle-design-for-verification`. When a test
 exposes a consequential gap in the contract or an expectation that conflicts with one, do not
@@ -60,8 +61,8 @@ Fuzz and golden tests describe inputs and expectations; they complement the chos
 - **Behavior assertions:** derive expectations from the contract, a worked example,
   or an independent oracle. Do not compute them with the same implementation being tested.
 
-For a data/API boundary, cover valid, rejected, and compatibility-sensitive data where applicable.
-An expected value copied from the implementation is not an independent oracle.
+For data and API boundaries, test accepted and rejected inputs, plus any formats or versions that
+must stay compatible. An expected value copied from the implementation is not an independent oracle.
 
 ## Keep tests useful
 

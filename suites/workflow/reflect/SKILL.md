@@ -20,7 +20,7 @@ Review meaningful work, find what was missing in the thinking, and propose where
 should live. Nothing is applied without the user's approval.
 
 Skip trivial, off-topic, or already-covered sessions where the agent followed the guidance.
-One-offs are not lessons.
+An inferred pattern seen once is not a lesson; an explicit correction from the user can be.
 
 ## 1. Gather the evidence
 
@@ -60,8 +60,8 @@ For each substantive lesson, read the evidence, attempted approach, and correcti
    Check existing guidance: was understanding missing, or was a clear instruction not followed?
    If the guidance was sufficient, explain the application failure instead of adding a rule.
 2. **Explain the misunderstanding.** Explain how the parts relate and why the old approach failed.
-   State what the model changes about the next decision, with its conditions and exceptions. Test it
-   against the original failure and a different case; expose unsupported generalizations.
+   Explain how this understanding changes the next decision, including when it does not apply. Test
+   it against the original failure and a different case; expose unsupported generalizations.
 3. **State the proposal.** Make the prescription explicit, simple, and short. Name its owner and
    trigger. For a procedure, name its inputs, permitted writes, output locations, actions, and
    completion criteria. Resolve paths and commands from project files; report missing
@@ -88,8 +88,9 @@ given, and confirm inferred ones before adding them. Do not copy another person'
 
 Then start one synthesizer with [synthesizer.md](references/synthesizer.md). Fill in all four
 reviewer outputs (write "not run" for a lens you skipped), add the derived proposals, and give it
-read access so it can spot-check citations and target packages. It returns
-Accepted, Rejected, and Backlog.  Project findings in Backlog name the affected record and the open
+read access so it can spot-check citations and target packages. It returns Accepted, Rejected, and
+Backlog. If the synthesizer accepted something a check would enforce more reliably than prose, move
+it to Backlog yourself. Project findings in Backlog name the affected record and the open
 implication; they are not written to that record automatically.
 
 ## 5. Apply approved changes

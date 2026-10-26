@@ -12,8 +12,8 @@ metadata:
 
 # Records
 
-Records are what survives the session. Each type has one job and lasts for its own lifetime. They
-are not a memory dump or a transcript.
+Records are what survives the session. Use the table below to choose where a decision, contract,
+finding, or draft belongs. They are not a memory dump or a transcript.
 
 | Record | It is | Lifetime | Written by |
 |---|---|---|---|
@@ -96,10 +96,12 @@ direct explanations do not need recording merely because they occurred.
    current code and conditions; records may be stale or incomplete.
 2. **Compare before recording.** Separate an implementation defect from a missing contract, stale
    mechanism, or changed decision. Separate facts, hypotheses, proposals, and agreed changes.
-   Surface conflicts; objective-level choices stay with the user.
+   Surface conflicts; changes to agreed outcomes, guarantees, or acceptance criteria need the user's
+   decision.
 3. **Route each change to its owner.** Use the table above, preserve stable IDs, and reference
-   commitments rather than copying them. Reconcile findings within your assigned record scope. If
-   several agents must edit the same record, have them write one at a time.
+   commitments rather than copying them. The procedure that owns the record reconciles findings
+   (`to-plan`, `to-spec`, `to-task`, or the procedure doing the work), within your assigned scope.
+   If several agents must edit the same record, have them write one at a time.
 4. **Keep the useful remainder.** Record only material reasoning, evidence and its limits, or open
    work that belongs in that record. Preserve reasons for reversals and invalidate affected
    evidence. Do not repeat the conversation, routine steps, or another record's contents.

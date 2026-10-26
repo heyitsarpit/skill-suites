@@ -56,14 +56,16 @@ approval.
 ## 4. Record project tools
 
 Recommend lint and formatter commands from project scripts or the chosen stack; let the user
-confirm. Infer the file scope. In `tools.md`, record each command, its working directory, file
-scope, and whether it writes files or only checks. Leave missing tools unconfigured.
-Install only requested tooling. Setup does not start application implementation.
+confirm. Read each command's configuration to find which files it checks or changes. In `tools.md`,
+record each command, its working directory, file scope, and whether it writes files or only checks.
+Leave missing tools unconfigured. Install only requested tooling. Setup does not start application
+implementation.
 
 Find the workflow CLI through PATH or project instructions. If found, run `--help` and record its
-invocation in `tools.md`. If the project already has workflow records, run `workflow check` on them.
-If it reports a stale or missing Spec index, run `workflow index` and check again; return any other
-diagnostics as they are. Report missing tools; do not expand setup into an unrelated investigation.
+invocation in `tools.md`. If the project already has workflow records, run `workflow check` on them,
+using the recorded invocation. If it reports a stale or missing Spec index, run `workflow index` and
+check again; return any other diagnostics as they are. Report missing tools; do not expand setup
+into an unrelated investigation.
 
 ## 5. Confirm model preferences
 
