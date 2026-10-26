@@ -18,10 +18,10 @@ metadata:
 
 # To Spec
 
-A Spec is a module's contract: what it must do for its callers, what must always be true about
-it, and how we would know if it broke. This skill writes that contract. It derives Invariants from
-the Requirements, as many independent ones as the behavior needs, because each one you find rules
-out a whole family of bugs before any code exists.
+A Spec is a module's contract: what it must do for its callers, what must always be true about it,
+and how we would know if it broke. This skill writes that contract. It derives Invariants from the
+Requirements, as many independent ones as the behavior needs, because each one you find rules out a
+class of failures before any code exists.
 
 It does not design the implementation. `to-design` may add implementation notes to the same Spec;
 leave them in place, but never treat them as guarantees. For the mechanics of reading, creating,
@@ -57,20 +57,35 @@ need correctness or composition design phases just to write a Spec.
    `principle-design-for-verification` for what to observe and `policy-testing` for where tests
    sit.
 
-5. **Keep what a reader needs to trust the contract.** Provenance, open questions, and coverage
-   stay in the Spec. Do not prescribe internal types, algorithms, module layouts, composition
+5. **Record sources, open questions, and coverage in the Spec**, so a reader can trust the
+   contract. Do not prescribe internal types, algorithms, module layouts, composition
    flows, or target realization; those are design questions for `to-design`. They block contract
    work only when the behavior itself cannot be settled without them.
 
-6. **Check it and stop.** Re-read the Spec as written against the intent, scenarios, Invariants,
-   and test obligations. Fix what you find and recheck the passages you changed. Keep unresolved
-   obligations visible.
+6. **Check it and stop.** Re-read the Spec as written against the intent, scenarios, Invariants, and
+   test obligations. Fix what you find if you are the author, or send it to the author if someone
+   else owns the edits, then recheck the passages that changed. Keep unresolved obligations visible.
+
+## Example
+
+```text
+requirements
+    R2 Failure result
+        source Agreed caller requirement.
+        must A failed step returns its identity and prevents later steps from starting.
+invariants
+    I1 For every started step i, every declared step j < i has succeeded. [@R1]
+tests
+    T2 Fail A in plan [A,B]; result identifies A and the dependency sees zero B submissions.
+```
 
 ## Who checks
 
-A small, bounded edit can be authored and checked by one agent. A consequential change needs an
-independent check through `check-spec`, by someone other than the author. If you were assigned only
-the authoring, return the Spec and what needs checking, and leave the check to whoever owns it.
+A small edit with no consequences for other modules or callers can be authored and checked by one
+agent. A consequential change needs an independent check through `check-spec`, by someone other than
+the author, however small the diff: a one-line change to a compatibility guarantee is consequential.
+If you were assigned only the authoring, return the Spec and what needs checking, and leave the
+check to whoever owns it.
 
 ## Approval
 

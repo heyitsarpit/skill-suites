@@ -19,8 +19,10 @@ metadata:
 
 This skill works out how a module will actually meet its contract: what the data looks like, who
 owns each piece of state, which algorithm keeps the guarantees true, and how the parts fit
-together. Exploring the design also tests the contract. If no workable shape exists, the Spec is
-missing a decision, and finding that early is much cheaper than finding it in code.
+together. Exploring the design also tests the contract. If no workable shape exists, report the
+feasibility problem and name the commitment that needs revisiting: a missing decision, a
+contradictory requirement, or an impossible budget. Finding that early is much cheaper than
+finding it in code.
 
 Implementation design is optional. A behavioral Spec is complete without it, and it never needs a
 separate design file; notes go in the Spec when they help.
@@ -36,8 +38,8 @@ dependencies, interfaces, or enforcement where the alternatives really change ou
 behavior, ordering, ownership, compatibility, or resource guarantees. That label sets priorities;
 it never excuses skipping a behavioral obligation.
 
-If exploring reveals a missing behavioral decision, say so, and record it through `to-spec` when
-that is in your scope.
+If exploring reveals a missing or changed behavioral guarantee, say so, and record it through
+`to-spec` when that is in your scope.
 
 ## Steps
 
@@ -47,18 +49,20 @@ that is in your scope.
    `realization` section. Check concrete APIs against the installed versions, and label
    conceptual pseudocode as such.
 
-2. **Apply the standards that fit the decision.** `policy-code-correctness` for representations,
-   algorithms, state ownership, and resource lifetimes. `policy-code-composition` for boundaries,
-   protocols, and dependency contracts. `principle-design-for-performance` when the workload or
-   resource budgets shape the choice; for a full cost model, recommend running `performance` in
-   modeled mode. When a significant decision needs stronger methods or evidence than you have, say
-   so and suggest `reimagine-depth` to the user.
+2. **Apply the standards that fit the decision.** Apply `policy-code-correctness` to
+   representations, algorithms, state ownership, and resource lifetimes, and
+   `policy-code-composition` to boundaries, protocols, and dependency contracts. Apply
+   `principle-design-for-performance` when the workload or resource budgets shape the choice; for a
+   full cost model, recommend running `performance` in modeled mode. When a significant decision
+   needs stronger methods or evidence than you have, say so and suggest `reimagine-depth` to the
+   user.
 
 3. **Derive the implementation invariants for each candidate.** Identify the state, identities,
    ownership, relationships, and resource accounting. Derive the independent predicates that make
    the behavioral contract hold, including interactions across owners and operations, and name
    where each must hold. Show each is true from initialization and stays true through mutation,
-   failure, interruption, retry, and competing operations. Keep unresolved cases explicit.
+   failure, interruption, retry, and competing operations, where those can occur. Keep unresolved
+   cases explicit.
 
 4. **Settle on one shape.** Reconcile what the standards found. When their assumptions conflict,
    revisit the affected parts. For an unsettled significant decision, compare the viable shapes
@@ -77,6 +81,7 @@ that is in your scope.
    - `composition`: boundaries, exchanged values, and dependency contracts.
    - `realization`: remaining target-specific mappings, not repeating the other sections.
 
+   
    State each guarantee once and cite its ID. Explain the reason when the alternatives would change
    enforcement, coordination, compatibility, or resource costs; leave other details to the code.
    Write implementation notes as precise predicates over the chosen representation, with their
@@ -88,16 +93,32 @@ that is in your scope.
    [Invariants](references/invariant-examples.md). Use `principle-design-for-verification` to
    define how material design claims will be checked.
 
-6. **Challenge the design.** Check on your own which standards should have applied, and report any
-   that were skipped. Check the combined shape against the contract and every applicable
-   standard. Derive the required properties yourself and attack them with violating states and
-   execution sequences; report missing properties and preservation gaps even when the recorded
-   predicates hold, because a design can satisfy its own notes and still fail the contract. Check
-   every code fragment and algorithm against the chosen realization and reject contradictory
-   representations or lifecycle rules. When independent checking is required, someone other than
-   the author does it. Fix what you find and repeat the affected checks.
+6. **Challenge the design.** Check on your own which standards should have applied, including the
+   methods they depend on, and report any that were skipped. Check the combined shape against the
+   contract and every applicable standard. Derive the required properties yourself and attack them
+   with violating states and execution sequences; report missing properties and preservation gaps
+   even when the recorded predicates hold, because a design can satisfy its own notes and still fail
+   the contract. Check every code fragment and algorithm against the chosen realization and reject
+   contradictory representations or lifecycle rules. When independent checking is required, someone
+   other than the author does it. Fix what you find and repeat the affected checks.
 
 7. **Save and validate.** Format each changed Spec, run `workflow check`, and read the diff.
+
+## Example
+
+```text
+owner Queue
+    state items, capacity, used, limit
+    invariants
+        I3 At dequeue, returned bytes equal the admitted bytes despite caller mutation. [@R6]
+algorithm
+    enqueue(item)
+        charge = item.payload.byteLength
+        if items.length == capacity: return Err(Full)
+        if charge > limit - used: return Err(ByteLimit)
+        entry = copyEntry(item, charge)  // allocation failure occurs before mutation
+        items.append(entry); used += charge
+```
 
 ## Watch out for
 

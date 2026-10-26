@@ -35,26 +35,26 @@ Look in `workflow/plans/` and at `workflow/spec.index`. If they do not exist yet
    yet, say so instead of making one up.
 
 2. **Check for conflicts before writing.** Compare what you are about to record with the goals,
-   outcomes, decisions, and constraints of every Plan it touches. Compare meaning, not just words
-   or IDs. If something contradicts an existing commitment, show the user the existing statement,
-   where it lives, and the conflicting proposal. Do not record the proposal as settled or overwrite
-   the commitment; record it as a question if it needs a home, and carry on with unrelated settled
-   material. If the user has already resolved the conflict explicitly, apply that resolution
-   without asking again, and fix the replaced decision and everything that cites it in the same
-   edit.
+   outcomes, decisions, and constraints of every Plan it touches. Compare meaning, not just words or
+   IDs. If something contradicts an existing commitment, show the user the existing statement, where
+   it lives, and the conflicting proposal. Do not record the proposal as settled or overwrite the
+   commitment; if it should be kept, record it as a question in the owning Plan, and carry on with
+   unrelated settled material. If the user has already resolved the conflict explicitly, apply that
+   resolution without asking again. Fix the replaced decision and the references to it within your
+   scope in the same edit, and report the locations of references outside your scope.
 
 3. **Write decisions as ADR entries.** The title states the choice as a fact. The description gives
    the reason it wins, then the consequences and the rejected alternatives when a future reader
-   would need them. A settled decision without a reason is incomplete: ask for the reason, or
-   record a question instead. Never write session residue such as "User answer, round 3.", and
-   never describe the Plan as a record of the discussion.
+   would need them. A settled decision without a reason is incomplete: ask for the reason, or record
+   a question instead. Write it under `policy-writing`, which keeps session history out of the
+   record.
 
-4. **Write Verification that can actually decide.** Give each Verification entry the outcome it
-   covers, the scenarios, the pass condition, and links to the executable checks. Define the
-   expected result independently of the implementation, and keep missing or pending checks
-   visible. Together, the entries should cover each outcome's full scope; say where gaps remain.
-   A decision explains an approach; it does not show the outcome works. Record actual runs in the
-   Task, not in the Plan's status.
+4. **Define how each outcome will be checked.** Give each Verification entry a reference to the
+   outcome it covers, the scenarios, the pass condition, and links to the executable checks. Define
+   the expected result independently of the implementation, and keep missing or pending checks
+   visible. Together, the entries must cover each outcome's full scope; say where gaps remain. A
+   decision explains an approach; it does not show the outcome works. Record actual runs and their
+   conditions in the Task, not in the Plan's status.
 
 5. **Say each shared decision once.** A decision that affects several Plans lives in the Plan that
    owns it. Other Plans link to it, for example `@plan.Other.D3`, and note only what it means for
@@ -111,8 +111,8 @@ decisions
   question across Plans, Specs, and Tasks and update it before removing the question. If some of
   those references are outside your scope, report where they are and keep the question until they
   are fixed.
-- **A premise turns out wrong:** keep the old question history intact and open a new question
-  with a fresh ID that explains what changed. Keep the IDs that still hold.
+- **A settled premise turns out wrong:** open a new question with a fresh ID that explains what
+  changed. Keep the IDs that still hold.
 - **A proposal is replaced before adoption:** replace it in place. Never present an
   implementation choice as something the user confirmed.
 - **An agreed decision is reversed:** mark the old decision superseded and cite its replacement.

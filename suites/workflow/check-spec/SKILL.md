@@ -3,8 +3,8 @@ name: check-spec
 description: >-
   Independently review a Spec: try to show its behavioral contract is incomplete, check any
   included implementation design, and judge whether its tests would catch wrong behavior. Returns
-  separate contract and design verdicts. Use after to-spec or to-design, never by the Spec's
-  author.
+  separate contract and design verdicts. Use after to-spec or to-design; when independent review
+  is required, someone other than the Spec's author runs it.
 metadata:
   kind: procedure
   applies:
@@ -19,15 +19,17 @@ metadata:
 
 Your job is to find what the Spec gets wrong or leaves out before anyone builds against it. Treat
 it as a contract someone else wrote: assume it is incomplete until you have tried hard to break
-it. You review; you do not edit the Spec or its guarantees. When the check is meant to be
-independent, keep it that way: do not take hints from the author about what to skip.
+it. You review; you do not edit the Spec or its guarantees. When independent review is required (the
+usual case for consequential Specs), you are not the author, and you do not take hints from the
+author about what to skip.
 
-For what counts as complete recording, read [recording criteria](references/recording.md).
+For coverage semantics and lifecycle checks, read [the recording criteria](references/recording.md).
 
 ## Steps
 
-1. **Read what the Spec answers to.** Read the request, the Plan and Task commitments it serves,
-   the sourced requirements, and the Spec itself, at the exact revision you are checking.
+1. **Read the Spec and the commitments it must satisfy.** Read the request, the Plan and Task
+   commitments it serves, the sourced requirements, and the Spec itself, at the exact revision you
+   are checking.
 
 2. **Try to show the contract is incomplete.** Derive the properties you would expect from the
    Requirements and how they interact, on your own, before comparing them with the Spec's
@@ -63,10 +65,10 @@ For what counts as complete recording, read [recording criteria](references/reco
    - **Complete contracts and closure.** A composite whose callers must coordinate hidden duties:
      check its outcomes, failures, dependencies, caller control, and what it hides.
 
-   Also check that every code fragment and algorithm agrees with the chosen target realization,
-   as `to-design` defines it. Ask whether each design method that should have been applied was
-   applied, not only whether the applied ones were done well. Review only; do not start writing
-   design or running experiments.
+   Also check that every code fragment and algorithm agrees with the chosen target realization, as
+   `to-design` defines it. Ask whether each design method that should have been applied was applied,
+   including the methods they depend on, not only whether the applied ones were done well. Review
+   only; do not start writing design or running experiments.
 
 4. **Judge whether the tests would catch wrong behavior.** Trace each check to the invariants and
    outcomes it protects, including boundary and failure cases. Build violating sequences and ask
@@ -87,8 +89,9 @@ For what counts as complete recording, read [recording criteria](references/reco
 - **Asking for design the contract does not need.** A Spec is complete without algorithms,
   internal representations, composition flows, or a target realization. An open implementation
   choice is not missing behavior when the contract is complete.
-- **Treating existing design sections as wrong because they exist.** They can stay; report only
-  where they conflict with the behavioral guarantees.
+- **Treating existing design sections as wrong because they exist.** Their presence is fine;
+  review them with step 3 like any included design, and also report where they conflict with the
+  behavioral guarantees.
 - **Mixing the two judgments.** Behavioral defects and design findings are separate reports.
 - **Counting planned tests as evidence.** A contract verdict judges the specification. Planned
   checks are not proof the product works.
