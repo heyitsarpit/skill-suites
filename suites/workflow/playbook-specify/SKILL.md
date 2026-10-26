@@ -24,9 +24,10 @@ metadata:
 - **Reads:** the approved Plan, drafted Tasks, existing Specs, and current code.
 - **Writes:** module Specs, refined Tasks, and the route.
 - **Endpoint:** Specs with a passing independent check, and Tasks refined against them. Then stop.
-- **Skills:** before running a step, read the skill it names from the folder that holds this
-  playbook: `<skills-root>/NAME/SKILL.md`. Read the principles and policies it lists under
-  `metadata.applies` the same way.
+- **Skills:** this playbook is only the outline. Before each step, open the `SKILL.md` of the
+  skill it names, in the folder next to this playbook (`<skills-root>/NAME/SKILL.md`), and
+  follow that method. Also open the principles and policies listed under its
+  `metadata.applies`. Do not run a step from this outline alone.
 
 Pursue exhaustive Invariant discovery: the goal is to rule out whole families of bugs. The
 independent check must actively try to show the contract is incomplete.
