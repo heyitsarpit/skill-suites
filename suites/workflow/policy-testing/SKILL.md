@@ -12,12 +12,17 @@ metadata:
 
 # Testing Policy
 
-Do not add unit tests. Do not relabel isolated implementation-detail checks as behavior tests. The
-ban prioritizes refactor freedom and avoids implementation coupling and maintenance overhead. Use
-`principle-design-for-verification` for targets and evidence. When a test exposes a consequential
-contract gap or conflicting expectation, apply `policy-records`: cite the expected commitment,
-return the failure and reproduction, and reconcile intended behavior against existing commitments
-before changing expectations. A failing test alone does not authorize a new guarantee.
+Tests in this project check behavior that a consumer can observe, through the same public
+interface real callers use. They do not check how the code happens to be built inside. That is
+why there are no unit tests here: a test tied to internals breaks on every refactor, protects
+nothing a user would notice, and costs upkeep forever. Do not add unit tests, and do not relabel a
+check of an implementation detail as a behavior test.
+
+What to test, and what evidence counts, comes from `principle-design-for-verification`. When a
+test exposes a gap in the contract or an expectation that conflicts with one, do not quietly
+change the test: cite the commitment you expected, report the failure with its reproduction, and
+reconcile the intended behavior against the recorded commitments first (`policy-records`). A
+failing test on its own never creates a new guarantee.
 
 ## Choose the boundary
 
