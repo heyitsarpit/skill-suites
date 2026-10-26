@@ -1,8 +1,9 @@
 ---
 name: prototype
 description: >-
-  Build an isolated throwaway artifact to settle one design or empirical choice through observation.
-  Use for uncertain layouts, interactions, behavior, or technical approaches before production work.
+  Build the smallest throwaway experiment that settles one design or empirical question by
+  observation, then recommend a direction. Use for uncertain layouts, interactions, behavior, or
+  technical approaches before production work. Offer it first; build it when chosen.
 metadata:
   kind: procedure
   applies:
@@ -11,41 +12,42 @@ metadata:
     - policy-records
 ---
 
-# Prototype a decision
+# Prototype
 
-Build the smallest disposable instrument that answers one question. Return observations,
-alternatives, and a recommended direction. The artifact is throwaway, not production implementation.
-Offer the question, estimated time, and recommendation before building unless already authorized.
+Some questions cannot be settled by reading or arguing: which layout feels right, whether an
+approach is fast enough, how a library behaves under load. A prototype answers one such question
+with the smallest thing you can build and observe, then gets thrown away. It is never production
+code, and it never proves the finished behavior.
 
-## 1. Bound the choice
+Offer the prototype before building it: the question it answers, a time estimate, and whether you
+recommend it. Build it only when the user chooses it or has already authorized it.
 
-Name the decision, relevant constraints, evidence needed, and time or attempt budget. Use
-`principle-design-for-verification` to choose a discriminating observation. Investigate discoverable
-facts; reserve product preferences and objective choices for the human. If no decision needs an
-experiment, report that finding instead of building a prototype.
+## Steps
 
-## 2. Build in isolation
+1. **Pin down the question.** Name the decision, the constraints that matter, the evidence that
+   would settle it, and the time or attempt budget. Pick an observation whose result would
+   differ between the options. Look up facts you can discover instead of experimenting on them, and
+   leave product preferences and objective choices with the user. If no decision actually needs an
+   experiment, say so instead of building one.
 
-Use an owned scratch directory separate from production source and shared runtime state.
-Choose the lightest available tool that exercises the question; reuse installed dependencies.
-Do not add production abstractions, change project configuration, or install packages without scope.
-For competing viable shapes, build at least two distinct alternatives under comparable conditions.
-Label visual variants and provide a switcher when useful; gather prior art only when direction is
-open.
+2. **Build it in isolation.** Work in a scratch directory you own, away from production source and
+   shared runtime state. Use the lightest tool that exercises the question, and the dependencies
+   already installed. Do not add production abstractions, change project configuration, or install
+   packages unless that is in scope. When there are competing viable shapes, build at least two,
+   under conditions you can compare. Label visual variants, and add a switcher when it helps.
+   Collect prior art only when the direction is still open.
 
-## 3. Observe
+3. **Observe it.** Drive the surface the question is about. For visual choices, look at the
+   rendered states and use the interactions; a screenshot does not prove how an interaction
+   behaves. For behavior, run the path and inspect the output. For timing, vet the comparison with
+   `check-benchmark` before trusting it. Capture the inputs, conditions, results, and limitations.
+   Durable tests are optional; add them only when they are worth keeping. Stop when the question is
+   settled or the budget runs out.
 
-Drive the relevant surface. For visual choices, inspect rendered states and exercise interactions.
-For behavioral choices, run the path and inspect its outputs. For timing choices, apply
-`check-benchmark` before relying on a comparison. Capture inputs, conditions, results, and
-limitations. A screenshot does not prove interaction behavior. Use `policy-testing` if durable tests
-are warranted; scaffolding is optional. Stop at a settled empirical question or the budget; report
-unresolved preferences and uncertainty.
+## What to return
 
-## 4. Report the findings
-
-Return the question, variants, evidence, tradeoffs, recommendation, and scratch artifact path. State
-which production assumptions remain unverified. Prototype results do not prove finished behavior.
-Use `policy-records` when findings affect recorded commitments. State unresolved objective choices
-and recommend the next action. Production work requires its own authorization. Clean up owned
-runtime resources; preserve useful artifacts for review or remove them when no longer needed.
+The question, the variants, the evidence, the tradeoffs, your recommendation, and the path to the
+scratch artifact. Say which production assumptions remain unverified. If the findings affect
+recorded commitments, name them (`policy-records`). List the choices still open for the user and
+recommend the next step; production work needs its own authorization. Clean up the runtime
+resources you started, and keep the artifact for review or remove it once it is no longer needed.
