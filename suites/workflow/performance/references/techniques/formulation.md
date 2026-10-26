@@ -1,7 +1,7 @@
 # Problem formulation and architecture
 
-- **Eliminate unnecessary work; early rejection.** Apply `performance` to safe rejection and filter costs.
-  Confirm survivors through the full operation.
+- **Eliminate unnecessary work; early rejection.** Apply `performance` to safe rejection and filter
+  costs. Confirm survivors through the full operation.
 - **Incremental computation.** Track affected dependencies, not just changed inputs.
   Compare tracking overhead, recomputation, and rebuild costs using `performance`.
 - **Caching / memoization.** Reuse expensive results; define keys, freshness, eviction, memory
@@ -40,5 +40,6 @@
 For matching-mode and API details, consult [regex-automata prefilters][prefilter] and
 [literal extraction][literals]. Validate that the filter preserves the operation's result contract.
 
-[prefilter]: https://docs.rs/regex-automata/latest/regex_automata/util/prefilter/struct.Prefilter.html
+[prefilter]:
+https://docs.rs/regex-automata/latest/regex_automata/util/prefilter/struct.Prefilter.html
 [literals]: https://docs.rs/regex-syntax/latest/regex_syntax/hir/literal/index.html

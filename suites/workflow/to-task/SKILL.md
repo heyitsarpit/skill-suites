@@ -5,6 +5,9 @@ description: >-
   Use to break work into pieces that can be implemented and verified independently.
 metadata:
   kind: procedure
+  applies:
+    - policy-writing
+    - principle-design-for-verification
 ---
 
 Use `policy-writing` before drafting or revising prose.
@@ -37,26 +40,24 @@ Edit files directly for substantial prose. Use an existing valid Task as a forma
    Separate database, API, and UI Tasks leave that behavior unfinished until they come together.
    Split work that cannot be implemented and checked independently in one focused effort.
 
-2. **Define completion.** Use `principle-design-for-verification`. State the observable
-   result, important failure cases, and the check with its expected result.
-   Include relevant conditions or resource targets; use existing Plan Verification targets where
-   available.
-   Assign missing checks or diagnostic tools alongside implementation work.
-   A verification-tool Task must show reliable observations and detection of relevant failures.
-   It may finish with product checks failing; product Tasks retain those correctness obligations.
-   Name what this slice establishes and which integrated obligations remain for later Tasks.
-   Name permitted write paths and evidence locations so each Task can be executed independently.
-   Add ordered work steps where settled, pairing behavior changes with checks.
+2. **Define completion.** Use `principle-design-for-verification`. State the observable result,
+   important failure cases, and the check with its expected result. Include relevant conditions or
+   resource targets; use existing Plan Verification targets where available. Assign missing checks
+   or diagnostic tools alongside implementation work. A verification-tool Task must show reliable
+   observations and detection of relevant failures. It may finish with product checks failing;
+   product Tasks retain those correctness obligations. Name what this slice establishes and which
+   integrated obligations remain for later Tasks. Name permitted write paths and evidence locations
+   so each Task can be executed independently. Add ordered work steps where settled, pairing
+   behavior changes with checks.
 
 3. **Connect prerequisites.** Add blockers only when another Task must finish first; explain why.
    Parent grouping and list order do not create dependencies.
    Note shared-interface or resource conflicts that prevent parallel work.
 
 4. **Review the breakdown.** Show a numbered list with each Task's deliverable, acceptance, and
-   blockers. Check scope, acceptance, and dependencies; repair gaps before recording.
-   Check every in-scope Plan outcome has a Task's `satisfies` reference or an explicit deferral.
-   Assign every required Plan Verification check to work; retain explicit deferrals as unverified
-   obligations.
+   blockers. Check scope, acceptance, and dependencies; repair gaps before recording. Check every
+   in-scope Plan outcome has a Task's `satisfies` reference or an explicit deferral. Assign every
+   required Plan Verification check to work; retain explicit deferrals as unverified obligations.
    Task creation needs no user approval. Ask only about unresolved consequential choices.
 
 5. **Record and validate.** Save the Tasks using the fields below, then run:

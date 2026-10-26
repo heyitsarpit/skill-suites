@@ -6,6 +6,8 @@ description: >-
   specifying modules, or choosing shapes where scale, latency, or resources matter.
 metadata:
   kind: principle
+  applies:
+    - principle-explain-measurements
 ---
 
 # Design for Performance

@@ -7,7 +7,8 @@ Techniques for choosing an observation that separates competing causes.
 Use when work, load, latency, or failures are unevenly spread and fixes have not helped.
 
 - **Count it per actor** across comparable runs. The census shows which actors hold the
-  imbalance, not merely its total size. Make the census rerunnable (`principle-make-work-rerunnable`).
+  imbalance, not merely its total size. Make the census rerunnable
+  (`principle-make-work-rerunnable`).
 - **Read the skew.** If the same few actors hold most of the imbalance on every run, inspect what
   assigns them that role. Confirm the assignment mechanism before calling it the cause.
 - **Remove the asymmetry instead of compensating for it** when the role assignment is confirmed

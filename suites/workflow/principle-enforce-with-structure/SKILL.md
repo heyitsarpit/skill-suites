@@ -6,6 +6,8 @@ description: >-
   metadata setting, or canonical boundary rejects the demonstrated mistake.
 metadata:
   kind: principle
+  applies:
+    - policy-records
 ---
 
 # Encode Lessons in Structure
@@ -38,10 +40,9 @@ actually establishes, not by the tool's name.
 ## Close the loop
 
 When stronger enforcement changes a recorded mechanism or exposes a missing rule, apply
-`policy-records`: name the owning requirement,
-retain the
-correction and enforcement evidence in the Task.
-Reusable skill guidance goes through reflect rather than becoming a project rule automatically.
+`policy-records`: name the owning requirement, retain the correction and enforcement evidence in the
+Task. Reusable skill guidance goes through reflect rather than becoming a project rule
+automatically.
 
 - Return the correction, violated requirement, proposed mechanism, and rejection/acceptance
   evidence. Name the existing authority or expose that it is missing.
@@ -52,3 +53,6 @@ Reusable skill guidance goes through reflect rather than becoming a project rule
 Avoid acknowledging without recording, recording without routing, and repairing one instance
 while leaving a demonstrated recurring pattern unexplained.
 This principle prevents future mistakes; rerunnable tooling for the current job is a separate need.
+
+To find and fix the mistakes agents keep repeating in a repository, follow
+[recurring defects](references/recurring-defects.md).

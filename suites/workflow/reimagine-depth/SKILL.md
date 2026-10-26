@@ -5,6 +5,8 @@ description: >-
   Use to rewrite a task prompt for greater rigor rather than broader scope.
 metadata:
   kind: procedure
+  applies:
+    - policy-writing
 ---
 
 Use `policy-writing` before drafting or revising prose.

@@ -16,15 +16,14 @@ Explicit targets remove ambiguity and let an agent hillclimb toward the goal.
 
 Goals name the intent; outcomes state what must work; decisions record the chosen approach.
 Correctness targets state the conditions that must hold: Plan Verification targets for system
-outcomes,
-Spec Invariants for module Requirements. Tests and other checks supply evidence for these targets.
+outcomes, Spec Invariants for module Requirements. Tests and other checks supply evidence for these
+targets.
 
 ## Apply during design
 
 1. **Define the target.** Translate goals into observable outcomes, invariants, failure conditions,
-   and relevant resource budgets.
-   Define pass conditions before implementation, with inputs and independently expected results.
-   Include meaningful failures and state that must remain unchanged.
+   and relevant resource budgets. Define pass conditions before implementation, with inputs and
+   independently expected results. Include meaningful failures and state that must remain unchanged.
    Distinguish success, regression, failure, and inconclusive results.
 2. **Define the observation.** Choose representative workloads, environments, instruments,
    and repeatable observation procedures. Check the claimed behavior, not a convenient proxy.
@@ -45,9 +44,7 @@ Keep instruments representative and maintained as behavior changes.
 When conditions or goals change, revisit the target and evidence before relying on comparisons.
 
 For skill development, define realistic user requests, observable success and failure cases, and
-diagnostic evidence before drafting.
-Valid Markdown does not prove agent behavior.
+diagnostic evidence before drafting. Valid Markdown does not prove agent behavior.
 
-`check-runtime` owns setup, driving, and
-cleanup when
-executing runtime checks or auditing recipes. This principle defines their targets and evidence.
+`check-runtime` owns setup, driving, and cleanup when executing runtime checks or auditing recipes.
+This principle defines their targets and evidence.

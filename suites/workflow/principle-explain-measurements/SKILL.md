@@ -14,9 +14,8 @@ what limits it and check that the run measured the intended work.
 
 **Why:** A run that went wrong still prints a plausible number. Requests that failed, a cache that
 skipped the work, code that never ran, one side of a comparison left at default settings, and
-run-to-run noise all
-produce results that look fine. If you cannot say why the number is not twice as good, you do not
-know what you measured.
+run-to-run noise all produce results that look fine. If you cannot say why the number is not twice
+as good, you do not know what you measured.
 
 **Pattern:**
 

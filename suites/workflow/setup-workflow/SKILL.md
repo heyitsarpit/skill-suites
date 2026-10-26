@@ -60,8 +60,8 @@ Report missing tools; do not expand setup into an unrelated investigation.
 
 Show the current entries in `agents.md`. The default is to inherit the current model. Offer
 different models or reasoning effort when the user wants a change, and show only changed entries.
-Check each distinct model and effort choice once against the options the session advertises; ask about unavailable
-ones instead of searching the filesystem. Keep the current session's own model.
+Check each distinct model and effort choice once against the options the session advertises; ask
+about unavailable ones instead of searching the filesystem. Keep the current session's own model.
 
 ## 5. Write the ambient block
 

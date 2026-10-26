@@ -3,6 +3,9 @@ name: check-task
 description: Check Task acceptance against an actual snapshot and return an evidence-backed verdict.
 metadata:
   kind: procedure
+  applies:
+    - policy-testing
+    - principle-claim-only-what-you-checked
 ---
 
 # Check Task acceptance

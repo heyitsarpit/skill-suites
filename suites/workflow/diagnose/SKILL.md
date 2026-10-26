@@ -6,6 +6,12 @@ description: >-
   cause during repair.
 metadata:
   kind: procedure
+  applies:
+    - principle-design-for-verification
+    - principle-fix-root-causes
+    - policy-records
+    - principle-make-work-rerunnable
+    - principle-claim-only-what-you-checked
 ---
 
 # Diagnose
@@ -28,14 +34,12 @@ Artifact-only mode compares supplied captures; missing live evidence remains a n
 
 ## 2. Reproduce
 
-Use the project's verifier or real consumer interface. Confirm setup before driving the path.
-Use owned or explicitly authorized targets for side effects; otherwise observe read-only or report
-blocked.
-Retain exact inputs, commands or actions, and the observed final state.
-Reset only owned test state when repeatability matters; never reset the user's state to force a
-repro.
-Separate **reproduced**, **not reproduced within budget**, and **blocked by missing capability**.
-A screenshot, build, or source explanation alone does not establish reproduction.
+Use the project's verifier or real consumer interface. Confirm setup before driving the path. Use
+owned or explicitly authorized targets for side effects; otherwise observe read-only or report
+blocked. Retain exact inputs, commands or actions, and the observed final state. Reset only owned
+test state when repeatability matters; never reset the user's state to force a repro. Separate
+**reproduced**, **not reproduced within budget**, and **blocked by missing capability**. A
+screenshot, build, or source explanation alone does not establish reproduction.
 
 ## 3. Distinguish causes
 
@@ -48,26 +52,25 @@ For performance failures, apply `performance` to
 workload costs and waiting; verify measured comparisons through
 `check-benchmark`.
 
-For artifact-only diagnosis, use capture queries; propose live probes without running them.
-List plausible causes and an observation that would distinguish them. For imbalances, failures
-after restart, and other shapes, read [discriminating observations](references/discriminating-observations.md).
-Choose the cheapest discriminating probe; state predicted observations before running it.
-Use isolated probes, state inspection, or temporary instrumentation in a disposable copy.
-Record the actual result, evidence location, and which hypotheses it supports or refutes.
-Trace the symptom to the responsible owner, transition, or boundary; separate mechanism from
-speculation.
-If attempts repeat a failed premise, question the premise before another probe. Stop at a demonstrated cause or
-the investigation budget; an inconclusive probe is not confirmation.
+For artifact-only diagnosis, use capture queries; propose live probes without running them. List
+plausible causes and an observation that would distinguish them. For imbalances, failures after
+restart, and other shapes, read [discriminating
+observations](references/discriminating-observations.md). Choose the cheapest discriminating probe;
+state predicted observations before running it. Use isolated probes, state inspection, or temporary
+instrumentation in a disposable copy. Record the actual result, evidence location, and which
+hypotheses it supports or refutes. Trace the symptom to the responsible owner, transition, or
+boundary; separate mechanism from speculation. If attempts repeat a failed premise, question the
+premise before another probe. Stop at a demonstrated cause or the investigation budget; an
+inconclusive probe is not confirmation.
 
 ## 4. Return the finding
 
 Return reproduction status, expected and observed states, revision and conditions, causal evidence,
-refuted alternatives, remaining uncertainty, and one bounded repair direction or next probe.
-In live mode, replay an existing fix on the same path under comparable conditions.
-In artifact-only mode, report what the capture establishes and any live check still needed; do not
-run that check.
-Report material setup differences; do not treat an unrelated passing check as proof.
-Clean up only owned processes, instrumentation, and test state; preserve useful evidence.
+refuted alternatives, remaining uncertainty, and one bounded repair direction or next probe. In live
+mode, replay an existing fix on the same path under comparable conditions. In artifact-only mode,
+report what the capture establishes and any live check still needed; do not run that check. Report
+material setup differences; do not treat an unrelated passing check as proof. Clean up only owned
+processes, instrumentation, and test state; preserve useful evidence.
 
 For material findings, apply `policy-records`.
 Report repair evidence and contract gaps with a recommended next action.

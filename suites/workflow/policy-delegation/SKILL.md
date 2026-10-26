@@ -24,6 +24,8 @@ Workers often cannot find a skill by name, or find the wrong copy. Resolve paths
 2. For each skill the worker needs, add `<skills-root>/NAME/SKILL.md`.
 3. Read that skill's `metadata.applies` and add the path of each listed principle and policy.
 4. Tell the worker to read every listed file before starting, and to report any it could not read.
+5. Tell the worker that any other package named in backticks lives beside these, at
+   `<skills-root>/NAME/SKILL.md`, and to read it when a step calls for it.
 
 Use the project's installed copy, never a source checkout elsewhere: setup writes project
 configuration into the installed copy.

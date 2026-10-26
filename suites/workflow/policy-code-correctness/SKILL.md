@@ -5,6 +5,9 @@ description: >-
   Apply when designing or changing algorithms, shared state, failures, or resource lifetimes.
 metadata:
   kind: policy
+  applies:
+    - principle-design-for-verification
+    - policy-testing
 ---
 
 # Code Correctness
@@ -50,15 +53,12 @@ Transform established values internally without repeating those same input check
 
 ## Choosing the algorithm
 
-Trace reads, writes, and dominant access patterns before choosing the representation.
-Replace synchronized flags or repeated branches when a state machine, union, or registry removes
-them.
-Build valid values by construction: a nonempty sequence has a head and rest.
-An ordered range has a start and nonnegative duration.
-Strengthen types where an operation would otherwise be partial; keep simpler types for total
-operations.
-Pick the representation whose properties keep the invariant true with the least ongoing work,
-and write *why*, not just *what*:
+Trace reads, writes, and dominant access patterns before choosing the representation. Replace
+synchronized flags or repeated branches when a state machine, union, or registry removes them. Build
+valid values by construction: a nonempty sequence has a head and rest. An ordered range has a start
+and nonnegative duration. Strengthen types where an operation would otherwise be partial; keep
+simpler types for total operations. Pick the representation whose properties keep the invariant true
+with the least ongoing work, and write *why*, not just *what*:
 
 - **Weak:** "uses a heap."
 - **Strong:** "popMax returns the maximum because the heap holds exactly the Queued jobs.
@@ -70,9 +70,8 @@ Record complexity when scale or a requirement makes it observable.
 
 Define operational rules where sharing, growth, or asynchronous lifetime needs them.
 
-- **Publication:** recheck facts that depend on changing state, decide, and expose new state
-  as one indivisible change.
-  Name what observers cannot see half-applied, not just the primitive used.
+- **Publication:** recheck facts that depend on changing state, decide, and expose new state as one
+  indivisible change. Name what observers cannot see half-applied, not just the primitive used.
 - **Locks:** hold only for atomic publication; no I/O or callbacks inside.
 - **Bounds:** every growing queue, retry sequence, or list needs a limit and behavior at that limit.
 - **Monotonic values:** check before incrementing; define behavior near the numeric limit.
@@ -107,8 +106,8 @@ eventual completion    -> fairness/progress argument; observe through the produc
 construction-only fact -> a construction-time or compile-time check
 ```
 
-Design targets and diagnostic evidence in accordance with `principle-design-for-verification`. Use `policy-testing` for executable
-checks.
-Keep liveness assumptions explicit; sampled executions alone do not prove eventual completion.
+Design targets and diagnostic evidence in accordance with `principle-design-for-verification`. Use
+`policy-testing` for executable checks. Keep liveness assumptions explicit; sampled executions alone
+do not prove eventual completion.
 
 Report owners, invariants, representation, contracts, enforcement, and verification targets.

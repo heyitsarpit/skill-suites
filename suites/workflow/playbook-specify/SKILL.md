@@ -4,7 +4,7 @@ description: >-
   Write module Specs for planned work: ground in current code, record Requirements, Invariants,
   and test obligations, explore implementation shape to test feasibility, reconcile the two, and
   get an independent Spec check. Stops before code. Use after a Plan and Tasks exist, or to design
-  a module.
+  a module when both its requirements and its implementation shape are wanted.
 metadata:
   kind: playbook
   uses: [change-impact, to-spec, to-design, performance, prototype, check-spec, to-task]

@@ -16,26 +16,25 @@ metadata:
 
 # To Design
 
-Develop an implementation shape against supplied behavioral contracts and existing code.
-Explore feasibility and missing correctness decisions; return design findings or optional Spec notes.
+Develop an implementation shape against supplied behavioral contracts and existing code. Explore
+feasibility and missing correctness decisions; return design findings or optional Spec notes.
 Implementation design is optional; it does not require a separate design file.
 
 ## 1. Ground the choice
 
-Read the request, relevant Plan, Spec, Task, current code, and supplied findings.
-Identify the implementation decision to resolve. Reuse adequate existing design.
-Architecturally significant decisions concern structure, dependencies, interfaces, or enforcement
-whose alternatives materially affect outcomes, failure behavior, ordering, ownership, compatibility,
-or resource guarantees.
-Use this term to prioritize design exploration, not to exclude behavioral obligations. Use `change-impact` when boundaries or pivotal facts are unclear.
-Surface missing behavioral decisions.
+Read the request, relevant Plan, Spec, Task, current code, and supplied findings. Identify the
+implementation decision to resolve. Reuse adequate existing design. Architecturally significant
+decisions concern structure, dependencies, interfaces, or enforcement whose alternatives materially
+affect outcomes, failure behavior, ordering, ownership, compatibility, or resource guarantees. Use
+this term to prioritize design exploration, not to exclude behavioral obligations. Use
+`change-impact` when boundaries or pivotal facts are unclear. Surface missing behavioral decisions.
 Use `to-spec` when recording them is in scope.
 
 ## 2. Develop the shape
 
 For a chosen target, read its realization guide before writing concrete design:
-[TypeScript](references/realization/typescript.md), [Effect](references/realization/effect.md),
-or [Rust](references/realization/rust.md). Apply it throughout the Spec, not only under `realization`.
+[TypeScript](references/realization/typescript.md), [Effect](references/realization/effect.md), or
+[Rust](references/realization/rust.md). Apply it throughout the Spec, not only under `realization`.
 Verify concrete APIs against installed versions; label conceptual pseudocode explicitly.
 
 When an architecturally significant decision needs stronger methods or evidence, say so and
@@ -74,22 +73,24 @@ Do not require code or these sections to complete a behavioral Spec:
 - `algorithm`: pseudocode with branches, loops, updates, failure, and interruption.
 - `rules`: shared ordering and lifetime constraints, referenced rather than repeated.
 - `composition`: boundaries, exchanged values, and dependency contracts.
-- `realization` for remaining target-specific mappings and constraints; do not duplicate other sections.
+- `realization` for remaining target-specific mappings and constraints; do not duplicate other
+  sections.
 
 Define guarantees once and reference their IDs. Record rationale when alternatives change
-enforcement, coordination, compatibility, or resource costs; leave other implementation details in code.
-A chosen mechanism becomes a normative constraint only when explicitly agreed.
-For implementation notes, write precise predicates over the chosen representation and name their scope.
-Include important internal representation, ownership, and algorithm properties, not only public ones.
-Keep normative Invariants about contract state; record private design properties in design prose
-unless the representation is an agreed constraint. Preserve stable IDs and unrelated content.
-Explain how they enforce behavioral guarantees; distinguish design choices from Requirements.
-For examples, read [Spec syntax](references/example.md) or
-[Invariants](references/invariant-examples.md) as needed.
-Return missing or changed guarantees through the `to-spec` skill when recording is in scope.
-Review-only assignments return findings without editing the Spec.
+enforcement, coordination, compatibility, or resource costs; leave other implementation details in
+code. A chosen mechanism becomes a normative constraint only when explicitly agreed. For
+implementation notes, write precise predicates over the chosen representation and name their scope.
+Include important internal representation, ownership, and algorithm properties, not only public
+ones. Keep normative Invariants about contract state; record private design properties in design
+prose unless the representation is an agreed constraint. Preserve stable IDs and unrelated content.
+Explain how they enforce behavioral guarantees; distinguish design choices from Requirements. For
+examples, read [Spec syntax](references/example.md) or
+[Invariants](references/invariant-examples.md) as needed. Return missing or changed guarantees
+through the `to-spec` skill when recording is in scope. Review-only assignments return findings
+without editing the Spec.
 
-Use `principle-design-for-verification` to define checks and observations for material design claims.
+Use `principle-design-for-verification` to define checks and observations for material design
+claims.
 
 ## 4. Challenge and return
 

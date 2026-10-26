@@ -50,7 +50,7 @@ Use local installation commands for unpublished changes.
 
 ## Dependencies and project assumptions
 
-- Install Workflow as a complete suite; its methods invoke sibling skills by registered name.
+- Install Workflow as a complete suite; its playbooks hand sibling skills to agents by installed path.
 - Install both Effect skills together; they reference each other's guidance.
 - Engineering review of Effect code uses the Effect suite when those specialist lenses apply.
 - Workflow-aware engineering review requires the consuming project's Plans, Tasks, and tools.

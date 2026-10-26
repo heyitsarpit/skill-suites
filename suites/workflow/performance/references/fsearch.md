@@ -43,11 +43,10 @@ flowchart TD
   F --> R[Read survivors and match]
 ```
 
-Choose sparse entry visits or sequential scans by candidate count.
-For supported broad queries, visit promising names first. Stop when no unvisited name can beat
-the worst retained result.
-Apply SIMD and parallel batches to remaining large work; run small work inline.
-Choose the route from query structure and candidate count.
+Choose sparse entry visits or sequential scans by candidate count. For supported broad queries,
+visit promising names first. Stop when no unvisited name can beat the worst retained result. Apply
+SIMD and parallel batches to remaining large work; run small work inline. Choose the route from
+query structure and candidate count.
 
 ## Invariants and trade-offs
 

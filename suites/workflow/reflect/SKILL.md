@@ -30,10 +30,10 @@ location. Do not search unrelated projects' chats. If the transcript is unavaila
 digest of decisions, corrections, tool evidence, and source locations. Mark missing evidence; do
 not reconstruct tool use from memory.
 
-For the preferences lens, also read the user's history in the active workspace: since the last
-edit of their preferences when updating, otherwise the last two weeks, unless the user names
-another window or a broader scope. If history is unavailable, use the preferences the user
-supplied and report the gap. For large histories, search disjoint slices and keep evidence pointers and
+For the preferences lens, also read the user's history in the active workspace: since the last edit
+of their preferences when updating, otherwise the last two weeks, unless the user names another
+window or a broader scope. If history is unavailable, use the preferences the user supplied and
+report the gap. For large histories, search disjoint slices and keep evidence pointers and
 uncertainty.
 
 ## 2. Review through four lenses
@@ -81,10 +81,10 @@ For each substantive lesson, read the evidence, attempted approach, and correcti
 Prefer structural enforcement for recurring rules; keep prose for judgment. Improve an existing
 owner when it already covers the model. Resolve conflicting rules explicitly.
 
-For preferences, keep explicit preferences as stated. Treat inferred patterns as proposals that
-need independent occurrences in at least two conversations. Never promote an isolated incident
-into a standing rule. Ask one round about unresolved or contradictory preferences, reusing answers already given,
-and confirm inferred ones before adding them. Do not copy another person's preferences.
+For preferences, keep explicit preferences as stated. Treat inferred patterns as proposals that need
+independent occurrences in at least two conversations. Never promote an isolated incident into a
+standing rule. Ask one round about unresolved or contradictory preferences, reusing answers already
+given, and confirm inferred ones before adding them. Do not copy another person's preferences.
 
 Give one synthesizer [synthesizer.md](references/synthesizer.md), the full reviewer outputs, the
 derived proposals, and read access to spot-check citations and target packages. It returns
@@ -108,8 +108,8 @@ Apply approved items under `policy-writing`:
   keep transcript details out and put evidence pointers in the summary.
 
 Run the suite validator on every touched package: frontmatter, links, declared dependencies, and
-invocation policy. A saved file is not verified loading in the target harness. Behavioral changes need a realistic trial
-through `eval`, not only frontmatter validation.
+invocation policy. A saved file is not verified loading in the target harness. Behavioral changes
+need a realistic trial through `eval`, not only frontmatter validation.
 
 ## 6. Report
 

@@ -10,7 +10,8 @@ Check the recorded meaning as well as read-only CLI diagnostics. Keep the review
 - `proven_by` identifies a corresponding executable check. A declaration does not establish a
   passing run; actual results belong in Task evidence.
 - `enforced_by` cites a relevant invariant or known enforcing public boundary. When enforcement is
-  unknown, the text says so and retains an `open_by` obligation. Do not demand an invented mechanism.
+  unknown, the text says so and retains an `open_by` obligation. Do not demand an invented
+  mechanism.
 
 ## Lifecycle and lineage
 

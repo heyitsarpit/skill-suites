@@ -1,8 +1,16 @@
 ---
 name: check-spec
-description: Review Spec behavioral contracts, included implementation design, and verification coverage.
+description: >-
+  Review Spec behavioral contracts, included implementation design, and verification
+  coverage.
 metadata:
   kind: procedure
+  applies:
+    - policy-code-correctness
+    - policy-code-composition
+    - principle-design-for-verification
+    - policy-testing
+    - principle-claim-only-what-you-checked
 ---
 
 # Check the Spec
@@ -21,7 +29,8 @@ Read [recording criteria](references/recording.md) for coverage semantics and li
    Use `to-spec` for behavioral contract criteria:
 
    Require independently falsifiable guarantees, sources, conditions, validity points, preserved
-   scopes, and unique IDs. Separate Invariants, postconditions, progress, and optional design properties.
+   scopes, and unique IDs. Separate Invariants, postconditions, progress, and optional design
+   properties.
 
    For included design, use `policy-code-correctness`:
 
@@ -49,14 +58,14 @@ Read [recording criteria](references/recording.md) for coverage semantics and li
    as well as application. Apply review criteria without starting authoring or experiment phases.
    It owns realization guidance and method selection.
 
-3. Use the `principle-design-for-verification` and `policy-testing` skills to assess observations, diagnostics,
-   public production boundaries, and independently derived expectations.
-   Trace checks to invariants and required outcomes, including relevant boundary and failure cases.
-   Independently construct violating sequences; find undecided outcomes, tests that permit incorrect
-   behavior, and previously promised guarantees that disappeared. Traceability alone is insufficient.
-   Require coverage for every requirement and explicit unresolved implementation or evidence gaps.
-   Check public-boundary scenarios for invalid-input rejection and preservation of admitted facts
-   through later operations, without coupling tests to a private parser or representation.
+3. Use the `principle-design-for-verification` and `policy-testing` skills to assess observations,
+   diagnostics, public production boundaries, and independently derived expectations. Trace checks
+   to invariants and required outcomes, including relevant boundary and failure cases. Independently
+   construct violating sequences; find undecided outcomes, tests that permit incorrect behavior, and
+   previously promised guarantees that disappeared. Traceability alone is insufficient. Require
+   coverage for every requirement and explicit unresolved implementation or evidence gaps. Check
+   public-boundary scenarios for invalid-input rejection and preservation of admitted facts through
+   later operations, without coupling tests to a private parser or representation.
 4. Use `workflow-cli` for read-only artifact checks. Keep reviewed files unchanged.
    Syntax success does not establish completeness or passing behavior.
    Read the Spec as one document: flag repeated claims, bundled obligations, inconsistent names,

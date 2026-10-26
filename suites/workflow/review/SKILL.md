@@ -6,15 +6,21 @@ description: >-
   and a revision-bound verdict without applying fixes or merging.
 metadata:
   kind: procedure
+  applies:
+    - policy-records
+    - policy-testing
+    - principle-claim-only-what-you-checked
+    - policy-code-composition
+    - policy-code-correctness
 ---
 
 # Review
 
 Bind the review target, apply both lenses, verify findings, and report a revision-bound verdict.
 
-For consequential specialist questions, use [the lens guide](references/specialist-lenses.md)
-to assign focused coverage. Keep the same review packet and lead judgment.
-For findings requiring commitment or evidence reconciliation, apply `policy-records`: cite the Plan object, Spec contract,
+For consequential specialist questions, use [the lens guide](references/specialist-lenses.md) to
+assign focused coverage. Keep the same review packet and lead judgment. For findings requiring
+commitment or evidence reconciliation, apply `policy-records`: cite the Plan object, Spec contract,
 or Task acceptance and report the implication. Review remains read-only.
 
 Review the integrated result, not just worker receipts. Challenge the implementation against
@@ -86,7 +92,6 @@ Give a verdict for this snapshot: **changes required**, **no blocking findings**
 **inconclusive** when evidence cannot settle acceptance.
 A clean review is not a merge authorization.
 
-Report repair findings and contract gaps with a recommended next action.
-Objective conflicts return to the human.
-After repairs, review the changed snapshot and invalidate affected evidence. Retrospective learning
-and merging happen downstream.
+Report repair findings and contract gaps with a recommended next action. Objective conflicts return
+to the human. After repairs, review the changed snapshot and invalidate affected evidence.
+Retrospective learning and merging happen downstream.

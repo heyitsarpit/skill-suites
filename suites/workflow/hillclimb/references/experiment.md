@@ -4,11 +4,11 @@ Read your role sections and the shared run/measurement contract.
 
 ## Establish the run: experiment author
 
-If an attempt requires changing an agreed guarantee, use `policy-records` to expose the finding and proposal before
-continuing that attempt. Keep run evidence in the ledger below.
-Read the owning Task and its Plan references. Confirm the target, units, stopping condition,
-workload, environment, selected diagnostic tools, regression tests, invariants, and run budget.
-Surface missing commitments before tuning. Do not substitute another metric or relax the target.
+If an attempt requires changing an agreed guarantee, use `policy-records` to expose the finding and
+proposal before continuing that attempt. Keep run evidence in the ledger below. Read the owning Task
+and its Plan references. Confirm the target, units, stopping condition, workload, environment,
+selected diagnostic tools, regression tests, invariants, and run budget. Surface missing commitments
+before tuning. Do not substitute another metric or relax the target.
 
 Inspect HEAD, existing changes, and prior performance commits with their evidence.
 Identify each measured code state by commit, plus a saved patch for uncommitted changes.
@@ -31,8 +31,7 @@ reporting a comparison. Keep the agreed target and run budget; this checklist au
    variation. Alternate baseline and candidate runs against drift. Collect profiles separately when
    their overhead distorts timing. For reported failures, reproduce the target symptom and check
    relevant control workloads. Return the baseline, regression results, harness revision, and
-   sampling method
-   for approval.
+   sampling method for approval.
 
 The script calculates and prints sample count, median, min/max, errors, work counts, and deltas.
 Provide a per-run option to append detailed TSV records.
@@ -70,20 +69,20 @@ Identify an uncommitted snapshot by its base commit and saved patch.
 
 ## Propose an attempt: experiment author
 
-Read the ledger and diagnostics. Name the limiting mechanism and one bounded hypothesis. Use `performance` only for missing candidate guidance.
+Read the ledger and diagnostics. Name the limiting mechanism and one bounded hypothesis. Use
+`performance` only for missing candidate guidance.
 Return the hypothesis, expected work reduction, added costs, invariant, and measurement criterion.
 Revisit rejected ideas only with new evidence. Return repeated failed premises for investigation
 using `principle-fix-root-causes`.
 
 ## Implement an attempt: executor
 
-Read the supplied Task, baseline, write scope, hypothesis, checks, and restoration boundary. Use `execute-task`, including assigned tests
-and lint (`setup-workflow`). Make one change; do not stack
-unmeasured
-changes.
-Return the patch, snapshot, actual checks, and unresolved gaps. Wait for the measurement verdict.
-For reject or inconclusive, save evidence and patch, then restore only your attempt.
-Commit a kept attempt only when authorized; otherwise retain its tested state and saved patch.
+Read the supplied Task, baseline, write scope, hypothesis, checks, and restoration boundary. Use
+`execute-task`, including assigned tests and lint (`setup-workflow`). Make one change; do not stack
+unmeasured changes. Return the patch, snapshot, actual checks, and unresolved gaps. Wait for the
+measurement verdict. For reject or inconclusive, save evidence and patch, then restore only your
+attempt. Commit a kept attempt only when authorized; otherwise retain its tested state and saved
+patch.
 
 ## Assess an attempt: measurement checker
 

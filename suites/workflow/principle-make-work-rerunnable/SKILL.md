@@ -6,6 +6,8 @@ description: >-
   materially easier to repeat or review; reuse an adequate existing tool first.
 metadata:
   kind: principle
+  applies:
+    - principle-design-for-verification
 ---
 
 # Build the Lever
@@ -13,10 +15,9 @@ metadata:
 When tooling makes non-trivial work checkable or repeatable, build the tool that does it instead
 of doing it by hand. Reuse an adequate existing tool before adding one.
 
-**Why:** Codemods, generators, and scripts repeat work consistently and rerun cheaply.
-Reviewers can inspect and rerun each tool.
-Hand-done changes can only be re-verified by redoing them. A deterministic script turns
-"trust me" into "run this."
+**Why:** Codemods, generators, and scripts repeat work consistently and rerun cheaply. Reviewers can
+inspect and rerun each tool. Hand-done changes can only be re-verified by redoing them. A
+deterministic script turns "trust me" into "run this."
 
 **Pattern:**
 
@@ -36,8 +37,9 @@ Hand-done changes can only be re-verified by redoing them. A deterministic scrip
 one-off tool when it makes the work checkable. Skip new tooling for a few obvious edits or
 when its construction and maintenance cost exceed its verification value.
 
-Design targets and evidence in accordance with `principle-design-for-verification`. Respect the supplied write scope
-and resource budget; tooling does not authorize a broader migration or automatic commit.
+Design targets and evidence in accordance with `principle-design-for-verification`. Respect the
+supplied write scope and resource budget; tooling does not authorize a broader migration or
+automatic commit.
 
 This principle makes the current work rerunnable. Structural enforcement of a recurring mistake
 is a separate responsibility.

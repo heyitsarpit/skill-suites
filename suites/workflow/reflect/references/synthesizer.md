@@ -23,9 +23,9 @@ Reviewer outputs:
 
 Apply each criterion to every finding:
 
-- Record ownership: project facts,
-  causal evidence, and contract gaps go to Backlog with their affected record and proposed handoff,
-  not Accepted skill edits. Reusable workflow lessons still need the checks below.
+- Record ownership: project facts, causal evidence, and contract gaps go to Backlog with their
+  affected record and proposed handoff, not Accepted skill edits. Reusable workflow lessons still
+  need the checks below.
 - Durability: still true in 6 months once paths, SHAs, tool versions, and code shapes have changed.
 - Specificity: broad enough to apply across tasks, precise enough that a future agent recognizes
   when to use it. Reject vague platitudes ("write good code") and hyper-specific facts

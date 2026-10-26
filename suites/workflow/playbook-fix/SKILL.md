@@ -40,15 +40,18 @@ Code stays uncommitted unless the user asked; publishing belongs to `playbook-sh
    matching Task and relevant contracts. Reuse a valid supplied reproduction instead of starting
    over. Use `change-impact` for unclear boundaries.
 2. **Diagnose.** Run `diagnose`.
-   - *Live:* reproduce on the real surface, in owned or authorized test state. For a running
+   - *Live:* name the revision, running instance, and workload, then reproduce on the real surface,
+     in owned or authorized test state. For a running
      system, capture a profile, heap, trace, or blocked state suited to the symptom, and label
      instrumentation overhead and incomplete access. Test the strongest mechanism with a
-     discriminating probe in a disposable environment.
-   - *Capture:* treat the supplied artifact as fixed data. Identify its format, capture
-     conditions, revision, time range, and symbols; missing provenance limits attribution, so
-     record it instead of guessing a source line. Convert large data into a queryable shape with
-     existing tools and keep the originals. Compare paired captures only under comparable
-     conditions. Do not run live probes; name the one that would settle the question.
+     discriminating probe in a disposable environment. If a probe is inconclusive, repeat the
+     cheapest distinguishing probe within budget and keep the failed evidence.
+   - *Capture:* treat the supplied artifact as fixed data. Identify its format, capture conditions,
+     revision, time range, and symbols; missing provenance limits attribution, so record it instead
+     of guessing a source line. Convert large data into a queryable shape with existing tools and
+     keep the originals. Compare paired captures only under comparable conditions. Do not run live
+     probes; name the one that would settle the question. Recheck revised findings within budget,
+     and keep unresolved provenance as a limitation.
    - Separate a hot frame, retaining path, or timing correlation from a demonstrated cause.
      A plausible story is not a cause. If a fix already exists, compare it with the failing
      baseline before writing another.
@@ -71,6 +74,6 @@ If you delegate a step, follow `policy-delegation`: hand over installed skill pa
 
 ## Return
 
-The failure, demonstrated cause or strongest hypothesis, decisive observation, source attribution,
-capture paths, repair, before and after evidence, revision, and remaining limits.
-For a performance cause, recommend `playbook-performance`.
+The failure, demonstrated cause or strongest hypothesis with its confidence, decisive observation,
+source attribution, capture paths, repair, before and after evidence, revision, and remaining
+limits. For a performance cause, recommend `playbook-performance`.

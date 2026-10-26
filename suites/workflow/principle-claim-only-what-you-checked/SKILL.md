@@ -5,6 +5,8 @@ description: >-
   and what stayed unverified. Apply whenever you report results, verdicts, or completion.
 metadata:
   kind: principle
+  applies:
+    - principle-design-for-verification
 ---
 
 # Claim Only What You Checked

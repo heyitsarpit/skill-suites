@@ -43,15 +43,15 @@ the fixes. Each failure under a shared premise is evidence about that premise.
 - **Get a discriminating observation before the next fix:** one whose result separates the
   competing causes. Do not start another fix under the same premise until you have it. If the
   observation is blocked, report what is needed.
-- **Keep the next experiment bounded** in scope and resources. If evidence changes the objective or an agreed constraint,
-  return that decision to the user rather than silently relaxing the check.
+- **Keep the next experiment bounded** in scope and resources. If evidence changes the objective or
+  an agreed constraint, return that decision to the user rather than silently relaxing the check.
 
-Questioning a premise challenges a fact the design assumes; it does not require rebuilding the
-whole design, and failure alone does not authorize a reversal. State the premise's source, the
-failed attempts, the discriminating observation, and the proposed implication. When the premise is recorded intent
-(a Plan decision, Spec guarantee, or Task approach), keep the failed attempts and discriminating
-evidence in the Task while proposing a change. An unrecorded hypothesis is not an agreed
-commitment. `diagnose` holds techniques for choosing discriminating observations, including a
+Questioning a premise challenges a fact the design assumes; it does not require rebuilding the whole
+design, and failure alone does not authorize a reversal. State the premise's source, the failed
+attempts, the discriminating observation, and the proposed implication. When the premise is recorded
+intent (a Plan decision, Spec guarantee, or Task approach), keep the failed attempts and
+discriminating evidence in the Task while proposing a change. An unrecorded hypothesis is not an
+agreed commitment. `diagnose` holds techniques for choosing discriminating observations, including a
 census for imbalances.
 
 ## Record and verify

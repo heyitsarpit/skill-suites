@@ -1,78 +1,51 @@
 # Suite conventions
 
-## Skill classification
+Read [suites/workflow/DESIGN.md](suites/workflow/DESIGN.md) before changing the Workflow suite.
+It is the source of truth for kinds, naming, dependencies, and how to rewrite safely.
+Copied specialist skills in `suites/effect/` and `suites/engineering/` keep their source metadata
+and policies.
 
-Workflow-specific classification and invocation policies apply to `suites/workflow/`.
-Copied specialist skills retain their source metadata and policies.
+## Kinds and names (Workflow suite)
 
-- Set `metadata.kind` to `principle`, `procedure`, or `policy` in each skill's frontmatter.
-- Principles guide judgment across phases. Procedures describe a bounded method or workflow.
-- Policies define working standards and constraints. Apply them on relevant surfaces.
-- Procedures invoke relevant principles and policies by registered name; keep full rules in their
-  owning skills.
-- The mode can name inlined or diffused principles without creating a skill for each one.
+| Kind | Name | `metadata.kind` |
+|---|---|---|
+| Router | `workflow` | `procedure` |
+| Playbook | `playbook-*` | `playbook` |
+| Principle | `principle-*` | `principle` |
+| Policy | `policy-*` | `policy` |
+| Skill | no prefix | `procedure` |
 
-Use focused skill invocations where they improve the method. Do not require a principle catalogue.
+- A principle shapes judgment across all work. A policy is the standard for one kind of work.
+  A skill is one method. A playbook combines skills into one assignment with an endpoint.
+- Skills list the principles and policies they apply in `metadata.applies`.
+  Playbooks list the skills they run in `metadata.uses`. The validator checks both.
+- A skill never requires another procedure skill. It may suggest one. Playbooks combine skills.
 
-## Skill invocation
+## Referencing packages
 
-- Invoke other skills by registered name: Use the `writing` skill to draft a Plan.
-- Use each harness's native skill-loading mechanism. Do not assume a tool named `Skill` exists.
-  - Codex: select the named skill and load its discovered instructions.
-  - Claude Code: invoke the named skill through the `Skill` tool.
-  - Cursor: use the named skill through its native skill discovery and loading.
-  - Pi: read the named skill's discovered entrypoint and follow its instructions.
-  - OpenCode: invoke the `skill` tool with the registered name.
-- Keep `policy.allow_implicit_invocation: false` in supporting skills' `agents/openai.yaml`.
-  Keep automatic selection enabled for workflow. Named dependency loading remains to be verified
-  in Codex with this policy; do not equate it with a filesystem access restriction.
-- Omit `disable-model-invocation` for internally used skills so Claude Code can invoke them.
-- Keep read links for a skill's own supporting references. Only the owner selects its references.
-- Reading a discovered entrypoint is native loading in Codex and Pi, not a separate fallback.
-  If a required skill cannot be discovered or loaded, report the missing capability.
-- setup-workflow owns writes to installed workflow-configuration records. Consumers invoke lookup.
-
-## Architecture
-
-Read [outline.md](suites/workflow/outline.md) before Workflow suite changes.
-Use the `coordination-policy` skill for routing and delegation.
-Write for the assigned reader; keep discovery upstream and operational invariants local.
-Obvious top-level conversational skills need no role declaration or artificial hierarchy.
-Keep `agent:` phase assignments in playbooks; record role/model defaults in workflow-configuration.
-Setup writes role/model preferences; workflow-configuration returns them. Playbooks select staffing
-after the work is known.
-Specialist skills define reusable methods.
-Write skills as standalone methods. Keep phase progression and cross-workflow routing in playbooks.
-Internal comparison, review, and repair steps remain part of the methods that need them.
+- Name packages in backticks: "apply `policy-testing`", "run `execute-task`".
+  Do not write "Use the `name` skill"; the validator rejects it.
+- Whoever delegates work hands over installed `SKILL.md` paths, not names
+  (see `policy-delegation`). Name-only loading failed in trials in both harnesses.
+- Keep read links for a package's own references only. Never link into another package's files.
+- `workflow` and `playbook-*` set `allow_implicit_invocation: true` in `agents/openai.yaml`;
+  every other package sets it to `false`. Omit `disable-model-invocation`.
 
 ## Writing and edits
 
-- Write fact-first prose with short sentences and useful bullets.
+- Apply `policy-writing`: fact-first prose, short sentences, direct instructions.
+- Keep authored Markdown lines at most 100 characters, except tables and long links.
 - Make surgical changes for small requests. Preserve unrelated content.
-- Change only passages needed to fix an identified problem.
-  Preserve wording and structure elsewhere.
-- Keep authored Markdown source lines at most 100 characters.
+- For a substantial rewrite, inventory every obligation first and account for each one as kept,
+  moved, or dropped with a reason. Store inventories in `archived/inventories/`.
+- Never delete a package; move it to `archived/`.
 
-## Author cohesive skills
+## Validation
 
-- Use the `writing` skill before drafting or revising prose.
-  Keep instructions explicit, simple and short.
-- Give each procedure a distinct trigger, responsibility, and result. Reuse existing owners before
-  adding a skill or duplicating a method.
-- Check relevant core principles before writing or revising a procedure. Resolve conflicts with
-  their owning guidance; do not silently introduce a competing rule.
-- Reference each needed principle or procedure where it applies. State when to invoke it and what
-  to apply or return. Keep its full rules in the owner; do not load unrelated principles by default.
-- When shortening, preserve useful methods, references, checks, and exceptions.
-- Remove caller/playbook/record-writer machinery from ordinary skills. Keep domain ownership.
-- Require writing where substantial prose authoring is part of the method: Plans, Specs, Tasks,
-  skill instructions, or explanations. Place the instruction at the relevant writing step.
-  Do not add it to technical methods merely because they return findings or status.
-- Invoke workflow-cli when its artifact mechanics are needed.
+```sh
+uv run --with pyyaml python scripts/validate-suite.py
+uv run --with pyyaml python -m unittest discover -s scripts -p 'test_*.py'
+```
 
-## Skill development
-
-- Maintain the suite outline before implementation.
-- For this rewrite, use batches of five skills with one writer per skill.
-  The primary agent reviews and corrects the batch before starting the next.
-- Separate agreed requirements from proposals. Do not invent project conventions.
+Structural validation does not prove behavior. Test behavior changes with `eval` trials in Codex
+and Claude Code.

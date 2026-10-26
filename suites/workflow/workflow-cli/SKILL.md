@@ -25,12 +25,11 @@ records.
 
 ## Preferred route
 
-Use commands for creation, short field edits, queries, and relationships.
-Prefer `--json` when parsing results.
-Edit files directly for structural and surgical prose changes, Plan objects, and Spec bodies.
-Read existing content before replacing it. Preserve IDs, nesting, and unrelated work.
-For artifact grammar, read [the syntax starter](syntax.md) or a valid existing artifact.
-Do not invent schema fields.
+Use commands for creation, short field edits, queries, and relationships. Prefer `--json` when
+parsing results. Edit files directly for structural and surgical prose changes, Plan objects, and
+Spec bodies. Read existing content before replacing it. Preserve IDs, nesting, and unrelated work.
+For artifact grammar, read [the syntax starter](syntax.md) or a valid existing artifact. Do not
+invent schema fields.
 
 ## Core CLI workflow
 
@@ -136,12 +135,10 @@ workflow format workflow/tasks/Example/P1.task --write
 workflow check
 ```
 
-Replace the example path; repeat formatting for each changed artifact. Review the diff.
-Preserve formatter-produced continuation whitespace. Keep notes, tables, and resources in
-supported text blocks.
-For read-only work, use `workflow check` or `workflow format PATH --check`.
-Skip write-mode formatting.
-Validation checks artifact and graph integrity, not completion or execution readiness.
+Replace the example path; repeat formatting for each changed artifact. Review the diff. Preserve
+formatter-produced continuation whitespace. Keep notes, tables, and resources in supported text
+blocks. For read-only work, use `workflow check` or `workflow format PATH --check`. Skip write-mode
+formatting. Validation checks artifact and graph integrity, not completion or execution readiness.
 
 ## Index, recovery, and transfer
 

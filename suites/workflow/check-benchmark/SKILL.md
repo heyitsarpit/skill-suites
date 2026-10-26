@@ -6,13 +6,16 @@ description: >-
   and measured speedup or regression claims.
 metadata:
   kind: procedure
+  applies:
+    - principle-explain-measurements
+    - principle-claim-only-what-you-checked
 ---
 
 # Benchmark Checklist
 
-Use this when you produce a performance number: a before and after, a regression claim, a
-hillclimb harness, or a library or configuration choice. `principle-explain-measurements` says why. Answer each question with evidence
-from a run, not a guess about the code.
+Use this when you produce a performance number: a before and after, a regression claim, a hillclimb
+harness, or a library or configuration choice. `principle-explain-measurements` says why. Answer
+each question with evidence from a run, not a guess about the code.
 
 For a quick ballpark the user asked for, one run is enough. Still check questions 4 and 7 and say
 it is one run. Skip the rest unless it looks wrong. A choice between options is not a ballpark.

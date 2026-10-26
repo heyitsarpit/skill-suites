@@ -6,6 +6,9 @@ description: >-
   Use before design or implementation, or to assess a consequential change.
 metadata:
   kind: procedure
+  applies:
+    - policy-testing
+    - policy-records
 ---
 
 # Change Impact
@@ -13,10 +16,10 @@ metadata:
 Find where an engineering change belongs and what it could break, before it ships.
 Start from a request, tentative direction, or diff; a finished design is not required.
 
-Companion to `explain-how` and `explain-why`. How
-tells you what the code does.
-Why tells you why it's shaped that way. Change impact explores the affected code and consequences
-together. Reuse existing findings; use how or why only for missing facts affecting the assessment.
+Companion to `explain-how` and `explain-why`. How tells you what the code does. Why tells you why
+it's shaped that way. Change impact explores the affected code and consequences together. Reuse
+existing findings; use `explain-how` or `explain-why` only for missing facts affecting the
+assessment.
 
 Trace behavior beyond caller lists to find risks a symbol search cannot show.
 
@@ -46,12 +49,11 @@ function you're worried about.
    Locate boundaries, protocols, owners, and reuse options while tracing possible consequences.
    For a diff, inspect added, changed, and deleted symbols, including implicit behavior changes.
    Read relevant Plans, Tasks, and Specs; distinguish intended guarantees from current behavior.
-   Use why's evidence-anchor step for local history and rationale when needed.
+   Use `explain-why`'s evidence-anchor step for local history and rationale when needed.
 2. Find the pivotal fact the safety assessment depends on. Most changes that look risky are safe
    because of a single fact, like "this call only drops already-dead cache entries and does nothing
-   else". Find that
-   fact. If it holds, most risky cases are cleared at once. Spend your time here, not on a long list
-   of maybes.
+   else". Find that fact. If it holds, most risky cases are cleared at once. Spend your time here,
+   not on a long list of maybes.
 3. Look where grep stops. Read the source of the library you call, and check its pinned version and
    any local patch. Work out when things run: microtasks, unmount and teardown, Solid versus React.
    Follow what a symbol search misses: the JSON an API returns, a DB column, a wire format, another
@@ -61,10 +63,9 @@ function you're worried about.
    Cite a real `file:line`, a search that finds nothing is still an answer, and never make up a
    caller or an API.
 5. Prove the pivotal facts where existing code can establish them. Run a real check and show what
-   happened, applying `policy-testing`. If the
-   implementation or needed
-   harness does not exist, state the obligation and required check; do not claim passing evidence.
-   Revisit exploration when a risk changes scope or reuse. Scale checks to consequential claims.
+   happened, applying `policy-testing`. If the implementation or needed harness does not exist,
+   state the obligation and required check; do not claim passing evidence. Revisit exploration when
+   a risk changes scope or reuse. Scale checks to consequential claims.
 
 ## What to hand back
 
@@ -78,9 +79,9 @@ function you're worried about.
   existing script or the harness work needed.
 
 Tie proof to its revision and conditions. Recheck when the implementation or those conditions
-change. When risks change recorded scope, constraints, or guarantees, apply `policy-records`: return affected references and proof
-obligations, with proposed Plan or Spec implications separate from Task evidence.
-A direct request returns the assessment without creating workflow artifacts.
+change. When risks change recorded scope, constraints, or guarantees, apply `policy-records`: return
+affected references and proof obligations, with proposed Plan or Spec implications separate from
+Task evidence. A direct request returns the assessment without creating workflow artifacts.
 Recommend the next action; do not start another phase automatically.
 
 **Reply:** the assessment above, with pivotal facts proven or marked unproven.

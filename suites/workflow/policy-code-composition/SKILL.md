@@ -5,6 +5,9 @@ description: >-
   Apply when designing or changing module boundaries, interfaces, composition, or abstractions.
 metadata:
   kind: policy
+  applies:
+    - principle-enforce-with-structure
+    - policy-code-correctness
 ---
 
 # Code Composition
@@ -34,14 +37,13 @@ Each boundary may itself compose smaller boundaries under the same rules.
 ValidatedRecipient carries the fact that recipient format was checked.
 Levels do not prescribe folders or code constructs.
 
-Identify the protocol and established facts at each boundary.
-Establish validity at the earliest boundary with enough information and authority; carry those facts
-in validated protocols. Keep changing-state checks with the owner at use.
-Filter invalid work only when omission is part of the contract; otherwise reject it explicitly.
-Refactor mechanisms while preserving contract guarantees. Required facts and workflow policy
-belong in the contract. Use `to-design` for an optional implementation proposal
-or review.
-Use `to-spec` for behavioral contracts and `to-design` for recorded implementation design.
+Identify the protocol and established facts at each boundary. Establish validity at the earliest
+boundary with enough information and authority; carry those facts in validated protocols. Keep
+changing-state checks with the owner at use. Filter invalid work only when omission is part of the
+contract; otherwise reject it explicitly. Refactor mechanisms while preserving contract guarantees.
+Required facts and workflow policy belong in the contract. Use `to-design` for an optional
+implementation proposal or review. Use `to-spec` for behavioral contracts and `to-design` for
+recorded implementation design.
 
 ## 1. Trace the flow
 
@@ -126,12 +128,11 @@ gas     = estimateGas(message)
 step    = buildStep(call, gas)
 ```
 
-Each boundary hides *how* it implements its concern.
-The caller keeps ordering, branching, and retry/fallback policy visible.
-Don't add a helper only to remove repeated syntax.
-Before threading a signal through several boundaries, check whether existing ownership or another
-representation removes the need.
-Keep framework wiring mechanical; put domain transformations in framework-independent functions.
+Each boundary hides *how* it implements its concern. The caller keeps ordering, branching, and
+retry/fallback policy visible. Don't add a helper only to remove repeated syntax. Before threading a
+signal through several boundaries, check whether existing ownership or another representation
+removes the need. Keep framework wiring mechanical; put domain transformations in
+framework-independent functions.
 
 ## 7. Put each fact in exactly one place
 
@@ -205,10 +206,9 @@ Remove pass-through layers that add no policy, adaptation, or hidden knowledge.
 Keep mutable state in the smallest scope that owns its lifetime; derive values instead of syncing
 copies.
 
-Keep comments explaining rationale or external constraints. Remove narration and stale claims. Use `principle-enforce-with-structure` for enforceable
-constraints.
-Remove constraint warnings only after enforcement covers them; retain necessary rationale and
-exceptions.
+Keep comments explaining rationale or external constraints. Remove narration and stale claims. Use
+`principle-enforce-with-structure` for enforceable constraints. Remove constraint warnings only
+after enforcement covers them; retain necessary rationale and exceptions.
 
 ## When composition discovers another owner
 

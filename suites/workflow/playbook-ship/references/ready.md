@@ -16,8 +16,8 @@ Readiness never merges. Landing is a separate request.
    retry can test a transient failure; repeated failure needs reclassification and logs, not blind
    retries. Use `diagnose` for unclear product failures.
 5. **Repair code** through `execute-task` with a ready owning Task (draft one with `to-task` if
-   missing). Batch related fixes before a push. Rebases and retargets belong to the PR's single
-   lifecycle owner.
+   missing). Batch related fixes before a push. Rebases, retargets, and other shared topology
+   writes belong to the PR's single lifecycle owner, not to readiness work.
 6. **After every push,** reread head, checks, comments, and mergeability. Reconcile ambiguous
    pushes or replies before retrying. Invalidate evidence affected by changed patches, bases, or
    conditions, and recheck affected acceptance and review before claiming ready.

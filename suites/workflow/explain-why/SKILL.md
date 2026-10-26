@@ -3,9 +3,12 @@ name: explain-why
 description: >-
   Investigate why existing software or a decision took its current shape using Plans,
   Specs, Task records, documentation, comments, and Git history. Return cited rationale,
-  inferences, and gaps. Use how for runtime behavior.
+  inferences, and gaps. For runtime behavior, use explain-how.
 metadata:
   kind: procedure
+  applies:
+    - policy-writing
+    - principle-claim-only-what-you-checked
 ---
 
 # Why
@@ -16,8 +19,8 @@ Start with local sources. For requested or directly linked connected evidence, u
 Direct invocation returns an answer without entering planning or creating workflow artifacts.
 Missing Plans, Specs, or history limit the answer; do not invent the rationale.
 
-Companion to the `explain-how` skill. `explain-how` answers what the code does and how it works. `explain-why` answers what
-forces led to its shape.
+Companion to the `explain-how` skill. `explain-how` answers what the code does and how it works.
+`explain-why` answers what forces led to its shape.
 
 Investigators read assigned sources without modifying files or external state. Reuse evidence
 anchors and findings supplied by change-impact or how.
@@ -99,12 +102,11 @@ Present cited findings and confidence analysis. Preserve confidence language.
 ## Output Format
 
 Use the structure in `references/synthesizer-prompt.md`. Adapt sections to the question while
-preserving confidence separation.
-Report consulted sources, searches that found nothing, and skipped sources with reasons.
+preserving confidence separation. Report consulted sources, searches that found nothing, and skipped
+sources with reasons.
 
-If the user's `explain-why` question precedes changing this code, convert the lineage findings into a
-Preserve / Change / Avoid / Risk constraint set
-suitable for planning the change.
+If the user's `explain-why` question precedes changing this code, convert the lineage findings into
+a Preserve / Change / Avoid / Risk constraint set suitable for planning the change.
 
 ## Common Failure Modes to Avoid
 

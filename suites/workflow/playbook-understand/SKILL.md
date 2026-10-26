@@ -44,7 +44,8 @@ request, run `explain-how` in teaching mode and blend in `explain-why` findings.
 
 ## Catching up
 
-For a pickup, also compare intended and actual work: Git base and head, uncommitted files, Tasks,
+For a pickup, read recent working state first, then the decision anchors behind it (`catch-up`).
+Then compare intended and actual work: Git base and head, uncommitted files, Tasks,
 Specs, pull requests, and running workers. Separate complete, stale, pending, and unavailable
 evidence, and name the first incomplete gate. Do not repeat valid reproduction or design just to
 orient yourself. Never assume an old worker identifier is still live. A briefing request returns a

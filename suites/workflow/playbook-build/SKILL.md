@@ -40,8 +40,9 @@ one with `to-task` for a small, clear change.
 3. **Implement.** Run `execute-task` for each Task: implementation, tests, lint, and self-checks.
    Keep coupled work with one author. Fan out independent ready Tasks in parallel only when write
    scopes separate cleanly, using the fan-out procedure in `policy-delegation`.
-4. **Check acceptance independently.** Run `check-task` in a fresh context, never by the author,
-   with the actual patch and evidence. Use `check-runtime` for missing complete-path evidence on
+4. **Check acceptance independently.** Check each code-ready patch, in proportion to its
+   consequences: run `check-task` in a fresh context, never by the author, with the actual patch
+   and evidence. Use `check-runtime` for missing complete-path evidence on
    the real interface. Run `review` when the Task or the user requires independent review.
 5. **Repair.** Return product failures to the author; contract or design gaps to the Spec owner;
    unclear causes to `diagnose`. Repeat affected checks after each repair. A changed patch, base,

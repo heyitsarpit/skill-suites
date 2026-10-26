@@ -7,8 +7,8 @@ Use this for an explicit pause or a required handoff. A request to keep going is
 
 1. Stop dispatching new work. Ask each worker to finish its current atomic step or back out only
    that step's owned changes. Stop owned workers through supported controls and collect their
-   completed outputs and partial state. Record workers or external jobs that could not stop.
-   Do not interrupt unrelated work.
+   completed outputs and partial state. Isolate any writer that cannot stop before releasing its
+   scope, and record workers or external jobs that could not stop. Do not interrupt unrelated work.
 
 ## Preserve resources
 
@@ -21,14 +21,16 @@ Use this for an explicit pause or a required handoff. A request to keep going is
 3. Apply `policy-records` to material outstanding work. Update the owning Task through its
    procedure, or an existing supporting note when no Task exists. Keep substantial notes in
    `workflow/reference/` or the project's existing location.
-4. Record intent, decisions, exact state, completed checks and conditions, unresolved issues,
-   resource ownership, evidence paths, and the first resume action. Link prior records instead of
-   copying them. Keep the checkpoint durable and reachable; state any persistence limit.
+4. Record intent, the current authority boundary, decisions, exact state, completed checks and
+   conditions, unresolved issues, resource ownership, evidence paths, the first resume action, and
+   the remaining budget. Link prior records instead of copying them. Keep the checkpoint durable and
+   reachable; state any persistence limit.
 
 ## Hand back
 
-5. Return the checkpoint path, saved versus unsaved state, remaining worker status, and the first
-   resume action. On resumption, use `catch-up` to recover state, and check consequential claims
-   before accepting delayed outputs.
+5. Account for every attempt as finished or explicitly handed off. Return the stop boundary, the
+   checkpoint path, saved versus unsaved state, remaining worker status, the pending gate, and the
+   first resume action. On resumption, use `catch-up` to recover state, and check consequential
+   claims before accepting delayed outputs.
 
 A checkpoint records a stop, not completion or acceptance. Stale evidence stays stale after a pause.

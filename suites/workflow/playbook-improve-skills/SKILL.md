@@ -38,22 +38,26 @@ approval before applying anything.
 
 ## Write
 
-1. **Define the package.** State its kind (router, playbook, principle, policy, or skill), its
+1. **Read first:** the requested purpose, the existing package, DESIGN.md, and the packages that
+   own related rules.
+2. **Define the package.** State its kind (router, playbook, principle, policy, or skill), its
    trigger, intended reader, inputs, permitted writes, output, and how completion is proved.
    Before drafting, define realistic requests and observable success and failure cases.
    Extend an existing owner when it already covers the method.
-2. **Draft under `policy-writing`.** Lead with prescriptions. Name actual paths and supported
-   commands. A skill holds its whole method in `SKILL.md`; references hold optional depth.
-   List principles and policies in `metadata.applies`; a playbook lists its skills in
+3. **Draft under `policy-writing`.** Lead with prescriptions. Name actual paths and supported
+   commands. A skill holds its whole method in `SKILL.md`; references hold optional or conditional
+   depth. List principles and policies in `metadata.applies`; a playbook lists its skills in
    `metadata.uses`. A skill never requires another procedure skill.
-3. **For a substantial rewrite,** inventory every obligation in the old text first and account for
+4. **For a substantial rewrite,** inventory every obligation in the old text first and account for
    each one as kept, moved, or dropped with a reason; an independent checker compares the inventory
    with the new text.
-4. **Prefer enforcement.** When a rule keeps being broken, add a check
+5. **Prefer enforcement.** When a rule keeps being broken, add a check
    (`principle-enforce-with-structure`) instead of more prose. Keep proposals, accepted guidance,
    and structural enforcement distinct.
-5. **Validate structure.** Check frontmatter, names, links, and invocation policy with the suite
-   validator, and read the full diff. Structural validity proves no behavior.
+6. **Write and validate.** Write to the established location; preserve unrelated metadata and do
+   not invent platform configuration formats. Check frontmatter, names, links, and invocation
+   policy with the suite validator, run every new executable helper, and read the full diff.
+   Recheck corrected packages. Structural validity proves no behavior.
 
 ## Prove
 
@@ -64,5 +68,5 @@ If you delegate a step, follow `policy-delegation`: hand over installed skill pa
 
 ## Return
 
-Packages changed or added, the prescriptions that change decisions, validation output, trial
-results and their limits, and the next recommended step.
+Packages changed or added with their revision, owners reused, the prescriptions that change
+decisions, validation output, trial results and their limits, and the next recommended step.

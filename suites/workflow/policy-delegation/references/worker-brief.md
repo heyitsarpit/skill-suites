@@ -16,7 +16,8 @@ corrects it if not. Use the same root for `--root`.
   validity. Link supporting files in `workflow/reference/` or their existing locations.
 - **Method:** absolute paths to each installed `SKILL.md` to read before starting, plus every
   principle and policy listed in their `metadata.applies`. Ask the worker to report any file it
-  could not read. Fill prompt templates with the actual question and inputs.
+  could not read. Give the skills root and say that any other package named in backticks lives at
+  `<skills-root>/NAME/SKILL.md`. Fill prompt templates with the actual question and inputs.
 - **Role and model:** the role, and the model and effort from `setup-workflow`'s records or an
   explicit override.
 - **Acceptance:** observable criteria, check commands or recipes, and required conditions.
@@ -50,6 +51,7 @@ Method: read before starting, and report any file you cannot read:
   /repo/.agents/skills/policy-testing/SKILL.md
   /repo/.agents/skills/policy-code-composition/SKILL.md
   /repo/.agents/skills/principle-claim-only-what-you-checked/SKILL.md
+  Other packages named in backticks live at /repo/.agents/skills/NAME/SKILL.md.
 Scope: /repo/src/request.ts and /repo/test/request.test.ts. Preserve unrelated changes.
 Authority: edit within scope and run checks. No commits.
 Checks: npm test -- request.test.ts; lint and format per setup-workflow's tools record.

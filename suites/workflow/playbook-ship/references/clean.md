@@ -15,7 +15,8 @@ A stale-looking checkout may still hold active work or a worker's only copy of i
    force-remove a checkout because normal removal refused it.
 5. Delete only authorized branches. Afterward, verify retained commits or recovery artifacts and
    the surviving worktree inventory. Report removal separately from reclaimed space. Reconcile
-   actual state before a retry; never broaden deletion to force success.
+   actual state before a retry; never broaden deletion to force success. When
+   removal fails or recovery evidence is missing, stop and report to the user.
 6. Simulators and caches are separate named targets, only when requested, under the same usage and
    ownership checks.
 

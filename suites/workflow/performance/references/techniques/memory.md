@@ -40,4 +40,5 @@
 Apply its measurements to GPU accesses; inspect actual cache behavior before transferring
 conclusions to CPUs.
 
-[bandwidth]: https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html#throughput-reported-by-visual-profiler
+[bandwidth]:
+https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html#throughput-reported-by-visual-profiler

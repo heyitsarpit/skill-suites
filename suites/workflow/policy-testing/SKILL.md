@@ -5,27 +5,27 @@ description: >-
   Apply when designing, writing, changing, or reviewing integration, E2E, fuzz, or golden tests.
 metadata:
   kind: policy
+  applies:
+    - principle-design-for-verification
+    - policy-records
 ---
 
 # Testing Policy
 
-Do not add unit tests. Do not relabel isolated implementation-detail checks as behavior tests.
-The ban prioritizes refactor freedom and avoids implementation coupling and maintenance overhead.
-Use `principle-design-for-verification` for targets and evidence.
-When a test exposes a consequential contract gap or conflicting expectation, apply
-`policy-records`: cite the expected commitment,
-return the
-failure and reproduction, and reconcile intended behavior against existing commitments before
-changing expectations. A failing test alone does not authorize a new guarantee.
+Do not add unit tests. Do not relabel isolated implementation-detail checks as behavior tests. The
+ban prioritizes refactor freedom and avoids implementation coupling and maintenance overhead. Use
+`principle-design-for-verification` for targets and evidence. When a test exposes a consequential
+contract gap or conflicting expectation, apply `policy-records`: cite the expected commitment,
+return the failure and reproduction, and reconcile intended behavior against existing commitments
+before changing expectations. A failing test alone does not authorize a new guarantee.
 
 ## Choose the boundary
 
-Name the production interface, behavior under test, and dependencies actually exercised.
-Exercise a boundary through its public interface used by real consumers; a test-only export
-does not qualify.
-Trace existing callers when the boundary is unclear.
-For example, exercise save/load through the public API with real serialization and storage,
-rather than testing a private serializer with mocked collaborators.
+Name the production interface, behavior under test, and dependencies actually exercised. Exercise a
+boundary through its public interface used by real consumers; a test-only export does not qualify.
+Trace existing callers when the boundary is unclear. For example, exercise save/load through the
+public API with real serialization and storage, rather than testing a private serializer with mocked
+collaborators.
 
 | Test scope           | Exercise                                | Protect                       |
 |----------------------|-----------------------------------------|-------------------------------|

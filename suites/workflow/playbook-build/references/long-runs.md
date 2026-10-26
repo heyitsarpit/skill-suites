@@ -9,8 +9,9 @@ program that outlives one session.
   signal. Reuse aligned intent; ask only about unresolved reserved choices.
 - Name the delivery ceiling. Building does not include committing, publishing, or landing unless
   the user asked (`policy-authority`).
-- Foreground work needs no scheduler. For waiting on events or continuing across sessions,
-  confirm the harness supports wake-ups or restarts before promising unattended work.
+- Foreground work needs no scheduler. Wait through one supported event or wake mechanism, and
+  only when needed. A multi-session program needs a supported wake for its audits, not a
+  remembered cadence; confirm support before promising unattended work.
 
 ## Run attempts
 
@@ -18,11 +19,15 @@ program that outlives one session.
   Keep accepted progress. Route failures before choosing the next attempt. Never stack untested
   fixes or weaken the predicate. Preserve rejected evidence and restore only that attempt's changes.
 - Give separate fixes their own checks. Park unrelated discoveries and return to the target.
+- Resolve failures from evidence before the next attempt: shrink the failed scope, repair the
+  missing capability, or replace an isolated stalled worker. Reconcile late results against the
+  current base before using them.
 - A plateau calls for a bounded pivot: state the changed hypothesis and its check before trying
   again.
 - For many independent Tasks, refill ready work as prerequisites finish, within the global limit,
   using the fan-out procedure in `policy-delegation`. For a new kind of work, run one
-  representative Task through every gate first; fix what the pilot exposes before scaling.
+  representative Task through every gate first; fix what the pilot exposes and rerun the affected
+  checks before scaling.
 - Assemble verified units continuously and recheck assembled behavior. Keep the dependency
   frontier green rather than building above a broken base.
 
