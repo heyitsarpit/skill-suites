@@ -33,7 +33,9 @@ configuration into the installed copy.
 Start each worker with fresh context (in Codex, `fork_turns: none`). It must be able to work
 without your chat history. Use [the brief template](references/worker-brief.md).
 Give it the goal, scope and write paths, inputs from records, method paths, acceptance and checks,
-budget, and what to return. Record inputs are paths to Plans, Tasks, and Specs, not summaries.
+budget, unresolved questions, and the return boundary. Record inputs are paths to Plans, Tasks,
+and Specs, not summaries. Omit irrelevant phases and reuse evidence that is still valid for the
+same revision and conditions. Skills keep their own local guards; the brief does not replace them.
 
 ## Roles
 
@@ -44,7 +46,8 @@ budget, and what to return. Record inputs are paths to Plans, Tasks, and Specs, 
 | Investigator | Collects evidence and findings | Change product code |
 | Coordinator | Dispatches, tracks, routes results, advances on verdicts | Do the substantive work it routes |
 
-Use a coordinator only when work fans out. One agent may hold compatible roles; say so.
+Use a coordinator only when work fans out. One agent may hold compatible roles; say so. A
+coordinator may do specialist work itself when it applies that method directly.
 A required independent check runs in a fresh context and never by the author.
 Self-checks do not satisfy a required independent check. If independence is lost, report it and
 keep that check open.
@@ -82,6 +85,11 @@ overrides from the user. When nothing is recorded, inherit the current model.
 | Contract or design gap | The Spec or design owner |
 | Evidence gap | The checker |
 | Authority or objective conflict | The user |
+
+Product questions go to the user; route the answer back to the author who records it. Reopen
+only decisions that findings invalidate. When delegation is unavailable, run the work serially
+yourself, report the lost independence, and keep required independent checks open. Establish a
+missing prerequisite with a narrow `setup-workflow` run, not a full setup.
 
 Before retrying failed work, get the diagnosed cause and what the next attempt changes.
 Do not repeat a failed assumption.

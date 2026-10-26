@@ -22,7 +22,9 @@ corrects it if not. Use the same root for `--root`.
 - **Acceptance:** observable criteria, check commands or recipes, and required conditions.
   Implementation work needs the configured lint and format commands and their final output.
 - **Budget:** time or attempt limit, stopping condition, and what to return if blocked.
-- **Return:** result, changed paths and revision, checks run with conditions, findings, and gaps.
+- **Open questions:** unresolved decisions the worker must not settle itself.
+- **Return:** the return boundary (where to stop), result, changed paths and revision, checks run
+  with conditions, findings, and gaps.
 
 Workers apply their assigned methods and constraints. They do not start later phases.
 Assign checking, integration, and record writes explicitly.

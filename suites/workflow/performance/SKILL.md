@@ -3,8 +3,8 @@ name: performance
 description: >-
   Make software fast enough for a named workload and budget: find what limits it, reduce work,
   and prove the result. Works by measuring running code, or by modeling costs when choosing a
-  shape before code exists. Use for slow software, performance reviews, and design choices where
-  scale matters. Repeated rounds toward a target use hillclimb.
+  shape before code exists. Use for slow software, performance reviews, optimization plans, hardware-aware
+  tuning, and design choices where scale matters. Repeated rounds toward a target use hillclimb.
 metadata:
   kind: procedure
   applies:
@@ -88,17 +88,18 @@ technique.
 | Loading, rendering, or interaction | [Frontend](references/techniques/frontend.md) |
 
 For each candidate, state its trigger, work removed, work added, preserved invariant, and
-validation metric. Rank by expected impact, evidence, and implementation cost.
+validation metric. Rank by expected impact, evidence, and implementation cost, and choose one
+bounded next attempt.
 
 - Move nonessential work off the critical path only within freshness, deadline, and resource
   bounds. Report shifted latency separately from reduced total work.
 - Compare lifetime costs and retained resources against the workload and budgets.
-- For caches and concurrent work, define freshness, queue limits, retries, deadlines,
+- For caches and concurrent work, define where applicable freshness, queue limits, retries, deadlines,
   cancellation, and overload behavior. Apply `policy-code-correctness` for ownership, lifetimes,
   and resource bounds, and `policy-code-composition` for access patterns, batching, and boundary
   costs.
 - Review persistent formats, APIs, and deployment constraints early; they are costly to reverse.
-- Reject complexity without demonstrated benefit unless an agreed contract requires it.
+- Reject complexity without demonstrated benefit unless an explicit architectural contract requires it.
 - Verify version-specific APIs, defaults, and techniques against [sources](references/sources.md).
 
 ## 4. Prove
@@ -113,15 +114,17 @@ implementation.
 
 **Measured, implementation authorized.** Make one bounded change with `execute-task`, including
 the configured lint. Pair targeted and end-to-end measures; include cold and warm behavior.
+Check acceptance on the final snapshot with `check-task`, independent of the author.
 Remeasure the assembled path and find its new limiting cost. Do not assume separate speedups add
 or multiply. Keep useful regression workloads. Unmet acceptance stays open.
 
-**Modeled.** Return the workload, budget, cost model, chosen strategy, alternatives, preserved
-guarantees, and the measurements that will confirm each prediction once code exists.
+**Modeled.** Return the workload, budget, cost model, chosen strategy, why it meets the workload
+and budget, its preconditions, alternatives, preserved guarantees, and the measurements that will
+confirm each prediction once code exists.
 
 ## Report
 
 Report comparisons through `check-benchmark`. Include correctness results, tradeoffs, limits, and
 evidence locations. Label unmeasured recommendations as hypotheses. Keep small findings brief.
 Record material findings in the owning Task within scope; report changed-contract proposals for
-the Spec. Revisit the model when the workload or implementation changes.
+the Spec. Revisit the model and the contracts when the workload or implementation changes.

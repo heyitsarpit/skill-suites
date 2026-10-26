@@ -31,8 +31,9 @@ digest of decisions, corrections, tool evidence, and source locations. Mark miss
 not reconstruct tool use from memory.
 
 For the preferences lens, also read the user's history in the active workspace: since the last
-edit of their preferences when updating, otherwise the last two weeks unless the user names
-another window. For large histories, search disjoint slices and keep evidence pointers and
+edit of their preferences when updating, otherwise the last two weeks, unless the user names
+another window or a broader scope. If history is unavailable, use the preferences the user
+supplied and report the gap. For large histories, search disjoint slices and keep evidence pointers and
 uncertainty.
 
 ## 2. Review through four lenses
@@ -62,7 +63,10 @@ For each substantive lesson, read the evidence, attempted approach, and correcti
    what the model changes about the next decision, with its conditions and exceptions. Test it
    against the original failure and a different case; expose unsupported generalizations.
 3. **State the proposal.** Make the prescription explicit, simple, and short. Name its owner and
-   trigger. Keep the proposal distinct from an accepted rule.
+   trigger. For a procedure, name its inputs, permitted writes, output locations, actions, and
+   completion criteria. Resolve paths and commands from project files; report missing
+   prerequisites instead of inventing them. Return the gap, the corrected model, the evidence, and
+   the proposal. Keep the proposal distinct from an accepted rule.
 
 ## 4. Route each lesson
 
@@ -79,8 +83,8 @@ owner when it already covers the model. Resolve conflicting rules explicitly.
 
 For preferences, keep explicit preferences as stated. Treat inferred patterns as proposals that
 need independent occurrences in at least two conversations. Never promote an isolated incident
-into a standing rule. Ask one round about unresolved or contradictory preferences, and confirm
-inferred ones before adding them. Do not copy another person's preferences.
+into a standing rule. Ask one round about unresolved or contradictory preferences, reusing answers already given,
+and confirm inferred ones before adding them. Do not copy another person's preferences.
 
 Give one synthesizer [synthesizer.md](references/synthesizer.md), the full reviewer outputs, the
 derived proposals, and read access to spot-check citations and target packages. It returns
@@ -103,7 +107,8 @@ Apply approved items under `policy-writing`:
 - **Preference:** edit only the named ambient block; preserve rules the user has not changed;
   keep transcript details out and put evidence pointers in the summary.
 
-Run the suite validator on every touched package. Behavioral changes need a realistic trial
+Run the suite validator on every touched package: frontmatter, links, declared dependencies, and
+invocation policy. A saved file is not verified loading in the target harness. Behavioral changes need a realistic trial
 through `eval`, not only frontmatter validation.
 
 ## 6. Report

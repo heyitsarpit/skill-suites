@@ -35,6 +35,13 @@ guidance automatically.
 - **Criteria:** 3 to 6 gradeable criteria, each checked from activity or artifacts, never from the
   agent's own report. Record revisions and run identities.
 
+Trial prompts use ordinary project names and state the stop boundary. A trial agent never sees
+other candidates, scoring keys, the evaluation framing, or the variant labels. Define any
+executable outcome checks before running.
+
+Show the user the design (question, variants, tasks, criteria, counts, budget, and remaining
+prerequisites, with revisions) before running trials.
+
 Install the guidance under test the way users do, for example into a throwaway project's
 `.agents/skills/` or `.claude/skills/`. Separate folders alone are not security isolation; state
 any blinding limit before running.
@@ -50,9 +57,14 @@ activity log, including failed, blocked, and missing runs.
 ## 3. Judge
 
 Judge each run against the criteria from its activity and artifacts: which files it read, which
-commands it ran, what it produced. Separate whether the output was good from whether the agent
-followed the method under test. Use an independent judge for consequential calls, and give it
-neutral run labels.
+commands it ran, what it produced. Read every output end to end and rerun the supplied checks,
+using temporary outputs you own. Separate whether the output was good from whether the agent
+followed the method under test. Return per-criterion results and missing checks for each run.
+
+For consequential calls, use an independent judge that did not author any trial. Give it neutral
+run labels and the criteria, withhold model and variant identity without removing evidence, and
+use different models where available, disclosing same-family limits. Resolve disagreements
+against the artifacts. Read the design, all results, and the evidence before recommending.
 
 Before claiming a difference between arms, explain it: did every run actually do the task, does
 the gap hold across trials and both harnesses, and could noise or a setup difference explain it?

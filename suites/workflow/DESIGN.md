@@ -90,6 +90,27 @@ After rewriting, mark each item kept (where), moved (to which package), or dropp
 An independent checker compares the inventory with the new text. Inventories live in
 `archived/inventories/`.
 
+## Decisions from the 2026-10 restructure
+
+These were removed on purpose. An inventory check should mark them dropped, not missing.
+
+- **Orchestrator persona.** `workflow` no longer owns the conversation, relays question rounds, or
+  dispatches work. It routes and keeps the route.
+- **Role and model tables.** The 31 `agent:*` roles and their model rows are gone. Four roles live
+  in `policy-delegation`; models default to `inherit` in `setup-workflow`.
+- **Grant vocabulary.** "Combined grants", "reserved gates", and similar terms are replaced by
+  `policy-authority` and each playbook's stated endpoint.
+- **Name-only skill loading.** "Invoke by registered name" is replaced by path handoff (rule 4).
+- **Skill-to-skill requirements.** Links such as "use deepen to propose a stronger brief" inside
+  skills are dropped or turned into suggestions (rule 2). Playbooks combine skills.
+- **Personal mode skills.** `automate-me` wrote a personal mode skill. Preferences now go to the
+  ambient block in AGENTS.md or CLAUDE.md through `reflect`'s preferences lens, because that block
+  is always loaded.
+- **Eval ceremony.** Separate designer, setup owner, judge, checker, and synthesizer roles are
+  replaced by one trial method; independence and blinding rules stay.
+- **Retired packages.** `arena`, `issue-intake`, and `restate-goals` are archived. Pause and
+  worktree cleanup became references (`policy-delegation`, `playbook-ship`).
+
 ## Review every suite change
 
 - Can a fresh reader tell what the package is, from its name and first lines?

@@ -1,0 +1,55 @@
+---
+name: playbook-plan
+description: >-
+  Plan a feature or project: interview the user, record outcomes, decisions, and verification
+  targets in a Plan, offer prototypes for unsettled choices, break the approved Plan into Tasks,
+  and start its route. Stops before Specs and code. Use for "plan X", a new feature, or an idea
+  that needs shaping.
+metadata:
+  kind: playbook
+  uses: [interview, to-plan, prototype, to-task, change-impact]
+  applies:
+    - principle-design-for-verification
+    - principle-design-for-performance
+    - policy-records
+    - policy-authority
+    - policy-delegation
+---
+
+# Plan
+
+**Reads:** the request, existing Plans, Tasks, and Specs, and the code where it matters.
+**Writes:** a Plan, an Epic with Tasks, and the work's route.
+**Endpoint:** an approved Plan, drafted Tasks, and a route. Then stop.
+
+A mechanical, bounded change needs no new Plan; say so and recommend `playbook-build` with a
+single Task instead.
+
+## Steps
+
+1. **Settle intent.** Run `interview` for unsettled outcomes, constraints, and product choices.
+   Reuse intent already settled in records or the conversation. Investigate discoverable facts
+   with `change-impact` instead of asking the user.
+2. **Record the Plan.** Run `to-plan` to record outcomes, decisions, constraints, and questions.
+   Give every in-scope outcome Verification targets with scenarios and pass conditions.
+   For performance-sensitive outcomes, record the workload and budget as Verification targets.
+3. **Offer prototypes for empirical choices.** When an unsettled choice can be settled by
+   observation, offer a `prototype` with its question, time estimate, and recommendation. Build it
+   only when the user chooses it. Involve the user in product preferences, not in facts a run can
+   establish. Record material results through `to-plan`.
+4. **Get Plan approval.** Present the Plan and wait for approval before Tasks. Reuse approval of
+   unchanged content.
+5. **Draft Tasks.** Run `to-task` with the approved Plan. Each Task is a narrow complete path
+   with acceptance, write scope, evidence location, and real blockers only. Every required Plan
+   Verification target has work, or an explicit deferral that stays visible. Include work for
+   missing verification tools. Task creation needs no approval.
+6. **Start the route.** Create `workflow/routes/<epic>.md` from the router's route template:
+   mark Plan done with its path, and add the likely next steps with their triggers. Typical:
+   Specify, Build, a performance pass when the Plan has budgets, Ship.
+
+If you delegate a step, follow `policy-delegation`: hand over installed skill paths, not names.
+
+## Return
+
+Plan, Epic, Task, and route paths; open questions; prototype results; validation output; and the
+recommended next playbook, usually `playbook-specify`. Do not start it.

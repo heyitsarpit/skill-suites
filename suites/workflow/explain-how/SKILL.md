@@ -78,7 +78,8 @@ Same investigation; different delivery.
    When you would pause, stop and let them respond. Do not report which skills or agents ran.
 5. **Show when it helps.** Use the relevant code, diff, debugger view, or a small diagram when it
    explains faster than prose. Build a complicated picture in stages: first A → B, then add C,
-   then the return edge. A simple point needs no figure.
+   then the return edge. A simple point needs no figure. Match the medium to the question and the tools available;
+   image generation is never required.
 6. **Blend in reasons when supplied.** When `explain-why` findings are available, weave them in,
    but keep their confidence language: those hedges are findings, not style. Missing rationale is
    a gap, not permission to invent intent.

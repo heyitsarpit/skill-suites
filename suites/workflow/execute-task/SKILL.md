@@ -90,5 +90,6 @@ review, or integration it names. Otherwise keep completion pending.
 
 Return the patch and snapshot, commands run and their results, conditions, checked acceptance,
 record locations, defects, and remaining blockers or unrun scope.
-Continue repairs and checks within the authorized scope without routine confirmation. Stop at
+Continue required review, repair, integration, and verification within the authorized scope
+without routine confirmation. Stop at
 completion, a limit, a hold, or a genuine user decision.
