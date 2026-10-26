@@ -66,7 +66,7 @@ measurement. If there is no Task, report that; do not invent one.
                Before: median 41 ms (7 runs). After: median 33 ms (7 runs). Verdict: keep.
    ```
 
-  
+
    Keep going through ready attempts until you reach the target, a limit, or an unresolved gate (a
    failed check, a broken harness, or a decision for the user); an unresolved gate stops the
    attempts that depend on it. Product and test failures go back to whoever made the attempt;
