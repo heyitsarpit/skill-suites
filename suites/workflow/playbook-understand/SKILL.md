@@ -3,7 +3,8 @@ name: playbook-understand
 description: >-
   Answer a question about existing work with cited evidence: how something works, why it is this
   way, what a change would affect, or where work was left off. Changes nothing. Use for "how does
-  X work", "why is it like this", "what would break if", "teach me", or "catch me up". For "where do I start" on new work, use workflow.
+  X work", "why is it like this", "what would break if", "teach me", or "catch me up". For "where
+  do I start" on new work, use workflow.
 metadata:
   kind: playbook
   uses: [explain-how, explain-why, change-impact, catch-up]
@@ -16,13 +17,17 @@ metadata:
 
 # Understand
 
-- **Reads:** code, records, history, and the conversation.
-- **Writes:** nothing in code or records. A briefing or explanation only.
-- **Endpoint:** a cited answer with its remaining uncertainty. Then stop.
-- **Skills:** this playbook is only the outline. Before each step, open the `SKILL.md` of the
-  skill it names, in the folder next to this playbook (`<skills-root>/NAME/SKILL.md`), and
-  follow that method. Also open the principles and policies listed under its
-  `metadata.applies`. Do not run a step from this outline alone.
+This playbook answers a question about existing work with evidence the user can follow: how
+something works, why it was built that way, what a change would touch, or where work was left off.
+It ends with a cited answer and the uncertainty that remains. It changes nothing in code or
+records; the output is an explanation or a briefing.
+
+You read the code, the records, the history, and the conversation.
+
+This page is an outline. Each question type has a skill that holds the actual method. Open that
+skill's `SKILL.md` in the folder beside this one (`<skills-root>/NAME/SKILL.md`), along with the
+principles and policies in its `metadata.applies`. An answer built from this outline alone misses
+most of what makes it work.
 
 ## Pick the question
 
@@ -33,32 +38,43 @@ metadata:
 | Where does a change belong, what can it reuse, what could break? | `change-impact` |
 | Where did we leave off? Catch me up. | `catch-up` |
 
-Several can apply; run the ones the question needs, in parallel when independent. For a teaching
-request, run `explain-how` in teaching mode and blend in `explain-why` findings.
+A question can need more than one; run the ones it needs, in parallel when they are independent.
+For a teaching request, run `explain-how` in teaching mode and work in what `explain-why` finds.
 
 ## Steps
 
-1. **State the question you inferred.** Investigate only missing facts; reuse current findings.
-2. **Prove the pivotal claim** with existing code or an authorized read-only observation where
-   practical. Separate source evidence, runtime evidence, inference, and missing information.
-3. **Give your judgment and its reasons.** For alternatives, compare consequences for the consumer
-   and the maintainer. Say when the premise is wrong; agreement is not the goal.
-4. **Keep uncertainty.** Return missing or contradictory evidence to its investigation within
-   budget. When sources cannot settle it, say so. Never turn a gap into a confident conclusion.
+1. **State the question as you understood it,** so the user can correct you early. Investigate
+   only the facts that are missing, and reuse findings that are still current.
+
+2. **Prove the pivotal claim.** Back the claim the answer hinges on with the code, or with a
+   read-only observation you are authorized to make, where that is practical. Keep source
+   evidence, runtime evidence, inference, and missing information distinguishable in the answer.
+
+3. **Give your judgment and its reasons.** When comparing alternatives, compare what each means for
+   the consumer and for the maintainer. If the question rests on a wrong premise, say so; the goal
+   is an accurate answer, not agreement.
+
+4. **Keep the uncertainty.** When evidence is missing or contradictory, investigate further
+   yourself while the budget allows. If you delegated the investigation, send the investigator one
+   specific question to settle instead. When the sources cannot settle it, say so plainly; never
+   turn a gap into a confident conclusion.
 
 ## Catching up
 
-For a pickup, read recent working state first, then the decision anchors behind it (`catch-up`).
-Then compare intended and actual work: Git base and head, uncommitted files, Tasks,
-Specs, pull requests, and running workers. Separate complete, stale, pending, and unavailable
-evidence, and name the first incomplete gate. Do not repeat valid reproduction or design just to
-orient yourself. Never assume an old worker identifier is still live. A briefing request returns a
-briefing; resuming work needs the user to name it, unless the original request already covered it.
+For a pickup, `catch-up` reads the recent working state first, then the decisions behind it. Then
+compare what was intended with what actually happened: the Git base and head, uncommitted files,
+Tasks, Specs, pull requests, and any running workers. Sort the evidence into complete, stale,
+pending, and unavailable, and name the first gate that is not yet passed. Do not redo a valid
+reproduction or design just to get your bearings, and never assume an old worker identifier is
+still live. A request for a briefing gets a briefing; resuming the work needs the user to ask for
+it, unless the original request already covered it.
 
-If you delegate a step, follow `policy-delegation`: hand over installed skill paths, not names.
+If you delegate a step, follow `policy-delegation` and hand over the installed skill paths, not
+the names.
 
-## Return
+## What to return
 
-The answer, evidence anchors, a recommendation when relevant, and remaining uncertainty.
-For a pickup: inherited state, what remains valid, the resume gate, the current revision, and open
-choices. If repair or design was also requested, recommend the playbook that does it.
+Give the answer, the evidence it rests on, a recommendation when one is relevant, and the
+uncertainty that remains. When catching up, report the current revision, what is still valid, the
+choices still open, and the first check or decision needed before work resumes. If the user also
+asked for a repair or a design, recommend the playbook that does it.

@@ -21,47 +21,66 @@ metadata:
 
 # Specify
 
-- **Reads:** the approved Plan, drafted Tasks, existing Specs, and current code.
-- **Writes:** module Specs, refined Tasks, and the route.
-- **Endpoint:** Specs with a passing independent check, and Tasks refined against them. Then stop.
-- **Skills:** this playbook is only the outline. Before each step, open the `SKILL.md` of the
-  skill it names, in the folder next to this playbook (`<skills-root>/NAME/SKILL.md`), and
-  follow that method. Also open the principles and policies listed under its
-  `metadata.applies`. Do not run a step from this outline alone.
+This playbook writes the contracts that planned work will be built against: module Specs with
+their Requirements, Invariants, and test obligations, checked by someone other than their author,
+and Tasks refined to match. It stops before any code is written.
 
-Pursue exhaustive Invariant discovery: the goal is to rule out whole families of bugs. The
-independent check must actively try to show the contract is incomplete.
+Aim for exhaustive Invariants. A good Invariant rules out a whole family of bugs at once, which is
+far cheaper than finding those bugs one at a time after the code exists. For the same reason, the
+independent check should actively try to show the contract is incomplete, not confirm that it
+reads well.
+
+You read the approved Plan, the drafted Tasks, existing Specs, and the current code. You write
+module Specs, refined Tasks, and the route.
+
+This page is an outline. Most steps name a skill that holds the actual method. Before such a step,
+open that skill's `SKILL.md` in the folder beside this one (`<skills-root>/NAME/SKILL.md`) and
+follow it, along with the principles and policies in its `metadata.applies`. A step run from this
+outline alone misses most of what makes it work.
 
 ## Steps
 
-1. **Ground.** Run `change-impact` for current callers, contracts, reusable code, affected owners,
-   and compatibility constraints. Reuse current findings.
+1. **Ground in the code.** Run `change-impact` to find the current callers, existing contracts,
+   reusable code, affected owners, and compatibility constraints. Reuse findings that are still
+   current.
+
 2. **Specify behavior.** Run `to-spec` to record Requirements, Invariants, and test obligations
-   from agreed intent. Keep unresolved choices explicit. Establish enough behavior to guide design;
-   do not invent implementation choices to complete the contract. If the contract currently lives
-   in exploration Markdown, move it into the Spec; the exploration stays supporting material.
-3. **Explore implementation.** Run `to-design` against that Spec snapshot when the shape is
-   consequential. Explore representations, algorithms, and enforcement to challenge the contract.
-   When workload or budgets shape the choice, run `performance` in modeled mode. For empirical
-   uncertainty, offer a `prototype`. Record design notes only when useful, and keep proposals
-   distinct from binding obligations. A complete Spec does not need code or internal
-   representations. Keep one active writer per file. When the user asked for implementation
-   design, the result must include state ownership, the algorithm with its failure paths, and the
-   composition of the parts; a Spec without them does not meet that request.
-4. **Reconcile.** Return ambiguous, impossible, or changed guarantees to `to-spec`. Preserve agreed
-   intent and approval gates. Revisit affected design after contract changes; repeat until
-   behavior and design agree or an unresolved decision blocks the work. For large behavioral
-   changes, recommend whether the user should approve the Spec before implementation.
-5. **Check independently.** Run `check-spec` in a fresh context, never by the Spec's author. Return
-   findings to the owning step and recheck affected sections after repair.
-6. **Refine Tasks.** Run `to-task` to align acceptance and readiness with the checked Specs.
-   Tasks touching an unresolved contract stay draft.
-7. **Update the route.** Mark Specify done with the Spec paths.
+   from the agreed intent. Keep unresolved choices visible as open questions. You need enough
+   behavior to guide design, not a finished contract: do not invent implementation choices to fill
+   gaps. If the contract currently lives in exploration notes, move it into the Spec; the notes
+   remain as supporting material.
 
-If you delegate a step, follow `policy-delegation`: hand over installed skill paths, not names.
+3. **Explore the implementation.** When the shape of the implementation matters, run `to-design`
+   against that Spec snapshot. Exploring representations, algorithms, and enforcement is how you
+   find out whether the contract can actually be met. When a workload or budget shapes the choice,
+   run `performance` in modeled mode; when only an experiment can settle a question, offer a
+   `prototype`. Write design notes only when they help, and keep proposals separate from binding
+   obligations. A complete Spec does not need code or internal representations. If the user asked
+   for an implementation design, though, it must cover state ownership, the algorithm with its
+   failure paths, and how the parts compose; a Spec without them does not answer that request.
 
-## Return
+4. **Reconcile behavior and design.** Exploration often shows that a guarantee is unclear or cannot
+   be met. Use `to-spec` to clarify it, or to propose a change the user can decide on, keeping the
+   agreed intent and approval gates intact. After any contract change, revisit the affected design.
+   Repeat until behavior and design agree, or an open decision blocks the work. For a large
+   behavioral change, recommend whether the user should approve the Spec before implementation.
 
-Spec paths and snapshot, behavioral and design verdicts, refined Task readiness, unresolved
-obligations, and validation output. A valid Spec or passing design review is not product evidence.
-Recommend `playbook-build` for ready Tasks. Do not start it.
+5. **Check independently.** Run `check-spec` in a fresh context, never by the Spec's author, since
+   an author reads what they meant rather than what they wrote. Send each finding back to the step
+   that owns it, and recheck the affected sections after the repair.
+
+6. **Refine the Tasks.** Run `to-task` to align each Task's acceptance and readiness with the
+   checked Specs. A Task that depends on an unresolved contract stays draft.
+
+7. **Update the route.** Once the independent check passes, mark Specify done with the Spec paths.
+   If the check has not passed, leave the step open and note what blocks it.
+
+If you delegate a step, follow `policy-delegation` and hand over the installed skill paths, not
+the names.
+
+## What to return
+
+Give the Spec paths and the snapshot they describe, the behavioral and design verdicts, each
+Task's readiness, the obligations still unresolved, and the validation output. Say plainly that a
+valid Spec or a passing design review is not evidence the product works. Recommend
+`playbook-build` for the ready Tasks, and stop there without starting it.

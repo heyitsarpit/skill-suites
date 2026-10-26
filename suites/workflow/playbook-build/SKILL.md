@@ -21,45 +21,60 @@ metadata:
 
 # Build
 
-- **Reads:** the ready Tasks, their Plan Verification targets, Specs, and the repository state.
-- **Writes:** code within each Task's write scope, Task evidence, and the route.
-- **Endpoint:** every authorized Task passes its required gates at the final snapshot, or a limit,
-  blocker, or user decision is reached. Code stays uncommitted unless the user asked for commits;
-  publishing and landing belong to `playbook-ship`.
-- **Skills:** this playbook is only the outline. Before each step, open the `SKILL.md` of the
-  skill it names, in the folder next to this playbook (`<skills-root>/NAME/SKILL.md`), and
-  follow that method. Also open the principles and policies listed under its
-  `metadata.applies`. Do not run a step from this outline alone.
+This playbook turns ready Tasks into working code that someone other than its author has checked.
+It ends when every authorized Task passes its required gates at the final snapshot, or when a
+limit, a blocker, or a decision for the user stops the work. Code stays uncommitted unless the user
+asked for commits; publishing and landing belong to `playbook-ship`.
 
-Require a ready owning Task before any code change. With none, return to `playbook-plan` or draft
-one with `to-task` for a small, clear change.
+You read the ready Tasks, the Plan Verification targets they cover, their Specs, and the
+repository state. You write code inside each Task's write scope, Task evidence, and the route.
+
+Every code change needs a ready Task that owns it, because the Task is where its acceptance and
+evidence live. If there is none, go back to `playbook-plan`, or for a small and clear change, draft
+one with `to-task`.
+
+This page is an outline. Most steps name a skill that holds the actual method. Before such a step,
+open that skill's `SKILL.md` in the folder beside this one (`<skills-root>/NAME/SKILL.md`) and
+follow it, along with the principles and policies in its `metadata.applies`. A step run from this
+outline alone misses most of what makes it work.
 
 ## Steps
 
-1. **Confirm readiness.** Check each Task against its Specs, Plan Verification targets, blockers,
-   and the actual Git state. Valid records and a plausible design are not product evidence.
-   Resolve missing contracts through `to-spec` or report them; refine affected Tasks after changes.
-2. **Prove a narrow path first.** Reuse current complete-path evidence; otherwise get one checked,
-   narrow consumer path working before broad implementation.
-3. **Implement.** Run `execute-task` for each Task: implementation, tests, lint, and self-checks.
-   Keep coupled work with one author. Fan out independent ready Tasks in parallel only when write
-   scopes separate cleanly, using the fan-out procedure in `policy-delegation`.
-4. **Check acceptance independently.** Check each code-ready patch, in proportion to its
-   consequences: run `check-task` in a fresh context, never by the author, with the actual patch
-   and evidence. Use `check-runtime` for missing complete-path evidence on
-   the real interface. Run `review` when the Task or the user requires independent review.
-5. **Repair.** Return product failures to the author; contract or design gaps to the Spec owner;
-   unclear causes to `diagnose`. Repeat affected checks after each repair. A changed patch, base,
-   or dependency invalidates affected verdicts. Release dependent Tasks only on current passing
-   gates.
-6. **Assemble and verify.** When several Tasks combine, check the assembled snapshot against every
-   required target of the authorized scope. Deferred, failed, blocked, or unexercised required
-   targets prevent a completion verdict.
-7. **Record.** Store verdicts and evidence in the Tasks. Mark a Task done only after its required
-   gates pass at the final snapshot. Update the route.
+1. **Confirm readiness.** Check each Task against its Specs, its Plan Verification targets, its
+   blockers, and the actual Git state. Valid records and a plausible design are not evidence that
+   anything works. Resolve a missing contract through `to-spec`, or report it, and refine the
+   affected Tasks after any change.
 
-If you delegate a step, follow `policy-delegation`: hand over installed skill paths, not names.
-Product questions go to the user; workers repair technical findings.
+2. **Prove a narrow path first.** Before building broadly, make one narrow path work end to end
+   for a real consumer, so that a wrong assumption surfaces while it is cheap to fix. This is the
+   first slice of the current Task, not a separate prototype: run `execute-task` for just that
+   path, and accept it with `check-runtime` on the real interface. If current evidence already
+   shows a complete path working, reuse it and skip ahead.
+
+3. **Implement.** Run `execute-task` for each Task: the implementation, its tests, lint, and the
+   author's own checks. Keep tightly coupled work with one author. Run independent ready Tasks in
+   parallel only when their write scopes separate cleanly, using the fan-out procedure in
+   `policy-delegation`.
+
+4. **Check acceptance independently,** in proportion to what is at stake. Run `check-task` in a
+   fresh context, never by the author, against the actual patch and its evidence. Where
+   complete-path evidence on the real interface is missing, get it with `check-runtime`. Run
+   `review` when the Task or the user calls for an independent review.
+
+5. **Repair.** Send product failures back to the author, contract or design gaps to the Spec's
+   owner, and failures with an unclear cause to `diagnose`. Rerun the affected checks after each
+   repair; a verdict on an earlier patch says nothing about the new one. Release dependent Tasks
+   only once their prerequisites pass at the current snapshot.
+
+6. **Assemble and verify.** When several Tasks combine, check the assembled snapshot against every
+   required target in the authorized scope. A required target that was deferred, failed, blocked,
+   or never exercised rules out a completion verdict.
+
+7. **Record.** Store verdicts and evidence in the Tasks. Mark a Task done only after its required
+   gates pass at the final snapshot, then update the route.
+
+If you delegate a step, follow `policy-delegation` and hand over the installed skill paths, not
+the names. Product questions go to the user; technical findings go back to the workers to repair.
 
 ## Kinds of build work
 
@@ -69,8 +84,8 @@ Product questions go to the user; workers repair technical findings.
 | Match an agreed appearance | [visual parity](references/visual-parity.md) |
 | "Keep working until done", many Tasks, or a long program | [long runs](references/long-runs.md) |
 
-## Return
+## What to return
 
-Consumer outcome, chosen shape and reason, Task paths, snapshot, verdicts per gate, evidence
-locations, open gates, and the next authorized boundary. Recommend `playbook-ship` when the user
-wants the work published.
+Say what now works for the user and why you chose this approach. Then give the Task paths, the
+snapshot, the verdict for each gate, where the evidence lives, the gates still open, and the next
+boundary the user must authorize. Recommend `playbook-ship` if the user wants the work published.

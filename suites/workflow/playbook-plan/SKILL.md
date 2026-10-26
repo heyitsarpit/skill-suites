@@ -3,8 +3,8 @@ name: playbook-plan
 description: >-
   Plan a feature or project: interview the user, record outcomes, decisions with their reasons,
   and verification targets in the Plan (the project's ADR), offer prototypes for unsettled
-  choices, break the approved Plan into Tasks, and start its route. Stops before Specs and code. Use for "plan X", a new feature, or an idea
-  that needs shaping.
+  choices, break the approved Plan into Tasks, and start its route. Stops before Specs and code.
+  Use for "plan X", a new feature, or an idea that needs shaping.
 metadata:
   kind: playbook
   uses: [interview, to-plan, prototype, to-task, change-impact]
@@ -18,51 +18,65 @@ metadata:
 
 # Plan
 
-- **Reads:** the request, existing Plans, Tasks, and Specs, and the code where it matters.
-- **Writes:** a Plan, an Epic with Tasks, and the work's route. The Plan is the project's
-  Architecture Decision Record (`policy-records`): it keeps every decision, its reason, and its
-  consequences for the life of the project.
-- **Endpoint:** an approved Plan, drafted Tasks, and a route. Then stop.
-- **Skills:** this playbook is only the outline. Before each step, open the `SKILL.md` of the
-  skill it names, in the folder next to this playbook (`<skills-root>/NAME/SKILL.md`), and
-  follow that method. Also open the principles and policies listed under its
-  `metadata.applies`. Do not run a step from this outline alone.
+This playbook turns an idea into a Plan the user has approved, a set of drafted Tasks, and a route
+that shows the rest of the cycle. The Plan is the project's Architecture Decision Record
+(`policy-records`): it keeps every decision with its reason and consequences for the life of the
+project, so a reader months later can tell what was chosen and why. Nothing here writes Specs or
+code; planning stops once the work is broken down.
 
-A mechanical, bounded change needs no new Plan; say so and recommend `playbook-build` with a
-single Task instead.
+You read the request, existing Plans, Tasks, and Specs, and the code where it matters. You write
+the Plan, an Epic with its Tasks, and the route file.
+
+This page is an outline. Most steps name a skill that holds the actual method. Before such a step,
+open that skill's `SKILL.md` in the folder beside this one (`<skills-root>/NAME/SKILL.md`) and
+follow it, along with the principles and policies in its `metadata.applies`. A step run from this
+outline alone misses most of what makes it work.
+
+Not everything needs a Plan. A mechanical, bounded change has nothing to decide; say so, and
+recommend `playbook-build` with a single Task instead.
 
 ## Steps
 
-1. **Settle intent.** Run `interview` for unsettled outcomes, constraints, and product choices.
-   Reuse intent already settled in records or the conversation. Investigate discoverable facts
-   with `change-impact` instead of asking the user.
-2. **Record the Plan.** Run `to-plan` to record outcomes, decisions as ADR entries (choice, reason,
-   consequences, rejected alternatives), constraints, and questions. Record settled decisions
-   only; proposals stay questions until the user decides.
-   Give every in-scope outcome Verification targets with scenarios and pass conditions.
-   For performance-sensitive outcomes, record the workload and budget as Verification targets.
-3. **Offer prototypes for empirical choices.** When an unsettled choice can be settled by
-   observation, offer a `prototype` with its question, time estimate, and recommendation. Build it
-   only when the user chooses it. Reuse settled direction and existing evidence. Run behavioral
-   alternatives through one repeatable recipe; when constraints change, recheck the affected
-   observations with the smallest probe that fits the budget, and keep failed evidence.
-   Involve the user in product preferences, not in facts a run can
-   establish. Record material results through `to-plan`.
-4. **Get Plan approval.** Present the Plan and wait for approval before Tasks. Reuse approval of
-   unchanged content.
-5. **Draft Tasks.** Run `to-task` with the approved Plan. Each Task is a narrow complete path
-   with acceptance, write scope, evidence location, and real blockers only. Every required Plan
-   Verification target has work, or an explicit deferral that stays visible. Include work for
-   missing verification tools. Do not turn every layer into its own Task or manager. Task creation
-   needs no approval. When the user also asked for module contracts, recommend `playbook-specify`
-   before refining Tasks.
-6. **Start the route.** Create `workflow/routes/<epic>.md` from the router's route template:
-   mark Plan done with its path, and add the likely next steps with their triggers. Typical:
-   Specify, Build, a performance pass when the Plan has budgets, Ship.
+1. **Settle intent.** Run `interview` for the outcomes, constraints, and product choices that are
+   still open. Reuse what the records or the conversation already settled, and look up facts you
+   can discover with `change-impact` rather than asking the user for them.
 
-If you delegate a step, follow `policy-delegation`: hand over installed skill paths, not names.
+2. **Record the Plan.** Run `to-plan`. Each decision becomes an ADR entry: the choice, its reason,
+   its consequences, and the alternatives rejected. Record only what the user decided; a proposal
+   stays a question until they decide it. Give every in-scope outcome Verification targets, each
+   with a scenario and a pass condition. When an outcome is performance-sensitive, its workload and
+   budget are Verification targets too, so the budget is checked rather than hoped for.
 
-## Return
+3. **Offer prototypes for choices a run can settle.** Some open choices are empirical: two
+   candidate behaviors or approaches where observing them would decide the matter. Offer a
+   `prototype` with the question it answers, a time estimate, and your recommendation, and build
+   it only if the user takes the offer. Run every candidate through the same recipe, with the same
+   inputs and conditions, so the comparison is fair. If the constraints change afterwards, recheck
+   only the affected observations with the smallest probe the budget allows, and keep the failed
+   evidence. Ask the user about product preferences, not about facts a run can establish. Record
+   results that change the Plan through `to-plan`.
 
-Plan, Epic, Task, and route paths; open questions and gates; prototype results; validation output;
-and the recommended next playbook, usually `playbook-specify`. Do not start it.
+4. **Get the Plan approved.** Present it and wait for approval before drafting Tasks. Approval of
+   content that has not changed still stands; do not ask twice.
+
+5. **Draft Tasks.** Run `to-task` on the approved Plan. Split the work by complete paths a consumer
+   can use, not by architectural layer: a Task that delivers one working path end to end can be
+   checked on its own, while a "database layer" Task cannot. Each Task names its acceptance, write
+   scope, where its evidence goes, and only its real blockers. Assign each required Verification
+   target to a Task, or record in the Plan why it is deferred, so no target silently drops out.
+   When a target needs a verification tool that does not exist yet, building it is a Task as well.
+   Drafting Tasks needs no approval. If the user also asked for module contracts, recommend
+   `playbook-specify` before the Tasks are refined.
+
+6. **Start the route.** Create `workflow/routes/<epic>.md` from the router's route template. Mark
+   Plan done with its path, and add the likely next steps with their triggers: usually Specify,
+   Build, a performance pass when the Plan has budgets, and Ship.
+
+If you delegate a step, follow `policy-delegation` and hand over the installed skill paths, not
+the names.
+
+## What to return
+
+Give the paths of the Plan, the Epic, its Tasks, and the route; the open questions and the gates
+still waiting on the user; any prototype results; and the validation output. Recommend the next
+playbook, usually `playbook-specify`, and stop there without starting it.

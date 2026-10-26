@@ -18,18 +18,21 @@ metadata:
 
 # Improve Skills
 
-- **Reads:** sessions, the packages involved, the suite's DESIGN.md when editing this suite.
-- **Writes:** package edits, new packages, checks, or preference blocks, each only with approval.
-- **Endpoint:** approved changes applied and validated, with trial evidence for behavior changes.
-  Committing and publishing follow `policy-authority`.
-- **Skills:** this playbook is only the outline. Before each step, open the `SKILL.md` of the
-  skill it names, in the folder next to this playbook (`<skills-root>/NAME/SKILL.md`), and
-  follow that method. Also open the principles and policies listed under its
-  `metadata.applies`. Do not run a step from this outline alone.
+This playbook improves skills: this suite's, or a project's own. It turns a session's lessons into
+changes, writes or revises a package, and proves the change with trials in Codex and Claude Code.
+It ends when the approved changes are applied and validated, with trial evidence for any change in
+behavior. Committing and publishing follow `policy-authority`.
+
+You read sessions, the packages involved, and, when editing this suite, its `DESIGN.md`. You write
+package edits, new packages, checks, or preference blocks, each only after the user approves it.
+
+This page is an outline. Each part names a skill that holds the actual method. Open that skill's
+`SKILL.md` in the folder beside this one (`<skills-root>/NAME/SKILL.md`), along with the principles
+and policies in its `metadata.applies`.
 
 ## Pick the entry
 
-| Starting point | Steps |
+| Starting point | Parts |
 |---|---|
 | A session with lessons ("reflect") | Learn → Write → Prove |
 | An idea for a new or changed package | Write → Prove |
@@ -42,35 +45,55 @@ approval before applying anything.
 
 ## Write
 
-1. **Read first:** the requested purpose, the existing package, DESIGN.md, and the packages that
-   own related rules.
-2. **Define the package.** State its kind (router, playbook, principle, policy, or skill), its
-   trigger, intended reader, inputs, permitted writes, output, and how completion is proved.
-   Before drafting, define realistic requests and observable success and failure cases.
-   Extend an existing owner when it already covers the method.
-3. **Draft under `policy-writing`.** Lead with prescriptions. Name actual paths and supported
-   commands. A skill holds its whole method in `SKILL.md`; references hold optional or conditional
-   depth. List principles and policies in `metadata.applies`; a playbook lists its skills in
-   `metadata.uses`. A skill never requires another procedure skill.
-4. **For a substantial rewrite,** inventory every obligation in the old text first and account for
-   each one as kept, moved, or dropped with a reason; an independent checker compares the inventory
-   with the new text.
+1. **Read first:** the purpose the user asked for, the existing package, `DESIGN.md`, and the
+   packages that already own related rules. Extending an existing owner is usually better than
+   adding a package that overlaps it.
+
+2. **Define the package.** State its kind (router, playbook, principle, policy, or skill), what
+   triggers it, who reads it, its inputs, what it may write, what it returns, and how you would
+   know it worked. Before drafting, write down a few realistic requests and the success and
+   failure you would observe for each; they become the trials in Prove.
+
+3. **Draft under `policy-writing`.** Lead with what the reader should do. Name the actual paths and
+   supported commands. A skill holds its whole method in its `SKILL.md`; references hold depth
+   that is optional or only needed in some cases. List principles and policies in
+   `metadata.applies`, and in a playbook, list its skills in `metadata.uses`. A skill never
+   requires another procedure skill.
+
+4. **For a substantial rewrite, account for every obligation.** First list each obligation in the
+   old text. Then mark each one as kept, moved, or dropped with a reason, and have an independent
+   checker compare that list with the new text. Rewrites lose rules quietly; the list makes the
+   losses visible.
+
 5. **Prefer enforcement.** When a rule keeps being broken, add a check
    (`principle-enforce-with-structure`) instead of more prose. Keep proposals, accepted guidance,
    and structural enforcement distinct.
-6. **Write and validate.** Write to the established location; preserve unrelated metadata and do
-   not invent platform configuration formats. Check frontmatter, names, links, and invocation
-   policy with the suite validator, run every new executable helper, and read the full diff.
-   Recheck corrected packages. Structural validity proves no behavior.
+
+6. **Write and validate.** In this suite, packages live in `suites/workflow/<name>/SKILL.md` in the
+   skills repository, and the validator runs from its root:
+
+   ```bash
+   uv run -q --with pyyaml python scripts/validate-suite.py
+   ```
+
+   It checks frontmatter, names, kinds, links, and invocation policy. For another project, put the
+   package where that project already keeps its skills and run whatever checks it has. If it has
+   no established location, ask the user where the package belongs, and if it has no validator,
+   check the frontmatter and links by hand and say so. Either way, preserve unrelated metadata, do
+   not invent platform configuration formats, run every new executable helper, read the full diff,
+   and recheck each package you corrected. Passing validation shows the package is well formed,
+   not that it changes behavior.
 
 ## Prove
 
-Run `eval` with small realistic trials in both harnesses. Judge from what agents did, not what they
-reported. Behavior claims stay open until a trial exercises them.
+Run `eval` with small, realistic trials in both harnesses. Judge from what the agents did, not
+from what they reported. A behavior claim stays open until a trial exercises it.
 
-If you delegate a step, follow `policy-delegation`: hand over installed skill paths, not names.
+If you delegate a step, follow `policy-delegation` and hand over the installed skill paths, not
+the names.
 
-## Return
+## What to return
 
-Packages changed or added with their revision, owners reused, the prescriptions that change
-decisions, validation output, trial results and their limits, and the next recommended step.
+Give the packages you changed or added and their revisions, the existing packages you extended,
+and the instructions that now change agent behavior. Add the validation output, the trial results
+and their limits, and the next step you recommend.

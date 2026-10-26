@@ -17,21 +17,27 @@ metadata:
 
 # Reimagine
 
-- **Reads:** the goal, the current approach, constraints, and available evidence.
-- **Writes:** nothing in code or records. Researched options only.
-- **Endpoint:** a synthesized recommendation with the choices left to the user. Then stop.
-  Choosing an option does not start delivery.
-- **Skills:** this playbook is only the outline. Before each step, open the `SKILL.md` of the
-  skill it names, in the folder next to this playbook (`<skills-root>/NAME/SKILL.md`), and
-  follow that method. Also open the principles and policies listed under its
-  `metadata.applies`. Do not run a step from this outline alone.
+This playbook looks for a much better approach before the user commits to one. Four investigators
+each examine the problem from a different angle, and you combine what they find into one
+recommendation, leaving the choices to the user. It ends there: choosing an option does not start
+delivery.
+
+You read the goal, the current approach, its constraints, and the evidence available. You change
+nothing in the project's code or records. Investigators may write temporary files, such as a
+benchmark script or a scratch build, but only in a scratch directory outside the project, and they
+remove or report them when done.
+
+This page is an outline. Each investigator's skill holds the actual method. Open that skill's
+`SKILL.md` in the folder beside this one (`<skills-root>/NAME/SKILL.md`), along with the
+principles and policies in its `metadata.applies`. An investigation run from this outline alone
+misses most of what makes it work.
 
 ## Steps
 
-1. **Brief four independent investigators** with the same goal, current approach, constraints,
-   evidence, and a share of one total time and resource budget. Preserve existing commitments and
-   keep proposals distinct from decisions. Follow `policy-delegation`: give each one the installed
-   path of its skill below, not its name.
+1. **Brief four independent investigators.** Give each the same goal, current approach,
+   constraints, and evidence, and a share of one overall time and resource budget. Tell them which
+   commitments already stand, and keep their proposals separate from decisions. Follow
+   `policy-delegation`: give each one the installed path of its skill, not its name.
 
    | Concern | Skill | Returns |
    |---|---|---|
@@ -40,22 +46,27 @@ metadata:
    | Depth | `reimagine-depth` | Stronger methods and evidence, a rewritten brief |
    | Range | `reimagine-range` | Techniques from other fields, ways to test them |
 
-   Require each to research deeply on the internet within its concern: follow promising sources
-   beyond search summaries; read primary documentation, papers, measurements, and case studies;
-   compare methods and conditions; check consequential claims; and cite sources for
-   recommendations. If internet access is unavailable, report the research gap.
-   Isolate benchmark scratch files and shared runtimes. Report unavailable capabilities.
-   Each investigator may report no useful opportunity; it must not invent one to fill its concern.
-2. **Check the results.** Read all four. Check consequential claims against evidence and resolve
-   factual conflicts within budget. Expose incompatible assumptions. For each consequential
-   recommendation, explain why the evidence applies to this project and which differences in
-   workload, environment, or constraints limit the transfer. Name incomplete or failed
-   investigations and their effect on the recommendation.
-3. **Synthesize.** Remove duplicates. Explain the value and cost of each distinct opportunity and
-   recommend what to pursue, with evidence, uncertainty, and how each would be verified. Keep
-   measured facts separate from research and hypotheses. Do not adopt proposals or start work.
+   Ask each to research its concern deeply on the internet. Search summaries are a starting point:
+   they should follow promising sources to the primary documentation, papers, measurements, and
+   case studies, compare methods and the conditions behind them, check consequential claims, and
+   cite the sources behind each recommendation. If they have no internet access, they report that
+   gap. Each keeps its scratch files and any shared runtime isolated from the others, and reports
+   capabilities it lacked. An investigator may find no useful opportunity in its concern; it says
+   so rather than inventing one.
 
-## Return
+2. **Check the results.** Read all four reports. Check the consequential claims against their
+   evidence, and resolve factual conflicts within the budget. Point out where investigators
+   assumed different workloads or constraints, since their recommendations may not combine. For
+   each consequential recommendation, explain why the evidence applies to this project, and which
+   differences in workload, environment, or constraints limit how far it transfers. Say which
+   investigations failed or remain unfinished, and how that limits your recommendation.
 
-Opportunities, the recommendation, evidence links, and the choices that need the user's judgment.
-Recommend `playbook-plan` for the chosen direction.
+3. **Synthesize.** Merge duplicates. For each distinct opportunity, explain its value and cost, and
+   recommend what to pursue, with its evidence, its uncertainty, and how it would be verified.
+   Keep measured facts apart from research findings and hypotheses. Do not adopt any proposal or
+   start any work.
+
+## What to return
+
+Give the opportunities, your recommendation, links to the evidence, and the choices that need the
+user's judgment. Recommend `playbook-plan` for whichever direction the user chooses.

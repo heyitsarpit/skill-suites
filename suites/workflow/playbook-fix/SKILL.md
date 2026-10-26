@@ -20,15 +20,19 @@ metadata:
 
 # Fix
 
-- **Reads:** the symptom or capture, the matching Task and contracts, and the repository state.
-- **Writes:** diagnosis evidence, a repair within a Task's scope, and Task evidence.
-- **Endpoint:** with diagnosis only, a cited cause or the next discriminating observation. With
-  repair requested, a checked patch whose original reproduction fails before and passes after.
-  Code stays uncommitted unless the user asked; publishing belongs to `playbook-ship`.
-- **Skills:** this playbook is only the outline. Before each step, open the `SKILL.md` of the
-  skill it names, in the folder next to this playbook (`<skills-root>/NAME/SKILL.md`), and
-  follow that method. Also open the principles and policies listed under its
-  `metadata.applies`. Do not run a step from this outline alone.
+This playbook finds out why something is broken and, when the user asks for a repair, fixes it and
+proves the fix. Diagnosis alone ends with a cited cause, or with the next observation that would
+tell the candidate causes apart. A repair ends with a checked patch whose original reproduction
+fails before the change and passes after it. Code stays uncommitted unless the user asked;
+publishing belongs to `playbook-ship`.
+
+You read the symptom or capture, the matching Task and contracts, and the repository state. You
+write diagnosis evidence, a repair inside a Task's scope, and Task evidence.
+
+This page is an outline. Most steps name a skill that holds the actual method. Before such a step,
+open that skill's `SKILL.md` in the folder beside this one (`<skills-root>/NAME/SKILL.md`) and
+follow it, along with the principles and policies in its `metadata.applies`. A step run from this
+outline alone misses most of what makes it work.
 
 ## Pick the mode
 
@@ -40,44 +44,62 @@ metadata:
 
 ## Steps
 
-1. **Frame.** Recover the consumer's failing action and the expected final state. Find the
-   matching Task and relevant contracts. Reuse a valid supplied reproduction instead of starting
-   over. Use `change-impact` for unclear boundaries.
+1. **Frame the failure.** Recover the consumer's failing action and the final state they expected.
+   Find the matching Task and the relevant contracts. If a valid reproduction was supplied, reuse
+   it instead of starting over. Use `change-impact` when the boundaries are unclear.
+
 2. **Diagnose.** Run `diagnose`.
-   - *Live:* name the revision, running instance, and workload, then reproduce on the real surface,
-     in owned or authorized test state. For a running
-     system, capture a profile, heap, trace, or blocked state suited to the symptom, and label
-     instrumentation overhead and incomplete access. Test the strongest mechanism with a
-     discriminating probe in a disposable environment. If a probe is inconclusive, repeat the
-     cheapest distinguishing probe within budget and keep the failed evidence.
+   - *Live:* name the revision, running instance, and workload, then reproduce the failure on the
+     real surface, in test state you own or are authorized to use. For a running system, capture
+     whatever suits the symptom (a profile, heap, trace, or blocked state), and label the
+     instrumentation's overhead and any access you lacked. In a disposable environment, test the
+     likeliest cause with a probe that would come out differently if one of the alternatives were
+     true. If a probe is inconclusive, repeat the cheapest probe that still tells them apart,
+     within budget, and keep the failed evidence.
    - *Capture:* treat the supplied artifact as fixed data. Identify its format, capture conditions,
-     revision, time range, and symbols; missing provenance limits attribution, so record it instead
-     of guessing a source line. Convert large data into a queryable shape with existing tools and
-     keep the originals. Compare paired captures only under comparable conditions. Do not run live
-     probes; name the one that would settle the question. Recheck revised findings within budget,
-     and keep unresolved provenance as a limitation.
-   - Separate a hot frame, retaining path, or timing correlation from a demonstrated cause.
-     A plausible story is not a cause. If a fix already exists, compare it with the failing
-     baseline before writing another.
-3. **Stop here for diagnosis only.** Return the findings. Repair needs the user's request.
+     revision, time range, and symbols. Missing provenance limits what you can attribute, so record
+     the gap rather than guessing a source line. Convert large data into a shape you can query with
+     existing tools, and keep the originals. Compare paired captures only when their conditions
+     are comparable. Do not run live probes in this mode; name the one that would settle the
+     question instead. Recheck revised findings within budget, and keep unresolved provenance as a
+     stated limitation.
+   - In either mode, a hot frame, a retaining path, or a timing correlation is not yet a cause, and
+     neither is a plausible story. If a fix already exists, compare it with the failing baseline
+     before writing another.
+
+3. **Stop here for diagnosis only.** Return the findings. A repair needs the user's request.
+
 4. **Prepare the repair.** Plan the smallest repair the evidence justifies. Draft or reuse the
-   owning Task with `to-task`. An enforcement defect needs no new guarantee; a consequential
-   contract gap goes through `to-spec` first. Refine the Task against settled contracts and require
-   readiness.
-5. **Repair.** Run `execute-task` with the cause, original reproduction, settled contract, write
-   paths, and pass predicate.
+   owning Task with `to-task`. A defect in how an existing guarantee is enforced needs no new
+   guarantee; a consequential gap in the contract goes through `to-spec` first. Refine the Task
+   against the settled contracts and require it to be ready.
+
+   A repair needs a live reproduction, because step 6 must show the symptom failing and then
+   passing. If you diagnosed from a capture, capture analysis ends here: switch to live mode by
+   reproducing the failure from what the capture showed, for example with a test or workload that
+   triggers the same mechanism. If you cannot reproduce it, the repair stays blocked. Report what
+   access or reproduction you need, and do not ship a fix you cannot check.
+
+5. **Repair.** Run `execute-task` with the cause, the original reproduction, the settled contract,
+   the write paths, and the pass condition.
+
 6. **Prove it.** Run the original reproduction at the final revision with `check-runtime`: it must
-   fail before and pass after, for the stated reason. Exercise affected public behavior and needed
-   recovery; do not substitute an easier path. Run `check-task` independently, and `review` when
-   required. Return defects to step 5, contract gaps to step 4, and missing reproduction evidence
-   to step 2. Recheck repaired snapshots and keep the original symptom and acceptance.
-7. **Record.** Keep findings and evidence in the Task throughout; mark it done only after required
-   gates pass. Clean up owned instrumentation and processes after preserving evidence.
+   fail before the change and pass after it, for the reason you stated. Exercise the affected public
+   behavior and any recovery it needs, and do not substitute an easier path. Run `check-task`
+   independently, and `review` when required. Send defects back to step 5, contract gaps to step
+   4, and missing reproduction evidence to step 2. Recheck each repaired snapshot, keeping the
+   original symptom and acceptance unchanged.
 
-If you delegate a step, follow `policy-delegation`: hand over installed skill paths, not names.
+7. **Record.** Keep findings and evidence in the Task as you go, and mark it done only after its
+   required gates pass. After preserving the evidence, clean up the instrumentation and processes
+   you started.
 
-## Return
+If you delegate a step, follow `policy-delegation` and hand over the installed skill paths, not
+the names.
 
-The failure, demonstrated cause or strongest hypothesis with its confidence, decisive observation,
-source attribution, capture paths, repair, before and after evidence, revision, and remaining
-limits. For a performance cause, recommend `playbook-performance`.
+## What to return
+
+Describe the failure and its demonstrated cause, or your strongest hypothesis with your confidence
+in it. Give the observation that decided it, the source attribution, the capture paths, the
+repair, the before-and-after evidence, the revision, and the limits that remain. If the cause is a
+performance problem, recommend `playbook-performance`.
