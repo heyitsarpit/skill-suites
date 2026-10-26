@@ -90,11 +90,11 @@ it is gone when the session ends.
 
 ## Writing a skill
 
-Write a skill the way a senior colleague briefs a capable teammate who is new to the project:
-second person, plain words, full sentences, calm and direct. A skill that reads like compressed
-policy gets decoded by strong models and half-followed by weaker ones.
+Write a skill the way a senior colleague briefs a capable teammate who is new to the project: second
+person, plain words, full sentences, calm and direct. Compressed, rule-only text gets decoded by
+strong models and half-followed by weaker ones.
 
-- **Start with what the skill is for:** the job, when to use it, and when not to.
+- **Start with what the skill is for:** the job, when to use it, and, when it matters, when not to.
 - **Give the reason for any rule that is not obvious.** One clause is enough. A rule with its
   reason gets applied sensibly; a bare rule gets followed literally or skipped.
 - **Let sentences connect.** "Then", "so", "because", and "otherwise" turn a list of commands into
@@ -106,10 +106,11 @@ policy gets decoded by strong models and half-followed by weaker ones.
   listed under `metadata.applies`; do not restate them.
 - **End with what to return and where to stop.**
 
-A default shape, not a form: a purpose paragraph; "Before you start" when something must be read
-or checked first; numbered steps, each a bold lead-in and a short paragraph; one example; "Watch
-out for" with the mistakes people actually make; "What to return". A short skill can be three
-paragraphs. Longer text that reads at once beats shorter text that has to be decoded.
+Organize a skill around its purpose, steps, and what it returns. A typical shape: "Before you start"
+when something must be read or checked first; numbered steps, each a bold lead-in and a short
+paragraph; one example; "Watch out for" with the mistakes people actually make; "What to return". A
+short skill can be three paragraphs. Longer text that reads at once beats shorter text that has to
+be decoded.
 
 ## Before and after
 
@@ -154,7 +155,7 @@ after:
 ## Check the draft
 
 - Keep authored Markdown source lines at most 100 characters, including indentation. Table rows
-  are the one exception.
+  and literals that cannot wrap safely (long URLs, code, identifiers) are the exceptions.
 - Preserve literal code, URLs, identifiers, and quotations when wrapping would alter them.
 - Preserve meaning when splitting sentences. Exempt literal code and quotations from word limits.
 - Check that pronouns, conditions, and obligations have one clear interpretation.

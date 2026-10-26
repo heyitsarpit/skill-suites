@@ -22,7 +22,8 @@ Workers often cannot find a skill by name, or find the wrong copy. Resolve paths
 1. Find the installed skills root: the folder that contains this package's folder,
    such as `.agents/skills/` or `.claude/skills/` in the project.
 2. For each skill the worker needs, add `<skills-root>/NAME/SKILL.md`.
-3. Read that skill's `metadata.applies` and add the path of each listed principle and policy.
+3. Read that skill's `metadata.applies` and add the path of each listed principle and policy. Do
+   the same for each package you add, until no new packages appear.
 4. Tell the worker to read every listed file before starting, and to report any it could not read.
 5. Tell the worker that any other package named in backticks lives beside these, at
    `<skills-root>/NAME/SKILL.md`, and to read it when a step calls for it.
@@ -32,12 +33,13 @@ configuration into the installed copy.
 
 ## Write a standalone brief
 
-Start each worker with fresh context (in Codex, `fork_turns: none`). It must be able to work
-without your chat history. Use [the brief template](references/worker-brief.md).
-Give it the goal, scope and write paths, inputs from records, method paths, acceptance and checks,
-budget, unresolved questions, and the return boundary. Record inputs are paths to Plans, Tasks,
-and Specs, not summaries. Omit irrelevant phases and reuse evidence that is still valid for the
-same revision and conditions. Skills keep their own local guards; the brief does not replace them.
+Start each worker with fresh context (in Codex, `fork_turns: none`). It must be able to work without
+your chat history. Use [the brief template](references/worker-brief.md). Give it the goal, scope and
+write paths, inputs from records, method paths, acceptance and checks, budget, unresolved questions,
+and the return boundary. Record inputs are paths to Plans, Tasks, and Specs, not summaries. Omit
+irrelevant phases and reuse evidence that is still valid for the same revision and conditions. The
+worker must still follow every constraint in its assigned skills; the brief adds to them, never
+replaces them.
 
 ## Roles
 
@@ -68,12 +70,13 @@ overrides from the user. When nothing is recorded, inherit the current model.
 
 ## Consume results
 
-- Before waiting on a batch, confirm one worker is running and producing output within a
-  minute. A worker that never starts looks exactly like a slow one.
+- Before waiting on a batch, confirm within a minute of starting the first worker that it is
+  running and producing activity (tool calls or log lines), because a worker that never starts
+  looks exactly like a slow one.
 - Require PASS, ISSUES, or BLOCKED with evidence: changed paths, revision, checks and conditions,
   and unresolved work.
-- Verify claims from artifacts and activity, not from the worker's own account.
-- Request one corrected result for missing evidence. A second miss stays a recorded gap.
+
+- Ask once for missing evidence. If it is still missing, record the gap in the owning Task.
 - Combined work needs a check on the combined result.
 - Elapsed time alone does not prove a stall. Compare activity with expected progress.
   Cancel or isolate a stalled attempt before giving its write scope to a replacement.
