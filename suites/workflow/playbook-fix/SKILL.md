@@ -63,9 +63,9 @@ outline alone misses most of what makes it work.
      are comparable. Do not run live probes in this mode; name the one that would settle the
      question instead. Recheck revised findings within budget, and keep unresolved provenance as a
      stated limitation.
-   - In either mode, a hot frame, a retaining path, or a timing correlation is not yet a cause, and
-     neither is a plausible story. If a fix already exists, compare it with the failing baseline
-     before writing another.
+   - In either mode, treat hot frames, retaining paths, timing correlations, and plausible stories
+     as clues until evidence distinguishes the proposed cause from the alternatives. If a fix
+     already exists, compare it with the failing baseline before writing another.
 
 3. **Stop here for diagnosis only.** Return the findings. A repair needs the user's request.
 
@@ -90,9 +90,10 @@ outline alone misses most of what makes it work.
    4, and missing reproduction evidence to step 2. Recheck each repaired snapshot, keeping the
    original symptom and acceptance unchanged.
 
-7. **Record.** Keep findings and evidence in the Task as you go, and mark it done only after its
-   required gates pass. After preserving the evidence, clean up the instrumentation and processes
-   you started.
+7. **Record.** Keep findings and evidence in the Task as you go. For diagnosis only with no matching
+   Task, return the evidence paths instead of creating one. For a repair, and mark it done only
+   after its required gates pass. After preserving the evidence, clean up the instrumentation and
+   processes you own, including any handed to you.
 
 If you delegate a step, follow `policy-delegation` and hand over the installed skill paths, not
 the names.

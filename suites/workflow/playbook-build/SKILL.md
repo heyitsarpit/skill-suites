@@ -45,11 +45,13 @@ outline alone misses most of what makes it work.
    anything works. Resolve a missing contract through `to-spec`, or report it, and refine the
    affected Tasks after any change.
 
-2. **Prove a narrow path first.** Before building broadly, make one narrow path work end to end
-   for a real consumer, so that a wrong assumption surfaces while it is cheap to fix. This is the
-   first slice of the current Task, not a separate prototype: run `execute-task` for just that
-   path, and accept it with `check-runtime` on the real interface. If current evidence already
-   shows a complete path working, reuse it and skip ahead.
+2. **Prove a narrow path first.** Before building broadly, make one narrow path work end to end for
+   a real consumer, so that a wrong assumption surfaces while it is cheap to fix. This is the first
+   slice of real work, not a separate prototype. Take it from the first ready Task in dependency
+   order that delivers consumer behavior (Tasks that only build verification tools come before it
+   but do not count as the path). Run `execute-task` for just that path, and accept it with
+   `check-runtime` on the real interface. If current evidence already shows a complete path working,
+   reuse it and skip ahead.
 
 3. **Implement.** Run `execute-task` for each Task: the implementation, its tests, lint, and the
    author's own checks. Keep tightly coupled work with one author. Run independent ready Tasks in
@@ -62,9 +64,9 @@ outline alone misses most of what makes it work.
    `review` when the Task or the user calls for an independent review.
 
 5. **Repair.** Send product failures back to the author, contract or design gaps to the Spec's
-   owner, and failures with an unclear cause to `diagnose`. Rerun the affected checks after each
-   repair; a verdict on an earlier patch says nothing about the new one. Release dependent Tasks
-   only once their prerequisites pass at the current snapshot.
+   owner, and failures with an unclear cause to `diagnose`. After a repair, rerun the checks whose
+   results the change could invalidate. Release dependent Tasks only once their prerequisites pass
+   at the current snapshot.
 
 6. **Assemble and verify.** When several Tasks combine, check the assembled snapshot against every
    required target in the authorized scope. A required target that was deferred, failed, blocked,

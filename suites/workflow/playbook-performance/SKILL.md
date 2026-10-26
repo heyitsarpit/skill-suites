@@ -39,9 +39,8 @@ outline alone misses most of what makes it work.
 - **Hillclimb:** repeated rounds toward a measurable target, such as latency, throughput, a score,
   or a pass rate.
 
-If there is no target, propose one from the baseline. If the target is ambitious enough that
-tuning the current design probably will not reach it, recommend `playbook-reimagine` or
-`reimagine-speed` first.
+If there is no target, propose one from the baseline. For an ambitious target, recommend
+`playbook-reimagine` or `reimagine-speed` first.
 
 ## Steps
 
@@ -53,9 +52,9 @@ tuning the current design probably will not reach it, recommend `playbook-reimag
    Record the work actually done and any errors, not only the time, since a fast run that skipped
    work is not a baseline. Reuse an existing baseline only if its conditions match.
 
-   For a hillclimb, settle the target now. Show the user the checked baseline and your proposed
-   target, and wait for agreement before the first change; tuning toward a target that later moves
-   wastes every attempt made against it.
+   For a hillclimb, settle the target now. Unless it is already agreed, show the user the checked
+   baseline and your proposed target, and wait for agreement before the first change, so every
+   attempt has a stable success condition.
 
 3. **Find the cost and choose an attempt.** Run `performance` in measured mode to find what limits
    the result, and choose one attempt the evidence justifies. State the work it removes, the costs
@@ -72,10 +71,11 @@ tuning the current design probably will not reach it, recommend `playbook-reimag
    tests back to the author, harness defects to whoever wrote the harness, and contract gaps back
    to step 3. Recheck each repaired snapshot.
 
-6. **For a hillclimb, repeat.** Use `hillclimb` to run repeated attempts and record each result:
-   one isolated attempt at a time, each measured against the accepted baseline. Rejected and
-   inconclusive attempts never advance the baseline. A change to a guarantee goes back to the Spec
-   before tuning that depends on it continues.
+6. **For a hillclimb, repeat.** Use `hillclimb` to run repeated attempts and record each result,
+   reusing the checked baseline and harness from steps 2 and 5. The first attempt from steps 3 to 5
+   is the ledger's first entry. After that, make one isolated attempt at a time, each measured
+   against the accepted baseline. Rejected and inconclusive attempts never advance the baseline. A
+   change to a guarantee goes back to the Spec before tuning that depends on it continues.
 
 7. **Close.** Stop at the target, at the budget, when the user holds the work, or at a dead end
    you can demonstrate. Never quietly change the metric, and report an unmet target honestly. Save

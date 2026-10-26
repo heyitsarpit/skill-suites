@@ -47,30 +47,31 @@ recommend `playbook-build` with a single Task instead.
    with a scenario and a pass condition. When an outcome is performance-sensitive, its workload and
    budget are Verification targets too, so the budget is checked rather than hoped for.
 
-3. **Offer prototypes for choices a run can settle.** Some open choices are empirical: two
-   candidate behaviors or approaches where observing them would decide the matter. Offer a
-   `prototype` with the question it answers, a time estimate, and your recommendation, and build
-   it only if the user takes the offer. Run every candidate through the same recipe, with the same
-   inputs and conditions, so the comparison is fair. If the constraints change afterwards, recheck
-   only the affected observations with the smallest probe the budget allows, and keep the failed
-   evidence. Ask the user about product preferences, not about facts a run can establish. Record
-   results that change the Plan through `to-plan`.
+3. **Offer prototypes for choices a run can settle.** Some open choices are empirical: two candidate
+   behaviors or approaches where observing them would decide the matter. Offer a `prototype` with
+   the question it answers, a time estimate, and your recommendation, and build it only if the user
+   takes the offer. Reuse settled direction and earlier prototype evidence that still holds; do not
+   rerun an experiment whose answer is still valid. Run every candidate through the same recipe,
+   with the same inputs and conditions, so the comparison is fair. If the constraints change
+   afterwards, recheck only the affected observations with the smallest probe the budget allows, and
+   keep the failed evidence. Ask the user about product preferences, not about facts a run can
+   establish. Record results that change the Plan through `to-plan`.
 
 4. **Get the Plan approved.** Present it and wait for approval before drafting Tasks. Approval of
    content that has not changed still stands; do not ask twice.
 
-5. **Draft Tasks.** Run `to-task` on the approved Plan. Split the work by complete paths a consumer
-   can use, not by architectural layer: a Task that delivers one working path end to end can be
-   checked on its own, while a "database layer" Task cannot. Each Task names its acceptance, write
-   scope, where its evidence goes, and only its real blockers. Assign each required Verification
-   target to a Task, or record in the Plan why it is deferred, so no target silently drops out.
-   When a target needs a verification tool that does not exist yet, building it is a Task as well.
-   Drafting Tasks needs no approval. If the user also asked for module contracts, recommend
-   `playbook-specify` before the Tasks are refined.
+5. **Draft Tasks.** Run `to-task` on the approved Plan. Split Tasks around complete consumer
+   behavior rather than architectural layers, so each one demonstrates a usable result when it is
+   checked. Each Task names its acceptance, write scope, where its evidence goes, and only its real
+   blockers. Assign each required Verification target to a Task, or record in the Plan why it is
+   deferred, so no target silently drops out. When a target needs a verification tool that does not
+   exist yet, building it is a Task as well. Drafting Tasks needs no approval. If the user also
+   asked for module contracts, recommend `playbook-specify` before the Tasks are refined.
 
-6. **Start the route.** Create `workflow/routes/<epic>.md` from the router's route template. Mark
-   Plan done with its path, and add the likely next steps with their triggers: usually Specify,
-   Build, a performance pass when the Plan has budgets, and Ship.
+6. **Start the route.** Create `workflow/routes/<epic>.md` from the route template,
+   `route-template.md` in the references folder of the `workflow` router skill. Mark Plan done with
+   its path, and add the likely next steps with their triggers: usually Specify, Build, a
+   performance pass when the Plan has budgets, and Ship.
 
 If you delegate a step, follow `policy-delegation` and hand over the installed skill paths, not
 the names.

@@ -70,10 +70,11 @@ outline alone misses most of what makes it work.
    that owns it, and recheck the affected sections after the repair.
 
 6. **Refine the Tasks.** Run `to-task` to align each Task's acceptance and readiness with the
-   checked Specs. A Task that depends on an unresolved contract stays draft.
+   checked Specs. A Task that touches an unresolved contract stays draft.
 
-7. **Update the route.** Once the independent check passes, mark Specify done with the Spec paths.
-   If the check has not passed, leave the step open and note what blocks it.
+7. **Update the route.** Mark Specify done with the Spec paths once `check-spec` returns PASS for
+   the contract, and PASS or NOT APPLICABLE for the design. Any ISSUES or BLOCKED verdict, including
+   one on the design alone, leaves the step open; note what blocks it.
 
 If you delegate a step, follow `policy-delegation` and hand over the installed skill paths, not
 the names.
