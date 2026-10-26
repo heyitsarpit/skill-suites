@@ -20,10 +20,11 @@ does not decide product questions; it records the work so the next person can st
 
 ## Before you start
 
-Work from the project root (or pass `--root DIR`) and run `workflow --help` if you have not used
-the CLI here before. Then read the request, the relevant Plans, and the Epics and Tasks that
-already exist. You are adding to an existing picture, so reuse what is there. If the new work
-conflicts with something already recorded, say so before writing anything.
+Work from the project root (or pass `--root DIR`), and use `workflow --help`, or the help for a
+specific command, whenever the syntax is unfamiliar. Then read the request, the relevant Plans, and
+the Epics and Tasks that already exist. You are adding to an existing picture, so reuse what is
+there, and look at the code where it affects how the work splits. If the new work conflicts with
+something already recorded, say so before writing anything.
 
 Use the CLI to create Tasks, make short field edits, and link dependencies. For longer prose, edit
 the file directly, using an existing Task as your format reference.
@@ -41,20 +42,20 @@ the file directly, using an existing Task as your format reference.
    targets (time, memory, data size) the result depends on. Use the Plan's Verification targets
    where they exist. If the check or a diagnostic tool does not exist yet, building it is work too:
    give it a Task, or put it in the same Task. A Task that only builds a verification tool is done
-   when the tool reliably reports what it should, even if the product still fails it; the product
-   Tasks keep the job of passing. Also say what this slice proves and what is left for later Tasks,
-   which files it may touch, and where its evidence goes, all in the `description`. Where the steps
-   are already settled, list them, each change paired with its check.
+   when the tool gives reliable observations and detects the failures it is meant to catch, even if
+   the product still fails it; the product Tasks keep the job of passing. In the `description`,
+   state what this Task proves, what later Tasks still owe, which files it may change, and where its
+   evidence goes. Where the steps are already settled, list them, each change paired with its check.
 
-3. **Add only real blockers.** Mark a Task blocked only when another Task truly has to finish
+3. **Add only real blockers.** Add a `blocked_by` link only when another Task truly has to finish
    first, and say why in the description. Being in the same group, or coming later in the list,
    is not a dependency. If two Tasks would fight over the same interface or resource, note it in
    both descriptions so nobody runs them in parallel.
 
 4. **Review the breakdown before you save it.** Show a numbered list: each Task's deliverable, its
-   acceptance, and its blockers. Fix gaps now. Then check coverage both ways: every in-scope Plan
-   outcome should be `satisfies`-linked from some Task or explicitly deferred, and every required
-   Verification target should be assigned to a Task or explicitly deferred. Write each deferral into
+   acceptance, and its blockers. Fix gaps now. Then check coverage: every in-scope Plan outcome is
+   `satisfies`-linked from some Task or explicitly deferred, and every required Verification
+   target is assigned to a Task or explicitly deferred. Write each deferral into
    the affected Task's or Epic's description; it stays visible as unverified work. You do not need
    the user's approval to create Tasks; ask only about choices that would change what the Tasks are.
 
@@ -73,14 +74,15 @@ the file directly, using an existing Task as your format reference.
 | `satisfies` | The Plan outcomes it delivers |
 | `blocked_by`, `parent` | Tasks that must finish first, and its group within the Epic |
 
-Steps say what to do; acceptance says when it is done. Keep them apart. Use the project's own
-names, and point to the Plan instead of copying it.
+Steps say what to do; acceptance says when it is done. Keep them apart. Write descriptions under
+`policy-writing`: short, concrete, in the project's own names, pointing to the Plan instead of
+copying it.
 
 ## Example
 
 ```text
     T3
-        title        Tags can be listed with rulesByTag
+        title        Rules can be listed by tag with rulesByTag
         status       open
         priority     medium
         derives_from @plan.RuleTags.{D1,D2}
