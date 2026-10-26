@@ -19,9 +19,12 @@ as good, you do not know what you measured.
 
 **Pattern:**
 
-- **Ask "why not double?"** Name the resource or code path that bounds the result, such as a core,
-  a lock, the disk, the network, or the load generator itself. Get it from a profile or system
+- **Explain what prevents a better result** ("why not double?": twice the throughput, half the
+  latency). For performance, name the resource or code path that bounds it, such as a core, a
+  lock, the disk, the network, or the load generator itself; get it from a profile or system
   counters taken during a run, then map it to source. A guess from reading code is not a limiter.
+  For an evaluation, the limiter may be the task, the instructions, or the model; show it from the
+  failing runs.
 - **List what else the number could be measuring, and rule out each one with evidence.** The usual
   suspects are errors, skipped or cached work, one side left at default settings, noise, and a
   changed component too small to affect the end-to-end result.

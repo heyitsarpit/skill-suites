@@ -15,8 +15,9 @@ target that evidence can settle, and design the checks and diagnostics that will
 evidence before the substantial implementation starts. Start as soon as the goal and the initial
 direction are clear, including when you take over an existing plan.
 
-**Why:** An explicit target removes ambiguity and gives an agent something to climb toward. Without
-one, "done" means "it looks right", and nobody can tell a working system from a lucky demo.
+**Why:** An explicit target removes ambiguity and lets every change be compared against the same
+expected outcome. Without one, "done" means "it looks right", and nobody can tell a working system
+from a lucky demo.
 
 The pieces fit together like this. The goal names the intent; outcomes say what must work; decisions
 record the chosen approach. Correctness targets state the conditions that must hold: Plan
@@ -29,8 +30,9 @@ are the evidence for those targets.
 1. **Define the target.** Turn each goal into observable outcomes, invariants, failure conditions,
    and the resource budgets that matter. Define the pass conditions before implementation, with
    concrete inputs and expected results worked out independently of the code. Include the failures
-   that matter and the state that must stay unchanged. Distinguish four results: success,
-   regression, failure, and inconclusive.
+   that matter and the state that must stay unchanged. Classify each result as one of four: success
+   (meets the target), failure (misses it), regression (meets the target but makes something that
+   used to pass worse), or inconclusive (the evidence cannot decide).
 
 2. **Define the observation.** Choose representative workloads, environments, instruments, and a
    repeatable way to observe. Check the behavior you claim, not a convenient stand-in for it. Tie

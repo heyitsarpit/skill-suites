@@ -27,11 +27,12 @@ the real bug remains. Root-cause fixes can cost more upfront but reduce total de
 - **A long workaround explanation is a signal to investigate,** not proof that the code or comment
   is wrong. Preserve documented compatibility and operational constraints.
 - **Check for the pattern, not just the instance.** Search related paths. Repair within agreed
-  scope and return wider instances as evidenced work rather than silently expanding the task.
+  scope and record other affected paths, with their evidence, as follow-up work rather than silently
+  expanding the task.
 - **When stuck, instrument.** Read the actual error and observe the relevant state; do not guess.
-- **When something fails after a restart, suspect persistent state before code:** configuration,
-  caches, lock files, serialized values. Never delete the user's state or treat a reset alone as
-  proof of the cause.
+- **When behavior changes across a restart (it worked before, fails after), suspect persistent state
+  before code:** configuration, caches, lock files, serialized values. Never delete the user's state
+  or treat a reset alone as proof of the cause.
 
 ## Question the premise
 

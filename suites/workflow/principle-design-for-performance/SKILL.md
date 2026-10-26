@@ -12,9 +12,9 @@ metadata:
 
 # Design for Performance
 
-Performance is decided when you design, not fixed afterward. Name the workload and the budget,
-choose a design (representation, algorithm, and boundaries) that fits them, and verify the result by
-measurement.
+Set performance requirements during design, while formats, APIs, and ownership are still easy to
+change. Name the workload and the budget, choose a design (representation, algorithm, and
+boundaries) that fits them, and verify the result by measurement.
 
 **Why:** A shape chosen without a workload is a guess, and the most expensive performance fixes
 change persistent formats, APIs, or ownership after code depends on them.
@@ -22,8 +22,9 @@ change persistent formats, APIs, or ownership after code depends on them.
 ## Rules
 
 - **Make it a contract.** A performance-sensitive outcome names its workload (input sizes,
-  frequency, concurrency, environment) and its budget (latency, throughput, memory, cost).
-  Record it as a Plan Verification target or a Spec invariant, not as a vague goal.
+  frequency, concurrency, environment) and its budget as a measurable limit, for example "p95
+  latency under 50 ms at 200 concurrent requests on 100k notes". Record it as a Plan Verification
+  target or a Spec invariant, not as a vague goal.
 - **Reduce work first.** Remove, reuse, restrict, or filter work before accelerating what remains.
 - **Predictions are hypotheses.** A cost estimated from reading code or from a cost model stays a
   prediction until a measurement confirms it. Plan the measurement that will confirm it.

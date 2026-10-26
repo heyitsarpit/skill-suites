@@ -22,7 +22,8 @@ the evidence stops. Never let a plan, a design, or a passing proxy stand in for 
 - **Planned is not passed.** A declared check, a planned test, a valid document, or a plausible
   design is not evidence that the product works.
 - **Proxies are not results.** A build, type check, syntax check, screenshot, or source reading
-  does not prove behavior. Exercise the behavior you claim.
+  proves only what it directly shows: a screenshot can settle how a screen looks, not how it
+  behaves. To claim behavior, exercise the behavior.
 - **Tie evidence to a snapshot.** Name the revision, the conditions, and the inputs it covers.
   A changed patch, base commit, dependency, or environment invalidates the affected evidence.
 - **Coverage limits the claim, not the target.** A passing slice (one part of the work) proves that

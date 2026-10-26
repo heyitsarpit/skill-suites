@@ -21,8 +21,9 @@ deterministic script turns "trust me" into "run this."
 
 **Pattern:**
 
-- Do the first unit by hand to learn the recipe, then build the tool. Prove it by rerunning it on
-  that unit and diffing against the hand-done version. Make the lever safe to rerun.
+- Do the first unit by hand to learn the recipe, then build the tool. Prove it by running it on that
+  unit's original input and diffing the result against your hand-done version; then run it again on
+  its own output to show a rerun is safe.
 - Use a codemod or script for edits, a generator for repetitive files, a dump you can query (for
   example JSON or SQLite) for analysis, or a rerunnable check for verification. Define scope and the
   expected result first.
@@ -30,9 +31,8 @@ deterministic script turns "trust me" into "run this."
   recipe by hand.
 - When delegating, put the recipe, verification contract, and do-not-touch boundaries in one
   procedure all workers can read, and do not let workers edit that procedure.
-- Applying this principle produces or reuses a concrete tool or procedure. State how to run it and
-  what evidence it produces. Keep the tool or procedure with the work when later agents or reviewers
-  need it.
+- Return the tool or shared procedure, how to run it, and the evidence it produces. Keep the tool or
+  procedure with the work when later agents or reviewers need it.
 
 **Balance:** Build the smallest tool that does or proves the job, never a framework. Build a
 one-off tool when it makes the work checkable. Skip new tooling for a few obvious edits or

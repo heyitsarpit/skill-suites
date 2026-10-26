@@ -35,7 +35,8 @@ When you catch yourself writing the same instruction a second time:
 5. If enforcement requires judgment, keep concise guidance and a concrete failure example.
 
 Agents copy the surrounding code. An unrepresentable state is stronger than a warning to avoid
-it; a canonical owner can remove a coordination rule entirely. Choose by what the mechanism
+it; one authoritative copy of shared data, with the others derived from it, removes a rule about
+keeping copies in sync. Choose by what the mechanism
 actually establishes, not by the tool's name.
 
 ## Close the loop
