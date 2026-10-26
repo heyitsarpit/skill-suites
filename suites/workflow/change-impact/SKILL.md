@@ -16,11 +16,11 @@ metadata:
 Find where an engineering change belongs and what it could break, before it ships.
 Start from a request, tentative direction, or diff; a finished design is not required.
 
-It sits beside `explain-how` and `explain-why`: how tells you what the code does, why tells you
-why it is shaped that way, and change impact looks at the affected code and its consequences
-together. Reuse findings that already exist, and use `explain-how` or `explain-why` only for
-missing facts the assessment needs. Follow behavior past the list of callers, because the risks a
-symbol search cannot show are the ones that ship.
+It sits beside `explain-how` and `explain-why`: how tells you what the code does, why tells you why
+it is shaped that way, and change impact looks at the affected code and its consequences together.
+Reuse findings that already exist, and use `explain-how` or `explain-why` only for missing facts the
+assessment needs. Follow behavior past the list of callers, because data formats and lifecycle
+timing can affect consumers that a symbol search misses.
 
 ## Prove pivotal facts
 
@@ -31,7 +31,8 @@ code must meet, and do not build speculative code just to claim proof.
 ### How sure are you
 
 For each fact the change's safety depends on, get it as far down this list as is cheap, and say
-where it stopped.
+where it stopped. When existing code can establish a pivotal fact, run it: level 4 is the bar for
+those.
 
 1. You said so. Worthless on its own.
 2. You pointed at the line. A real `file:line`, or the library's own source.

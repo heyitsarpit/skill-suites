@@ -47,10 +47,10 @@ Throughout, keep facts apart from inferences, and phrase confidence the way
 
 1. **Understand the target and the question.** The target is usually a piece of code, a pattern, a
    feature, or a named decision. The question is usually about a design reason, a tradeoff, an edge
-   case that motivated something, an outside constraint, dead code, or a broad history sweep. If
-   the target is vague ("why do we do it this way?"), make your best guess from context (open
-   files, recent edits, what was just discussed), say it in a line so the user can redirect you,
-   and carry on.
+   case that motivated something, an outside constraint, dead code, or a broad history sweep. If the
+   target is vague ("why do we do it this way?"), make your best guess from context (open files, the
+   cursor location, recent edits, what was just discussed), say it in a line so the user can
+   redirect you, and carry on.
 
 2. **Anchor the evidence.** Start from the code, record, or decision being questioned, and collect
    the Plan decisions, Spec provenance, Task records, and local notes that touch it, plus file
@@ -71,10 +71,11 @@ Throughout, keep facts apart from inferences, and phrase confidence the way
      the history of the records, and regression checks. Trace back; the latest commit is rarely the
      whole story.
 
-   A current contract tells you what is committed, not why it was chosen, unless its provenance
-   says so. When sources contradict each other, keep both. Record what you searched and where
-   evidence is missing. For defensive code, look for the incident behind it with
-   [the incident guide](references/sources/incident-postmortem.md).
+   A current contract states what the system must guarantee; it explains why only when its
+   provenance
+records the reason. When sources contradict each other, keep both. Record what you searched and
+where evidence is missing. For defensive code, look for the incident behind it with [the incident
+guide](references/sources/incident-postmortem.md).
 
    Each investigator gets the user's question, the evidence anchor, a bounded angle, and
    [the investigator guidance](references/investigator-prompt.md). Investigators return quotes,
@@ -98,4 +99,5 @@ question but always keeping confidence levels separate. Report the sources you c
 searches that found nothing, and the sources you skipped and why.
 
 If the question comes before a planned change to this code, end with a constraint set for planning
-it: what to **Preserve**, what is safe to **Change**, what to **Avoid**, and the **Risks**.
+it: what to **Preserve**, what could **Change** (and what that still needs validated), what to
+**Avoid**, and the **Risks**.

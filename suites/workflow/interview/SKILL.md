@@ -27,7 +27,7 @@ maintainers when relevant. Judge scope and tradeoffs from their experience, not 
 convenience. Settle scope and non-goals before proposing mechanisms, including future paths the
 project will keep open but not build now; record them as Plan `constraints`.
 
-Guide the user to define verifiable targets and diagnostic tools.
+Help the user define targets that can be verified and the diagnostic tools they need.
 Clarify observable outcomes and pass conditions before dependent implementation.
 Cover relevant failure and boundary cases for the agreed scope.
 Leave missing executable checks explicit as planned work. Use `principle-design-for-verification`.
@@ -58,9 +58,19 @@ The **frontier** contains decisions whose prerequisites are settled. Work it in 
 5. Treat everything as a proposal until the user settles it. Do not record a proposal as a decision
    or finalize decisions the user has not made. Unsettled choices stay as Plan questions.
 6. Use `to-plan` to record each settled answer as an ADR decision: the choice, why it wins, its
-   consequences, and the rejected alternatives the discussion surfaced. Never record the round,
-   the speaker, or "User answer"; record the reason. Record material findings too, before the next
-   dependent round. Then recompute the frontier from answers, findings, and the updated Plan.
+   consequences, and the rejected alternatives the discussion surfaced. For example:
+
+   ```text
+   decisions
+       D2  Outcome handlers are static data
+           Tools can read every action without running user code, which the checker needs.
+           Consequence: an action cannot be chosen at runtime. Rejected: callbacks returning
+           actions, because they hide structure from tools.
+   ```
+
+   Never record the round, the speaker, or "User answer"; record the reason. Record material
+   findings too, before the next dependent round. Then recompute the frontier from answers,
+   findings, and the updated Plan.
 
 Format each round like this:
 

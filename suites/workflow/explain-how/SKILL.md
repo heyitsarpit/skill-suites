@@ -45,8 +45,9 @@ its angle filled in and returns source locations, runtime flow, and unresolved g
 
 ## 2b. Explore and explain (simple or serial questions)
 
-Combine exploration and explanation using [the explainer prompt](references/explainer-prompt.md).
-For bounded internal findings, return the relevant facts and stop. Otherwise go to step 4.
+Combine exploration and explanation using [the explainer prompt](references/explainer-prompt.md). If
+your findings are only input for another agent, return the relevant facts and stop. Otherwise go to
+step 4.
 
 ## 3. Synthesize (complex questions)
 
@@ -85,7 +86,6 @@ Use the same investigation, but deliver it at the reader's pace.
    but keep their confidence language: those hedges are findings, not style. Missing rationale is
    a gap, not permission to invent intent.
 
-Use plain spoken language, concrete mechanisms, and one name per concept. Be tight, not terse.
 Never replace a technical qualification with a tidier but stronger claim.
 
 **Reply:** the explanation itself, never a report about what you delivered. Lead with the main
