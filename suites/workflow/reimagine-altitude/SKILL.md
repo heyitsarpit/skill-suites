@@ -15,8 +15,10 @@ the user's behalf.
 
 ## Steps
 
-1. **Find the purpose.** Identify the requested deliverable, who will use it, and what it should
-   let them do. Keep what the user actually said apart from your guesses about what they value.
+1. **Find the purpose.** Identify the requested deliverable, who will use it, and what it should let
+   them do. Separate the user's stated priorities from your assumptions about what they value. Note
+   whether the requested form itself is required (a dashboard because the contract says so) or only
+   the first approach proposed; ask when that is unclear.
 
 2. **Question the approach, while keeping the constraints.** Keep every binding constraint. Ask
    whether the current approach is really necessary for that purpose, or just the first one that

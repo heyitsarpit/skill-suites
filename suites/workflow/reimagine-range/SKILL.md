@@ -15,8 +15,8 @@ test them cheaply.
 
 ## Steps
 
-1. **Describe the job, not the solution.** Say what the work must make possible, keeping its goal
-   and constraints, in terms another field would recognize.
+1. **Describe what the work must make possible, not the proposed solution.** Say what the work must
+   make possible, keeping its goal and constraints, in terms another field would recognize.
 
 2. **Look in other fields.** Find fields that solve similar problems and research their concrete
    methods and tools. Borrow the method itself; adopting an expert's role or jargon does not

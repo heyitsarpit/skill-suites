@@ -10,8 +10,8 @@ metadata:
 # Workflow CLI
 
 The `workflow` command line tool reads and writes the project's Plans, Epics, Tasks, and Specs,
-links them together, and validates the result. Use this skill to find, create, update, link, and
-validate those records. Other skills decide what to record; this one covers the mechanics.
+links them together, and validates the result. Other skills decide what belongs in those records;
+this one covers the commands and the file syntax.
 
 ## First step
 
@@ -29,10 +29,10 @@ records.
 
 Use commands for creation, short edits, whole-field replacements (`--file FIELD=PATH`), queries, and
 links, and add `--json` when a program will read the output. Edit the files directly for what the
-commands cannot do: structural changes, targeted edits inside a long field, Plan objects, and edits
-within a Spec body. Read what is there before replacing it, and keep IDs, nesting, and unrelated
-work intact. For the grammar, read [the syntax starter](syntax.md) or a valid existing record, and
-never invent schema fields.
+commands cannot do well: structural changes, surgical prose edits in any field, Plan objects, and
+edits within a Spec body. `workflow edit --help` lists which fields `--file` can replace. Read what
+is there before replacing it, and keep IDs, nesting, and unrelated work intact. For the grammar,
+read [the syntax starter](syntax.md) or a valid existing record, and never invent schema fields.
 
 ## Core CLI workflow
 
@@ -157,5 +157,6 @@ your assignment lets you change.
 
 ## What to return
 
-The records you changed, the commands you ran, and the `workflow check` result. Stop when the
-assigned record work is done and validates.
+Return the records you changed, the commands you ran, and the `workflow check` result. Stop when
+the assigned record work is done and validates. If validation fails only on records outside your
+write scope, return those diagnostics and stop with validation marked blocked.
