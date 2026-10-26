@@ -54,17 +54,18 @@ function you're worried about.
    else". Find that fact. If it holds, most risky cases are cleared at once. Spend your time here,
    not on a long list of maybes.
 3. Look where grep stops. Read the source of the library you call, and check its pinned version and
-   any local patch. Work out when things run: microtasks, unmount and teardown, Solid versus React.
-   Follow what a symbol search misses: the JSON an API returns, a DB column, a wire format, another
-   language reading the same bytes, a feature flag, code three hops downstream.
-4. For each risk, state its likelihood and impact. Keep the risks you confirmed.
-   List the ones you checked and cleared separately. Same rules as `explain-why`.
-   Cite a real `file:line`, a search that finds nothing is still an answer, and never make up a
-   caller or an API.
+   any local patch. Check when callbacks and cleanup actually run (now, in a microtask, during
+   unmount or teardown) in the framework and library versions this project uses. Follow what a
+   symbol search misses: the JSON an API returns, a DB column, a wire format, another language
+   reading the same bytes, a feature flag, code three hops downstream.
+4. For each risk, state how likely it is and how bad it would be. Keep three lists apart: risks you
+   confirmed, risks you checked and cleared, and risks still unresolved. Cite a real `file:line`;
+   a search that finds nothing is still an answer; never make up a caller or an API.
 5. Prove the pivotal facts where existing code can establish them: run a real check and show what
-   happened. If the implementation or the harness you would need does not exist yet, state the
-   obligation and the check it requires instead of claiming it passes. Go back to exploring when a
-   risk changes the scope or the reuse plan. Spend checking effort on the claims that matter.
+   happened, with checks that meet `policy-testing`. If the implementation or the harness you would
+   need does not exist yet, state the obligation and the check it requires instead of claiming it
+   passes. Go back to exploring when a risk changes the scope or the reuse plan. Spend checking
+   effort on the claims that matter.
 
 ## What to hand back
 

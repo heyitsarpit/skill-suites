@@ -25,7 +25,7 @@ If the user has not supplied a project goal, open with: "What do you want this p
 Otherwise, start from the supplied goal. Name the consumer and their core workflow, including
 maintainers when relevant. Judge scope and tradeoffs from their experience, not implementation
 convenience. Settle scope and non-goals before proposing mechanisms, including future paths the
-project will keep open but not build now; record them as constraints.
+project will keep open but not build now; record them as Plan `constraints`.
 
 Guide the user to define verifiable targets and diagnostic tools.
 Clarify observable outcomes and pass conditions before dependent implementation.
@@ -96,8 +96,11 @@ about ten lines:
 Today each transition returns its actions from a callback. The proposal makes them static data.
 
 ```ts
-// before actions: ({ event }) => [save(event.id)] // after actions: [save.with(({ event }) =>
-event.id)]
+// before
+actions: ({ event }) => [save(event.id)]
+
+// after
+actions: [save.with(({ event }) => event.id)]
 ```
 
 Changes: tools can read the structure without running code. Loses: choosing an action at runtime.
@@ -110,7 +113,7 @@ Changes: tools can read the structure without running code. Loses: choosing an a
 ````
 
 Use concrete scenarios to sharpen vague terms and expose hidden assumptions.
-Ask the human for objective-level choices and acceptable tradeoffs.
+Ask the user which outcomes matter and which tradeoffs they accept.
 
 Finish when the planned scope is understood and no consequential assumption remains hidden. Leave
 explicitly deferred branches visible. Present any remaining disagreement for resolution. Present

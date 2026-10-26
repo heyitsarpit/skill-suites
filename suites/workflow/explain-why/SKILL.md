@@ -13,19 +13,20 @@ metadata:
 
 # Explain Why
 
-Code carries the marks of decisions nobody wrote down: a guard for an incident long fixed, a
-strange order that a library once required. This skill digs up the reasons behind a piece of code
-or a decision, with evidence, and says plainly where the evidence runs out. It returns an answer;
-it does not start planning or create workflow records.
+This skill finds out why code or a decision took its current shape, from the evidence, and keeps
+recorded reasons apart from inference. Code often carries decisions nobody wrote down (a guard for
+an incident long fixed, an order a library once required), so say plainly where the evidence runs
+out. It returns an answer; it does not start planning or create workflow records.
 
 `explain-how` says what the code does. `explain-why` says what forces gave it that shape. When
 Plans, Specs, or history are missing, the answer is limited; never invent a rationale to fill the
 gap.
 
-Start with local sources. Use [the remote source guide](references/remote-sources.md) only when the
-user asks for it or a local source links to it directly, and keep what you find there cited.
-Investigators only read; they never change files or anything external. Reuse evidence and findings
-that `change-impact` or `explain-how` already produced.
+Start with local sources. Consult remote evidence (other repositories, issue trackers, chat) only
+when the user asks for it or the evidence you are reading links to it directly; follow [the remote
+source guide](references/remote-sources.md), and keep what you find there cited. Investigators only
+read; they never change files or anything external. Reuse evidence and findings that `change-impact`
+or `explain-how` already produced.
 
 ## Pick the job you were given
 
@@ -52,17 +53,18 @@ Throughout, keep facts apart from inferences, and phrase confidence the way
    and carry on.
 
 2. **Anchor the evidence.** Start from the code, record, or decision being questioned, and collect
-   the Plan decisions, Spec provenance, Task records, and local notes that touch it, plus file paths,
-   line ranges, and key symbols for code, and the relevant commits when history is available. For a
-   decision made before any code existed, its record and context are enough to start. Use
-   [code archaeology](references/sources/code-archaeology.md) for history methods and
-   [the local source guide](references/source-playbook.md) for everything else, and mark history
-   you could not get.
+   the Plan decisions, Spec provenance, Task records, and local notes that touch it, plus file
+   paths, line ranges, and key symbols for code, and the relevant commits when history is available.
+   For a decision made before any code existed, its record and context are enough to start. Use
+   [code archaeology](references/sources/code-archaeology.md) for history methods and [the local
+   source guide](references/source-playbook.md) for everything else, and mark history you could not
+   get.
 
-3. **Investigate the local evidence.** Answer a narrow question directly. For a broad one, split
-   the work into bounded evidence angles for separate investigators, then combine what they find.
-   Do not force a full investigation when one cited source already answers the question. Look in
-   two places:
+3. **Investigate the local evidence.** Answer a narrow question directly. For a broad one, consider
+   splitting the work into bounded evidence angles for separate investigators, then combine what
+   they find; when you cannot start investigators, work through the angles yourself one at a time.
+   Do not force a full investigation when one cited source already answers the question. Look in two
+   places:
    - **The recorded reasons:** Plan decisions and constraints, Spec sources and the requirements
      they cite, Task evidence, design notes, comments, and incident records.
    - **The history:** Git blame, the commits that introduced the code, earlier implementations,
@@ -79,10 +81,10 @@ Throughout, keep facts apart from inferences, and phrase confidence the way
    locations, dates, contradictions, and gaps. They do not edit records or decide which
    conflicting requirement wins.
 
-4. **Write the answer.** Combine the findings against the anchor and the original question using
-   [the synthesis guidance](references/synthesizer-prompt.md) and
-   [the confidence guide](references/epistemics.md). Spot-check citations against the sources and
-   keep the uncertainty in.
+4. **Write the answer** under `policy-writing`. Combine the findings against the anchor and the
+   original question using [the synthesis guidance](references/synthesizer-prompt.md) and [the
+   confidence guide](references/epistemics.md). Spot-check citations against the sources and keep
+   the uncertainty in.
 
 ## Watch out for
 

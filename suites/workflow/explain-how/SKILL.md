@@ -13,7 +13,7 @@ metadata:
 
 Explain how existing software works. Trace architecture and runtime flow to build a mental model
 for a senior engineer joining the subsystem. Skip line-by-line source narration.
-This returns understanding; it does not start planning, create workflow records, or change code.
+You return an explanation; you do not start planning, create workflow records, or change code.
 
 Inspect code without modifying it. Reuse supplied findings and relevant Specs. Specs describe
 intended contracts; trace current code, and distinguish source inspection from executed behavior.
@@ -31,7 +31,8 @@ If the scope is ambiguous, state your interpretation and explore. The user can r
 - **Simple** (one module, a small utility, a narrow question such as "how does function X work"):
   explore and explain in one pass. Go to step 2b.
 - **Complex** (a subsystem across files or services, a cross-cutting feature, an architectural
-  overview): use step 2a for parallel exploration or 2b for serial exploration.
+  overview): use step 2a when separate slices can be explored independently and the harness can run
+  explorers in parallel; otherwise trace the whole flow yourself with 2b.
   If supplied findings already cover the question, go to step 3.
 
 When in doubt, take the simple path.
@@ -61,7 +62,7 @@ How It Works, Where Things Live, Gotchas.
 ## Teaching mode
 
 Use when the person wants to understand at their own pace ("teach me", "help me understand").
-Same investigation; different delivery.
+Use the same investigation, but deliver it at the reader's pace.
 
 1. **Choose what they need.** Read why they are asking and what they already know from the
    conversation, rather than quizzing them. Adjust depth to whether they are changing, reviewing,
