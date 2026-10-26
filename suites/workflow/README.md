@@ -1,43 +1,41 @@
 # Workflow
 
 A portable engineering skill suite for Codex, Claude Code, and Agent Skills-compatible tools.
-Develop a Plan, prepare Tasks, specify module behavior, then execute the work you authorize.
+You stay in the front seat: you choose what to run, agents carry out bounded work, and every
+result comes back with its evidence.
 
-Plans separate outcomes (what must work), decisions (chosen approaches), and verification targets
-(how to establish correctness). Specs refine module requirements into invariants. Tests and other
-checks provide evidence for those targets; run results belong in Tasks.
+Plans are the project's Architecture Decision Record (ADR): outcomes, decisions with their
+reasons, and verification targets. Specs hold module Requirements and
+Invariants. Tasks hold bounded work and the evidence that it passed.
 
-New here? Read the [onboarding guide](ONBOARDING.md) for skill selection and a first workflow.
+New here? Read the [onboarding guide](ONBOARDING.md). Building the suite? Read
+[DESIGN.md](DESIGN.md).
 
-## Start with a playbook
+## What is in the box
 
-Ask `workflow` to use a named playbook with your goal:
+Every name says what it is:
 
-- [Reimagine](workflow/playbooks/reimagine.md): research stronger approaches through speed,
-  altitude, depth, and range before choosing a direction.
-- [Multi-phase plan](workflow/playbooks/multi-phase-plan.md): agree on outcomes, verification,
-  and bounded work before execution.
-- [Feature](workflow/playbooks/feature.md): take a behavior change through preparation and
-  authorized implementation, review, and verification.
-- [Bug fix](workflow/playbooks/bug-fix.md): reproduce a defect, diagnose its cause, and verify repair.
-- [Perf issue](workflow/playbooks/perf-issue.md): investigate a measured performance problem.
-  Use [Hillclimb](workflow/playbooks/hillclimb.md) for repeated experiments toward an agreed target.
+| Prefix | What it is |
+|---|---|
+| `workflow` | The router: tells you what to run next and keeps a route per piece of work |
+| `playbook-*` | Nine units of work you assign: plan, specify, build, fix, performance, reimagine, understand, ship, improve-skills |
+| `principle-*` | Beliefs that shape judgment everywhere, such as design for verification |
+| `policy-*` | Standards for one kind of work: code composition, testing, records, authority |
+| no prefix | Skills: one method each, such as `to-spec`, `execute-task`, or `diagnose` |
 
-For example: “Use workflow's Reimagine playbook on this project's playbooks. Return recommendations.”
-Playbooks coordinate skills; they are not separate skill invocations.
-Browse [all 24 playbooks](ONBOARDING.md#all-playbooks), grouped by purpose.
+Not sure where to start? Ask `workflow`.
 
 ## Install locally
 
-Run from your test project's root. Node.js and npm are required.
+Run from your project's root. Node.js and npm are required.
 
 ```sh
 npx skills@1.7.2 add /Users/arpit/Developer/workflow/skills/suites/workflow --skill '*' --agent codex claude-code
 ```
 
-Replace the source path when your checkout is elsewhere. Remove an agent name to target only one.
-Install the complete Workflow suite. Other suites have separate installation commands in the
-[repository guide](../../README.md).
+Replace the source path with your checkout's location. Remove an agent name to target only one.
+Install the complete suite; playbooks hand their skills to agents by installed path. Other suites
+have separate installation commands in the [repository guide](../../README.md).
 
 ## Install from GitHub
 
@@ -45,30 +43,30 @@ Install the complete Workflow suite. Other suites have separate installation com
 npx skills@1.7.2 add https://github.com/heyitsarpit/workflow/tree/main/suites/workflow --skill '*' --agent codex claude-code
 ```
 
-This installs the published repository revision. Local unpublished edits require the local command.
+This installs the published revision. Local unpublished edits need the local command.
 
 The installer keeps the editable suite in `.agents/skills/` for Codex and links Claude Code's
-`.claude/skills/` to it. Setup changes stay within this project and are shared by both agents.
-Repository guidance, suite documentation, and development scripts are not installed.
+`.claude/skills/` to it, so setup changes are shared by both agents. Repository guidance, suite
+documentation, and development scripts are not installed.
 
 ## Set up and start
 
-1. Invoke `setup-workflow` in your agent. In Claude Code, use `/setup-workflow`.
-   Setup asks for missing intent, confirms model preferences, and records available tool commands.
-   Missing prerequisites remain visible; installing these skills does not install the workflow CLI.
-2. Define the project's lint and formatter commands during setup. Setup writes the installed
-   `workflow-configuration/references/tools.md`; implementation must clear errors and warnings.
-3. Invoke `workflow` and describe the goal. Develop and review the Plan, then request
-   Tasks and module Specs as needed. Preparation phases return their results and recommend what
-   to do next. Authorize a Task or Task set when ready; implementation, checks, review, and repair
-   continue within that scope. Explicit requests covering several phases remain effective.
+1. Run `setup-workflow` (in Claude Code, `/setup-workflow`). It records the workflow CLI, lint, and
+   formatter commands in the installed `setup-workflow/references/tools.md`, confirms model
+   preferences, and offers to add a short principles block to AGENTS.md and CLAUDE.md.
+   Installing the suite does not install the [workflow
+   CLI](https://github.com/heyitsarpit/spec-lang).
+2. Run `workflow` and describe what you want. It recommends playbooks in order and, once a Plan is
+   approved, keeps a route for that work under `workflow/routes/`.
+3. Run each playbook when you are ready. Each one stops at its endpoint and recommends the next.
+   Commits, PRs, merges, and deploys happen only when you ask.
 
 Use project-local installs: setup edits the installed suite for this repository.
 
 ## Update
 
-Save project-specific edits, including workflow-configuration records, before updating. Rerun the
-install command to refresh the suite, then run setup and restore the confirmed project configuration.
+Save project-specific edits, including `setup-workflow` records, before updating. Rerun the
+install command, then rerun setup and restore the confirmed configuration.
 Do not combine an editable install with a plugin installation of the same suite.
 
 ## Validate before shipping
@@ -81,17 +79,17 @@ python3 -m venv .venv
 .venv/bin/python scripts/check-install.py
 ```
 
-The check installs each suite into a temporary project, validates Workflow metadata and links,
-and proves both agents share an editable lint reference without modifying the source checkout.
-CI runs the same check. This checks installation, not agent execution; run real workflow trials
-before claiming autonomous behavior.
+The check installs each suite into a temporary project, validates metadata, declared dependencies,
+and links, and proves both agents share an editable tools record without modifying the source
+checkout. It checks installation, not agent behavior; run trials with `eval` before claiming
+behavior.
 
 ## Credits
 
 The main credit goes to [Poteto](https://x.com/poteto) and pstack. This project began with the
 intent of forking Poteto's skills, whose engineering principles and procedures provided its
-starting point. It eventually evolved into a full rewrite around the workflow cli and spec-lang ,
-with verifiability at the core of building any project: define what correctness means, make it
+starting point. It evolved into a full rewrite around the workflow CLI and spec-lang, with
+verifiability at the core of building any project: define what correctness means, make it
 checkable, and gather evidence throughout development.
 
 [Matt Pocock's skills](https://github.com/mattpocock/skills) also informed the suite's planning,

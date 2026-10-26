@@ -95,7 +95,7 @@ def check_install(version, require_workflow=False):
     if require_workflow and not has_workflow:
         raise RuntimeError("workflow CLI is required for this installation check")
     expected = validation.validate(SUITE)
-    source_lint = SUITE / "workflow-configuration/references/tools.md"
+    source_lint = SUITE / "setup-workflow/references/tools.md"
     source_hash = hashlib.sha256(source_lint.read_bytes()).hexdigest()
     with tempfile.TemporaryDirectory(prefix="workflow-install-") as folder:
         project = Path(folder)
@@ -105,11 +105,11 @@ def check_install(version, require_workflow=False):
             installed = project / agent / "skills"
             if validation.validate(installed) != expected:
                 raise ValueError(f"Incomplete installation: {agent}")
-            for internal in ("AGENTS.md", "outline.md", "scripts", ".github"):
+            for internal in ("AGENTS.md", "DESIGN.md", "outline.md", "scripts", ".github"):
                 if (installed / internal).exists():
                     raise ValueError(f"Internal source material installed: {internal}")
-        codex_lint = project / ".agents/skills/workflow-configuration/references/tools.md"
-        claude_lint = project / ".claude/skills/workflow-configuration/references/tools.md"
+        codex_lint = project / ".agents/skills/setup-workflow/references/tools.md"
+        claude_lint = project / ".claude/skills/setup-workflow/references/tools.md"
         if codex_lint.resolve() != claude_lint.resolve():
             raise ValueError("Agents do not share the project lint reference")
         codex_lint.write_text(codex_lint.read_text() + "\nTemporary setup-edit probe.\n")
@@ -128,13 +128,13 @@ def check_install(version, require_workflow=False):
             project = Path(folder)
             install_suite(source, project, version)
             check_installed_files(project, [source])
-        print(f"PASS: isolated {source.name} suite; exact files; no other suites or archives")
+        print(f"PASS: isolated {source.name} suite; exact files; no other suites")
     with tempfile.TemporaryDirectory(prefix="combined-skills-install-") as folder:
         project = Path(folder)
         for source in [SUITE, *specialists]:
             install_suite(source, project, version)
         check_installed_files(project, [SUITE, *specialists])
-        print("PASS: combined suites; exact files; shared agent copies; no archive installed")
+        print("PASS: combined suites; exact files; shared agent copies")
     print(f"PASS: skills@{version}; Codex + Claude; shared editable config; source unchanged")
 
 

@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
-"""Validate skill metadata, invocation policies, and packaged relative links."""
+"""Validate skill metadata, declared dependencies, invocation policies, and packaged links."""
 import argparse
 import re
 from pathlib import Path
 
 import yaml
+
+KINDS = ("principle", "policy", "procedure", "playbook")
+PREFIX_KIND = {"principle-": "principle", "policy-": "policy", "playbook-": "playbook"}
 
 
 def heading_id(text):
@@ -12,50 +15,72 @@ def heading_id(text):
     return re.sub(r"[^\w\- ]", "", text).replace(" ", "-")
 
 
-def validate(root):
+def frontmatter(entry):
+    parts = entry.read_text().split("---", 2)
+    if len(parts) != 3 or parts[0].strip():
+        raise ValueError(f"Missing YAML frontmatter: {entry}")
+    return yaml.safe_load(parts[1])
+
+
+def expected_kind(name):
+    for prefix, kind in PREFIX_KIND.items():
+        if name.startswith(prefix):
+            return kind
+    return "procedure"
+
+
+def validate(root, retired=()):
+    """Validate the suite at root. Retired names must not appear as backticked references."""
     root = Path(root)
     entries = sorted(root.glob("*/SKILL.md"))
     if not entries:
         raise ValueError(f"No skills in {root}")
-    names = set()
-    links = 0
+    metas = {}
     for entry in entries:
-        text = entry.read_text()
-        parts = text.split("---", 2)
-        if len(parts) != 3 or parts[0].strip():
-            raise ValueError(f"Missing YAML frontmatter: {entry}")
-        meta = yaml.safe_load(parts[1])
+        meta = frontmatter(entry)
         name = meta["name"]
-        if name != entry.parent.name or name in names:
+        if name != entry.parent.name or name in metas:
             raise ValueError(f"Invalid or repeated skill name: {entry}")
-        names.add(name)
         if not isinstance(meta.get("description"), str) or not meta["description"].strip():
             raise ValueError(f"Missing description: {entry}")
-        if meta.get("metadata", {}).get("kind") not in ("principle", "procedure", "policy"):
-            raise ValueError(f"Invalid skill kind: {entry}")
+        kind = meta.get("metadata", {}).get("kind")
+        if kind not in KINDS or kind != expected_kind(name):
+            raise ValueError(f"Kind {kind!r} does not match the name prefix: {entry}")
         policy = yaml.safe_load((entry.parent / "agents/openai.yaml").read_text()) or {}
-        disabled = meta.get("disable-model-invocation", False)
         implicit = policy.get("policy", {}).get("allow_implicit_invocation", True)
-        expected_implicit = name == "workflow"
+        expected_implicit = name == "workflow" or kind == "playbook"
         if implicit is not expected_implicit:
             raise ValueError(f"Invalid Codex implicit invocation policy: {entry}; "
                              f"expected {expected_implicit}")
-        if disabled and implicit:
-            raise ValueError(f"User-only skill must disable implicit invocation: {entry}")
-    calls = 0
+        if meta.get("disable-model-invocation", False):
+            raise ValueError(f"Suite packages must stay model-invocable: {entry}")
+        metas[name] = meta
+    declared = 0
+    for name, meta in metas.items():
+        fields = meta.get("metadata", {})
+        for field, allowed in (("applies", ("principle", "policy")), ("uses", ("procedure",))):
+            values = fields.get(field, [])
+            if not isinstance(values, list):
+                raise ValueError(f"metadata.{field} must be a list: {name}")
+            for target in values:
+                if target not in metas:
+                    raise ValueError(f"Unknown name in {name} metadata.{field}: {target}")
+                if metas[target]["metadata"]["kind"] not in allowed:
+                    raise ValueError(f"{name} metadata.{field} lists a {field} it cannot: {target}")
+                declared += 1
+        if "uses" in fields and fields["kind"] != "playbook":
+            raise ValueError(f"Only playbooks declare metadata.uses: {name}")
+    links = 0
     for entry in entries:
         for document in entry.parent.rglob("*.md"):
             content = document.read_text()
             if re.search(r"Call\s+the\s+Skill\s+tool\s+with", content):
-                raise ValueError(f"Harness-specific invocation in {document}; use the named skill")
-            for name in re.findall(r'Use\s+the\s+`([a-z0-9-]+)`\s+skill', content):
-                if name not in names:
-                    raise ValueError(f"Unknown invoked skill in {document}: {name}")
-                target = root / name
-                meta = yaml.safe_load((target / "SKILL.md").read_text().split("---", 2)[1])
-                if meta.get("disable-model-invocation", False):
-                    raise ValueError(f"Internally called skill disables model invocation: {name}")
-                calls += 1
+                raise ValueError(f"Harness-specific invocation in {document}")
+            if re.search(r"Use\s+the\s+`[a-z0-9-]+`\s+skill", content):
+                raise ValueError(f"Old 'Use the `name` skill' phrasing in {document}")
+            for token in re.findall(r"`([a-z0-9-]+)`", content):
+                if token in retired:
+                    raise ValueError(f"Reference to retired package in {document}: {token}")
             for link in re.findall(r"\]\(([^)]+)\)", content):
                 if re.match(r"[a-z]+:", link):
                     continue
@@ -67,27 +92,33 @@ def validate(root):
                     relative = target.relative_to(root.resolve())
                 except ValueError:
                     relative = None
-                if relative and relative.parts[0] in names and relative.parts[0] != entry.parent.name:
-                    raise ValueError(f"Cross-skill file link in {document}: {link}; invoke its owner")
+                if relative and relative.parts[0] in metas and relative.parts[0] != entry.parent.name:
+                    raise ValueError(f"Cross-skill file link in {document}: {link}; name the owner")
                 if anchor:
                     headings = re.findall(r"^#+\s+(.+)$", target.read_text(), re.M)
                     if anchor not in {heading_id(h) for h in headings}:
                         raise ValueError(f"Broken heading link in {document}: {link}")
                 links += 1
-            # Catch raw source paths too. Setup's authorized configuration writes are distinct
-            # from reading another owner's internal procedures.
             for other, internal in re.findall(
-                    r"(?:\.\./|/|`)([a-z0-9-]+)/(references/[^\s`),]+|SKILL\.md)", content):
-                if other in names and other != entry.parent.name:
-                    if entry.parent.name == "setup-workflow" and other == "workflow-configuration":
-                        continue
+                    r"(?:\.\./|(?<!skills)/|`)([a-z0-9-]+)/(references/[^\s`),]+|SKILL\.md)", content):
+                if other in metas and other != entry.parent.name:
                     raise ValueError(f"Cross-skill raw file path in {document}: {other}/{internal}")
-    print(f"PASS: {len(names)} skills; {links} packaged links; {calls} named skill calls")
-    return names
+    print(f"PASS: {len(metas)} packages; {declared} declared dependencies; {links} packaged links")
+    return set(metas)
+
+
+# Packages removed from the suite. Their text lives in Git history; the names must not come back as
+# references.
+RETIRED = frozenset({
+    "arena", "attack-the-premise", "automate-me", "derive-guidance", "design-for-performance",
+    "implement-task", "issue-intake", "orchestrate", "restate-goals", "teach", "work-reduction",
+    "workflow-configuration",
+})
 
 
 if __name__ == "__main__":
+    repository = Path(__file__).resolve().parents[1]
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("root", nargs="?", type=Path, default=Path(__file__).resolve().parents[1] / "suites/workflow")
+    parser.add_argument("root", nargs="?", type=Path, default=repository / "suites/workflow")
     args = parser.parse_args()
-    validate(args.root)
+    validate(args.root, RETIRED)
