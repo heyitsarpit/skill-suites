@@ -68,6 +68,8 @@ overrides from the user. When nothing is recorded, inherit the current model.
 
 ## Consume results
 
+- Before waiting on a batch, confirm one worker is running and producing output within a
+  minute. A worker that never starts looks exactly like a slow one.
 - Require PASS, ISSUES, or BLOCKED with evidence: changed paths, revision, checks and conditions,
   and unresolved work.
 - Verify claims from artifacts and activity, not from the worker's own account.

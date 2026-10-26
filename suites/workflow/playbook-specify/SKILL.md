@@ -38,13 +38,16 @@ independent check must actively try to show the contract is incomplete.
    and compatibility constraints. Reuse current findings.
 2. **Specify behavior.** Run `to-spec` to record Requirements, Invariants, and test obligations
    from agreed intent. Keep unresolved choices explicit. Establish enough behavior to guide design;
-   do not invent implementation choices to complete the contract.
+   do not invent implementation choices to complete the contract. If the contract currently lives
+   in exploration Markdown, move it into the Spec; the exploration stays supporting material.
 3. **Explore implementation.** Run `to-design` against that Spec snapshot when the shape is
    consequential. Explore representations, algorithms, and enforcement to challenge the contract.
    When workload or budgets shape the choice, run `performance` in modeled mode. For empirical
    uncertainty, offer a `prototype`. Record design notes only when useful, and keep proposals
    distinct from binding obligations. A complete Spec does not need code or internal
-   representations. Keep one active writer per file.
+   representations. Keep one active writer per file. When the user asked for implementation
+   design, the result must include state ownership, the algorithm with its failure paths, and the
+   composition of the parts; a Spec without them does not meet that request.
 4. **Reconcile.** Return ambiguous, impossible, or changed guarantees to `to-spec`. Preserve agreed
    intent and approval gates. Revisit affected design after contract changes; repeat until
    behavior and design agree or an unresolved decision blocks the work. For large behavioral

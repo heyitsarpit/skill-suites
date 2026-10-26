@@ -106,7 +106,9 @@ Keep required checking independent of authors. Resolve findings and repeat affec
 Design judgment does not establish passing implementation evidence.
 Report behavioral contract changes and objective conflicts; do not silently change agreed intent.
 
-After edits, format each changed Spec and run `workflow check`; inspect the diff.
-Return Spec paths and snapshot, chosen shape, rationale, tradeoffs, checks, and unresolved risks.
-For a review, return findings and a snapshot-bound PASS, ISSUES, or BLOCKED verdict.
-Stop at the assigned boundary. This method does not automatically start implementation.
+After edits, format each changed Spec and run `workflow check`; inspect the diff. Open the returned
+design with a short plain-language walkthrough of one realistic example. Say which names are
+reserved by the system and which the author chooses, and keep new terms to the few the design needs
+(`policy-writing`). Return Spec paths and snapshot, chosen shape, rationale, tradeoffs, checks, and
+unresolved risks. For a review, return findings and a snapshot-bound PASS, ISSUES, or BLOCKED
+verdict. Stop at the assigned boundary. This method does not automatically start implementation.

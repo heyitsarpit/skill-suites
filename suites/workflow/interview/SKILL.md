@@ -24,7 +24,8 @@ Talk through what the user wants to achieve. Develop shared understanding of the
 If the user has not supplied a project goal, open with: "What do you want this project to achieve?"
 Otherwise, start from the supplied goal. Name the consumer and their core workflow, including
 maintainers when relevant. Judge scope and tradeoffs from their experience, not implementation
-convenience.
+convenience. Settle scope and non-goals before proposing mechanisms, including future paths the
+project will keep open but not build now; record them as constraints.
 
 Guide the user to define verifiable targets and diagnostic tools.
 Clarify observable outcomes and pass conditions before dependent implementation.
