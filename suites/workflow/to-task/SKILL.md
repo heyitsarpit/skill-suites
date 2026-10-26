@@ -20,9 +20,9 @@ does not decide product questions; it records the work so the next person can st
 
 ## Before you start
 
-Work from the project root (or pass `--root DIR`), and use `workflow --help`, or the help for a
-specific command, whenever the syntax is unfamiliar. Then read the request, the relevant Plans, and
-the Epics and Tasks that already exist. You are adding to an existing picture, so reuse what is
+Work from the project root (or pass `--root DIR`). Start with `workflow --help`, and use the help
+for a specific command whenever its syntax is unfamiliar. Then read the request, the relevant Plans,
+and the Epics and Tasks that already exist. You are adding to an existing picture, so reuse what is
 there, and look at the code where it affects how the work splits. If the new work conflicts with
 something already recorded, say so before writing anything.
 
@@ -37,15 +37,16 @@ the file directly, using an existing Task as your format reference.
    feature still does not work. Split further only when a piece can be built and checked on its
    own in one focused effort.
 
-2. **Say what done means.** For each Task, write the observable result, the failure cases that
-   matter, the check that proves it with the result you expect, and any conditions or resource
-   targets (time, memory, data size) the result depends on. Use the Plan's Verification targets
-   where they exist. If the check or a diagnostic tool does not exist yet, building it is work too:
-   give it a Task, or put it in the same Task. A Task that only builds a verification tool is done
-   when the tool gives reliable observations and detects the failures it is meant to catch, even if
-   the product still fails it; the product Tasks keep the job of passing. In the `description`,
-   state what this Task proves, what later Tasks still owe, which files it may change, and where its
-   evidence goes. Where the steps are already settled, list them, each change paired with its check.
+2. **Say what done means**, following `principle-design-for-verification`. For each Task, write the
+   observable result, the failure cases that matter, the check that proves it with the result you
+   expect, and any conditions or resource targets (time, memory, data size) the result depends on.
+   Use the Plan's Verification targets where they exist. If the check or a diagnostic tool does not
+   exist yet, building it is work too: give it a Task, or put it in the same Task. A Task that only
+   builds a verification tool is done when the tool gives reliable observations and detects the
+   failures it is meant to catch, even if the product still fails it; product Tasks must still pass
+   those checks. In the `description`, state what this Task proves, what later Tasks still owe,
+   which files it may change, and where its evidence goes. Where the steps are already settled, list
+   them, each change paired with its check.
 
 3. **Add only real blockers.** Add a `blocked_by` link only when another Task truly has to finish
    first, and say why in the description. Being in the same group, or coming later in the list,
@@ -60,9 +61,9 @@ the file directly, using an existing Task as your format reference.
    the user's approval to create Tasks; ask only about choices that would change what the Tasks are.
 
 5. **Save and validate.** Save the Tasks with the fields below. For each file you changed, run
-   `workflow format PATH --write` with its real path, then `workflow check` and `workflow next`,
-   and read the diff. If readiness surprises you, `workflow show @task.Epic.Task --why` explains
-   it.
+   `workflow format PATH --write` with its real path, then `workflow check` and `workflow next`, and
+   read the diff. If a Task you expected to be ready is not, or the reverse,
+   `workflow show @task.Epic.Task --why` explains why.
 
 ## What goes in a Task
 
@@ -89,8 +90,10 @@ copying it.
         satisfies    [@plan.RuleTags.O1]
         blocked_by   [@task.RuleTags.T2]
         description
-            Export rulesByTag(tag) from src/index.ts, reading tags from each rule's meta.
+                        Export rulesByTag(tag) from src/index.ts, reading tags from each rule's meta.
             Blocked by T2, which adds the meta.tags field this reads.
+            Proves: listing by one tag. Later: CLI listing (deferred in the Plan).
+            May change: src/index.ts, test/tags.test.ts. Evidence: this Task's comments.
         acceptance
             rulesByTag("effect") returns exactly the rules whose meta lists "effect".
             Check: node --test test/tags.test.ts passes, including an unknown tag returning [].

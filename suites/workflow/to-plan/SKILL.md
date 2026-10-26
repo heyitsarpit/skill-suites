@@ -24,15 +24,14 @@ the project root, and use `workflow --help` when the CLI syntax is unfamiliar.
 
 ## Before you start
 
-Look in `workflow/plans/` and at `workflow/spec.index`. If they do not exist yet, run
-`workflow init`. Then read the existing Plans, because most changes belong in one of them.
+Look in `workflow/plans/` and at `workflow/spec.index`. If either is missing, run `workflow init`.
+Then read the existing Plans, because most changes belong in one of them.
 
 ## Steps
 
-1. **Find the owning Plan.** Each change belongs to the Plan whose goal and scope it governs;
-   update that Plan. Create a new Plan only for a distinct scope that is useful on its own. A
-   change can touch several Plans, but do not invent a hierarchy between them. If no goal is known
-   yet, say so instead of making one up.
+1. **Find the owning Plan.** Update the Plan whose goal and scope cover the change. Create a new
+   Plan only for a distinct scope that is useful on its own. A change can touch several Plans, but
+   do not invent a hierarchy between them. If no goal is known yet, say so instead of making one up.
 
 2. **Check for conflicts before writing.** Compare what you are about to record with the goals,
    outcomes, decisions, and constraints of every Plan it touches. Compare meaning, not just words or
@@ -40,8 +39,9 @@ Look in `workflow/plans/` and at `workflow/spec.index`. If they do not exist yet
    it lives, and the conflicting proposal. Do not record the proposal as settled or overwrite the
    commitment; if it should be kept, record it as a question in the owning Plan, and carry on with
    unrelated settled material. If the user has already resolved the conflict explicitly, apply that
-   resolution without asking again. Fix the replaced decision and the references to it within your
-   scope in the same edit, and report the locations of references outside your scope.
+   resolution without asking again. Fix the replaced decision and every reference to it in the same
+   edit; if some references are outside your write scope, report their locations and keep the
+   conflict open until they are fixed.
 
 3. **Write decisions as ADR entries.** The title states the choice as a fact. The description gives
    the reason it wins, then the consequences and the rejected alternatives when a future reader
@@ -87,7 +87,7 @@ your own.
 Cite objects in the same Plan as `@D3` or `@V1`, and in another Plan as `@plan.Other.V1`, and
 check the cited object exists. Prose citations are not enforced links. Tasks reach into Plans
 through `derives_from` (which may cite Verification entries) and `satisfies` (which cites
-Outcomes); Plans do not declare links to Tasks or Specs.
+Outcomes); Plans have no relationship fields pointing at Tasks or Specs; prose citations are fine.
 
 ## Example
 
@@ -122,4 +122,4 @@ decisions
 ## What to return
 
 The Plans you changed and where, unresolved conflicts, cross-Plan citations you checked, and the
-validation result with its limits.
+validation result with its limits. Then stop.

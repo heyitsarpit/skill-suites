@@ -52,10 +52,10 @@ If exploring reveals a missing or changed behavioral guarantee, say so, and reco
 2. **Apply the standards that fit the decision.** Apply `policy-code-correctness` to
    representations, algorithms, state ownership, and resource lifetimes, and
    `policy-code-composition` to boundaries, protocols, and dependency contracts. Apply
-   `principle-design-for-performance` when the workload or resource budgets shape the choice; for a
-   full cost model, recommend running `performance` in modeled mode. When a significant decision
-   needs stronger methods or evidence than you have, say so and suggest `reimagine-depth` to the
-   user.
+   `principle-design-for-performance` when the workload, resource budgets, or resource guarantees
+   shape the choice; for a full cost model, recommend running `performance` in modeled mode. When a
+   significant decision needs stronger methods or evidence than you have, say so and suggest
+   `reimagine-depth` to the user.
 
 3. **Derive the implementation invariants for each candidate.** Identify the state, identities,
    ownership, relationships, and resource accounting. Derive the independent predicates that make
@@ -64,15 +64,16 @@ If exploring reveals a missing or changed behavioral guarantee, say so, and reco
    failure, interruption, retry, and competing operations, where those can occur. Keep unresolved
    cases explicit.
 
-4. **Settle on one shape.** Reconcile what the standards found. When their assumptions conflict,
-   revisit the affected parts. For an unsettled significant decision, compare the viable shapes
-   side by side. When only an experiment can decide, propose a `prototype`, and build it only if
-   the user chooses it.
+4. **Settle on one shape.** Combine your findings into one design. When their assumptions conflict,
+   revisit the affected parts. For an unsettled significant decision, compare the viable shapes side
+   by side. For empirical uncertainty, propose a `prototype`, and build it only if the user chooses
+   it; until then, return the candidate shapes with the open question instead of picking one.
 
 5. **Record what helps, in the Spec.** Read the owning Spec first, and use `workflow-cli` for the
    file mechanics. One module Spec can hold several owners when they implement one coherent
    contract. Keep optional proposals visibly separate from binding obligations; a chosen mechanism
-   becomes binding only when the user agrees. Use these sections only when they earn their place:
+   becomes binding only when the user agrees. Add a section only when it records a design decision
+   the code cannot explain clearly:
 
    - `model`: concrete types and states; owner sections hold state authority and scoped Invariants.
    - `operations`: signatures, preconditions, postconditions, and failures.
@@ -100,7 +101,8 @@ If exploring reveals a missing or changed behavioral guarantee, say so, and reco
    even when the recorded predicates hold, because a design can satisfy its own notes and still fail
    the contract. Check every code fragment and algorithm against the chosen realization and reject
    contradictory representations or lifecycle rules. When independent checking is required, someone
-   other than the author does it. Fix what you find and repeat the affected checks.
+   other than the author does it. When authoring, fix what you find and repeat the affected checks;
+   when reviewing, return the findings without editing.
 
 7. **Save and validate.** Format each changed Spec, run `workflow check`, and read the diff.
 

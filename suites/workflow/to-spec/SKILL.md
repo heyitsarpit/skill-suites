@@ -40,17 +40,18 @@ need correctness or composition design phases just to write a Spec.
 
 1. **Pin down the behavior.** Identify what callers can observe: inputs, outcomes, failures, side
    effects, and the conditions under which each happens. Keep intended behavior separate from what
-   the current code happens to do. When a fact is missing, find it with `change-impact` within
-   your scope. Product choices you cannot settle go back to the user.
+   the current code happens to do. When a fact is missing, find it with `change-impact` within your
+   scope; if it still cannot be settled, record it as an open question. Product choices you cannot
+   settle go back to the user.
 
 2. **Record the Requirements first.** Each Requirement states one sourced behavior callers rely on.
 
 3. **Derive the Invariants, exhaustively.** For every Requirement and every interaction between
    Requirements, ask what must always be true for it to hold, and write that down as a precise
-   statement over domain state, ownership, identities, and lifetimes, at named points where it
-   must hold. One entry per obligation that can fail on its own: split anything that could break
-   separately. State timing, failure, concurrency, and resource guarantees as behavior when they
-   matter. Only require a private representation when it is an agreed constraint.
+   statement over domain state, ownership, identities, and lifetimes, at named points where it must
+   hold. Write a separate Invariant for each property that can fail independently. State timing,
+   failure, concurrency, and resource guarantees as behavior when they matter. Only require a
+   private representation when it is an agreed constraint.
 
 4. **Then the tests.** Define tests at public boundaries that would fail if an Invariant or
    Requirement broke, with expectations derived independently of the implementation. Use
@@ -70,22 +71,22 @@ need correctness or composition design phases just to write a Spec.
 
 ```text
 requirements
-    R2 Failure result
+    R1 Prerequisite ordering
         source Agreed caller requirement.
-        must A failed step returns its identity and prevents later steps from starting.
+        must Start a step only after all earlier declared steps succeed.
 invariants
     I1 For every started step i, every declared step j < i has succeeded. [@R1]
 tests
-    T2 Fail A in plan [A,B]; result identifies A and the dependency sees zero B submissions.
+    T1 Hold step A unconfirmed; step B never starts while A waits.
 ```
 
 ## Who checks
 
-A small edit with no consequences for other modules or callers can be authored and checked by one
-agent. A consequential change needs an independent check through `check-spec`, by someone other than
-the author, however small the diff: a one-line change to a compatibility guarantee is consequential.
-If you were assigned only the authoring, return the Spec and what needs checking, and leave the
-check to whoever owns it.
+A small clarification that does not change what callers can rely on can be authored and checked by
+one agent. A consequential change needs an independent check through `check-spec`, by someone other
+than the author, however small the diff: a one-line change to a compatibility guarantee is
+consequential. If you were assigned only the authoring, return the Spec and what needs checking, and
+leave the check to whoever owns it.
 
 ## Approval
 

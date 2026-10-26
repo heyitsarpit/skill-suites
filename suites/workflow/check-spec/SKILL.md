@@ -35,12 +35,14 @@ For coverage semantics and lifecycle checks, read [the recording criteria](refer
    Requirements and how they interact, on your own, before comparing them with the Spec's
    Invariants. Then build violating states and sequences: inputs, orders of events, failures, and
    retries that would break a guarantee. A Spec can have a test linked to every Requirement and
-   still miss a property, so report missing properties even then. For each relevant relationship
-   and transition, the Spec should state an obligation, an open question, or why it cannot arise.
+   still miss a property, so report missing properties even then. For each relevant relationship and
+   transition in your review scope, the Spec should state an obligation, an open question, or why it
+   cannot arise; note relevant ones outside your scope as gaps rather than reviewing them.
 
-   A good contract has guarantees that can each fail independently, with their sources,
-   conditions, the points where they must hold, the scope they preserve, and unique IDs. It keeps
-   Invariants, postconditions, progress guarantees, and optional design properties apart.
+   A good contract has guarantees that can each fail independently, with their sources, conditions,
+   the points where they must hold, the owner or boundary they apply to, and unique IDs. These are
+   the same criteria `to-spec` writes against. It keeps Invariants, postconditions, progress
+   guarantees, and optional design properties apart.
 
 3. **Check included design, and only included design.** If the Spec carries implementation
    design, review it with the code standards. Do not invent guarantees or demand optional design
