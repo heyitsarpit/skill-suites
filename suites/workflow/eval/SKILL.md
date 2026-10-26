@@ -26,7 +26,7 @@ returns evidence and a recommendation; it never promotes guidance on its own.
    - **The question:** the one behavior the change should produce, for example "workers read the
      skill they are handed" or "the playbook stops at its endpoint".
    - **What you compare:** the versions of guidance, handoff methods, or models under test. Change
-     one thing between them, so a difference has one possible cause.
+     one factor between versions, so you can test whether it explains a difference.
    - **Tasks:** ordinary, realistic requests in a real or throwaway project. Put the requirements
      the agent must meet into the task prompt itself.
    - **Harnesses and models:** Codex and Claude Code by default, with the models the user actually
@@ -37,8 +37,9 @@ returns evidence and a recommendation; it never promotes guidance on its own.
    - **Criteria:** three to six criteria, each checked from activity or artifacts, never from the
      agent's own report. Record revisions and run identities.
 
-   Keep the trial blind: the agent sees an ordinary task, never the other versions, the scoring
-   criteria, the suspected defect, or the fact that it is being evaluated. Use ordinary project
+   Keep the trial blind, or the agent may play to the test. It sees an ordinary task. It never sees
+   the other versions or their labels, the scoring criteria or answer key, the suspected defect, or
+   the fact that it is being evaluated. Use ordinary project
    names, state where the agent should stop, and define any executable checks before running.
    Separate folders are not real isolation, so say what the agent could still see.
 
@@ -47,7 +48,7 @@ returns evidence and a recommendation; it never promotes guidance on its own.
 
 2. **Install and run.** Install the guidance the way users do, for example into a throwaway
    project's `.agents/skills/` or `.claude/skills/`. Run only the declared trials, within budget.
-   Before a batch, confirm one run produces output within a minute.
+   Before a batch, confirm one run produces command events within a minute.
    - **Claude Code subagents:** each subagent's transcript is in the session's task output; read
      its tool calls.
    - **Codex:** run `codex exec --json ... < /dev/null` and read the command events. Close stdin:
@@ -62,8 +63,9 @@ returns evidence and a recommendation; it never promotes guidance on its own.
    good, and did the agent follow the method under test. Note per-criterion results and missing
    checks for each run.
 
-   Any recommendation to adopt or revise needs an independent judge: someone who did not write
-   any trial, given neutral run labels and the criteria, but not the model or version names. Use a
+   Any consequential recommendation (adopt or revise always, and retain when the change mattered)
+   needs an independent judge: someone who did not write any trial, given neutral run labels and
+   the criteria, but not the model or version names, with all the evidence left intact. Use a
    different model where available, and say when judge and trials share a model family. Settle
    disagreements against the artifacts.
 
@@ -75,7 +77,8 @@ returns evidence and a recommendation; it never promotes guidance on its own.
 
 One of:
 
-- **Adopt:** the change produced the target behavior consistently, with nothing else getting worse.
+- **Adopt:** every run of the changed version produced the target behavior, and none of the
+  declared regression criteria got worse.
 - **Revise:** it helped but missed a criterion, or caused a regression you can name.
 - **Retain:** the current guidance did as well or better.
 - **Inconclusive:** the runs disagree or the evidence cannot settle it.

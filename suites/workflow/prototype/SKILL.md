@@ -16,8 +16,9 @@ metadata:
 
 Some questions cannot be settled by reading or arguing: which layout feels right, whether an
 approach is fast enough, how a library behaves under load. A prototype answers one such question
-with the smallest thing you can build and observe, then gets thrown away. It is never production
-code, and it never proves the finished behavior.
+with the smallest thing you can build and observe. It is throwaway in the sense that it never
+becomes production code; it never proves the finished behavior, and scaffolding around it is
+optional.
 
 Unless it is already authorized, offer the prototype before building it: the question it answers,
 a time estimate, and whether you recommend it. Build it only when the user chooses it.

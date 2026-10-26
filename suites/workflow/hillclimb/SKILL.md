@@ -17,8 +17,9 @@ metadata:
 
 Use this loop to improve one agreed metric through checked attempts. You build a harness you trust,
 try one change at a time against it, keep a change only when a checked comparison says it helped,
-and write down every attempt, including the ones that failed. The method details live in [the
-experiment method](references/experiment.md); this page is the loop.
+and write down every attempt, including the ones that failed. Before step 1, read [the experiment
+method](references/experiment.md): its shared run contract, the section for your role, and its
+ledger format. This page is the loop.
 
 If you were assigned only one piece (building the harness, taking a measurement, or keeping the
 ledger), follow just that part of the experiment method and return the result. Do not start the
@@ -48,22 +49,24 @@ measurement. If there is no Task, report that; do not invent one.
    nobody knows which one helped.
 
 4. **Judge each attempt.** The checker runs the frozen comparisons and regression checks and returns
-   keep, reject, or inconclusive. With the verdict come the revision, conditions, evidence, and the
-   configured lint output. A keep is valid only when the gain beats noise under the agreed rule,
-   the guarantees still hold, regressions pass, and lint is clean; only a valid keep advances the
-   baseline. A rejected attempt keeps its patch and evidence, and only that
-   attempt's changes are undone. Kept changes are committed only when the user has authorized
-   commits. If the conditions change, measure a new checked baseline before comparing again.
+   keep, reject, or inconclusive. The checker returns the verdict with the revision, run conditions,
+   evidence, and configured lint results. A keep is valid only when the gain beats noise under the
+   agreed rule, the guarantees still hold, regressions pass, and lint is clean; only a valid keep
+   advances the baseline. A rejected attempt keeps its patch and evidence, and only that attempt's
+   changes are undone. Kept changes are committed only within the commit authority the user granted.
+   If the conditions change, measure a new checked baseline before comparing again.
 
-5. **Record every attempt.** Append a dated comment to the owning Task after every attempt,
-   including failures and inconclusive ones; the record must outlive the scratch samples. For
-   example:
+5. **Record every attempt** in the owning Task, using the experiment method's ledger format: a dated
+   comment after every attempt, including failures and inconclusive ones; the record must outlive
+   the scratch samples. For example:
 
    ```text
            comment 2026-10-07T12:00:00+05:30
                H1: Avoid repeated decoding on the measured request path.
                Change: reuse the decoded request within its existing lifetime.
-               Before: median 41 ms (7 runs). After: median 33 ms (7 runs). Verdict: keep.
+               Baseline: <commit>. Candidate: <commit>. Conditions: <workload, harness revision>.
+               Before: median 41 ms (7 runs, 40-43). After: median 33 ms (7 runs, 32-35).
+               Regressions: pass. Lint: clean. Verdict: keep. Evidence: <path>.
    ```
 
 
@@ -77,8 +80,8 @@ measurement. If there is no Task, report that; do not invent one.
 One agent may build attempts, run them, and keep the record, as long as you tell the user which
 roles it holds; the checking must stay independent of the attempt it judges. If a finding changes a
 contract, return it through `policy-records`. If attempts keep failing for the same reason, question
-that shared assumption before trying again, and hand it to an investigator (`diagnose`) when the
-cause is unclear.
+that shared assumption before trying again, and hand repeated failures to an investigator
+(`diagnose`).
 
 ## What to return
 

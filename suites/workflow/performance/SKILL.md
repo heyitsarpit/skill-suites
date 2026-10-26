@@ -21,9 +21,9 @@ metadata:
 
 Performance work is one loop: set the target, find the cost that limits it, reduce that cost, and
 prove the result. The only fork is where the cost comes from. If code already runs on the target
-workload, measure it. If you are choosing a shape before code exists, estimate the costs from the
-design and label every one a prediction. For repeated rounds toward a target, use `hillclimb`
-instead.
+workload, measure it. If there is no code you can run on the workload (you are choosing a shape
+before code exists, or the code cannot be run), estimate the costs from the design and label every
+one a prediction. For repeated rounds toward a target, use `hillclimb` instead.
 
 ## 1. Target
 
@@ -89,9 +89,9 @@ predictions when you are modeling; do not apply every technique.
 | Build, compiler, or runtime settings | [Configuration](references/techniques/configuration.md) |
 | Loading, rendering, or interaction | [Frontend](references/techniques/frontend.md) |
 
-For each candidate, state its trigger, work removed, work added, preserved invariant, and
-validation metric. Rank by expected impact, evidence, and implementation cost, and choose one
-bounded next attempt.
+For each candidate, state the workload conditions where it should help, work removed, work added,
+preserved invariant, and validation metric. Rank by expected impact, evidence, and implementation
+cost, and choose one bounded next attempt.
 
 - Move nonessential work off the critical path only within freshness, deadline, and resource
   bounds. Report shifted latency separately from reduced total work.

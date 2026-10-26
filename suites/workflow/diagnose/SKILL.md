@@ -43,7 +43,8 @@ return its findings the way step 4 describes.
    inputs, the commands or actions, and the final state you saw. When you need repeatable runs,
    reset only test state you own; never reset the user's state to force a reproduction. Report one
    of three results: **reproduced**, **not reproduced within the budget**, or **blocked by a missing
-   capability**. A screenshot, a build, or a reading of the source does not count as reproducing it.
+   capability**. A screenshot, a build, or a reading of the source does not, on its own, count as
+   reproducing it.
 
 3. **Tell the causes apart.** List the plausible causes and, for each, what you would expect to
    observe if it were true. Pick the cheapest observation whose predicted results differ, say what
@@ -65,17 +66,18 @@ return its findings the way step 4 describes.
    confirmation.
 
 4. **Report what you found.** In live mode, if a fix already exists, run the failing path again with
-   that fix applied, under the same conditions, to show whether it removes the failure. With only a
-   capture, report what the capture shows and which live check is still needed, without running it.
-   Point out material differences in setup, and never treat an unrelated passing check as proof.
-   Clean up the processes, instrumentation, and test state you created, and keep the evidence that
-   is useful.
+   that fix (in a disposable checkout, or on the revision that already contains it), under
+   comparable conditions, and disclose any differences, to show whether it removes the failure. With
+   only a capture, report what the capture shows and which live check is still needed, without
+   running it. Point out material differences in setup, and never treat an unrelated passing check
+   as proof. Clean up the processes, instrumentation, and test state you created, and keep the
+   evidence that is useful.
 
 ## What to return
 
 Whether it reproduced; the expected and observed states; the revision and conditions; the causal
 evidence; the explanations you ruled out; the remaining uncertainty; and one bounded direction for a
-repair or the next probe. If a finding changes a recorded commitment, name the record it affects
-(`policy-records`). Report the evidence a repair will need and any contract gaps you found, with a
-recommended next step. A standalone diagnosis returns findings only; conflicts about the objective
-stay with the user.
+repair or the next probe. For material findings, especially ones that change a recorded commitment,
+name the record they affect (`policy-records`). Report the evidence a repair will need and any
+contract gaps you found, with a recommended next step. A standalone diagnosis returns findings only;
+conflicts about the objective stay with the user.
