@@ -18,8 +18,9 @@ Use this when you produce a performance number: a before and after, a regression
 harness, or a library or configuration choice. `principle-explain-measurements` says why. Answer
 each question with evidence from a run, not a guess about the code.
 
-For a quick ballpark the user asked for, one run is enough. Still check questions 4 and 7 and say
-it is one run. Skip the rest unless it looks wrong. A choice between options is not a ballpark.
+For a quick ballpark the user asked for, one run is enough. Still check questions 4 and 7 and say it
+is one run. Skip the rest unless it looks wrong; the report may then omit the limiter and the
+spread, but must say it is a one-run ballpark. A choice between options is not a ballpark.
 
 ## Before you run anything
 
@@ -32,11 +33,11 @@ it is one run. Skip the rest unless it looks wrong. A choice between options is 
 
 ## The questions
 
-1. **Why not double?** Ask why the number is not twice as good, and name the limiter. Profile in a
-   separate run you do not report as timing: profilers and tracers slow the work down. Use available
-   CPU, I/O, allocation, or runtime tools and map the hot spot to source. Watch the load generator
-   too. If it saturates first, you measured the load generator. If a change did not move the number,
-   find the limiter before calling the change useless.
+1. **Why not double?** Name the limiter: what stops twice the throughput, or half the latency?
+   Profile in a separate run you do not report as timing: profilers and tracers slow the work down.
+   Use available CPU, I/O, allocation, or runtime tools and map the hot spot to source. Watch the
+   load generator too. If it saturates first, you measured the load generator. If a change did not
+   move the number, find the limiter before calling the change useless.
 2. **Was it tuned?** Run every side the way production runs it: release builds, flags, environment,
    batching, transactions, connection pools, warm or cold caches, versions, and data. Defaults are
    fine when production really runs on them; but if one side runs on defaults that production would
@@ -53,16 +54,16 @@ it is one run. Skip the rest unless it looks wrong. A choice between options is 
    present. Errors behave differently from successes: rejections are often fast, and timeouts and
    retries are slow. If the script does not count errors, add the count within the allowed scope.
    If it cannot be changed, mark the evidence gap rather than accepting the number.
-5. **Does it reproduce?** Run each side at least five times and alternate A, B, A, B so warmup,
-   lazy initialization, caches, and drift do not favor one side. Report the median and range.
-   Treat a gap smaller than run-to-run variation as no measurable difference. When close, use the
-   harness's statistics or a suitable rank-sum comparison. If the run budget prevents adequate
-   sampling, report the limitation instead of silently expanding it.
-   Set sampling and the decision rule before comparing. Retain earlier inconclusive batches
-   when changing the measurement method; do not report only a favorable rerun.
+5. **Does it reproduce?** Run each side at least five times and alternate A, B, A, B so warmup, lazy
+   initialization, caches, and drift do not favor one side. Report the median and range. Treat a gap
+   smaller than run-to-run variation as no measurable difference. When close, use the harness's
+   statistics or a rank-sum test (such as Mann-Whitney U), which does not assume normally
+   distributed timings. If the run budget prevents adequate sampling, report the limitation instead
+   of silently expanding it. Set sampling and the decision rule before comparing. Retain earlier
+   inconclusive batches when changing the measurement method; do not report only a favorable rerun.
 6. **Does it matter?** Next to a micro result, measure the end-to-end path a consumer waits on,
    with realistic data sizes and concurrency. Report the micro result as a share of the whole.
-   A helper taking 1% of a request can save at most 1% of its original duration.
+   A helper taking 1% of a request can save at most 1% of the request's duration.
 7. **Did it even happen?** Confirm the work ran inside the timed region: requests reached the
    server, rows were written, bytes were read, and the result was consumed. Lazy code, unawaited
    promises, discarded results, and timeouts can print numbers for work that never happened.

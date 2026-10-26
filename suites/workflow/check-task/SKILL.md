@@ -13,10 +13,9 @@ metadata:
 
 # Check Task Acceptance
 
-Check a finished Task against its acceptance. The author believes it is done; your job is to find
-out whether it actually is, by checking each claim against what the code does. You judge; you do
-not fix. Leave the code, the Task, and its acceptance criteria unchanged, and send defects back to
-the author.
+Check each acceptance claim of a finished Task against the actual behavior and the recorded
+evidence. You judge; you do not fix. Leave the code, the Task, and its acceptance criteria
+unchanged, and send defects back to the author.
 
 Most Tasks require independent acceptance: then you work in a fresh context and you are not the
 author, because an author tends to check what they meant to build rather than what they built. If
@@ -31,20 +30,21 @@ independent.
    test obligations.
 
 2. **Check each claim against real behavior.** Go through the acceptance criteria one at a time.
-   If a check already ran on this exact revision and still applies, reuse it; otherwise run it
+   If a check already ran on this exact revision (including any uncommitted changes under review),
+   with the same inputs and environment, reuse it; otherwise run it
    yourself. Use `check-runtime` for claims about running behavior. Judge tests by
    `policy-testing`: they must exercise public boundaries; a missing or private-only test is an
    ISSUE to report, not something you write. Write any temporary output to a scratch location you
    own.
 
-3. **Ask whether the passing checks cover everything.** Report each acceptance claim that still
-   lacks a passing check; it stays open.
+3. **Check that the passing checks cover every claim.** A passing slice is not the whole outcome:
+   any acceptance claim that still lacks a passing check gets ISSUES.
 
-4. **For code changes, check lint and formatting.** Read the configured commands from
-   `setup-workflow`'s tools record and assess the author's final output: formatting must succeed and
-   lint must report zero errors and zero warnings. Read the output, not just the exit status. Rerun
-   only commands that do not change files; if a check would modify files, or something needs repair,
-   return it to the author.
+4. **For code changes, check lint and formatting.** Read the configured commands from the tools
+   record (`setup-workflow`'s `references/tools.md` in the installed suite) and assess the author's
+   final output: formatting must succeed and lint must report zero errors and zero warnings. Read
+   the output, not just the exit status. Rerun only commands that do not change files; if a check
+   would modify files, or something needs repair, return it to the author.
 
 ## What to return
 
@@ -52,7 +52,8 @@ A verdict for each acceptance claim, then stop:
 
 - **PASS:** a check ran on this revision and the claim holds.
 - **ISSUES:** a check ran and found a defect, or the claim has no passing check yet.
-- **BLOCKED:** you could not check it, for example because a prerequisite or tool is missing.
+- **BLOCKED:** a missing prerequisite or tool prevented the check. When you could check but
+  coverage is missing, the verdict is ISSUES, not BLOCKED.
 
 With each verdict, give the revision you checked, the conditions, the evidence, and any gates still
 missing.

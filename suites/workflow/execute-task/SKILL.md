@@ -25,22 +25,23 @@ acceptance: when the Task requires independent acceptance, that is a separate st
 
 ## Before you start
 
-Find the Task the request refers to and read what it promises: its acceptance, the Plan
-Verification targets behind it, and the Spec Requirements and Invariants it must keep. Then check
-that it is really ready. Its blockers are done, and the actual Git base and uncommitted changes
-match what the Task assumes. Resolve the prerequisites you are authorized to resolve, and account
-for existing uncommitted work before you start. A Task that matches by name is not ready if a
-prerequisite is still missing or other uncommitted changes touch the same files. Report blockers
-and conflicting state you cannot resolve instead of working around them, and leave unrelated work
-alone.
+Find the Task the request refers to and read what it promises: its acceptance, the Plan Verification
+targets behind it, and the Spec Requirements and Invariants it must keep. Then check that it is
+really ready. Its blockers are done, and the actual Git base and uncommitted changes match what the
+Task assumes. Resolve the prerequisites you are authorized to resolve, and account for existing
+uncommitted work before you start. A Task that matches by name is not ready if a prerequisite is
+still missing. When existing changes overlap your write paths, work out who owns them and whether
+they are compatible. Report blockers and conflicting state you cannot resolve instead of working
+around them, and leave unrelated work alone.
 
 If no Task matches, say what is missing; never pick up a different ready Task instead. Use
 `change-impact` when boundaries or pivotal facts are unclear.
 
-For a low-impact change with unchanged contracts and settled assumptions, reuse the existing design
-and start. Otherwise raise behavioral gaps before touching the affected code, and never quietly
-change an agreed guarantee. Use `to-design` when the implementation shape needs deciding. Take
-conflicts about the objective to the user, and carry on with the parts they do not affect.
+When the impact assessment shows a low-impact change with unchanged contracts and settled
+assumptions, reuse the existing design and start. Otherwise raise behavioral gaps before touching
+the affected code, and never quietly change an agreed guarantee. Use `to-design` when the
+implementation shape needs deciding. Take conflicts about the objective to the user, and carry on
+with the parts they do not affect.
 
 ## Steps
 
@@ -64,9 +65,9 @@ file, record, or Git operation, so writes never collide.
    is still unknown, and reuse a reproduction that already exists. If two fixes built on the same
    assumption have failed, question the assumption before trying a third.
 
-5. **Write the missing tests.** Assigned repeatable tests at public boundaries that do not exist yet
-   are part of the work. Run the assigned checks on the final code. A successful build does not
-   prove the behavior.
+5. **Write the missing tests.** If assigned behavior tests are still missing, write them as part of
+   the work: repeatable, and through the public interfaces real consumers use. Run the assigned
+   checks on the final code. A successful build does not prove the behavior.
 
 6. **Lint and format.** Read the configured commands from `setup-workflow`'s tools record. Run the
    formatter (if the configured command only checks, run the formatter's write mode or apply the
@@ -78,11 +79,11 @@ file, record, or Git operation, so writes never collide.
    scope. If no commands are recorded, report lint and formatting as blocked.
 
 7. **Repair what the checks find.** When acceptance checking returns findings, fix product defects
-   and missing tests yourself, but raise contract gaps and objective conflicts instead of absorbing
-   them. Keep the acceptance as it is. If a defect slipped past existing checks, strengthen those
-   checks before trusting them again. Rerun the affected checks after every repair: a changed
-   patch, base, or dependency invalidates the results it touched, so the final verdicts must come
-   from the final code.
+   and missing assigned tests yourself, but raise contract gaps and objective conflicts instead of
+   working around them. Keep the acceptance as it is. If a defect slipped past existing checks,
+   strengthen those checks before trusting them again. Rerun the affected checks after every repair:
+   a changed patch, base, or dependency invalidates the results it touched, so the final verdicts
+   must come from the final code.
 
 8. **Record it.** Put findings, the revision, commands, conditions, verdicts, and status in the
    Task's supported fields. If a Plan procedure your change affects is now out of date, update it
@@ -95,8 +96,8 @@ acceptance, review, or integration it names. Until then, completion stays pendin
 
 ## What to return
 
-The patch and its revision, the commands you ran and their results, the conditions, the
-acceptance you checked, where the records are, the defects found, and anything blocked or not run.
-Keep going through repairs, review, integration, and verification within the authorized scope
-without asking each time. Stop when the work is complete, the assignment's time or attempt budget
-runs out, the user says hold, or a real decision needs the user.
+The patch and its revision, the commands you ran and their results, the conditions, the acceptance
+you checked, where the records are, the defects found, and anything blocked or not run. Keep going
+through repairs, review, integration, and verification within the authorized scope without asking
+each time. Stop when the work is complete, a time, attempt, or resource limit in the assignment runs
+out, the user says hold, or a real decision needs the user.

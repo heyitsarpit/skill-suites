@@ -1,50 +1,66 @@
 ---
 name: principle-design-for-verification
 description: >-
-  Make goals and material claims verifiable from early planning onward.
-  Apply when establishing outcomes, designing behavior or skills, or preparing optimization.
+  Decide how you will know something works before you build it: turn every goal and material
+  claim into a target that evidence can settle. Apply when setting outcomes, designing behavior or
+  skills, or preparing optimization, from early planning onward.
 metadata:
   kind: principle
 ---
 
 # Design for Verification
 
-Turn every material claim into something that can be assessed against evidence.
-Begin once the goal and initial direction are clear, including when taking over an existing plan.
-Design verification and diagnostics before substantial implementation.
-Explicit targets remove ambiguity and let an agent hillclimb toward the goal.
+Before you build something, decide how you will know it works. Turn every material claim into a
+target that evidence can settle, and design the checks and diagnostics that will produce that
+evidence before the substantial implementation starts. Start as soon as the goal and the initial
+direction are clear, including when you take over an existing plan.
 
-Goals name the intent; outcomes state what must work; decisions record the chosen approach.
-Correctness targets state the conditions that must hold: Plan Verification targets for system
-outcomes, Spec Invariants for module Requirements. Tests and other checks supply evidence for these
-targets.
+**Why:** An explicit target removes ambiguity and gives an agent something to climb toward. Without
+one, "done" means "it looks right", and nobody can tell a working system from a lucky demo.
 
-## Apply during design
+The pieces fit together like this. The goal names the intent; outcomes say what must work;
+decisions record the chosen approach. Correctness targets state the conditions that must hold:
+Plan Verification targets for the system's outcomes, and Spec Invariants for each module's
+Requirements. Tests and other checks are the evidence for those targets.
 
-1. **Define the target.** Translate goals into observable outcomes, invariants, failure conditions,
-   and relevant resource budgets. Define pass conditions before implementation, with inputs and
-   independently expected results. Include meaningful failures and state that must remain unchanged.
-   Distinguish success, regression, failure, and inconclusive results.
-2. **Define the observation.** Choose representative workloads, environments, instruments,
-   and repeatable observation procedures. Check the claimed behavior, not a convenient proxy.
-   Tie evidence to its revision and conditions. State which changes invalidate it.
-3. **Make failure explainable.** Expose the state and events needed to distinguish causes.
-   Use reproducible inputs, bounded replay, traces, or profiles where the risk warrants them.
-   Missing checks and diagnostic tools are work to build. Tests alone may not explain failure.
-4. **Expose remaining ambiguity.** For human judgments, define the evidence and decision criteria.
-   Do not invent a numerical proxy. Keep unresolved judgments visible.
+## While designing
 
-Ask: could agreed behavior still be wrong while every check passes? Close gaps or expose them.
-Judge the assembled result against all required targets for the agreed scope and conditions.
-Accept only the scope and conditions covered by the evidence.
-Coverage limits the evidence claim, not the agreed guarantee.
+1. **Define the target.** Turn each goal into observable outcomes, invariants, failure conditions,
+   and the resource budgets that matter. Define the pass conditions before implementation, with
+   concrete inputs and expected results worked out independently of the code. Include the failures
+   that matter and the state that must stay unchanged. Distinguish four results: success,
+   regression, failure, and inconclusive.
 
-Scale the apparatus to the claim and its consequences. Reuse valid instruments.
-Keep instruments representative and maintained as behavior changes.
-When conditions or goals change, revisit the target and evidence before relying on comparisons.
+2. **Define the observation.** Choose representative workloads, environments, instruments, and a
+   repeatable way to observe. Check the behavior you claim, not a convenient stand-in for it. Tie
+   each piece of evidence to the revision and conditions it came from, and say which changes would
+   invalidate it.
 
-For skill development, define realistic user requests, observable success and failure cases, and
-diagnostic evidence before drafting. Valid Markdown does not prove agent behavior.
+3. **Make failure explainable.** Expose the state and events you would need to tell causes apart.
+   Use reproducible inputs, bounded replay, traces, or profiles where the risk justifies them. A
+   test can tell you something failed without telling you why. Missing checks and diagnostic tools
+   are work to build, not gaps to accept.
 
-`check-runtime` owns setup, driving, and cleanup when executing runtime checks or auditing recipes.
-This principle defines their targets and evidence.
+4. **Keep judgment calls visible.** Where a human has to judge the result, define the evidence and
+   the criteria they will judge by. Do not invent a number to stand in for that judgment, and keep
+   unresolved judgments visible.
+
+## Checking the whole
+
+Ask one question of every set of checks: could the agreed behavior still be wrong while every check
+passes? Close that gap, or expose it. Judge the assembled result against every required target for
+the agreed scope and conditions, and accept only what the evidence covers. Limited coverage limits
+the claim you can make; it never lowers the agreed guarantee.
+
+Scale the effort to the claim and its consequences, and reuse instruments that are still valid.
+Keep them representative, and maintain them as the behavior changes. When conditions or goals
+change, revisit the target and the evidence before relying on any comparison.
+
+## For skills
+
+When you write or change a skill, define realistic requests, observable success and failure cases,
+and the evidence you will look at before drafting. Valid Markdown does not prove that agents will
+behave as intended.
+
+Running checks against a live system (setup, driving it, and cleanup) is `check-runtime`'s job;
+this principle decides what those checks must show.

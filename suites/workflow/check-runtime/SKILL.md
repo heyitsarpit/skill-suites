@@ -27,20 +27,21 @@ skills just to run a check.
 1. **Decide what you will cover.** Read the request, the Task's acceptance, the relevant Plan
    Verification targets, and the Spec's Requirements and Invariants, and derive your checks from
    those, not from whatever tests happen to exist. Read the project's run docs, setup commands, and
-   recipes, and record the actual paths of the input files you will use. List the entry points, the
-   actions, the expected results, and the prerequisites. Keep ordinary checks to the affected
-   behavior and declare any broader audit explicitly. For an audit, also read the feature index and
-   the relevant source to find missing or stale recipes; a whole-index audit covers every indexed
-   feature, and a targeted one names what it leaves out.
+   recipes, and record the actual paths of what you will use: the Task, Plan, and Spec you checked
+   against, and the fixtures and configuration you feed in. List the entry points, the actions, the
+   expected results, and the prerequisites. Keep ordinary checks to the affected behavior and
+   declare any broader audit explicitly. For an audit, also read the project's feature index (its
+   list of features and their run recipes) and the relevant source to find missing or stale recipes;
+   a whole-index audit covers every indexed feature, and a targeted one names what it leaves out.
 
 2. **Make sure each path can really run.** Name scratch directories you own for test state and
-   captured evidence. Run the documented setup against test resources you own, and confirm what
-   each path needs: the right instance, build, environment, authentication, migrations, and seed
-   data. Do not drive a path until its setup is verified. To check a fresh-setup claim, start from
-   empty storage you own and run the whole journey. List any setup a stand-in provided instead of
-   the real target; a stand-in proves nothing about the target, so that setup stays unverified
-   until you run it there. Leave the user's own session alone,
-   and mark paths with missing prerequisites as blocked.
+   captured evidence. Run the documented setup against test resources you own, and confirm what each
+   path needs: the right instance, build, environment, authentication, migrations, and seed data. Do
+   not drive a path until its setup is verified. To check a fresh-setup claim, start from empty
+   storage you own and run the whole journey. Name any setup a stand-in performed instead of the
+   real target. The stand-in can support evidence about the parts you actually exercised, but setup
+   on the real target stays unverified until you run it there. Do not use or disturb the user's own
+   logged-in sessions, and mark paths with missing prerequisites as blocked.
 
 3. **Drive and assert.** Run each path with exact commands or stable handles, and compare what you
    observe, including side effects, with what you expected. Read state back to prove it persisted.
@@ -59,13 +60,13 @@ skills just to run a check.
    | A prerequisite is missing | Report blocked, naming what is missing |
 
    Never loosen an expectation to match what you observed; only an agreed change to the intended
-   behavior justifies new expectations. Edit only the recipes and drivers in your declared
-   scope. When a defect slipped past existing checks, strengthen those checks within your repair
-   scope. Update changed recipe links in a Plan through `to-plan` when that is in scope, and report
-   the rest. After a failed run, recheck which instance you hit and its prerequisites. Rerun every
-   changed recipe and helper on the final revision; editing a recipe proves nothing on its own.
-   When a reusable driver or tool is missing and building it is within your scope, build it so
-   the check can be rerun.
+   behavior justifies new expectations. Edit only the recipes and drivers in your declared scope.
+   When a defect slipped past existing checks, strengthen those checks within your repair scope.
+   Update changed recipe links in a Plan through `to-plan` when that is in scope, and report the
+   rest. After a failed run, recheck which instance you hit and its prerequisites: a failure is
+   often the wrong instance, not the product. Rerun every changed recipe and helper on the final
+   revision; editing a recipe proves nothing on its own. When a reusable driver or tool is missing
+   and building it is within your scope, build it so the check can be rerun.
 
 5. **Clean up and report.** Keep useful evidence in `workflow/reference/` or the project's existing
    evidence location, and remove only the processes, temporary state, and scaffolding you created,
