@@ -19,12 +19,11 @@ metadata:
 
 # Performance
 
-One loop: **target → cost → reduce → prove.** The only fork is where the cost comes from.
-If running code exists on the target workload, measure it. Otherwise, model it and label every
-cost as a prediction.
-
-Choosing a shape, or no running code to measure? Model. Have a measurement of existing code?
-Measure. Repeated rounds toward a target? Use `hillclimb` instead.
+Performance work is one loop: set the target, find the cost that limits it, reduce that cost, and
+prove the result. The only fork is where the cost comes from. If code already runs on the target
+workload, measure it. If you are choosing a shape before code exists, estimate the costs from the
+design and label every one a prediction. For repeated rounds toward a target, use `hillclimb`
+instead.
 
 ## 1. Target
 
@@ -36,8 +35,10 @@ analysis or implementation scope.
 - Confirm the metric and budget: startup, first result, completion, tail latency, throughput,
   memory, build time, or cost. Confirm the guarantees to preserve, the run budget, and the
   stopping condition.
-- Reuse settled targets, design decisions, and evidence. Do not change the metric.
-- Return consequential missing choices to the user, or to Plan and Spec when recording is in scope.
+- Reuse settled targets, design decisions, and evidence. Do not change the metric partway through:
+  a gain on a new metric can hide a regression on the old one.
+- Missing choices that matter go to the user. If recording them is in your scope, add them to the
+  Plan or Spec as open questions; otherwise list them in your report.
 
 ## 2. Cost
 
@@ -75,8 +76,8 @@ access, and localized changes. Decide where work happens, what results are retai
 changes invalidate them. Work through [the reduction questions](references/reduction.md) before
 reaching for a technique, and use them again when combining candidates.
 
-Then pick techniques for the limiting cost that remains. Follow measured limits; do not apply every
-technique.
+Then pick techniques for the limiting cost that remains. Follow the measured limits, or the labeled
+predictions when you are modeling; do not apply every technique.
 
 | Limiting cost or opportunity | Read |
 |---|---|
@@ -111,14 +112,16 @@ cancellation, failure behavior, and memory safety. Test relevant growth, skew, b
 results, overload, and partial failures. Use [specialized checks](references/validation.md);
 separate diagnostic builds from performance runs.
 
+Your assignment says which of these applies; if it does not say, treat it as analysis only.
+
 **Measured, analysis only.** Return ranked candidates and unresolved evidence. Stop before
 implementation.
 
-**Measured, implementation authorized.** Make one bounded change with `execute-task`, including
-the configured lint. Pair targeted and end-to-end measures; include cold and warm behavior.
-Check acceptance on the final snapshot with `check-task`, independent of the author.
-Remeasure the assembled path and find its new limiting cost. Do not assume separate speedups add
-or multiply. Keep useful regression workloads. Unmet acceptance stays open.
+**Measured, implementation authorized.** Make one bounded change (`execute-task` describes how),
+including the configured lint. Pair targeted and end-to-end measures; include cold and warm
+behavior. Check acceptance on the final snapshot with `check-task`, independent of the author.
+Remeasure the assembled path and find its new limiting cost. Do not assume separate speedups add or
+multiply. Keep useful regression workloads. Report any acceptance that is still unmet as open.
 
 **Modeled.** Return the workload, budget, cost model, chosen strategy, why it meets the workload
 and budget, its preconditions, alternatives, preserved guarantees, and the measurements that will
