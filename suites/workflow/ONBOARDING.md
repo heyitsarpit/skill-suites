@@ -55,8 +55,12 @@ Say "stop" or "pause" to halt work with a recoverable checkpoint.
 
 ## Records
 
+The Plan is the project's Architecture Decision Record (ADR). It keeps each decision, its reason,
+and its consequences for the life of the project. There is no separate ADR file.
+
 | Record | Question it answers |
 |---|---|
+| Plan (the ADR) | What did we decide, why, and what does it cost? |
 | Plan outcomes | What must work for the user? |
 | Plan decisions | Which approach did we choose, and why? |
 | Plan verification | What observations show the outcomes work? |

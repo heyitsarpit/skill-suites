@@ -1,16 +1,33 @@
 ---
 name: policy-writing
 description: >-
-  Write or revise technical prose for workflow documents, skills, and agent instructions.
-  Use for writing style and clarity. Does not define artifact schemas or CLI operations.
+  The writing standard for workflow records, skills, and agent instructions: record the result,
+  not the session; lead with the point; show concrete examples; keep tables narrow and lines
+  under 100 characters. Use whenever drafting or revising prose. Does not define record schemas
+  or CLI operations.
 metadata:
   kind: policy
 ---
 
 # Writing
 
-Write so a reader can understand the point and act on it on the first read.
-Keep the content explicit, simple and short.
+Write so a reader understands the point and can act on it on the first read, months later, without
+the conversation that produced it. Keep the content explicit, simple, and short.
+
+## Record the result, not the session
+
+A record (Plan, Spec, Task, reference) describes the current truth. The conversation that produced
+it is gone when the session ends.
+
+- State the decision, fact, or requirement directly. Leave out who said it, which round it came
+  from, and the order things were discussed.
+- Never write session residue: "User answer, round 3.", "as discussed", "per your request",
+  "we decided earlier", "after the review", "under discussion".
+- Write the reason, not the provenance. "Chosen because X" survives; "the user preferred it" does
+  not explain anything to the next reader.
+- When something is unsettled, say so in the record's own terms: an open question, or a proposal
+  marked as one. Do not describe the record as a working log.
+- If a sentence adds nothing a future reader needs, delete it.
 
 ## Lead with a point
 
@@ -31,7 +48,17 @@ Keep the content explicit, simple and short.
 |---|---|---|
 | Action | Compare independent candidates | Spawn N parallel candidates |
 | Reading | Read every candidate | Read every candidate end to end |
-| Rubric | Derive concrete criteria; compare | 3–6 gradeable criteria; score each criterion |
+| Rubric | Derive concrete criteria; compare | 3–6 gradeable criteria; score each |
+
+## Show, then explain
+
+- Prefer one concrete example to several abstract rules.
+- When proposing a change to code or an API, show before and after, side by side or in sequence.
+- Keep examples short (about ten lines) and in the native format of the record: a real `.plan`
+  object, a real `.spec` invariant, real code. Never invent a format for an example.
+- Introduce a new term only when an existing one will not do. Define it on first use, and say
+  which names are reserved by the system and which the author chooses.
+- Demonstration material written for one conversation does not belong in a skill or record.
 
 ## Make the structure useful
 
@@ -39,9 +66,17 @@ Keep the content explicit, simple and short.
   or explanation for understanding. Separate and link material that serves a different purpose.
 - Use bullets for parallel facts. Number ordered steps.
 - Give each paragraph one topic and at most four sentences. Connect related sentences clearly.
-- Use descriptive headings and tables for comparisons. Keep table cells short.
-- State each fact once. Link to its authoritative source instead of repeating it.
+- Use descriptive headings. State each fact once; link to its authoritative source instead of
+  repeating it.
 - Add notes, resources, examples, and prior art when they explain a choice.
+
+## Tables
+
+- Use a table to compare short values across the same few attributes. Keep it to about four
+  columns, with cells of a few words.
+- When any cell needs a sentence, use a list or headed sections instead.
+- Keep each table row within 100 characters where possible. A row that cannot fit is a sign the
+  content wants to be a list.
 
 ## Use precise language
 
@@ -52,15 +87,57 @@ Keep the content explicit, simple and short.
 - Support claims with sources or observations. Never invent evidence.
 - Keep qualifications that affect meaning. Do not turn a proposal into a proven result.
 
+## Before and after
+
+**Session residue in a Plan decision.**
+
+```text
+before:
+    D4  Retry limit applies per account
+        User answer, round 2.
+
+after:
+    D4  Retry limit applies per account
+        A per-request limit lets one client bypass it by opening more requests; a per-account
+        limit bounds total load from one customer. Consequence: the limit needs a shared
+        counter keyed by account. Rejected: per-request limits, for the bypass above.
+```
+
+**Compressed instruction.**
+
+```text
+before: Record shared decisions once at their owner. Other Plans cite that owner and record
+        local implications. Return uncertainty changing scope to the user.
+
+after:  If a decision affects several Plans, write it once, in the Plan that owns it. Other Plans
+        link to it (@plan.Other.D3) and note only what it means for them. If you are unsure
+        whether a change alters scope, ask before writing.
+```
+
+**A table that wants to be a list.**
+
+```text
+before:
+| #  | Goal      | In one line                                                                 |
+|----|-----------|-----------------------------------------------------------------------------|
+| G2 | Validity  | a settled change repairs every answer it could affect, including answers... |
+
+after:
+- **G2 Validity after change.** A settled change repairs every answer it could affect,
+  including answers that do not contain the record yet.
+```
+
 ## Check the draft
 
 - Keep authored Markdown source lines at most 100 characters, including indentation.
 - Preserve literal code, URLs, identifiers, and quotations when wrapping would alter them.
 - Preserve meaning when splitting sentences. Exempt literal code and quotations from word limits.
 - Check that pronouns, conditions, and obligations have one clear interpretation.
+- Search the draft for session residue and delete it.
 - Remove repetition. Read the result for meaning, not only compliance with these rules.
 
 ## Edit existing text
 
 - For small changes, update only the affected passages. Preserve unrelated wording and structure.
 - Rewrite a larger section only when the requested change requires it.
+- Integrate a new rule into the section it belongs to; do not append detached paragraphs.

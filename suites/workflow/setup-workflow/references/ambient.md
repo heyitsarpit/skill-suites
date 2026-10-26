@@ -22,7 +22,8 @@ Each line names the package with the full rules.
 - Make work rerunnable: script repeated edits, analyses, and checks (`principle-make-work-rerunnable`).
 - Authority: commits, pushes, PRs, merges, deploys, and messages need an explicit request
   (`policy-authority`).
-- Records: Plans own direction, Specs own contracts, Tasks own work and evidence (`policy-records`).
+- Records: the Plan is the project's ADR (each decision with its reason); Specs own contracts;
+  Tasks own work and evidence. Record the result, never the session (`policy-records`).
 - Not sure what to run? Ask the `workflow` router.
 <!-- workflow:ambient:end -->
 ```

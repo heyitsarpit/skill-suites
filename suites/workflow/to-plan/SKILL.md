@@ -1,9 +1,9 @@
 ---
 name: to-plan
 description: >-
-  Read and maintain spec-lang Plans as understanding develops. Use to place outcomes,
-  decisions, constraints, verification targets, and questions in their owning Plans.
-  Detect conflicts before writing.
+  Read and maintain spec-lang Plans, which are the project's Architecture Decision Record (ADR).
+  Use to place outcomes, decisions with their reasons, constraints, verification targets, and
+  questions in their owning Plans. Detects conflicts before writing.
 metadata:
   kind: procedure
   applies:
@@ -13,6 +13,10 @@ metadata:
 Use `policy-writing` before drafting or revising prose.
 
 # To Plan
+
+A Plan is the project's ADR (`policy-records`). It records what was decided, why, what it commits
+the project to, and what was rejected, for the whole life of the project. Write what a reader
+needs a year from now, not what happened in this session.
 
 Record material understanding when it crystallises. Do not start another interview or invent
 answers. Use concise, concrete prose. Run from the project root; use command help for unfamiliar CLI
@@ -52,6 +56,20 @@ syntax reference (`workflow-cli`) when unfamiliar.
 | `verification`, `V...` | Observable pass conditions for outcomes.       |
 | `constraints`, `C...` | Binding limits, invariants, and commitments.    |
 | `questions`, `Q...`   | Unresolved choices or unknowns.                 |
+
+Write each decision as an ADR entry. The title states the choice as a fact. The description gives
+the reason it wins, then its consequences and the rejected alternatives when they matter to a
+future reader. A settled decision without a reason is incomplete; ask for the reason or record a
+question instead. Never write session residue such as "User answer, round 3." or describe the
+Plan as a record of the discussion (`policy-writing`).
+
+```text
+decisions
+    D4  Retry limit applies per account
+        A per-request limit lets one client bypass it by opening more requests; a per-account
+        limit bounds total load from one customer. Consequence: the limit needs a shared
+        counter keyed by account. Rejected: per-request limits, for the bypass above.
+```
 
 Objects have a title and an optional indented description. Put scenarios, sources, notes, and tables
 in those prose blocks. Distinguish facts, assumptions, proposals, and agreed decisions.

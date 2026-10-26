@@ -1,9 +1,9 @@
 ---
 name: playbook-plan
 description: >-
-  Plan a feature or project: interview the user, record outcomes, decisions, and verification
-  targets in a Plan, offer prototypes for unsettled choices, break the approved Plan into Tasks,
-  and start its route. Stops before Specs and code. Use for "plan X", a new feature, or an idea
+  Plan a feature or project: interview the user, record outcomes, decisions with their reasons,
+  and verification targets in the Plan (the project's ADR), offer prototypes for unsettled
+  choices, break the approved Plan into Tasks, and start its route. Stops before Specs and code. Use for "plan X", a new feature, or an idea
   that needs shaping.
 metadata:
   kind: playbook
@@ -19,7 +19,9 @@ metadata:
 # Plan
 
 - **Reads:** the request, existing Plans, Tasks, and Specs, and the code where it matters.
-- **Writes:** a Plan, an Epic with Tasks, and the work's route.
+- **Writes:** a Plan, an Epic with Tasks, and the work's route. The Plan is the project's
+  Architecture Decision Record (`policy-records`): it keeps every decision, its reason, and its
+  consequences for the life of the project.
 - **Endpoint:** an approved Plan, drafted Tasks, and a route. Then stop.
 - **Skills:** this playbook is only the outline. Before each step, open the `SKILL.md` of the
   skill it names, in the folder next to this playbook (`<skills-root>/NAME/SKILL.md`), and
@@ -34,7 +36,9 @@ single Task instead.
 1. **Settle intent.** Run `interview` for unsettled outcomes, constraints, and product choices.
    Reuse intent already settled in records or the conversation. Investigate discoverable facts
    with `change-impact` instead of asking the user.
-2. **Record the Plan.** Run `to-plan` to record outcomes, decisions, constraints, and questions.
+2. **Record the Plan.** Run `to-plan` to record outcomes, decisions as ADR entries (choice, reason,
+   consequences, rejected alternatives), constraints, and questions. Record settled decisions
+   only; proposals stay questions until the user decides.
    Give every in-scope outcome Verification targets with scenarios and pass conditions.
    For performance-sensitive outcomes, record the workload and budget as Verification targets.
 3. **Offer prototypes for empirical choices.** When an unsettled choice can be settled by

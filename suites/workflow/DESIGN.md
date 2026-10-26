@@ -35,7 +35,9 @@ An agent runs one playbook or one skill to its stated endpoint, then stops.
 4. **Hand over paths, not names.** Whoever delegates work passes the absolute path of each
    installed `SKILL.md` the worker needs, including its `applies`. Trials showed that name-only
    references fail in both Codex and Claude Code, and that a worker may find the wrong copy.
-5. **State lives in records.** Plans, Tasks, and Specs carry results between steps.
+5. **State lives in records.** Plans, Tasks, and Specs carry results between steps. The Plan is
+   the project's Architecture Decision Record (ADR); records hold what survives the session,
+   never the conversation (`policy-records`, `policy-writing`).
    A fresh session or subagent reads its inputs from records, not from chat history.
 6. **Readable cold.** A `SKILL.md` holds its whole method. References hold optional depth:
    examples, catalogs, language guides. Write plain, direct instructions.

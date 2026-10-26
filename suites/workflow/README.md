@@ -4,7 +4,8 @@ A portable engineering skill suite for Codex, Claude Code, and Agent Skills-comp
 You stay in the front seat: you choose what to run, agents carry out bounded work, and every
 result comes back with its evidence.
 
-Plans hold outcomes, decisions, and verification targets. Specs hold module Requirements and
+Plans are the project's Architecture Decision Record (ADR): outcomes, decisions with their
+reasons, and verification targets. Specs hold module Requirements and
 Invariants. Tasks hold bounded work and the evidence that it passed.
 
 New here? Read the [onboarding guide](ONBOARDING.md). Building the suite? Read
