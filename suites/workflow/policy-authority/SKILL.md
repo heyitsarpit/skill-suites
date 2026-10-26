@@ -1,0 +1,44 @@
+---
+name: policy-authority
+description: >-
+  What an agent may do without asking, and what needs the user's explicit request. Apply to every
+  assignment, especially before commits, publication, scope changes, or changing agreed intent.
+metadata:
+  kind: policy
+---
+
+# Authority
+
+The user is in the front seat. An assignment grants exactly what it states, and stops at its
+endpoint. Finishing one step never authorizes the next.
+
+## Allowed within an assignment
+
+- Read the project, run read-only commands, and investigate facts instead of asking about them.
+- Edit files inside the assignment's write scope and run the checks it names.
+- Repair your own defects and rerun affected checks until the endpoint, a limit, or a blocker.
+- Create and update Tasks and record evidence in the owning records.
+
+## Needs the user's explicit request
+
+- Committing, pushing, opening or updating a pull request, merging, tagging, or deploying.
+- Sending messages, posting comments, or changing anything outside the project.
+- Deleting user data or work you did not create, or resetting shared state.
+- Starting the next playbook or phase after the current one reaches its endpoint.
+- Widening scope beyond the assignment.
+
+## Needs the user's decision
+
+- Changing an agreed Plan decision, a Spec guarantee, or acceptance criteria.
+- Relaxing a gate, target, or budget to make work pass.
+- Choosing between product options the records leave open.
+
+Return these with the evidence and your recommendation. Continue unaffected work meanwhile.
+
+## Carrying authority
+
+- A request that covers several steps covers them; do not ask again for each one.
+- A planning request ends at its artifacts. A readiness question does not authorize execution.
+- A checked result adds no permission to commit, publish, merge, message others, or deploy.
+- On "stop", "hold", or "pause", stop starting new work, finish or halt what is running, and
+  report the state and how to resume.

@@ -1,72 +1,68 @@
 ---
 name: eval
 description: >-
-  Evaluate skill or prompt changes through realistic blinded agent trials and observable outcomes.
-  Use before promoting a variant or comparing agent behavior. Arena produces synthesized artifacts;
-  eval returns evidence and a recommendation about the guidance under test.
+  Test whether a skill, playbook, or prompt change actually changes agent behavior: run small
+  realistic trials across variants and both harnesses, judge from what agents did rather than what
+  they said, and recommend adopt, revise, retain, or inconclusive. Use before promoting a guidance
+  change or when doubting a package works.
 metadata:
   kind: procedure
+  applies:
+    - principle-design-for-verification
+    - principle-explain-measurements
+    - principle-claim-only-what-you-checked
+    - policy-delegation
 ---
 
-# Evaluate agent behavior
+# Eval
 
-Run blinded trials with bounded prompts and separate judging/checking methods below.
-Return a recommendation; do not automatically promote guidance.
+Run small, controlled trials and return evidence about the guidance under test. Never promote
+guidance automatically.
 
-## 1. Design the experiment
+## 1. Design the trial
 
-### Experiment design method
+- **Question:** the one behavior the change should produce, for example "workers read the skill
+  they are handed" or "the playbook stops at its endpoint".
+- **Variants:** the arms to compare, such as current versus proposed guidance, name versus path
+  handoff, or two models. Change one thing between arms.
+- **Tasks:** ordinary, realistic requests in a real or throwaway project. Keep binding
+  requirements in the task prompt. Keep the answer key, the suspected defect, and the variant
+  labels out of what the trial agent sees.
+- **Harnesses and models:** Codex and Claude Code by default, with the models the user uses.
+  Name them.
+- **Counts and budget:** trials per arm, and limits per trial: read-only or write scope, tool-call
+  cap, reply length. Prefer one cheap trial per arm first; add runs only where results disagree.
+- **Criteria:** 3 to 6 gradeable criteria, each checked from activity or artifacts, never from the
+  agent's own report. Record revisions and run identities.
 
-Designer: use the agreed target and run limits to define variants, realistic tasks, counts, models,
-conditions, and 3–6 gradeable criteria with executable outcome checks. Apply `principle-design-for-verification`. Record revisions and run identities.
-Keep binding requirements in ordinary task prompts; keep answer keys and scoring criteria private.
-Return the run design, private rubric, prompts, revisions, and remaining prerequisites.
+Install the guidance under test the way users do, for example into a throwaway project's
+`.agents/skills/` or `.claude/skills/`. Separate folders alone are not security isolation; state
+any blinding limit before running.
 
-### Establish isolation
+## 2. Run and keep everything
 
-The setup/isolation owner confirms actual access boundaries. Separate folders alone are not
-security isolation. Return unavailable privacy as an explicit blinding limit before trials.
-Candidates receive ordinary project names, raw task/context, permitted actions, and stop boundaries.
-Exclude variant labels, other candidates, suspected defects, scoring keys, and evaluation framing.
+Dispatch only the declared trials within budget. Keep every run's artifacts, final message, and
+activity log, including failed, blocked, and missing runs.
 
-## 2. Dispatch and retain
+- **Claude Code subagents:** inspect the subagent transcript's tool calls.
+- **Codex:** run `codex exec --json` and inspect the command events.
 
-Dispatch only the declared trials within the agreed run limits.
-Trial operators retain artifacts, actual checks, scoped activity, failures, and conditions.
-Keep failed, blocked, and missing runs. Instruction-following claims need actual activity evidence;
-do not infer reads from self-report or search unrelated chats.
+## 3. Judge
 
-## 3. Judge and check
+Judge each run against the criteria from its activity and artifacts: which files it read, which
+commands it ran, what it produced. Separate whether the output was good from whether the agent
+followed the method under test. Use an independent judge for consequential calls, and give it
+neutral run labels.
 
-Assign independent judging and outcome checking; reuse one independent worker when adequate.
-Supply neutral labels and private rubric; withhold model/variant identity without removing evidence.
-Use configured model diversity when available; disclose limits.
+Before claiming a difference between arms, explain it: did every run actually do the task, does
+the gap hold across trials and both harnesses, and could noise or a setup difference explain it?
 
-### Judge method
+## 4. Recommend
 
-Judge: remain independent of trial authors. Score supplied outputs against each private rubric
-criterion.
-Do not edit outputs or expectations.
-Return criterion scores, evidence, and unresolved claims.
-
-### Outcome check method
-
-Checker: remain independent of trial authors. Do not edit outputs or expectations; use owned
-temporary outputs for checks. Read every output end to end, rerun supplied checks, and inspect
-decisive activity. Resolve disagreements against artifacts with the judge. Distinguish product
-quality from
-following the intended method. Assess claimed differences through `principle-explain-measurements`. Return claim verdicts, run identities, conditions,
-decisive evidence, and missing checks.
-
-## 4. Report
-
-### Synthesis method
-
-Analyst: read the run design, all verdicts, and evidence. Return adopt, revise, retain, or
-inconclusive with variants, criteria, counts, conditions, failures, evidence, and limits.
+Return **adopt**, **revise**, **retain**, or **inconclusive**, with the variants, criteria,
+counts, conditions, per-run results, failures, evidence locations, and limits.
 One successful case proves only that case.
 
-### Preserve the evidence
-
-Recommend the next action without promoting guidance automatically. Apply `policy-records` for authorized record updates.
-Preserve evidence before cleaning up owned resources. Create no competing experiment ledger.
+Recommend the next step without applying it. Record material findings in the owning records when
+that is in scope. Keep the evidence until the user has seen it, then clean up only throwaway
+resources you created.

@@ -49,14 +49,14 @@ workload costs and waiting; verify measured comparisons through
 `check-benchmark`.
 
 For artifact-only diagnosis, use capture queries; propose live probes without running them.
-List plausible causes and an observation that would distinguish them.
+List plausible causes and an observation that would distinguish them. For imbalances, failures
+after restart, and other shapes, read [discriminating observations](references/discriminating-observations.md).
 Choose the cheapest discriminating probe; state predicted observations before running it.
 Use isolated probes, state inspection, or temporary instrumentation in a disposable copy.
 Record the actual result, evidence location, and which hypotheses it supports or refutes.
 Trace the symptom to the responsible owner, transition, or boundary; separate mechanism from
 speculation.
-If attempts repeat a failed premise, use
-`principle-fix-root-causes`. Stop at a demonstrated cause or
+If attempts repeat a failed premise, question the premise before another probe. Stop at a demonstrated cause or
 the investigation budget; an inconclusive probe is not confirmation.
 
 ## 4. Return the finding

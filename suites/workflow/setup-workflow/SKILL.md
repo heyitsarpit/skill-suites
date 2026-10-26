@@ -1,76 +1,77 @@
 ---
 name: setup-workflow
 description: >-
-  Configure this repository's installed workflow suite. Establish project intent, confirm model
-  preferences, and record available CLI, lint, and formatter commands. Use for initial setup or
+  Configure this project's installed Workflow suite: record the workflow CLI, lint, and formatter
+  commands, confirm model preferences, and write the ambient principles block into AGENTS.md or
+  CLAUDE.md. Also the place other packages read those settings from. Use for initial setup or
   configuration changes.
 metadata:
   kind: procedure
+  applies: [policy-authority]
 ---
 
-# Setup workflow
+# Setup Workflow
 
-Configure the installed suite for this project. Reuse defaults and keep setup a short conversation.
-For a graph-only assignment, read [graph design](references/agent-graph.md) and return the graph.
-Do not run configuration setup for that assignment.
+Configure the installed suite for this project. Reuse defaults and keep setup a short
+conversation. Setup records facts; it does not start work.
+
+## Records
+
+| Record | Holds | Who reads it |
+|---|---|---|
+| [tools.md](references/tools.md) | Workflow CLI invocation, lint and formatter commands | `execute-task`, `check-task`, any package running checks |
+| [agents.md](references/agents.md) | Model and effort preferences per role | Anyone delegating under `policy-delegation` |
+| [ambient.md](references/ambient.md) | The block written into AGENTS.md or CLAUDE.md | Setup only |
+
+**Reading settings (any package):** read the record you need, return only relevant entries, and
+distinguish recorded settings from unconfigured ones. Report a missing setting and recommend setup;
+never start setup or install tooling during a lookup.
+
+**Writing settings:** only this setup procedure changes these records, in the project's installed
+copy. Preserve names, invocation policies, and unrelated settings.
 
 ## 1. Start with intent
 
 Reuse the request and conversation. If the project's purpose is unclear, ask:
 "What are you building here, and do you have a preferred stack?"
-Wait for the answer before searching for tools or writing files.
-The user describes the outcome; infer technical scope.
+Wait for the answer before searching for tools or writing files. Infer technical scope from the
+outcome the user describes.
 
 ## 2. Read existing setup
 
-Identify the project root, harness, and installed suite. Read project instructions, package scripts,
-and existing model/lint settings. Stay within the repository unless the user supplies an external
-path. Record the absolute root; confirm the working directory before any writes.
-Do not audit every installed skill or search neighboring projects for missing tools.
+Identify the project root, harness, and installed suite. Read project instructions, package
+scripts, and existing model and lint settings. Stay within the repository unless the user supplies
+an external path. Record the absolute root; confirm the working directory before any writes.
+Do not audit every installed package or search neighboring projects for missing tools.
 
-## 3. Confirm model preferences
-
-Use `setup-workflow` for existing choices and routing defaults. Keep
-existing choices. Offer different models or reasoning effort when the user wants a change; show only
-changed choices.
-Validate unique model/effort choices against the session's advertised options. Ask about unavailable
-choices instead of searching the filesystem. Apply confirmed changes to the installed routing table.
-Keep the current root's model. Preserve names, invocation policies, and unrelated settings.
-
-## 4. Record project tools
+## 3. Record project tools
 
 Recommend lint and formatter commands from project scripts or the chosen stack; let the user
-confirm.
-Infer file scope. Record commands, working directories, file scopes, and write/check behavior
-in the installed setup-workflow skill's `references/tools.md`. Leave missing tools
-unconfigured.
-Record confirmed model preferences in its `references/agents.md`.
-Setup owns these configuration writes; consumers invoke setup-workflow for lookup.
-Install only requested tooling; setup does not start application implementation.
+confirm. Infer the file scope. In `tools.md`, record each command, its working directory, file
+scope, and whether it writes files or only checks. Leave missing tools unconfigured.
+Install only requested tooling. Setup does not start application implementation.
 
 Find the workflow CLI through PATH or project instructions. If found, run `--help` and record its
-invocation in the installed setup-workflow skill's `references/tools.md`.
-Query records only when project-owned workflow records exist.
-Run global validation on those records.
-Rebuild a stale index with the established CLI, then recheck; return other unresolved diagnostics.
-Report missing tools; do not expand setup into an unrelated repository investigation.
+invocation in `tools.md`. Query records only when project workflow records exist; run global
+validation on them. Rebuild a stale index with the CLI, then recheck; return other diagnostics.
+Report missing tools; do not expand setup into an unrelated investigation.
 
-## 5. Return and stop
+## 4. Confirm model preferences
+
+Show the current entries in `agents.md`. The default is to inherit the current model. Offer
+different models or reasoning effort when the user wants a change, and show only changed entries.
+Check model and effort names against the options the session advertises; ask about unavailable
+ones instead of searching the filesystem. Keep the current session's own model.
+
+## 5. Write the ambient block
+
+Show the user the block in `ambient.md`. With their approval, add it to the project's AGENTS.md
+(Codex) and CLAUDE.md (Claude Code), creating the file only if the user agrees. Replace an
+existing block between its markers instead of adding a second one. Preserve everything else in the
+file.
+
+## 6. Return and stop
 
 Return changed settings, configuration locations, available commands, and missing prerequisites.
-Name one next action, then stop. Setup does not select a task, launch workers, or generate a graph.
-Use [graph design](references/agent-graph.md) only for an explicit graph request or a complex
-program.
-
-## Merged from `workflow-configuration`
-
-Verbatim content of the archived `workflow-configuration` package. A later rewrite integrates it.
-
-## Workflow configuration
-
-Return the recorded settings needed for the current assignment. Keep this lookup read-only.
-Read [project tools](references/tools.md) for CLI, lint, and formatter commands.
-Read [agent preferences](references/agents.md) for role/model/effort assignments.
-Distinguish recorded settings from unconfigured prerequisites. Return only relevant entries.
-Report missing settings; recommend setup-workflow without starting setup or installing tooling.
-Project setup owns changes to these installed records.
+Name one next action, usually running `workflow`, then stop. Setup does not select a task or
+launch workers.

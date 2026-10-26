@@ -6,6 +6,12 @@ description: >-
   Own representation and algorithm invariants; to-spec owns behavioral guarantees and tests.
 metadata:
   kind: procedure
+  applies:
+    - policy-code-correctness
+    - policy-code-composition
+    - principle-design-for-performance
+    - principle-design-for-verification
+    - policy-writing
 ---
 
 # To Design
@@ -32,18 +38,16 @@ For a chosen target, read its realization guide before writing concrete design:
 or [Rust](references/realization/rust.md). Apply it throughout the Spec, not only under `realization`.
 Verify concrete APIs against installed versions; label conceptual pseudocode explicitly.
 
-When an architecturally significant decision needs stronger methods or evidence, use `reimagine-depth`
-to propose a stronger investigation brief within the agreed scope.
+When an architecturally significant decision needs stronger methods or evidence, say so and
+suggest `reimagine-depth` to the user.
 
-Apply each method whose trigger fits the decision, including its applicable dependent methods:
+Apply each standard whose trigger fits the decision:
 
-- Correctness (`policy-code-correctness`) for representations, algorithms, state
-  ownership,
-  and resource lifetimes.
-- Composition (`policy-code-composition`) for boundaries, protocols, and
-  dependency contracts.
-- Performance design (`performance`) when workload, resource budgets,
-  or resource guarantees affect the shape.
+- `policy-code-correctness` for representations, algorithms, state ownership, and resource
+  lifetimes.
+- `policy-code-composition` for boundaries, protocols, and dependency contracts.
+- `principle-design-for-performance` when workload, resource budgets, or resource guarantees
+  affect the shape. For a full cost model, recommend running `performance` in modeled mode.
 
 For each candidate representation, derive its implementation invariants:
 
@@ -54,8 +58,8 @@ For each candidate representation, derive its implementation invariants:
   retry, and competing operations where relevant. Keep unresolved cases explicit.
 
 Reconcile the findings into one shape. Revisit affected methods when their assumptions conflict.
-For unsettled architecturally significant decisions, compare distinct viable shapes. Use `arena` for independent candidates or `prototype` for
-empirical uncertainty when the user chooses the experiment.
+For unsettled architecturally significant decisions, compare distinct viable shapes. For
+empirical uncertainty, propose a `prototype` experiment and build it only when the user chooses it.
 
 ## 3. Record the design
 
