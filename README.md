@@ -15,8 +15,8 @@ Specialist skills were copied from Flow State without changing their instruction
 Some retain Flow State paths, policies, or toolchain assumptions. They are not all project-neutral.
 `flow-state-module-refactor` remains project-local; there is no Flow State suite.
 
-Retired skills live in `archived/`. Do not install the repository root with a wildcard.
-Select a suite directory to exclude other suites and archives.
+Retired skills are deleted; Git history keeps them. Do not install the repository root with a
+wildcard. Select a suite directory to exclude other suites.
 
 ## Install from a local checkout
 
@@ -50,7 +50,8 @@ Use local installation commands for unpublished changes.
 
 ## Dependencies and project assumptions
 
-- Install Workflow as a complete suite; its playbooks hand sibling skills to agents by installed path.
+- Install Workflow as a complete suite; its playbooks hand sibling skills to agents by installed
+  path.
 - Install both Effect skills together; they reference each other's guidance.
 - Engineering review of Effect code uses the Effect suite when those specialist lenses apply.
 - Workflow-aware engineering review requires the consuming project's Plans, Tasks, and tools.
@@ -67,7 +68,7 @@ python3 -m venv .venv
 .venv/bin/python scripts/check-install.py
 ```
 
-Checks cover suite selection, installed file contents, archive exclusion, and shared agent copies.
+Checks cover suite selection, installed file contents, and shared agent copies.
 Workflow checks also validate metadata, invocation policies, links, and editable configuration.
 Installation checks do not prove agent behavior.
 

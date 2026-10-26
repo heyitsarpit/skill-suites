@@ -1,7 +1,7 @@
 # Workflow suite design
 
 This document is the source of truth for how the Workflow suite is built.
-It replaces the earlier `outline.md`, which is kept in `archived/workflow-outline.md`.
+It replaces the earlier `outline.md`, which remains in Git history.
 
 ## The model
 
@@ -47,7 +47,8 @@ An agent runs one playbook or one skill to its stated endpoint, then stops.
    `agents/openai.yaml` settings are an optimization.
 9. **Trials prove behavior.** The validator proves structure. Behavior changes need a small trial
    in Codex and Claude Code before we claim they work.
-10. **Nothing is deleted.** Retired skills and playbooks move to `archived/`.
+10. **Retired packages are deleted.** Git history keeps their text, and the validator rejects
+    references to their names.
 
 Greenfield work follows Plan → Specify → Build. Existing-code work enters through Fix,
 Performance, Understand, and Ship. Both write to the same records. Users see playbooks by intent,
@@ -87,10 +88,10 @@ Sort each change by risk before making it.
 | Merge skills | Move source text verbatim under headings first; rewrite in a later commit |
 | Rewrite | Inventory every obligation first; account for each as kept, moved, or dropped |
 
-For a rewrite, number every rule, step, exception, example, and qualifier in the source.
-After rewriting, mark each item kept (where), moved (to which package), or dropped (why).
-An independent checker compares the inventory with the new text. Inventories live in
-`archived/inventories/`.
+For a rewrite, number every rule, step, exception, example, and qualifier in the source. After
+rewriting, mark each item kept (where), moved (to which package), or dropped (why). An independent
+checker compares the inventory with the new text. Keep the inventory in a scratch file or the PR
+description; it is not committed.
 
 ## Decisions from the 2026-10 restructure
 
@@ -110,7 +111,7 @@ These were removed on purpose. An inventory check should mark them dropped, not 
   is always loaded.
 - **Eval ceremony.** Separate designer, setup owner, judge, checker, and synthesizer roles are
   replaced by one trial method; independence and blinding rules stay.
-- **Retired packages.** `arena`, `issue-intake`, and `restate-goals` are archived. Pause and
+- **Retired packages.** `arena`, `issue-intake`, and `restate-goals` are deleted. Pause and
   worktree cleanup became references (`policy-delegation`, `playbook-ship`).
 
 ## Review every suite change

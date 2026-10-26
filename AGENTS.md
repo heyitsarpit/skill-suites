@@ -37,8 +37,10 @@ and policies.
 - Keep authored Markdown lines at most 100 characters, except tables and long links.
 - Make surgical changes for small requests. Preserve unrelated content.
 - For a substantial rewrite, inventory every obligation first and account for each one as kept,
-  moved, or dropped with a reason. Store inventories in `archived/inventories/`.
-- Never delete a package; move it to `archived/`.
+  moved, or dropped with a reason. Keep the inventory in a scratch file or the PR description, not
+  in the repository.
+- To retire a package, delete it and add its name to `RETIRED` in `scripts/validate-suite.py`. Git
+  history keeps the text.
 
 ## Validation
 

@@ -107,9 +107,13 @@ def validate(root, retired=()):
     return set(metas)
 
 
-def retired_names(repository):
-    archive = repository / "archived/workflow"
-    return {p.name for p in archive.iterdir() if (p / "SKILL.md").is_file()} if archive.is_dir() else set()
+# Packages removed from the suite. Their text lives in Git history; the names must not come back as
+# references.
+RETIRED = frozenset({
+    "arena", "attack-the-premise", "automate-me", "derive-guidance", "design-for-performance",
+    "implement-task", "issue-intake", "orchestrate", "restate-goals", "teach", "work-reduction",
+    "workflow-configuration",
+})
 
 
 if __name__ == "__main__":
@@ -117,4 +121,4 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("root", nargs="?", type=Path, default=repository / "suites/workflow")
     args = parser.parse_args()
-    validate(args.root, retired_names(repository))
+    validate(args.root, RETIRED)

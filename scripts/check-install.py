@@ -128,13 +128,13 @@ def check_install(version, require_workflow=False):
             project = Path(folder)
             install_suite(source, project, version)
             check_installed_files(project, [source])
-        print(f"PASS: isolated {source.name} suite; exact files; no other suites or archives")
+        print(f"PASS: isolated {source.name} suite; exact files; no other suites")
     with tempfile.TemporaryDirectory(prefix="combined-skills-install-") as folder:
         project = Path(folder)
         for source in [SUITE, *specialists]:
             install_suite(source, project, version)
         check_installed_files(project, [SUITE, *specialists])
-        print("PASS: combined suites; exact files; shared agent copies; no archive installed")
+        print("PASS: combined suites; exact files; shared agent copies")
     print(f"PASS: skills@{version}; Codex + Claude; shared editable config; source unchanged")
 
 
