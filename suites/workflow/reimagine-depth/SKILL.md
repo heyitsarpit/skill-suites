@@ -12,19 +12,22 @@ metadata:
 
 # Deepen
 
-Make the task deeper, not bigger. Keep its goal and scope; raise its rigor.
+Use this skill to rewrite a task prompt so it asks for stronger methods, primary evidence, and an
+independent check, while keeping the task's goal and scope.
 
 Investigate the task and the project's actual material, then answer these four questions:
 
-1. **What would a top professional in this field do here that the task does not ask for?**
+1. **What would a top professional in this field do here, within the same scope, that the task
+   does not ask for?** Name the field first.
 2. **What raw material would they start from,** instead of what has already been digested or
    summarized?
 3. **Which specific methods and tools would they use?**
-4. **What, other than the requester or you, would show the result is right?** Name an independent
-   check, test, measurement, or source.
+4. **What, other than the requester or you, would show the result is right?** Name a check that
+   does not depend on your own judgment: an existing test suite, a measurement, an outside source,
+   or another reviewer.
 
 Then rewrite the task prompt so it asks for exactly that: same goal and scope, with the stronger
-method, raw material, and independent check built in. Write it under `policy-writing`.
+method, raw material, and independent check built in. Follow `policy-writing` when you rewrite it.
 
 ## Return
 

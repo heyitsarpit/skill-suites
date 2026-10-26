@@ -10,9 +10,8 @@ metadata:
 # Workflow CLI
 
 The `workflow` command line tool reads and writes the project's Plans, Epics, Tasks, and Specs,
-links them together, and validates the result. This page is the field guide: which command to
-reach for, how the records connect, and how to check your changes. Other skills decide what to
-record; this one is how you record it.
+links them together, and validates the result. Use this skill to find, create, update, link, and
+validate those records. Other skills decide what to record; this one covers the mechanics.
 
 ## First step
 
@@ -28,11 +27,12 @@ records.
 
 ## Commands or direct edits
 
-Use commands to create records, make short field edits, query, and link records, and add `--json`
-when a program will read the output. Edit the files directly for structural changes, careful prose
-edits, Plan objects, and Spec bodies, because the commands do not cover those. Read what is there
-before replacing it, and keep IDs, nesting, and unrelated work intact. For the grammar, read
-[the syntax starter](syntax.md) or a valid existing record, and never invent schema fields.
+Use commands for creation, short edits, whole-field replacements (`--file FIELD=PATH`), queries, and
+links, and add `--json` when a program will read the output. Edit the files directly for what the
+commands cannot do: structural changes, targeted edits inside a long field, Plan objects, and edits
+within a Spec body. Read what is there before replacing it, and keep IDs, nesting, and unrelated
+work intact. For the grammar, read [the syntax starter](syntax.md) or a valid existing record, and
+never invent schema fields.
 
 ## Core CLI workflow
 
@@ -105,10 +105,11 @@ workflow edit @task.Example.T1 --set comment=2026-10-17T00:00:00Z --file comment
 workflow edit @task.Example.T1 --set status=done
 ```
 
-Inspect the current record before updating it. Status and assignee edits are not an atomic claim.
-Mark done only after the work's required gates pass. Use the actual timestamp and authored comment.
-Comments require both the timestamp and body. Repeated `labels` values replace the entire list.
-Repeat other fields only when command help permits it.
+Inspect the current record before updating it. Setting status and assignee does not lock the Task:
+another worker can claim it between your read and your write. Mark done only after the work's
+required gates pass. Use the actual timestamp and authored comment. Comments require both the
+timestamp and body. Repeated `labels` values replace the entire list. Repeat other fields only when
+command help permits it.
 
 `--file FIELD=PATH` replaces a whole supported field; paths resolve from the working directory.
 Use `--file FIELD=-` with a quoted heredoc for stdin. Only one field can read stdin per command.
@@ -146,9 +147,15 @@ formatting. Validation checks artifact and graph integrity, not completion or ex
 ## Index, recovery, and transfer
 
 - After moving a Spec or changing its ID directly, run `workflow index`, then `workflow check`.
-- If invalid records block queries, inspect diagnostics and source files. Repair within write scope.
+- If invalid records block queries, inspect diagnostics and source files, and repair only the files
+your assignment lets you change.
 - After a refused write, inspect files before retrying; do not assume the edit persisted.
   If a valid field edit remains refused, edit the field directly, then format and check.
 - Use `workflow export --output backup.json` for an artifact export.
   Preview import with `workflow import --dry-run < backup.json` before applying it.
   Preview cleanup and reference migration with `--dry-run` too.
+
+## What to return
+
+The records you changed, the commands you ran, and the `workflow check` result. Stop when the
+assigned record work is done and validates.
