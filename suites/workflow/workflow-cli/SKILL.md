@@ -9,7 +9,10 @@ metadata:
 
 # Workflow CLI
 
-Read and maintain Workflow records using supported commands and artifact syntax.
+The `workflow` command line tool reads and writes the project's Plans, Epics, Tasks, and Specs,
+links them together, and validates the result. This page is the field guide: which command to
+reach for, how the records connect, and how to check your changes. Other skills decide what to
+record; this one is how you record it.
 
 ## First step
 
@@ -23,13 +26,13 @@ Use command help for unfamiliar options. If project setup is authorized and reco
 run `workflow init` to create the directories and index. Initialization does not create work
 records.
 
-## Preferred route
+## Commands or direct edits
 
-Use commands for creation, short field edits, queries, and relationships. Prefer `--json` when
-parsing results. Edit files directly for structural and surgical prose changes, Plan objects, and
-Spec bodies. Read existing content before replacing it. Preserve IDs, nesting, and unrelated work.
-For artifact grammar, read [the syntax starter](syntax.md) or a valid existing artifact. Do not
-invent schema fields.
+Use commands to create records, make short field edits, query, and link records, and add `--json`
+when a program will read the output. Edit the files directly for structural changes, careful prose
+edits, Plan objects, and Spec bodies, because the commands do not cover those. Read what is there
+before replacing it, and keep IDs, nesting, and unrelated work intact. For the grammar, read
+[the syntax starter](syntax.md) or a valid existing record, and never invent schema fields.
 
 ## Core CLI workflow
 

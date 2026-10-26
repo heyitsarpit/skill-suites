@@ -6,14 +6,27 @@ metadata:
   kind: procedure
 ---
 
-# Range
+# Reimagine Range
 
-1. Describe the actions the work must enable, preserving its goal and constraints.
-2. Find other fields that solve similar problems. Research concrete methods and tools,
-   rather than adopting expert personas or vocabulary.
-3. Select at most three useful techniques. Explain the connection, required inputs,
-   transfer assumptions, and cost of applying each technique.
-4. Propose an independent check or bounded experiment that could establish each technique's value.
+Other fields have often solved a version of your problem already, under a different name. This
+skill looks for those techniques, picks the few that would really transfer, and proposes how to
+test them cheaply.
 
-Return techniques, sources, applicability limits, and the recommended next experiment.
-Do not expand the agreed scope or run proposed experiments without authorization.
+## Steps
+
+1. **Describe the job, not the solution.** Say what the work must make possible, keeping its goal
+   and constraints, in terms another field would recognize.
+
+2. **Look in other fields.** Find fields that solve similar problems and research their concrete
+   methods and tools. Borrow methods, not personas or vocabulary.
+
+3. **Pick at most three techniques.** For each, explain how it connects to your problem, what
+   inputs it needs, what has to be true for it to transfer, and what applying it would cost.
+
+4. **Propose how to test each one:** an independent check or a small, bounded experiment that would
+   show whether it is worth adopting.
+
+## What to return
+
+The techniques, their sources, the limits on where they apply, and the experiment you recommend
+running next. Do not widen the agreed scope or run the experiments without authorization.
