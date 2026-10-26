@@ -10,7 +10,7 @@ metadata:
 
 Use this skill before choosing an optimization target, to find out how fast or cheap the system
 could really be. Your own baseline suggests incremental targets; credible results from comparable
-systems show what a stretch target could be. 
+systems show what a stretch target could be.
 
 ## Steps
 
