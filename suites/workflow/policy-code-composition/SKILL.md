@@ -42,9 +42,8 @@ Identify the protocol and established facts at each boundary. Establish validity
 boundary with enough information and authority; carry those facts in validated protocols. Keep
 changing-state checks with the owner at use. Filter invalid work only when omission is part of the
 contract; otherwise reject it explicitly. Refactor mechanisms while preserving contract guarantees.
-Required facts and workflow policy belong in the contract. Use `to-design` for an optional
-implementation proposal or review. Use `to-spec` for behavioral contracts and `to-design` for
-recorded implementation design.
+Required facts and workflow policy belong in the contract. Use `to-spec` for behavioral contracts.
+You can use `to-design` to propose, review, or record an implementation design.
 
 ## 1. Trace the flow
 
@@ -161,7 +160,8 @@ Sharing a protocol is useful; exposing hidden encoding or storage details is a b
 
 ## 9. Promote deliberately
 
-Introduce a separate reusable boundary when it:
+Introduce a separate reusable boundary when it meets any one of these; a boundary that enforces an
+invariant is worth having even with a single caller:
 
 - Is reused.
 - Enforces an invariant or contract guarantee.

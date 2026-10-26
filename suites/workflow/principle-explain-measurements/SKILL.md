@@ -13,20 +13,21 @@ A measured number is a claim about a system. Before you trust it, report it, or 
 what limits it and check that the run measured the intended work.
 
 **Why:** A run that went wrong still prints a plausible number. Requests that failed, a cache that
-skipped the work, code that never ran, one side of a comparison left at default settings, and
-run-to-run noise all produce results that look fine. If you cannot say why the number is not twice
-as good, you do not know what you measured.
+skipped the work, code that never ran, one side of a comparison tuned less carefully than the other,
+and run-to-run noise all produce results that look fine. If you cannot say why the number is not
+twice as good, you do not know what you measured.
 
 **Pattern:**
 
 - **Explain what prevents a better result** ("why not double?": twice the throughput, half the
-  latency). For performance, name the resource or code path that bounds it, such as a core, a
-  lock, the disk, the network, or the load generator itself; get it from a profile or system
-  counters taken during a run, then map it to source. A guess from reading code is not a limiter.
-  For an evaluation, the limiter may be the task, the instructions, or the model; show it from the
-  failing runs.
+  latency). For performance, name the resource or code path that bounds it, such as a core, a lock,
+  the disk, the network, or the load generator itself; get it from a profile or system counters
+  taken during a run, then map it to source. Reading code can suggest a limiter, but only a
+  measurement confirms it. For an evaluation, the limiter may be the task, the instructions, or the
+  model; show it from the failing runs, with evidence that rules out the other two. For example, the
+  same failure across several models points away from the model.
 - **List what else the number could be measuring, and rule out each one with evidence.** The usual
-  suspects are errors, skipped or cached work, one side left at default settings, noise, and a
+  suspects are errors, skipped or cached work, unequal tuning between the sides, noise, and a
   changed component too small to affect the end-to-end result.
 - **Keep the evidence with the number.** Include the run count, spread, limiter, code revision,
   workload, and measurement conditions so a reader can check the claim.

@@ -52,13 +52,15 @@ it is gone when the session ends.
 
 ## Show, then explain
 
-- Prefer one concrete example to several abstract rules.
+- Prefer one concrete example to several abstract rules. When a skill produces a record or code,
+  show the example in the real format.
 - When proposing a change to code or an API, show before and after, side by side or in sequence.
 - Keep examples short (about ten lines) and in the native format of the record: a real `.plan`
   object, a real `.spec` invariant, real code. Never invent a format for an example.
 - Introduce a new term only when an existing one will not do. Define it on first use, and say
   which names are reserved by the system and which the author chooses.
-- Demonstration material written for one conversation does not belong in a skill or record.
+- An example that only makes sense with one conversation's context does not belong in a skill or
+  record; an example a new reader can follow on its own does, wherever it came from.
 
 ## Make the structure useful
 
@@ -91,8 +93,8 @@ it is gone when the session ends.
 ## Writing a skill
 
 Write a skill the way a senior colleague briefs a capable teammate who is new to the project: second
-person, plain words, full sentences, calm and direct. Compressed, rule-only text gets decoded by
-strong models and half-followed by weaker ones.
+person, plain words, full sentences, calm and direct. Write connected sentences so the reader can
+follow the method without reconstructing it.
 
 - **Start with what the skill is for:** the job, when to use it, and, when it matters, when not to.
 - **Give the reason for any rule that is not obvious.** One clause is enough. A rule with its
@@ -101,7 +103,7 @@ strong models and half-followed by weaker ones.
   a method someone can follow.
 - **Name things the way a person would.** "The checks that passed", not "passing evidence"; "run
   it again on the final code", not "obtain results for the final snapshot".
-- **Show one example in the real format** when the skill produces a record or code.
+
 - **Say each rule once.** Rules that apply everywhere live in their principle or policy and are
   listed under `metadata.applies`; do not restate them.
 - **End with what to return and where to stop.**

@@ -16,7 +16,8 @@ assignment already covers can continue.
 ## Allowed within an assignment
 
 - Read the project, run read-only commands, and investigate facts instead of asking about them.
-- Edit files inside the assignment's write scope and run the checks it names.
+- Edit files inside the assignment's write scope, and run the checks it names plus the project's
+  ordinary checks for what you changed, such as its tests and lint.
 - Repair your own defects and rerun affected checks until the endpoint, a limit, or a blocker.
 - Create and update Tasks and record evidence in the owning records.
 
@@ -34,7 +35,8 @@ assignment already covers can continue.
 - Relaxing a gate, target, or budget to make work pass.
 - Choosing between product options the records leave open.
 
-Return these with the evidence and your recommendation. Continue unaffected work meanwhile.
+For each decision the user must make, report the evidence and your recommendation. Continue work
+that does not depend on that decision.
 
 ## Carrying authority
 

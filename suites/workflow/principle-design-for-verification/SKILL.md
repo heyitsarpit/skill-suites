@@ -30,9 +30,10 @@ are the evidence for those targets.
 1. **Define the target.** Turn each goal into observable outcomes, invariants, failure conditions,
    and the resource budgets that matter. Define the pass conditions before implementation, with
    concrete inputs and expected results worked out independently of the code. Include the failures
-   that matter and the state that must stay unchanged. Classify each result as one of four: success
-   (meets the target), failure (misses it), regression (meets the target but makes something that
-   used to pass worse), or inconclusive (the evidence cannot decide).
+   that matter and the state that must stay unchanged. Judge each result against the target as a
+   success (meets it), a failure (misses it), or inconclusive (the evidence cannot decide).
+   Separately, flag any regression: something that used to pass and now fails or got worse. A result
+   with a regression is never a success, even when the target is met.
 
 2. **Define the observation.** Choose representative workloads, environments, instruments, and a
    repeatable way to observe. Check the behavior you claim, not a convenient stand-in for it. Tie
@@ -55,7 +56,7 @@ passes? Close that gap, or expose it. Judge the assembled result against every r
 the agreed scope and conditions, and accept only what the evidence covers. Limited coverage limits
 the claim you can make; it never lowers the agreed guarantee.
 
-Scale the checking apparatus to the claim and its consequences, and reuse instruments that are still
+Choose checks that match the claim and the cost of being wrong, and reuse instruments that are still
 valid. Keep them representative, and maintain them as the behavior changes. When conditions or goals
 change, revisit the target and the evidence before relying on any comparison.
 

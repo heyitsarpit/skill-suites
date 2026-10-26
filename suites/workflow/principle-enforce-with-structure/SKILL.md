@@ -13,16 +13,17 @@ metadata:
 # Encode Lessons in Structure
 
 Replace repeated instructions with structural enforcement. Prefer removing the failure path;
-otherwise use types, checks, or tests. Keep prose for judgments the mechanism cannot enforce.
-Decide whether a correction is a one-off or a pattern before generalizing it: a pattern has at
-least two demonstrated occurrences.
+otherwise use types, checks, or tests. Keep prose for judgments the mechanism cannot enforce. Decide
+whether a correction is a one-off or a pattern before generalizing it. A mistake seen once is
+usually a one-off; a mistake seen again, or one whose cause would keep producing it, is a pattern.
 
 **Why:** Textual instructions require the reader to notice, remember, and comply. Structural
 mechanisms enforce a rule without relying on that cooperation.
 
 ## Pattern
 
-When you catch yourself writing the same instruction a second time:
+When the same mistake comes up again (often you notice because you are writing the same instruction
+a second time):
 
 1. Identify the demonstrated mistake and the requirement it violates. Check whether the lesson
    is general or depends on this scope, boundary, or environment.
@@ -46,8 +47,9 @@ When stronger enforcement changes a recorded mechanism or exposes a missing rule
 Task. Reusable skill guidance goes through reflect rather than becoming a project rule
 automatically.
 
-- Return the correction, violated requirement, proposed mechanism, and rejection/acceptance
-  evidence. Name the existing authority or expose that it is missing.
+- Return the correction, violated requirement, proposed mechanism, and evidence that the mechanism
+  rejects the demonstrated mistake and still accepts valid work. Name the existing authority or
+  expose that it is missing.
 - Apply enforcement within agreed scope or record bounded work to build it. A recurring failure
   does not authorize repository-wide policy changes or a rewrite of existing tests.
 - Keep enforcement tied to the agreed rule; changing the mechanism does not change its authority.

@@ -73,7 +73,9 @@ Define operational rules where sharing, growth, or asynchronous lifetime needs t
 
 - **Publication:** recheck facts that depend on changing state, decide, and expose new state as one
   indivisible change. Name what observers cannot see half-applied, not just the primitive used.
-- **Locks:** hold only for atomic publication; no I/O or callbacks inside.
+- **Locks:** a lock covers one whole publication: rechecking the facts, deciding, and exposing the
+  new state. Do no I/O and call no callbacks while holding it, because either can block or re-enter
+  and stall every other waiter.
 - **Bounds:** every growing queue, retry sequence, or list needs a limit and behavior at that limit.
 - **Monotonic values:** check before incrementing; define behavior near the numeric limit.
 - **Background tasks:** name the owner responsible for stopping each task.
@@ -91,7 +93,7 @@ Tests and correctness arguments check enforcement; they do not replace it.
 - **Stale evidence:** tokens or handles whose established facts no longer hold at use.
 
 For retryable operations, check repeated execution and interruption after each consequential effect.
-Name how re-execution reconciles partial state and converges without duplicating completed effects.
+Explain how retries bring partial state to a consistent result without repeating completed effects.
 Also attack interruption and partial external effects between publications.
 A local atomic update cannot make an external side effect atomic; require idempotency,
 durable convergence, an outbox, or an explicit visible risk.

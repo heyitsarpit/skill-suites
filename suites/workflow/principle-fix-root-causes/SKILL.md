@@ -12,7 +12,8 @@ metadata:
 # Fix Root Causes
 
 When debugging, trace the problem to its demonstrated failure mechanism. For an authorized repair,
-fix that cause at its responsible owner or boundary.
+fix that cause where it lives: in the component that owns the failing state or transition, or at the
+boundary that should have enforced the requirement.
 
 **Why:** Symptom fixes accumulate. Each workaround makes the system harder to reason about, and
 the real bug remains. Root-cause fixes can cost more upfront but reduce total debugging work.
@@ -30,9 +31,9 @@ the real bug remains. Root-cause fixes can cost more upfront but reduce total de
   scope and record other affected paths, with their evidence, as follow-up work rather than silently
   expanding the task.
 - **When stuck, instrument.** Read the actual error and observe the relevant state; do not guess.
-- **When behavior changes across a restart (it worked before, fails after), suspect persistent state
-  before code:** configuration, caches, lock files, serialized values. Never delete the user's state
-  or treat a reset alone as proof of the cause.
+- **When something fails after a restart, suspect persistent state before code:** configuration,
+  caches, lock files, serialized values. Never delete the user's state or treat a reset alone as
+  proof of the cause.
 
 ## Question the premise
 
@@ -57,9 +58,9 @@ per-worker census for uneven load or failures.
 
 ## Record and verify
 
-Check a demonstrated cause that matters against the Plan, Spec, or Task commitments it touches, and
-keep the reproduction and causal evidence in the Task. Report the reproduction, demonstrated cause,
-affected guarantee, and proposed repair. Use regression evidence that meets `policy-testing`. For a
-missing guarantee, propose the property that prevents the failure family and who would enforce it;
-proposing it does not establish an agreed contract. Preserve the causal evidence and its limits even
-when the repair needs no Spec change.
+Check whether the demonstrated cause violates a Plan decision, Spec guarantee, or Task commitment,
+and keep the reproduction and causal evidence in the Task. Report the reproduction, demonstrated
+cause, affected guarantee, and proposed repair. Use regression evidence that meets `policy-testing`.
+For a missing guarantee, propose the property that prevents the failure family and who would enforce
+it; proposing it does not establish an agreed contract. Preserve the causal evidence and its limits
+even when the repair needs no Spec change.

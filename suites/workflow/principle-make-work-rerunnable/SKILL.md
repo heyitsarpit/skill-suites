@@ -16,21 +16,24 @@ When tooling makes non-trivial work checkable or repeatable, build the tool that
 of doing it by hand. Reuse an adequate existing tool before adding one.
 
 **Why:** Codemods, generators, and scripts repeat work consistently and rerun cheaply. Reviewers can
-inspect and rerun each tool. Hand-done changes can only be re-verified by redoing them. A
-deterministic script turns "trust me" into "run this."
+inspect and rerun each tool. A script preserves the transformation itself, so a reviewer can inspect
+it and repeat it instead of trusting a description. A deterministic script turns "trust me" into
+"run this."
 
 **Pattern:**
 
 - Do the first unit by hand to learn the recipe, then build the tool. Prove it by running it on that
-  unit's original input and diffing the result against your hand-done version; then run it again on
-  its own output to show a rerun is safe.
+  unit's original input and diffing the result against your hand-done version; then show a rerun is
+  safe: run a tool that rewrites its input again on its own output and confirm nothing changes, and
+  run an analysis or check twice on the same input and confirm the results match.
 - Use a codemod or script for edits, a generator for repetitive files, a dump you can query (for
   example JSON or SQLite) for analysis, or a rerunnable check for verification. Define scope and the
   expected result first.
 - If a deterministic tool can process every unit in one pass, use it instead of delegating that
   recipe by hand.
 - When delegating, put the recipe, verification contract, and do-not-touch boundaries in one
-  procedure all workers can read, and do not let workers edit that procedure.
+  procedure all workers can read, and keep it outside every worker's write scope so none of them can
+  edit it.
 - Return the tool or shared procedure, how to run it, and the evidence it produces. Keep the tool or
   procedure with the work when later agents or reviewers need it.
 

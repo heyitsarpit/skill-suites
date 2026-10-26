@@ -23,15 +23,16 @@ change persistent formats, APIs, or ownership after code depends on them.
 
 - **Make it a contract.** A performance-sensitive outcome names its workload (input sizes,
   frequency, concurrency, environment) and its budget as a measurable limit, for example "p95
-  latency under 50 ms at 200 concurrent requests on 100k notes". Record it as a Plan Verification
-  target or a Spec invariant, not as a vague goal.
+  latency under 50 ms for note search, at 200 concurrent requests averaging 20 per second each, on
+  100k notes, on the production instance type". Record it as a Plan Verification target or a Spec
+  invariant, not as a vague goal.
 - **Reduce work first.** Remove, reuse, restrict, or filter work before accelerating what remains.
 - **Predictions are hypotheses.** A cost estimated from reading code or from a cost model stays a
   prediction until a measurement confirms it. Plan the measurement that will confirm it.
 - **Faster must not change behavior.** Preserve outputs, ordering, failures, precision,
   durability, and resource limits.
-- **Decide costly-to-reverse things early.** Review persistent formats, public APIs, and
-  deployment constraints while choosing the shape.
+- **Decide costly-to-reverse things early.** Before committing to a design, review its persistent
+  formats, public APIs, and deployment constraints.
 
 ## Where it applies
 

@@ -51,10 +51,11 @@ replaces them.
 | Coordinator | Dispatches, tracks, routes results, advances on verdicts | Do the substantive work it routes |
 
 Use a coordinator only when work fans out. One agent may hold compatible roles; say so. A
-coordinator may do specialist work itself when it applies that method directly.
-A required independent check runs in a fresh context and never by the author.
-Self-checks do not satisfy a required independent check. If independence is lost, report it and
-keep that check open.
+coordinator may do specialist work itself when no worker holds it. To take over work already
+assigned, first cancel or stop that worker, then record the reassignment, so two agents never own
+the same write scope. A required independent check runs in a fresh context and never by the author.
+Self-checks do not satisfy a required independent check. If independence is lost, report it and keep
+that check open.
 
 ## Keep write scopes separate
 
@@ -77,7 +78,7 @@ overrides from the user. When nothing is recorded, inherit the current model.
   and unresolved work.
 
 - Ask once for missing evidence. If it is still missing, record the gap in the owning Task.
-- Combined work needs a check on the combined result.
+- After integrating the workers' changes, run the checks on the integrated version.
 - Elapsed time alone does not prove a stall. Compare activity with expected progress.
   Cancel or isolate a stalled attempt before giving its write scope to a replacement.
 - After a restart, recover records and actual worker state before dispatching.

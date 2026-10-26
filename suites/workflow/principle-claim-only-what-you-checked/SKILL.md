@@ -26,9 +26,9 @@ the evidence stops. Never let a plan, a design, or a passing proxy stand in for 
   behaves. To claim behavior, exercise the behavior.
 - **Tie evidence to a snapshot.** Name the revision, the conditions, and the inputs it covers.
   A changed patch, base commit, dependency, or environment invalidates the affected evidence.
-- **Coverage limits the claim, not the target.** A passing slice (one part of the work) proves that
-  part. One successful case proves only that case. Do not weaken the agreed requirement to fit the
-  evidence.
+- **Coverage limits the claim, not the target.** Checks on part of the work support claims about
+  that part. One successful case proves only that case. Do not weaken the agreed requirement to fit
+  the evidence.
 - **Keep every gap visible.** Failed, blocked, skipped, pending, and unrun checks stay open.
 
 - **Separate facts from hypotheses.** Label predictions, inferences, and unmeasured estimates as
