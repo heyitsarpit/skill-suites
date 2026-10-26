@@ -3,7 +3,7 @@ name: setup-workflow
 description: >-
   Configure this project's installed Workflow suite: record the workflow CLI, lint, and formatter
   commands, confirm model preferences, and write the ambient principles block into AGENTS.md or
-  CLAUDE.md. Also the place other packages read those settings from. Use for initial setup or
+  CLAUDE.md. Other packages read the project's tool and model settings from here. Use for initial setup or
   configuration changes.
 metadata:
   kind: procedure
@@ -47,10 +47,11 @@ Do not audit every installed package or search neighboring projects for missing 
 ## 3. Check both harnesses see the suite
 
 Look for the `workflow` router's `SKILL.md` under both `.agents/skills/` (Codex) and
-`.claude/skills/` (Claude Code) in the project. A harness without it runs every session without the
-suite, and nothing warns anyone. If one is missing, say which, and offer the install command for
-that agent: `npx skills@1.7.2 add <suite source> --skill '*' --agent claude-code` (or `codex`).
-Install only with the user's approval.
+`.claude/skills/` (Claude Code) in the project. A harness without it loads none of the suite, and
+nothing warns anyone. If one is missing, say which, and offer the install command for that agent:
+`npx skills@1.7.2 add <suite source> --skill '*' --agent claude-code` (or `codex`), where the source
+is the path or URL the suite was installed from (see its README). Install only with the user's
+approval.
 
 ## 4. Record project tools
 
@@ -60,9 +61,9 @@ scope, and whether it writes files or only checks. Leave missing tools unconfigu
 Install only requested tooling. Setup does not start application implementation.
 
 Find the workflow CLI through PATH or project instructions. If found, run `--help` and record its
-invocation in `tools.md`. Query records only when project workflow records exist; run global
-validation on them. Rebuild a stale index with the CLI, then recheck; return other diagnostics.
-Report missing tools; do not expand setup into an unrelated investigation.
+invocation in `tools.md`. If the project already has workflow records, run `workflow check` on them.
+If it reports a stale or missing Spec index, run `workflow index` and check again; return any other
+diagnostics as they are. Report missing tools; do not expand setup into an unrelated investigation.
 
 ## 5. Confirm model preferences
 

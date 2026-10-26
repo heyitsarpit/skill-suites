@@ -25,10 +25,10 @@ One-offs are not lessons.
 ## 1. Gather the evidence
 
 Use the supplied session identity, transcript, or digest, and verify that identity. For direct
-invocation, use the active session. Read through the available history interface or the supplied
-location. Do not search unrelated projects' chats. If the transcript is unavailable, use a tight
-digest of decisions, corrections, tool evidence, and source locations. Mark missing evidence; do
-not reconstruct tool use from memory.
+invocation, use the current session, as the harness's history interface exposes it. Read through the
+available history interface or the supplied location. Do not search unrelated projects' chats. If
+the transcript is unavailable, use a tight digest of decisions, corrections, tool evidence, and
+source locations. Mark missing evidence; do not reconstruct tool use from memory.
 
 For the preferences lens, also read the user's history in the active workspace: since the last edit
 of their preferences when updating, otherwise the last two weeks, unless the user names another
@@ -59,8 +59,8 @@ For each substantive lesson, read the evidence, attempted approach, and correcti
 1. **Name the gap.** State the mistaken assumption or missing relationship that led to the failure.
    Check existing guidance: was understanding missing, or was a clear instruction not followed?
    If the guidance was sufficient, explain the application failure instead of adding a rule.
-2. **Build the mental model.** Explain how the parts relate and why the old approach failed. State
-   what the model changes about the next decision, with its conditions and exceptions. Test it
+2. **Explain the misunderstanding.** Explain how the parts relate and why the old approach failed.
+   State what the model changes about the next decision, with its conditions and exceptions. Test it
    against the original failure and a different case; expose unsupported generalizations.
 3. **State the proposal.** Make the prescription explicit, simple, and short. Name its owner and
    trigger. For a procedure, name its inputs, permitted writes, output locations, actions, and
@@ -86,10 +86,10 @@ independent occurrences in at least two conversations. Never promote an isolated
 standing rule. Ask one round about unresolved or contradictory preferences, reusing answers already
 given, and confirm inferred ones before adding them. Do not copy another person's preferences.
 
-Give one synthesizer [synthesizer.md](references/synthesizer.md), the full reviewer outputs, the
-derived proposals, and read access to spot-check citations and target packages. It returns
-Accepted, Rejected, and Backlog. Move an Accepted item to Backlog when a check would enforce it
-more reliably than prose. Project findings in Backlog name the affected record and the open
+Then start one synthesizer with [synthesizer.md](references/synthesizer.md). Fill in all four
+reviewer outputs (write "not run" for a lens you skipped), add the derived proposals, and give it
+read access so it can spot-check citations and target packages. It returns
+Accepted, Rejected, and Backlog.  Project findings in Backlog name the affected record and the open
 implication; they are not written to that record automatically.
 
 ## 5. Apply approved changes

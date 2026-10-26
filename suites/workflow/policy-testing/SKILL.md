@@ -12,16 +12,18 @@ metadata:
 
 # Testing Policy
 
-Tests in this project check behavior that a consumer can observe, through the same public
-interface real callers use. They do not check how the code happens to be built inside. That is
-why there are no unit tests here: a test tied to internals breaks on every refactor, protects
-nothing a user would notice, and costs upkeep forever. Do not add unit tests, and do not relabel a
-check of an implementation detail as a behavior test.
+Tests in this project check behavior that a consumer can observe, through the same public interface
+real callers use. They do not check implementation details: private functions, internal structure,
+or how the code is wired together. Tests tied to those details break during refactors without
+catching anything a user would notice, and they cost upkeep. So do not add unit tests in that sense,
+and do not relabel an isolated check of an implementation detail as a behavior test. A test of a
+public, consumer-facing function, with expectations derived independently of its code, is a behavior
+test and is fine.
 
-What to test, and what evidence counts, comes from `principle-design-for-verification`. When a
-test exposes a gap in the contract or an expectation that conflicts with one, do not quietly
-change the test: cite the commitment you expected, report the failure with its reproduction, and
-reconcile the intended behavior against the recorded commitments first (`policy-records`). A
+What to test, and what evidence counts, comes from `principle-design-for-verification`. When a test
+exposes a consequential gap in the contract or an expectation that conflicts with one, do not
+quietly change the test: cite the commitment you expected, report the failure with its reproduction,
+and reconcile the intended behavior against the recorded commitments first (`policy-records`). A
 failing test on its own never creates a new guarantee.
 
 ## Choose the boundary

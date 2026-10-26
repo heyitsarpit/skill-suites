@@ -52,17 +52,19 @@ outcome; never ask them to choose a playbook.
 A route lists the playbooks for one piece of work, from first step to shipped, so the whole cycle
 is visible. Before a Plan exists, recommend in chat only; there is nothing to track yet.
 `playbook-plan` creates the route file when the Plan is approved, from
-[the route template](references/route-template.md).
+[the route template](references/route-template.md). If an approved Plan exists without a route,
+create the route yourself from the same template, marking Plan done.
 
-On "what's next?": read the route and the records it links. Tick steps whose records show them
-done, add steps that new findings require (for example a performance pass once budgets exist),
-and recommend the next one. Edit only the route file.
+On "what's next?": read the route and the records it links. Tick a step only when its linked records
+show it done (if records are missing or disagree, leave it open and say why), add steps that new
+findings require (for example a performance pass once budgets exist), and recommend the next one.
+Edit only the route file.
 
-## 4. Stay in your lane
+## 4. Return and stop
 
-Each playbook stops at its own endpoint. Finishing one does not authorize the next; recommend it
-and let the user start it (`policy-authority`). A request that names several steps covers those
-steps; do not ask again for each.
+Return the recommendation, any route changes, and the next ready-to-paste instruction, then stop.
+Each playbook stops at its own endpoint, and the user starts the next one (`policy-authority`). A
+request that names several steps covers those steps; do not ask again for each.
 
 On "stop", "hold", or "pause", tell any running playbook to stop and leave a checkpoint.
 After a pause or a new session, recommend `playbook-understand` to catch up before resuming.

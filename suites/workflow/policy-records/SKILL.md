@@ -69,9 +69,15 @@ or `explorations/` folder. They have no authority on their own.
 ## Proposals and settled intent
 
 When coding, review, or exploration leads an agent to propose a material change to recorded intent,
-prefix the affected prose with `agent-proposed:`. Use it for Spec guarantees, especially
-invariants, and for the rarer changes to Plan direction or decisions. Routine Spec details and
-Tasks need no marker.
+prefix the affected prose with `agent-proposed:`. Use it for Spec guarantees, especially invariants,
+and for the rarer changes to Plan direction or decisions. Routine Spec details that elaborate an
+accepted guarantee, and ordinary Task edits, need no marker; a new guarantee or a changed acceptance
+criterion does. For example:
+
+```text
+    I4 agent-proposed: A cancelled request never publishes a partial result. [@R3]
+```
+
 
 - The marker separates agent proposals from the user's decisions at a glance.
 - Provisional work may continue within agreed intent without review.
@@ -92,8 +98,8 @@ direct explanations do not need recording merely because they occurred.
    mechanism, or changed decision. Separate facts, hypotheses, proposals, and agreed changes.
    Surface conflicts; objective-level choices stay with the user.
 3. **Route each change to its owner.** Use the table above, preserve stable IDs, and reference
-   commitments rather than copying them. The procedure that owns the record reconciles findings.
-   Serialize writes to the same shared artifact.
+   commitments rather than copying them. Reconcile findings within your assigned record scope. If
+   several agents must edit the same record, have them write one at a time.
 4. **Keep the useful remainder.** Record only material reasoning, evidence and its limits, or open
    work that belongs in that record. Preserve reasons for reversals and invalidate affected
    evidence. Do not repeat the conversation, routine steps, or another record's contents.

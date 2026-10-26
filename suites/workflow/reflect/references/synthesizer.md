@@ -21,7 +21,14 @@ Reviewer outputs:
 
 <DIVERGENT_OUTPUT>
 
+<PREFERENCES_OUTPUT, or "not run">
+
 Apply each criterion to every finding:
+
+- Preferences: a finding from the preferences lens is about the user, not a skill. Accept it only
+  if it is explicit, or inferred from at least two independent conversations; route it to the
+  ambient block in AGENTS.md or CLAUDE.md, not to a skill edit. Durability and specificity still
+  apply; the invoked-skill tests below do not.
 
 - Record ownership: project facts, causal evidence, and contract gaps go to Backlog with their
   affected record and proposed handoff, not Accepted skill edits. Reusable workflow lessons still
