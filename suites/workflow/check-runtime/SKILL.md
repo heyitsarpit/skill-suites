@@ -16,9 +16,9 @@ metadata:
 
 # Check Runtime
 
-Tests and builds tell you code compiles and units behave. This skill checks the thing a user
-actually touches: you run the real interface, assert the result, and report only what the run
-proved. Reuse the project's existing checks and recipes where you can. Do not create Plans,
+Use this to verify behavior through the real UI, CLI, service, or library interface: you run the
+interface a user actually touches, assert the result, and report only what the run proved. A
+*recipe* is the documented way to run a check; a *driver* is the script or harness that runs it. Reuse the project's existing checks and recipes where you can. Do not create Plans,
 Specs, Tasks, or skills just to run a check.
 
 ## Steps
@@ -26,7 +26,7 @@ Specs, Tasks, or skills just to run a check.
 1. **Decide what you will cover.** Read the request, the Task's acceptance, the relevant Plan
    Verification targets, and the Spec's Requirements and Invariants, and derive your checks from
    those, not from whatever tests happen to exist. Read the project's run docs, setup commands,
-   and recipes, and note the actual input files you will use. List the entry points, the actions,
+   and recipes, and record the actual paths of the input files you will use. List the entry points, the actions,
    the expected results, and the prerequisites. Keep ordinary checks to the affected behavior and
    declare any broader audit explicitly. For an audit, also read the feature index and the relevant
    source to find missing or stale recipes; a whole-index audit covers every indexed feature, and a
@@ -36,15 +36,16 @@ Specs, Tasks, or skills just to run a check.
    captured evidence. Run the documented setup against test resources you own, and confirm what
    each path needs: the right instance, build, environment, authentication, migrations, and seed
    data. Do not drive a path until its setup is verified. To check a fresh-setup claim, start from
-   empty storage you own and run the whole journey. Anything provided by a stand-in rather than the
-   real target stays unverified until exercised on the target. Leave the user's own session alone,
+   empty storage you own and run the whole journey. List any setup a stand-in provided instead of
+   the real target; a stand-in proves nothing about the target, so that setup stays unverified
+   until you run it there. Leave the user's own session alone,
    and mark paths with missing prerequisites as blocked.
 
 3. **Drive and assert.** Run each path with exact commands or stable handles, and compare what you
    observe, including side effects, with what you expected. Read state back to prove it persisted.
    Save the actions and the resulting state in your evidence directory, and note anything a dry-run
-   mode skips. Mark a path passed only after its assertions succeed, and only claim the coverage you
-   actually ran. Never swap a blocked path for an easier journey.
+   mode skips. Mark a path passed only after its assertions succeed. Before claiming a pass, compare
+   what you covered with the target scope, and keep any partial coverage explicit. Never swap a blocked path for an easier journey.
 
 4. **Classify what went wrong, then rerun.**
 
@@ -55,12 +56,14 @@ Specs, Tasks, or skills just to run a check.
    | The product breaks its contract | Report the failure with evidence for repair |
    | A prerequisite is missing | Report blocked, naming what is missing |
 
-   Keep the intended expectations as they are. Edit only the recipes and drivers in your declared
+   Never loosen an expectation to match what you observed; only an agreed change to the intended
+   behavior justifies new expectations. Edit only the recipes and drivers in your declared
    scope. When a defect slipped past existing checks, strengthen those checks within your repair
    scope. Update changed recipe links in a Plan through `to-plan` when that is in scope, and report
    the rest. After a failed run, recheck which instance you hit and its prerequisites. Rerun every
    changed recipe and helper on the final revision; editing a recipe proves nothing on its own.
-   Build a reusable tool when one is missing and it would make the check rerunnable.
+   When a reusable driver or tool is missing and building it is within your scope, build it so
+   the check can be rerun.
 
 5. **Clean up and report.** Keep useful evidence in `workflow/reference/` or the project's existing
    evidence location, and remove only the processes, temporary state, and scaffolding you created,

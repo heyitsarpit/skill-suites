@@ -1,9 +1,10 @@
 ---
 name: check-benchmark
 description: >-
-  Vet a performance measurement before reporting or acting on it: limiter, tuning, physical
-  limits, errors, repeatability, relevance, and completed work. Use for benchmark comparisons
-  and measured speedup or regression claims.
+  Check whether a performance number supports the claim before you report it or choose an option
+  based on it: what limits it, whether both sides were tuned, whether it breaks physical limits,
+  errors, repeatability, relevance, and whether the work really ran. Use for benchmark comparisons
+  and claims of speedups or regressions.
 metadata:
   kind: procedure
   applies:
@@ -31,14 +32,15 @@ it is one run. Skip the rest unless it looks wrong. A choice between options is 
 
 ## The questions
 
-1. **Why not double?** Name the limiter. Profile in a separate run you do not report as timing:
+1. **Why not double?** Ask why the number is not twice as good, and name the limiter. Profile in a separate run you do not report as timing:
    profilers and tracers slow the work down. Use available CPU, I/O, allocation, or runtime tools
    and map the hot spot to source. Watch the load generator too. If it saturates first, you measured
    the load generator. If a change did not move the number, find the limiter before calling the
    change useless.
 2. **Was it tuned?** Run every side the way production runs it: release builds, flags, environment,
-   batching, transactions, connection pools, warm or cold caches, versions, and data. If one side
-   runs on defaults, you compared configurations, not implementations. A limiter that is a setting,
+   batching, transactions, connection pools, warm or cold caches, versions, and data. Defaults are
+   fine when production really runs on them; but if one side runs on defaults that production would
+   tune, you compared configurations, not implementations. A limiter that is a setting,
    such as a commit per row, a debug build, or a missing index, means that side is untuned.
    Tune it and measure again before choosing what to adopt. If you cannot tune it, do not pick a
    winner from that run; narrowing the claim to today's settings does not settle an adoption choice.
@@ -71,7 +73,7 @@ it is one run. Skip the rest unless it looks wrong. A choice between options is 
 - Give the number with its unit, run count, range, and limiter: "p50 41 ms → 33 ms, median of seven
   runs per side, range 32–35 ms after, bound by JSON parsing on one core."
 - Call the comparison inconclusive when you claim a difference but cannot name the limiter,
-  a side ran untuned, or questions 4 and 7 could not be checked. Name the gap.
+  a side ran untuned, or either question 4 or question 7 could not be checked. Name the gap.
 - Tie evidence to code and harness revisions, workload, build, environment, and commands.
   A benchmark audit does not authorize commits, a dependency choice, or a changed performance goal.
 

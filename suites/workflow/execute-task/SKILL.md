@@ -19,23 +19,26 @@ metadata:
 # Execute Task
 
 This skill takes a ready Task and turns it into working, mergeable code: implemented, tested,
-linted, and recorded. You check your own work as you go, but you do not sign it off; independent
-acceptance is a separate step through `check-task`.
+linted, and recorded. You check your own work as you go, but your checks are not the Task's
+acceptance: when the Task requires independent acceptance, that is a separate step through
+`check-task`.
 
 ## Before you start
 
 Find the Task the request refers to and read what it promises: its acceptance, the Plan
 Verification targets behind it, and the Spec Requirements and Invariants it must keep. Then check
 that it is really ready. Its blockers are done, and the actual Git base and uncommitted changes
-match what the Task assumes. A Task that matches by name is not ready if its prerequisites are
-missing or someone else's work is in the way. Report blockers and conflicting state instead of
-working around them, and leave unrelated work alone.
+match what the Task assumes. Resolve the prerequisites you are authorized to resolve, and account
+for existing uncommitted work before you start. A Task that matches by name is not ready if a
+prerequisite is still missing or other uncommitted changes touch the same files. Report blockers
+and conflicting state you cannot resolve instead of working around them, and leave unrelated work
+alone.
 
 If no Task matches, say what is missing; never pick up a different ready Task instead. Use
 `change-impact` when boundaries or pivotal facts are unclear.
 
-For a small change with unchanged contracts and settled assumptions, reuse the existing design and
-start. Otherwise raise behavioral gaps before touching the affected code, and never quietly change
+For a low-impact change with unchanged contracts and settled assumptions, reuse the existing
+design and start. Otherwise raise behavioral gaps before touching the affected code, and never quietly change
 an agreed guarantee. Use `to-design` when the implementation shape needs deciding. Take conflicts
 about the objective to the user, and carry on with the parts they do not affect.
 
@@ -44,29 +47,33 @@ about the objective to the user, and carry on with the parts they do not affect.
 1. **Build in small, complete slices.** Get a narrow path working end to end early, and check it
    against the acceptance before you widen it. Work against the Task, the current contracts, any
    reproduction or cause findings, the allowed write paths, and the exact base. Update the code that
-   consumes your change, within scope. One person owns each shared file or Git operation.
+   consumes your change, within scope. When several agents work at once, one of them owns each shared
+file, record, or Git operation, so writes never collide.
 
 2. **For a behavior-preserving refactor,** capture a baseline of current behavior first, or reuse
    one, and check it after each move. Type checks alone do not prove behavior was kept.
 
 3. **For an internal API replacement,** list every caller, migrate them all, and remove the old
    path inside the migration's boundary. Keep external compatibility. A temporary adapter needs a
-   condition for its removal, and that cleanup belongs in the acceptance. Say which intermediate
-   failures are expected, and require the final static and runtime checks to pass at the boundary.
+   condition for its removal, and that cleanup belongs in the acceptance. Declare which intermediate
+   failures are permitted while callers migrate, so they are not mistaken for regressions, and
+   require the final static and runtime checks to pass once the migration is complete.
 
 4. **For a repair,** fix the demonstrated cause where it lives. Use `diagnose` only when the cause
    is still unknown, and reuse a reproduction that already exists. If two fixes built on the same
    assumption have failed, question the assumption before trying a third.
 
-5. **Write the missing tests.** Assigned tests at public boundaries that do not exist yet are part
-   of the work. Run the assigned checks on the final code. A successful build does not prove the
+5. **Write the missing tests.** Assigned repeatable tests at public boundaries that do not exist
+   yet are part of the work. Run the assigned checks on the final code. A successful build does not prove the
    behavior.
 
 6. **Lint and format.** Read the configured commands from `setup-workflow`'s tools record. Run the
-   formatter (if it only checks, apply the formatting it asks for and read the diff), then lint,
+   formatter (if the configured command only checks, run the formatter's write mode or apply the
+   changes it reports, then read the diff), then lint,
    and fix every error and warning within your write scope. Run both again after repairs. Passing
    means the formatter succeeds and lint shows zero errors and zero warnings; read the output, not
-   just the exit code. Never suppress a diagnostic or weaken a rule. Report failures outside your
+   just the exit code. Never suppress a diagnostic or weaken a rule; a hidden warning becomes the
+   next regression. Report failures outside your
    scope. If no commands are recorded, report lint and formatting as blocked.
 
 7. **Repair what the checks find.** When acceptance checking returns findings, fix product defects
@@ -77,7 +84,8 @@ about the objective to the user, and carry on with the parts they do not affect.
    from the final code.
 
 8. **Record it.** Put findings, the revision, commands, conditions, verdicts, and status in the
-   Task's supported fields. If a Plan's verification procedure changed, update it through `to-plan`
+   Task's supported fields. If a Plan procedure your change affects is now out of date, update it
+   through `to-plan`
    when it is within your scope; otherwise report the edit needed and where. For each changed
    record, run `workflow format PATH --write` with its real path, then `workflow check`, and read
    the diff.
@@ -90,5 +98,5 @@ acceptance, review, or integration it names. Until then, completion stays pendin
 The patch and its revision, the commands you ran and their results, the conditions, the
 acceptance you checked, where the records are, the defects found, and anything blocked or not run.
 Keep going through repairs, review, integration, and verification within the authorized scope
-without asking each time. Stop when the work is complete, a limit is reached, the user says hold,
-or a real decision needs the user.
+without asking each time. Stop when the work is complete, the assignment's time or attempt budget
+runs out, the user says hold, or a real decision needs the user.
