@@ -8,6 +8,7 @@ metadata:
   kind: procedure
   applies:
     - policy-writing
+    - policy-records
 ---
 
 Use `policy-writing` before drafting or revising prose.
