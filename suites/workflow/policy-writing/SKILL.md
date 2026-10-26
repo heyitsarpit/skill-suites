@@ -75,8 +75,9 @@ it is gone when the session ends.
 - Use a table to compare short values across the same few attributes. Keep it to about four
   columns, with cells of a few words.
 - When any cell needs a sentence, use a list or headed sections instead.
-- Keep each table row within 100 characters where possible. A row that cannot fit is a sign the
-  content wants to be a list.
+- Table rows are exempt from the 100-character line limit: a row cannot wrap without breaking
+  the table. The exemption is not a license for long cells; if a row only fits by holding
+  sentences, the content wants to be a list.
 
 ## Use precise language
 
@@ -129,7 +130,8 @@ after:
 
 ## Check the draft
 
-- Keep authored Markdown source lines at most 100 characters, including indentation.
+- Keep authored Markdown source lines at most 100 characters, including indentation. Table rows
+  are the one exception.
 - Preserve literal code, URLs, identifiers, and quotations when wrapping would alter them.
 - Preserve meaning when splitting sentences. Exempt literal code and quotations from word limits.
 - Check that pronouns, conditions, and obligations have one clear interpretation.
