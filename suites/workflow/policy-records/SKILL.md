@@ -70,7 +70,8 @@ or `explorations/` folder. They have no authority on their own.
 
 When coding, review, or exploration leads an agent to propose a material change to recorded intent,
 prefix the affected prose with `agent-proposed:`. Use it for Spec guarantees, especially
-invariants, and for changes to Plan decisions. Routine Spec details and Tasks need no marker.
+invariants, and for the rarer changes to Plan direction or decisions. Routine Spec details and
+Tasks need no marker.
 
 - The marker separates agent proposals from the user's decisions at a glance.
 - Provisional work may continue within agreed intent without review.

@@ -44,7 +44,15 @@ scripts, and existing model and lint settings. Stay within the repository unless
 an external path. Record the absolute root; confirm the working directory before any writes.
 Do not audit every installed package or search neighboring projects for missing tools.
 
-## 3. Record project tools
+## 3. Check both harnesses see the suite
+
+Look for the `workflow` router's `SKILL.md` under both `.agents/skills/` (Codex) and
+`.claude/skills/` (Claude Code) in the project. A harness without it runs every session without the
+suite, and nothing warns anyone. If one is missing, say which, and offer the install command for
+that agent: `npx skills@1.7.2 add <suite source> --skill '*' --agent claude-code` (or `codex`).
+Install only with the user's approval.
+
+## 4. Record project tools
 
 Recommend lint and formatter commands from project scripts or the chosen stack; let the user
 confirm. Infer the file scope. In `tools.md`, record each command, its working directory, file
@@ -56,21 +64,21 @@ invocation in `tools.md`. Query records only when project workflow records exist
 validation on them. Rebuild a stale index with the CLI, then recheck; return other diagnostics.
 Report missing tools; do not expand setup into an unrelated investigation.
 
-## 4. Confirm model preferences
+## 5. Confirm model preferences
 
 Show the current entries in `agents.md`. The default is to inherit the current model. Offer
 different models or reasoning effort when the user wants a change, and show only changed entries.
 Check each distinct model and effort choice once against the options the session advertises; ask
 about unavailable ones instead of searching the filesystem. Keep the current session's own model.
 
-## 5. Write the ambient block
+## 6. Write the ambient block
 
 Show the user the block in `ambient.md`. With their approval, add it to the project's AGENTS.md
 (Codex) and CLAUDE.md (Claude Code), creating the file only if the user agrees. Replace an
 existing block between its markers instead of adding a second one. Preserve everything else in the
 file.
 
-## 6. Return and stop
+## 7. Return and stop
 
 Return changed settings, configuration locations, available commands, and missing prerequisites.
 Name one next action, usually running `workflow`, then stop. Setup does not select a task or

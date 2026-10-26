@@ -58,8 +58,8 @@ The **frontier** contains decisions whose prerequisites are settled. Work it in 
    or finalize decisions the user has not made. Unsettled choices stay as Plan questions.
 6. Use `to-plan` to record each settled answer as an ADR decision: the choice, why it wins, its
    consequences, and the rejected alternatives the discussion surfaced. Never record the round,
-   the speaker, or "User answer"; record the reason. Then recompute the frontier from answers,
-   findings, and the updated Plan.
+   the speaker, or "User answer"; record the reason. Record material findings too, before the next
+   dependent round. Then recompute the frontier from answers, findings, and the updated Plan.
 
 Format each round like this:
 
