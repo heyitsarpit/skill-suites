@@ -61,3 +61,16 @@ Return changed settings, configuration locations, available commands, and missin
 Name one next action, then stop. Setup does not select a task, launch workers, or generate a graph.
 Use [graph design](references/agent-graph.md) only for an explicit graph request or a complex
 program.
+
+## Merged from `workflow-configuration`
+
+Verbatim content of the archived `workflow-configuration` package. A later rewrite integrates it.
+
+## Workflow configuration
+
+Return the recorded settings needed for the current assignment. Keep this lookup read-only.
+Read [project tools](references/tools.md) for CLI, lint, and formatter commands.
+Read [agent preferences](references/agents.md) for role/model/effort assignments.
+Distinguish recorded settings from unconfigured prerequisites. Return only relevant entries.
+Report missing settings; recommend setup-workflow without starting setup or installing tooling.
+Project setup owns changes to these installed records.
