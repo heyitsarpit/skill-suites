@@ -88,7 +88,7 @@ Ask your agent:
 project copy. Run it again when those settings need to change, rather than before every Task.
 
 Names such as `agent:implementer` identify responsibilities, not models.
-Use the `workflow-configuration` skill for recorded models and reasoning effort. Only the
+Use `setup-workflow` for recorded models and reasoning effort. Only the
 roles needed by the current work should run.
 
 ### How to invoke a skill
@@ -172,7 +172,7 @@ artifact, or Task.
 
 | Skill          | Invoke when                        | Expected boundary                |
 |----------------|------------------------------------|----------------------------------|
-| `planning`     | Settle a goal or product choices.  | Plan for review.                 |
+| `interview`     | Settle a goal or product choices.  | Plan for review.                 |
 | `to-plan`      | Record settled understanding.      | Updated Plan.                    |
 | `to-task`      | Split agreed work into slices.     | Tasks and readiness.             |
 | `to-spec`      | Define module behavior.            | Behavioral contract and gaps.    |
@@ -181,19 +181,19 @@ artifact, or Task.
 Example: “Use to-plan to record the decisions we just agreed on. Preserve unrelated content.”
 Use planning to work out the answers; use to-plan to record them.
 
-For bounded assignments, `implement-task` owns the patch and self-checks; `check-task` owns
+For bounded assignments, `execute-task` owns the patch and self-checks; `check-task` owns
 acceptance checking; `check-spec` reviews the behavioral contract. `execute-task` composes
-implementation and acceptance. `workflow-configuration` returns recorded tools and model settings;
+implementation and acceptance. `setup-workflow` returns recorded tools and model settings;
 `setup-workflow` changes them.
 
 ### Understand existing work
 
 | Skill           | Invoke when                                                      |
 |-----------------|------------------------------------------------------------------|
-| `how`           | You want the mechanism, architecture, or runtime flow explained. |
-| `why`           | You want evidenced reasons for an existing decision.             |
-| `teach`         | You want a paced explanation of a subsystem or change.           |
-| `recall`        | You need to recover current context before resuming.             |
+| `explain-how`           | You want the mechanism, architecture, or runtime flow explained. |
+| `explain-why`           | You want evidenced reasons for an existing decision.             |
+| `explain-how`         | You want a paced explanation of a subsystem or change.           |
+| `catch-up`        | You need to recover current context before resuming.             |
 | `restate-goals` | You want a short understanding check before proceeding.          |
 
 Example: “Use why to explain this caching decision from code, records, and history. Read-only.”
@@ -205,9 +205,9 @@ Example: “Use why to explain this caching decision from code, records, and his
 | `change-impact`        | You need to locate a change, reuse existing code, or assess downstream risk. |
 | `diagnose`             | A failure or supplied trace needs causal investigation.                      |
 | `review`               | A diff needs independent findings against intent and contracts.              |
-| `runtime-verification` | You need evidence through the real CLI, UI, service, or library.             |
+| `check-runtime` | You need evidence through the real CLI, UI, service, or library.             |
 
-Example: “Use runtime-verification to check this flow. Report observations; do not repair it.”
+Example: “Use check-runtime to check this flow. Report observations; do not repair it.”
 
 Review judges a change. Runtime Verification exercises behavior. A diagnosis alone does not
 authorize repair, and a review alone does not authorize merging.
@@ -218,11 +218,11 @@ authorize repair, and a review alone does not authorize merging.
 |-----------------------|---------------------------------------------------------------------------------|
 | `to-design`           | A consequential algorithm, state owner, or boundary needs a proposal or review. |
 | `prototype`           | A bounded experiment can settle an uncertain technical or interaction choice.   |
-| `optimize-software`   | You need to find costs and make a bounded performance improvement.              |
+| `performance`   | You need to find costs and make a bounded performance improvement.              |
 | `hillclimb`           | You want repeated tuning toward an agreed measurable target and budget.         |
-| `benchmark-checklist` | You need to judge whether a performance comparison is trustworthy.              |
+| `check-benchmark` | You need to judge whether a performance comparison is trustworthy.              |
 
-Example: “Use optimize-software to investigate this slow operation. Propose changes before editing.”
+Example: “Use performance to investigate this slow operation. Propose changes before editing.”
 Design is optional when the existing shape is adequate. A proposed prototype should include its
 question, time estimate, and recommendation before you choose to build it.
 
@@ -230,7 +230,7 @@ question, time estimate, and recommendation before you choose to build it.
 
 | Skill          | Invoke when                                 | Avoid using it for     |
 |----------------|---------------------------------------------|------------------------|
-| `orchestrate`  | Coordinate prepared, independent work.      | Small Tasks.           |
+| `policy-delegation`  | Coordinate prepared, independent work.      | Small Tasks.           |
 | `arena`        | Compare and combine independent candidates. | Routine attempts.      |
 | `eval`         | Compare skill or prompt behavior in trials. | Code review.           |
 | `reflect`      | Propose lessons from meaningful work.       | Automatic skill edits. |
@@ -245,16 +245,16 @@ You can invoke these directly, but usually the relevant method loads them when n
 
 | Skill                    | Useful direct request                                                 |
 |--------------------------|-----------------------------------------------------------------------|
-| `code-correctness`       | Review states, ownership, failure handling, or algorithm correctness. |
-| `code-composition`       | Review module boundaries, protocols, or dependency contracts.         |
-| `design-for-performance` | Assess workloads, costs, and resource budgets.                        |
-| `derive-guidance`        | Derive a reusable mental model from a demonstrated lesson.            |
+| `policy-code-correctness`       | Review states, ownership, failure handling, or algorithm correctness. |
+| `policy-code-composition`       | Review module boundaries, protocols, or dependency contracts.         |
+| `performance` | Assess workloads, costs, and resource budgets.                        |
+| `reflect`        | Derive a reusable mental model from a demonstrated lesson.            |
 | `workflow-cli`           | Read or mechanically edit workflow records using supported syntax.    |
 
 Correctness and composition procedures address implementation design. They are not mandatory
 preplanning stages or extra sections to insert into behavioral Specs.
 
-`automate-me` captures explicit personal working preferences in a mode skill.
+`reflect` captures explicit personal working preferences in a mode skill.
 Despite its name, it does not mean “autonomously execute this project.”
 
 ## 5. Leave principles and policies in the background
@@ -264,11 +264,11 @@ Explicitly request one when you want that particular lens applied.
 
 | Guidance                                                  | What it contributes                      |
 |-----------------------------------------------------------|------------------------------------------|
-| `design-for-verification`, `testing-policy`               | Guarantees and meaningful checks.        |
-| `fix-root-causes`, `attack-the-premise`                   | Causal repair and premise reassessment.  |
-| `work-reduction`, `explain-the-number`, `build-the-lever` | Work, measurement, and tools.            |
-| `keep-intent-aligned`, `coordination-policy`              | Consistent commitments and bounded work. |
-| `writing`, `encode-lessons-in-structure`                  | Clear prose and durable enforcement.     |
+| `principle-design-for-verification`, `policy-testing`               | Guarantees and meaningful checks.        |
+| `principle-fix-root-causes`, `principle-fix-root-causes`                   | Causal repair and premise reassessment.  |
+| `performance`, `principle-explain-measurements`, `principle-make-work-rerunnable` | Work, measurement, and tools.            |
+| `policy-records`, `policy-delegation`              | Consistent commitments and bounded work. |
+| `policy-writing`, `principle-enforce-with-structure`                  | Clear prose and durable enforcement.     |
 
 A principle may change how the agent works without producing another file, meeting, or approval.
 Do not run the entire catalogue in sequence. Ask for the outcome and endpoint you need.

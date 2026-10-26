@@ -67,7 +67,7 @@ Use project-local installs: setup edits the installed suite for this repository.
 
 ## Update
 
-Save project-specific edits, including workflow-configuration records, before updating. Rerun the
+Save project-specific edits, including setup-workflow records, before updating. Rerun the
 install command to refresh the suite, then run setup and restore the confirmed project configuration.
 Do not combine an editable install with a plugin installation of the same suite.
 

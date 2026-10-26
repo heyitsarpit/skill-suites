@@ -8,14 +8,14 @@ metadata:
   kind: procedure
 ---
 
-Use the `writing` skill for drafting or revising prose.
+Use `policy-writing` for drafting or revising prose.
 
 # To Spec
 
 Create behavioral Invariants from Requirements and specify how to check them.
 The `to-design` skill may add implementation notes; preserve them without treating them as guarantees.
 Use [author guidance](references/spec-author.md) to read, create, or revise the owning Spec.
-Use the `check-spec` skill for contract completeness and coverage.
+Use `check-spec` for contract completeness and coverage.
 
 A bounded direct edit can use one author. Consequential proposals require independent checking.
 For an author-only assignment, return the Spec and checking needs; leave independent checking
@@ -30,7 +30,7 @@ Read agreed intent, existing Specs, relevant Plans and drafted Tasks, and suppli
 Identify observable inputs, outcomes, failures, side effects, and conditions.
 Reuse existing guarantees. Separate intended behavior from observations of current code.
 For missing facts, use
-change-impact (Use the `change-impact` skill) within the assigned scope.
+`change-impact` within the assigned scope.
 Return unresolved product choices to the user.
 For large behavioral changes, recommend whether user approval is needed before implementation.
 Consider compatibility, cross-module guarantees, and consequential new product commitments.
@@ -45,12 +45,11 @@ Express precise Invariants over domain state, ownership, identities, and lifetim
 Require private representations only when they are agreed constraints.
 Record one independently checkable obligation per entry; split clauses that can fail separately.
 The author records sourced Requirements, behavioral Invariants, and public-boundary checks. 
-Use the `design-for-verification` skill for observations and diagnostics.
-Use the `testing-policy` skill for test boundaries and independent expectations.
+Use `principle-design-for-verification` for observations and diagnostics.
+Use `policy-testing` for test boundaries and independent expectations.
 Keep provenance, open questions, and coverage needed to interpret the contract.
 State temporal, failure, concurrency, and resource guarantees as behavior when relevant.
-Do not prescribe internal types, algorithms, module layouts, composition flows, or realization. Use
-the `to-design` skill for optional implementation-design questions.
+Do not prescribe internal types, algorithms, module layouts, composition flows, or realization. Use `to-design` for optional implementation-design questions.
 They block contract work only when the required behavior itself cannot yet be settled.
 
 ## 3. Check and return

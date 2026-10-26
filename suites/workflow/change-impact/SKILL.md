@@ -13,7 +13,7 @@ metadata:
 Find where an engineering change belongs and what it could break, before it ships.
 Start from a request, tentative direction, or diff; a finished design is not required.
 
-Companion to how (Use the `how` skill) and why (Use the `why` skill). How
+Companion to `explain-how` and `explain-why`. How
 tells you what the code does.
 Why tells you why it's shaped that way. Change impact explores the affected code and consequences
 together. Reuse existing findings; use how or why only for missing facts affecting the assessment.
@@ -57,11 +57,11 @@ function you're worried about.
    Follow what a symbol search misses: the JSON an API returns, a DB column, a wire format, another
    language reading the same bytes, a feature flag, code three hops downstream.
 4. For each risk, state its likelihood and impact. Keep the risks you confirmed.
-   List the ones you checked and cleared separately. Same rules as `why`.
+   List the ones you checked and cleared separately. Same rules as `explain-why`.
    Cite a real `file:line`, a search that finds nothing is still an answer, and never make up a
    caller or an API.
 5. Prove the pivotal facts where existing code can establish them. Run a real check and show what
-   happened, applying testing-policy (Use the `testing-policy` skill). If the
+   happened, applying `policy-testing`. If the
    implementation or needed
    harness does not exist, state the obligation and required check; do not claim passing evidence.
    Revisit exploration when a risk changes scope or reuse. Scale checks to consequential claims.
@@ -78,8 +78,7 @@ function you're worried about.
   existing script or the harness work needed.
 
 Tie proof to its revision and conditions. Recheck when the implementation or those conditions
-change. When risks change recorded scope, constraints, or guarantees, apply keep-intent-aligned
-(Use the `keep-intent-aligned` skill): return affected references and proof
+change. When risks change recorded scope, constraints, or guarantees, apply `policy-records`: return affected references and proof
 obligations, with proposed Plan or Spec implications separate from Task evidence.
 A direct request returns the assessment without creating workflow artifacts.
 Recommend the next action; do not start another phase automatically.

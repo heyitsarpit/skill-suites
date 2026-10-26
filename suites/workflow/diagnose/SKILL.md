@@ -12,7 +12,7 @@ metadata:
 
 Reproduce the exact symptom or inspect the supplied capture. Test competing explanations.
 Return the demonstrated cause or the next observation needed to distinguish causes.
-Keep production code unchanged during diagnosis. Use the `design-for-verification` skill
+Keep production code unchanged during diagnosis. Use `principle-design-for-verification`
 for discriminating observations.
 
 For an artifact-only request, load [captured-artifact diagnosis](references/captured-artifacts.md).
@@ -39,14 +39,14 @@ A screenshot, build, or source explanation alone does not establish reproduction
 
 ## 3. Distinguish causes
 
-Use the `fix-root-causes` skill for causal judgment.
-Use runtime exploration (Use the `how` skill) for missing execution facts and local
-rationale sources (Use the `why` skill) for relevant history.
+Use `principle-fix-root-causes` for causal judgment.
+Use runtime exploration (`explain-how`) for missing execution facts and local
+rationale sources (`explain-why`) for relevant history.
 Reuse supplied findings instead of repeating settled investigations.
 
-For performance failures, apply design-for-performance (Use the `design-for-performance` skill) to
+For performance failures, apply `performance` to
 workload costs and waiting; verify measured comparisons through
-benchmark-checklist (Use the `benchmark-checklist` skill).
+`check-benchmark`.
 
 For artifact-only diagnosis, use capture queries; propose live probes without running them.
 List plausible causes and an observation that would distinguish them.
@@ -56,7 +56,7 @@ Record the actual result, evidence location, and which hypotheses it supports or
 Trace the symptom to the responsible owner, transition, or boundary; separate mechanism from
 speculation.
 If attempts repeat a failed premise, use
-attack-the-premise (Use the `attack-the-premise` skill). Stop at a demonstrated cause or
+`principle-fix-root-causes`. Stop at a demonstrated cause or
 the investigation budget; an inconclusive probe is not confirmation.
 
 ## 4. Return the finding
@@ -69,6 +69,6 @@ run that check.
 Report material setup differences; do not treat an unrelated passing check as proof.
 Clean up only owned processes, instrumentation, and test state; preserve useful evidence.
 
-For material findings, apply keep-intent-aligned (Use the `keep-intent-aligned` skill).
+For material findings, apply `policy-records`.
 Report repair evidence and contract gaps with a recommended next action.
 For a standalone diagnosis, return findings only; objective conflicts remain with the human.

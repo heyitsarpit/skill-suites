@@ -21,10 +21,9 @@ Identify the implementation decision to resolve. Reuse adequate existing design.
 Architecturally significant decisions concern structure, dependencies, interfaces, or enforcement
 whose alternatives materially affect outcomes, failure behavior, ordering, ownership, compatibility,
 or resource guarantees.
-Use this term to prioritize design exploration, not to exclude behavioral obligations. Use the
-`change-impact` skill when boundaries or pivotal facts are unclear.
+Use this term to prioritize design exploration, not to exclude behavioral obligations. Use `change-impact` when boundaries or pivotal facts are unclear.
 Surface missing behavioral decisions.
-Use the `to-spec` skill when recording them is in scope.
+Use `to-spec` when recording them is in scope.
 
 ## 2. Develop the shape
 
@@ -33,17 +32,17 @@ For a chosen target, read its realization guide before writing concrete design:
 or [Rust](references/realization/rust.md). Apply it throughout the Spec, not only under `realization`.
 Verify concrete APIs against installed versions; label conceptual pseudocode explicitly.
 
-When an architecturally significant decision needs stronger methods or evidence, use deepen (Use the `deepen` skill)
+When an architecturally significant decision needs stronger methods or evidence, use `reimagine-depth`
 to propose a stronger investigation brief within the agreed scope.
 
 Apply each method whose trigger fits the decision, including its applicable dependent methods:
 
-- Correctness (Use the `code-correctness` skill) for representations, algorithms, state
+- Correctness (`policy-code-correctness`) for representations, algorithms, state
   ownership,
   and resource lifetimes.
-- Composition (Use the `code-composition` skill) for boundaries, protocols, and
+- Composition (`policy-code-composition`) for boundaries, protocols, and
   dependency contracts.
-- Performance design (Use the `design-for-performance` skill) when workload, resource budgets,
+- Performance design (`performance`) when workload, resource budgets,
   or resource guarantees affect the shape.
 
 For each candidate representation, derive its implementation invariants:
@@ -55,14 +54,13 @@ For each candidate representation, derive its implementation invariants:
   retry, and competing operations where relevant. Keep unresolved cases explicit.
 
 Reconcile the findings into one shape. Revisit affected methods when their assumptions conflict.
-For unsettled architecturally significant decisions, compare distinct viable shapes. Use arena (Use the `arena`
-skill) for independent candidates or prototype (Use the `prototype` skill) for
+For unsettled architecturally significant decisions, compare distinct viable shapes. Use `arena` for independent candidates or `prototype` for
 empirical uncertainty when the user chooses the experiment.
 
 ## 3. Record the design
 
-Use the `writing` skill before drafting or revising design prose.
-Use the `workflow-cli` skill for artifact mechanics. Read the owning Spec before editing.
+Use `policy-writing` before drafting or revising design prose.
+Use `workflow-cli` for artifact mechanics. Read the owning Spec before editing.
 Keep multiple owners in one module Spec when they implement a coherent contract.
 When recording design notes, distinguish optional proposals from normative obligations.
 Do not require code or these sections to complete a behavioral Spec:
@@ -87,7 +85,7 @@ For examples, read [Spec syntax](references/example.md) or
 Return missing or changed guarantees through the `to-spec` skill when recording is in scope.
 Review-only assignments return findings without editing the Spec.
 
-Use the `design-for-verification` skill to define checks and observations for material design claims.
+Use `principle-design-for-verification` to define checks and observations for material design claims.
 
 ## 4. Challenge and return
 

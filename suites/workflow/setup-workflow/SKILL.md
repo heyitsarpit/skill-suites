@@ -30,7 +30,7 @@ Do not audit every installed skill or search neighboring projects for missing to
 
 ## 3. Confirm model preferences
 
-Use the `workflow-configuration` skill for existing choices and routing defaults. Keep
+Use `setup-workflow` for existing choices and routing defaults. Keep
 existing choices. Offer different models or reasoning effort when the user wants a change; show only
 changed choices.
 Validate unique model/effort choices against the session's advertised options. Ask about unavailable
@@ -42,14 +42,14 @@ Keep the current root's model. Preserve names, invocation policies, and unrelate
 Recommend lint and formatter commands from project scripts or the chosen stack; let the user
 confirm.
 Infer file scope. Record commands, working directories, file scopes, and write/check behavior
-in the installed workflow-configuration skill's `references/tools.md`. Leave missing tools
+in the installed setup-workflow skill's `references/tools.md`. Leave missing tools
 unconfigured.
 Record confirmed model preferences in its `references/agents.md`.
-Setup owns these configuration writes; consumers invoke workflow-configuration for lookup.
+Setup owns these configuration writes; consumers invoke setup-workflow for lookup.
 Install only requested tooling; setup does not start application implementation.
 
 Find the workflow CLI through PATH or project instructions. If found, run `--help` and record its
-invocation in the installed workflow-configuration skill's `references/tools.md`.
+invocation in the installed setup-workflow skill's `references/tools.md`.
 Query records only when project-owned workflow records exist.
 Run global validation on those records.
 Rebuild a stale index with the established CLI, then recheck; return other unresolved diagnostics.

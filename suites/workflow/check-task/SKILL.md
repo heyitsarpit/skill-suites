@@ -15,9 +15,9 @@ Use owned temporary outputs for checks; return defects to the author.
    test obligations.
 2. Check each acceptance claim against actual behavior. Reuse valid evidence; run missing checks.
    Judge whether passing checks cover the agreed scope; retain uncovered obligations. A passing
-   partial slice does not establish the whole outcome. Use the `runtime-verification` skill for
-   runtime claims and testing-policy (Use the `testing-policy` skill) for public-boundary checks.
-3. For implementation acceptance, Use the `workflow-configuration` skill. Assess final
+   partial slice does not establish the whole outcome. Use `check-runtime` for
+   runtime claims and `policy-testing` for public-boundary checks.
+3. For implementation acceptance, use `setup-workflow`. Assess final
    receipts against configured formatting and lint commands. Require successful formatting and zero
    lint errors and warnings; inspect output as well as exit status. Rerun only read-only checks.
    Return mutating checks and repairs to the implementer.

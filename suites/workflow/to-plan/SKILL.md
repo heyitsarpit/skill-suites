@@ -8,7 +8,7 @@ metadata:
   kind: procedure
 ---
 
-Use the `writing` skill before drafting or revising prose.
+Use `policy-writing` before drafting or revising prose.
 
 # To Plan
 
@@ -46,7 +46,7 @@ If no goal is known, surface that gap rather than inventing one.
 Plans live at `workflow/plans/<id>.plan`; the header is `plan <id>` with the same ID.
 `title` and an indented, nonempty `goal` are required. `status` is optional free text.
 Read a valid artifact or the
-syntax reference (Use the `workflow-cli` skill) when unfamiliar.
+syntax reference (`workflow-cli`) when unfamiliar.
 
 | Field                 | Meaning                                         |
 |-----------------------|-------------------------------------------------|

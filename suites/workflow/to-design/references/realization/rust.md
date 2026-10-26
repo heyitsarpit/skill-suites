@@ -22,7 +22,7 @@ Select concrete APIs and crates after owner, failure, lifetime, and publication 
 | `rules.publication`      | the indivisible state change or event visibility promised by the Spec, not a prescribed synchronization type |
 | `model` error            | a named error enum in `Result`; keep cancellation and panics distinct from domain failures                   |
 | `composition.uses`       | pass data as arguments; pass local dependencies concretely and use trait bounds or trait objects when needed |
-| `tests`                  | Public-boundary checks for relevant contract outcomes under testing-policy                                   |
+| `tests`                  | Public-boundary checks for relevant contract outcomes under policy-testing                                   |
 
 Keep fields private when callers must not bypass a value or owner invariant. Use a smart constructor at the admission boundary; a type alone does not prove data that arrived from an untrusted source is valid. Model closed alternatives with enums and avoid encoding illegal states as unrelated optional fields.
 

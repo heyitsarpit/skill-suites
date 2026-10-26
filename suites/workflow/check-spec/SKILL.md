@@ -18,12 +18,12 @@ Read [recording criteria](references/recording.md) for coverage semantics and li
    or reasons they cannot arise. Apply design checks only to included design; do not invent
    guarantees or require optional notes.
 
-   Use the `to-spec` skill for behavioral contract criteria:
+   Use `to-spec` for behavioral contract criteria:
 
    Require independently falsifiable guarantees, sources, conditions, validity points, preserved
    scopes, and unique IDs. Separate Invariants, postconditions, progress, and optional design properties.
 
-   For included design, use the `code-correctness` skill:
+   For included design, use `policy-code-correctness`:
 
    - **Conservation and publication**: Preserve relationships and expose complete changes; challenge
      inconsistent totals and partial publication.
@@ -34,7 +34,7 @@ Read [recording criteria](references/recording.md) for coverage semantics and li
    - **Algorithm preservation**: Establish properties initially and preserve them through
      transitions; independently derive predicates and challenge mutation, failure, and concurrency.
 
-   Use the `code-composition` skill for included boundaries and protocols:
+   Use `policy-code-composition` for included boundaries and protocols:
 
    - **Established facts (“parse, don't validate”)**: Establish validity at admission and carry it
      inward; challenge raw-value leakage, redundant validation, and unchecked mutable facts. Keep
@@ -44,12 +44,12 @@ Read [recording criteria](references/recording.md) for coverage semantics and li
    - **Complete contracts and closure**: Make the composite usable without hidden coordination
      duties; check outcomes, failures, dependencies, caller control, and information hiding.
 
-   Use the `to-design` skill to check realization consistency across all included code and algorithms.
+   Use `to-design` to check realization consistency across all included code and algorithms.
    Assess its method triggers independently, including applicable dependencies; challenge omissions
    as well as application. Apply review criteria without starting authoring or experiment phases.
    It owns realization guidance and method selection.
 
-3. Use the `design-for-verification` and `testing-policy` skills to assess observations, diagnostics,
+3. Use the `principle-design-for-verification` and `policy-testing` skills to assess observations, diagnostics,
    public production boundaries, and independently derived expectations.
    Trace checks to invariants and required outcomes, including relevant boundary and failure cases.
    Independently construct violating sequences; find undecided outcomes, tests that permit incorrect
@@ -57,7 +57,7 @@ Read [recording criteria](references/recording.md) for coverage semantics and li
    Require coverage for every requirement and explicit unresolved implementation or evidence gaps.
    Check public-boundary scenarios for invalid-input rejection and preservation of admitted facts
    through later operations, without coupling tests to a private parser or representation.
-4. Use the `workflow-cli` skill for read-only artifact checks. Keep reviewed files unchanged.
+4. Use `workflow-cli` for read-only artifact checks. Keep reviewed files unchanged.
    Syntax success does not establish completeness or passing behavior.
    Read the Spec as one document: flag repeated claims, bundled obligations, inconsistent names,
    conflicts, and excessive prose. Prefer pseudocode for included algorithms, not behavioral duties.

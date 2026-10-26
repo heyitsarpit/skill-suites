@@ -7,7 +7,7 @@ metadata:
   kind: procedure
 ---
 
-Use the `writing` skill before drafting or revising prose.
+Use `policy-writing` before drafting or revising prose.
 
 # To Task
 
@@ -37,7 +37,7 @@ Edit files directly for substantial prose. Use an existing valid Task as a forma
    Separate database, API, and UI Tasks leave that behavior unfinished until they come together.
    Split work that cannot be implemented and checked independently in one focused effort.
 
-2. **Define completion.** Use the `design-for-verification` skill. State the observable
+2. **Define completion.** Use `principle-design-for-verification`. State the observable
    result, important failure cases, and the check with its expected result.
    Include relevant conditions or resource targets; use existing Plan Verification targets where
    available.

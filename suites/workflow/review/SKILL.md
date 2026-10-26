@@ -14,8 +14,7 @@ Bind the review target, apply both lenses, verify findings, and report a revisio
 
 For consequential specialist questions, use [the lens guide](references/specialist-lenses.md)
 to assign focused coverage. Keep the same review packet and lead judgment.
-For findings requiring commitment or evidence reconciliation, apply keep-intent-aligned (Use the
-`keep-intent-aligned` skill): cite the Plan object, Spec contract,
+For findings requiring commitment or evidence reconciliation, apply `policy-records`: cite the Plan object, Spec contract,
 or Task acceptance and report the implication. Review remains read-only.
 
 Review the integrated result, not just worker receipts. Challenge the implementation against
@@ -54,10 +53,10 @@ Trace the execution path behind a suspected bug. Examine root causes, state and 
 shared protocols, failure behavior, and security where relevant; do not force every lens on a small
 change. A structural concern needs a concrete consequence, not "I would do it differently."
 
-Use the `testing-policy` skill for the checks. Assess whether evidence exercises
+Use `policy-testing` for the checks. Assess whether evidence exercises
 the real claimed boundary at this revision and whether failures can be reproduced and explained.
 Passing checks do not settle untested guarantees. Reuse existing impact evidence; apply
-change-impact (Use the `change-impact` skill) only where consequential downstream
+`change-impact` only where consequential downstream
 questions remain.
 
 Each finding names its lens, code location, requirement or rule, triggering conditions,
