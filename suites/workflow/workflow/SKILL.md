@@ -1,9 +1,9 @@
 ---
 name: workflow
 description: >-
-  Router for the Workflow suite. Tells you which playbooks and skills to run, in what order, and
-  keeps a route file for each piece of work so "what's next?" has an answer. Recommends; does not
-  run the work. Use for /workflow, "where do I start?", "what's next?", or when unsure what to run.
+  Start here. Router for the Workflow suite: for any new goal, "where do I start?", "what should I
+  run?", or "what's next?", it recommends which playbooks and skills to run, in order, and keeps a
+  route file per piece of work. Recommends only; does not run the work.
 metadata:
   kind: procedure
   applies: [policy-authority, policy-records]

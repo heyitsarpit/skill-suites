@@ -20,11 +20,14 @@ metadata:
 
 # Fix
 
-**Reads:** the symptom or capture, the matching Task and contracts, and the repository state.
-**Writes:** diagnosis evidence, a repair within a Task's scope, and Task evidence.
-**Endpoint:** with diagnosis only, a cited cause or the next discriminating observation. With
-repair requested, a checked patch whose original reproduction fails before and passes after.
-Code stays uncommitted unless the user asked; publishing belongs to `playbook-ship`.
+- **Reads:** the symptom or capture, the matching Task and contracts, and the repository state.
+- **Writes:** diagnosis evidence, a repair within a Task's scope, and Task evidence.
+- **Endpoint:** with diagnosis only, a cited cause or the next discriminating observation. With
+  repair requested, a checked patch whose original reproduction fails before and passes after.
+  Code stays uncommitted unless the user asked; publishing belongs to `playbook-ship`.
+- **Skills:** before running a step, read the skill it names from the folder that holds this
+  playbook: `<skills-root>/NAME/SKILL.md`. Read the principles and policies it lists under
+  `metadata.applies` the same way.
 
 ## Pick the mode
 

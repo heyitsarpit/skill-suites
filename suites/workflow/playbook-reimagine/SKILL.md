@@ -17,10 +17,13 @@ metadata:
 
 # Reimagine
 
-**Reads:** the goal, the current approach, constraints, and available evidence.
-**Writes:** nothing in code or records. Researched options only.
-**Endpoint:** a synthesized recommendation with the choices left to the user. Then stop.
-Choosing an option does not start delivery.
+- **Reads:** the goal, the current approach, constraints, and available evidence.
+- **Writes:** nothing in code or records. Researched options only.
+- **Endpoint:** a synthesized recommendation with the choices left to the user. Then stop.
+  Choosing an option does not start delivery.
+- **Skills:** before running a step, read the skill it names from the folder that holds this
+  playbook: `<skills-root>/NAME/SKILL.md`. Read the principles and policies it lists under
+  `metadata.applies` the same way.
 
 ## Steps
 

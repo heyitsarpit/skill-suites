@@ -3,7 +3,7 @@ name: playbook-understand
 description: >-
   Answer a question about existing work with cited evidence: how something works, why it is this
   way, what a change would affect, or where work was left off. Changes nothing. Use for "how does
-  X work", "why is it like this", "what would break if", "teach me", or "catch me up".
+  X work", "why is it like this", "what would break if", "teach me", or "catch me up". For "where do I start" on new work, use workflow.
 metadata:
   kind: playbook
   uses: [explain-how, explain-why, change-impact, catch-up]
@@ -16,9 +16,12 @@ metadata:
 
 # Understand
 
-**Reads:** code, records, history, and the conversation.
-**Writes:** nothing in code or records. A briefing or explanation only.
-**Endpoint:** a cited answer with its remaining uncertainty. Then stop.
+- **Reads:** code, records, history, and the conversation.
+- **Writes:** nothing in code or records. A briefing or explanation only.
+- **Endpoint:** a cited answer with its remaining uncertainty. Then stop.
+- **Skills:** before running a step, read the skill it names from the folder that holds this
+  playbook: `<skills-root>/NAME/SKILL.md`. Read the principles and policies it lists under
+  `metadata.applies` the same way.
 
 ## Pick the question
 

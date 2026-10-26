@@ -21,11 +21,14 @@ metadata:
 
 # Build
 
-**Reads:** the ready Tasks, their Plan Verification targets, Specs, and the repository state.
-**Writes:** code within each Task's write scope, Task evidence, and the route.
-**Endpoint:** every authorized Task passes its required gates at the final snapshot, or a limit,
-blocker, or user decision is reached. Code stays uncommitted unless the user asked for commits;
-publishing and landing belong to `playbook-ship`.
+- **Reads:** the ready Tasks, their Plan Verification targets, Specs, and the repository state.
+- **Writes:** code within each Task's write scope, Task evidence, and the route.
+- **Endpoint:** every authorized Task passes its required gates at the final snapshot, or a limit,
+  blocker, or user decision is reached. Code stays uncommitted unless the user asked for commits;
+  publishing and landing belong to `playbook-ship`.
+- **Skills:** before running a step, read the skill it names from the folder that holds this
+  playbook: `<skills-root>/NAME/SKILL.md`. Read the principles and policies it lists under
+  `metadata.applies` the same way.
 
 Require a ready owning Task before any code change. With none, return to `playbook-plan` or draft
 one with `to-task` for a small, clear change.

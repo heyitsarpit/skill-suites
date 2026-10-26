@@ -19,10 +19,13 @@ metadata:
 
 # Performance
 
-**Reads:** the Plan's budgets, Specs, the owning Task, and current measurements.
-**Writes:** measurements, at most the authorized changes, and Task evidence.
-**Endpoint:** the target is proved, the bounded pass ends, or the budget runs out. Code stays
-uncommitted unless the user asked; publishing belongs to `playbook-ship`.
+- **Reads:** the Plan's budgets, Specs, the owning Task, and current measurements.
+- **Writes:** measurements, at most the authorized changes, and Task evidence.
+- **Endpoint:** the target is proved, the bounded pass ends, or the budget runs out. Code stays
+  uncommitted unless the user asked; publishing belongs to `playbook-ship`.
+- **Skills:** before running a step, read the skill it names from the folder that holds this
+  playbook: `<skills-root>/NAME/SKILL.md`. Read the principles and policies it lists under
+  `metadata.applies` the same way.
 
 ## Pick the mode
 

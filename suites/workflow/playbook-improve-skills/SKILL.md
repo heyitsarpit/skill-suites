@@ -18,10 +18,13 @@ metadata:
 
 # Improve Skills
 
-**Reads:** sessions, the packages involved, the suite's DESIGN.md when editing this suite.
-**Writes:** package edits, new packages, checks, or preference blocks, each only with approval.
-**Endpoint:** approved changes applied and validated, with trial evidence for behavior changes.
-Committing and publishing follow `policy-authority`.
+- **Reads:** sessions, the packages involved, the suite's DESIGN.md when editing this suite.
+- **Writes:** package edits, new packages, checks, or preference blocks, each only with approval.
+- **Endpoint:** approved changes applied and validated, with trial evidence for behavior changes.
+  Committing and publishing follow `policy-authority`.
+- **Skills:** before running a step, read the skill it names from the folder that holds this
+  playbook: `<skills-root>/NAME/SKILL.md`. Read the principles and policies it lists under
+  `metadata.applies` the same way.
 
 ## Pick the entry
 

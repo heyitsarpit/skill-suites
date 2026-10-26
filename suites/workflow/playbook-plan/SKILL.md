@@ -18,9 +18,12 @@ metadata:
 
 # Plan
 
-**Reads:** the request, existing Plans, Tasks, and Specs, and the code where it matters.
-**Writes:** a Plan, an Epic with Tasks, and the work's route.
-**Endpoint:** an approved Plan, drafted Tasks, and a route. Then stop.
+- **Reads:** the request, existing Plans, Tasks, and Specs, and the code where it matters.
+- **Writes:** a Plan, an Epic with Tasks, and the work's route.
+- **Endpoint:** an approved Plan, drafted Tasks, and a route. Then stop.
+- **Skills:** before running a step, read the skill it names from the folder that holds this
+  playbook: `<skills-root>/NAME/SKILL.md`. Read the principles and policies it lists under
+  `metadata.applies` the same way.
 
 A mechanical, bounded change needs no new Plan; say so and recommend `playbook-build` with a
 single Task instead.

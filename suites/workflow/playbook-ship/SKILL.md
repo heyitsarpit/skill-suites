@@ -17,10 +17,13 @@ metadata:
 
 # Ship
 
-**Reads:** the checked change, its Tasks and evidence, the repository, and the forge.
-**Writes:** commits, a pull request, thread replies, merges, and cleanup, each only when asked.
-**Endpoint:** the furthest stage the user named. Each stage below is its own request; finishing
-one never authorizes the next (`policy-authority`).
+- **Reads:** the checked change, its Tasks and evidence, the repository, and the forge.
+- **Writes:** commits, a pull request, thread replies, merges, and cleanup, each only when asked.
+- **Endpoint:** the furthest stage the user named. Each stage below is its own request; finishing
+  one never authorizes the next (`policy-authority`).
+- **Skills:** before running a step, read the skill it names from the folder that holds this
+  playbook: `<skills-root>/NAME/SKILL.md`. Read the principles and policies it lists under
+  `metadata.applies` the same way.
 
 | The user says | Stage | Stops at |
 |---|---|---|
