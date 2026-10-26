@@ -1,9 +1,9 @@
 ---
 name: execute-task
 description: >-
-  Implement one ready workflow Task, or an authorized set, as mergeable code with self-check
-  evidence: features, behavior-preserving refactors, integration changes, and repairs. Continues
-  checks and repairs within the authorized scope. Independent acceptance uses check-task.
+  Implement one ready workflow Task, or an authorized set, as mergeable code with its own checks:
+  features, behavior-preserving refactors, integration changes, and repairs. Keeps repairing and
+  rechecking within the authorized scope. Independent acceptance is check-task's job.
 metadata:
   kind: procedure
   applies:
@@ -18,77 +18,77 @@ metadata:
 
 # Execute Task
 
-Deliver the authorized Task or Task set through implementation, self-checks, repairs, and record
-updates. Independent acceptance checking is a separate step through `check-task`.
+This skill takes a ready Task and turns it into working, mergeable code: implemented, tested,
+linted, and recorded. You check your own work as you go, but you do not sign it off; independent
+acceptance is a separate step through `check-task`.
 
-## 1. Establish readiness
+## Before you start
 
-Match the request to a Task and its Plan and Spec commitments. Read its acceptance, the relevant
-Plan Verification targets, and the Spec Requirements and Invariants before editing.
+Find the Task the request refers to and read what it promises: its acceptance, the Plan
+Verification targets behind it, and the Spec Requirements and Invariants it must keep. Then check
+that it is really ready. Its blockers are done, and the actual Git base and uncommitted changes
+match what the Task assumes. A Task that matches by name is not ready if its prerequisites are
+missing or someone else's work is in the way. Report blockers and conflicting state instead of
+working around them, and leave unrelated work alone.
 
-Check Task blockers and the actual Git base and uncommitted state against the assignment.
-Resolve required prerequisites and account for existing work; a matching Task alone is not ready
-work. Return unresolved blockers or conflicting live state. Preserve unrelated work.
-If no Task matches, report the missing scope; never substitute unrelated ready work.
-Use `change-impact` when boundaries or pivotal facts are unclear.
+If no Task matches, say what is missing; never pick up a different ready Task instead. Use
+`change-impact` when boundaries or pivotal facts are unclear.
 
-For small impact with unchanged contracts and settled assumptions, reuse the existing design and
-proceed. Otherwise surface behavioral gaps before affected code; never silently change an agreed
-guarantee. Use `to-design` for implementation-shape decisions when needed. Resolve objective
-conflicts with the user and continue unaffected authorized work.
+For a small change with unchanged contracts and settled assumptions, reuse the existing design and
+start. Otherwise raise behavioral gaps before touching the affected code, and never quietly change
+an agreed guarantee. Use `to-design` when the implementation shape needs deciding. Take conflicts
+about the objective to the user, and carry on with the parts they do not affect.
 
-## 2. Implement
+## Steps
 
-Implement against the Task, current contracts, cause and reproduction findings, write paths, exact
-base, and checks. Integrate consumers within scope. One writer owns each shared artifact or Git
-operation.
+1. **Build in small, complete slices.** Get a narrow path working end to end early, and check it
+   against the acceptance before you widen it. Work against the Task, the current contracts, any
+   reproduction or cause findings, the allowed write paths, and the exact base. Update the code that
+   consumes your change, within scope. One person owns each shared file or Git operation.
 
-1. Work in bounded slices. Exercise a narrow complete path early, and check acceptance before
-   expanding.
-2. **Refactors that preserve behavior:** capture or reuse a behavior baseline first. Check each
-   move. Type checks alone do not prove preserved behavior.
-3. **Internal API replacements:** inventory callers, migrate them, and remove the old path within
-   the migration boundary. Preserve external compatibility. Give temporary adapters a removal
-   condition and include the cleanup in acceptance. Declare permitted intermediate failures and
-   require final static and runtime checks at the boundary.
-4. **Repairs:** fix the demonstrated cause at its owner. Use `diagnose` only for an unresolved
-   cause; reuse settled reproduction. After two failed repairs under one premise, question the
-   premise before another patch.
-5. **Tests:** write missing assigned repeatable public-boundary tests. Missing tests are
-   implementation work. Run the assigned checks on the final snapshot. A build alone does not
-   prove behavior.
+2. **For a behavior-preserving refactor,** capture a baseline of current behavior first, or reuse
+   one, and check it after each move. Type checks alone do not prove behavior was kept.
 
-## 3. Lint and format
+3. **For an internal API replacement,** list every caller, migrate them all, and remove the old
+   path inside the migration's boundary. Keep external compatibility. A temporary adapter needs a
+   condition for its removal, and that cleanup belongs in the acceptance. Say which intermediate
+   failures are expected, and require the final static and runtime checks to pass at the boundary.
 
-Read the configured commands from `setup-workflow`'s tools record.
+4. **For a repair,** fix the demonstrated cause where it lives. Use `diagnose` only when the cause
+   is still unknown, and reuse a reproduction that already exists. If two fixes built on the same
+   assumption have failed, question the assumption before trying a third.
 
-1. Run the formatter. If it only checks, apply the required formatting, then inspect the diff.
-2. Run lint. Fix every error and warning within the write scope.
-3. Rerun formatting and lint after repairs.
+5. **Write the missing tests.** Assigned tests at public boundaries that do not exist yet are part
+   of the work. Run the assigned checks on the final code. A successful build does not prove the
+   behavior.
 
-Pass requires successful formatting and zero lint errors and warnings. Inspect the output, not
-only the exit status. Do not suppress diagnostics or weaken rules. Return out-of-scope failures.
-If no commands are recorded, report lint and formatting as blocked.
+6. **Lint and format.** Read the configured commands from `setup-workflow`'s tools record. Run the
+   formatter (if it only checks, apply the formatting it asks for and read the diff), then lint,
+   and fix every error and warning within your write scope. Run both again after repairs. Passing
+   means the formatter succeeds and lint shows zero errors and zero warnings; read the output, not
+   just the exit code. Never suppress a diagnostic or weaken a rule. Report failures outside your
+   scope. If no commands are recorded, report lint and formatting as blocked.
 
-## 4. Repair and record
+7. **Repair what the checks find.** When acceptance checking returns findings, fix product defects
+   and missing tests yourself, but raise contract gaps and objective conflicts instead of absorbing
+   them. Keep the acceptance as it is. If a defect slipped past existing checks, strengthen those
+   checks before trusting them again. Rerun the affected checks after every repair: a changed
+   patch, base, or dependency invalidates the results it touched, so the final verdicts must come
+   from the final code.
 
-When acceptance checking returns findings, repair product defects and missing assigned tests.
-Surface contract gaps and objective conflicts instead of absorbing them. Preserve acceptance while
-repairing. When a defect escaped existing checks, strengthen the affected checks before reusing
-their evidence. Repeat affected checks after each repair. A changed patch, base, or dependency
-invalidates affected verdicts; get results for the final snapshot.
+8. **Record it.** Put findings, the revision, commands, conditions, verdicts, and status in the
+   Task's supported fields. If a Plan's verification procedure changed, update it through `to-plan`
+   when it is within your scope; otherwise report the edit needed and where. For each changed
+   record, run `workflow format PATH --write` with its real path, then `workflow check`, and read
+   the diff.
 
-Store findings, snapshot, commands, conditions, verdict, and status in the Task's supported
-fields. Refresh affected Plan procedures through `to-plan` within write scope; otherwise report the
-needed edit and its location. For each changed record, run `workflow format PATH --write` with the
-actual path, then `workflow check`, and review the diff.
+Mark the Task done only when every gate it requires has passed, including any independent
+acceptance, review, or integration it names. Until then, completion stays pending.
 
-Mark the Task done only when all its required gates pass, including any independent acceptance,
-review, or integration it names. Otherwise keep completion pending.
+## What to return
 
-## 5. Return
-
-Return the patch and snapshot, commands run and their results, conditions, checked acceptance,
-record locations, defects, and remaining blockers or unrun scope. Continue required review, repair,
-integration, and verification within the authorized scope without routine confirmation. Stop at
-completion, a limit, a hold, or a genuine user decision.
+The patch and its revision, the commands you ran and their results, the conditions, the
+acceptance you checked, where the records are, the defects found, and anything blocked or not run.
+Keep going through repairs, review, integration, and verification within the authorized scope
+without asking each time. Stop when the work is complete, a limit is reached, the user says hold,
+or a real decision needs the user.
