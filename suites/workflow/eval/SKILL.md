@@ -52,7 +52,9 @@ Dispatch only the declared trials within budget. Keep every run's artifacts, fin
 activity log, including failed, blocked, and missing runs.
 
 - **Claude Code subagents:** inspect the subagent transcript's tool calls.
-- **Codex:** run `codex exec --json` and inspect the command events.
+- **Codex:** run `codex exec --json ... < /dev/null` and inspect the command events. Close stdin:
+  from a background shell, `codex exec` otherwise waits on stdin and never starts. Before a
+  batch, confirm one run emits command events within a minute.
 
 ## 3. Judge
 
