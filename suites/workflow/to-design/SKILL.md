@@ -81,7 +81,7 @@ If exploring reveals a missing or changed behavioral guarantee, say so, and reco
    - `composition`: boundaries, exchanged values, and dependency contracts.
    - `realization`: remaining target-specific mappings, not repeating the other sections.
 
-   
+
    State each guarantee once and cite its ID. Explain the reason when the alternatives would change
    enforcement, coordination, compatibility, or resource costs; leave other details to the code.
    Write implementation notes as precise predicates over the chosen representation, with their
