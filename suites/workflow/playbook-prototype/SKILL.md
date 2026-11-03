@@ -37,10 +37,8 @@ Production work needs its own Plan and authorization (`policy-authority`).
 You read the goal, the Plan, the Specs, earlier rounds' results and reviews, and prior art. You
 write round folders, round notes, the suites, review reports, and proposed decisions.
 
-This page is an outline. Most steps name a skill that holds the actual method. Before such a step,
-open that skill's `SKILL.md` in the folder beside this one (`<skills-root>/NAME/SKILL.md`) and
-follow it, along with the principles and policies in its `metadata.applies`. A step run from this
-outline alone misses most of what makes it work.
+Each step says what to do. Open a named package (`<skills-root>/NAME/SKILL.md`) only when a
+step needs its full method.
 
 ## Steps
 
@@ -58,12 +56,10 @@ outline alone misses most of what makes it work.
    numbers with `check-benchmark`.
 
 3. **Build a round.** Run `prototype` for each experiment in the round, in its own round folder.
-   Feed it realistic, already-valid data; build no outside world unless the question is about one.
    Run it in the real environment where the fake might lie, such as a real browser, store, or
    network, and record where reality disagreed with the fake.
 
-4. **Review the round.** Run `review` with a reviewer who did not build it. For a long round, add a
-   mid-round review on a committed checkpoint while the builder keeps working. The reviewer writes
+4. **Review the round.** Run `review` with a reviewer who did not build it. The reviewer writes
    mutants and attacks from the code and rules before reading the builder's results, reruns the
    headline numbers, includes a section on the tests themselves, and continues an assumptions table
    across rounds. Findings are advice; the coordinator decides.
@@ -73,24 +69,15 @@ outline alone misses most of what makes it work.
    what each replaced. Fix what the last review found before taking the next planned step, and
    reorder the plan when the evidence says it is wrong, recording why.
 
-6. **Gate the suite.** Before building on the suite's verdicts, audit it under
-   `policy-convergence`'s rules for verification suites, and re-audit after fixing it. Later
-   rounds wait for a pass.
+6. **Gate the suite.** Before building on the suite's verdicts, check that every check fails on a
+   deliberately wrong implementation and excuses only what the harness observed
+   (`policy-testing`). Re-audit after fixing the suite; later rounds wait for a pass.
 
 7. **Settle.** When the questions are answered and the suite passes, record the guarantees with
    `to-spec` and the implementation choices with `to-design`, and put decisions with their reasons
    in the Plan (`policy-records`). Make the suite the executable form of the Spec, so that the two
    cannot drift apart (`principle-truth-is-a-compilation-target`). Write one page for the owner:
    the calls made under delegation, the limits stated, and what production must still verify.
-
-## Running it
-
-- Delegate builds and reviews under `policy-delegation`, handing over installed skill paths. Keep
-  one or two agents running at a time and cap each one's time; parallel fan-out spends budget fast.
-- Bound every command's time, and never wait on background work that has no bound.
-- Keep each round's results honest: what ran, on which revision, what failed, and what did not run
-  (`principle-claim-only-what-you-checked`).
-- Commit locally when the owner allows it; pushing and merging need their explicit request.
 
 ## What to return
 

@@ -41,14 +41,20 @@ An agent runs one playbook or one skill to its stated endpoint, then stops.
    A fresh session or subagent reads its inputs from records, not from chat history.
 6. **Readable cold.** A `SKILL.md` holds its whole method. References hold optional depth:
    examples, catalogs, language guides. Write plain, direct instructions.
-7. **Honest evidence, stated once.** `principle-claim-only-what-you-checked` owns the reporting
-   rules. Skills cite it instead of restating it.
+7. **One owner per method.** Each rule's full method lives in one package. Others may state its
+   essence in a line, but never restate the method. For example,
+   `principle-claim-only-what-you-checked` owns the reporting rules.
 8. **Two harnesses.** Correctness never depends on a feature only one harness has.
    `agents/openai.yaml` settings are an optimization.
 9. **Trials prove behavior.** The validator proves structure. Behavior changes need a small trial
    in Codex and Claude Code before we claim they work.
 10. **Retired packages are deleted.** Git history keeps their text, and the validator rejects
     references to their names.
+11. **Inline the essence, link for the method.** A reference first says, in one line, what to do
+    here and why, so the skill reads whole without opening another. Name a package in backticks
+    only when the step needs its full method; the reader opens it on demand. List a package in
+    `metadata.applies` only when the skill follows it on every run, because delegation loads every
+    listed package.
 
 Greenfield work follows Plan → Specify → Build. Existing-code work enters through Fix,
 Performance, Understand, and Ship. Both write to the same records. Users see playbooks by intent,

@@ -63,32 +63,14 @@ finding needs a redesign.
 
 ## Judging the redesign
 
-- Correctness comes first, then how easy the result is to read, then how easy it is to use.
-  Prefer standard contracts stated up front to clever hybrids. Cutting scope for correctness is
-  acceptable.
 - Say what the change means for the rest of the system, not only for the failing trace.
 - Record what is added and what is dropped, each with a reason (`policy-records`).
-- Keep proposed and decided apart. Only the owner decides; mark delegated calls for their review.
 
 ## Converging a verification suite
 
 A test, conformance, or benchmark suite is a design too, and it fails the same way: a green result
-that a wrong implementation can also earn. When the tests keep being fooled one step further on:
-
-- **Audit the suite from four angles,** each by a reviewer who has not read earlier reviews: bugs in
-  the harness; false assumptions about reality in fakes and cases; assumptions so narrow that a
-  correct variation fails; and missing requirements, where a wrong implementation passes.
-- **Inventory each check's inputs.** Mark each one as observed by the harness or reported by the
-  code under test.
-- **Excuse only what the harness observed.** A check may excuse a missing obligation only for a
-  cause the harness saw. A report from the code under test may be checked for consistency, but
-  never trusted as an excuse.
-- **Give the suite its own model** when the harness cannot observe an answer: a small reference
-  model written from the requirements that imports nothing from the code under test.
-- **Make every check able to fail.** Each gate must fail on a null, broken, or tampered
-  implementation. Add a deliberately wrong implementation for each report the checks read, and
-  require a named check to catch it. Keep these as a standing gate.
-- **Re-audit before building on the suite.** Work that relies on its verdicts waits for a pass.
+that a wrong implementation can also earn. When the tests keep being fooled one step further on,
+converge the suite, audit it under `policy-testing`, and re-audit before building on its verdicts.
 
 ## Signs it worked
 

@@ -79,6 +79,7 @@ overrides from the user. When nothing is recorded, inherit the current model.
 
 - Ask once for missing evidence. If it is still missing, record the gap in the owning Task.
 - After integrating the workers' changes, run the checks on the integrated version.
+- Bound every command's time, and never wait on background work that has no bound.
 - Elapsed time alone does not prove a stall. Compare activity with expected progress.
   Cancel or isolate a stalled attempt before giving its write scope to a replacement.
 - After a restart, recover records and actual worker state before dispatching.

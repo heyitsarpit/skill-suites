@@ -74,3 +74,23 @@ must stay compatible. An expected value copied from the implementation is not an
   with sleeps. Isolate each run's state and resources. Capture enough context to reproduce failures.
 - Keep skipped, pending, and unrun checks distinct from passing evidence.
 - This policy does not authorize deleting existing tests or rewriting the whole suite.
+
+## Audit a suite
+
+A suite can pass a wrong implementation. Before building on a suite's verdicts, such as a
+conformance or benchmark suite that gates later work, audit it:
+
+- **Audit from four angles,** each by a reviewer who has not read earlier reviews: bugs in the
+  harness; false assumptions about reality in fakes and cases; assumptions so narrow that a correct
+  variation fails; and missing requirements, where a wrong implementation passes.
+- **Inventory each check's inputs.** Mark each one as observed by the harness or reported by the
+  code under test.
+- **Excuse only what the harness observed.** A check may excuse a missing obligation only for a
+  cause the harness saw. A report from the code under test may be checked for consistency, but
+  never trusted as an excuse.
+- **Give the suite its own model** when the harness cannot observe an answer: a small reference
+  model written from the requirements that imports nothing from the code under test.
+- **Make every check able to fail.** Each gate must fail on a null, broken, or tampered
+  implementation. Add a deliberately wrong implementation for each report the checks read, and
+  require a named check to catch it. Keep these as a standing gate.
+- **Re-audit after fixing the suite.** Work that relies on its verdicts waits for a pass.
