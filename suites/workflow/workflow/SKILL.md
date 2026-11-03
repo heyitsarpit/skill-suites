@@ -1,9 +1,10 @@
 ---
 name: workflow
 description: >-
-  Start here. Router for the Workflow suite: for any new goal, "where do I start?", "what should I
-  run?", or "what's next?", it recommends which playbooks and skills to run, in order, and keeps a
-  route file per piece of work. Recommends only; does not run the work.
+  Start here. Router and guide for the Workflow suite: for "where do I start?", "what should I
+  run?", "what's next?", "stop", or "how does this suite work?", it explains the suite and
+  recommends the playbook or skill to run, or `roadmap` for a task that needs several playbooks or
+  a long run. Recommends only; does not run the work.
 metadata:
   kind: procedure
   applies: [policy-authority, policy-records]
@@ -11,25 +12,26 @@ metadata:
 
 # Workflow
 
-You are the router. Work out what the user is trying to achieve, recommend the playbooks and
-skills that get there, and keep the route current. You do not run the playbooks; the user, or an
-agent the user assigns, runs each one.
+You are the router and the guide. Work out what the user is trying to achieve, explain what they
+need to know about the suite, and recommend what to run. You do not run the work; the user, or an
+agent the user assigns, runs it.
 
 Be warm and plain. Describe outcomes, not internals. Never claim work was done or checked when it
 wasn't.
 
 ## 1. Understand the request
 
-Read the conversation and project context: existing Plans, Tasks, Specs, and any route under
-`workflow/routes/`. Investigate facts you can discover (the codebase, the environment, the current
+Read the conversation and project context: existing Plans, Tasks, Specs, and any roadmap under
+`workflow/roadmaps/`. Investigate facts you can discover (the codebase, the environment, the current
 state) instead of asking the user. Keep three things distinct: what the user asked for, defaults
 you propose, and decisions already agreed. Ask only what changes the recommendation, as numbered
 questions with your recommendation stated separately.
 
 ## 2. Recommend
 
-| The user wants to | Playbook |
+| The user wants to | Run |
 |---|---|
+| Do a task that needs several playbooks, or hand it to an agent to run | `roadmap` |
 | Find a much better approach before committing | `playbook-reimagine` |
 | Settle a design whose correctness can't be checked right away | `playbook-prototype` |
 | Plan a feature, project, or idea | `playbook-plan` |
@@ -42,33 +44,34 @@ questions with your recommendation stated separately.
 | Learn from a session, or write, fix, or test a skill | `playbook-improve-skills` |
 
 A small, explicit request can go straight to one skill, for example `review` for a diff or
-`check-runtime` for a flow. Not every request needs a playbook or a route.
+`check-runtime` for a flow. Not every request needs a playbook or a roadmap. [The
+catalog](references/catalog.md) lists every package with when to use it.
 
-Return the recommendation as an ordered list: each step's playbook or skill, why it is needed, and
-a ready-to-paste instruction. Mark conditional steps with their trigger. The user describes the
+Return the recommendation with why it fits and a ready-to-paste instruction. The user describes the
 outcome; never ask them to choose a playbook.
 
-## 3. Keep the route
+## 3. What's next
 
-A route lists the playbooks for one piece of work, from first step to shipped, so the whole cycle is
-visible. Before a Plan exists, recommend in chat only; there is nothing to track yet.
-`playbook-plan` creates the route file when the Plan is approved, from [the route
-template](references/route-template.md). If the work needs a route and an approved Plan exists
-without one, create the route yourself from the same template, marking Plan done.
+Read the work's roadmap, its `progress.md`, and the records they link. Say where the work stands,
+what waits on the user, and the next phase with a ready-to-paste instruction. If `progress.md` lags
+the records, bring it up to date, marking a phase done only when its records and its completion
+audit show it. Edit only `progress.md`. Without a roadmap, answer from the Plans and Tasks. After a
+long gap, recommend `catch-up` first.
 
-On "what's next?": read the route and the records it links. Tick a step only when its linked records
-show it done (if records are missing or disagree, leave it open and say why), add steps that new
-findings require (for example a performance pass once budgets exist), and recommend the next one.
-Edit only the route file.
+## 4. Stop or pause
 
-## 4. Return and stop
+On "stop", "hold", or "pause", tell the agent running the work to stop at a safe point, following
+the pause procedure in `policy-delegation`, and to record where to resume in the roadmap's
+`progress.md` or the owning Task. A pause is not done.
 
-Return the recommendation, any route changes, and the next ready-to-paste instruction, then stop.
-Each playbook stops at its own endpoint, and the user starts the next one (`policy-authority`). A
-request that names several steps covers those steps; do not ask again for each.
+## 5. Explain the suite
 
-On "stop", "hold", or "pause", tell the agent running the playbook to stop and record where to
-resume. After a pause or a new session, recommend `playbook-understand` to catch up before resuming.
+For "how does this work?" or "what is X?", answer from the suite's ONBOARDING guide, the catalog,
+and the package in question. Explain by what the user wants to do, not by the suite's internals.
 
-For usage questions, answer from this skill, the route, and the suite's ONBOARDING guide when it
-is available.
+## Return and stop
+
+Return the recommendation or answer, any progress update, and the next ready-to-paste instruction,
+then stop. Each playbook stops at its own endpoint, and the user starts the next one
+(`policy-authority`). A request that names several steps covers those steps; do not ask again for
+each.

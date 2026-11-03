@@ -8,13 +8,14 @@ It replaces the earlier `outline.md`, which remains in Git history.
 The user stays in the front seat. The user chooses what to run, or asks the router.
 An agent runs one playbook or one skill to its stated endpoint, then stops.
 
-| Kind | Prefix | What it is | Who reads it |
-|---|---|---|---|
-| Router | `workflow` | Recommends playbooks and writes a route | The user, when unsure what to run |
-| Playbook | `playbook-*` | A unit of work you assign | The user, or an agent given it |
-| Principle | `principle-*` | A belief that shapes judgment across all work | Skills that declare it |
-| Policy | `policy-*` | The standard for one kind of work | Skills that declare it |
-| Skill | none | One method that produces a result | Playbooks, or the user directly |
+| Kind      | Prefix        | What it is                                                  | Who reads it                       |
+|-----------|---------------|-------------------------------------------------------------|------------------------------------|
+| Router    | `workflow`    | Explains the suite and recommends what to run               | The user, when unsure what to run  |
+| Roadmap   | `roadmap`     | Chooses and orders the playbooks and skills that fit a task | The user, or an agent given a task |
+| Playbook  | `playbook-*`  | A unit of work you assign                                   | The user, or an agent given it     |
+| Principle | `principle-*` | A belief that shapes judgment across all work               | Skills that declare it             |
+| Policy    | `policy-*`    | The standard for one kind of work                           | Skills that declare it             |
+| Skill     | none          | One method that produces a result                           | Playbooks, or the user directly    |
 
 - A **principle** applies across many kinds of work, fits in one sentence, and has a trigger.
   It produces nothing by itself.
@@ -35,6 +36,7 @@ An agent runs one playbook or one skill to its stated endpoint, then stops.
 4. **Hand over paths, not names.** Whoever delegates work passes the absolute path of each
    installed `SKILL.md` the worker needs, including its `applies`. Trials showed that name-only
    references fail in both Codex and Claude Code, and that a worker may find the wrong copy.
+   `roadmap` is the exception: it reads the suite where it lives and pins the commit it used.
 5. **State lives in records.** Plans, Tasks, and Specs carry results between steps. The Plan is
    the project's Architecture Decision Record (ADR); records hold what survives the session,
    never the conversation (`policy-records`, `policy-writing`).
@@ -62,24 +64,24 @@ not by this split.
 
 ## Contents
 
-| Kind | Names |
-|---|---|
-| Router | `workflow` |
-| Playbooks | `playbook-prototype`, `playbook-plan`, `playbook-specify`, `playbook-build`, `playbook-fix`, `playbook-performance`, `playbook-reimagine`, `playbook-understand`, `playbook-ship`, `playbook-improve-skills` |
-| Principles | `principle-design-for-verification`, `principle-claim-only-what-you-checked`, `principle-design-for-performance`, `principle-fix-root-causes`, `principle-explain-measurements`, `principle-enforce-with-structure`, `principle-make-work-rerunnable`, `principle-truth-is-a-compilation-target` |
-| Policies | `policy-convergence`, `policy-code-composition`, `policy-code-correctness`, `policy-testing`, `policy-writing`, `policy-records`, `policy-delegation`, `policy-authority` |
-| Plan and specify | `interview`, `to-plan`, `to-task`, `to-spec`, `to-design`, `change-impact`, `prototype` |
-| Build and check | `execute-task`, `check-task`, `check-spec`, `check-runtime`, `check-benchmark`, `review` |
-| Fix | `diagnose` |
-| Performance | `performance`, `hillclimb` |
-| Reimagine | `reimagine-speed`, `reimagine-altitude`, `reimagine-depth`, `reimagine-range` |
-| Understand | `explain-how`, `explain-why`, `catch-up` |
-| Learn | `reflect`, `eval` |
-| Setup and records | `setup-workflow`, `workflow-cli` |
+| Kind              | Names                                                                                                                                                                                                                                                                                            |
+|-------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Entry points      | `workflow`, `roadmap`                                                                                                                                                                                                                                                                            |
+| Playbooks         | `playbook-prototype`, `playbook-plan`, `playbook-specify`, `playbook-build`, `playbook-fix`, `playbook-performance`, `playbook-reimagine`, `playbook-understand`, `playbook-ship`, `playbook-improve-skills`                                                                                     |
+| Principles        | `principle-design-for-verification`, `principle-claim-only-what-you-checked`, `principle-design-for-performance`, `principle-fix-root-causes`, `principle-explain-measurements`, `principle-enforce-with-structure`, `principle-make-work-rerunnable`, `principle-truth-is-a-compilation-target` |
+| Policies          | `policy-convergence`, `policy-code-composition`, `policy-code-correctness`, `policy-testing`, `policy-writing`, `policy-records`, `policy-delegation`, `policy-authority`                                                                                                                        |
+| Plan and specify  | `interview`, `to-plan`, `to-task`, `to-spec`, `to-design`, `change-impact`, `prototype`                                                                                                                                                                                                          |
+| Build and check   | `execute-task`, `check-task`, `check-spec`, `check-runtime`, `check-benchmark`, `review`                                                                                                                                                                                                         |
+| Fix               | `diagnose`                                                                                                                                                                                                                                                                                       |
+| Performance       | `performance`, `hillclimb`                                                                                                                                                                                                                                                                       |
+| Reimagine         | `reimagine-speed`, `reimagine-altitude`, `reimagine-depth`, `reimagine-range`                                                                                                                                                                                                                    |
+| Understand        | `explain-how`, `explain-why`, `catch-up`                                                                                                                                                                                                                                                         |
+| Learn             | `reflect`, `eval`                                                                                                                                                                                                                                                                                |
+| Setup and records | `setup-workflow`, `workflow-cli`                                                                                                                                                                                                                                                                 |
 
 ## Codex invocation policy
 
-`workflow` and `playbook-*` allow implicit invocation, so Codex can route to them.
+`workflow`, `roadmap`, and `playbook-*` allow implicit invocation, so Codex can route to them.
 Every other package sets `allow_implicit_invocation: false` to keep Codex's skill list short.
 This does not affect correctness: delegated work receives paths (rule 4).
 Claude Code ignores `agents/openai.yaml`.
@@ -88,11 +90,11 @@ Claude Code ignores `agents/openai.yaml`.
 
 Sort each change by risk before making it.
 
-| Change | Method |
-|---|---|
-| Rename, move, reference updates | Script it, then run the validator |
-| Merge skills | Move source text verbatim under headings first; rewrite in a later commit |
-| Rewrite | Inventory every obligation first; account for each as kept, moved, or dropped |
+| Change                          | Method                                                                        |
+|---------------------------------|-------------------------------------------------------------------------------|
+| Rename, move, reference updates | Script it, then run the validator                                             |
+| Merge skills                    | Move source text verbatim under headings first; rewrite in a later commit     |
+| Rewrite                         | Inventory every obligation first; account for each as kept, moved, or dropped |
 
 For a rewrite, number every rule, step, exception, example, and qualifier in the source. After
 rewriting, mark each item kept (where), moved (to which package), or dropped (why). An independent
@@ -104,7 +106,9 @@ description; it is not committed.
 These were removed on purpose. An inventory check should mark them dropped, not missing.
 
 - **Orchestrator persona.** `workflow` no longer owns the conversation, relays question rounds, or
-  dispatches work. It routes and keeps the route.
+  dispatches work. It explains and routes.
+- **Route files.** Routes are replaced by roadmaps (`roadmap`). A route was a roadmap run by the
+  owner one phase at a time.
 - **Role and model tables.** The 31 `agent:*` roles and their model rows are gone. Four roles live
   in `policy-delegation`; models default to `inherit` in `setup-workflow`.
 - **Grant vocabulary.** "Combined grants", "reserved gates", and similar terms are replaced by

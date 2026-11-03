@@ -19,7 +19,8 @@ Use this for an explicit pause or a required handoff. A request to keep going is
 ## Record the checkpoint
 
 3. Apply `policy-records` to material outstanding work. Update the owning Task through its
-   procedure, or an existing supporting note when no Task exists. Keep substantial notes in
+   procedure, or an existing supporting note when no Task exists. When the work has a roadmap,
+   also record the first resume action in its progress file. Keep substantial notes in
    `workflow/reference/` or the project's existing location.
 4. Record intent, the current authority boundary, decisions, exact state, completed checks and
    conditions, unresolved issues, resource ownership, evidence paths, the first resume action, and

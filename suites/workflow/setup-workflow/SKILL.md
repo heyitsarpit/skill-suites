@@ -84,5 +84,5 @@ file.
 ## 7. Return and stop
 
 Return changed settings, configuration locations, available commands, and missing prerequisites.
-Name one next action, usually running `workflow`, then stop. Setup does not select a task or
-launch workers.
+Name one next action, usually running `workflow`, then stop. Setup does not select a
+task or launch workers.

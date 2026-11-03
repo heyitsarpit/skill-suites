@@ -16,6 +16,7 @@ FIXTURES = {
     "consumer": ("procedure", False, "  applies: [policy-writing]\n"),
     "playbook-demo": ("playbook", True, "  uses: [consumer]\n"),
     "workflow": ("procedure", True, ""),
+    "roadmap": ("procedure", True, ""),
 }
 
 
@@ -85,7 +86,7 @@ class SuiteValidationTests(unittest.TestCase):
             self.validate()
 
     def test_router_and_playbooks_allow_implicit_invocation(self):
-        for name in ("workflow", "playbook-demo"):
+        for name in ("workflow", "roadmap", "playbook-demo"):
             with self.subTest(name=name):
                 path = self.root / name / "agents/openai.yaml"
                 path.write_text("policy:\n  allow_implicit_invocation: false\n")

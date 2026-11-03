@@ -3,7 +3,7 @@ name: playbook-performance
 description: >-
   Make something faster or lighter against a named workload and budget: one measured improvement,
   or a hillclimb of repeated measured attempts toward a target. Use for "make X faster", a
-  performance pass on the route, or sustained tuning toward a number.
+  performance pass in a roadmap, or sustained tuning toward a number.
 metadata:
   kind: playbook
   uses: [to-task, performance, hillclimb, check-benchmark, execute-task, to-spec, reimagine-speed]
@@ -77,9 +77,10 @@ If there is no target, propose one from the baseline. For an ambitious target, r
    against the accepted baseline. Rejected and inconclusive attempts never advance the baseline. A
    change to a guarantee goes back to the Spec before tuning that depends on it continues.
 
-7. **Close.** Stop at the target, at the budget, when the user holds the work, or at a dead end
-   you can demonstrate. Never quietly change the metric, and report an unmet target honestly. Save
-   the attempt ledger in the Task before removing scratch files, then update the route.
+7. **Close.** Stop at the target, at the budget, when the user holds the work, or at a dead end you
+   can demonstrate. Never quietly change the metric, and report an unmet target honestly. Save the
+   attempt ledger in the Task before removing scratch files, then update the roadmap's progress
+   file, if any.
 
 If you delegate a step, follow `policy-delegation` and hand over the installed skill paths, not
 the names.

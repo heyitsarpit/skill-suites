@@ -17,13 +17,14 @@ Every name says what it is:
 
 | Prefix | What it is |
 |---|---|
-| `workflow` | The router: tells you what to run next and keeps a route per piece of work |
+| `workflow` | The router: explains the suite and tells you what to run next |
+| `roadmap` | Chooses and orders the playbooks and skills that fit a task, as a roadmap |
 | `playbook-*` | Ten units of work you assign: prototype, plan, specify, build, fix, performance, reimagine, understand, ship, improve-skills |
 | `principle-*` | Beliefs that shape judgment everywhere, such as design for verification |
 | `policy-*` | Standards for one kind of work: code composition, testing, records, authority |
 | no prefix | Skills: one method each, such as `to-spec`, `execute-task`, or `diagnose` |
 
-Not sure where to start? Ask `workflow`.
+Not sure where to start? Read [ONBOARDING](ONBOARDING.md), or ask `workflow`.
 
 ## Install locally
 
@@ -56,8 +57,8 @@ documentation, and development scripts are not installed.
    preferences, and offers to add a short principles block to AGENTS.md and CLAUDE.md.
    Installing the suite does not install the [workflow
    CLI](https://github.com/heyitsarpit/spec-lang).
-2. Run `workflow` and describe what you want. It recommends playbooks in order and, once a Plan is
-   approved, keeps a route for that work under `workflow/routes/`.
+2. Run `workflow` and describe what you want. It names the playbook for a small request, or
+   sends a larger task to `roadmap`, which writes a roadmap under `workflow/roadmaps/`.
 3. Run each playbook when you are ready. Each one stops at its endpoint and recommends the next.
    Commits, PRs, merges, and deploys happen only when you ask.
 

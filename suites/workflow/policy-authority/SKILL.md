@@ -41,6 +41,7 @@ that does not depend on that decision.
 ## Carrying authority
 
 - A request that covers several steps covers them; do not ask again for each one.
+- An approved roadmap's Authority section is the user's explicit request for what it lists.
 - A planning request ends at its artifacts. A readiness question does not authorize execution.
 - A checked result adds no permission to commit, publish, merge, message others, or deploy.
 - On "stop", "hold", or "pause", stop starting new work. Finish a running operation if interrupting

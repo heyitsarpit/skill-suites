@@ -3,7 +3,7 @@ name: playbook-plan
 description: >-
   Plan a feature or project: interview the user, record outcomes, decisions with their reasons,
   and verification targets in the Plan (the project's ADR), offer prototypes for unsettled
-  choices, break the approved Plan into Tasks, and start its route. Stops before Specs and code.
+  choices, and break the approved Plan into Tasks. Stops before Specs and code.
   Use for "plan X", a new feature, or an idea that needs shaping.
 metadata:
   kind: playbook
@@ -18,14 +18,13 @@ metadata:
 
 # Plan
 
-This playbook turns an idea into a Plan the user has approved, a set of drafted Tasks, and a route
-that shows the rest of the cycle. The Plan is the project's Architecture Decision Record
-(`policy-records`): it keeps every decision with its reason and consequences for the life of the
-project, so a reader months later can tell what was chosen and why. Nothing here writes Specs or
-code; planning stops once the work is broken down.
+This playbook turns an idea into a Plan the user has approved and a set of drafted Tasks. The Plan
+is the project's Architecture Decision Record (`policy-records`): it keeps every decision with its
+reason and consequences for the life of the project, so a reader months later can tell what was
+chosen and why. Nothing here writes Specs or code; planning stops once the work is broken down.
 
 You read the request, existing Plans, Tasks, and Specs, and the code where it matters. You write
-the Plan, an Epic with its Tasks, and the route file.
+the Plan, an Epic with its Tasks, and the progress file of the work's roadmap, if it has one.
 
 This page is an outline. Most steps name a skill that holds the actual method. Before such a step,
 open that skill's `SKILL.md` in the folder beside this one (`<skills-root>/NAME/SKILL.md`) and
@@ -68,16 +67,16 @@ recommend `playbook-build` with a single Task instead.
    exist yet, building it is a Task as well. Drafting Tasks needs no approval. If the user also
    asked for module contracts, recommend `playbook-specify` before the Tasks are refined.
 
-6. **Start the route.** Create `workflow/routes/<epic>.md` from the route template,
-   `route-template.md` in the references folder of the `workflow` router skill. Mark Plan done with
-   its path, and add the likely next steps with their triggers: usually Specify, Build, a
-   performance pass when the Plan has budgets, and Ship.
+6. **Record progress.** If the work has a roadmap, mark its Plan phase done in the progress file
+   with the Plan's path. Otherwise, for work that needs more than this playbook, recommend
+   `roadmap` to order the rest: usually Specify, Build, a performance pass when the Plan has
+   budgets, and Ship.
 
 If you delegate a step, follow `policy-delegation` and hand over the installed skill paths, not
 the names.
 
 ## What to return
 
-Give the paths of the Plan, the Epic, its Tasks, and the route; the open questions and the gates
+Give the paths of the Plan, the Epic, and its Tasks; the open questions and the gates
 still waiting on the user; any prototype results; and the validation output. Recommend the next
 playbook, usually `playbook-specify`, and stop there without starting it.

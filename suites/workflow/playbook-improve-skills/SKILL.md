@@ -49,10 +49,10 @@ approval before applying anything.
    packages that already own related rules. Extending an existing owner is usually better than
    adding a package that overlaps it.
 
-2. **Define the package.** State its kind (router, playbook, principle, policy, or skill), what
-   triggers it, who reads it, its inputs, what it may write, what it returns, and how you would
-   know it worked. Before drafting, write down a few realistic requests and the success and
-   failure you would observe for each; they become the trials in Prove.
+2. **Define the package.** State its kind (router, roadmap, playbook, principle, policy, or skill),
+   what triggers it, who reads it, its inputs, what it may write, what it returns, and how you would
+   know it worked. Before drafting, write down a few realistic requests and the success and failure
+   you would observe for each; they become the trials in Prove.
 
 3. **Draft under `policy-writing`.** Lead with what the reader should do. Name the actual paths and
    supported commands. A skill holds its whole method in its `SKILL.md`; references hold depth

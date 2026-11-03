@@ -27,7 +27,8 @@ limit, a blocker, or a decision for the user stops the work. Code stays uncommit
 asked for commits; publishing and landing belong to `playbook-ship`.
 
 You read the ready Tasks, the Plan Verification targets they cover, their Specs, and the
-repository state. You write code inside each Task's write scope, Task evidence, and the route.
+repository state. You write code inside each Task's write scope, Task evidence, and
+the progress file of the work's roadmap, if it has one.
 
 Every code change needs a ready Task that owns it, because the Task is where its acceptance and
 evidence live. If there is none, go back to `playbook-plan`, or for a small and clear change, draft
@@ -73,18 +74,18 @@ outline alone misses most of what makes it work.
    or never exercised rules out a completion verdict.
 
 7. **Record.** Store verdicts and evidence in the Tasks. Mark a Task done only after its required
-   gates pass at the final snapshot, then update the route.
+   gates pass at the final snapshot, then update the roadmap's progress file, if any.
 
 If you delegate a step, follow `policy-delegation` and hand over the installed skill paths, not
 the names. Product questions go to the user; technical findings go back to the workers to repair.
 
 ## Kinds of build work
 
-| Situation | Also read |
-|---|---|
-| Change structure, keep behavior | [refactoring](references/refactoring.md) |
-| Match an agreed appearance | [visual parity](references/visual-parity.md) |
-| "Keep working until done", many Tasks, or a long program | [long runs](references/long-runs.md) |
+| Situation                                                | Also read                                    |
+|----------------------------------------------------------|----------------------------------------------|
+| Change structure, keep behavior                          | [refactoring](references/refactoring.md)     |
+| Match an agreed appearance                               | [visual parity](references/visual-parity.md) |
+| "Keep working until done", many Tasks, or a long program | [long runs](references/long-runs.md)         |
 
 ## What to return
 

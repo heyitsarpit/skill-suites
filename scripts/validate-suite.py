@@ -8,6 +8,7 @@ import yaml
 
 KINDS = ("principle", "policy", "procedure", "playbook")
 PREFIX_KIND = {"principle-": "principle", "policy-": "policy", "playbook-": "playbook"}
+ENTRY_POINTS = ("workflow", "roadmap")
 
 
 def heading_id(text):
@@ -48,7 +49,7 @@ def validate(root, retired=()):
             raise ValueError(f"Kind {kind!r} does not match the name prefix: {entry}")
         policy = yaml.safe_load((entry.parent / "agents/openai.yaml").read_text()) or {}
         implicit = policy.get("policy", {}).get("allow_implicit_invocation", True)
-        expected_implicit = name == "workflow" or kind == "playbook"
+        expected_implicit = name in ENTRY_POINTS or kind == "playbook"
         if implicit is not expected_implicit:
             raise ValueError(f"Invalid Codex implicit invocation policy: {entry}; "
                              f"expected {expected_implicit}")

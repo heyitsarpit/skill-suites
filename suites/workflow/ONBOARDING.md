@@ -1,6 +1,7 @@
 # Start using Workflow
 
-Run `setup-workflow` once, then ask `workflow` what to do. You do not need to learn the catalogue.
+Run `setup-workflow` once, then ask `workflow` what to do. You do not need to learn the
+catalogue. For a task that needs several playbooks, `roadmap` chooses and orders them for you.
 Here, `workflow` names the router skill; in a terminal, `workflow` names the separate CLI.
 
 ## How it works
@@ -15,18 +16,18 @@ Here, `workflow` names the router skill; in a terminal, `workflow` names the sep
 
 ## The ten playbooks
 
-| Playbook | Use when you want to | Stops at |
-|---|---|---|
-| `playbook-prototype` | Settle a design that can't be checked right away | A converged design, audited suites |
-| `playbook-reimagine` | Find a much better approach before committing | Researched options |
-| `playbook-plan` | Plan a feature, project, or idea | Approved Plan, drafted Tasks, a route |
-| `playbook-specify` | Write module contracts for planned work | Checked Specs, refined Tasks |
-| `playbook-build` | Build ready Tasks, or keep going until done | Checked, uncommitted code |
-| `playbook-fix` | Fix something broken, or diagnose a symptom or trace | A cited cause, or a proven repair |
-| `playbook-performance` | Make something faster, or climb toward a target | A measured result |
-| `playbook-understand` | Learn how or why something works, or catch up | A cited answer |
-| `playbook-ship` | Review, open a PR, get it green, land it, clean up | The stage you named |
-| `playbook-improve-skills` | Learn from a session, or write or test a skill | Approved, validated changes |
+| Playbook                  | Use when you want to                                 | Stops at                           |
+|---------------------------|------------------------------------------------------|------------------------------------|
+| `playbook-prototype`      | Settle a design that can't be checked right away     | A converged design, audited suites |
+| `playbook-reimagine`      | Find a much better approach before committing        | Researched options                 |
+| `playbook-plan`           | Plan a feature, project, or idea                     | Approved Plan, drafted Tasks       |
+| `playbook-specify`        | Write module contracts for planned work              | Checked Specs, refined Tasks       |
+| `playbook-build`          | Build ready Tasks, or keep going until done          | Checked, uncommitted code          |
+| `playbook-fix`            | Fix something broken, or diagnose a symptom or trace | A cited cause, or a proven repair  |
+| `playbook-performance`    | Make something faster, or climb toward a target      | A measured result                  |
+| `playbook-understand`     | Learn how or why something works, or catch up        | A cited answer                     |
+| `playbook-ship`           | Review, open a PR, get it green, land it, clean up   | The stage you named                |
+| `playbook-improve-skills` | Learn from a session, or write or test a skill       | Approved, validated changes        |
 
 New work usually runs **Plan → Specify → Build → Ship**, with **Reimagine** before it when the
 direction is open and a **Performance** pass when the Plan has budgets.
@@ -35,12 +36,12 @@ direction is open and a **Performance** pass when the Plan has budgets.
 
 Use these as separate turns:
 
-1. > Use workflow. I want to add search to this app.
+1. > Use roadmap. I want to add search to this app.
 
-   The router recommends a route, usually Plan, Specify, Build, Ship.
+   It writes a roadmap, usually Plan, Specify, Build, Ship, and asks you to approve it.
 2. > Run playbook-plan for search.
 
-   Answer its questions, approve the Plan, and it drafts Tasks and starts the route.
+   Answer its questions, approve the Plan, and it drafts Tasks.
 3. > Run playbook-specify for the search Tasks.
 
    It writes and independently checks the module Specs.
@@ -49,7 +50,10 @@ Use these as separate turns:
    It implements, checks acceptance independently, repairs, and records evidence.
 5. > What's next?
 
-   The router reads the route and recommends the next step, such as opening a PR.
+   `workflow` reads the roadmap's progress and recommends the next step, such as opening a PR.
+
+An approved roadmap can also be handed to an agent, which runs it phase by phase until it reaches
+one of the roadmap's stops.
 
 Name the endpoint you want. "Plan it" ends at the Plan. "Build it" does not include committing.
 Say "stop" or "pause" to halt work with a recoverable checkpoint.
@@ -59,30 +63,30 @@ Say "stop" or "pause" to halt work with a recoverable checkpoint.
 The Plan is the project's Architecture Decision Record (ADR). It keeps each decision, its reason,
 and its consequences for the life of the project. There is no separate ADR file.
 
-| Record | Question it answers |
-|---|---|
-| Plan (the ADR) | What did we decide, why, and what does it cost? |
-| Plan outcomes | What must work for the user? |
-| Plan decisions | Which approach did we choose, and why? |
-| Plan verification | What observations show the outcomes work? |
-| Spec requirements | What behavior must this module provide? |
-| Spec invariants | What must always hold for this module to be correct? |
-| Tasks | What bounded work is next, how is it accepted, and what evidence did it produce? |
+| Record            | Question it answers                                                              |
+|-------------------|----------------------------------------------------------------------------------|
+| Plan (the ADR)    | What did we decide, why, and what does it cost?                                  |
+| Plan outcomes     | What must work for the user?                                                     |
+| Plan decisions    | Which approach did we choose, and why?                                           |
+| Plan verification | What observations show the outcomes work?                                        |
+| Spec requirements | What behavior must this module provide?                                          |
+| Spec invariants   | What must always hold for this module to be correct?                             |
+| Tasks             | What bounded work is next, how is it accepted, and what evidence did it produce? |
 
-Plans live in `workflow/plans/`, Tasks in `workflow/tasks/`, routes in `workflow/routes/`.
+Plans live in `workflow/plans/`, Tasks in `workflow/tasks/`, roadmaps in `workflow/roadmaps/`.
 Specs follow project placement and are indexed in `workflow/spec.index`.
 
 ## Skills you might call directly
 
-| Area | Skills |
-|---|---|
-| Plan and specify | `interview`, `to-plan`, `to-task`, `to-spec`, `to-design`, `change-impact`, `prototype` |
-| Build and check | `execute-task`, `check-task`, `check-spec`, `check-runtime`, `check-benchmark`, `review` |
-| Fix and performance | `diagnose`, `performance`, `hillclimb` |
-| Explore | `reimagine-speed`, `reimagine-altitude`, `reimagine-depth`, `reimagine-range` |
-| Understand | `explain-how`, `explain-why`, `catch-up` |
-| Learn | `reflect`, `eval` |
-| Setup | `setup-workflow`, `workflow-cli` |
+| Area                | Skills                                                                                   |
+|---------------------|------------------------------------------------------------------------------------------|
+| Plan and specify    | `interview`, `to-plan`, `to-task`, `to-spec`, `to-design`, `change-impact`, `prototype`  |
+| Build and check     | `execute-task`, `check-task`, `check-spec`, `check-runtime`, `check-benchmark`, `review` |
+| Fix and performance | `diagnose`, `performance`, `hillclimb`                                                   |
+| Explore             | `reimagine-speed`, `reimagine-altitude`, `reimagine-depth`, `reimagine-range`            |
+| Understand          | `explain-how`, `explain-why`, `catch-up`                                                 |
+| Learn               | `reflect`, `eval`                                                                        |
+| Setup               | `setup-workflow`, `workflow-cli`                                                         |
 
 Example: "Use `review` on this branch. Findings only."
 
