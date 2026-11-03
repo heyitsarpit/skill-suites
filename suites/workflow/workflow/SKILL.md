@@ -31,6 +31,7 @@ questions with your recommendation stated separately.
 | The user wants to | Playbook |
 |---|---|
 | Find a much better approach before committing | `playbook-reimagine` |
+| Settle a design whose correctness can't be checked right away | `playbook-prototype` |
 | Plan a feature, project, or idea | `playbook-plan` |
 | Write module contracts for planned work | `playbook-specify` |
 | Build ready Tasks, or keep going until done | `playbook-build` |

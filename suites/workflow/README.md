@@ -18,7 +18,7 @@ Every name says what it is:
 | Prefix | What it is |
 |---|---|
 | `workflow` | The router: tells you what to run next and keeps a route per piece of work |
-| `playbook-*` | Nine units of work you assign: plan, specify, build, fix, performance, reimagine, understand, ship, improve-skills |
+| `playbook-*` | Ten units of work you assign: prototype, plan, specify, build, fix, performance, reimagine, understand, ship, improve-skills |
 | `principle-*` | Beliefs that shape judgment everywhere, such as design for verification |
 | `policy-*` | Standards for one kind of work: code composition, testing, records, authority |
 | no prefix | Skills: one method each, such as `to-spec`, `execute-task`, or `diagnose` |

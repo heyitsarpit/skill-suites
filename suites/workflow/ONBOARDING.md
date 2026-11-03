@@ -13,10 +13,11 @@ Here, `workflow` names the router skill; in a terminal, `workflow` names the sep
 - **Evidence or it did not happen.** Results say what ran, on which revision, and what is still
   unverified.
 
-## The nine playbooks
+## The ten playbooks
 
 | Playbook | Use when you want to | Stops at |
 |---|---|---|
+| `playbook-prototype` | Settle a design that can't be checked right away | A converged design, audited suites |
 | `playbook-reimagine` | Find a much better approach before committing | Researched options |
 | `playbook-plan` | Plan a feature, project, or idea | Approved Plan, drafted Tasks, a route |
 | `playbook-specify` | Write module contracts for planned work | Checked Specs, refined Tasks |
