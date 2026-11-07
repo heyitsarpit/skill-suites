@@ -99,7 +99,8 @@ These shape how every skill works. You rarely call them directly.
   `principle-explain-measurements`, `principle-enforce-with-structure`,
   `principle-make-work-rerunnable`, `principle-truth-is-a-compilation-target`.
 - **Policies:** `policy-code-composition`, `policy-code-correctness`, `policy-testing`,
-  `policy-writing`, `policy-records`, `policy-delegation`, `policy-authority`.
+  `policy-writing`, `policy-records`, `policy-delegation`, `policy-authority`,
+  `policy-convergence`.
 
 ## When something is missing
 

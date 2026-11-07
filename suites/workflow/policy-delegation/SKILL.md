@@ -80,6 +80,10 @@ overrides from the user. When nothing is recorded, inherit the current model.
 - Ask once for missing evidence. If it is still missing, record the gap in the owning Task.
 - After integrating the workers' changes, run the checks on the integrated version.
 - Bound every command's time, and never wait on background work that has no bound.
+- Never run a command that reads standard input without feeding it. A shell tool's input may stay
+  open, and the command then waits for ever.
+- Before each wait, check for stray processes your workers started and stop them by exact process
+  id, after confirming their parent chain. Never stop the user's own processes or anything by name.
 - Elapsed time alone does not prove a stall. Compare activity with expected progress.
   Cancel or isolate a stalled attempt before giving its write scope to a replacement.
 - After a restart, recover records and actual worker state before dispatching.
