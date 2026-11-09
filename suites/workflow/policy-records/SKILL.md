@@ -20,7 +20,7 @@ finding, or draft belongs. They are not a memory dump or a transcript.
 |---|---|---|---|
 | Plan | The project's ADR | The project | `to-plan` |
 | Spec | A behavioral contract | The module | `to-spec` |
-| Epic | A large piece of work: its contract, its phases and Tasks, its loop, its notes | Until closed | skill:to-epic, skill:to-loop |
+| Epic | A large piece of work: its contract, its phases and Tasks, its loop, its notes | Until closed | skill:to-epic, skill:build-a-loop |
 | Task | A unit of work and its evidence | Until done | `to-task` |
 | Exploration | Working material, no authority | Until adopted or dropped | Its author |
 
@@ -28,7 +28,7 @@ finding, or draft belongs. They are not a memory dump or a transcript.
 - **Spec:** requirements, invariants, and test obligations.
 - **Epic:** its contract (goal, stages and gates, scope, authority, budget, glossary), written by
   skill:to-epic; its phases, one file each; its loop fields (`skill`, `run`, `instructions`,
-  `cadence`, `stops`), written by skill:to-loop; and its notes. Notes are append-only history:
+  `cadence`, `stops`), written by skill:build-a-loop; and its notes. Notes are append-only history:
   approvals, rulings, decisions, stops and events. A correction is a new note linking the old one.
 - **Task:** scope, acceptance criteria, findings, and evidence. `to-task` creates Tasks; the
   procedure doing the work (`execute-task`, `hillclimb`) updates them.

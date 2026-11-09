@@ -29,7 +29,7 @@ asked for commits; publishing and landing belong to `playbook-ship`.
 
 You read the ready Tasks, the Plan Verification targets they cover, their Specs, and the
 repository state. You write code inside each Task's write scope, Task evidence, and
-notes on the work's Epic, if it runs as a loop (skill:to-loop).
+notes on the work's Epic, if it runs as a loop (skill:build-a-loop).
 
 Every code change needs a ready Task that owns it, because the Task is where its acceptance and
 evidence live. If there is none, go back to `playbook-plan`, or for a small and clear change, draft

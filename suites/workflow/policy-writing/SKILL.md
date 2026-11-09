@@ -3,7 +3,7 @@ name: policy-writing
 description: >-
   The writing standard for workflow records, skills, and agent instructions: record the result,
   not the session; lead with the point; show concrete examples; keep tables narrow and lines
-  under 100 characters. Use whenever drafting or revising prose. Does not define record schemas
+  under 120 characters. Use whenever drafting or revising prose. Does not define record schemas
   or CLI operations.
 metadata:
   kind: policy
@@ -156,7 +156,7 @@ after:
 
 ## Check the draft
 
-- Keep authored Markdown source lines at most 100 characters, including indentation. Table rows
+- Keep authored Markdown source lines at most 120 characters, including indentation. Table rows
   and literals that cannot wrap safely (long URLs, code, identifiers) are the exceptions.
 - Preserve literal code, URLs, identifiers, and quotations when wrapping would alter them.
 - Preserve meaning when splitting sentences. Exempt literal code and quotations from word limits.

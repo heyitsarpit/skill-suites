@@ -70,7 +70,7 @@ recommend `playbook-build` with a single Task instead.
 6. **Record progress.** If the work runs as a loop, append a note to its Epic with the Plan's
    path. Otherwise, for work that needs more than this playbook, recommend skill:to-epic next: it
    writes the Epic from this Plan and orders the rest (usually Specify, Build, a performance pass
-   when the Plan has budgets, and Ship), and skill:to-loop then writes the loop.
+   when the Plan has budgets, and Ship), and skill:build-a-loop then writes the loop.
 
 If you delegate a step, apply skill:policy-delegation and hand over the installed
 skill paths, not the names.
@@ -81,5 +81,5 @@ Give the paths of the Plan and its Tasks (and the Epic, if one exists); the open
 the gates
 still waiting on the user; any prototype results; and the validation output. Recommend the next
 step, and stop there without starting it: skill:to-epic when the work needs more than one
-playbook or a long run (the Epic, then skill:to-loop for the loop), otherwise usually
+playbook or a long run (the Epic, then skill:build-a-loop for the loop), otherwise usually
 `playbook-specify`.

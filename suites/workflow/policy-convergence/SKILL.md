@@ -32,7 +32,7 @@ Converge when any of these is true:
 
 - **The same part fails twice.** Two reviews in a row find the same root cause in one part: two
   designs or fixes of one mechanism have failed (counted from the Failure comments,
-  skill:to-loop's R35). Start the third from every requirement at once, not from the second
+  skill:build-a-loop's R35). Start the third from every requirement at once, not from the second
   attempt. This is the default convergence threshold: 2 consecutive reviews.
 - **The failure moves one step.** A fix closes one trace and the next review finds the same kind of
   failure one step further on. That is one root cause, not several bugs.
