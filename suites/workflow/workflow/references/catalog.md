@@ -12,7 +12,7 @@ Keep this list by hand: when a package is added, renamed, or deleted, change its
   run.
 - `to-epic`: from a Plan, choose and order the playbooks and skills for a task, written as an Epic
   with phases and Tasks; with no Plan, recommend `playbook-plan` first.
-- `to-loop`: the entry point for long work. Check, in order, that intent is clear (else
+- `build-a-loop`: the entry point for long work. Check, in order, that intent is clear (else
   `interview`), a Plan exists (else `playbook-plan`) and an Epic exists (else `to-epic`), then
   write the loop that runs the Epic into the Epic file: starting and resuming, the review cron,
   mid-run instructions, done states and stops.
@@ -74,13 +74,8 @@ Keep this list by hand: when a package is added, renamed, or deleted, change its
 - `reflect`: turn a session's lessons into skill edits, checks, records, or preferences.
 - `eval`: test with trials whether a skill or prompt change changes how agents behave.
 
-## Setup and records
+## Records
 
-- `setup-workflow`: configure the installed skill library: `tools.md` (CLI, lint, formatter and the
-  installed library revision), the skills roots in `workflow/config.json` so `skill:` links
-  resolve, Lead and Sidecar model preferences, the instruction-file block, and the roadmap
-  migration. Rerun it after updating the library, or when `workflow check` reports dangling
-  `skill:` links.
 - `workflow-cli`: find work (list, next, status), read and write Plans, Epics, Tasks, Specs and
   Epic notes, link records (`@`, `code:`, `skill:`), check them (check, refs).
 

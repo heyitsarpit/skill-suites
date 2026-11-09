@@ -3,7 +3,7 @@ name: workflow
 description: >-
   Start here. Router and guide for the Workflow skill library: for "where do I start?", "what
   should I run?", "what's next?", "stop", or "how does this work?", it explains the library and
-  recommends the playbook or skill to run, or to-loop first for long work or a task that needs
+  recommends the playbook or skill to run, or build-a-loop first for long work or a task that needs
   several playbooks (it leads to interview, playbook-plan, to-epic and the loop in order).
   Recommends only; does not run the work.
 metadata:
@@ -33,8 +33,7 @@ separately.
 
 | The user wants to | Run |
 |---|---|
-| Set up or reconfigure the library (tools, skills roots, models, instruction block) | skill:setup-workflow |
-| Start long work, or work that needs several playbooks: check what is missing | skill:to-loop |
+| Start long work, or work that needs several playbooks: check what is missing | skill:build-a-loop |
 | Settle what the user wants, when intent is unclear | skill:interview |
 | Plan the work, when there is no adequate Plan | `playbook-plan` |
 | Write the Epic (phases and Tasks) from the Plan | skill:to-epic |
@@ -51,12 +50,11 @@ separately.
 | Learn from a session, or write, fix, or test a skill | `playbook-improve-skills` |
 
 A single bounded request goes straight to its playbook, or to one skill, for example `review` for a
-diff or `check-runtime` for a flow. Recommend skill:to-epic or skill:to-loop instead when the work
+diff or `check-runtime` for a flow. Recommend skill:to-epic or skill:build-a-loop instead when the work
 needs more than one playbook, is a long run an agent works through, or has checks that must be
 built first. Long work has one order, each step only if missing: skill:interview (intent is
-unclear), `playbook-plan` (no adequate Plan), skill:to-epic (the Epic, from the Plan), skill:to-loop
-(the loop); recommend the first missing step. If the tools record skill:setup-workflow wrote reports
-commands not configured, recommend skill:setup-workflow first. [The
+unclear), `playbook-plan` (no adequate Plan), skill:to-epic (the Epic, from the Plan), skill:build-a-loop
+(the loop); recommend the first missing step. [The
 catalog](references/catalog.md) lists every package with when to use it.
 
 Return the recommendation with why it fits and a ready-to-paste instruction. The user describes the

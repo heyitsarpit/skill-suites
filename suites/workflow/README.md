@@ -20,7 +20,7 @@ Every name says what it is:
 |---|---|
 | `workflow` | The router: explains the skill library and tells you what to run next |
 | `to-epic` | Writes the Epic (`workflow/tasks/<EPIC>/epic.task`): its phases and Tasks, from the Plan |
-| `to-loop` | Entry point for long work: recommends the missing step (interview, Plan, Epic), then writes the loop into the Epic |
+| `build-a-loop` | Entry point for long work: recommends the missing step (interview, Plan, Epic), then writes the loop into the Epic |
 | `playbook-*` | Ten units of work you assign: prototype, plan, specify, build, fix, performance, reimagine, understand, ship, improve-skills |
 | `principle-*` | Beliefs that shape judgment everywhere, such as design for verification |
 | `policy-*` | Standards for one kind of work: code composition, testing, records, authority |
@@ -28,55 +28,112 @@ Every name says what it is:
 
 Not sure where to start? Read [ONBOARDING](ONBOARDING.md), or ask `workflow`.
 
-## Install locally
+## Install
+
+Download the skill library, and link only two skills into your agent harness. Most skills stay
+unlinked on purpose: every linked skill adds its description to each session's context, and too
+many installed skills overwhelm the agent with skills you do not need. Everything else is read from
+the download by path, when a step needs it.
+
+Link these two, and no others to start with:
+
+| Skill | Why it is always linked |
+|---|---|
+| `workflow-cli` | Every session that touches Plans, Epics, Tasks or Specs uses the `workflow` CLI |
+| `workflow` | The router: start here; it tells you what to run next |
 
 Run from your project's root. Node.js and npm are required.
 
 ```sh
-npx skills@1.7.2 add /Users/arpit/Developer/workflow/skills/suites/workflow --skill '*' --agent codex claude-code
+npx skills@1.7.2 add /Users/arpit/Developer/workflow/skills/suites/workflow --skill workflow --skill workflow-cli --agent codex claude-code
 ```
 
-Replace the source path with your checkout's location. Remove an agent name to target only one.
-Install the complete skill library; playbooks hand their skills to agents by installed path.
-Other suites have separate installation commands in the [repository guide](../../README.md).
-
-## Install from GitHub
+From GitHub (the published revision; local unpublished edits need the local command):
 
 ```sh
-npx skills@1.7.2 add https://github.com/heyitsarpit/workflow/tree/main/suites/workflow --skill '*' --agent codex claude-code
+npx skills@1.7.2 add https://github.com/heyitsarpit/workflow/tree/main/suites/workflow --skill workflow --skill workflow-cli --agent codex claude-code
 ```
 
-This installs the published revision. Local unpublished edits need the local command.
+Replace the local path with your checkout's location. Remove an agent name to target only one.
+Installing the skills does not install the [workflow CLI](https://github.com/heyitsarpit/spec-lang).
 
-The installer keeps the editable skill library in `.agents/skills/` for Codex and links Claude
-Code's
-`.claude/skills/` to it, so setup changes are shared by both agents. Repository guidance, library
-documentation, and development scripts are not installed.
+You may link other skills of your choosing and edit them; add `--skill NAME` for each. Common picks:
+
+| Skill | Link it when |
+|---|---|
+| `build-a-loop` | You start long work and want an agent to run an Epic (the flagship entry point) |
+| `to-epic` | You turn a Plan into an Epic with phases and Tasks |
+| `playbook-plan` | You settle outcomes and decisions before building |
+| `playbook-build` | You hand an agent a bounded build |
+| `execute-task` | An agent implements one Task with its checks |
+| `review` | You want findings on a diff or branch |
+| `diagnose` | You are chasing a bug to its root cause |
+| `interview` | Your intent is unclear and you want numbered question rounds |
 
 ## Set up and start
 
-1. Run `setup-workflow` (in Claude Code, `/setup-workflow`). It records the workflow CLI, lint and
-   formatter commands, and the installed library revision in the installed
-   `setup-workflow/references/tools.md`; writes the skills roots into `workflow/config.json` so
-   `skill:` links resolve; confirms the Lead and Sidecar model preferences; offers to add a short
-   principles block to AGENTS.md and CLAUDE.md; and offers to migrate an old roadmap. Installing
-   the skill library does not install the [workflow CLI](https://github.com/heyitsarpit/spec-lang).
-2. Run `workflow` and describe what you want. It names the playbook for a small request. For
+1. Create `workflow/config.json` in your project. `workflow init` does not write it yet, so write
+   it by hand: an ordered array of skill-library roots (absolute or repository-relative). A
+   `skill:NAME` link resolves to the first root that has `NAME/SKILL.md`; list several libraries to
+   search them in order.
+
+   ```json
+   { "skills": ["/Users/arpit/Developer/workflow/skills/suites/workflow"] }
+   ```
+
+2. Add this line to the project's agent instructions (`AGENTS.md`, or `CLAUDE.md` in Claude Code),
+   so every agent writes workflow records the same way. An agent installing the library does this
+   step itself:
+
+   ```markdown
+   - Every prose section of a `.plan`, `.task` or `.spec` is valid Markdown plus the workflow links
+     (`@id`, `code:path#symbol`, `skill:name#heading`): use headings, lists, tables and fenced code
+     where they help; lines at most 120 characters (`workflow format --write` wraps them).
+   ```
+
+3. Run `workflow` and describe what you want. It names the playbook for a small request. For
    long work the order is: `interview` if your intent is unclear, `playbook-plan` if there is no
    Plan, `to-epic` to write the Epic (its phases and Tasks, under `workflow/tasks/`), then
-   `to-loop` to write the loop an agent runs. `to-loop` checks that order and recommends the
-   missing step.
-3. Run each playbook when you are ready. Each one stops at its endpoint and recommends the next.
+   `build-a-loop` to write the loop an agent runs. `build-a-loop` checks that order and
+   recommends the missing step.
+4. Run each playbook when you are ready. Each one stops at its endpoint and recommends the next.
    Commits, PRs, merges, and deploys happen only when you ask.
 
-Use project-local installs: setup edits the installed skill library for this repository.
+Agents read the lint, format and test commands from your project's own instruction files and
+package files, and use the harness pair of models (Opus and Haiku in Claude Code, Sol and Luna in
+Codex) unless you override them in a request or in an Epic's `instructions`.
+
+Optional: add working principles to your AGENTS.md or CLAUDE.md yourself. Each line names the
+package with the full rules:
+
+```markdown
+## Working principles
+
+- Design for verification: turn every material claim into something checkable before building it
+  (`principle-design-for-verification`).
+- Claim only what you checked: report what ran, on which revision, and what stayed unverified
+  (`principle-claim-only-what-you-checked`).
+- Fix root causes: reproduce, trace to the mechanism, and question the premise after two failed
+  fixes (`principle-fix-root-causes`).
+- Explain measurements: do not trust a number until you know what limits it
+  (`principle-explain-measurements`).
+- Design for performance: name the workload and budget when you design; reduce work first
+  (`principle-design-for-performance`).
+- Enforce with structure: turn a recurring mistake into a type, check, or lint
+  (`principle-enforce-with-structure`).
+- Make work rerunnable: script repeated edits, analyses, and checks (`principle-make-work-rerunnable`).
+- Authority: commits, pushes, PRs, merges, deploys, and messages need an explicit request
+  (`policy-authority`).
+- Records: the Plan is the project's ADR (each decision with its reason); Specs own contracts;
+  Tasks own work and evidence. Record the result, never the session (`policy-records`).
+- Not sure what to run? Ask the `workflow` router.
+```
 
 ## Update
 
-Save project-specific edits, including `setup-workflow` records, before updating. Rerun the
-install command, then rerun setup so `tools.md` records the new revision, and restore the
-confirmed configuration. Running Epics keep their pinned revision until you approve moving it.
-Do not combine an editable install with a plugin installation of the same skill library.
+Pull or re-download the library, and rerun the install command for the two linked skills. Running
+Epics keep their pinned revision (`git -C <library repo> rev-parse --short HEAD`) until you approve
+moving it. Do not combine an editable install with a plugin installation of the same skill library.
 
 ## Validate before shipping
 
@@ -89,8 +146,7 @@ python3 -m venv .venv
 ```
 
 The check installs each suite into a temporary project, validates metadata, declared dependencies,
-and links, and proves both agents share an editable tools record without modifying the source
-checkout. It checks installation, not agent behavior; run trials with `eval` before claiming
+and links, and proves both agents share the installed copies without modifying the source checkout. It checks installation, not agent behavior; run trials with `eval` before claiming
 behavior.
 
 ## Credits

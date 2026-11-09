@@ -1,30 +1,33 @@
 # Start using Workflow
 
-Run `setup-workflow` once, then ask `workflow` what to do. You do not need to learn the catalog.
+Link `workflow` and `workflow-cli` once, then ask `workflow` what to do. You do not need to learn the catalog.
 Here, `workflow` names the router skill; in a terminal, `workflow` names the separate CLI.
 
 For work that needs several playbooks, or a long run an agent works through, there are two more
 steps. An **Epic** is one record for the whole job: its phases, how each is verified, and how the
 work is run. `to-epic` writes it from your Plan. The **loop** is the part of the Epic that says how
-an orchestrator agent starts, resumes, reviews and stops the work; `to-loop` writes it into the
-Epic. `to-loop` is the entry point for long work: it checks what is missing and recommends it.
+an orchestrator agent starts, resumes, reviews and stops the work; `build-a-loop` writes it into the
+Epic. `build-a-loop` is the entry point for long work: it checks what is missing and recommends it.
 
 Package names in records are written `skill:NAME`, such as `skill:to-epic`. It is a link to that
-package, resolved through the skills roots in `workflow/config.json`; `workflow refs skill:NAME`
+package, resolved through the `skills` array in `workflow/config.json`; `workflow refs skill:NAME`
 lists everything that links to it. In this guide, packages are named in backticks.
 
 ## Day one
 
-1. Install the skill library with the command in the [README](README.md).
-2. Run `setup-workflow` (in Claude Code, `/setup-workflow`). It records `tools.md` (the workflow
-   CLI, lint and formatter commands, and the installed library revision), writes the skills roots
-   into `workflow/config.json` so `skill:` links resolve, confirms the Lead and Sidecar model
-   preferences, offers the principles block for AGENTS.md and CLAUDE.md, and offers the migration
-   of an old roadmap.
-3. In a terminal, run `workflow --help` to confirm the CLI works.
-4. Run `workflow init` if the project has no records yet.
-5. Run `workflow status` to see the project's Epics, pending decisions and ready Tasks.
-6. Tell `workflow`: "Use workflow. I want X." For long work, say: "Use to-loop. I want X."
+1. Download the skill library and link only `workflow` and `workflow-cli`, with the command in the
+   [README](README.md#install). Other skills are read from the download by path; link more only if
+   you want them.
+2. Create `workflow/config.json` with a `skills` array of skill-library roots, by hand
+   (`workflow init` does not write it yet), for example
+   `{ "skills": ["/path/to/skills/suites/workflow"] }`. `skill:` links resolve through it.
+3. Add the one-line records rule to the project's `AGENTS.md` (or `CLAUDE.md`), from the
+   [README](README.md#set-up-and-start): record prose is valid Markdown plus workflow links, lines at
+   most 120 characters. An agent setting up the library adds it itself.
+4. In a terminal, run `workflow --help` to confirm the CLI works.
+5. Run `workflow init` if the project has no records yet.
+6. Run `workflow status` to see the project's Epics, pending decisions and ready Tasks.
+7. Tell `workflow`: "Use workflow. I want X." For long work, say: "Use build-a-loop. I want X."
 
 ## How it works
 
@@ -62,16 +65,16 @@ Long work has one order, and each step is needed only if it is missing:
 1. `interview`, if your intent is unclear: it settles your decisions in numbered rounds.
 2. `playbook-plan`, if the work has no adequate Plan.
 3. `to-epic`, which writes the Epic, its phases and Tasks, from the Plan.
-4. `to-loop`, which writes the loop into the Epic.
+4. `build-a-loop`, which writes the loop into the Epic.
 
-`to-loop` checks these in order and recommends the first missing step; `to-epic` expects a Plan.
+`build-a-loop` checks these in order and recommends the first missing step; `to-epic` expects a Plan.
 Neither runs another step itself.
 
 ## Your first feature
 
 Use these as separate turns:
 
-1. > Use to-loop. I want to add search to this app.
+1. > Use build-a-loop. I want to add search to this app.
 
    There is no Plan yet, so it recommends `playbook-plan` (or `interview` first if your intent is
    unclear) and stops.
@@ -84,13 +87,13 @@ Use these as separate turns:
    Phases are by class (non-verifiable, not readily verifiable, verifiable) and kind (ticket,
    feature, performance, verification-suite), such as a design ruling, then a verification suite,
    then the feature built against it.
-4. > Use to-loop for the search Epic.
+4. > Use build-a-loop for the search Epic.
 
    It writes the loop into the draft Epic. You approve the Epic and its loop together; the Epic
    then becomes `active`.
 5. > Run the loop in `workflow/tasks/<EPIC>/epic.task`
 
-   An agent runs it until it reaches one of the stops (`to-loop`'s stop list plus the Epic's
+   An agent runs it until it reaches one of the stops (`build-a-loop`'s stop list plus the Epic's
    `stops`).
 
 To run the phases by hand instead, skip the loop: run each playbook (for example
@@ -138,7 +141,7 @@ change, and the agent reverses it as its `Reverse:` line says and sets `User's r
 | Explore             | `reimagine-speed`, `reimagine-altitude`, `reimagine-depth`, `reimagine-range`            |
 | Understand          | `explain-how`, `explain-why`, `catch-up`                                                 |
 | Learn               | `reflect`, `eval`                                                                        |
-| Setup and records   | `setup-workflow`, `workflow-cli`                                                         |
+| Records             | `workflow-cli`                                                                           |
 
 Example: "Use `review` on this branch. Findings only."
 
@@ -155,11 +158,11 @@ These shape how every skill works. You rarely call them directly.
   `policy-writing`.
 - `policy-verification` says how to choose, build, prove and maintain verification suites.
 - `policy-delegation` picks models by harness: Opus and Haiku on Claude Code, Sol and Luna on
-  Codex. Override them in your request, in an Epic's `instructions`, or in `setup-workflow`.
+  Codex. Override them in your request or in an Epic's `instructions`.
 
 ## When something is missing
 
-For a missing skill, check the installation. For missing tools or changed model preferences, rerun
-`setup-workflow`; rerun it too after updating the library, or when `workflow check` reports
-dangling `skill:` links. For unclear scope, ask `workflow`. For inherited work, run
-`playbook-understand` to catch up first.
+For a missing skill, check that `workflow/config.json`'s `skills` array points at the library
+download. When `workflow check` reports dangling `skill:` links, fix that array. For lint and
+test commands, agents read your project's instruction and package files. For unclear scope, ask
+`workflow`. For inherited work, run `playbook-understand` to catch up first.
