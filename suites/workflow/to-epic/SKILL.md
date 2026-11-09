@@ -296,7 +296,8 @@ The kind changes the iteration and the stops, never how the phase is verified:
     skill:execute-task, skill:check-task.
 - **Feature** (label `feature`), including a port to another runtime or platform.
   - One iteration: the next ready Task in dependency order: build, check independently, repair.
-    Build a walking skeleton before building broadly.
+    Build a walking skeleton before building broadly. Split Tasks by behavior, each naming the
+    checks it writes first and sees fail (skill:execute-task, step 1).
   - Stops: the stop list only; it already covers decisions only the user can make and guarantee
     changes.
   - Draw from: skill:playbook-build (its long-runs reference), skill:playbook-specify when

@@ -51,7 +51,9 @@ with the parts they do not affect.
 1. **Build in small, complete slices.** Get a walking skeleton (one narrow path, end to end)
    working early, and check it against the acceptance criteria before you widen it. Work against
    the Task, the current contracts, any reproduction or cause findings, the allowed write paths,
-   and the exact base. Update the code that consumes your change, within scope. When several agents
+   and the exact base. For each new behavior, write its check first, with the expected value from
+   its cited Spec rule or acceptance criterion, and see it fail before you write the code that makes
+   it pass. Update the code that consumes your change, within scope. When several agents
    work at once, one of them owns each shared file, record, or Git operation, so writes never
    collide.
 
