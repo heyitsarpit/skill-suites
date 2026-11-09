@@ -49,18 +49,23 @@ the file directly, using an existing Task as your format reference.
    them, each change paired with its check.
 
 3. **Write it for a reader who was not there.** A lead starts with only the Task, its links and
-   its brief. Open the `description` with one BLUF line, then SBAR, within the bound in
-   skill:policy-writing#lead-with-a-point. Give each part its own paragraph, with a blank line
-   between them:
-   - **BLUF:** the deliverable and when it is done, in one sentence.
-   - **Situation:** what is true now that makes this Task needed.
-   - **Background:** only links: the Spec rules, records, code and earlier Tasks it builds on, and
-     a "Read first" list of the two to four a lead must read before starting. Link every outside
-     reference (`@id`, `code:path#symbol`) rather than naming it in prose, so
+   its brief. Open the `description` with a bottom line, then the context a lead lacks, within the
+   bound in skill:policy-writing#lead-with-a-point. Give each part its own paragraph, with a blank
+   line between them, and never repeat a field the Task already has:
+   - **First sentence, unlabeled:** the deliverable, in one short sentence. Say when it is done only
+     if the Task has no `acceptance`; lists of ids go under Read first.
+   - **Why now:** the gap or problem this Task closes, and what it serves (a Plan outcome or the
+     phase goal). A blocker is not a reason: `blocked_by` holds it. With no real reason to give,
+     leave this out.
+   - **Read first:** the two to four links a lead must read before starting (the Spec rules,
+     records, code and earlier Tasks it builds on), then any other background, as links. Link
+     every outside reference (`@id`, `code:path#symbol`) rather than naming it in prose, so
      `workflow refs --dangling` catches a rename. Link a term's definition; don't re-explain it.
-   - **Assessment:** the risk or open question, and what the Task serves (a Plan outcome or the
-     phase goal).
-   - **Recommendation:** the approach or first step, where it is settled.
+   - **Risk:** only an open question or risk the Task's other fields don't state; in an Epic Task,
+     one the False pass line below doesn't cover.
+   - **Approach:** the approach or first step, where it is settled.
+
+   Write this for open and draft Tasks; leave done Tasks as they are.
 
 4. **Add only real blockers.** Add a `blocked_by` link only when another Task truly has to finish
    first, and say why in the description. Being in the same group, or coming later in the list,
@@ -83,7 +88,7 @@ the file directly, using an existing Task as your format reference.
 
 | Field | Holds |
 |---|---|
-| `description` | A BLUF line, then SBAR (step 3), settled steps, and why any blocker exists |
+| `description` | A first sentence, then Why now, Read first, Risk and Approach (step 3), and why any blocker exists |
 | `acceptance` | The acceptance criteria: the observable result and the checks that prove it |
 | `derives_from` | The Plan decisions, constraints, questions, or Verification targets behind it |
 | `satisfies` | The Plan outcomes it delivers |
@@ -96,8 +101,8 @@ copying it.
 ### The five-line block
 
 In an Epic written by skill:to-epic, label each Task with its phase's class and kind labels (a
-non-verifiable Task has no kind label), and end its description with this block, after the SBAR
-and a blank line:
+non-verifiable Task has no kind label), and end its description with this block, after step 3's
+parts and a blank line:
 
 ```text
 False pass: <how it could pass on the wrong thing> → caught by <the check>.
@@ -121,18 +126,15 @@ skill:to-epic#terms.
         satisfies    [@plan.RuleTags.O1]
         blocked_by   [@task.RuleTags.T2]
         description
-            **BLUF:** export `rulesByTag(tag)`; done when it returns exactly the rules a tag lists.
+            Export `rulesByTag(tag)` from `src/index.ts`.
 
-            **Situation:** rules carry tags (@task.RuleTags.T2), but nothing lists them by tag.
+            **Why now:** rules carry tags, but nothing lists them by tag, which @plan.RuleTags.O1
+            needs. This proves listing by one tag; CLI listing is deferred in the Plan.
 
-            **Background:** read first: @plan.RuleTags.D1, @plan.RuleTags.D2,
-            code:src/rules.ts#RuleMeta. Blocked by T2, which adds the `meta.tags` field this reads.
+            **Read first:** @plan.RuleTags.D1, @plan.RuleTags.D2, code:src/rules.ts#RuleMeta.
+            Blocked by T2, which adds the `meta.tags` field this reads.
 
-            **Assessment:** serves @plan.RuleTags.O1. Risk: an unknown tag throwing instead of
-            returning `[]`. Proves listing by one tag; CLI listing is deferred in the Plan.
-
-            **Recommendation:** read `meta.tags` in `src/index.ts`; write the unknown-tag check
-            first.
+            **Approach:** read `meta.tags`; write the unknown-tag check first.
 
             May change: src/index.ts, test/tags.test.ts. Evidence: this Task's comments.
         acceptance

@@ -37,7 +37,9 @@ it is gone when the session ends.
   reader needs and was not there for, as links), Assessment (what you judge, and the risk),
   Recommendation (what to do next). Use it for Task descriptions, briefs and resume notes, when
   the reader lacks context. For one under about five lines, BLUF plus links is enough; skip any
-  part that would repeat another.
+  part that would repeat another, or a field the record already has.
+- In records, use plain labels, never the terms BLUF or SBAR: the first sentence is unlabeled, then
+  **Why now:**, **Read first:**, **Risk:**, **Approach:**.
 - Put the fact, requirement, decision, or action first.
 - Name the actor and use concrete verbs. Prefer active voice.
 - Give each sentence one main idea. Use at most 25 words in descriptive sentences.
