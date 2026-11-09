@@ -31,6 +31,13 @@ it is gone when the session ends.
 
 ## Lead with a point
 
+- Bottom line up front (BLUF): the first sentence carries the conclusion, the verdict or the ask. A
+  reader who stops there still acts correctly.
+- Hand work across a context gap with SBAR: Situation (what is true now), Background (what the
+  reader needs and was not there for, as links), Assessment (what you judge, and the risk),
+  Recommendation (what to do next). Use it for Task descriptions, briefs and resume notes, when
+  the reader lacks context. For one under about five lines, BLUF plus links is enough; skip any
+  part that would repeat another.
 - Put the fact, requirement, decision, or action first.
 - Name the actor and use concrete verbs. Prefer active voice.
 - Give each sentence one main idea. Use at most 25 words in descriptive sentences.

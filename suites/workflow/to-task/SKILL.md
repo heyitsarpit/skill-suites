@@ -48,19 +48,33 @@ the file directly, using an existing Task as your format reference.
    which files it may change, and where its evidence goes. Where the steps are already settled, list
    them, each change paired with its check.
 
-3. **Add only real blockers.** Add a `blocked_by` link only when another Task truly has to finish
+3. **Write it for a reader who was not there.** A lead starts with only the Task, its links and
+   its brief. Open the `description` with one BLUF line, then SBAR, within the bound in
+   skill:policy-writing#lead-with-a-point. Give each part its own paragraph, with a blank line
+   between them:
+   - **BLUF:** the deliverable and when it is done, in one sentence.
+   - **Situation:** what is true now that makes this Task needed.
+   - **Background:** only links: the Spec rules, records, code and earlier Tasks it builds on, and
+     a "Read first" list of the two to four a lead must read before starting. Link every outside
+     reference (`@id`, `code:path#symbol`) rather than naming it in prose, so
+     `workflow refs --dangling` catches a rename. Link a term's definition; don't re-explain it.
+   - **Assessment:** the risk or open question, and what the Task serves (a Plan outcome or the
+     phase goal).
+   - **Recommendation:** the approach or first step, where it is settled.
+
+4. **Add only real blockers.** Add a `blocked_by` link only when another Task truly has to finish
    first, and say why in the description. Being in the same group, or coming later in the list,
    is not a dependency. If two Tasks would fight over the same interface or resource, note it in
    both descriptions so nobody runs them in parallel.
 
-4. **Review the breakdown before you save it.** Show a numbered list: each Task's deliverable, its
+5. **Review the breakdown before you save it.** Show a numbered list: each Task's deliverable, its
    acceptance, and its blockers. Fix gaps now. Then check coverage: every in-scope Plan outcome is
    `satisfies`-linked from some Task or explicitly deferred, and every required Verification
    target is assigned to a Task or explicitly deferred. Write each deferral into
    the affected Task's or Epic's description; it stays visible as unverified work. You do not need
    the user's approval to create Tasks; ask only about choices that would change what the Tasks are.
 
-5. **Save and validate.** Save the Tasks with the fields below. For each file you changed, run
+6. **Save and validate.** Save the Tasks with the fields below. For each file you changed, run
    `workflow format PATH --write` with its real path, then `workflow check` and `workflow next`, and
    read the diff. If a Task you expected to be ready is not, or the reverse,
    `workflow show @task.Epic.Task --why` explains why.
@@ -69,7 +83,7 @@ the file directly, using an existing Task as your format reference.
 
 | Field | Holds |
 |---|---|
-| `description` | The deliverable, its scope, settled steps, and why any blocker exists |
+| `description` | A BLUF line, then SBAR (step 3), settled steps, and why any blocker exists |
 | `acceptance` | The acceptance criteria: the observable result and the checks that prove it |
 | `derives_from` | The Plan decisions, constraints, questions, or Verification targets behind it |
 | `satisfies` | The Plan outcomes it delivers |
@@ -82,8 +96,8 @@ copying it.
 ### The five-line block
 
 In an Epic written by skill:to-epic, label each Task with its phase's class and kind labels (a
-non-verifiable Task has no kind label), and end its description with this block, after a blank
-line:
+non-verifiable Task has no kind label), and end its description with this block, after the SBAR
+and a blank line:
 
 ```text
 False pass: <how it could pass on the wrong thing> → caught by <the check>.
@@ -107,9 +121,19 @@ skill:to-epic#terms.
         satisfies    [@plan.RuleTags.O1]
         blocked_by   [@task.RuleTags.T2]
         description
-            Export rulesByTag(tag) from src/index.ts, reading tags from each rule's meta.
-            Blocked by T2, which adds the meta.tags field this reads.
-            Proves: listing by one tag. Later: CLI listing (deferred in the Plan).
+            **BLUF:** export `rulesByTag(tag)`; done when it returns exactly the rules a tag lists.
+
+            **Situation:** rules carry tags (@task.RuleTags.T2), but nothing lists them by tag.
+
+            **Background:** read first: @plan.RuleTags.D1, @plan.RuleTags.D2,
+            code:src/rules.ts#RuleMeta. Blocked by T2, which adds the `meta.tags` field this reads.
+
+            **Assessment:** serves @plan.RuleTags.O1. Risk: an unknown tag throwing instead of
+            returning `[]`. Proves listing by one tag; CLI listing is deferred in the Plan.
+
+            **Recommendation:** read `meta.tags` in `src/index.ts`; write the unknown-tag check
+            first.
+
             May change: src/index.ts, test/tags.test.ts. Evidence: this Task's comments.
         acceptance
             rulesByTag("effect") returns exactly the rules whose meta lists "effect".
