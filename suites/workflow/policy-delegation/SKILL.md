@@ -81,8 +81,8 @@ rejected and why.
 
 ## Briefs
 
-A brief opens with the goal in one sentence, then the context the agent lacks, within the bound in
-skill:policy-writing#lead-with-a-point:
+A brief opens with the goal in one sentence, then the context the agent lacks, in the order
+skill:policy-writing#lead-with-a-point gives, each part only when it adds something:
 
 - **Why now:** what is true now that makes the work needed.
 - **Read first:** paths and links: input records, the Task and its phase, the installed copy's
