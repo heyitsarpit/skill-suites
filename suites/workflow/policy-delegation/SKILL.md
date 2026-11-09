@@ -81,13 +81,19 @@ rejected and why.
 
 ## Briefs
 
-A brief is SBAR with a BLUF line (skill:policy-writing#lead-with-a-point): the goal first; the
-situation; the background as paths and links (input records, the Task and its phase, the installed
-copy's skill paths); the assessment (risks, open questions, the authority that applies); and the
-recommendation. It also states the write paths, the agent's role and model, the revision to work
-from, the acceptance and checks, the budget, and what to return. It says: read every listed file
-first and report any you could not read. A report comes back BLUF: the verdict (PASS, ISSUES or
-BLOCKED) and the one thing to act on first, then the evidence.
+A brief is a BLUF line, then SBAR, within the bound in skill:policy-writing#lead-with-a-point:
+
+- **BLUF:** the goal.
+- **Situation:** what is true now.
+- **Background:** paths and links: input records, the Task and its phase, the installed copy's
+  skill paths.
+- **Assessment:** risks, open questions, and the authority that applies.
+- **Recommendation:** the approach, where it is settled.
+
+It also states the write paths, the agent's role and model, the revision to work from, the
+acceptance and checks, the budget, and what to return. It says: read every listed file first and
+report any you could not read. A report comes back BLUF: the verdict (PASS, ISSUES or BLOCKED) and
+the one thing to act on first, then the evidence.
 
 ## Parallel slices
 
