@@ -159,7 +159,8 @@ short name.
   run started; check each one is alive and what it last did. Never assume a saved agent id is still
   live. Check the branch, the last checkpoint and any uncommitted work, and who owns it.
 - **R5 Start note.** Note "Run started" or "Run resumed", with the revision, the current Task, the
-  live agents, and the first action.
+  live agents, and the first action, as SBAR (skill:policy-writing#lead-with-a-point): what is true
+  now, the notes and records since the last run as links, what is at risk, and the first action.
 - **R6 One building lead.** Start one on the current Task with a standalone brief
   (skill:policy-delegation), or resume a stopped one by message: its transcript is kept, so it
   continues where it was. The orchestrator never builds; it starts, tracks and routes. Every build
