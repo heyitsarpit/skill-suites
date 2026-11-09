@@ -33,13 +33,13 @@ it is gone when the session ends.
 
 - Bottom line up front (BLUF): the first sentence carries the conclusion, the verdict or the ask. A
   reader who stops there still acts correctly.
-- Hand work across a context gap with SBAR: Situation (what is true now), Background (what the
-  reader needs and was not there for, as links), Assessment (what you judge, and the risk),
-  Recommendation (what to do next). Use it for Task descriptions, briefs and resume notes, when
-  the reader lacks context. For one under about five lines, BLUF plus links is enough; skip any
-  part that would repeat another, or a field the record already has.
-- In records, use plain labels, never the terms BLUF or SBAR: the first sentence is unlabeled, then
-  **Why now:**, **Read first:**, **Risk:**, **Approach:**.
+- After the bottom line, follow SBAR's order for what the reader lacks: what is true now and why it
+  matters, what to read that is not on this page (as links), the risk, and what to do next. SBAR is
+  an order, not a form: write a part only when it tells the reader something they cannot already
+  see. Never link what is on the same page, and never restate a field the record already has.
+- Labels are optional. Plain labels (**Why now:**, **Read first:**, **Risk:**, **Approach:**) help
+  scanning in Task descriptions and briefs; elsewhere, plain prose in that order is enough. Never
+  write the terms BLUF or SBAR into a record.
 - Put the fact, requirement, decision, or action first.
 - Name the actor and use concrete verbs. Prefer active voice.
 - Give each sentence one main idea. Use at most 25 words in descriptive sentences.

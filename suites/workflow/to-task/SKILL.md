@@ -49,16 +49,17 @@ the file directly, using an existing Task as your format reference.
    them, each change paired with its check.
 
 3. **Write it for a reader who was not there.** A lead starts with only the Task, its links and
-   its brief. Open the `description` with a bottom line, then the context a lead lacks, within the
-   bound in skill:policy-writing#lead-with-a-point. Give each part its own paragraph, with a blank
-   line between them, and never repeat a field the Task already has:
+   its brief. Open the `description` with a bottom line, then the context a lead lacks, in the order
+   skill:policy-writing#lead-with-a-point gives. These parts are an order, not a form: write one only
+   when it tells the lead something the Task's other fields and links don't. Give each its own
+   paragraph, with a blank line between them:
    - **First sentence, unlabeled:** the deliverable, in one short sentence. Say when it is done only
      if the Task has no `acceptance`; lists of ids go under Read first.
    - **Why now:** the gap or problem this Task closes, and what it serves (a Plan outcome or the
      phase goal). A blocker is not a reason: `blocked_by` holds it. With no real reason to give,
      leave this out.
-   - **Read first:** the two to four links a lead must read before starting (the Spec rules,
-     records, code and earlier Tasks it builds on), then any other background, as links. Link
+   - **Read first:** the outside records a lead must read before starting (the Spec rules, records,
+     code and earlier Tasks it builds on), at most four, then any other background, as links. Link
      every outside reference (`@id`, `code:path#symbol`) rather than naming it in prose, so
      `workflow refs --dangling` catches a rename. Link a term's definition; don't re-explain it.
    - **Risk:** only an open question or risk the Task's other fields don't state; in an Epic Task,
