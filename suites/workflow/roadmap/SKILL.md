@@ -295,6 +295,16 @@ Every roadmap carries these rules unchanged. They bind whoever runs it, agent or
    replacement. "Done" is judged against the current version. If the roadmap looks wrong (the
    wrong class, a check that cannot be built, the named misfire happening, a step that contradicts
    one of the user's constraints), that is a change proposal too.
+
+   **Build every new item with the roadmap skill.** Any phase, Task or queue item added to a
+   roadmap after approval, by either judge, is constructed with the `roadmap` skill pinned in
+   "Built from" (`<suite>/roadmap/SKILL.md`), not written freehand. Choose its class (section 1);
+   choose and pin the packages it draws from, and write its goal, verification, one iteration,
+   done condition, likely misfire, gates, budget, and blocking stops and reviews (section 2,
+   steps 3-5, 7 and 10), in the template's phase shape; then cold-read the new item alone (step
+   13). An item too small for a phase, such as one Task inside a phase, still names its class,
+   its acceptance, its gates and its misfire. Record in its change proposal that it was built
+   this way. This rule is part of the runner rules, so every roadmap this skill writes carries it.
 5. **Never weaken a check to pass it.** An expected result changes only for a specific reason,
    logged in the record that owns it. Relaxing a check, target, or budget needs the user.
 6. **Count only gates that can fail.** A gate counts only if it has been seen failing on a wrong
