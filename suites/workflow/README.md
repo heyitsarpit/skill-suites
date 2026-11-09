@@ -1,16 +1,16 @@
 # Workflow
 
-A portable engineering skill library for Codex, Claude Code, and Agent Skills-compatible tools.
-You stay in the front seat: you choose what to run, agents carry out bounded work, and every
-result comes back with its evidence.
+A portable engineering skill library for Codex, Claude Code and Agent Skills-compatible tools. You stay in the front
+seat: you choose what to run, agents carry out bounded work, and every result comes back with its evidence.
 
-Plans are the project's Architecture Decision Record (ADR): outcomes, decisions with their
-reasons, and verification targets. Specs hold module Requirements and Invariants. Tasks hold
-bounded work and the evidence that it passed. An Epic holds a whole job: its phases, how each is
-verified, its loop and its notes.
+| Record | Holds |
+|---|---|
+| Plan | The project's Architecture Decision Record (ADR): outcomes, decisions with reasons, verification targets |
+| Spec | Module Requirements and Invariants |
+| Task | Bounded work and the evidence that it passed |
+| Epic | A whole job: its phases, how each is verified, its loop and its notes |
 
-New here? Read the [onboarding guide](ONBOARDING.md). Building the library? Read
-[DESIGN.md](DESIGN.md).
+New here? Read the [onboarding guide](ONBOARDING.md). Building the library? Read [DESIGN.md](DESIGN.md).
 
 ## What is in the box
 
@@ -20,13 +20,13 @@ Every name says what it is:
 |---|---|
 | `workflow` | The router: explains the skill library and tells you what to run next |
 | `to-epic` | Writes the Epic (`workflow/tasks/<EPIC>/epic.task`): its phases and Tasks, from the Plan |
-| `build-a-loop` | Entry point for long work: recommends the missing step (interview, Plan, Epic), then writes the loop into the Epic |
-| `playbook-*` | Ten units of work you assign: prototype, plan, specify, build, fix, performance, reimagine, understand, ship, improve-skills |
+| `build-a-loop` | Entry point for long work: recommends the missing step, then writes the loop into the Epic |
+| `playbook-*` | Ten units of work you assign, such as prototype, plan, specify, build, fix, ship |
 | `principle-*` | Beliefs that shape judgment everywhere, such as design for verification |
 | `policy-*` | Standards for one kind of work: code composition, testing, records, authority |
 | no prefix | Skills: one method each, such as `to-spec`, `execute-task`, or `diagnose` |
 
-Not sure where to start? Read [ONBOARDING](ONBOARDING.md), or ask `workflow`.
+Not sure where to start? Ask `workflow`.
 
 ## Install
 
@@ -55,7 +55,8 @@ npx skills@1.7.2 add https://github.com/heyitsarpit/workflow/tree/main/suites/wo
 ```
 
 Replace the local path with your checkout's location. Remove an agent name to target only one.
-Installing the skills does not install the [workflow CLI](https://github.com/heyitsarpit/spec-lang).
+Installing the skills does not install the [workflow CLI](https://github.com/heyitsarpit/spec-lang); build it from
+that repository.
 
 You may link other skills of your choosing and edit them; add `--skill NAME` for each. Common picks:
 
@@ -103,8 +104,10 @@ Agents read the lint, format and test commands from your project's own instructi
 package files, and use the harness pair of models (Opus and Haiku in Claude Code, Sol and Luna in
 Codex) unless you override them in a request or in an Epic's `instructions`.
 
-Optional: add working principles to your AGENTS.md or CLAUDE.md yourself. Each line names the
-package with the full rules:
+## Working principles
+
+Optional: add working principles to your AGENTS.md or CLAUDE.md yourself. Each line names the package with the full
+rules:
 
 ```markdown
 ## Working principles
@@ -140,14 +143,15 @@ moving it. Do not combine an editable install with a plugin installation of the 
 Run from the repository root.
 
 ```sh
+uv run --with pyyaml python scripts/validate-suite.py
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements-dev.txt
 .venv/bin/python scripts/check-install.py
 ```
 
-The check installs each suite into a temporary project, validates metadata, declared dependencies,
-and links, and proves both agents share the installed copies without modifying the source checkout. It checks installation, not agent behavior; run trials with `eval` before claiming
-behavior.
+The validator checks metadata, declared dependencies and links. `check-install.py` installs each suite into a
+temporary project and proves both agents share the installed copies without modifying the source checkout. Both check
+installation, not agent behavior; run trials with `eval` before claiming behavior.
 
 ## Credits
 
