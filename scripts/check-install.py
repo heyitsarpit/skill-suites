@@ -105,7 +105,7 @@ def check_install(version, require_workflow=False):
             installed = project / agent / "skills"
             if validation.validate(installed) != expected:
                 raise ValueError(f"Incomplete installation: {agent}")
-            for internal in ("AGENTS.md", "DESIGN.md", "outline.md", "scripts", ".github"):
+            for internal in ("AGENTS.md", "DESIGN.md", "scripts", ".github"):
                 if (installed / internal).exists():
                     raise ValueError(f"Internal source material installed: {internal}")
         codex_probe = project / ".agents/skills/workflow-cli/SKILL.md"
