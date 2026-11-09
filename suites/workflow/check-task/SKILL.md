@@ -27,8 +27,8 @@ independent.
 1. **Read what the Task promised.** Read the Task, the guarantees it relies on, the exact revision
    you are checking, any reproduction or design findings, and the evidence the author recorded.
    Include the Plan Verification targets it serves and the module's Requirements, Invariants, and
-   test obligations. First, cold-read it: from its BLUF line alone, state the goal; from its SBAR
-   and links alone, state the first step and when it is done. Anything you cannot state, or a link
+   test obligations. First, cold-read it: from its first sentence alone, state the goal; from its
+   description, links and acceptance alone, state the first step and when it is done. Anything you cannot state, or a link
    that does not resolve, is an ISSUE in the Task's text (skill:to-task, step 3).
 
 2. **Check each claim against real behavior.** Go through the acceptance criteria one at a time.
