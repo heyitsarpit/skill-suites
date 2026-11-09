@@ -9,7 +9,7 @@ and policies.
 
 | Kind | Name | `metadata.kind` |
 |---|---|---|
-| Entry points | `workflow`, `roadmap` | `procedure` |
+| Entry points | `workflow`, `to-epic`, `to-loop` | `procedure` |
 | Playbook | `playbook-*` | `playbook` |
 | Principle | `principle-*` | `principle` |
 | Policy | `policy-*` | `policy` |
@@ -17,18 +17,23 @@ and policies.
 
 - A principle shapes judgment across all work. A policy is the standard for one kind of work.
   A skill is one method. A playbook combines skills into one assignment with an endpoint.
-- Skills list the principles and policies they apply in `metadata.applies`.
+- Skills list the principles and policies they apply in `metadata.applies`; a skill that
+  delegates also lists `policy-delegation`.
   Playbooks list the skills they run in `metadata.uses`. The validator checks both.
 - A skill never requires another procedure skill. It may suggest one. Playbooks combine skills.
 
 ## Referencing packages
 
-- Name packages in backticks: "apply `policy-testing`", "run `execute-task`".
+- In new and rewritten text, and in every record a skill writes, name packages as `skill:NAME`:
+  "apply skill:policy-testing", "run skill:execute-task" (the user's decision, 2026-11-09). In a
+  project's Workflow records it is a link that `workflow check` resolves through the skills roots
+  in `workflow/config.json`; `skill:NAME#heading-slug` links a heading. In this repository the
+  validator checks the name exists. Older text names packages in backticks, which still works.
   Do not write "Use the `name` skill"; the validator rejects it.
 - Whoever delegates work hands over installed `SKILL.md` paths, not names
-  (see `policy-delegation`). Name-only loading failed in trials in both harnesses.
+  (see skill:policy-delegation). Name-only loading failed in trials in both harnesses.
 - Keep read links for a package's own references only. Never link into another package's files.
-- `workflow`, `roadmap`, and `playbook-*` set `allow_implicit_invocation: true` in
+- `workflow`, `to-epic`, `to-loop`, and `playbook-*` set `allow_implicit_invocation: true` in
   `agents/openai.yaml`; every other package sets it to `false`. Omit `disable-model-invocation`.
 
 ## Writing and edits

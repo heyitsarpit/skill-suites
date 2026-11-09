@@ -1,9 +1,10 @@
 ---
 name: policy-delegation
 description: >-
-  How to hand work to another agent: hand over installed skill paths, write a standalone brief,
-  keep checks independent, separate write scopes, and verify results from evidence. Apply whenever
-  a playbook or skill delegates work to a subagent or another session.
+  How to hand work to other agents: a lead on the strongest model owns sidecars on the cheapest,
+  for coding and for reviews; briefs that stand alone with installed skill paths; write scopes
+  that never overlap; results taken from evidence. Apply whenever a playbook, skill or loop
+  delegates work to a subagent or another session.
 metadata:
   kind: policy
   applies: [principle-claim-only-what-you-checked, policy-authority]
@@ -12,103 +13,86 @@ metadata:
 # Delegation
 
 Do bounded work yourself when you can. Delegate when work benefits from parallel slices, an
-independent check, or a capability you lack. A role label or a checklist is not a delegated
-worker; use the harness's tools to start a real one.
+independent check, or a capability you lack. A role label is not an agent: start a real one with
+the agent harness's tools (the tool that runs agents, such as Claude Code or Codex).
 
-## Hand over paths, not names
+A **lead** does the work that needs judgment. A **sidecar** does one bounded slice for the lead
+that started it. The tier sets the model; the role sets what an agent may do:
 
-Workers often cannot find a skill by name, or find the wrong copy. Resolve paths yourself.
-
-1. Find the installed skills root: the folder that contains this package's folder,
-   such as `.agents/skills/` or `.claude/skills/` in the project.
-2. For each skill the worker needs, add `<skills-root>/NAME/SKILL.md`.
-3. Read that skill's `metadata.applies` and add the path of each listed principle and policy. Do
-   the same for each package you add, until no new packages appear.
-4. Tell the worker to read every listed file before starting, and to report any it could not read.
-5. Tell the worker that any other package named in backticks lives beside these, at
-   `<skills-root>/NAME/SKILL.md`, and to read it when a step calls for it.
-
-Use the project's installed copy, never a source checkout elsewhere: setup writes project
-configuration into the installed copy.
-
-## Write a standalone brief
-
-Start each worker with fresh context (in Codex, `fork_turns: none`). It must be able to work without
-your chat history. Use [the brief template](references/worker-brief.md). Give it the goal, scope and
-write paths, inputs from records, method paths, acceptance and checks, budget, unresolved questions,
-and the return boundary. Record inputs are paths to Plans, Tasks, and Specs, not summaries. Omit
-irrelevant phases and reuse evidence that is still valid for the same revision and conditions. The
-worker must still follow every constraint in its assigned skills; the brief adds to them, never
-replaces them.
-
-## Roles
-
-| Role | Does | Does not |
-|---|---|---|
-| Author | Produces the assigned artifact and self-checks it | Accept its own work |
-| Checker | Judges artifacts and evidence; returns a verdict | Edit what it reviews or weaken expectations |
-| Investigator | Collects evidence and findings | Change product code |
-| Coordinator | Dispatches, tracks, routes results, advances on verdicts | Do the substantive work it routes |
-
-Use a coordinator only when work fans out. One agent may hold compatible roles; say so. A
-coordinator may do specialist work itself when no worker holds it. To take over work already
-assigned, first cancel or stop that worker, then record the reassignment, so two agents never own
-the same write scope. A required independent check runs in a fresh context and never by the author.
-Self-checks do not satisfy a required independent check. If independence is lost, report it and keep
-that check open.
-
-## Keep write scopes separate
-
-- Give each worker a separate checkout or disjoint write paths, and name the integration base.
-- One owner controls each shared artifact, branch, runtime, or Git operation.
-- Checks that clean or rebuild the same output share a write scope. Serialize or isolate them.
-- Preserve existing uncommitted work. Include checkers' build outputs in their write scopes.
+- An **author** (a building lead, a coder) never accepts its own work.
+- A **checker** never edits what it reviews, and never commits. A reviewing or auditing lead
+  returns the verdict; a reviewer sidecar returns findings to its lead, never a verdict. Only a
+  building lead commits.
+- An **investigator** (a runner) collects evidence and changes no product code.
+- A **delegator** (the orchestrator that runs a loop, or a lead running sidecars) starts, tracks
+  and routes, never doing the substantive work it routes.
 
 ## Models
 
-Read `setup-workflow`'s recorded model preferences when choosing a worker's model. Preserve explicit
-overrides from the user. When nothing is recorded, inherit the current model.
+| Agent harness | Lead (strongest model) | Sidecar (cheapest model) |
+|---------------|------------------------|--------------------------|
+| Claude Code   | Opus                   | Haiku                    |
+| Codex         | Sol                    | Luna                     |
 
-## Consume results
+Whoever delegates detects its agent harness and tells the user which pair it chose. The user's
+explicit choice overrides the pair (in the request, an Epic's `instructions`, or a preference
+skill:setup-workflow recorded because the user set it). With neither pair available, use the
+strongest and the cheapest models the harness offers, and say so.
 
-- Before waiting on a batch, confirm within a minute of starting the first worker that it is
-  running and producing activity (tool calls or log lines), because a worker that never starts
-  looks exactly like a slow one.
-- Require PASS, ISSUES, or BLOCKED with evidence: changed paths, revision, checks and conditions,
-  and unresolved work.
+## Coding
 
-- Ask once for missing evidence. If it is still missing, record the gap in the owning Task.
-- After integrating the workers' changes, run the checks on the integrated version.
-- Bound every command's time, and never wait on background work that has no bound.
-- Never run a command that reads standard input without feeding it. A shell tool's input may stay
-  open, and the command then waits for ever.
-- Before each wait, check for stray processes your workers started and stop them by exact process
-  id, after confirming their parent chain. Never stop the user's own processes or anything by name.
-- Elapsed time alone does not prove a stall. Compare activity with expected progress.
-  Cancel or isolate a stalled attempt before giving its write scope to a replacement.
-- After a restart, recover records and actual worker state before dispatching.
-  Never assume a saved worker identifier still names a live worker.
+| Role             | Does                                                                                                                                                                     | Never                                                | Reports to                        |
+|------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-----------------------------------|
+| Building lead    | Plans the iteration, cuts bounded tasks, reads every diff, re-runs every check itself, logs each sidecar result as accepted, changed or rejected with why, alone commits | Accepts a result on a sidecar's word                 | Whoever started it, in one report |
+| Coder sidecar    | One disjoint file or function, with an acceptance check                                                                                                                  | Edits shared records, expected results or lock files | Its lead                          |
+| Runner sidecar   | Gates, searches, traces; returns the failing lines                                                                                                                       | Fixes anything                                       | Its lead                          |
+| Reviewer sidecar | One diff against one rule, returning findings with file:line evidence; one on every change to a check, a test harness or a core runtime                                  | Gives a verdict or edits what it reviews             | Its lead                          |
 
-## Route failures
+## Reviews
 
-| Failure | Return to |
-|---|---|
-| Missing tool, model, or delegation capability | The user, with the setup gap |
-| Product defect | The author |
-| Contract or design gap | The Spec or design owner |
-| Evidence gap | The checker |
-| Authority or objective conflict | The user |
+| Angle                                                                                                                                         | Sidecars                                                                          | Returns                                                                     |
+|-----------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|-----------------------------------------------------------------------------|
+| Correctness, one named angle each (for example soundness of each change, equivalence of a rewrite, concurrency and shared state, determinism) | One per angle                                                                     | Findings with file:line evidence                                            |
+| Code quality                                                                                                                                  | Two, on different angles (for example style and idioms; types, comments and lint) | Findings with file:line evidence                                            |
+| The builder's accepted, changed or rejected log                                                                                               | None: the reviewing lead checks it itself                                         | Whether results were rubber-stamped; all "accepted as is" is a warning sign |
+| Research, one named question or source each                                                                                                   | One per angle, up to four                                                         | Findings with their sources                                                 |
 
-Product questions go to the user; route the answer back to the author who records it. Reopen
-only decisions that findings invalidate. When delegation is unavailable, run the work serially
-yourself, report the lost independence, and keep required independent checks open. Establish a
-missing prerequisite with a narrow `setup-workflow` run, not a full setup.
+Review sidecars are read-only, run no gates or benchmarks, and never give verdicts. The reviewing
+lead verifies every finding itself and returns one combined report, naming the findings it used or
+rejected and why.
 
-Before retrying failed work, get the diagnosed cause and what the next attempt changes.
-Do not repeat a failed assumption.
+## Every delegation
 
-## Fan out and stop
+- **Sidecars run at high effort,** up to 4 at once per lead.
+- **Sidecars report only to their lead,** so their raw findings stay out of the delegator's context.
+- **Briefs stand alone.** Every agent starts with fresh context (in Codex, `fork_turns: none`: the
+  new agent gets none of the parent's conversation) and a brief by [Briefs](#briefs), with the
+  installed `SKILL.md` paths it needs and their `metadata.applies`, resolved by the delegator.
+- **Write scopes never overlap:** one owner per file, branch, runtime or Git operation; separate
+  checkouts or disjoint paths for parallel writers; a required independent check never by the
+  author.
+- **Consume results from evidence:** activity within a minute of starting; PASS, ISSUES or BLOCKED
+  with changed paths, revision and checks run; re-run checks on the integrated version.
+- **Missing evidence:** ask once, then record the gap in the owning Task.
+- **No delegation available:** work serially, say so, and keep required independent checks open.
+- **Route failures to their owner:** a defect to its author; a contract gap to the Spec or Plan
+  owner; an evidence gap to the checker; a missing tool, an authority or objective conflict, or a
+  product question to the user. Diagnose before retrying.
 
-- To run several slices in parallel, follow [the fan-out procedure](references/fan-out.md).
-- To stop or hand off running work, follow [the pause procedure](references/pause.md).
-  A pause is not completion.
+## Briefs
+
+A brief states the goal, the write paths, the input record paths, the installed copy's skill paths,
+the authority that applies, the agent's role and model, the revision to work from, the acceptance
+and checks, the budget, the open questions, and what to return. It says: read every listed file
+first and report any you could not read.
+
+## Parallel slices
+
+Run slices in parallel only on disjoint write paths or in separate checkouts; one lead integrates
+them and runs the checks on the integrated result. Pilot one slice before scaling out. Account for
+every attempt, and stop every agent you started.
+
+## Pause
+
+Each agent stops at a safe point, commits or notes its state, and records where to resume in the
+owning Task's comments or an Epic note.

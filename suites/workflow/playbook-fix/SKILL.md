@@ -87,16 +87,16 @@ outline alone misses most of what makes it work.
    fail before the change and pass after it, for the reason you stated. Exercise the affected public
    behavior and any recovery it needs, and do not substitute an easier path. Run `check-task`
    independently, and `review` when required. Send defects back to step 5, contract gaps to step
-   4, and missing reproduction evidence to step 2. Recheck each repaired snapshot, keeping the
-   original symptom and acceptance unchanged.
+   4, and missing reproduction evidence to step 2. Recheck each repaired revision, keeping the
+   original symptom and acceptance criteria unchanged.
 
 7. **Record.** Keep findings and evidence in the Task as you go. For diagnosis only with no matching
-   Task, return the evidence paths instead of creating one. For a repair, and mark it done only
+   Task, return the evidence paths instead of creating one. For a repair, mark the Task done only
    after its required gates pass. After preserving the evidence, clean up the instrumentation and
    processes you own, including any handed to you.
 
-If you delegate a step, follow `policy-delegation` and hand over the installed skill paths, not
-the names.
+If you delegate a step, apply skill:policy-delegation and hand over the installed
+skill paths, not the names.
 
 ## What to return
 

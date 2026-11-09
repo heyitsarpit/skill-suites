@@ -72,11 +72,11 @@ delivery complete; a green check or a queued merge is not a landed change.
 Follow [clean](references/clean.md): list worktrees and branches from Git, classify each one, show
 what removing it would lose, and remove only what the user authorizes.
 
-If you delegate a step, follow `policy-delegation` and hand over the installed skill paths, not
-the names.
+If you delegate a step, apply skill:policy-delegation and hand over the installed
+skill paths, not the names.
 
-When a stage completes and the work has a roadmap, mark its Ship phase in the progress file with a
-link to the PR or landed revision. If the work has no roadmap, there is nothing to update.
+When a stage completes and the work runs as a loop, append a note to its Epic with a link to the
+PR or landed revision. Otherwise there is nothing to update.
 
 ## What to return
 

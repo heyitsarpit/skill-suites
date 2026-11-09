@@ -5,7 +5,7 @@ program that outlives one session.
 
 ## Frame the run
 
-- State a checkable done predicate, the authorized Tasks, allowed actions, budget, and the stop
+- State checkable exit criteria, the authorized Tasks, allowed actions, budget, and the stop
   signal. Reuse aligned intent; ask only about unresolved reserved choices.
 - Name the delivery ceiling. Building does not include committing, publishing, or landing unless
   the user asked (`policy-authority`).
@@ -25,7 +25,7 @@ program that outlives one session.
 - A plateau calls for a bounded pivot: state the changed hypothesis and its check before trying
   again.
 - For many independent Tasks, refill ready work as prerequisites finish, within the global limit,
-  using the fan-out procedure in `policy-delegation`. For a new kind of work, run one
+  per skill:policy-delegation#parallel-slices. For a new kind of work, run one
   representative Task through every gate first; fix what the pilot exposes and rerun the affected
   checks before scaling.
 - Assemble verified units continuously and recheck assembled behavior. Keep the dependency

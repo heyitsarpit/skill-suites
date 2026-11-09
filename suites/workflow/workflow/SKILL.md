@@ -1,10 +1,11 @@
 ---
 name: workflow
 description: >-
-  Start here. Router and guide for the Workflow suite: for "where do I start?", "what should I
-  run?", "what's next?", "stop", or "how does this suite work?", it explains the suite and
-  recommends the playbook or skill to run, or `roadmap` for a task that needs several playbooks or
-  a long run. Recommends only; does not run the work.
+  Start here. Router and guide for the Workflow skill library: for "where do I start?", "what
+  should I run?", "what's next?", "stop", or "how does this work?", it explains the library and
+  recommends the playbook or skill to run, or to-loop first for long work or a task that needs
+  several playbooks (it leads to interview, playbook-plan, to-epic and the loop in order).
+  Recommends only; does not run the work.
 metadata:
   kind: procedure
   applies: [policy-authority, policy-records]
@@ -13,25 +14,31 @@ metadata:
 # Workflow
 
 You are the router and the guide. Work out what the user is trying to achieve, explain what they
-need to know about the suite, and recommend what to run. You do not run the work; the user, or an
-agent the user assigns, runs it.
+need to know about the skill library, and recommend what to run. You do not run the work; the
+user, or an agent the user assigns, runs it.
 
 Be warm and plain. Describe outcomes, not internals. Never claim work was done or checked when it
 wasn't.
 
 ## 1. Understand the request
 
-Read the conversation and project context: existing Plans, Tasks, Specs, and any roadmap under
-`workflow/roadmaps/`. Investigate facts you can discover (the codebase, the environment, the current
-state) instead of asking the user. Keep three things distinct: what the user asked for, defaults
-you propose, and decisions already agreed. Ask only what changes the recommendation, as numbered
-questions with your recommendation stated separately.
+Read the conversation and project context: existing Plans, Tasks, Specs, and any Epic whose file
+carries a loop (`workflow/tasks/<EPIC>/epic.task`). Investigate facts you can discover (the
+codebase, the environment, the current state) instead of asking the user. Keep three things
+distinct: what the user asked for, defaults you propose, and decisions already agreed. Ask only
+what changes the recommendation, as numbered questions with your recommendation stated
+separately.
 
 ## 2. Recommend
 
 | The user wants to | Run |
 |---|---|
-| Do a task that needs several playbooks, or hand it to an agent to run | `roadmap` |
+| Set up or reconfigure the library (tools, skills roots, models, instruction block) | skill:setup-workflow |
+| Start long work, or work that needs several playbooks: check what is missing | skill:to-loop |
+| Settle what the user wants, when intent is unclear | skill:interview |
+| Plan the work, when there is no adequate Plan | `playbook-plan` |
+| Write the Epic (phases and Tasks) from the Plan | skill:to-epic |
+| Run an approved (`active`) Epic that has a loop | "run the loop in `workflow/tasks/<EPIC>/epic.task`" |
 | Find a much better approach before committing | `playbook-reimagine` |
 | Settle a design whose correctness can't be checked right away | `playbook-prototype` |
 | Plan a feature, project, or idea | `playbook-plan` |
@@ -43,8 +50,13 @@ questions with your recommendation stated separately.
 | Review, open a PR, get it green, land it, or clean up | `playbook-ship` |
 | Learn from a session, or write, fix, or test a skill | `playbook-improve-skills` |
 
-A small, explicit request can go straight to one skill, for example `review` for a diff or
-`check-runtime` for a flow. Not every request needs a playbook or a roadmap. [The
+A single bounded request goes straight to its playbook, or to one skill, for example `review` for a
+diff or `check-runtime` for a flow. Recommend skill:to-epic or skill:to-loop instead when the work
+needs more than one playbook, is a long run an agent works through, or has checks that must be
+built first. Long work has one order, each step only if missing: skill:interview (intent is
+unclear), `playbook-plan` (no adequate Plan), skill:to-epic (the Epic, from the Plan), skill:to-loop
+(the loop); recommend the first missing step. If the tools record skill:setup-workflow wrote reports
+commands not configured, recommend skill:setup-workflow first. [The
 catalog](references/catalog.md) lists every package with when to use it.
 
 Return the recommendation with why it fits and a ready-to-paste instruction. The user describes the
@@ -52,22 +64,25 @@ outcome; never ask them to choose a playbook.
 
 ## 3. What's next
 
-Read the work's roadmap, its `progress.md`, and the records they link. Say where the work stands,
-what waits on the user, and the next phase with a ready-to-paste instruction. If `progress.md` lags
-the records, bring it up to date, marking a phase done only when its records and its completion
-audit show it. Edit only `progress.md`. Without a roadmap, answer from the Plans and Tasks. After a
-long gap, recommend `catch-up` first.
+Read the work's Epic: its loop, its latest notes, `workflow show @epic.<EPIC> --tree` and
+`workflow next --epic <EPIC>`, and the records they link. Say where the work stands, what waits on
+the user (`workflow status` lists agent decisions with `User's read: pending`; also the Epic's
+`stops`), and the next step with a ready-to-paste instruction. The queue and each phase's Tasks
+are derived from the Tasks, so there is nothing to bring up to date; if a note is missing for something the
+records show, append one. Without an Epic, answer from the Plans and Tasks. After a long gap,
+recommend `catch-up` first.
 
 ## 4. Stop or pause
 
 On "stop", "hold", or "pause", tell the agent running the work to stop at a safe point, following
-the pause procedure in `policy-delegation`, and to record where to resume in the roadmap's
-`progress.md` or the owning Task. A pause is not done.
+skill:policy-delegation#pause, and to record where to resume in a note on the Epic, or, without
+an Epic, in the owning Task's comments. A pause is not done.
 
-## 5. Explain the suite
+## 5. Explain the skill library
 
-For "how does this work?" or "what is X?", answer from the suite's ONBOARDING guide, the catalog,
-and the package in question. Explain by what the user wants to do, not by the suite's internals.
+For "how does this work?" or "what is X?", answer from the library's ONBOARDING guide, the
+catalog, and the package in question. Explain by what the user wants to do, not by the library's
+internals.
 
 ## Return and stop
 

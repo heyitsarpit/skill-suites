@@ -1,10 +1,10 @@
 ---
 name: setup-workflow
 description: >-
-  Configure this project's installed Workflow suite: record the workflow CLI, lint, and formatter
-  commands, confirm model preferences, and write the ambient principles block into AGENTS.md or
-  CLAUDE.md. Other packages read the project's tool and model settings from here. Use for initial setup or
-  configuration changes.
+  Configure this project's installed Workflow skill library: record the workflow CLI, lint, and
+  formatter commands, confirm model preferences, and write the ambient principles block into
+  AGENTS.md or CLAUDE.md. Other packages read the project's tool and model settings from here. Use
+  for initial setup or configuration changes.
 metadata:
   kind: procedure
   applies: [policy-authority]
@@ -12,7 +12,7 @@ metadata:
 
 # Setup Workflow
 
-Configure the installed suite for this project. Reuse defaults and keep setup a short
+Configure the installed skill library for this project. Reuse defaults and keep setup a short
 conversation. Setup records facts; it does not start work.
 
 ## Records
@@ -20,7 +20,7 @@ conversation. Setup records facts; it does not start work.
 | Record | Holds | Who reads it |
 |---|---|---|
 | [tools.md](references/tools.md) | Workflow CLI invocation, lint and formatter commands | `execute-task`, `check-task`, any package running checks |
-| [agents.md](references/agents.md) | Model and effort preferences per role | Anyone delegating under `policy-delegation` |
+| [agents.md](references/agents.md) | Model and effort preferences per role | Anyone delegating under skill:policy-delegation |
 | [ambient.md](references/ambient.md) | The block written into AGENTS.md or CLAUDE.md | Setup only |
 
 **Reading settings (any package):** read the record you need, return only relevant entries, and
@@ -39,19 +39,19 @@ outcome the user describes.
 
 ## 2. Read existing setup
 
-Identify the project root, harness, and installed suite. Read project instructions, package
+Identify the project root, harness, and installed skill library. Read project instructions, package
 scripts, and existing model and lint settings. Stay within the repository unless the user supplies
 an external path. Record the absolute root; confirm the working directory before any writes.
 Do not audit every installed package or search neighboring projects for missing tools.
 
-## 3. Check both harnesses see the suite
+## 3. Check both harnesses see the library
 
 Look for the `workflow` router's `SKILL.md` under both `.agents/skills/` (Codex) and
-`.claude/skills/` (Claude Code) in the project. A harness without it loads none of the suite, and
-nothing warns anyone. If one is missing, say which, and offer the install command for that agent:
-`npx skills@1.7.2 add <suite source> --skill '*' --agent claude-code` (or `codex`), where the source
-is the path or URL the suite was installed from (see its README). Install only with the user's
-approval.
+`.claude/skills/` (Claude Code) in the project. A harness without it loads none of the library,
+and nothing warns anyone. If one is missing, say which, and offer the install command for that
+agent: `npx skills@1.7.2 add <library source> --skill '*' --agent claude-code` (or `codex`), where
+the source is the path or URL the library was installed from (see its README). Install only with
+the user's approval.
 
 ## 4. Record project tools
 
@@ -61,11 +61,22 @@ record each command, its working directory, file scope, and whether it writes fi
 Leave missing tools unconfigured. Install only requested tooling. Setup does not start application
 implementation.
 
+Record in `tools.md` the source revision of the installed skill library (the repository and commit
+it was installed from), so skill:to-epic can pin an Epic's library revision; never record the
+project's own revision there.
+
 Find the workflow CLI through PATH or project instructions. If found, run `--help` and record its
 invocation in `tools.md`. If the project already has workflow records, run `workflow check` on them,
 using the recorded invocation. If it reports a stale or missing Spec index, run `workflow index` and
 check again; return any other diagnostics as they are. Report missing tools; do not expand setup
-into an unrelated investigation.
+into an unrelated investigation. If the project still has `workflow/roadmaps/<name>/roadmap.md`
+from an older version of this library, report it and offer the one-off
+[roadmap migration](references/migrate-roadmap.md); migrate only with the user's approval.
+
+Write the skills roots into `workflow/config.json`, so `skill:NAME` links in the project's records
+resolve: an ordered list of the folders that hold the installed library, the project-local installs
+first, such as `{"skills": {"roots": [".agents/skills", ".claude/skills"]}}`. Keep any other
+fields in the file. Confirm the list with the user, then run `workflow check`.
 
 ## 5. Confirm model preferences
 

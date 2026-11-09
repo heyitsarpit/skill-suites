@@ -17,6 +17,7 @@ metadata:
     - policy-records
     - policy-authority
     - policy-delegation
+    - policy-verification
 ---
 
 # Specify
@@ -31,7 +32,7 @@ independent check should actively try to show the contract is incomplete, not co
 reads well.
 
 You read the approved Plan, the drafted Tasks, existing Specs, and the current code. You write
-module Specs, refined Tasks, and the progress file of the work's roadmap, if it has one.
+module Specs, refined Tasks, and notes on the work's Epic, if it runs as a loop.
 
 This page is an outline. Most steps name a skill that holds the actual method. Before such a step,
 open that skill's `SKILL.md` in the folder beside this one (`<skills-root>/NAME/SKILL.md`) and
@@ -72,13 +73,13 @@ outline alone misses most of what makes it work.
 6. **Refine the Tasks.** Run `to-task` to align each Task's acceptance and readiness with the
    checked Specs. A Task that touches an unresolved contract stays draft.
 
-7. **Record progress.** If the work has a roadmap, mark Specify done in its progress file with the
-   Spec paths once `check-spec` returns PASS for
+7. **Record progress.** If the work runs as a loop, append a note to its Epic with the Spec paths
+   once `check-spec` returns PASS for
    the contract, and PASS or NOT APPLICABLE for the design. Any ISSUES or BLOCKED verdict, including
    one on the design alone, leaves the step open; note what blocks it.
 
-If you delegate a step, follow `policy-delegation` and hand over the installed skill paths, not
-the names.
+If you delegate a step, apply skill:policy-delegation and hand over the installed
+skill paths, not the names.
 
 ## What to return
 

@@ -108,7 +108,7 @@ Apply approved items under `policy-writing`:
 - **Preference:** edit only the named ambient block; preserve rules the user has not changed;
   keep transcript details out and put evidence pointers in the summary.
 
-Run the suite validator on every touched package: frontmatter, links, declared dependencies, and
+Run the library's validator on every touched package: frontmatter, links, declared dependencies, and
 invocation policy. A saved file is not verified loading in the target harness. Behavioral changes
 need a realistic trial through `eval`, not only frontmatter validation.
 

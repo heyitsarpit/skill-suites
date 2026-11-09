@@ -24,7 +24,7 @@ reason and consequences for the life of the project, so a reader months later ca
 chosen and why. Nothing here writes Specs or code; planning stops once the work is broken down.
 
 You read the request, existing Plans, Tasks, and Specs, and the code where it matters. You write
-the Plan, an Epic with its Tasks, and the progress file of the work's roadmap, if it has one.
+the Plan, its drafted Tasks, and notes on the work's Epic, if one already exists.
 
 This page is an outline. Most steps name a skill that holds the actual method. Before such a step,
 open that skill's `SKILL.md` in the folder beside this one (`<skills-root>/NAME/SKILL.md`) and
@@ -67,16 +67,19 @@ recommend `playbook-build` with a single Task instead.
    exist yet, building it is a Task as well. Drafting Tasks needs no approval. If the user also
    asked for module contracts, recommend `playbook-specify` before the Tasks are refined.
 
-6. **Record progress.** If the work has a roadmap, mark its Plan phase done in the progress file
-   with the Plan's path. Otherwise, for work that needs more than this playbook, recommend
-   `roadmap` to order the rest: usually Specify, Build, a performance pass when the Plan has
-   budgets, and Ship.
+6. **Record progress.** If the work runs as a loop, append a note to its Epic with the Plan's
+   path. Otherwise, for work that needs more than this playbook, recommend skill:to-epic next: it
+   writes the Epic from this Plan and orders the rest (usually Specify, Build, a performance pass
+   when the Plan has budgets, and Ship), and skill:to-loop then writes the loop.
 
-If you delegate a step, follow `policy-delegation` and hand over the installed skill paths, not
-the names.
+If you delegate a step, apply skill:policy-delegation and hand over the installed
+skill paths, not the names.
 
 ## What to return
 
-Give the paths of the Plan, the Epic, and its Tasks; the open questions and the gates
+Give the paths of the Plan and its Tasks (and the Epic, if one exists); the open questions and
+the gates
 still waiting on the user; any prototype results; and the validation output. Recommend the next
-playbook, usually `playbook-specify`, and stop there without starting it.
+step, and stop there without starting it: skill:to-epic when the work needs more than one
+playbook or a long run (the Epic, then skill:to-loop for the loop), otherwise usually
+`playbook-specify`.

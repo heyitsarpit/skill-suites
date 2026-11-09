@@ -36,8 +36,9 @@ misses most of what makes it work.
 
 1. **Brief four independent investigators.** Give each the same goal, current approach,
    constraints, and evidence, and a share of one overall time and resource budget. Tell them which
-   commitments already stand, and keep their proposals separate from decisions. Follow
-   `policy-delegation`: give each one the installed path of its skill, not its name.
+   commitments already stand, and keep their proposals separate from decisions. Apply
+   skill:policy-delegation: give each one the installed path of its skill, not its
+   name.
 
    | Concern | Skill | Returns |
    |---|---|---|

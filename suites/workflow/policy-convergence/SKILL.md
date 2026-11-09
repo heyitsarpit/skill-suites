@@ -30,8 +30,10 @@ reviews.
 
 Converge when any of these is true:
 
-- **The same part fails twice.** Two designs of one mechanism have failed review. Start the third
-  from every requirement at once, not from the second attempt.
+- **The same part fails twice.** Two reviews in a row find the same root cause in one part: two
+  designs or fixes of one mechanism have failed (counted from the Failure comments,
+  skill:to-loop's R35). Start the third from every requirement at once, not from the second
+  attempt. This is the default convergence threshold: 2 consecutive reviews.
 - **The failure moves one step.** A fix closes one trace and the next review finds the same kind of
   failure one step further on. That is one root cause, not several bugs.
 - **A rule grows a list of cases.** Special cases, exemptions, or allowances each answer one trace.
@@ -58,22 +60,23 @@ finding needs a redesign.
 7. **Review it once, adversarially.** Judge it by correctness, simplicity, generality, consistency,
    and the experience of whoever uses it. These views judge a proposal; they do not shape it.
 8. **Revise once,** from all of that review's findings together, into another new proposal.
-9. **Prove it with a check that can fail:** a model, a mutant, or a deliberately wrong
-   implementation. Keep each old failing trace as a standing test that fails on a broken version.
+9. **Prove it with a check that can fail:** a reference model, or a mutant the check kills. Keep
+   each old failing trace as a regression test, which must kill a mutant that brings it back.
 
 ## Judging the redesign
 
 - Say what the change means for the rest of the system, not only for the failing trace.
 - Record what is added and what is dropped, each with a reason (`policy-records`).
+- Reopen only the decisions a finding invalidates.
 
 ## Converging a verification suite
 
 A test, conformance, or benchmark suite is a design too, and it fails the same way: a green result
-that a wrong implementation can also earn. When the tests keep being fooled one step further on,
+that a mutant can also earn. When the tests keep being fooled one step further on,
 converge the suite, audit it under `policy-testing`, and re-audit before building on its verdicts.
 
 ## Signs it worked
 
 - The next review finds new kinds of problems, not the same kind one step further on.
 - The design stayed the same size or got smaller while covering more cases.
-- Every old failing trace is a standing test, and each one fails on a broken version.
+- Every old failing trace is a regression test, and each kills a mutant that brings it back.
