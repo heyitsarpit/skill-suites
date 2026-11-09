@@ -40,9 +40,9 @@ independent.
 3. **Check that the passing checks cover every claim.** A passing slice is not the whole outcome:
    any acceptance claim that still lacks a passing check gets ISSUES.
 
-4. **For code changes, check lint and formatting.** Read the configured commands from the tools
-   record (`setup-workflow`'s `references/tools.md` in the installed suite) and assess the author's
-   final output: formatting must succeed and lint must report zero errors and zero warnings. Read
+4. **For code changes, check lint and formatting.** Read the lint and format commands from the
+   project's own instruction files (for example AGENTS.md, CLAUDE.md) and package files, and assess the
+   author's final output: formatting must succeed and lint must report zero errors and zero warnings. Read
    the output, not just the exit status. Rerun only commands that do not change files; if a check
    would modify files, or something needs repair, return it to the author.
 

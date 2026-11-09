@@ -2,8 +2,8 @@
 name: to-task
 description: >-
   Turn an approved Plan or a clear request into Tasks: each one a complete, checkable piece of
-  work with its acceptance, its real prerequisites, and where its evidence goes. Use to break
-  work into pieces that can be built and verified one at a time.
+  work with its acceptance criteria, its real prerequisites, and where its evidence goes. Use to
+  break work into pieces that can be built and verified one at a time.
 metadata:
   kind: procedure
   applies:
@@ -70,7 +70,7 @@ the file directly, using an existing Task as your format reference.
 | Field | Holds |
 |---|---|
 | `description` | The deliverable, its scope, settled steps, and why any blocker exists |
-| `acceptance` | The observable result and the checks that prove it |
+| `acceptance` | The acceptance criteria: the observable result and the checks that prove it |
 | `derives_from` | The Plan decisions, constraints, questions, or Verification targets behind it |
 | `satisfies` | The Plan outcomes it delivers |
 | `blocked_by`, `parent` | Tasks that must finish first, and its group within the Epic |
@@ -78,6 +78,23 @@ the file directly, using an existing Task as your format reference.
 Steps say what to do; acceptance says when it is done. Keep them apart. Write descriptions under
 `policy-writing`: short, concrete, in the project's own names, pointing to the Plan instead of
 copying it.
+
+### The five-line block
+
+In an Epic written by skill:to-epic, label each Task with its phase's class and kind labels (a
+non-verifiable Task has no kind label), and end its description with this block, after a blank
+line:
+
+```text
+False pass: <how it could pass on the wrong thing> → caught by <the check>.
+Gates: <the gates it relies on, the mutants each kills, where the mutants live>.
+Budget: <iterations, time or usage>.
+Stops: <only what can't go on without the user, or "none">.
+User's read: <decisions pending the user's read, or "none">.
+```
+
+A false pass is a check that passes on wrong behavior; mutants and the other terms are defined in
+skill:to-epic#terms.
 
 ## Example
 
@@ -90,7 +107,7 @@ copying it.
         satisfies    [@plan.RuleTags.O1]
         blocked_by   [@task.RuleTags.T2]
         description
-                        Export rulesByTag(tag) from src/index.ts, reading tags from each rule's meta.
+            Export rulesByTag(tag) from src/index.ts, reading tags from each rule's meta.
             Blocked by T2, which adds the meta.tags field this reads.
             Proves: listing by one tag. Later: CLI listing (deferred in the Plan).
             May change: src/index.ts, test/tags.test.ts. Evidence: this Task's comments.

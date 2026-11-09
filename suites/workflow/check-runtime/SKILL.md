@@ -60,7 +60,9 @@ skills just to run a check.
    | A prerequisite is missing | Report blocked, naming what is missing |
 
    Never loosen an expectation to match what you observed; only an agreed change to the intended
-   behavior justifies new expectations. Edit only the recipes and drivers in your declared scope.
+   behavior justifies new expectations. When a recipe is a verification target with a coverage
+   record, keeping that record current is skill:policy-verification's maintenance rule. Edit only
+   the recipes and drivers in your declared scope.
    When a defect slipped past existing checks, strengthen those checks within your repair scope.
    Update changed recipe links in a Plan through `to-plan` when that is in scope, and report the
    rest. After a failed run, recheck which instance you hit and its prerequisites: a failure is

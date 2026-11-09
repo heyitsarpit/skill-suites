@@ -24,8 +24,10 @@ the evidence stops. Never let a plan, a design, or a passing proxy stand in for 
 - **Proxies are not results.** A build, type check, syntax check, screenshot, or source reading
   proves only what it directly shows: a screenshot can settle how a screen looks, not how it
   behaves. To claim behavior, exercise the behavior.
-- **Tie evidence to a snapshot.** Name the revision, the conditions, and the inputs it covers.
-  A changed patch, base commit, dependency, or environment invalidates the affected evidence.
+- **Tie evidence to a revision.** Name the revision, the conditions, and the inputs it covers.
+  A changed patch, base commit, dependency, or environment invalidates the affected evidence;
+  for a verification suite, its coverage record says when it last matched the code
+  (skill:policy-verification).
 - **Coverage limits the claim, not the target.** Checks on part of the work support claims about
   that part. One successful case proves only that case. Do not weaken the agreed requirement to fit
   the evidence.

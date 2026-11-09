@@ -2,9 +2,10 @@
 name: policy-records
 description: >-
   What each workflow record is for and what belongs in it. The Plan is the project's
-  Architecture Decision Record (ADR); Specs hold behavioral contracts; Tasks hold bounded work and
-  evidence; exploration documents hold working material with no authority. Apply whenever you
-  create or change a record, or when a finding changes recorded intent.
+  Architecture Decision Record (ADR); Specs hold behavioral contracts; Epics hold large work, its
+  loop and its notes; Tasks hold bounded work and evidence; exploration documents hold working
+  material with no authority. Owns the decision convention for agents' and the user's decisions.
+  Apply whenever you create or change a record, or when a finding changes recorded intent.
 metadata:
   kind: policy
   applies: [policy-writing]
@@ -19,13 +20,18 @@ finding, or draft belongs. They are not a memory dump or a transcript.
 |---|---|---|---|
 | Plan | The project's ADR | The project | `to-plan` |
 | Spec | A behavioral contract | The module | `to-spec` |
+| Epic | A large piece of work: its contract, its phases and Tasks, its loop, its notes | Until closed | skill:to-epic, skill:build-a-loop |
 | Task | A unit of work and its evidence | Until done | `to-task` |
 | Exploration | Working material, no authority | Until adopted or dropped | Its author |
 
 - **Plan:** context, outcomes, decisions with their reasons, verification, constraints, questions.
 - **Spec:** requirements, invariants, and test obligations.
-- **Task:** scope, acceptance, findings, and evidence. `to-task` creates Tasks; the procedure doing
-  the work (`execute-task`, `hillclimb`) updates them.
+- **Epic:** its contract (goal, stages and gates, scope, authority, budget, glossary), written by
+  skill:to-epic; its phases, one file each; its loop fields (`skill`, `run`, `instructions`,
+  `cadence`, `stops`), written by skill:build-a-loop; and its notes. Notes are append-only history:
+  approvals, rulings, decisions, stops and events. A correction is a new note linking the old one.
+- **Task:** scope, acceptance criteria, findings, and evidence. `to-task` creates Tasks; the
+  procedure doing the work (`execute-task`, `hillclimb`) updates them.
 - **Exploration:** options, research, drafts, and worked examples.
 
 `workflow-cli` supplies file mechanics; it does not choose what to record.
@@ -45,7 +51,7 @@ Its parts map to an ADR:
 | Rationale | the entry's body: why this choice wins |
 | Consequences | the entry's body: what it commits the project to, what it costs |
 | Alternatives | the entry's body: what was rejected and why |
-| Status | proposed (an open question, or `agent-proposed:`), accepted, or superseded |
+| Status | proposed (an open question, or an agent's decision with `User's read: pending`), accepted, or superseded |
 
 Every accepted decision says **what** was chosen and **why**. Add consequences and rejected
 alternatives when they would change how someone reads or revisits the decision. A decision with
@@ -66,25 +72,38 @@ or `explorations/` folder. They have no authority on their own.
 - Never let a long Markdown file quietly become the contract. If behavior must hold, it belongs
   in a Spec.
 
-## Proposals and settled intent
+## Decisions and settled intent
 
-When coding, review, or exploration leads an agent to propose a material change to recorded intent,
-prefix the affected prose with `agent-proposed:`. Use it for Spec guarantees, especially invariants,
-and for the rarer changes to Plan direction or decisions. Routine Spec details that elaborate an
-accepted guarantee, and ordinary Task edits, need no marker; a new guarantee or a changed acceptance
-criterion does. For example:
+Every recorded decision names who made it, in one convention:
 
 ```text
-    I4 agent-proposed: A cancelled request never publishes a partial result. [@R3]
+Decision (<agent|user>, <date>): <the decision>. Why: <reason and evidence>.
+Reverse: <how to undo it>. User's read: <pending | done>.
 ```
 
+- **A user's decision** quotes the user's words and needs no `Why`, `Reverse` or `User's read`.
+- **An agent's decision** has all four parts. Use it when coding, review, or exploration leads an
+  agent to change recorded intent: a Spec guarantee, especially an invariant, and the rarer change
+  to Plan direction or decisions. Routine Spec details that elaborate an accepted guarantee, and
+  ordinary Task edits, need none; a new guarantee or changed acceptance criteria do.
+- **Where it goes:** next to the text it governs in the record, or in an Epic note that links that
+  text. For example, an Epic note:
 
-- The marker separates agent proposals from the user's decisions at a glance.
-- Provisional work may continue within agreed intent without review.
-- The marker does not override explicit human commitments, and later agents must not treat a
-  marked proposal as approved.
-- Remove the marker when the user accepts the proposal. Unsettled choices the user has not decided
-  stay as questions, not as decisions.
+```text
+note 2026-11-09T04:02:00Z
+    Decision (agent, 2026-11-09): retry idempotent GET requests only (@task.<EPIC>.T7).
+    Why: retrying a POST can charge twice; evidence in the Task's comments.
+    Reverse: retry every request again, and drop the idempotency check.
+    User's read: pending.
+```
+
+- The convention separates an agent's decisions from the user's at a glance. Never credit the user
+  with an agent's decision.
+- Work may continue within agreed intent while a decision is pending the user's read.
+- A pending decision does not override explicit human commitments, and later agents must not treat
+  it as approved.
+- When the user reads it, set `User's read: done`, or replace it with the user's own decision.
+  Choices the user has not decided stay as questions, not as decisions.
 
 ## Reconcile records
 

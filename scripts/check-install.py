@@ -95,8 +95,8 @@ def check_install(version, require_workflow=False):
     if require_workflow and not has_workflow:
         raise RuntimeError("workflow CLI is required for this installation check")
     expected = validation.validate(SUITE)
-    source_lint = SUITE / "setup-workflow/references/tools.md"
-    source_hash = hashlib.sha256(source_lint.read_bytes()).hexdigest()
+    source_probe = SUITE / "workflow-cli/SKILL.md"
+    source_hash = hashlib.sha256(source_probe.read_bytes()).hexdigest()
     with tempfile.TemporaryDirectory(prefix="workflow-install-") as folder:
         project = Path(folder)
         install_suite(SUITE, project, version)
@@ -108,15 +108,15 @@ def check_install(version, require_workflow=False):
             for internal in ("AGENTS.md", "DESIGN.md", "outline.md", "scripts", ".github"):
                 if (installed / internal).exists():
                     raise ValueError(f"Internal source material installed: {internal}")
-        codex_lint = project / ".agents/skills/setup-workflow/references/tools.md"
-        claude_lint = project / ".claude/skills/setup-workflow/references/tools.md"
-        if codex_lint.resolve() != claude_lint.resolve():
-            raise ValueError("Agents do not share the project lint reference")
-        codex_lint.write_text(codex_lint.read_text() + "\nTemporary setup-edit probe.\n")
-        if "Temporary setup-edit probe." not in claude_lint.read_text():
-            raise ValueError("Setup edit not visible to both agents")
-        if hashlib.sha256(source_lint.read_bytes()).hexdigest() != source_hash:
-            raise ValueError("Installation changed the source lint reference")
+        codex_probe = project / ".agents/skills/workflow-cli/SKILL.md"
+        claude_probe = project / ".claude/skills/workflow-cli/SKILL.md"
+        if codex_probe.resolve() != claude_probe.resolve():
+            raise ValueError("Agents do not share the installed skill file")
+        codex_probe.write_text(codex_probe.read_text() + "\nTemporary edit probe.\n")
+        if "Temporary edit probe." not in claude_probe.read_text():
+            raise ValueError("Edit not visible to both agents")
+        if hashlib.sha256(source_probe.read_bytes()).hexdigest() != source_hash:
+            raise ValueError("Installation changed the source skill file")
         if has_workflow:
             check_workflow(project)
         else:
@@ -135,7 +135,7 @@ def check_install(version, require_workflow=False):
             install_suite(source, project, version)
         check_installed_files(project, [SUITE, *specialists])
         print("PASS: combined suites; exact files; shared agent copies")
-    print(f"PASS: skills@{version}; Codex + Claude; shared editable config; source unchanged")
+    print(f"PASS: skills@{version}; Codex + Claude; shared editable copies; source unchanged")
 
 
 if __name__ == "__main__":

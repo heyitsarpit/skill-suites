@@ -61,8 +61,9 @@ spread, but must say it is a one-run ballpark. A choice between options is not a
    distributed timings. If the run budget prevents adequate sampling, report the limitation instead
    of silently expanding it. Set sampling and the decision rule before comparing. Retain earlier
    inconclusive batches when changing the measurement method; do not report only a favorable rerun.
-6. **Does it matter?** Next to a micro result, measure the end-to-end path a consumer waits on,
-   with realistic data sizes and concurrency. Report the micro result as a share of the whole.
+6. **Does it matter?** Next to a microbenchmark result, measure the end-to-end path a consumer
+   waits on, with realistic data sizes and concurrency. Report the microbenchmark result as a share
+   of the whole.
    A helper taking 1% of a request can save at most 1% of the request's duration.
 7. **Did it even happen?** Confirm the work ran inside the timed region: requests reached the
    server, rows were written, bytes were read, and the result was consumed. Lazy code, unawaited

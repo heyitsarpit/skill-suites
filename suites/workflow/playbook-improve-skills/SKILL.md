@@ -1,7 +1,7 @@
 ---
 name: playbook-improve-skills
 description: >-
-  Improve this skill suite or a project's skills: learn from a session, write or revise a package,
+  Improve this skill library or a project's skills: learn from a session, write or revise a package,
   and prove the change with trials in Codex and Claude Code. Use for "reflect", "write a skill",
   "fix this skill", or "does this skill actually work?".
 metadata:
@@ -18,12 +18,12 @@ metadata:
 
 # Improve Skills
 
-This playbook improves skills: this suite's, or a project's own. It turns a session's lessons into
-changes, writes or revises a package, and proves the change with trials in Codex and Claude Code.
+This playbook improves skills: this skill library's, or a project's own. It turns a session's
+lessons into changes, writes or revises a package, and proves the change with trials in Codex and Claude Code.
 It ends when the approved changes are applied and validated, with trial evidence for any change in
 behavior. Committing and publishing follow `policy-authority`.
 
-You read sessions, the packages involved, and, when editing this suite, its `DESIGN.md`. You write
+You read sessions, the packages involved, and, when editing this library, its `DESIGN.md`. You write
 package edits, new packages, checks, or preference blocks, each only after the user approves it.
 
 This page is an outline. Each part names a skill that holds the actual method. Open that skill's
@@ -49,10 +49,10 @@ approval before applying anything.
    packages that already own related rules. Extending an existing owner is usually better than
    adding a package that overlaps it.
 
-2. **Define the package.** State its kind (router, playbook, principle, policy, or skill), what
-   triggers it, who reads it, its inputs, what it may write, what it returns, and how you would
-   know it worked. Before drafting, write down a few realistic requests and the success and
-   failure you would observe for each; they become the trials in Prove.
+2. **Define the package.** State its kind (router, entry point, playbook, principle, policy, or
+   skill), what triggers it, who reads it, its inputs, what it may write, what it returns, and how
+   you would know it worked. Before drafting, write down a few realistic requests and the success
+   and failure you would observe for each; they become the trials in Prove.
 
 3. **Draft under `policy-writing`.** Lead with what the reader should do. Name the actual paths and
    supported commands. A skill holds its whole method in its `SKILL.md`; references hold depth
@@ -69,8 +69,8 @@ approval before applying anything.
    (`principle-enforce-with-structure`) instead of more prose. Keep proposals, accepted guidance,
    and structural enforcement distinct.
 
-6. **Write and validate.** In this suite, packages live in `suites/workflow/<name>/SKILL.md` in the
-   skills repository, and the validator runs from its root:
+6. **Write and validate.** In this library, packages live in `suites/workflow/<name>/SKILL.md` in
+   the skills repository, and the validator runs from its root:
 
    ```bash
    uv run -q --with pyyaml python scripts/validate-suite.py
@@ -89,8 +89,8 @@ approval before applying anything.
 Run `eval` with small, realistic trials in both harnesses. Judge from what the agents did, not
 from what they reported. A behavior claim stays open until a trial exercises it.
 
-If you delegate a step, follow `policy-delegation` and hand over the installed skill paths, not
-the names.
+If you delegate a step, apply skill:policy-delegation and hand over the installed
+skill paths, not the names.
 
 ## What to return
 

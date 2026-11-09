@@ -3,7 +3,7 @@ name: playbook-performance
 description: >-
   Make something faster or lighter against a named workload and budget: one measured improvement,
   or a hillclimb of repeated measured attempts toward a target. Use for "make X faster", a
-  performance pass on the route, or sustained tuning toward a number.
+  performance phase of an Epic, or sustained tuning toward a number.
 metadata:
   kind: playbook
   uses: [to-task, performance, hillclimb, check-benchmark, execute-task, to-spec, reimagine-speed]
@@ -15,6 +15,7 @@ metadata:
     - policy-records
     - policy-authority
     - policy-delegation
+    - policy-verification
 ---
 
 # Performance
@@ -69,7 +70,7 @@ If there is no target, propose one from the baseline. For an ambitious target, r
    confirms that every promised result, ordering, and persisted state still holds and that nothing
    regressed. Keep a gain only when the evidence justifies it. Send product failures and missing
    tests back to the author, harness defects to whoever wrote the harness, and contract gaps back
-   to step 3. Recheck each repaired snapshot.
+   to step 3. Recheck each repaired revision.
 
 6. **For a hillclimb, repeat.** Use `hillclimb` to run repeated attempts and record each result,
    reusing the checked baseline and harness from steps 2 and 5. The first attempt from steps 3 to 5
@@ -77,12 +78,13 @@ If there is no target, propose one from the baseline. For an ambitious target, r
    against the accepted baseline. Rejected and inconclusive attempts never advance the baseline. A
    change to a guarantee goes back to the Spec before tuning that depends on it continues.
 
-7. **Close.** Stop at the target, at the budget, when the user holds the work, or at a dead end
-   you can demonstrate. Never quietly change the metric, and report an unmet target honestly. Save
-   the attempt ledger in the Task before removing scratch files, then update the route.
+7. **Close.** Stop at the target, at the budget, when the user holds the work, or at a dead end you
+   can demonstrate. Never quietly change the metric, and report an unmet target honestly. Save the
+   attempt ledger in the Task before removing scratch files; if the work runs as a loop, append a
+   note to its Epic.
 
-If you delegate a step, follow `policy-delegation` and hand over the installed skill paths, not
-the names.
+If you delegate a step, apply skill:policy-delegation and hand over the installed
+skill paths, not the names.
 
 ## What to return
 

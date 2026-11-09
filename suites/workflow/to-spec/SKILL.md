@@ -36,6 +36,11 @@ One module Spec can cover several owners; split Specs where the contracts are in
 owner count. One Task can touch several modules, and one Spec can serve several Tasks. You do not
 need correctness or composition design phases just to write a Spec.
 
+Put a Spec next to its module or in the project's spec folder; both work, because the Spec's
+`location` field and `workflow/spec.index` find it either way (the user's decision, wiki proposal
+item 8). Records about the Specs as a whole, such as how they are split, their change log and
+their check scripts, live in `workflow/specs/`.
+
 ## Steps
 
 1. **Pin down the behavior.** Identify what callers can observe: inputs, outcomes, failures, side
@@ -59,9 +64,14 @@ need correctness or composition design phases just to write a Spec.
    sit.
 
 5. **Record sources, open questions, and coverage in the Spec**, so a reader can trust the
-   contract. Do not prescribe internal types, algorithms, module layouts, composition
-   flows, or target realization; those are design questions for `to-design`. They block contract
-   work only when the behavior itself cannot be settled without them.
+   contract. When a Requirement or Invariant rests on a choice made while writing the Spec, write
+   the choice in its text as `Decision (agent|user, <date>): <choice>.`, then `Why:`, `Reverse:`
+   and, for an agent's choice, `User's read: pending` (later `done`); a user's choice quotes the
+   user. `workflow status` lists the pending ones; nothing checks the shape. Link cited code as
+   `code:PATH#TEXT`, so `workflow check` fails when the cited text no longer exists. Do not
+   prescribe internal types, algorithms, module layouts, composition flows, or target
+   realization; those are design questions for `to-design`. They block contract work only when
+   the behavior itself cannot be settled without them.
 
 6. **Check it and stop.** Re-read the Spec as written against the intent, scenarios, Invariants, and
    test obligations. Fix what you find if you are the author, or send it to the author if someone

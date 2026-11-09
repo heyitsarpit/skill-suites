@@ -115,7 +115,7 @@ here. Surface contradictions with behavioral changes for resolution.
 
 Keep proposed status while behavioral or required verification obligations remain unresolved. Set
 accepted only within granted authority after required review and coverage resolution. Acceptance
-does not itself establish runtime proof or human approval of agent-proposed guarantees. Keep
+does not itself establish runtime proof or human approval of guarantees an agent decided. Keep
 superseded requirements and their historical coverage. Local supersedes references preserve lineage.
 For whole-Spec replacement, link the successor in existing prose; do not invent metadata fields.
 Reconcile incoming references before removing resolved questions. Preserve surviving IDs. Report
@@ -127,7 +127,7 @@ changed Plan decisions; use to-plan only when recording is explicitly assigned.
 2. Format every changed Spec with `workflow format path/to/Slice.spec --write`.
 3. Run `workflow index` after direct creation, movement, or an ID change.
 4. Run `workflow check` and inspect the diff. Resolve diagnostics within assigned scope.
-5. Return paths, snapshot, changed guarantees, verdict inputs, validation, and unresolved
+5. Return paths, revision, changed guarantees, verdict inputs, validation, and unresolved
    obligations.
 
 Recommend the next action; do not start execution from a preparation-only request.

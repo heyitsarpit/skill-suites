@@ -69,8 +69,8 @@ reproduction or design just to get your bearings, and never assume an old worker
 still live. A request for a briefing gets a briefing; resuming the work needs the user to ask for
 it, unless the original request already covered it.
 
-If you delegate a step, follow `policy-delegation` and hand over the installed skill paths, not
-the names.
+If you delegate a step, apply skill:policy-delegation and hand over the installed
+skill paths, not the names.
 
 ## What to return
 

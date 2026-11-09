@@ -8,11 +8,22 @@ import yaml
 
 KINDS = ("principle", "policy", "procedure", "playbook")
 PREFIX_KIND = {"principle-": "principle", "policy-": "policy", "playbook-": "playbook"}
+ENTRY_POINTS = ("workflow", "to-epic", "build-a-loop")
 
 
 def heading_id(text):
     text = re.sub(r"\[([^]]+)\]\([^)]+\)", r"\1", text).lower()
     return re.sub(r"[^\w\- ]", "", text).replace(" ", "-")
+
+
+TERM_COPIES = {"build-a-loop": "to-epic"}
+
+
+def terms(entry):
+    """The bullet entries of a SKILL.md's Terms section, keyed by their bold name."""
+    section = entry.read_text().partition("\n## Terms\n")[2].split("\n## ", 1)[0]
+    return {match.group(1): match.group(0).strip() for match in re.finditer(
+        r"^- \*\*(.+?):\*\*.*?(?=^- |^\S|\Z)", section, re.M | re.S)}
 
 
 def frontmatter(entry):
@@ -48,7 +59,7 @@ def validate(root, retired=()):
             raise ValueError(f"Kind {kind!r} does not match the name prefix: {entry}")
         policy = yaml.safe_load((entry.parent / "agents/openai.yaml").read_text()) or {}
         implicit = policy.get("policy", {}).get("allow_implicit_invocation", True)
-        expected_implicit = name == "workflow" or kind == "playbook"
+        expected_implicit = name in ENTRY_POINTS or kind == "playbook"
         if implicit is not expected_implicit:
             raise ValueError(f"Invalid Codex implicit invocation policy: {entry}; "
                              f"expected {expected_implicit}")
@@ -67,9 +78,17 @@ def validate(root, retired=()):
                     raise ValueError(f"Unknown name in {name} metadata.{field}: {target}")
                 if metas[target]["metadata"]["kind"] not in allowed:
                     raise ValueError(f"{name} metadata.{field} lists a {field} it cannot: {target}")
+                if target == name:
+                    raise ValueError(f"{name} metadata.{field} lists itself")
                 declared += 1
         if "uses" in fields and fields["kind"] != "playbook":
             raise ValueError(f"Only playbooks declare metadata.uses: {name}")
+    for copy, source in TERM_COPIES.items():
+        if copy in metas and source in metas:
+            owned = terms(root / source / "SKILL.md")
+            for name, text in terms(root / copy / "SKILL.md").items():
+                if owned.get(name) != text:
+                    raise ValueError(f"Term {name!r} in {copy} differs from {source}'s Terms")
     links = 0
     for entry in entries:
         for document in entry.parent.rglob("*.md"):
@@ -81,6 +100,16 @@ def validate(root, retired=()):
             for token in re.findall(r"`([a-z0-9-]+)`", content):
                 if token in retired:
                     raise ValueError(f"Reference to retired package in {document}: {token}")
+            for token, anchor in re.findall(
+                    r"(?<![\w-])skill:([a-z0-9][a-z0-9-]*[a-z0-9])(?:#([a-z0-9][a-z0-9_-]*))?", content):
+                if token in retired:
+                    raise ValueError(f"Reference to retired package in {document}: {token}")
+                if token not in metas:
+                    raise ValueError(f"Unknown package in {document}: skill:{token}")
+                if anchor:
+                    owner = (root / token / "SKILL.md").read_text()
+                    if anchor not in {heading_id(h) for h in re.findall(r"^#+\s+(.+)$", owner, re.M)}:
+                        raise ValueError(f"Broken heading link in {document}: skill:{token}#{anchor}")
             for link in re.findall(r"\]\(([^)]+)\)", content):
                 if re.match(r"[a-z]+:", link):
                     continue
@@ -111,7 +140,8 @@ def validate(root, retired=()):
 # references.
 RETIRED = frozenset({
     "arena", "attack-the-premise", "automate-me", "derive-guidance", "design-for-performance",
-    "implement-task", "issue-intake", "orchestrate", "restate-goals", "teach", "work-reduction",
+    "implement-task", "issue-intake", "orchestrate", "restate-goals",
+    "roadmap", "setup-workflow", "teach", "to-loop", "work-reduction",
     "workflow-configuration",
 })
 

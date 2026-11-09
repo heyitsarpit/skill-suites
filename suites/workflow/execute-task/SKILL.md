@@ -35,7 +35,10 @@ they are compatible. Report blockers and conflicting state you cannot resolve in
 around them, and leave unrelated work alone.
 
 If no Task matches, say what is missing; never pick up a different ready Task instead. Use
-`change-impact` when boundaries or pivotal facts are unclear.
+`change-impact` when boundaries or pivotal facts are unclear. Before building against existing
+verification suites, run the survey before adding: confirm from their coverage records that they
+still cover the change and still match the code (skill:policy-verification#maintain); report a
+suite that does not, instead of building on its verdict.
 
 When the impact assessment shows a low-impact change with unchanged contracts and settled
 assumptions, reuse the existing design and start. Otherwise raise behavioral gaps before touching
@@ -45,12 +48,12 @@ with the parts they do not affect.
 
 ## Steps
 
-1. **Build in small, complete slices.** Get a narrow path working end to end early, and check it
-   against the acceptance before you widen it. Work against the Task, the current contracts, any
-   reproduction or cause findings, the allowed write paths, and the exact base. Update the code that
-   consumes your change, within scope. When several agents work at once, one of them owns each
-   shared
-file, record, or Git operation, so writes never collide.
+1. **Build in small, complete slices.** Get a walking skeleton (one narrow path, end to end)
+   working early, and check it against the acceptance criteria before you widen it. Work against
+   the Task, the current contracts, any reproduction or cause findings, the allowed write paths,
+   and the exact base. Update the code that consumes your change, within scope. When several agents
+   work at once, one of them owns each shared file, record, or Git operation, so writes never
+   collide.
 
 2. **For a behavior-preserving refactor,** capture a baseline of current behavior first, or reuse
    one, and check it after each move. Type checks alone do not prove behavior was kept.
@@ -69,7 +72,7 @@ file, record, or Git operation, so writes never collide.
    the work: repeatable, and through the public interfaces real consumers use. Run the assigned
    checks on the final code. A successful build does not prove the behavior.
 
-6. **Lint and format.** Read the configured commands from `setup-workflow`'s tools record. Run the
+6. **Lint and format.** Read the lint and format commands from the project's own instruction files (for example AGENTS.md, CLAUDE.md) and package files (for example `package.json` scripts, a Makefile). Run the
    formatter (if the configured command only checks, run the formatter's write mode or apply the
    changes it reports, then read the diff), then lint,
    and fix every error and warning within your write scope. Run both again after repairs. Passing
@@ -81,7 +84,8 @@ file, record, or Git operation, so writes never collide.
 7. **Repair what the checks find.** When acceptance checking returns findings, fix product defects
    and missing assigned tests yourself, but raise contract gaps and objective conflicts instead of
    working around them. Keep the acceptance as it is. If a defect slipped past existing checks,
-   strengthen those checks before trusting them again. Rerun the affected checks after every repair:
+   strengthen those checks before trusting them again (skill:policy-verification). Rerun the
+   affected checks after every repair:
    a changed patch, base, or dependency invalidates the results it touched, so the final verdicts
    must come from the final code.
 

@@ -78,7 +78,7 @@ using `principle-fix-root-causes`.
 ## Implement an attempt: executor
 
 Read the supplied Task, baseline, write scope, hypothesis, checks, and restoration boundary. Use
-`execute-task`, including assigned tests and lint (`setup-workflow`). Make one change; do not stack
+`execute-task`, including assigned tests and lint. Make one change; do not stack
 unmeasured changes. Return the patch, snapshot, actual checks, and unresolved gaps. Wait for the
 measurement verdict. For reject or inconclusive, save evidence and patch, then restore only your
 attempt. Commit a kept attempt only when authorized; otherwise retain its tested state and saved

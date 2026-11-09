@@ -16,6 +16,8 @@ FIXTURES = {
     "consumer": ("procedure", False, "  applies: [policy-writing]\n"),
     "playbook-demo": ("playbook", True, "  uses: [consumer]\n"),
     "workflow": ("procedure", True, ""),
+    "to-epic": ("procedure", True, ""),
+    "build-a-loop": ("procedure", True, ""),
 }
 
 
@@ -69,6 +71,42 @@ class SuiteValidationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "lists a applies it cannot"):
             self.validate()
 
+    def test_applies_may_not_name_a_procedure_owning_a_loop(self):
+        self.write("other", "procedure", False, "  applies: [build-a-loop, policy-writing]\n")
+        with self.assertRaisesRegex(ValueError, "lists a applies it cannot"):
+            self.validate()
+
+    def test_applies_may_not_name_itself(self):
+        self.write("policy-writing", "policy", False, "  applies: [policy-writing]\n")
+        with self.assertRaisesRegex(ValueError, "lists itself"):
+            self.validate()
+
+    def test_skill_name_convention_must_name_a_package(self):
+        self.append("consumer", "\nApply skill:policy-writing, then skill:policy-missing.\n")
+        with self.assertRaisesRegex(ValueError, "Unknown package .*skill:policy-missing"):
+            self.validate()
+
+    def test_skill_name_heading_link_must_resolve(self):
+        self.append("build-a-loop", "\n## Rules\n")
+        self.append("consumer", "\nFollow skill:build-a-loop#rules.\n")
+        self.assertEqual(self.validate(), set(FIXTURES))
+        self.append("consumer", "\nFollow skill:build-a-loop#missing-heading.\n")
+        with self.assertRaisesRegex(ValueError, "Broken heading link .*skill:build-a-loop#missing-heading"):
+            self.validate()
+
+    def test_copied_terms_must_match_their_owner(self):
+        self.append("to-epic", "\n## Terms\n\n- **Note:** an append-only entry.\n- **Other:** x.\n")
+        self.append("build-a-loop", "\n## Terms\n\n- **Note:** an append-only entry.\n")
+        self.assertEqual(self.validate(), set(FIXTURES))
+        self.append("build-a-loop", "- **Other:** y.\n")
+        with self.assertRaisesRegex(ValueError, "Term 'Other' in build-a-loop differs"):
+            self.validate()
+
+    def test_skill_name_convention_rejects_retired_names(self):
+        self.append("consumer", "\nCompare candidates with skill:arena.\n")
+        with self.assertRaisesRegex(ValueError, "retired package"):
+            self.validate({"arena"})
+
     def test_only_playbooks_declare_uses(self):
         self.write("other", "procedure", False, "  uses: [consumer]\n")
         with self.assertRaisesRegex(ValueError, "Only playbooks declare"):
@@ -85,7 +123,7 @@ class SuiteValidationTests(unittest.TestCase):
             self.validate()
 
     def test_router_and_playbooks_allow_implicit_invocation(self):
-        for name in ("workflow", "playbook-demo"):
+        for name in ("workflow", "to-epic", "build-a-loop", "playbook-demo"):
             with self.subTest(name=name):
                 path = self.root / name / "agents/openai.yaml"
                 path.write_text("policy:\n  allow_implicit_invocation: false\n")

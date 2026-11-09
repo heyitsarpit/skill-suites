@@ -32,8 +32,13 @@ assignment already covers can continue.
 ## Needs the user's decision
 
 - Changing an agreed Plan decision, a Spec guarantee, or acceptance criteria.
-- Relaxing a gate, target, or budget to make work pass.
+- Relaxing a gate, a verification suite, or a budget to make work pass.
 - Choosing between product options the records leave open.
+- Public API: public entry-point names, new concepts, and large changes, such as a change to how
+  users structure their code, removing a feature, or anything touching many call sites. When in
+  doubt, a change is large. Small public API changes (a flag, a default, a member name, where an
+  option sits) are the orchestrator's when an Epic delegates work to it: decided and noted for the
+  user's read (skill:policy-records).
 
 For each decision the user must make, report the evidence and your recommendation. Continue work
 that does not depend on that decision.
@@ -41,6 +46,8 @@ that does not depend on that decision.
 ## Carrying authority
 
 - A request that covers several steps covers them; do not ask again for each one.
+- The Authority section of an Epic the user approved (`status active`, with the user's words in a
+  note) is the user's explicit request for what it lists.
 - A planning request ends at its artifacts. A readiness question does not authorize execution.
 - A checked result adds no permission to commit, publish, merge, message others, or deploy.
 - On "stop", "hold", or "pause", stop starting new work. Finish a running operation if interrupting

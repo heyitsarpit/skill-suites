@@ -23,8 +23,8 @@ wildcard. Select a suite directory to exclude other suites.
 Run the chosen command from your application's root. Node.js and npm are required.
 
 ```sh
-# Workflow
-npx skills@1.7.2 add /Users/arpit/Developer/workflow/skills/suites/workflow --skill '*' --agent codex claude-code
+# Workflow: link only `workflow` and `workflow-cli`; read the rest from the checkout by path
+npx skills@1.7.2 add /Users/arpit/Developer/workflow/skills/suites/workflow --skill workflow --skill workflow-cli --agent codex claude-code
 
 # Effect
 npx skills@1.7.2 add /Users/arpit/Developer/workflow/skills/suites/effect --skill '*' --agent codex claude-code
@@ -42,16 +42,18 @@ Remove an agent name to install for only one agent.
 Replace `workflow` with `effect` or `engineering` to select another suite:
 
 ```sh
-npx skills@1.7.2 add https://github.com/heyitsarpit/workflow/tree/main/suites/workflow --skill '*' --agent codex claude-code
+npx skills@1.7.2 add https://github.com/heyitsarpit/workflow/tree/main/suites/workflow --skill workflow --skill workflow-cli --agent codex claude-code
 ```
+
+(For Workflow, those two skills only; see the [Workflow guide](suites/workflow/README.md#install).)
 
 These paths become available after the reorganization is committed and pushed.
 Use local installation commands for unpublished changes.
 
 ## Dependencies and project assumptions
 
-- Install Workflow as a complete suite; its playbooks hand sibling skills to agents by installed
-  path.
+- Download Workflow as a complete suite and link only `workflow` and `workflow-cli`; its playbooks
+  hand sibling skills to agents by path, found through `workflow/config.json`'s `skills` array.
 - Install both Effect skills together; they reference each other's guidance.
 - Engineering review of Effect code uses the Effect suite when those specialist lenses apply.
 - Workflow-aware engineering review requires the consuming project's Plans, Tasks, and tools.
