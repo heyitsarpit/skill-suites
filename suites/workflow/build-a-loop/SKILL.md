@@ -162,7 +162,11 @@ short name.
   live agents, and the first action.
 - **R6 One building lead.** Start one on the current Task with a standalone brief
   (skill:policy-delegation), or resume a stopped one by message: its transcript is kept, so it
-  continues where it was. The orchestrator never builds; it starts, tracks and routes.
+  continues where it was. The orchestrator never builds; it starts, tracks and routes. Every build
+  and review brief points the lead at its Task, the Task's phase (`workflow show
+  @phase.<EPIC>.<P>`) and the skills that phase links, and the lead reads them before it starts:
+  `workflow show @task` prints only the Task, so a phase's goal, stops and skills reach a lead only
+  through its brief. Name a skill once, on the phase whose work uses it, not on every Task.
 - **R7 Activity.** Confirm activity within a minute of starting an agent. Activity is the agent's
   output and tool calls as the harness shows them (its transcript, output or event stream), plus
   commits and Task status changes. An agent that shows none is replaced, and the replacement noted;
