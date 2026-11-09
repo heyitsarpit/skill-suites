@@ -22,10 +22,10 @@ run
     6. Note "Run started" or "Run resumed": revision, current Task, live agents, first action.
     7. Start or resume one building lead, set its Task in_progress, and confirm activity within a
     minute.
-    Rules: follow skill:to-loop#rules, skill:policy-delegation and skill:policy-verification at the
-    library revision in skill; instructions override their defaults. If the installed copy is at
+    Rules: follow skill:build-a-loop#rules, skill:policy-delegation and skill:policy-verification at the
+    library revision in skill; instructions override their defaults. If the library is at
     another revision, read the pinned one from the library's Git history, or ask the user.
-    Before changing the loop fields (run, instructions, cadence, stops), read skill:to-loop at the
+    Before changing the loop fields (run, instructions, cadence, stops), read skill:build-a-loop at the
     pinned revision; before adding or editing a Task, read skill:to-task (and skill:to-epic for a
     phase); before adding a phase, read skill:to-epic.
 instructions
@@ -40,5 +40,5 @@ cadence
 stops
     <Decisions the user kept.> Budgets and the usage reserve: the Epic's Budget section.
 note <UTC timestamp>
-    Loop written with skill:to-loop; models: <pair>, because <agent harness>.
+    Loop written with skill:build-a-loop; models: <pair>, because <agent harness>.
 ```

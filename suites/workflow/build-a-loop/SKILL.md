@@ -1,5 +1,5 @@
 ---
-name: to-loop
+name: build-a-loop
 description: >-
   Write the loop that runs an Epic into the Epic itself: how to start and resume it, a link to the
   run rules this skill keeps as defaults at the Epic's library revision, this project's overrides
@@ -16,7 +16,7 @@ metadata:
     - principle-claim-only-what-you-checked
 ---
 
-# To Loop
+# Build a Loop
 
 An Epic (written by skill:to-epic) says what work to do, in which phases, and how each phase is
 verified or decided. Its **loop** says how that work is run: who builds, who reviews and how often,
@@ -66,7 +66,7 @@ that they match.
   It defaults to 2, skill:policy-convergence's "the same part fails twice". The **failure limit**
   is how many failures with the same root cause, after convergence, end a phase.
 - **Stop:** a point where work cannot go on without the user. Everything else the user should see
-  is recorded for the user's read while work goes on. The stop list is skill:to-loop's R20.
+  is recorded for the user's read while work goes on. The stop list is skill:build-a-loop's R20.
 - **Usage limit, usage reserve and pace:** the **usage limit** is the agent harness's allowance per
   usage window. The **usage reserve** is the share of it kept unspent; reaching it stops the run.
   The **pace** is the usage planned per iteration. All three are set in the Epic's Budget section.
@@ -184,7 +184,7 @@ short name.
   says which changes are the orchestrator's and which are the user's. Append a note for every
   ruling, decision pending the user's read and stop; per-Task results go in that Task's comments.
   Never write a separate handoff or progress file. Before changing the loop fields (`run`,
-  `instructions`, `cadence`, `stops`), read skill:to-loop at the pinned revision; before adding or
+  `instructions`, `cadence`, `stops`), read skill:build-a-loop at the pinned revision; before adding or
   editing a Task, read skill:to-task (and skill:to-epic for a phase); before adding a phase, read
   skill:to-epic.
 
