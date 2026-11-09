@@ -90,7 +90,7 @@ If exploring reveals a missing or changed behavioral guarantee, say so, and reco
    Invariants about contract state: private design properties stay in design prose unless the
    representation is an agreed constraint. Show how the design enforces each behavioral guarantee,
    and keep design choices distinct from Requirements. Preserve stable IDs and unrelated content.
-   For examples, see [Spec syntax](references/example.md) and
+   For examples, see [Module design example](references/example.md) and
    [Invariants](references/invariant-examples.md). Use `principle-design-for-verification` to
    define how material design claims will be checked.
 
