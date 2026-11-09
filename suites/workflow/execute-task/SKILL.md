@@ -72,7 +72,7 @@ with the parts they do not affect.
    the work: repeatable, and through the public interfaces real consumers use. Run the assigned
    checks on the final code. A successful build does not prove the behavior.
 
-6. **Lint and format.** Read the configured commands from `setup-workflow`'s tools record. Run the
+6. **Lint and format.** Read the lint and format commands from the project's own instruction files (for example AGENTS.md, CLAUDE.md) and package files (for example `package.json` scripts, a Makefile). Run the
    formatter (if the configured command only checks, run the formatter's write mode or apply the
    changes it reports, then read the diff), then lint,
    and fix every error and warning within your write scope. Run both again after repairs. Passing

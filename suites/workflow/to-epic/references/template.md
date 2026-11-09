@@ -11,7 +11,6 @@ formatter does not keep hanging indents inside a text block. Terms are as in ski
 epic         <EPIC>
 title        <short name>
 status       draft
-skill        workflow@<library revision>
 description
     Goal: <what the user needs, in their words>.
     Built with skill:to-epic at the library revision in skill.
@@ -61,14 +60,15 @@ description
 
     Library terms: skill:to-epic#terms. This project's terms:
     - <term>: <meaning>.
+skill        workflow@<library revision>
 note <UTC timestamp>
     Summary confirmed by the user (<where>): "<their words>".
 ```
 
-The loop (`run`, `instructions`, `cadence`, `stops`) goes between `description` and the first
-note; skill:to-loop writes it into the draft. The user approves the Epic and its loop together;
+`skill` follows the contract fields (after `description`), as `workflow check` requires. The loop
+(`run`, `instructions`, `cadence`, `stops`) goes between `skill` and the first note; skill:build-a-loop writes it into the draft. The user approves the Epic and its loop together;
 then `status active` and a note quoting the user.
-When the run ends: `status closed` and a closing note (skill:to-loop).
+When the run ends: `status closed` and a closing note (skill:build-a-loop).
 
 ## A phase: `workflow/tasks/<EPIC>/<P1>.task`
 

@@ -9,7 +9,7 @@ and policies.
 
 | Kind | Name | `metadata.kind` |
 |---|---|---|
-| Entry points | `workflow`, `to-epic`, `to-loop` | `procedure` |
+| Entry points | `workflow`, `to-epic`, `build-a-loop` | `procedure` |
 | Playbook | `playbook-*` | `playbook` |
 | Principle | `principle-*` | `principle` |
 | Policy | `policy-*` | `policy` |
@@ -33,7 +33,7 @@ and policies.
 - Whoever delegates work hands over installed `SKILL.md` paths, not names
   (see skill:policy-delegation). Name-only loading failed in trials in both harnesses.
 - Keep read links for a package's own references only. Never link into another package's files.
-- `workflow`, `to-epic`, `to-loop`, and `playbook-*` set `allow_implicit_invocation: true` in
+- `workflow`, `to-epic`, `build-a-loop`, and `playbook-*` set `allow_implicit_invocation: true` in
   `agents/openai.yaml`; every other package sets it to `false`. Omit `disable-model-invocation`.
 
 ## Writing and edits

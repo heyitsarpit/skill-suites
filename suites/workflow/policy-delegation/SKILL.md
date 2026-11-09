@@ -34,10 +34,10 @@ that started it. The tier sets the model; the role sets what an agent may do:
 | Claude Code   | Opus                   | Haiku                    |
 | Codex         | Sol                    | Luna                     |
 
-Whoever delegates detects its agent harness and tells the user which pair it chose. The user's
-explicit choice overrides the pair (in the request, an Epic's `instructions`, or a preference
-skill:setup-workflow recorded because the user set it). With neither pair available, use the
-strongest and the cheapest models the harness offers, and say so.
+Whoever delegates detects its agent harness and tells the user which pair it chose. Which wins,
+in order: the user's explicit choice (in the request, or in an Epic's `instructions`); then the
+harness pair for leads and sidecars, and the delegating session's model for every other role. With
+neither pair available, use the strongest and the cheapest models the harness offers, and say so.
 
 ## Coding
 

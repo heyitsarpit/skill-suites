@@ -8,7 +8,7 @@ import yaml
 
 KINDS = ("principle", "policy", "procedure", "playbook")
 PREFIX_KIND = {"principle-": "principle", "policy-": "policy", "playbook-": "playbook"}
-ENTRY_POINTS = ("workflow", "to-epic", "to-loop")
+ENTRY_POINTS = ("workflow", "to-epic", "build-a-loop")
 
 
 def heading_id(text):
@@ -16,7 +16,7 @@ def heading_id(text):
     return re.sub(r"[^\w\- ]", "", text).replace(" ", "-")
 
 
-TERM_COPIES = {"to-loop": "to-epic"}
+TERM_COPIES = {"build-a-loop": "to-epic"}
 
 
 def terms(entry):
@@ -141,7 +141,8 @@ def validate(root, retired=()):
 RETIRED = frozenset({
     "arena", "attack-the-premise", "automate-me", "derive-guidance", "design-for-performance",
     "implement-task", "issue-intake", "orchestrate", "restate-goals",
-    "roadmap", "teach", "work-reduction", "workflow-configuration",
+    "roadmap", "setup-workflow", "teach", "to-loop", "work-reduction",
+    "workflow-configuration",
 })
 
 

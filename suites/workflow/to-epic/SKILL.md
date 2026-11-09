@@ -6,7 +6,7 @@ description: >-
   authority and budget, one phase per unit of work with its class and its verification suites,
   and every Task through to-task. Shows the user a one-page summary first and writes only after
   the user confirms it. Use for a task that needs more than one playbook or a long run, after its Plan exists
-  (playbook-plan first if it has none); then write its loop with to-loop. Does no work toward the
+  (playbook-plan first if it has none); then write its loop with build-a-loop. Does no work toward the
   goal.
 metadata:
   kind: procedure
@@ -25,19 +25,19 @@ The user describes a task. You choose the playbooks and skills from this skill l
 it, put them in order, and write the result as an Epic: phases, each verified or decided in a
 stated way, and the Tasks inside them. You write the plan of work. You do none of the work, and you
 start nothing. How the Epic is run (who builds, who reviews, how often, when to stop) is its loop,
-written into the same file afterwards by skill:to-loop.
+written into the same file afterwards by skill:build-a-loop.
 
 ## Start here: the Plan comes before the Epic
 
 Long work goes in this order: skill:interview, only if the user's intent is unclear;
 skill:playbook-plan, only if the work has no adequate Plan; this skill, which writes the Epic from
-the Plan; then skill:to-loop. Before you read further, check for a Plan that covers the work. If
+the Plan; then skill:build-a-loop. Before you read further, check for a Plan that covers the work. If
 there is none, recommend skill:playbook-plan (or skill:interview first when the intent itself is
 unclear) and stop; you never run another procedure skill yourself. Write the Epic from the Plan.
 
 ## Terms
 
-These terms are shared. skill:to-loop links this list and repeats a few entries word for word,
+These terms are shared. skill:build-a-loop links this list and repeats a few entries word for word,
 which the library's validator checks. Both skills, and the Epics they write, use each word only in
 the sense given here.
 
@@ -52,12 +52,10 @@ The skill library:
 - **Policy:** a package that sets the standard for one kind of work, such as tests or records.
 - **Principle:** a package that states one belief shaping judgment across all work.
 - **Library revision:** the commit of the skill library the packages were read from. An Epic has
-  one: its `skill` field, which pins to-epic, to-loop and every package the Epic links.
+  one: its `skill` field, which pins to-epic, build-a-loop and every package the Epic links.
 - **The library's validator:** the library's own check of its packages (names, declared
   dependencies, links and these shared terms), `scripts/validate-suite.py` in the library's
   repository.
-- **Tools record:** skill:setup-workflow's `tools.md`, which records the project's commands, model
-  preferences and the installed library revision.
 
 Records and planning:
 
@@ -185,7 +183,7 @@ Agents and the run:
   It defaults to 2, skill:policy-convergence's "the same part fails twice". The **failure limit**
   is how many failures with the same root cause, after convergence, end a phase.
 - **Stop:** a point where work cannot go on without the user. Everything else the user should see
-  is recorded for the user's read while work goes on. The stop list is skill:to-loop's R20.
+  is recorded for the user's read while work goes on. The stop list is skill:build-a-loop's R20.
 - **Usage limit, usage reserve and pace:** the **usage limit** is the agent harness's allowance per
   usage window. The **usage reserve** is the share of it kept unspent; reaching it stops the run.
   The **pace** is the usage planned per iteration. All three are set in the Epic's Budget section.
@@ -195,7 +193,7 @@ Agents and the run:
   skills say "the same root cause" for it.
 
 Also named: skill:interview asks the user numbered rounds of questions, each with before-and-after
-examples and a recommendation; skill:setup-workflow writes the tools record; skill:catch-up
+examples and a recommendation; skill:catch-up
 rebuilds where work stands from records and the repository before resuming.
 
 ## Why an Epic
@@ -237,7 +235,7 @@ template](references/template.md) shows each record.
 | Each piece of work, with skill:to-task's five-line block; class and kind as labels        | A Task, written with skill:to-task                                          |
 | Verification targets and the coverage records of their suites                             | The Plan's `verification` entries (skill:policy-verification)               |
 | The queue, and each phase with its Tasks                                                  | Derived: `workflow next --epic <EPIC>`, `workflow show @epic.<EPIC> --tree` |
-| Agents, cadence, this project's overrides of the run rules                                | The loop, written by skill:to-loop                                          |
+| Agents, cadence, this project's overrides of the run rules                                | The loop, written by skill:build-a-loop                                          |
 | Approvals, rulings, stops, events                                                         | Epic notes                                                                  |
 | Decisions pending the user's read                                                         | A note, or the record the decision governs (skill:policy-records)           |
 | Per-Task results                                                                          | Task comments                                                               |
@@ -251,7 +249,7 @@ verification suites and their coverage records, and the `SKILL.md` of every pack
 name. Read the user's standing rules too: project instruction files (for example AGENTS.md,
 CLAUDE.md), any memory or handoff files, and the latest notes of any running Epic. Collect every
 constraint the user has set, with its source, date and scope; a constraint set for one stage may
-not hold for the next. They go into the Epic's Constraints section, where skill:to-loop reads them.
+not hold for the next. They go into the Epic's Constraints section, where skill:build-a-loop reads them.
 
 ## 2. Choose a class for each phase
 
@@ -284,7 +282,7 @@ Its verification suites decide it.
   (skill:policy-verification#maintain). A part whose suite fails it follows the not readily
   verifiable rules until its suite is extended and proven again; the rest of the phase goes on.
 - **One iteration and its stops:** set by the phase's kind (below). Every phase also has the stop
-  list (skill:to-loop#rules, R20).
+  list (skill:build-a-loop#rules, R20).
 - **Exit criteria:** every suite passes at the final revision with no regression, and the
   completion audit passes.
 
@@ -345,7 +343,7 @@ end-to-end user journey that nothing drives yet.
   and convergence between iterations, or in a prototype (skill:playbook-prototype). A prototype is
   the user's choice: suggest it to the user, use one only when the user asks, or when no earlier
   evidence exists and the user agrees, and reuse earlier evidence that still holds. The phase card
-  says "Prototype: yes" when it uses one; skill:to-loop's prototype rules then apply to it.
+  says "Prototype: yes" when it uses one; skill:build-a-loop's prototype rules then apply to it.
 - **Draw from:** skill:policy-verification, skill:policy-testing, skill:policy-convergence,
   skill:review, skill:check-benchmark, skill:to-spec, skill:to-design,
   skill:principle-truth-is-a-compilation-target; skill:playbook-prototype and skill:prototype only
@@ -435,7 +433,7 @@ Before writing any record, show the user one page:
 
 Stop until the user confirms or changes it. Write only from the confirmed summary, and record
 where and when the user confirmed it in the Epic's first note. The loop headline is where
-skill:to-loop starts; the user approves the written loop together with the Epic (section 4, step
+skill:build-a-loop starts; the user approves the written loop together with the Epic (section 4, step
 12).
 
 ## 4. Write the Epic
@@ -444,8 +442,8 @@ Create records with `workflow create` and edit longer prose with the Edit tool. 
 reader throughout: every path in full from the repository root, and every budget as a number.
 
 1. **Create the Epic** with `status draft` and its `skill` field, `workflow@<revision>` (the library name and revision), where
-   `<revision>` is the library revision (`git -C <library> rev-parse --short HEAD`; in an installed
-   copy, the tools record's). This is the Epic's one pin. Its description holds, in this order: the
+   `<revision>` is the library revision (`git -C <library repo> rev-parse --short HEAD`, with the library
+   located through the `skills` array in `workflow/config.json`). This is the Epic's one pin. Its description holds, in this order: the
    goal in the user's words; "Built with skill:to-epic at the library revision in `skill`"; the
    Records line (the Plan and Specs, as `@` links); the Locations line (where the code, the
    verification suites, the proposal files and the examples live); the stages and stage exits
@@ -500,7 +498,7 @@ reader throughout: every path in full from the repository root, and every budget
 11. **Check it cold.** Give a fresh agent only the Epic and phase files. It must say what each
     phase does first, how it judges a result, when it stops, and what it may not do. Fix whatever
     it got wrong.
-12. **Get approval of the Epic and its loop together.** Hand the `draft` Epic to skill:to-loop,
+12. **Get approval of the Epic and its loop together.** Hand the `draft` Epic to skill:build-a-loop,
     which writes the loop into it and shows the user the loop, or its difference from the
     confirmed loop headline. Then present the Epic and its loop, with the proposed decisions as
     numbered questions. When the user approves both, set `status active` and append a note quoting
@@ -510,7 +508,7 @@ reader throughout: every path in full from the repository root, and every budget
 ## Adding work later
 
 Read this skill before adding a phase, skill:to-task before adding or editing a Task, and
-skill:to-loop before changing the loop fields (`run`, `instructions`, `cadence`, `stops`), each at
+skill:build-a-loop before changing the loop fields (`run`, `instructions`, `cadence`, `stops`), each at
 the pinned revision. Every new item is built with this skill and skill:to-task, never freehand:
 choose its class and kind (section 2), name its packages, and write its goal, suites, one iteration, exit criteria,
 false pass, gates, budget, stops and user's read (section 4, steps 3-7); then cold-read the new
@@ -527,7 +525,7 @@ decided and what it costs:
 - **The user's, and a stop for the part it touches:** a phase with a new goal, a changed Epic
   goal, the budget, reclassifying a phase as non-verifiable (settled by a ruling instead of a
   check), or a change to the authority or `stops`; a change to the frame is an Amendment note
-  (skill:to-loop, R16).
+  (skill:build-a-loop, R16).
 
 ## Return
 
