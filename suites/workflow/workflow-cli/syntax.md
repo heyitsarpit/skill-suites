@@ -62,8 +62,25 @@ tasks
         title Deliver the slice
 ```
 
-Links in any prose: `@task.Example.T1`, `code:src/example.ts#admit`, `skill:policy-testing`.
-Code spans and fences are not links. Prefer `workflow edit` for notes and comments.
+Links in any prose: `@task.Example.T1`, `code:src/example.ts#admit`, `code:src/example.ts:42`,
+`skill:policy-testing`, `skill:policy-testing#audit-a-suite` (every anchor is checked against the
+heading slugs).
+Code spans and fences are not links. Prefer `workflow edit` for notes and comments
+(`--now --text note="..."`), and `workflow read FILE:LINE` to mark a decision's
+`User's read: pending` as `done`.
+
+`skill LIBRARY@REVISION` pins the loop: LIBRARY is the folder name of a `skills` root below
+(`workflow`), REVISION a commit of its git repository.
+
+List fields are written `[a, b]` in a file (`labels [backend, recovery]`); on the command line any
+of `--set labels=a --set labels=b`, `--set labels=[a, b]` or `--set labels=a,b`.
+
+`skill:NAME` resolves through `workflow/config.json`, an ordered array of skill-library roots
+(absolute or relative to the repository root); the first root holding `NAME/SKILL.md` wins:
+
+```json
+{ "skills": ["/path/to/skills/suites/workflow", "/path/to/another/library"] }
+```
 
 ## Proposed Spec
 
