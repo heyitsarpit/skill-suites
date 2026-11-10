@@ -19,7 +19,7 @@ the agent harness's tools (the tool that runs agents, such as Claude Code or Cod
 A **lead** does the work that needs judgment. A **sidecar** does one bounded slice for the lead
 that started it. The tier sets the model; the role sets what an agent may do:
 
-- An **author** (a building lead, a coder) never accepts its own work.
+- An **author** (a building lead) never accepts its own work.
 - A **checker** never edits what it reviews, and never commits. A reviewing or auditing lead
   returns the verdict; a reviewer sidecar returns findings to its lead, never a verdict. Only a
   building lead commits.
@@ -41,12 +41,18 @@ neither pair available, use the strongest and the cheapest models the harness of
 
 ## Coding
 
-| Role             | Does                                                                                                                                                                     | Never                                                | Reports to                        |
-|------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-----------------------------------|
-| Building lead    | Plans the iteration, cuts bounded tasks, reads every diff, re-runs every check itself, logs each sidecar result as accepted, changed or rejected with why, alone commits | Accepts a result on a sidecar's word                 | Whoever started it, in one report |
-| Coder sidecar    | One disjoint file or function, with an acceptance check                                                                                                                  | Edits shared records, expected results or lock files | Its lead                          |
-| Runner sidecar   | Gates, searches, traces; returns the failing lines                                                                                                                       | Fixes anything                                       | Its lead                          |
-| Reviewer sidecar | One diff against one rule, returning findings with file:line evidence; one on every change to a check, a test harness or a core runtime                                  | Gives a verdict or edits what it reviews             | Its lead                          |
+The building lead writes every line it commits. Sidecars never write committed code: the cheapest
+model picks patterns the lead then has to find and undo, and accepting a diff does not make it the
+pattern wanted. Sidecars save the lead's time on evidence, reading and checking instead.
+
+| Role                       | Does                                                                                                                                                                                | Never                                                | Reports to                        |
+|----------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-----------------------------------|
+| Building lead              | Plans the iteration, cuts bounded tasks, writes every committed line, re-runs every check itself, logs each sidecar result as accepted, changed or rejected with why, alone commits | Accepts a result on a sidecar's word                 | Whoever started it, in one report |
+| Runner sidecar             | Gates, searches, traces, timings; returns the failing lines with evidence                                                                                                           | Fixes anything                                       | Its lead                          |
+| Reviewer sidecar           | One diff against one rule, returning findings with file:line evidence; one on every change to a check, a test harness or a core runtime                                             | Gives a verdict or edits what it reviews             | Its lead                          |
+| Locator sidecar            | For each rule or Invariant, the prior code, old tests and old mutants that bear on it, as file:line lists                                                                           | Edits anything                                       | Its lead                          |
+| Expectation sidecar        | Expected results for named cases, drafted from the Spec as prose, each citing its rule, before the code exists                                                                     | Reads the code under test or runs it                 | Its lead                          |
+| Adversary sidecar          | A wrong runtime or mutant written from the Spec alone, in scratch, to test whether a check catches it                                                                               | Sees the check it attacks, or commits; a kept mutant is rewritten by the lead | Its lead |
 
 ## Reviews
 
