@@ -50,7 +50,8 @@ description
     ## Limits
 
     Failure limit (the default for each phase): <k> failures with the same root cause after
-    convergence. Usage reserve: <a share of the usage limit; the user changes it at any time>.
+    convergence. Usage reserve: <the weekly usage, in percent used, at which the run stops; the
+    user changes it at any time>.
 
     ## Glossary
 

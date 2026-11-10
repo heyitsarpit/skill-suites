@@ -75,8 +75,9 @@ Records and planning:
   revision too; the loop fields follow it.
 - **Deferred item:** a finding or piece of work set aside on purpose. It is recorded as an Epic note
   starting "Deferred:", and in the project's deferred list if it keeps one.
-- **Usage:** the agent harness's usage windows (for example a weekly limit). Read them from the
-  harness's usage view or command; where none exists, say so in the summary.
+- **Usage:** the agent harness's weekly usage across all models; limits and reserves always mean
+  this window. Read it from the harness's usage view or command; where none exists, say so in the
+  summary.
 - **Stage and phase:** a **phase** is one unit of work with one class, one set of exit criteria and
   one file. A **stage** groups phases and ends at its **stage exit**, a condition the user cares
   about. The summary shows stages; the records hold phases.
@@ -184,9 +185,11 @@ Agents and the run:
   is how many failures with the same root cause, after convergence, end a phase.
 - **Stop:** a point where work cannot go on without the user. Everything else the user should see
   is recorded for the user's read while work goes on. The stop list is skill:build-a-loop's R20.
-- **Usage limit and usage reserve:** the **usage limit** is the agent harness's allowance per
-  usage window. The **usage reserve** is the share of it kept unspent; reaching it stops the run.
-  It is set in the Epic's Limits section, and the user changes it as their planned work changes.
+- **Usage limit and usage reserve:** the **usage limit** is always the agent harness's weekly
+  allowance across all models, never a shorter window such as a 5-hour limit. The **usage
+  reserve** is written as the weekly usage, in percent used, at which the run stops (for example
+  "stop at 50 percent weekly"); reaching it stops the run. It is set in the Epic's Limits section,
+  and the user changes it as their planned work changes.
 - **Cold read:** a fresh agent given only the named files, to prove they stand alone. It is a
   review, not a check.
 - **Root-cause class:** a group of findings with one shared cause (skill:policy-convergence); these
