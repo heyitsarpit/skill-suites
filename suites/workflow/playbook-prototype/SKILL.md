@@ -48,8 +48,7 @@ step needs its full method.
 1. **Frame the goal.** Name what production needs from the prototype: the open design questions,
    the guarantees it must prove, and what would change the design. Every round must inform one of
    these; drop work that informs none. Settle the user's decisions with `interview` before the
-   first round, and record any delegated authority to make design calls. Agree on a budget: a
-   cap on rounds, on time, and on usage.
+   first round, and record any delegated authority to make design calls.
 
 2. **Write the suite first.** Turn the requirements into executable scenarios before the first
    build, each one citing the rule or decision it tests, at the public boundary only

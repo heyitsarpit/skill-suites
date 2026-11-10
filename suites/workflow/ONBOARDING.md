@@ -120,16 +120,16 @@ and its consequences for the life of the project. There is no separate ADR file.
 | Spec invariants   | What must always hold for this module to be correct?                             |
 | Tasks             | What bounded work is next, how is it accepted, and what evidence did it produce? |
 
-Plans live in `workflow/plans/`, Epics and Tasks in `workflow/tasks/`; an Epic's loop and notes
-live in its `epic.task`.
+Plans live in `workflow/plans/`, Epics and Tasks in `workflow/tasks/`; an Epic's loop lives in its
+`epic.task` and its notes in `log.task` beside it.
 Specs follow project placement and are indexed in `workflow/spec.index`.
 
-## Decisions you are asked to read
+## Decisions agents make
 
 Agents may make small decisions while work goes on. Each is written where it applies as
-`Decision (agent|user, date): ... Why: ... Reverse: ... User's read: pending|done`. `workflow
-status` lists the ones with `User's read: pending`. To answer one, say you accept it or what to
-change, and the agent reverses it as its `Reverse:` line says and sets `User's read: done`.
+`Decision (agent|user, date): ... Why: ... Reverse: ...`. Nothing waits for you to read them. To
+overturn one, say what to change, and the agent reverses it as its `Reverse:` line says and
+records your decision in its place.
 
 ## Skills you might call directly
 

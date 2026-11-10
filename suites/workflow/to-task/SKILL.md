@@ -99,19 +99,21 @@ Steps say what to do; acceptance says when it is done. Keep them apart. Write de
 `policy-writing`: short, concrete, in the project's own names, pointing to the Plan instead of
 copying it.
 
-### The five-line block
+### The closing block
 
-In an Epic written by skill:to-epic, label each Task with its phase's class and kind labels (a
-non-verifiable Task has no kind label), and end its description with this block, after step 3's
-parts and a blank line:
+In an Epic written by skill:to-epic, end each Task's description with this block, after step 3's
+parts and a blank line. The Task's class and kind are its phase's; do not repeat them as labels.
 
 ```text
 False pass: <how it could pass on the wrong thing> → caught by <the check>.
 Gates: <the gates it relies on, the mutants each kills, where the mutants live>.
-Budget: <iterations, time or usage>.
-Stops: <only what can't go on without the user, or "none">.
-User's read: <decisions pending the user's read, or "none">.
+Stops: <only what can't go on without the user>.
+User's read: <the agent decisions this Task will note for the user>.
 ```
+
+Write a line only when it has something to say: leave out `Gates:`, `Stops:` or `User's read:`
+when there is none, and never write "none" or a placeholder such as "drafted later". The same
+holds for step 3's parts, `Approach:` included.
 
 A false pass is a check that passes on wrong behavior; mutants and the other terms are defined in
 skill:to-epic#terms.

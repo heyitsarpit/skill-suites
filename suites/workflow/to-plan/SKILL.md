@@ -53,13 +53,11 @@ Then read the existing Plans, because most changes belong in one of them.
    Decision (agent|user, <date>): <the choice>.
    Why: <the reason it wins>.
    Reverse: <what undoing it would take>.
-   User's read: pending|done.
    ```
 
-   A user decision quotes the user's words and needs no `User's read:` line. An agent decision
-   gives `Why:`, `Reverse:` and `User's read: pending` until the user has read it; then `done`.
-   Never credit the user with a decision an agent made. `workflow status` lists the pending ones;
-   nothing checks the shape, so write it exactly.
+   A user decision quotes the user's words and needs no `Why:` or `Reverse:`. An agent decision
+   gives both. Never credit the user with a decision an agent made. Nothing checks the shape, so
+   write it exactly.
 
 4. **Define how each outcome will be checked.** Give each Verification entry a reference to the
    outcome it covers, the scenarios, the pass condition, and links to the executable checks. Define

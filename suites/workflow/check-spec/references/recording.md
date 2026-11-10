@@ -17,7 +17,7 @@ Check the recorded meaning as well as read-only CLI diagnostics. Keep the review
 
 - Behavioral or required verification obligations keep status proposed. Accepted status requires
   granted authority, required review, and resolved coverage. Acceptance establishes neither runtime
-  proof nor human approval of guarantees an agent decided (`User's read: pending`).
+  proof nor human approval of guarantees an agent decided (`Decision (agent, <date>)`).
 - Superseded requirements retain historical coverage and local `supersedes` lineage. Whole-Spec
   replacement links its successor in existing prose rather than invented metadata.
 - Incoming references are reconciled before resolved questions are removed. Surviving IDs remain

@@ -162,8 +162,10 @@ From the accepted proposal `design/to-epic-proposal.md` in the spec-lang reposit
   skill:to-epic#terms; skill:build-a-loop links them and repeats only the few it needs to read alone,
   word for word, which the validator checks (`TERM_COPIES` in `scripts/validate-suite.py`).
 - **Decisions have one convention** (decided by the user, 2026-11-09): skill:policy-records's
-  `Decision (agent|user, <date>)` with `Why`, `Reverse` and `User's read`, replacing the
-  `agent-proposed:` marker. skill:policy-records also describes the Epic record.
+  `Decision (agent|user, <date>)` with `Why` and `Reverse`, replacing the `agent-proposed:`
+  marker. skill:policy-records also describes the Epic record. The `User's read: pending|done`
+  field was dropped (decided by the user, 2026-11-10): the user skims records and expects the
+  build to overturn decisions, so the field tracked a read that does not happen.
 - **Small public API changes are the orchestrator's** (decided by the user, 2026-11-09): a flag, a
   default, a member name, placement, noted for the user's read. Public entry-point names, new
   concepts and large changes stay the user's (skill:policy-authority).
@@ -186,6 +188,16 @@ From the accepted proposal `design/to-epic-proposal.md` in the spec-lang reposit
 - **Models by harness.** Leads and sidecars: Opus and Haiku in Claude Code, Sol and Luna in Codex;
   the orchestrator detects the harness, tells the user, and writes the pair into the Epic. The
   pair applies by default; only the user's explicit choice overrides it.
+- **No iteration budgets** (decided by the user, 2026-11-10: "giving a round budget is pointless").
+  An Epic, a phase and a Task carry no budget of iterations, time or usage. A count guessed
+  before the work is understood only stopped healthy runs. The failure limit and convergence
+  catch work going in circles; the reviews and exit criteria judge progress. An Epic's Limits
+  section holds the failure limit and the usage reserve, which the user changes often, as planned
+  work changes, with a note and no confirmation round. Performance budgets are unchanged.
+- **Tasks store nothing their phase already says** (decided by the user, 2026-11-10). A Task has
+  no class or kind label: both are its phase card's. Its closing block (False pass, Gates, Stops,
+  User's read) and its opening parts write a line only when it has something to say, never "none"
+  or a placeholder.
 
 ## Review every change to the library
 

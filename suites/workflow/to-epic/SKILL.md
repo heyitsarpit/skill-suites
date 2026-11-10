@@ -3,7 +3,7 @@ name: to-epic
 description: >-
   From the user's description of a task, choose and order the playbooks and skills that fit it
   and write the result as Workflow records: an Epic with its goal, stages, scope, constraints,
-  authority and budget, one phase per unit of work with its class and its verification suites,
+  authority and limits, one phase per unit of work with its class and its verification suites,
   and every Task through to-task. Shows the user a one-page summary first and writes only after
   the user confirms it. Use for a task that needs more than one playbook or a long run, after its Plan exists
   (playbook-plan first if it has none); then write its loop with build-a-loop. Does no work toward the
@@ -66,7 +66,8 @@ Records and planning:
   verification targets.
 - **Spec:** one module's contract: its Requirements and Invariants.
 - **Epic:** one large piece of work as a record, `workflow/tasks/<EPIC>/epic.task`: its goal,
-  stages, scope, authority and budget, then its loop and its notes. Its phases are files beside it.
+  stages, scope, authority and limits, then its loop. Its notes are in `log.task` and its phases
+  are files beside it.
 - **Contract fields:** the Epic's fields before its loop: `title`, `status`, `description`,
   `blocked_by` and `derives_from`. The first field after them, `skill`, is the Epic's one pin: the
   skill library's name and revision (for example `workflow@ab12cd3`), which every linked skill is
@@ -75,8 +76,7 @@ Records and planning:
 - **Deferred item:** a finding or piece of work set aside on purpose. It is recorded as an Epic note
   starting "Deferred:", and in the project's deferred list if it keeps one.
 - **Usage:** the agent harness's usage windows (for example a weekly limit). Read them from the
-  harness's usage view or command; where none exists, count iterations against the budget instead
-  and say so in the summary.
+  harness's usage view or command; where none exists, say so in the summary.
 - **Stage and phase:** a **phase** is one unit of work with one class, one set of exit criteria and
   one file. A **stage** groups phases and ends at its **stage exit**, a condition the user cares
   about. The summary shows stages; the records hold phases.
@@ -98,14 +98,14 @@ Records and planning:
 - **Iteration:** one pass of a phase's work: build or draft, check, review, gather the findings.
 - **Proposal file:** the draft for a non-verifiable phase's decisions, with their criteria, kept
   where the Epic's Locations line says.
-- **Note:** a timestamped, append-only entry at the end of the Epic file.
+- **Note:** a timestamped, append-only entry in the Epic's `log.task`, beside its Epic file.
 - **Guarantee:** a promise users rely on, recorded as a Spec Requirement or Invariant or a Plan
   outcome.
 - **Judge:** who rules on a non-verifiable decision: the user, or an agent that did not write the
   draft (a reviewing agent, or the orchestrator for its own calls).
-- **Decision pending the user's read:** a decision an agent made under delegation, written in
-  skill:policy-records's decision convention with its reason and how to reverse it, for the user to
-  review while work goes on.
+- **Agent decision:** a decision an agent made under delegation, written in
+  skill:policy-records's decision convention with its reason and how to reverse it. Work goes on,
+  and the user may overturn it at any time.
 
 Verification:
 
@@ -184,9 +184,9 @@ Agents and the run:
   is how many failures with the same root cause, after convergence, end a phase.
 - **Stop:** a point where work cannot go on without the user. Everything else the user should see
   is recorded for the user's read while work goes on. The stop list is skill:build-a-loop's R20.
-- **Usage limit, usage reserve and pace:** the **usage limit** is the agent harness's allowance per
+- **Usage limit and usage reserve:** the **usage limit** is the agent harness's allowance per
   usage window. The **usage reserve** is the share of it kept unspent; reaching it stops the run.
-  The **pace** is the usage planned per iteration. All three are set in the Epic's Budget section.
+  It is set in the Epic's Limits section, and the user changes it as their planned work changes.
 - **Cold read:** a fresh agent given only the named files, to prove they stand alone. It is a
   review, not a check.
 - **Root-cause class:** a group of findings with one shared cause (skill:policy-convergence); these
@@ -201,9 +201,8 @@ rebuilds where work stands from records and the repository before resuming.
 Given only a goal, an agent picks its own methods and checks, judges its own result and decides
 for itself when it is done. Long runs then fail in familiar ways: the wrong method for the kind of
 work, done declared early, a check weakened until it passes, the wrong thing built well, a failure
-patched one step at a time without end, a review that never happens, or the budget spent and
-reported as success. The Epic settles each of those in writing, and the user confirms it, before
-any work starts.
+patched one step at a time without end, or a review that never happens. The Epic settles each of
+those in writing, and the user confirms it, before any work starts.
 
 The library has a method for each weak point: independent checks (skill:check-task,
 skill:review), verification suites that must kill their mutants (skill:policy-verification,
@@ -230,14 +229,14 @@ template](references/template.md) shows each record.
 |-------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------|
 | Title, approval state                                                                     | Epic `title`; `status` `draft`, then `active` once the user approves        |
 | The library revision                                                                      | Epic `skill`, the one pin                                                   |
-| Goal, records, locations, stages, scope, constraints, authority, budget, project glossary | Epic `description`                                                          |
+| Goal, records, locations, stages, scope, constraints, authority, limits, project glossary | Epic `description`                                                          |
 | Each phase: class, kind, suites, iteration, exit criteria, false pass, gates, stops       | Phase `description` (the phase card)                                        |
-| Each piece of work, with skill:to-task's five-line block; class and kind as labels        | A Task, written with skill:to-task                                          |
+| Each piece of work, with skill:to-task's closing block                                    | A Task, written with skill:to-task                                          |
 | Verification targets and the coverage records of their suites                             | The Plan's `verification` entries (skill:policy-verification)               |
 | The queue, and each phase with its Tasks                                                  | Derived: `workflow next --epic <EPIC>`, `workflow show @epic.<EPIC> --tree` |
 | Agents, cadence, this project's overrides of the run rules                                | The loop, written by skill:build-a-loop                                          |
 | Approvals, rulings, stops, events                                                         | Epic notes                                                                  |
-| Decisions pending the user's read                                                         | A note, or the record the decision governs (skill:policy-records)           |
+| Agent decisions                                                                           | A note, or the record the decision governs (skill:policy-records)           |
 | Per-Task results                                                                          | Task comments                                                               |
 | Phase results, including the completion audit's PASS                                      | Phase comments                                                              |
 
@@ -265,9 +264,8 @@ or decided. Ask in this order; the first yes decides:
    phase of kind `verification-suite`, which builds and proves it; the work follows in a verifiable
    phase.
 
-Label every Task of a phase with its class, `verifiable`, `not-readily-verifiable` or
-`non-verifiable`, and with its kind as a separate label; a non-verifiable Task carries no kind
-label. A class says how a phase is verified or decided; it does not choose a playbook by itself.
+A Task takes its class and kind from its phase card and repeats neither as a label. A class says
+how a phase is verified or decided; it does not choose a playbook by itself.
 The same class can be met in production code or in a prototype, and the user's constraints decide
 which.
 
@@ -288,13 +286,13 @@ Its verification suites decide it.
 
 The kind changes the iteration and the stops, never how the phase is verified:
 
-- **Ticket** (label `ticket`).
+- **Ticket.**
   - One iteration: one bounded change: implement, check independently, repair. A fixed bug gets
     a regression test.
   - Stops: the stop list only.
   - Draw from: skill:playbook-build (skill:playbook-fix when something is broken), skill:to-task,
     skill:execute-task, skill:check-task.
-- **Feature** (label `feature`), including a port to another runtime or platform.
+- **Feature,** including a port to another runtime or platform.
   - One iteration: the next ready Task in dependency order: build, check independently, repair.
     Build a walking skeleton before building broadly. Split Tasks by behavior, each naming the
     checks it writes first and sees fail (skill:execute-task, step 1).
@@ -303,7 +301,7 @@ The kind changes the iteration and the stops, never how the phase is verified:
   - Draw from: skill:playbook-build (its long-runs reference), skill:playbook-specify when
     contracts are missing, skill:execute-task, skill:check-task, skill:check-runtime,
     skill:review, skill:diagnose.
-- **Performance** (label `performance`).
+- **Performance.**
   - One iteration: one isolated change, measured against the accepted baseline under the same
     conditions; kept only if the checked comparison shows a gain, with the tests still green.
   - Stops: after the checked baseline, to agree the performance budget unless already agreed;
@@ -334,7 +332,7 @@ end-to-end user journey that nothing drives yet.
   audit reads the coverage record, never the tests.
 - **Stops:** before the first iteration, to settle open decisions and which calls the agent may
   make; when the suite adds or changes a guarantee (a change to the coverage record that touches no
-  guarantee is a decision pending the user's read); then the stop list.
+  guarantee is an agent decision); then the stop list.
 - **Code and suite that grow together** (a runtime, a protocol, a compiler): one phase of kind
   `verification-suite` that holds both the suite Tasks and the product Tasks, split into areas. It
   keeps this class until every area's suite is proven; each iteration splits per area: an area with
@@ -359,19 +357,19 @@ skill's wording. The ruling belongs to a judge.
   question, the recommended answer and its reason, the judge, and how reversible it is. You propose
   each judge in the summary (section 3); the user confirms them there, and the orchestrator applies
   them. The judge is the user when the decision is a public entry-point name, a new concept or a
-  large API change, a guarantee, scope or budget, or touches a preference the user has stated.
+  large API change, a guarantee or scope, or touches a preference the user has stated.
   Small public API changes (a flag, a default, a field or member name, where an option sits: any
   surface others call) are the orchestrator's, noted for the user's read (skill:policy-authority).
   Otherwise the judge is a reviewing agent that did not write the draft. A decision found during
   the phase gets its judge by the same rule: a user decision is a stop; an agent decision is
-  pending the user's read.
+  noted and work goes on.
 - **Criteria:** drafted before the first draft and approved by the decision's judge. They live in
   the proposal file beside the draft.
 - **Verified by:** the judge's ruling against the approved criteria. Independent reviews are advice.
 - **One iteration:** draft or redesign the proposal file, get an independent review, gather its
   findings, then put each open decision to its judge: user decisions as numbered questions with
   before-and-after examples, batched into one round (skill:interview); agent decisions ruled with
-  reasons, pending the user's read.
+  reasons and noted.
 - **Exit criteria:** every decision has its judge's ruling, recorded in the Plan; the phase ends
   when a round produces no new decision.
 - **Stops:** each round of user-judged decisions; then the stop list.
@@ -424,7 +422,7 @@ Before writing any record, show the user one page:
 - **Phases in order,** each with its class, its kind, and its exit criteria in one line, grouped
   into three to seven stages, each with its stage exit.
 - **Judges:** for each decision you can foresee in a non-verifiable phase, its proposed judge.
-- **Budget:** the total, the per-phase budgets and the usage reserve.
+- **Limits:** the failure limit and the usage reserve. No budget of iterations, time or usage.
 - **Authority headline:** what the agents may do without asking, and what stays the user's.
 - **Loop headline:** the lead and sidecar models, the review cadence, and the stops.
 - **Constraints** you found, each with its source.
@@ -440,7 +438,7 @@ skill:build-a-loop starts; the user approves the written loop together with the 
 ## 4. Write the Epic
 
 Create records with `workflow create` and edit longer prose with the Edit tool. Write for a fresh
-reader throughout: every path in full from the repository root, and every budget as a number.
+reader throughout: every path in full from the repository root.
 
 1. **Create the Epic** with `status draft` and its `skill` field, `workflow@<revision>` (the library name and revision), where
    `<revision>` is the library revision (`git -C <library repo> rev-parse --short HEAD`, with the library
@@ -449,7 +447,7 @@ reader throughout: every path in full from the repository root, and every budget
    Records line (the Plan and Specs, as `@` links); the Locations line (where the code, the
    verification suites, the proposal files and the examples live); the stages and stage exits
    table; the scope; the constraints, each with its source, date and scope; the authority (step
-   6); the budget (step 5); and last, a glossary.
+   6); the limits (step 5); and last, a glossary.
 2. **Write the glossary** with this project's terms only. It links the library's terms
    (skill:to-epic#terms) and never copies them.
 3. **Write the phases,** one file per phase, in the order they run. Choose the packages that fit
@@ -465,10 +463,13 @@ reader throughout: every path in full from the repository root, and every budget
    skill:check-benchmark comparing the work done. A feature that passes tests whose test doubles
    stand in for its boundary: caught by skill:check-runtime on the real interface. A proposal that
    answers the brief but not the need: caught by the user's criteria, written first.
-5. **Set the budget** in the Epic's Budget section: the total, the usage reserve, the pace, the
-   failure limit (the default for each phase card's `Failure limit:` line), and a table of each
-   phase's budget (iterations, time and usage). A Task's or new item's own `Budget:` line is that item's budget, within its phase's. Running out is a stop, not
-   success.
+5. **Set the limits** in the Epic's Limits section: the failure limit (the default for each phase
+   card's `Failure limit:` line) and the usage reserve. The reserve is the user's to change at any
+   time, as their planned work changes: a new value is an edit to the Limits section and a note,
+   with no confirmation round. Set no budget of iterations, time or usage, for the Epic, a phase
+   or a Task: a count guessed before the work is understood only stops a healthy run. The failure
+   limit and convergence catch work going in circles; the reviews and each phase's exit criteria
+   judge progress.
 6. **Write the authority.** By default the orchestrator and its agents may read, edit within the
    phase's scope, run checks, repair their own defects and update records, including writing
    coverage records and agent-judged rulings into the Plan. List what else they may do, such as
@@ -477,17 +478,18 @@ reader throughout: every path in full from the repository root, and every budget
    The orchestrator decides what is delegated to it, including small public API changes (a flag, a
    default, a field or member name, where an option sits: any surface others call), each noted for
    the user's read. The user decides public entry-point names, new concepts, large API changes,
-   relaxing a gate, changes to the Plan's decisions or outcomes, scope and budgets. Once the user
+   relaxing a gate, changes to the Plan's decisions or outcomes, and scope. Once the user
    approves the Epic, the list is the user's explicit request for those actions. Everything not
    listed still needs the user.
 7. **Separate stops from the user's read.** A stop is only what cannot go on without the user: a
    decision only the user can make, publishing, or a step only the user can do. Everything else is
    recorded for the user's read: a decision with its reason, evidence and how to reverse it, while
-   the work goes on. Each phase card says "Stops: ..." and "User's read: ...", and names the gates
+   the work goes on. Each phase card says "Stops: ..." and "User's read: ...", each only
+   when it has something to say, and names the gates
    of the phase: the mutants or planted violations each must reject, and where they live. A gate
    that has not rejected them at the current revision counts as unrun (skill:policy-verification).
-8. **Write the Tasks with skill:to-task,** which holds the method and the five-line block every
-   Epic Task ends with. Label each with its phase's class and kind. A Task that builds a
+8. **Write the Tasks with skill:to-task,** which holds the method and the closing block every
+   Epic Task ends with. A Task that builds a
    verification suite has "Prove" in skill:policy-verification and the suite's coverage record as
    its acceptance criteria. Where a Task names its source before its Plan exists, write the
    decision and who made it in the description; link `derives_from` once the Plan exists.
@@ -512,11 +514,10 @@ Read this skill before adding a phase, skill:to-task before adding or editing a 
 skill:build-a-loop before changing the loop fields (`run`, `instructions`, `cadence`, `stops`), each at
 the pinned revision. Every new item is built with this skill and skill:to-task, never freehand:
 choose its class and kind (section 2), name its packages, and write its goal, suites, one iteration, exit criteria,
-false pass, gates, budget, stops and user's read (section 4, steps 3-7); then cold-read the new
+false pass, gates, stops and user's read (section 4, steps 3-7); then cold-read the new
 item on its own. An item too small for a phase, such as one Task inside a phase, still names its
-class, kind, acceptance criteria, gates and false pass in skill:to-task's five-line block. A new
-item's own `Stops:` and `Budget:` lines belong to the item; they are not a change to the Epic's
-`stops` or Budget section.
+acceptance criteria, gates and false pass in skill:to-task's closing block. A new
+item's own `Stops:` line belongs to the item; it is not a change to the Epic's `stops`.
 
 A proposal to add work is the new item itself plus a note saying it was built this way, with who
 decided and what it costs:
@@ -524,7 +525,7 @@ decided and what it costs:
 - **The orchestrator's:** inserting a Task, splitting a phase that keeps its goal, or reordering
   without breaking a dependency.
 - **The user's, and a stop for the part it touches:** a phase with a new goal, a changed Epic
-  goal, the budget, reclassifying a phase as non-verifiable (settled by a ruling instead of a
+  goal, the failure limit, reclassifying a phase as non-verifiable (settled by a ruling instead of a
   check), or a change to the authority or `stops`; a change to the frame is an Amendment note
   (skill:build-a-loop, R16).
 

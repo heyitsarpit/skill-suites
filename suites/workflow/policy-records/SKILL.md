@@ -26,10 +26,13 @@ finding, or draft belongs. They are not a memory dump or a transcript.
 
 - **Plan:** context, outcomes, decisions with their reasons, verification, constraints, questions.
 - **Spec:** requirements, invariants, and test obligations.
-- **Epic:** its contract (goal, stages and gates, scope, authority, budget, glossary), written by
+- **Epic:** its contract (goal, stages and gates, scope, authority, limits, glossary), written by
   skill:to-epic; its phases, one file each; its loop fields (`skill`, `run`, `instructions`,
-  `cadence`, `stops`), written by skill:build-a-loop; and its notes. Notes are append-only history:
-  approvals, rulings, decisions, stops and events. A correction is a new note linking the old one.
+  `cadence`, `stops`), written by skill:build-a-loop; and its notes, in `log.task` beside the Epic
+  file. Notes are append-only history: approvals, rulings, decisions, stops and events. A correction
+  is a new note linking the old one. A decision links the Plan or Spec items it governs, so
+  `workflow brief` shows it to the lead building them. A dangling link in the log is a warning,
+  since history may point at a removed item.
 - **Task:** scope, acceptance criteria, findings, and evidence. `to-task` creates Tasks; the
   procedure doing the work (`execute-task`, `hillclimb`) updates them.
 - **Exploration:** options, research, drafts, and worked examples.
@@ -51,7 +54,7 @@ Its parts map to an ADR:
 | Rationale | the entry's body: why this choice wins |
 | Consequences | the entry's body: what it commits the project to, what it costs |
 | Alternatives | the entry's body: what was rejected and why |
-| Status | proposed (an open question, or an agent's decision with `User's read: pending`), accepted, or superseded |
+| Status | proposed (an open question, or an agent's decision), accepted, or superseded |
 
 Every accepted decision says **what** was chosen and **why**. Add consequences and rejected
 alternatives when they would change how someone reads or revisits the decision. A decision with
@@ -78,11 +81,11 @@ Every recorded decision names who made it, in one convention:
 
 ```text
 Decision (<agent|user>, <date>): <the decision>. Why: <reason and evidence>.
-Reverse: <how to undo it>. User's read: <pending | done>.
+Reverse: <how to undo it>.
 ```
 
-- **A user's decision** quotes the user's words and needs no `Why`, `Reverse` or `User's read`.
-- **An agent's decision** has all four parts. Use it when coding, review, or exploration leads an
+- **A user's decision** quotes the user's words and needs no `Why` or `Reverse`.
+- **An agent's decision** has all three parts. Use it when coding, review, or exploration leads an
   agent to change recorded intent: a Spec guarantee, especially an invariant, and the rarer change
   to Plan direction or decisions. Routine Spec details that elaborate an accepted guarantee, and
   ordinary Task edits, need none; a new guarantee or changed acceptance criteria do.
@@ -94,16 +97,17 @@ note 2026-11-09T04:02:00Z
     Decision (agent, 2026-11-09): retry idempotent GET requests only (@task.<EPIC>.T7).
     Why: retrying a POST can charge twice; evidence in the Task's comments.
     Reverse: retry every request again, and drop the idempotency check.
-    User's read: pending.
 ```
 
 - The convention separates an agent's decisions from the user's at a glance. Never credit the user
   with an agent's decision.
-- Work may continue within agreed intent while a decision is pending the user's read.
-- A pending decision does not override explicit human commitments, and later agents must not treat
-  it as approved.
-- When the user reads it, set `User's read: done`, or replace it with the user's own decision.
-  Choices the user has not decided stay as questions, not as decisions.
+- Work continues within agreed intent after an agent's decision; nothing waits for the user to
+  read it, and no field tracks whether the user has.
+- An agent's decision does not override explicit human commitments, and later agents must not
+  treat it as the user's: it stays open to a better solution, and the user may overturn it at any
+  time.
+- When the user rules on it, replace it with the user's own decision. Choices the user has not
+  decided stay as questions, not as decisions.
 
 ## Reconcile records
 

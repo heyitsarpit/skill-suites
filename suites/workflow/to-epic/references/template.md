@@ -44,29 +44,33 @@ description
     field or member name, where an option sits); each noted for the user's read.
     Agents may also write coverage records and agent-judged rulings into the Plan.
     User decides: <public entry-point names, new concepts, large API changes, relaxing a gate,
-    changes to the Plan's decisions or outcomes, scope, budgets>.
+    changes to the Plan's decisions or outcomes, scope>.
     Everything else still needs the user.
 
-    ## Budget
+    ## Limits
 
-    Total: <iterations, time, usage>. Pace: <usage per iteration>. Usage reserve: <share of the
-    usage limit>. Failure limit (the default for each phase): <k> failures with the same root cause after convergence.
-
-    | Phase | Iterations | Time | Usage |
-    | --- | --- | --- | --- |
-    | <P1> | <n> | <hours> | <share> |
+    Failure limit (the default for each phase): <k> failures with the same root cause after
+    convergence. Usage reserve: <a share of the usage limit; the user changes it at any time>.
 
     ## Glossary
 
     Library terms: skill:to-epic#terms. This project's terms:
     - <term>: <meaning>.
 skill        workflow@<library revision>
+```
+
+## The log: `workflow/tasks/<EPIC>/log.task`
+
+```text
+log <EPIC>
 note <UTC timestamp>
     Summary confirmed by the user (<where>): "<their words>".
 ```
 
+`workflow edit @epic.<EPIC> --now --text note="..."` appends a note here.
+
 `skill` follows the contract fields (after `description`), as `workflow check` requires. The loop
-(`run`, `instructions`, `cadence`, `stops`) goes between `skill` and the first note; skill:build-a-loop writes it into the draft. The user approves the Epic and its loop together;
+(`run`, `instructions`, `cadence`, `stops`) goes after `skill`; skill:build-a-loop writes it into the draft. The user approves the Epic and its loop together;
 then `status active` and a note quoting the user.
 When the run ends: `status closed` and a closing note (skill:build-a-loop).
 
@@ -87,9 +91,9 @@ description
     Exit criteria: <the conditions the completion audit checks>.
     False pass: <how it could pass on the wrong thing>. Caught by: <the check>.
     Gates: <gate>, rejects <its mutants or planted violations>, which live in <where>.
-    Budget: the Epic's Budget section, row <P1>.
-    Failure limit: <k; default from the Epic's Budget section>.
-    Stops: <only what can't go on without the user>. User's read: <what is recorded for it>.
+    Failure limit: <k; default from the Epic's Limits section>.
+    Stops: <optional; only what can't go on without the user>.
+    User's read: <optional; the agent decisions noted for the user>.
     Decisions: <non-verifiable phases only; per decision: the question, the recommended answer and
     why, the judge the user confirmed, how reversible it is>.
     Prototype: <optional; "yes" only when the user chose one>.
@@ -108,7 +112,6 @@ audit's PASS is a phase comment.
         title        <deliverable>
         status       open
         priority     <low | medium | high | max>
-        labels       [<class label>, <kind label>]
         derives_from [<@plan.ID.D1>]
         satisfies    [<@plan.ID.O1>]
         description
@@ -117,13 +120,11 @@ audit's PASS is a phase comment.
             May change: <paths>. Evidence: this Task's comments.
 
             False pass: <...> → caught by <...>.
-            Gates: <...>.
-            Budget: <...>.
-            Stops: <... or "none">.
-            User's read: <... or "none">.
+            Gates: <optional>.
+            Stops: <optional>.
+            User's read: <optional>.
         acceptance
             <The observable result and the checks that prove it.>
 ```
 
-Class labels: `verifiable`, `not-readily-verifiable`, `non-verifiable`. Kind labels: `ticket`,
-`feature`, `performance`, `verification-suite`; a non-verifiable Task has no kind label.
+A Task takes its class and kind from its phase card; it carries no class or kind label.
