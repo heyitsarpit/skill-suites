@@ -94,7 +94,7 @@ not by this split.
 | Explore           | `reimagine-speed`, `reimagine-altitude`, `reimagine-depth`, `reimagine-range` |
 | Understand        | `explain-how`, `explain-why`, `catch-up`                                                                                                                                                                                                                                                         |
 | Learn             | `reflect`, `eval`                                                                                                                                                                                                                                                                                |
-| Records | `workflow-cli` |
+| Records | `workflow-cli`, `compact-records` |
 
 ## Codex invocation policy
 

@@ -141,7 +141,7 @@ records your decision in its place.
 | Explore             | `reimagine-speed`, `reimagine-altitude`, `reimagine-depth`, `reimagine-range`            |
 | Understand          | `explain-how`, `explain-why`, `catch-up`                                                 |
 | Learn               | `reflect`, `eval`                                                                        |
-| Records             | `workflow-cli`                                                                           |
+| Records             | `workflow-cli`, `compact-records`                                                        |
 
 Example: "Use `review` on this branch. Findings only."
 

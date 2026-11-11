@@ -129,6 +129,9 @@ direct explanations do not need recording merely because they occurred.
    work that belongs in that record. Preserve reasons for reversals and invalidate affected
    evidence. Do not repeat the conversation, routine steps, or another record's contents.
 
+Records still grow. When one passes its size limit, or at a phase's close-out, shorten it with
+skill:compact-records, which replays each entry against its sources rather than summarising it.
+
 A root cause is evidence, not automatically an invariant. If code violates an existing guarantee,
 repair enforcement. If a consequential guarantee is missing, propose the property and its
 authority through `to-spec`. Updating a mechanism never authorizes weakening the guarantee.
