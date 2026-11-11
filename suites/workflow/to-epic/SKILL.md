@@ -495,14 +495,22 @@ reader throughout: every path in full from the repository root.
    Epic Task ends with. A Task that builds a
    verification suite has "Prove" in skill:policy-verification and the suite's coverage record as
    its acceptance criteria. Where a Task names its source before its Plan exists, write the
-   decision and who made it in the description; link `derives_from` once the Plan exists.
+   decision and who made it in the description; link `derives_from` once the Plan exists. That
+   "once" needs a trigger: if a phase writes or changes a Plan, the same phase ends with a Task
+   that links every Task to the outcomes it delivers (`satisfies`), and adds a Task for any outcome
+   left without one.
 9. **Mark decisions.** Every decision about the run is either confirmed (the user said so; a note
    says where and when) or proposed. Product decisions go to the Plan.
 10. **Format and check.** For each changed file, `workflow format PATH --write`, then `workflow
     check` (it fails on any dangling link), `workflow show @epic.<EPIC> --tree`, and `workflow next
-    --epic <EPIC>` once the Epic is active. Read the diff.
+    --epic <EPIC>` once the Epic is active. Read the diff. Then check the Epic against its Plans:
+    every in-scope Plan outcome is `satisfies`-linked from a Task or deferred in writing, by the
+    check in skill:to-task (step 5). `workflow check` does not do this: it checks that links
+    resolve, not that the board covers the Plan. A suite's coverage record does not either: it
+    covers the Spec Invariants the suite checks, and an outcome with no Spec yet is invisible to it.
 11. **Check it cold.** Give a fresh agent only the Epic and phase files. It must say what each
-    phase does first, how it judges a result, when it stops, and what it may not do. Fix whatever
+    phase does first, how it judges a result, when it stops, and what it may not do. Give it the
+    Plans too, and it must name the Task that delivers each outcome, or say none does. Fix whatever
     it got wrong.
 12. **Get approval of the Epic and its loop together.** Hand the `draft` Epic to skill:build-a-loop,
     which writes the loop into it and shows the user the loop, or its difference from the

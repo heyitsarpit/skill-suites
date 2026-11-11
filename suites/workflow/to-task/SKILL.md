@@ -80,6 +80,13 @@ the file directly, using an existing Task as your format reference.
    the affected Task's or Epic's description; it stays visible as unverified work. You do not need
    the user's approval to create Tasks; ask only about choices that would change what the Tasks are.
 
+   Run this check, don't eyeball it: list every outcome of every in-scope Plan, and for each one
+   name the Task that `satisfies` it or the line that defers it. An outcome reached only through a
+   Spec, or through a Task named after an internal module, does not count; the Task that builds it
+   must link it, and its description must name the feature. Tasks named for modules ("the
+   compiler", "the persistence layer") hide missing features, because nothing in them says which
+   outcomes they deliver.
+
 6. **Save and validate.** Save the Tasks with the fields below. For each file you changed, run
    `workflow format PATH --write` with its real path, then `workflow check` and `workflow next`, and
    read the diff. If a Task you expected to be ready is not, or the reverse,
