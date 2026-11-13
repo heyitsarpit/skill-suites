@@ -20,7 +20,7 @@ does not decide product questions; it records the work so the next person can st
 
 ## Before you start
 
-Work from the project root (or pass `--root DIR`). Start with `workflow --help`, and use the help
+Work from the project root (or pass `--root DIR`). Start with `wk --help`, and use the help
 for a specific command whenever its syntax is unfamiliar. Then read the request, the relevant Plans,
 and the Epics and Tasks that already exist. You are adding to an existing picture, so reuse what is
 there, and look at the code where it affects how the work splits. If the new work conflicts with
@@ -61,7 +61,7 @@ the file directly, using an existing Task as your format reference.
    - **Read first:** the outside records a lead must read before starting (the Spec rules, records,
      code and earlier Tasks it builds on), at most four, then any other background, as links. Link
      every outside reference (`@id`, `code:path#symbol`) rather than naming it in prose, so
-     `workflow refs --dangling` catches a rename. Link a term's definition; don't re-explain it.
+     `wk refs --dangling` catches a rename. Link a term's definition; don't re-explain it.
    - **Risk:** only an open question or risk the Task's other fields don't state; in an Epic Task,
      one the False pass line below doesn't cover.
    - **Approach:** the approach or first step, where it is settled.
@@ -88,9 +88,9 @@ the file directly, using an existing Task as your format reference.
    outcomes they deliver.
 
 6. **Save and validate.** Save the Tasks with the fields below. For each file you changed, run
-   `workflow format PATH --write` with its real path, then `workflow check` and `workflow next`, and
+   `wk format PATH --write` with its real path, then `wk check` and `wk next`, and
    read the diff. If a Task you expected to be ready is not, or the reverse,
-   `workflow show @task.Epic.Task --why` explains why.
+   `wk show @task.Epic.Task --why` explains why.
 
 ## What goes in a Task
 
@@ -158,7 +158,7 @@ skill:to-epic#terms.
   one lands.
 - **Inventing details.** If a choice is still open, leave the Task in draft and the question
   visible. Module Specs can come after Tasks; do not make up implementation to fill a description.
-- **Trusting a green check.** `workflow check` and `workflow next` validate structure and graph
+- **Trusting a green check.** `wk check` and `wk next` validate structure and graph
   readiness: an open Task, an active Epic, finished blockers. They do not mean the Task is ready
   to build. Open contract questions and approval gates still have to be resolved first.
 - **Breaking existing structure.** Reuse existing Epics, phases, and IDs, and leave unrelated

@@ -31,13 +31,13 @@ finding, or draft belongs. They are not a memory dump or a transcript.
   `cadence`, `stops`), written by skill:build-a-loop; and its notes, in `log.task` beside the Epic
   file. Notes are append-only history: approvals, rulings, decisions, stops and events. A correction
   is a new note linking the old one. A decision links the Plan or Spec items it governs, so
-  `workflow brief` shows it to the lead building them. A dangling link in the log is a warning,
+  `wk brief` shows it to the lead building them. A dangling link in the log is a warning,
   since history may point at a removed item.
 - **Task:** scope, acceptance criteria, findings, and evidence. `to-task` creates Tasks; the
   procedure doing the work (`execute-task`, `hillclimb`) updates them.
 - **Exploration:** options, research, drafts, and worked examples.
 
-`workflow-cli` supplies file mechanics; it does not choose what to record.
+`wk` supplies file mechanics; it does not choose what to record.
 
 ## The Plan is the ADR
 

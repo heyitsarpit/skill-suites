@@ -69,7 +69,7 @@ If exploring reveals a missing or changed behavioral guarantee, say so, and reco
    by side. For empirical uncertainty, propose a `prototype`, and build it only if the user chooses
    it; until then, return the candidate shapes with the open question instead of picking one.
 
-5. **Record what helps, in the Spec.** Read the owning Spec first, and use `workflow-cli` for the
+5. **Record what helps, in the Spec.** Read the owning Spec first, and use `wk` for the
    file mechanics. One module Spec can hold several owners when they implement one coherent
    contract. Keep optional proposals visibly separate from binding obligations; a chosen mechanism
    becomes binding only when the user agrees. Add a section only when it records a design decision
@@ -104,7 +104,7 @@ If exploring reveals a missing or changed behavioral guarantee, say so, and reco
    other than the author does it. When authoring, fix what you find and repeat the affected checks;
    when reviewing, return the findings without editing.
 
-7. **Save and validate.** Format each changed Spec, run `workflow check`, and read the diff.
+7. **Save and validate.** Format each changed Spec, run `wk check`, and read the diff.
 
 ## Example
 

@@ -17,13 +17,13 @@ Use code-adjacent placement when no project convention exists.
 Commands use illustrative IDs and paths. Use the supplied CLI invocation and project root.
 
 ```sh
-workflow list spec
-workflow show @spec.Slice
-workflow refs @spec.Slice
-workflow create spec --id Slice --path path/to/Slice.spec \
+wk list spec
+wk show @spec.Slice
+wk refs @spec.Slice
+wk create spec --id Slice --path path/to/Slice.spec \
   --set status=proposed --set basis=contract --set location=path/to/code \
   --file body=path/to/body.txt
-workflow link @spec.Slice @plan.Project.O1 --type spec-trace
+wk link @spec.Slice @plan.Project.O1 --type spec-trace
 ```
 
 Edit body sections directly. Preserve formatter-produced continuation whitespace.
@@ -124,9 +124,9 @@ changed Plan decisions; use to-plan only when recording is explicitly assigned.
 ## Finalize and return
 
 1. Check provenance, invariants, observable expectations, local references, and coverage.
-2. Format every changed Spec with `workflow format path/to/Slice.spec --write`.
-3. Run `workflow index` after direct creation, movement, or an ID change.
-4. Run `workflow check` and inspect the diff. Resolve diagnostics within assigned scope.
+2. Format every changed Spec with `wk format path/to/Slice.spec --write`.
+3. Run `wk index` after direct creation, movement, or an ID change.
+4. Run `wk check` and inspect the diff. Resolve diagnostics within assigned scope.
 5. Return paths, revision, changed guarantees, verdict inputs, validation, and unresolved
    obligations.
 

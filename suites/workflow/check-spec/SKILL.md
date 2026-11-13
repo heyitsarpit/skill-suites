@@ -81,7 +81,7 @@ For coverage semantics and lifecycle checks, read [the recording criteria](refer
    boundary still hold in later operations, without tying tests to a private parser or
    representation.
 
-5. **Read it as one document.** Use `workflow-cli` for read-only checks; leave the files unchanged.
+5. **Read it as one document.** Use `wk` for read-only checks; leave the files unchanged.
    A Spec that parses can still be incomplete or wrong. Flag repeated claims, obligations bundled
    into one entry, inconsistent names, contradictions, and prose that could be shorter. Included
    algorithms read best as pseudocode; behavioral duties do not.

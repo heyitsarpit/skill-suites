@@ -1,6 +1,6 @@
 # Epic, phase and Task template
 
-The records below are Workflow records, checked by `workflow check`. Replace every `<...>`; leave
+The records below are Workflow records, checked by `wk check`. Replace every `<...>`; leave
 out a line marked optional that does not apply. Text inside backticks is not checked; every `@`,
 `code:` and `skill:` link outside them must resolve. Write text lines at one indentation: the
 formatter does not keep hanging indents inside a text block. Terms are as in skill:to-epic#terms.
@@ -68,9 +68,9 @@ note <UTC timestamp>
     Summary confirmed by the user (<where>): "<their words>".
 ```
 
-`workflow edit @epic.<EPIC> --now --text note="..."` appends a note here.
+`wk edit @epic.<EPIC> --now --text note="..."` appends a note here.
 
-`skill` follows the contract fields (after `description`), as `workflow check` requires. The loop
+`skill` follows the contract fields (after `description`), as `wk check` requires. The loop
 (`run`, `instructions`, `cadence`, `stops`) goes after `skill`; skill:build-a-loop writes it into the draft. The user approves the Epic and its loop together;
 then `status active` and a note quoting the user.
 When the run ends: `status closed` and a closing note (skill:build-a-loop).

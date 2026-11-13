@@ -43,7 +43,7 @@ Preserve earlier evidence and explain the change; do not compare incompatible ru
 
 ## Task experiment ledger
 
-Edit Task prose directly; run `workflow format --write`, then `workflow check`, and review the diff.
+Edit Task prose directly; run `wk format --write`, then `wk check`, and review the diff.
 Put the run contract in `description` and target criteria in `acceptance`.
 Include the baseline revision, measurement commands, harness revision, and sensitivity evidence.
 Use supported `derives_from` and `satisfies` fields for Plan links.

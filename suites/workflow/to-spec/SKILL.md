@@ -68,7 +68,7 @@ their check scripts, live in `workflow/specs/`.
    the choice in its text as `Decision (agent|user, <date>): <choice>.`, then, for an agent's
    choice, `Why:` and `Reverse:`; a user's choice quotes the user. Nothing checks the shape. Link
    cited code as
-   `code:PATH#TEXT`, so `workflow check` fails when the cited text no longer exists. Do not
+   `code:PATH#TEXT`, so `wk check` fails when the cited text no longer exists. Do not
    prescribe internal types, algorithms, module layouts, composition flows, or target
    realization; those are design questions for `to-design`. They block contract work only when
    the behavior itself cannot be settled without them.

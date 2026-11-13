@@ -20,11 +20,11 @@ Write what a reader needs a year from now, not what happened in this session.
 
 Use this skill to record understanding once it has settled. It does not run an interview and it
 never invents answers: when something is still open, it becomes a question in the Plan. Work from
-the project root, and use `workflow --help` when the CLI syntax is unfamiliar.
+the project root, and use `wk --help` when the CLI syntax is unfamiliar.
 
 ## Before you start
 
-Look in `workflow/plans/` and at `workflow/spec.index`. If either is missing, run `workflow init`.
+Look in `workflow/plans/` and at `workflow/spec.index`. If either is missing, run `wk init`.
 Then read the existing Plans, because most changes belong in one of them.
 
 ## Steps
@@ -71,14 +71,14 @@ Then read the existing Plans, because most changes belong in one of them.
    them. Tell the user which Plan you changed, and ask before writing when you are unsure whether a
    change alters scope, ownership, or an agreed commitment.
 
-6. **Save and validate.** Run `workflow format PATH --write` for each changed Plan, using its real
-   path, then `workflow check`, and read the diff.
+6. **Save and validate.** Run `wk format PATH --write` for each changed Plan, using its real
+   path, then `wk check`, and read the diff.
 
 ## The format
 
 Plans live at `workflow/plans/<id>.plan` and start with `plan <id>`. `title` and an indented,
 non-empty `goal` are required; `status` is optional free text. Use a valid existing Plan or the
-syntax reference in `workflow-cli` when unsure.
+syntax reference in `wk` when unsure.
 
 | Field | Holds |
 |---|---|

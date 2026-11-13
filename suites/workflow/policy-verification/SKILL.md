@@ -53,6 +53,9 @@ need several suites.
 
 ## Build
 
+- **Requirements first, as failing checks:** list the suite's requirements once, write each as a
+  check, property or mutant that fails today, then build until they pass
+  (skill:policy-testing#write-the-requirements-as-failing-checks-first).
 - **Tie each part to code a reviewer can open,** in the project's own names: each check names the
   promise it covers and the code that keeps it (a path, a function, an endpoint, a table).
 - **Drive through public surfaces and stable handles:** a public API, a CLI command, a URL, a
@@ -115,11 +118,11 @@ entry, in this order:
 - `Scope:` bounds, assumptions and exclusions.
 
 **Where it lives.** In a project that uses Workflow records, in the Plan's `verification` entry for
-the target it checks. Any object may link any object in prose, so `workflow check` resolves its
+the target it checks. Any object may link any object in prose, so `wk check` resolves its
 links, including `@spec.` items and `code:PATH#TEXT`. Otherwise, wherever the project keeps such
 records: a README section, the test file's header, the CI configuration. Keep one record per
 suite; everything else links to it. A reviewer or judge reads the record, not the tests.
-`workflow refs code:PATH` lists the targets that cover a path (use it for the survey). Staleness
+`wk refs code:PATH` lists the targets that cover a path (use it for the survey). Staleness
 is checked by comparing the covered paths' history with `Matched at:`.
 
 For example, a Plan entry in Workflow records:

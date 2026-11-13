@@ -59,9 +59,9 @@ The skill library:
 
 Records and planning:
 
-- **Workflow records:** the plain-text files the `workflow` CLI formats, checks and links: Plans in
+- **Workflow records:** the plain-text files the `wk` CLI formats, checks and links: Plans in
   `workflow/plans/`, Epics, phases and Tasks in `workflow/tasks/`, and Specs where the project
-  keeps them. `workflow check` validates them and resolves every link in them.
+  keeps them. `wk check` validates them and resolves every link in them.
 - **Plan:** the project's decision record: outcomes, decisions with their reasons, constraints, and
   verification targets.
 - **Spec:** one module's contract: its Requirements and Invariants.
@@ -236,7 +236,7 @@ template](references/template.md) shows each record.
 | Each phase: class, kind, suites, iteration, exit criteria, false pass, gates, stops       | Phase `description` (the phase card)                                        |
 | Each piece of work, with skill:to-task's closing block                                    | A Task, written with skill:to-task                                          |
 | Verification targets and the coverage records of their suites                             | The Plan's `verification` entries (skill:policy-verification)               |
-| The queue, and each phase with its Tasks                                                  | Derived: `workflow next --epic <EPIC>`, `workflow show @epic.<EPIC> --tree` |
+| The queue, and each phase with its Tasks                                                  | Derived: `wk next --epic <EPIC>`, `wk show @epic.<EPIC> --tree` |
 | Agents, cadence, this project's overrides of the run rules                                | The loop, written by skill:build-a-loop                                          |
 | Approvals, rulings, stops, events                                                         | Epic notes                                                                  |
 | Agent decisions                                                                           | A note, or the record the decision governs (skill:policy-records)           |
@@ -245,7 +245,7 @@ template](references/template.md) shows each record.
 
 ## 1. Read
 
-Work from the project root. Start with `workflow --help`. Look up facts yourself instead of asking:
+Work from the project root. Start with `wk --help`. Look up facts yourself instead of asking:
 the request, existing Plans, Epics, Tasks and Specs, the code where it matters, the existing
 verification suites and their coverage records, and the `SKILL.md` of every package you will
 name. Read the user's standing rules too: project instruction files (for example AGENTS.md,
@@ -440,7 +440,7 @@ skill:build-a-loop starts; the user approves the written loop together with the 
 
 ## 4. Write the Epic
 
-Create records with `workflow create` and edit longer prose with the Edit tool. Write for a fresh
+Create records with `wk create` and edit longer prose with the Edit tool. Write for a fresh
 reader throughout: every path in full from the repository root.
 
 1. **Create the Epic** with `status draft` and its `skill` field, `workflow@<revision>` (the library name and revision), where
@@ -501,11 +501,11 @@ reader throughout: every path in full from the repository root.
    left without one.
 9. **Mark decisions.** Every decision about the run is either confirmed (the user said so; a note
    says where and when) or proposed. Product decisions go to the Plan.
-10. **Format and check.** For each changed file, `workflow format PATH --write`, then `workflow
-    check` (it fails on any dangling link), `workflow show @epic.<EPIC> --tree`, and `workflow next
-    --epic <EPIC>` once the Epic is active. Read the diff. Then check the Epic against its Plans:
+10. **Format and check.** For each changed file, `wk format PATH --write`, then
+    `wk check` (it fails on any dangling link), `wk show @epic.<EPIC> --tree`, and
+    `wk next --epic <EPIC>` once the Epic is active. Read the diff. Then check the Epic against its Plans:
     every in-scope Plan outcome is `satisfies`-linked from a Task or deferred in writing, by the
-    check in skill:to-task (step 5). `workflow check` does not do this: it checks that links
+    check in skill:to-task (step 5). `wk check` does not do this: it checks that links
     resolve, not that the board covers the Plan. A suite's coverage record does not either: it
     covers the Spec Invariants the suite checks, and an outcome with no Spec yet is invisible to it.
 11. **Check it cold.** Give a fresh agent only the Epic and phase files. It must say what each

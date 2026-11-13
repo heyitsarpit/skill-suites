@@ -94,8 +94,8 @@ with the parts they do not affect.
 8. **Record it.** Put findings, the revision, commands, conditions, verdicts, and status in the
    Task's supported fields. If a Plan procedure your change affects is now out of date, update it
    through `to-plan` when it is within your scope; otherwise report the edit needed and where. For
-   each changed record, run `workflow format PATH --write` with its real path, then
-   `workflow check`, and read the diff.
+   each changed record, run `wk format PATH --write` with its real path, then
+   `wk check`, and read the diff.
 
 Mark the Task done only when every gate it requires has passed, including any independent
 acceptance, review, or integration it names. Until then, completion stays pending.
