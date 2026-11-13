@@ -61,7 +61,7 @@ def check_workflow(project):
         return result.stdout
 
     run("init")
-    plan = project / "workflow/plans/InstallProbe.plan"
+    plan = project / "wiki/plans/InstallProbe.plan"
     plan.write_text("plan InstallProbe\ntitle Install probe\ngoal\n"
                     "    Verify installed workflow records.\noutcomes\n"
                     "    O1 The installed project validates.\n")

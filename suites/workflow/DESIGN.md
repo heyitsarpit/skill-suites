@@ -64,7 +64,7 @@ An agent runs one playbook or one skill to its stated endpoint, then stops.
     listed package. `metadata.applies` names principles and policies only.
 12. **Name packages in prose as `skill:NAME`** (for example skill:policy-testing) in new and
     rewritten text, and in every record a skill writes. In a project's records it is a link: the
-    wk CLI resolves it through the ordered skills roots in `workflow/config.json`
+    wk CLI resolves it through the ordered skills roots in `wiki/config.json`
     (`{ "skills": [<library root>, ...] }`; the first root holding `NAME/SKILL.md` wins), and `skill:NAME#heading-slug` links a heading. Here the validator
     checks that each name exists and is not retired. Older text still names packages in
     backticks; both forms are accepted.

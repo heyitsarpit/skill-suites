@@ -22,7 +22,7 @@ wk --help
 ```
 
 Use command help for unfamiliar options. If project setup is authorized and records are missing,
-run `wk init` to create the directories and index. Initialization does not create work
+run `wk init` to create the directories. Initialization does not create work
 records.
 
 ## Commands or direct edits
@@ -74,7 +74,7 @@ the Task or those items. `--json` for programs; `--check` exits 1 when a linked 
 
 Prose may link records with `@plan.ID[.O1]`, `@epic.ID`, `@task.EPIC.T1` and `@spec.ID[.R1]`, files
 with `code:PATH` or `code:PATH#TEXT`, and skills with `skill:NAME` or `skill:NAME#heading`
-(resolved through the `skills` array in `workflow/config.json`: ordered skill-library roots, the first
+(resolved through the `skills` array in `wiki/config.json`: ordered skill-library roots, the first
 holding `NAME/SKILL.md` wins; a root that is not a directory fails `wk check`). `wk check` fails on a
 link that resolves to nothing. Code spans and fences are not links. There is no rename command:
 to rename a record, change every link to it (find them with `wk refs`), then check.
@@ -112,9 +112,8 @@ wk create spec --id Example --path src/example.spec \
 ```
 
 These examples leave work proposed or draft. Creation does not grant approval to execute.
-Spec creation updates `workflow/spec.index` automatically.
 
-Add this Outcome inside `workflow/plans/Example.plan` for the relationship example below.
+Add this Outcome inside `wiki/plans/Example.plan` for the relationship example below.
 If an `outcomes` section exists, add O1 there rather than creating another section.
 
 ```text
@@ -174,7 +173,7 @@ remove detail to work around a refused edit.
 
 An Epic can carry its loop: `skill` (`LIBRARY@REVISION`) and the text sections `run`,
 `instructions`, `cadence` and `stops`. Its dated `note TIMESTAMP` entries live in
-`workflow/tasks/<EPIC>/log.task`, headed `log <EPIC>`; an Epic file that still holds notes keeps
+`wiki/tasks/<EPIC>/log.task`, headed `log <EPIC>`; an Epic file that still holds notes keeps
 receiving them there, and notes in both files fail `wk check`. A dangling link in the log is a
 warning, not an error, and log links count as references. A phase can carry a
 `description` and dated `comment` entries. Notes are append-only: their timestamps never decrease
@@ -191,7 +190,7 @@ wk edit @phase.Example.P1 --now --text comment="Opened after @task.Example.T0 la
 A note or comment needs a time (`--now` or `--set note|comment=TIMESTAMP`) and a body (`--text`
 or `--file`); it is always appended, a note to `log.task` (created when the Epic file has none).
 An edit refuses a new note whose link resolves to nothing. The `skill` pin names the library, the folder name of a root
-in `workflow/config.json`'s `skills` (`workflow` for `.../suites/workflow`), and a commit of its
+in `wiki/config.json`'s `skills` (`workflow` for `.../suites/workflow`), and a commit of its
 git repository; `wk check` refuses a pin that resolves to nothing or a revision that is not
 a commit, and warns when the library is outside git or git cannot run.
 Missing Epic fields are inserted in order. Field order, note order and empty notes are checked.
@@ -216,7 +215,7 @@ Each call accepts one source-target pair; grouped-reference shorthand is not acc
 After a coherent batch of writes, format each changed artifact, then validate the repository:
 
 ```sh
-wk format workflow/tasks/Example/P1.task --write
+wk format wiki/tasks/Example/P1.task --write
 wk check
 ```
 
@@ -226,9 +225,9 @@ blocks. For read-only work, use `wk check` or `wk format PATH --check`. Skip wri
 formatting. Validation checks artifact and graph integrity and resolves every link, not completion or
 execution readiness.
 
-## Index, recovery, and transfer
+## Recovery and transfer
 
-- After moving a Spec or changing its ID directly, run `wk index`, then `wk check`.
+- After moving a Spec or changing its ID directly, run `wk check`.
 - If invalid records block queries, inspect diagnostics and source files, and repair only the files
 your assignment lets you change.
 - After a refused write, inspect files before retrying; do not assume the edit persisted.

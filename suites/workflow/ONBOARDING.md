@@ -10,7 +10,7 @@ an orchestrator agent starts, resumes, reviews and stops the work; `build-a-loop
 Epic. `build-a-loop` is the entry point for long work: it checks what is missing and recommends it.
 
 Package names in records are written `skill:NAME`, such as `skill:to-epic`. It is a link to that
-package, resolved through the `skills` array in `workflow/config.json`; `wk refs skill:NAME`
+package, resolved through the `skills` array in `wiki/config.json`; `wk refs skill:NAME`
 lists everything that links to it. In this guide, packages are named in backticks.
 
 ## Day one
@@ -18,7 +18,7 @@ lists everything that links to it. In this guide, packages are named in backtick
 1. Download the skill library and link only `workflow` and `wk`, with the command in the
    [README](README.md#install). Other skills are read from the download by path; link more only if
    you want them.
-2. Create `workflow/config.json` with a `skills` array of skill-library roots, by hand
+2. Create `wiki/config.json` with a `skills` array of skill-library roots, by hand
    (`wk init` does not write it yet), for example
    `{ "skills": ["/path/to/skills/suites/workflow"] }`. `skill:` links resolve through it.
 3. Add the one-line records rule to the project's `AGENTS.md` (or `CLAUDE.md`), from the
@@ -91,7 +91,7 @@ Use these as separate turns:
 
    It writes the loop into the draft Epic. You approve the Epic and its loop together; the Epic
    then becomes `active`.
-5. > Run the loop in `workflow/tasks/<EPIC>/epic.task`
+5. > Run the loop in `wiki/tasks/<EPIC>/epic.task`
 
    An agent runs it until it reaches one of the stops (`build-a-loop`'s stop list plus the Epic's
    `stops`).
@@ -120,9 +120,9 @@ and its consequences for the life of the project. There is no separate ADR file.
 | Spec invariants   | What must always hold for this module to be correct?                             |
 | Tasks             | What bounded work is next, how is it accepted, and what evidence did it produce? |
 
-Plans live in `workflow/plans/`, Epics and Tasks in `workflow/tasks/`; an Epic's loop lives in its
+Plans live in `wiki/plans/`, Epics and Tasks in `wiki/tasks/`; an Epic's loop lives in its
 `epic.task` and its notes in `log.task` beside it.
-Specs follow project placement and are indexed in `workflow/spec.index`.
+Specs follow project placement and are found by scanning for `*.spec` files.
 
 ## Decisions agents make
 
@@ -162,7 +162,7 @@ These shape how every skill works. You rarely call them directly.
 
 ## When something is missing
 
-For a missing skill, check that `workflow/config.json`'s `skills` array points at the library
+For a missing skill, check that `wiki/config.json`'s `skills` array points at the library
 download. When `wk check` reports dangling `skill:` links, fix that array. For lint and
 test commands, agents read your project's instruction and package files. For unclear scope, ask
 `workflow`. For inherited work, run `playbook-understand` to catch up first.

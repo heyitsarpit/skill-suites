@@ -2,8 +2,8 @@
 
 These examples demonstrate syntax, not project decisions or completed verification.
 Use spaces for indentation. Preserve existing IDs when editing.
-Plans live at `workflow/plans/ID.plan`. Tasks live inside `workflow/tasks/EPIC/PHASE.task`.
-The canonical Spec index is `workflow/spec.index`; its entries are project-root-relative.
+Plans live at `wiki/plans/ID.plan`. Tasks live inside `wiki/tasks/EPIC/PHASE.task`.
+Specs are found by scanning for `*.spec` files; there is no index file.
 An ID mentioned in another file can be a citation. Read the owning record before editing.
 Task references use `@task.Epic.Task`; omit the phase ID even when the file lives in a phase folder.
 
@@ -88,7 +88,7 @@ Code spans and fences are not links. Prefer `wk edit` for notes and comments
 List fields are written `[a, b]` in a file (`labels [backend, recovery]`); on the command line any
 of `--set labels=a --set labels=b`, `--set labels=[a, b]` or `--set labels=a,b`.
 
-`skill:NAME` resolves through `workflow/config.json`, an ordered array of skill-library roots
+`skill:NAME` resolves through `wiki/config.json`, an ordered array of skill-library roots
 (absolute or relative to the repository root); the first root holding `NAME/SKILL.md` wins:
 
 ```json

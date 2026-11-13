@@ -24,7 +24,7 @@ the project root, and use `wk --help` when the CLI syntax is unfamiliar.
 
 ## Before you start
 
-Look in `workflow/plans/` and at `workflow/spec.index`. If either is missing, run `wk init`.
+Look in `wiki/plans/`. If it is missing, run `wk init`.
 Then read the existing Plans, because most changes belong in one of them.
 
 ## Steps
@@ -76,7 +76,7 @@ Then read the existing Plans, because most changes belong in one of them.
 
 ## The format
 
-Plans live at `workflow/plans/<id>.plan` and start with `plan <id>`. `title` and an indented,
+Plans live at `wiki/plans/<id>.plan` and start with `plan <id>`. `title` and an indented,
 non-empty `goal` are required; `status` is optional free text. Use a valid existing Plan or the
 syntax reference in `wk` when unsure.
 

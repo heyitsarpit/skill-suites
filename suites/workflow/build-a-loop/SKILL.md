@@ -22,7 +22,7 @@ An Epic (written by skill:to-epic) says what work to do, in which phases, and ho
 verified or decided. Its **loop** says how that work is run: who builds, who reviews and how often,
 what the user has said about this project, and when to stop. This skill writes the loop into the
 `draft` Epic file and runs nothing; the user approves the Epic and its loop together. Starting a
-run is then one line: "run the loop in `workflow/tasks/<EPIC>/epic.task`". The agent given that
+run is then one line: "run the loop in `wiki/tasks/<EPIC>/epic.task`". The agent given that
 line is the orchestrator; it follows the loop's `run` and opens only the packages the loop names.
 
 ## Start here: what must exist first
@@ -41,7 +41,7 @@ Read this skill with skill:to-epic#terms, where every term is defined once. The 
 the ones this skill uses most, copied from there word for word; the library's validator checks
 that they match.
 
-- **Epic:** one large piece of work as a record, `workflow/tasks/<EPIC>/epic.task`: its goal,
+- **Epic:** one large piece of work as a record, `wiki/tasks/<EPIC>/epic.task`: its goal,
   stages, scope, authority and limits, then its loop. Its notes are in `log.task` and its phases
   are files beside it.
 - **Orchestrator:** the agent that runs the loop. It starts and tracks the other agents, routes
@@ -124,7 +124,7 @@ Write the loop into the `draft` Epic, after the user confirmed its summary.
 7. **Write `stops`:** the stops this Epic adds to the stop list (R20), such as decisions the user
    kept, each as a short sentence.
 8. **Validate.** Edit the Epic with the Edit tool or `wk edit @epic.<EPIC> --file run=PATH`,
-   then `wk format workflow/tasks/<EPIC>/epic.task --write` and `wk check`. Fix every
+   then `wk format wiki/tasks/<EPIC>/epic.task --write` and `wk check`. Fix every
    diagnostic, including dangling links.
 9. **Check it cold.** Give a fresh agent only the Epic file and the packages its `run` links. It
    must say what it does first, how it judges a result, when it stops, what it may not do, and

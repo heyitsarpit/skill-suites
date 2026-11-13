@@ -37,9 +37,9 @@ owner count. One Task can touch several modules, and one Spec can serve several 
 need correctness or composition design phases just to write a Spec.
 
 Put a Spec next to its module or in the project's spec folder; both work, because the Spec's
-`location` field and `workflow/spec.index` find it either way (the user's decision, wiki proposal
+`location` field and the `*.spec` scan find it either way (the user's decision, wiki proposal
 item 8). Records about the Specs as a whole, such as how they are split, their change log and
-their check scripts, live in `workflow/specs/`.
+their check scripts, live in `wiki/specs/`.
 
 ## Steps
 

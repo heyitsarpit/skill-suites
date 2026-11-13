@@ -60,12 +60,12 @@ The skill library:
 Records and planning:
 
 - **Workflow records:** the plain-text files the `wk` CLI formats, checks and links: Plans in
-  `workflow/plans/`, Epics, phases and Tasks in `workflow/tasks/`, and Specs where the project
+  `wiki/plans/`, Epics, phases and Tasks in `wiki/tasks/`, and Specs where the project
   keeps them. `wk check` validates them and resolves every link in them.
 - **Plan:** the project's decision record: outcomes, decisions with their reasons, constraints, and
   verification targets.
 - **Spec:** one module's contract: its Requirements and Invariants.
-- **Epic:** one large piece of work as a record, `workflow/tasks/<EPIC>/epic.task`: its goal,
+- **Epic:** one large piece of work as a record, `wiki/tasks/<EPIC>/epic.task`: its goal,
   stages, scope, authority and limits, then its loop. Its notes are in `log.task` and its phases
   are files beside it.
 - **Contract fields:** the Epic's fields before its loop: `title`, `status`, `description`,
@@ -225,7 +225,7 @@ a copy drifts from its source. Link it instead, at the Epic's one library revisi
 
 ## Where everything goes
 
-Everything lives in Workflow records under `workflow/tasks/<EPIC>/`. [The
+Everything lives in Workflow records under `wiki/tasks/<EPIC>/`. [The
 template](references/template.md) shows each record.
 
 | Content                                                                                   | Record                                                                      |
@@ -445,7 +445,7 @@ reader throughout: every path in full from the repository root.
 
 1. **Create the Epic** with `status draft` and its `skill` field, `workflow@<revision>` (the library name and revision), where
    `<revision>` is the library revision (`git -C <library repo> rev-parse --short HEAD`, with the library
-   located through the `skills` array in `workflow/config.json`). This is the Epic's one pin. Its description holds, in this order: the
+   located through the `skills` array in `wiki/config.json`). This is the Epic's one pin. Its description holds, in this order: the
    goal in the user's words; "Built with skill:to-epic at the library revision in `skill`"; the
    Records line (the Plan and Specs, as `@` links); the Locations line (where the code, the
    verification suites, the proposal files and the examples live); the stages and stage exits

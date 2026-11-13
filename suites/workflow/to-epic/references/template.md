@@ -5,7 +5,7 @@ out a line marked optional that does not apply. Text inside backticks is not che
 `code:` and `skill:` link outside them must resolve. Write text lines at one indentation: the
 formatter does not keep hanging indents inside a text block. Terms are as in skill:to-epic#terms.
 
-## The Epic: `workflow/tasks/<EPIC>/epic.task`
+## The Epic: `wiki/tasks/<EPIC>/epic.task`
 
 ```text
 epic         <EPIC>
@@ -60,7 +60,7 @@ description
 skill        workflow@<library revision>
 ```
 
-## The log: `workflow/tasks/<EPIC>/log.task`
+## The log: `wiki/tasks/<EPIC>/log.task`
 
 ```text
 log <EPIC>
@@ -75,7 +75,7 @@ note <UTC timestamp>
 then `status active` and a note quoting the user.
 When the run ends: `status closed` and a closing note (skill:build-a-loop).
 
-## A phase: `workflow/tasks/<EPIC>/<P1>.task`
+## A phase: `wiki/tasks/<EPIC>/<P1>.task`
 
 ```text
 phase P1

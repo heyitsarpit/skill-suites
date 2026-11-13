@@ -125,9 +125,8 @@ changed Plan decisions; use to-plan only when recording is explicitly assigned.
 
 1. Check provenance, invariants, observable expectations, local references, and coverage.
 2. Format every changed Spec with `wk format path/to/Slice.spec --write`.
-3. Run `wk index` after direct creation, movement, or an ID change.
-4. Run `wk check` and inspect the diff. Resolve diagnostics within assigned scope.
-5. Return paths, revision, changed guarantees, verdict inputs, validation, and unresolved
+3. Run `wk check` and inspect the diff. Resolve diagnostics within assigned scope.
+4. Return paths, revision, changed guarantees, verdict inputs, validation, and unresolved
    obligations.
 
 Recommend the next action; do not start execution from a preparation-only request.

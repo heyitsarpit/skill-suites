@@ -52,7 +52,7 @@ This installs the published revision. Use the local commands for unpublished cha
 ## Dependencies and project assumptions
 
 - Workflow: download the complete suite and link only `workflow` and `wk`. Its playbooks hand sibling skills
-  to agents by path, found through the `skills` array in `workflow/config.json`.
+  to agents by path, found through the `skills` array in `wiki/config.json`.
 - Effect: install both skills together; they reference each other's guidance.
 - Engineering review of Effect code uses the Effect suite when those specialist lenses apply.
 - Workflow-aware engineering review requires the consuming project's Plans, Tasks and tools. Copying a skill does not

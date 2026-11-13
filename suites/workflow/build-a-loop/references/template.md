@@ -9,7 +9,7 @@ it, such as a benchmark. Decisions in notes follow skill:policy-records's decisi
 
 ```text
 run
-    To start: "run the loop in workflow/tasks/<EPIC>/epic.task". You are the orchestrator: you
+    To start: "run the loop in wiki/tasks/<EPIC>/epic.task". You are the orchestrator: you
     start, track and route agents; you never build.
     1. Read this file, `wk show @epic.<EPIC> --tree`, and the records the current Task
     links; on a resume, run skill:catch-up first. If status is not active or the loop fields are

@@ -19,7 +19,7 @@ Every name says what it is:
 | Prefix | What it is |
 |---|---|
 | `workflow` | The router: explains the skill library and tells you what to run next |
-| `to-epic` | Writes the Epic (`workflow/tasks/<EPIC>/epic.task`): its phases and Tasks, from the Plan |
+| `to-epic` | Writes the Epic (`wiki/tasks/<EPIC>/epic.task`): its phases and Tasks, from the Plan |
 | `build-a-loop` | Entry point for long work: recommends the missing step, then writes the loop into the Epic |
 | `playbook-*` | Ten units of work you assign, such as prototype, plan, specify, build, fix, ship |
 | `principle-*` | Beliefs that shape judgment everywhere, such as design for verification |
@@ -73,7 +73,7 @@ You may link other skills of your choosing and edit them; add `--skill NAME` for
 
 ## Set up and start
 
-1. Create `workflow/config.json` in your project. `wk init` does not write it yet, so write
+1. Create `wiki/config.json` in your project. `wk init` does not write it yet, so write
    it by hand: an ordered array of skill-library roots (absolute or repository-relative). A
    `skill:NAME` link resolves to the first root that has `NAME/SKILL.md`; list several libraries to
    search them in order.
@@ -89,15 +89,15 @@ You may link other skills of your choosing and edit them; add `--skill NAME` for
    ```markdown
    ## Workflow
 
-   `workflow/` is this project's local wiki: the record of what we're building, why, and how. Read it
+   `wiki/` is this project's local wiki: the record of what we're building, why, and how. Read it
    before you plan or change code, and keep it current as you work.
 
-   - **Plans** (`workflow/plans/`): what we're building and why. Goals, outcomes, and decisions with
+   - **Plans** (`wiki/plans/`): what we're building and why. Goals, outcomes, and decisions with
      their reasons.
-   - **Tasks** (`workflow/tasks/`): how we execute. Epics split into phases and Tasks, each with
+   - **Tasks** (`wiki/tasks/`): how we execute. Epics split into phases and Tasks, each with
      acceptance, gates and evidence. An Epic carries its own loop: how to run it, how often to review,
      when to stop.
-   - **Specs** (`workflow/specs/`): the code's skeleton. Requirements, Invariants and tests that code
+   - **Specs** (`wiki/specs/`): the code's skeleton. Requirements, Invariants and tests that code
      is built from and checked against.
 
    How to use it:
@@ -115,7 +115,7 @@ You may link other skills of your choosing and edit them; add `--skill NAME` for
 
 3. Run `workflow` and describe what you want. It names the playbook for a small request. For
    long work the order is: `interview` if your intent is unclear, `playbook-plan` if there is no
-   Plan, `to-epic` to write the Epic (its phases and Tasks, under `workflow/tasks/`), then
+   Plan, `to-epic` to write the Epic (its phases and Tasks, under `wiki/tasks/`), then
    `build-a-loop` to write the loop an agent runs. `build-a-loop` checks that order and
    recommends the missing step.
 4. Run each playbook when you are ready. Each one stops at its endpoint and recommends the next.
