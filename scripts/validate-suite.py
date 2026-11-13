@@ -142,7 +142,7 @@ RETIRED = frozenset({
     "arena", "attack-the-premise", "automate-me", "derive-guidance", "design-for-performance",
     "implement-task", "issue-intake", "orchestrate", "restate-goals",
     "roadmap", "setup-workflow", "teach", "to-loop", "work-reduction",
-    "workflow-configuration",
+    "workflow-cli", "workflow-configuration",
 })
 
 

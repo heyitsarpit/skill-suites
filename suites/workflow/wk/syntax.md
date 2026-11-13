@@ -41,7 +41,7 @@ title Example work
 status active
 skill workflow@abc1234
 run
-    Take `workflow next --epic Example`; build it.
+    Take `wk next --epic Example`; build it.
 stops
     A guarantee change.
 ```
@@ -79,7 +79,7 @@ tasks
 Links in any prose: `@task.Example.T1`, `code:src/example.ts#admit`, `code:src/example.ts:42`,
 `skill:policy-testing`, `skill:policy-testing#audit-a-suite` (every anchor is checked against the
 heading slugs).
-Code spans and fences are not links. Prefer `workflow edit` for notes and comments
+Code spans and fences are not links. Prefer `wk edit` for notes and comments
 (`--now --text note="..."`).
 
 `skill LIBRARY@REVISION` pins the loop: LIBRARY is the folder name of a `skills` root below
@@ -127,8 +127,8 @@ Use `spec-trace` from `@spec.Example` to an existing Plan or Task reference.
 To trace this module Spec to two existing Tasks, run:
 
 ```sh
-workflow link @spec.Example @task.Example.T1 --type spec-trace
-workflow link @spec.Example @task.Example.T2 --type spec-trace
+wk link @spec.Example @task.Example.T1 --type spec-trace
+wk link @spec.Example @task.Example.T2 --type spec-trace
 ```
 
 Top-level and owner invariants are both legal in one Spec; Invariant IDs are unique across both

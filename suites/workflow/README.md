@@ -39,23 +39,23 @@ Link these two, and no others to start with:
 
 | Skill | Why it is always linked |
 |---|---|
-| `workflow-cli` | Every session that touches Plans, Epics, Tasks or Specs uses the `workflow` CLI |
+| `wk` | Every session that touches Plans, Epics, Tasks or Specs uses the `wk` CLI |
 | `workflow` | The router: start here; it tells you what to run next |
 
 Run from your project's root. Node.js and npm are required.
 
 ```sh
-npx skills@1.7.2 add /Users/arpit/Developer/workflow/skills/suites/workflow --skill workflow --skill workflow-cli --agent codex claude-code
+npx skills@1.7.2 add /Users/arpit/Developer/workflow/skills/suites/workflow --skill workflow --skill wk --agent codex claude-code
 ```
 
 From GitHub (the published revision; local unpublished edits need the local command):
 
 ```sh
-npx skills@1.7.2 add https://github.com/heyitsarpit/workflow/tree/main/suites/workflow --skill workflow --skill workflow-cli --agent codex claude-code
+npx skills@1.7.2 add https://github.com/heyitsarpit/workflow/tree/main/suites/workflow --skill workflow --skill wk --agent codex claude-code
 ```
 
 Replace the local path with your checkout's location. Remove an agent name to target only one.
-Installing the skills does not install the [workflow CLI](https://github.com/heyitsarpit/spec-lang); build it from
+Installing the skills does not install the [wk CLI](https://github.com/heyitsarpit/spec-lang); build it from
 that repository.
 
 You may link other skills of your choosing and edit them; add `--skill NAME` for each. Common picks:
@@ -73,7 +73,7 @@ You may link other skills of your choosing and edit them; add `--skill NAME` for
 
 ## Set up and start
 
-1. Create `workflow/config.json` in your project. `workflow init` does not write it yet, so write
+1. Create `workflow/config.json` in your project. `wk init` does not write it yet, so write
    it by hand: an ordered array of skill-library roots (absolute or repository-relative). A
    `skill:NAME` link resolves to the first root that has `NAME/SKILL.md`; list several libraries to
    search them in order.
@@ -101,16 +101,16 @@ You may link other skills of your choosing and edit them; add `--skill NAME` for
      is built from and checked against.
 
    How to use it:
-   - Start with `workflow status` and `workflow next`. `workflow show @id` reads any record.
+   - Start with `wk status` and `wk next`. `wk show @id` reads any record.
    - Treat the records as the source of truth over chat history: when they disagree, follow the
      record and say so.
    - Write down what you decide as you go: a decision or result goes in a note or comment on its
-     record (`workflow edit @id --now --text "comment=…"`), with why and how to reverse it.
+     record (`wk edit @id --now --text "comment=…"`), with why and how to reverse it.
    - Change a record's scope only with the user's approval. Mark everything not yet approved as
      proposed.
    - Cite records rather than restating them: `@id`, `code:path#symbol`, `skill:name#heading`.
    - Every prose section is valid Markdown plus those links; lines are at most 120 characters. Run
-     `workflow format --write`, then `workflow check`, before you finish.
+     `wk format --write`, then `wk check`, before you finish.
    ```
 
 3. Run `workflow` and describe what you want. It names the playbook for a small request. For
@@ -178,7 +178,7 @@ installation, not agent behavior; run trials with `eval` before claiming behavio
 
 The main credit goes to [Poteto](https://x.com/poteto) and pstack. This project began with the
 intent of forking Poteto's skills, whose engineering principles and procedures provided its
-starting point. It evolved into a full rewrite around the workflow CLI and spec-lang, with
+starting point. It evolved into a full rewrite around the wk CLI and spec-lang, with
 verifiability at the core of building any project: define what correctness means, make it
 checkable, and gather evidence throughout development.
 

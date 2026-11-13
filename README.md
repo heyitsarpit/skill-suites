@@ -26,8 +26,8 @@ only one agent. The installer links Claude Code to the same project-local copies
 ### From a local checkout
 
 ```sh
-# Workflow: link only `workflow` and `workflow-cli`; the rest are read from the checkout by path
-npx skills@1.7.2 add /Users/arpit/Developer/workflow/skills/suites/workflow --skill workflow --skill workflow-cli --agent codex claude-code
+# Workflow: link only `workflow` and `wk`; the rest are read from the checkout by path
+npx skills@1.7.2 add /Users/arpit/Developer/workflow/skills/suites/workflow --skill workflow --skill wk --agent codex claude-code
 
 # Effect
 npx skills@1.7.2 add /Users/arpit/Developer/workflow/skills/suites/effect --skill '*' --agent codex claude-code
@@ -44,14 +44,14 @@ Replace `workflow` with `effect` or `engineering` to select another suite. For W
 (see the [Workflow guide](suites/workflow/README.md#install)).
 
 ```sh
-npx skills@1.7.2 add https://github.com/heyitsarpit/workflow/tree/main/suites/workflow --skill workflow --skill workflow-cli --agent codex claude-code
+npx skills@1.7.2 add https://github.com/heyitsarpit/workflow/tree/main/suites/workflow --skill workflow --skill wk --agent codex claude-code
 ```
 
 This installs the published revision. Use the local commands for unpublished changes.
 
 ## Dependencies and project assumptions
 
-- Workflow: download the complete suite and link only `workflow` and `workflow-cli`. Its playbooks hand sibling skills
+- Workflow: download the complete suite and link only `workflow` and `wk`. Its playbooks hand sibling skills
   to agents by path, found through the `skills` array in `workflow/config.json`.
 - Effect: install both skills together; they reference each other's guidance.
 - Engineering review of Effect code uses the Effect suite when those specialist lenses apply.

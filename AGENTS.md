@@ -26,7 +26,7 @@ and policies.
 
 - In new and rewritten text, and in every record a skill writes, name packages as `skill:NAME`:
   "apply skill:policy-testing", "run skill:execute-task" (the user's decision, 2026-11-09). In a
-  project's Workflow records it is a link that `workflow check` resolves through the skills roots
+  project's Workflow records it is a link that `wk check` resolves through the skills roots
   in `workflow/config.json`; `skill:NAME#heading-slug` links a heading. In this repository the
   validator checks the name exists. Older text names packages in backticks, which still works.
   Do not write "Use the `name` skill"; the validator rejects it.

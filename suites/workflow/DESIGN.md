@@ -64,7 +64,7 @@ An agent runs one playbook or one skill to its stated endpoint, then stops.
     listed package. `metadata.applies` names principles and policies only.
 12. **Name packages in prose as `skill:NAME`** (for example skill:policy-testing) in new and
     rewritten text, and in every record a skill writes. In a project's records it is a link: the
-    workflow CLI resolves it through the ordered skills roots in `workflow/config.json`
+    wk CLI resolves it through the ordered skills roots in `workflow/config.json`
     (`{ "skills": [<library root>, ...] }`; the first root holding `NAME/SKILL.md` wins), and `skill:NAME#heading-slug` links a heading. Here the validator
     checks that each name exists and is not retired. Older text still names packages in
     backticks; both forms are accepted.
@@ -94,7 +94,7 @@ not by this split.
 | Explore           | `reimagine-speed`, `reimagine-altitude`, `reimagine-depth`, `reimagine-range` |
 | Understand        | `explain-how`, `explain-why`, `catch-up`                                                                                                                                                                                                                                                         |
 | Learn             | `reflect`, `eval`                                                                                                                                                                                                                                                                                |
-| Records | `workflow-cli`, `compact-records` |
+| Records | `wk`, `compact-records` |
 
 ## Codex invocation policy
 
@@ -150,7 +150,7 @@ From the accepted proposal `design/to-epic-proposal.md` in the spec-lang reposit
 
 - **The Epic has two writers.** skill:to-epic writes the task list (the Epic, its phases and
   its Tasks, every Task through skill:to-task); skill:build-a-loop writes the loop into the Epic file and
-  runs nothing. The queue and the checklist are derived by the workflow CLI, and the history is the
+  runs nothing. The queue and the checklist are derived by the wk CLI, and the history is the
   Epic's notes.
 - **The loop is self-describing.** An orchestrator is pointed at the Epic file and follows its
   `run`; there is no runner skill. The run rules live once, in skill:build-a-loop#rules, as defaults;

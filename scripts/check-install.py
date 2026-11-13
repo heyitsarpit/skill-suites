@@ -54,7 +54,7 @@ def check_installed_files(project, sources):
 def check_workflow(project):
     """Exercise installed references alongside real Plan, Task and Spec records."""
     def run(*args, text=None):
-        result = subprocess.run(["workflow", *args, "--root", str(project)], cwd=project,
+        result = subprocess.run(["wk", *args, "--root", str(project)], cwd=project,
                                 input=text, capture_output=True, text=True)
         if result.returncode:
             raise RuntimeError(result.stdout + result.stderr)
@@ -91,11 +91,11 @@ def check_workflow(project):
 
 
 def check_install(version, require_workflow=False):
-    has_workflow = shutil.which("workflow") is not None
+    has_workflow = shutil.which("wk") is not None
     if require_workflow and not has_workflow:
-        raise RuntimeError("workflow CLI is required for this installation check")
+        raise RuntimeError("wk CLI is required for this installation check")
     expected = validation.validate(SUITE)
-    source_probe = SUITE / "workflow-cli/SKILL.md"
+    source_probe = SUITE / "wk/SKILL.md"
     source_hash = hashlib.sha256(source_probe.read_bytes()).hexdigest()
     with tempfile.TemporaryDirectory(prefix="workflow-install-") as folder:
         project = Path(folder)
@@ -108,8 +108,8 @@ def check_install(version, require_workflow=False):
             for internal in ("AGENTS.md", "DESIGN.md", "scripts", ".github"):
                 if (installed / internal).exists():
                     raise ValueError(f"Internal source material installed: {internal}")
-        codex_probe = project / ".agents/skills/workflow-cli/SKILL.md"
-        claude_probe = project / ".claude/skills/workflow-cli/SKILL.md"
+        codex_probe = project / ".agents/skills/wk/SKILL.md"
+        claude_probe = project / ".claude/skills/wk/SKILL.md"
         if codex_probe.resolve() != claude_probe.resolve():
             raise ValueError("Agents do not share the installed skill file")
         codex_probe.write_text(codex_probe.read_text() + "\nTemporary edit probe.\n")
@@ -120,7 +120,7 @@ def check_install(version, require_workflow=False):
         if has_workflow:
             check_workflow(project)
         else:
-            print("SKIP: workflow integration; install the CLI and use --require-workflow")
+            print("SKIP: wk integration; install the wk CLI and use --require-workflow")
     specialists = sorted(p for p in (REPOSITORY / "suites").iterdir()
                          if p.is_dir() and p != SUITE)
     for source in specialists:
