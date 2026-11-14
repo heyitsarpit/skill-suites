@@ -122,7 +122,7 @@ and its consequences for the life of the project. There is no separate ADR file.
 
 Plans live in `wiki/plans/`, Epics and Tasks in `wiki/tasks/`; an Epic's loop lives in its
 `epic.task` and its notes in `log.task` beside it.
-Specs follow project placement and are found by scanning for `*.spec` files.
+Specs live under `wiki/specs/`; nothing outside the records folder is read.
 
 ## Decisions agents make
 

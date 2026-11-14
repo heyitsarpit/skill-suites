@@ -36,10 +36,10 @@ One module Spec can cover several owners; split Specs where the contracts are in
 owner count. One Task can touch several modules, and one Spec can serve several Tasks. You do not
 need correctness or composition design phases just to write a Spec.
 
-Put a Spec next to its module or in the project's spec folder; both work, because the Spec's
-`location` field and the `*.spec` scan find it either way (the user's decision, wiki proposal
-item 8). Records about the Specs as a whole, such as how they are split, their change log and
-their check scripts, live in `wiki/specs/`.
+Put every Spec under `wiki/specs/`, grouped in subfolders as the project needs. Only that folder
+is read: a `.spec` file anywhere else in the project is ignored. The Spec's `location` field names
+the code it describes, so the Spec does not have to sit next to that code. Records about the Specs
+as a whole, such as how they are split, their change log and their check scripts, live there too.
 
 ## Steps
 

@@ -11,7 +11,7 @@ Use this guide within change-impact to locate existing code and assess reuse alo
 requirement -> what must it read or write? -> affected code -> callers and dependencies
 ```
 
-Check Specs beside touched code when present, then look one or two hops outward from its public
+Check the Specs in `wiki/specs/` whose `location` names touched code, then look one or two hops outward from its public
 operations, state, and protocol definitions. Follow further only when an unresolved dependency or
 authority could change the reuse decision or safety assessment.
 
