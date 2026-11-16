@@ -85,9 +85,10 @@ the same packet and one lead.
    on** (concrete defects, binding-rule violations, evidence missing for acceptance), **Consider**
    (evidenced tradeoffs), or **Dismissed** (preferences, impossible paths, claims the actual context
    contradicts), with the reason. Never dismiss a defect only because it existed before, if this
-   change exposes it or relies on it. When findings touch recorded commitments or require
-   reconciling evidence, cite the Plan object, Spec contract, or Task acceptance and state the
-   implication (`policy-records`).
+   change exposes it or relies on it. For each **Act on** defect, state why the tests missed it:
+   the scenario, input, edge value, rule or sweep whose absence let it through. When findings
+   touch recorded commitments or require reconciling evidence, cite the Plan object, Spec
+   contract, or Task acceptance and state the implication (`policy-records`).
 
 ## What to return
 

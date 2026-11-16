@@ -157,8 +157,10 @@ verification
 - **A change to covered code reopens the record.** Once code it covers changes after its
   `Matched at` revision, rerun the suite and its mutants and move `Matched at`. Get a new audit
   when the suite's checks or scope changed.
-- **Strengthen a suite when a defect slips past it.** Add the check that would have caught it,
-  see it fail on the defect, then fix the defect and keep the check as a regression test.
+- **Strengthen a suite when a defect slips past it.** Name why the suite missed it: the scenario,
+  input, edge value, rule or sweep that was absent. Add coverage for that whole class, see it fail
+  on the defect, then fix the defect and keep the check as a regression test. A class that slips
+  past twice becomes a rule or a shared scenario every later piece of work inherits.
 - **Never weaken a check to make it pass.** Loosening an expectation, raising a tolerance,
   skipping a case or narrowing the scope needs a logged reason; relaxing an agreed guarantee needs
   the user.

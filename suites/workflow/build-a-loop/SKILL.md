@@ -220,7 +220,9 @@ short name.
 - **R17 Task done.** The author sets `status review` when it hands its work over. An independent
   agent checks it (skill:check-task) and writes its verdict in a Task comment: PASS, ISSUES or
   BLOCKED, with the revision and the evidence. On PASS, the orchestrator sets `status done`; on
-  ISSUES, the Task goes back to its author. An author never marks its own Task done.
+  ISSUES, the Task goes back to its author. An author never marks its own Task done. Each
+  accepted finding names why the tests missed it, and its fix covers that class
+  (skill:policy-testing).
 - **R18 Phase done.** A phase has no status. It is done when every Task in it is done, every
   finding of its close-out review is fixed or recorded as deferred, and its completion audit has
   written PASS as a phase comment. The completion audit also lists the Plan outcomes the phase's
