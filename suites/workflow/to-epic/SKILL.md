@@ -436,7 +436,7 @@ Before writing any record, show the user one page:
 Stop until the user confirms or changes it. Write only from the confirmed summary, and record
 where and when the user confirmed it in the Epic's first note. The loop headline is where
 skill:build-a-loop starts; the user approves the written loop together with the Epic (section 4, step
-12).
+13).
 
 ## 4. Write the Epic
 
@@ -450,7 +450,7 @@ reader throughout: every path in full from the repository root.
    Records line (the Plan and Specs, as `@` links); the Locations line (where the code, the
    verification suites, the proposal files and the examples live); the stages and stage exits
    table; the scope; the constraints, each with its source, date and scope; the authority (step
-   6); the limits (step 5); and last, a glossary.
+   7); the limits (step 6); and last, a glossary.
 2. **Write the glossary** with this project's terms only. It links the library's terms
    (skill:to-epic#terms) and never copies them.
 3. **Write the phases,** one file per phase, in the order they run. Choose the packages that fit
@@ -461,19 +461,24 @@ reader throughout: every path in full from the repository root.
    package, when it applies, its method in a line, and skill:NAME. Every step must be doable from the records and the named packages alone.
    A phase has no status of its own: it is done when every Task in it is done and its completion
    audit's PASS is a phase comment.
-4. **Name the likely false pass** of each phase and the check that catches it. A suite too lenient
+4. **Design the composition first** when the Epic builds or changes a system with several modules: list its
+   sources of untrusted input, its layers and its rings, and the other cross-cutting properties it has
+   (error attribution, identity, persistence, budgets), each decided once for the whole system
+   (skill:policy-module-composition). Put the composition file and its enforcement (types, lint) in the first
+   phase, before any module is written against it, and cite it in every phase card.
+5. **Name the likely false pass** of each phase and the check that catches it. A suite too lenient
    to fail: caught by its mutants and its audit. A speedup that skipped work: caught by
    skill:check-benchmark comparing the work done. A feature that passes tests whose test doubles
    stand in for its boundary: caught by skill:check-runtime on the real interface. A proposal that
    answers the brief but not the need: caught by the user's criteria, written first.
-5. **Set the limits** in the Epic's Limits section: the failure limit (the default for each phase
+6. **Set the limits** in the Epic's Limits section: the failure limit (the default for each phase
    card's `Failure limit:` line) and the usage reserve. The reserve is the user's to change at any
    time, as their planned work changes: a new value is an edit to the Limits section and a note,
    with no confirmation round. Set no budget of iterations, time or usage, for the Epic, a phase
    or a Task: a count guessed before the work is understood only stops a healthy run. The failure
    limit and convergence catch work going in circles; the reviews and each phase's exit criteria
    judge progress.
-6. **Write the authority.** By default the orchestrator and its agents may read, edit within the
+7. **Write the authority.** By default the orchestrator and its agents may read, edit within the
    phase's scope, run checks, repair their own defects and update records, including writing
    coverage records and agent-judged rulings into the Plan. List what else they may do, such as
    starting the next phase, committing to a named branch, starting subagents, or deleting proposal
@@ -484,14 +489,14 @@ reader throughout: every path in full from the repository root.
    relaxing a gate, changes to the Plan's decisions or outcomes, and scope. Once the user
    approves the Epic, the list is the user's explicit request for those actions. Everything not
    listed still needs the user.
-7. **Separate stops from the user's read.** A stop is only what cannot go on without the user: a
+8. **Separate stops from the user's read.** A stop is only what cannot go on without the user: a
    decision only the user can make, publishing, or a step only the user can do. Everything else is
    recorded for the user's read: a decision with its reason, evidence and how to reverse it, while
    the work goes on. Each phase card says "Stops: ..." and "User's read: ...", each only
    when it has something to say, and names the gates
    of the phase: the mutants or planted violations each must reject, and where they live. A gate
    that has not rejected them at the current revision counts as unrun (skill:policy-verification).
-8. **Write the Tasks with skill:to-task,** which holds the method and the closing block every
+9. **Write the Tasks with skill:to-task,** which holds the method and the closing block every
    Epic Task ends with. A Task that builds a
    verification suite has "Prove" in skill:policy-verification and the suite's coverage record as
    its acceptance criteria. Where a Task names its source before its Plan exists, write the
@@ -499,20 +504,20 @@ reader throughout: every path in full from the repository root.
    "once" needs a trigger: if a phase writes or changes a Plan, the same phase ends with a Task
    that links every Task to the outcomes it delivers (`satisfies`), and adds a Task for any outcome
    left without one.
-9. **Mark decisions.** Every decision about the run is either confirmed (the user said so; a note
+10. **Mark decisions.** Every decision about the run is either confirmed (the user said so; a note
    says where and when) or proposed. Product decisions go to the Plan.
-10. **Format and check.** For each changed file, `wk format PATH --write`, then
+11. **Format and check.** For each changed file, `wk format PATH --write`, then
     `wk check` (it fails on any dangling link), `wk show @epic.<EPIC> --tree`, and
     `wk next --epic <EPIC>` once the Epic is active. Read the diff. Then check the Epic against its Plans:
     every in-scope Plan outcome is `satisfies`-linked from a Task or deferred in writing, by the
     check in skill:to-task (step 5). `wk check` does not do this: it checks that links
     resolve, not that the board covers the Plan. A suite's coverage record does not either: it
     covers the Spec Invariants the suite checks, and an outcome with no Spec yet is invisible to it.
-11. **Check it cold.** Give a fresh agent only the Epic and phase files. It must say what each
+12. **Check it cold.** Give a fresh agent only the Epic and phase files. It must say what each
     phase does first, how it judges a result, when it stops, and what it may not do. Give it the
     Plans too, and it must name the Task that delivers each outcome, or say none does. Fix whatever
     it got wrong.
-12. **Get approval of the Epic and its loop together.** Hand the `draft` Epic to skill:build-a-loop,
+13. **Get approval of the Epic and its loop together.** Hand the `draft` Epic to skill:build-a-loop,
     which writes the loop into it and shows the user the loop, or its difference from the
     confirmed loop headline. Then present the Epic and its loop, with the proposed decisions as
     numbered questions. When the user approves both, set `status active` and append a note quoting
@@ -525,7 +530,7 @@ Read this skill before adding a phase, skill:to-task before adding or editing a 
 skill:build-a-loop before changing the loop fields (`run`, `instructions`, `cadence`, `stops`), each at
 the pinned revision. Every new item is built with this skill and skill:to-task, never freehand:
 choose its class and kind (section 2), name its packages, and write its goal, suites, one iteration, exit criteria,
-false pass, gates, stops and user's read (section 4, steps 3-7); then cold-read the new
+false pass, gates, stops and user's read (section 4, steps 3 and 5-8); then cold-read the new
 item on its own. An item too small for a phase, such as one Task inside a phase, still names its
 acceptance criteria, gates and false pass in skill:to-task's closing block. A new
 item's own `Stops:` line belongs to the item; it is not a change to the Epic's `stops`.
