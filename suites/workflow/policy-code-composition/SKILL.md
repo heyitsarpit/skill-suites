@@ -6,6 +6,7 @@ description: >-
 metadata:
   kind: policy
   applies:
+    - policy-module-composition
     - principle-enforce-with-structure
     - policy-code-correctness
 ---
@@ -44,6 +45,10 @@ changing-state checks with the owner at use. Filter invalid work only when omiss
 contract; otherwise reject it explicitly. Refactor mechanisms while preserving contract guarantees.
 Required facts and workflow policy belong in the contract. Use `to-spec` for behavioral contracts.
 You can use `to-design` to propose, review, or record an implementation design.
+
+Where untrusted input enters the system, and which module may depend on which, is decided once for the whole
+system, not per module: apply skill:policy-module-composition, and place each module in its ring before designing
+it.
 
 ## 1. Trace the flow
 

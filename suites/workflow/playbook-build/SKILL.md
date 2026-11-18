@@ -12,6 +12,7 @@ metadata:
     - principle-claim-only-what-you-checked
     - principle-fix-root-causes
     - policy-code-composition
+    - policy-module-composition
     - policy-code-correctness
     - policy-testing
     - policy-records

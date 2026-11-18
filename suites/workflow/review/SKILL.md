@@ -11,6 +11,7 @@ metadata:
     - policy-testing
     - principle-claim-only-what-you-checked
     - policy-code-composition
+    - policy-module-composition
     - policy-code-correctness
 ---
 

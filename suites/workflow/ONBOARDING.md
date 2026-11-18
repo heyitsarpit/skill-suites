@@ -154,8 +154,8 @@ These shape how every skill works. You rarely call them directly.
   `principle-explain-measurements`, `principle-enforce-with-structure`,
   `principle-make-work-rerunnable`, `principle-truth-is-a-compilation-target`.
 - **Policies:** `policy-authority`, `policy-convergence`, `policy-testing`, `policy-verification`,
-  `policy-delegation`, `policy-code-composition`, `policy-code-correctness`, `policy-records`,
-  `policy-writing`.
+  `policy-delegation`, `policy-code-composition`, `policy-module-composition`, `policy-code-correctness`,
+  `policy-records`, `policy-writing`.
 - `policy-verification` says how to choose, build, prove and maintain verification suites.
 - `policy-delegation` picks models by harness: Opus and Haiku on Claude Code, Sol and Luna on
   Codex. Override them in your request or in an Epic's `instructions`.

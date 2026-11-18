@@ -10,6 +10,7 @@ metadata:
   applies:
     - policy-code-correctness
     - policy-code-composition
+    - policy-module-composition
     - principle-design-for-performance
     - principle-design-for-verification
     - policy-writing

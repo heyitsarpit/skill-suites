@@ -106,6 +106,8 @@ Each is the standard for one kind of work.
 - `policy-delegation`: hand work to other agents: models by harness, lead and sidecar roles for
   coding and reviews, briefs, write scopes, results from evidence.
 - `policy-code-composition`: module boundaries, interfaces, and how parts compose.
+- `policy-module-composition`: how the whole system's modules compose: layers of trust, rings, the stated
+  composition and how it stays enforced.
 - `policy-code-correctness`: valid states, invariant ownership, and operation contracts.
 - `policy-records`: what belongs in Plans, Specs, Epics, Tasks, and explorations; the decision
   convention.
