@@ -130,7 +130,7 @@ Write the loop into the `draft` Epic, after the user confirmed its summary.
    must say what it does first, how it judges a result, when it stops, what it may not do, and
    which of the user's instructions apply. Fix what it got wrong.
 10. **Show the user the loop,** or its difference from the confirmed loop headline, with the
-    reasons, for approval together with the Epic (skill:to-epic, section 4, step 12). Return the
+    reasons, for approval together with the Epic (skill:to-epic, section 4, step 13). Return the
     Epic path, the chosen models and why, the stops, and the cold-read result. Then stop. The Epic
     stays `draft` until the user approves both.
 
@@ -185,7 +185,11 @@ short name.
   their `Matched at` revision, with no covered code changed since. A change to a suite, its test
   harness or the code it covers means proving it again (skill:policy-verification).
 - **R11 Close-out reviews.** A close-out review at the end of each phase, and of each area when a
-  phase is split into areas; at the end of a phase, the completion audit follows (R18).
+  phase is split into areas; at the end of a phase, the completion audit follows (R18). Each close-out also asks
+  one system question, apart from the per-Task checks: is any cross-cutting property being decided module by
+  module rather than once for the system, and does the code still match its composition
+  (skill:policy-module-composition)? Cross-cutting properties include trust boundaries, error attribution,
+  identity, persistence, concurrency and budgets. One decided per module goes to a system pass (R35).
 - **R12 Authority and claims.** Act within the authority in the Epic's description. Claim only what
   you checked. A step that contradicts a user constraint is a defect: stop and note it.
 - **R13 One place per fact.** New items go through skill:to-epic#adding-work-later, which also
@@ -324,7 +328,11 @@ short name.
   findings with different causes never count. A failure is a comment on the failing part's Task (a
   phase comment for a phase-wide part): `Failure (<date>): root cause: <class>. Count: <n>.
   Revision: <rev>. Review: <link or note>.` The count is per part and root cause, over consecutive
-  reviews; the convergence check and the failure limit read these comments.
+  reviews; the convergence check and the failure limit read these comments. A root cause is also counted across
+  parts. Each failure names its class from a short list kept as an Epic note (for example "trusts input without
+  decoding"). When one class reaches the convergence threshold summed across two or more parts, the next step is a
+  system pass, not a per-part convergence: the class's cross-cutting property is designed once for the whole
+  system (skill:policy-module-composition), and the parts are then fixed against that design.
 - **R36 Audit before relying.** Each new area's verification suites are audited by
   skill:policy-testing#audit-a-suite, with a lead that did not build them, before work relies on
   them.
