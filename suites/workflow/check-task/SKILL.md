@@ -49,6 +49,20 @@ independent.
    the output, not just the exit status. Rerun only commands that do not change files; if a check
    would modify files, or something needs repair, return it to the author.
 
+5. **Check cohesion with the rest of the system.** A Task can be correct inside its own boundary
+   and still leave the system worse. For each type, concept or helper the Task adds or changes, ask:
+   - **Seams:** where does this value cross into another module, and does its type cross with it?
+     A narrow type the producer holds and the consumer receives as a wider one is an ISSUE.
+   - **Duplicates:** does an equivalent type, helper or pattern already exist? A second copy is an
+     ISSUE; reuse the existing one.
+   - **Siblings:** if the Task fixes one member of a family, are the others fixed too? A sibling left
+     behind (one field typed, its neighbours not) is an ISSUE.
+   - **House patterns:** does it follow the patterns the codebase has settled on (its own tokens,
+     exhaustive matching, branded ids, its idioms for its libraries)? A new local variant is an ISSUE.
+
+   Run this at the requirements review as well as at the close, so a gap is caught before code is
+   written against it.
+
 ## What to return
 
 A verdict for each acceptance claim, then stop:
