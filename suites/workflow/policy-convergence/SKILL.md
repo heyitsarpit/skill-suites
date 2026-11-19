@@ -38,6 +38,8 @@ Converge when any of these is true:
   failure one step further on. That is one root cause, not several bugs.
 - **A rule grows a list of cases.** Special cases, exemptions, or allowances each answer one trace.
 - **Reviews repeat a kind of finding,** even though each finding is new.
+- **A stricter check fails again in a new shape.** The class lives in the structure, not in the
+  check; checking harder cannot end it.
 
 Patch when a finding stands alone, the change is small, and its cause is understood. Not every
 finding needs a redesign.
@@ -75,8 +77,56 @@ A test, conformance, or benchmark suite is a design too, and it fails the same w
 that a mutant can also earn. When the tests keep being fooled one step further on,
 converge the suite, audit it under `policy-testing`, and re-audit before building on its verdicts.
 
+## Converging live code
+
+**The insight:** a bug class that keeps coming back is not a set of bugs; it is a freedom the code
+has and should not have. Each finding is one bad state that freedom allows. A check catches one
+bad state where it looks; a structure removes the freedom, so the bad states cannot be written at
+all. Checking harder chases the states one by one, and the next review finds the next one.
+
+So name the freedom before fixing anything, and look for the broad answer. Ask two questions:
+
+- What can this code do that correct code never needs to do?
+- What one broad solution would eliminate this entire class at once, here and everywhere else the
+  same freedom exists? Look past the failing part: the same freedom usually lives in its siblings,
+  and a class found in two parts is designed once for the system (skill:build-a-loop R35's system
+  pass), not fixed part by part.
+
+Prefer the answer that removes the most at once. A fix that closes only the traces in hand is a
+patch with a longer name.
+
+Two examples:
+
+- Saved records allowed rows that each decoded but contradicted each other, because facts lived in
+  separate records linked by names. The freedom was separate, linkable records; one document per
+  owner, or one Schema shared by writer and reader, takes it away.
+- Background tasks were forked anywhere and tracked in hand-kept maps, so every review found a task
+  whose failure was lost a new way. The freedom was forking without an owner; making every fork
+  belong to an owner whose close reports everything takes it away.
+
+The steps below exist to take a freedom away without losing anything the code rightly does, and to
+keep it from coming back:
+
+1. **Pin before redesigning.** Removing a freedom can remove a behaviour the code needs. Every
+   failing trace becomes a test, and the class's dimensions become a table (for example every task
+   kind by every cleanup outcome), red where the code is wrong. The redesign may drop no behaviour
+   the table holds.
+2. **Design blind, then verify the ground.** The designer gets the freedom, the traces and the
+   table, not the draft. It checks the behaviour it builds on (libraries, runtime, platform) with
+   scratch experiments and cites the output; a structure resting on a misread library has the old
+   freedom underneath it.
+3. **Compare, then choose.** Pause any in-flight fix on its own branch, kept as prior art. Put it
+   beside the redesign: gaps made impossible, gaps only made loud, cost, risk. The judge picks.
+   Build the winner in isolation (a worktree) when the main line must keep moving.
+4. **Ship the guard.** The freedom returns the first time someone writes the old shape again. Land
+   what refuses it: a lint rule, a run rule over every run, or a generator word that explores it,
+   each shown red on adversarial plants before the fix.
+
+The failure limit counts from the redesign, not from the hardening rounds before it.
+
 ## Signs it worked
 
 - The next review finds new kinds of problems, not the same kind one step further on.
+- Most known gaps became impossible to write, not just caught.
 - The design stayed the same size or got smaller while covering more cases.
 - Every old failing trace is a regression test, and each kills a mutant that brings it back.

@@ -324,7 +324,8 @@ short name.
 ### Review, convergence and verification
 
 - **R35 Converge at the threshold.** When the convergence threshold is reached, converge
-  (skill:policy-convergence); before that, patch. `instructions` may set another threshold. Minor
+  (skill:policy-convergence); before that, patch. Converging code that already runs follows
+  skill:policy-convergence#converging-live-code. `instructions` may set another threshold. Minor
   findings with different causes never count. A failure is a comment on the failing part's Task (a
   phase comment for a phase-wide part): `Failure (<date>): root cause: <class>. Count: <n>.
   Revision: <rev>. Review: <link or note>.` The count is per part and root cause, over consecutive
