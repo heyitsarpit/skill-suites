@@ -3,8 +3,9 @@ name: policy-convergence
 description: >-
   Gather every finding, name its root-cause class, and redesign once, instead of patching finding
   by finding. Apply when one part of a design, implementation, or test suite keeps failing review,
-  when a fix moves the failure one step further instead of removing it, or when a rule has grown
-  one exception per failing case.
+  when a finding's cause is structural (several writers to one state, an order spread across paths,
+  trust without decoding, a rule implemented twice, a widened seam), when a fix moves the failure
+  one step further instead of removing it, or when a rule has grown one exception per failing case.
 metadata:
   kind: policy
   applies:
@@ -28,12 +29,25 @@ reviews.
 
 ## When to converge, and when to patch
 
-Converge when any of these is true:
+**Name each finding's cause by its structure, not its symptom.** Every accepted finding gets one
+cause from this list, and findings with the same cause count together however different they look:
+
+- **Several writers to one state:** two or more rules, checks or code paths update the same state,
+  often an implicit state machine spread across separate checks.
+- **An order spread across paths:** the outcome depends on which separate check runs first.
+- **Trust without decoding:** a value is used that nothing at the boundary checked.
+- **One rule implemented twice:** the same decision lives in two places that can disagree.
+- **A widened seam:** a value crosses into another module as a wider type than its producer holds.
+- **Local:** a defect confined to one function or one missed case, with its cause written out.
+
+**Converge at the first finding when its cause is structural** (any cause above but local): a patch
+fixes one combination and leaves every other combination the same freedom allows. Converge also
+when any of these is true:
 
 - **The same part fails twice.** Two reviews in a row find the same root cause in one part: two
   designs or fixes of one mechanism have failed (counted from the Failure comments,
   skill:build-a-loop's R35). Start the third from every requirement at once, not from the second
-  attempt. This is the default convergence threshold: 2 consecutive reviews.
+  attempt. This is the default convergence threshold for local causes: 2 consecutive reviews.
 - **The failure moves one step.** A fix closes one trace and the next review finds the same kind of
   failure one step further on. That is one root cause, not several bugs.
 - **A rule grows a list of cases.** Special cases, exemptions, or allowances each answer one trace.
@@ -41,7 +55,7 @@ Converge when any of these is true:
 - **A stricter check fails again in a new shape.** The class lives in the structure, not in the
   check; checking harder cannot end it.
 
-Patch when a finding stands alone, the change is small, and its cause is understood. Not every
+Patch when a finding's cause is local, the change is small, and the cause is understood. Not every
 finding needs a redesign.
 
 ## Steps
@@ -107,24 +121,36 @@ Two examples:
 The steps below exist to take a freedom away without losing anything the code rightly does, and to
 keep it from coming back:
 
-1. **Pin before redesigning.** Removing a freedom can remove a behaviour the code needs. Every
+1. **Set the scope by the freedom, not the finding.** List every state in the part that has the
+   same freedom, not only the one that failed: a fix that owns the timer but leaves its issues with
+   several writers keeps the class alive next door. Converge all of them together.
+2. **Pin before redesigning.** Removing a freedom can remove a behaviour the code needs. Every
    failing trace becomes a test, and the class's dimensions become a table (for example every task
-   kind by every cleanup outcome), red where the code is wrong. The redesign may drop no behaviour
-   the table holds.
-2. **Design blind, then verify the ground.** The designer gets the freedom, the traces and the
+   kind by every cleanup outcome), red where the code is wrong. The table includes multiplicity
+   (at least two keys, copies or instances wherever there can be several) and non-default starting
+   values (a condition already true, a timer already held, an issue already raised), not only the
+   default start. The redesign may drop no behaviour the table holds.
+3. **Design blind, then verify the ground.** The designer gets the freedom, the traces and the
    table, not the draft. It checks the behaviour it builds on (libraries, runtime, platform) with
    scratch experiments and cites the output; a structure resting on a misread library has the old
    freedom underneath it.
-3. **Compare, then choose.** Pause any in-flight fix on its own branch, kept as prior art. Put it
+4. **Compare, then choose.** Pause any in-flight fix on its own branch, kept as prior art. Put it
    beside the redesign: gaps made impossible, gaps only made loud, cost, risk. The judge picks.
    Build the winner in isolation (a worktree) when the main line must keep moving.
-4. **Ship the guard.** The freedom returns the first time someone writes the old shape again. Land
+5. **Ship the guard.** The freedom returns the first time someone writes the old shape again. Land
    what refuses it: a lint rule, a run rule over every run, or a generator word that explores it,
-   each shown red on adversarial plants before the fix.
+   each shown red on adversarial plants before the fix, for every state in scope.
+6. **Search the other parts.** Once the part converges, search the rest of the system for the same
+   freedom. Route each hit to the Task that owns it, or to a system pass when it spans parts
+   (skill:build-a-loop's R35), and record the search.
 
 The failure limit counts from the redesign, not from the hardening rounds before it.
 
 ## Signs it worked
+
+The exit test: the table is derived from the Spec and confirmed by an independent derivation of a
+sample of its rows; every state in scope has a guard shown red on plants; the search of the other
+parts is recorded.
 
 - The next review finds new kinds of problems, not the same kind one step further on.
 - Most known gaps became impossible to write, not just caught.

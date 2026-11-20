@@ -330,8 +330,9 @@ short name.
 
 ### Review, convergence and verification
 
-- **R35 Converge at the threshold.** When the convergence threshold is reached, converge
-  (skill:policy-convergence); before that, patch. Converging code that already runs follows
+- **R35 Converge at the threshold.** When the convergence threshold is reached, or at the first
+  finding whose cause is structural (skill:policy-convergence#when-to-converge-and-when-to-patch),
+  converge (skill:policy-convergence); otherwise, patch. Converging code that already runs follows
   skill:policy-convergence#converging-live-code. `instructions` may set another threshold. Minor
   findings with different causes never count. A failure is a comment on the failing part's Task (a
   phase comment for a phase-wide part): `Failure (<date>): root cause: <class>. Count: <n>.

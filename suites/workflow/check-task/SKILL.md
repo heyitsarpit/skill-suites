@@ -49,7 +49,10 @@ independent.
    (an implicit state machine), is an ISSUE even when every claim passes alone. Read the author's
    list of changed, relaxed or moved checks first; a relaxed check that hides a wrong outcome is an
    ISSUE. Each accepted finding names the missing coverage that let it through: the scenario, edge
-   value, combination or rule that was absent.
+   value, combination or rule that was absent, and its structural cause from
+   skill:policy-convergence (several writers, an order spread across paths, trust without decoding,
+   one rule implemented twice, a widened seam, or local). A structural cause means the fix round
+   converges rather than patches.
 
 4. **For code changes, check lint and formatting.** Read the lint and format commands from the
    project's own instruction files (for example AGENTS.md, CLAUDE.md) and package files, and assess the
