@@ -2,8 +2,9 @@
 name: check-task
 description: >-
   Check whether a finished Task meets its acceptance: go through each claim against the actual
-  code and evidence, and return PASS, ISSUES, or BLOCKED per claim. Use after execute-task; when
-  the Task requires independent acceptance (the usual case), someone other than the author runs it.
+  code and evidence, and return PASS, ISSUES, or BLOCKED per claim. Use after execute-task, and on
+  a Task's committed requirements before its build (the requirements review); when the Task
+  requires independent acceptance (the usual case), someone other than the author runs it.
 metadata:
   kind: procedure
   applies:
@@ -41,7 +42,14 @@ independent.
    own.
 
 3. **Check that the passing checks cover every claim.** A passing slice is not the whole outcome:
-   any acceptance claim that still lacks a passing check gets ISSUES.
+   any acceptance claim that still lacks a passing check gets ISSUES. Claims that write the same
+   state are checked together: a state written by two or more rules or inputs needs a transition
+   table over their combinations, each row's expected outcome from the Spec, and one owner that
+   decides its transitions. A missing table, or separate checks that each update the shared state
+   (an implicit state machine), is an ISSUE even when every claim passes alone. Read the author's
+   list of changed, relaxed or moved checks first; a relaxed check that hides a wrong outcome is an
+   ISSUE. Each accepted finding names the missing coverage that let it through: the scenario, edge
+   value, combination or rule that was absent.
 
 4. **For code changes, check lint and formatting.** Read the lint and format commands from the
    project's own instruction files (for example AGENTS.md, CLAUDE.md) and package files, and assess the
@@ -59,9 +67,31 @@ independent.
      behind (one field typed, its neighbours not) is an ISSUE.
    - **House patterns:** does it follow the patterns the codebase has settled on (its own tokens,
      exhaustive matching, branded ids, its idioms for its libraries)? A new local variant is an ISSUE.
+   - **Multiple writers:** list every state the Task touches that more than one rule, input or code
+     path writes. Each needs one owner; a state with several writers and no owner is an ISSUE.
+   - **Task boundary:** findings that bounce between this Task and a sibling, two Tasks editing the
+     same owner, or this Task's acceptance naming another Task's state, mean the boundary is drawn
+     in the wrong place (skill:to-task, step 1). Report it as an ISSUE in the breakdown.
 
    Run this at the requirements review as well as at the close, so a gap is caught before code is
    written against it.
+
+## At the requirements review
+
+When the Task's requirements are committed as failing checks and no code is written yet, check the
+requirements themselves, by the same verdicts:
+
+- **Whole, not itemized.** The list opens with a state inventory (each state the Task changes, its
+  states, every input that changes it in one step). Each state with two or more writers has a
+  transition table and a named owner. A list that goes item by item, with no inventory, is an ISSUE.
+- **Blind.** Derive the requirements yourself from the acceptance and the Specs, without reading the
+  list, then compare. A requirement you found and the list lacks is an ISSUE.
+- **Red for its reason.** Each failing check fails only for its stated reason: not because an API is
+  missing, a stub returns a placeholder, or the check can never pass.
+- **Simplest wrong build.** For each requirement, describe the simplest wrong implementation that
+  would pass every check. If one exists, the checks are incomplete: an ISSUE.
+- **Undecided rows.** A table row the Spec does not decide is an open question for the Spec, settled
+  before the build; a row decided by guessing is an ISSUE.
 
 ## What to return
 

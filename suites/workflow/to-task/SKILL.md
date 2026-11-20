@@ -31,11 +31,25 @@ the file directly, using an existing Task as your format reference.
 
 ## Steps
 
-1. **Split by complete behavior.** Each Task should end with something that works, not with one
-   layer of it. "Create a note and read it back" includes the storage, the API, and the screen
-   needed to show it working. Separate database, API, and UI Tasks would each be "done" while the
-   feature still does not work. Split further only when a piece can be built and checked on its
-   own in one focused effort.
+1. **Split by complete behavior, along state ownership.** Each Task should end with something that
+   works, not with one layer of it. "Create a note and read it back" includes the storage, the API,
+   and the screen needed to show it working. Separate database, API, and UI Tasks would each be
+   "done" while the feature still does not work. Where a boundary goes is decided by the state the
+   work changes, not by rules, layers or acceptance items:
+   - **Map the state first.** List each piece of state the work changes and which rules and inputs
+     write it.
+   - **Keep together** in one Task: every rule or input that writes the same state (they form one
+     transition table with one owner), that state's persistence and restore, and the types that
+     describe it.
+   - **Split apart** only where the pieces own disjoint state and the seam between them is narrow
+     and stable: one typed value crossing it in one direction. Each piece must be buildable and
+     checkable on its own in one focused effort.
+   - **Order:** a state's owner comes before its readers; the blocker names the value that crosses.
+   - **Too big:** split by sub-state with an explicit contract between the parts, never by layer, by
+     rule, or by acceptance item.
+   - **Signs the boundary is wrong:** findings routed back and forth between sibling Tasks, two
+     Tasks editing the same owner, one Task's acceptance naming another's state, or a Task that can
+     only be checked once its sibling is done. Redraw the boundary rather than routing around it.
 
 2. **Say what done means**, following `principle-design-for-verification`. For each Task, write the
    observable result, the failure cases that matter, the check that proves it with the result you
@@ -73,12 +87,14 @@ the file directly, using an existing Task as your format reference.
    is not a dependency. If two Tasks would fight over the same interface or resource, note it in
    both descriptions so nobody runs them in parallel.
 
-5. **Review the breakdown before you save it.** Show a numbered list: each Task's deliverable, its
-   acceptance, and its blockers. Fix gaps now. Then check coverage: every in-scope Plan outcome is
-   `satisfies`-linked from some Task or explicitly deferred, and every required Verification
-   target is assigned to a Task or explicitly deferred. Write each deferral into
-   the affected Task's or Epic's description; it stays visible as unverified work. You do not need
-   the user's approval to create Tasks; ask only about choices that would change what the Tasks are.
+5. **Review the breakdown before you save it, and again when its phase starts.** Show a numbered
+   list: each Task's deliverable, its acceptance, and its blockers. At a phase's start, also check
+   every boundary against step 1 (skill:build-a-loop, R48). Fix gaps now. Then check coverage:
+   every in-scope Plan outcome is `satisfies`-linked from some Task or explicitly deferred, and
+   every required Verification target is assigned to a Task or explicitly deferred. Write each
+   deferral into the affected Task's or Epic's description; it stays visible as unverified work.
+   You do not need the user's approval to create Tasks; ask only about choices that would change
+   what the Tasks are.
 
    Run this check, don't eyeball it: list every outcome of every in-scope Plan, and for each one
    name the Task that `satisfies` it or the line that defers it. An outcome reached only through a
@@ -156,6 +172,8 @@ skill:to-epic#terms.
 
 - **Layer Tasks.** Splitting by file or layer feels tidy but leaves nothing working until the last
   one lands.
+- **Rule Tasks.** Splitting the rules that act on one state across Tasks leaves their combinations
+  owned by nobody; each Task passes alone and the state goes wrong where they meet.
 - **Inventing details.** If a choice is still open, leave the Task in draft and the question
   visible. Module Specs can come after Tasks; do not make up implementation to fill a description.
 - **Trusting a green check.** `wk check` and `wk next` validate structure and graph

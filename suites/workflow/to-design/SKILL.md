@@ -58,14 +58,20 @@ If exploring reveals a missing or changed behavioral guarantee, say so, and reco
    significant decision needs stronger methods or evidence than you have, say so and suggest
    `reimagine-depth` to the user.
 
-3. **Derive the implementation invariants for each candidate.** Identify the state, identities,
+3. **Derive the implementation invariants for each candidate.** Start from a state inventory: each
+   piece of state the design changes, the states it can be in, and every input that can change it
+   in one step. Where two or more rules or inputs write the same state, design one owner, a single
+   function that decides its transitions over every combination of those inputs, and check it
+   against a complete small-scope transition table; separate checks that each update the shared
+   state are an implicit state machine to replace. Identify the state, identities,
    ownership, relationships, and resource accounting. Derive the independent predicates that make
    the behavioral contract hold, including interactions across owners and operations, and name
    where each must hold. Show each is true from initialization and stays true through mutation,
    failure, interruption, retry, and competing operations, where those can occur. Keep unresolved
    cases explicit.
 
-4. **Settle on one shape.** Combine your findings into one design. When their assumptions conflict,
+4. **Settle on one shape.** Combine your findings into one design that meets every requirement and
+   concern at once; never settle them one by one. When their assumptions conflict,
    revisit the affected parts. For an unsettled significant decision, compare the viable shapes side
    by side. For empirical uncertainty, propose a `prototype`, and build it only if the user chooses
    it; until then, return the candidate shapes with the open question instead of picking one.
