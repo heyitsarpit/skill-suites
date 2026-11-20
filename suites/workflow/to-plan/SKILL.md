@@ -47,17 +47,16 @@ Then read the existing Plans, because most changes belong in one of them.
    the reason it wins, then the consequences and the rejected alternatives when a future reader
    would need them. A settled decision without a reason is incomplete: ask for the reason, or record
    a question instead. Write it under `policy-writing`, which keeps session history out of the
-   record. In the description, say who decided, in the decision lead-in:
+   record. In the description, say who decided, with a tag (skill:policy-records#tags):
 
    ```text
-   Decision (agent|user, <date>): <the choice>.
+   [decided: agent|user <date>] <the choice>.
    Why: <the reason it wins>.
    Reverse: <what undoing it would take>.
    ```
 
    A user decision quotes the user's words and needs no `Why:` or `Reverse:`. An agent decision
-   gives both. Never credit the user with a decision an agent made. Nothing checks the shape, so
-   write it exactly.
+   gives both. Never credit the user with a decision an agent made. `wk check` checks the shape.
 
 4. **Define how each outcome will be checked.** Give each Verification entry a reference to the
    outcome it covers, the scenarios, the pass condition, and links to the executable checks. Define

@@ -8,7 +8,7 @@ import yaml
 
 KINDS = ("principle", "policy", "procedure", "playbook")
 PREFIX_KIND = {"principle-": "principle", "policy-": "policy", "playbook-": "playbook"}
-ENTRY_POINTS = ("workflow", "to-epic", "build-a-loop")
+ENTRY_POINTS = ("workflow", "to-epic", "build-a-loop", "collaboration")
 
 
 def heading_id(text):

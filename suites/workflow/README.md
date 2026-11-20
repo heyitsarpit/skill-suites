@@ -21,6 +21,7 @@ Every name says what it is:
 | `workflow` | The router: explains the skill library and tells you what to run next |
 | `to-epic` | Writes the Epic (`wiki/tasks/<EPIC>/epic.task`): its phases and Tasks, from the Plan |
 | `build-a-loop` | Entry point for long work: recommends the missing step, then writes the loop into the Epic |
+| `collaboration` | Entry point for work with you present: rounds, proposals and their lifecycle in `wiki/` |
 | `playbook-*` | Ten units of work you assign, such as prototype, plan, specify, build, fix, ship |
 | `principle-*` | Beliefs that shape judgment everywhere, such as design for verification |
 | `policy-*` | Standards for one kind of work: code composition, testing, records, authority |
@@ -63,6 +64,7 @@ You may link other skills of your choosing and edit them; add `--skill NAME` for
 | Skill | Link it when |
 |---|---|
 | `build-a-loop` | You start long work and want an agent to run an Epic (the flagship entry point) |
+| `collaboration` | You work through ideas, decisions and proposals with an agent while you are there |
 | `to-epic` | You turn a Plan into an Epic with phases and Tasks |
 | `playbook-plan` | You settle outcomes and decisions before building |
 | `playbook-build` | You hand an agent a bounded build |

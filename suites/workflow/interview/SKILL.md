@@ -36,6 +36,9 @@ Read supplied Plans and settled decisions before interviewing. Surface conflicti
 `to-plan` to record understanding as it settles, including the verification
 strategy as Plan Verification targets.
 
+Rounds follow skill:collaboration#decision-rounds; the steps and format below are that form for a
+Plan, where each settled answer becomes an ADR decision.
+
 Map the discussion as a **design tree**: each decision branches into decisions that depend on it.
 The **frontier** contains decisions whose prerequisites are settled. Work it in **rounds**.
 

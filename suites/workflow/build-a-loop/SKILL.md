@@ -24,6 +24,8 @@ what the user has said about this project, and when to stop. This skill writes t
 `draft` Epic file and runs nothing; the user approves the Epic and its loop together. Starting a
 run is then one line: "run the loop in `wiki/tasks/<EPIC>/epic.task`". The agent given that
 line is the orchestrator; it follows the loop's `run` and opens only the packages the loop names.
+Work with the user present, before or between runs, follows skill:collaboration; both write the
+same records.
 
 ## Start here: what must exist first
 
@@ -202,8 +204,8 @@ short name.
 
 ### A new instruction from the user
 
-- **R14 Record it** as a note: `Decision (user, <date>): "<the user's words>". Scope: <the whole
-  run, or named phases or Tasks>.`
+- **R14 Record it** as a note: `[decided: user <date>] "<the user's words>". Scope: <the whole
+  run, or named phases or Tasks>.` (skill:policy-records#tags).
 - **R15 Apply it.** A new usage reserve applies at once: edit the Epic's Limits section and note
   it. If it changes the approved authority, stops, the failure limit or a phase goal, restate it
   to the user in one line ("I read this as: ...") and wait for the user's confirmation before
@@ -215,9 +217,9 @@ short name.
 - **R16 No changes on its own.** Only the user changes the frame: the constraints, the phase
   classes, the rules' overrides in `instructions`, the authority, `stops`, the failure limit, the
   usage reserve and the `skill` pin. A change the orchestrator wants is a numbered question to the
-  user; other work goes on while it waits. A change made with the user's yes is an Epic note,
-  `Amendment (<date>, <judge>): <change>. Commit: <rev>.`, with `instructions` or the description
-  edited in the same change.
+  user, in skill:collaboration#decision-rounds's form; other work goes on while it waits. A
+  change made with the user's yes is an Epic note, `Amendment (<date>, <judge>): <change>.
+  Commit: <rev>.`, with `instructions` or the description edited in the same change.
 
 ### Done states
 
@@ -358,11 +360,10 @@ These apply only when the Epic uses prototypes, to a phase whose card says "Prot
 - **R41 Specs just in time.** Write Specs only for what is about to be built; later areas get
   theirs when their phase starts. A Spec is revised whenever building shows it wrong, with the
   change and why logged.
-- **R42 Deleting absorbed files.** Only when the Epic keeps proposal or design files outside
-  itself, and its authority lists their deletion: a file that has been merged, accepted or rejected
-  is deleted, with a note naming the last commit that holds it; only deferred and open items stay.
-  Epic notes, Task comments, Plans and Specs are never deleted this way. Without that line in the
-  authority, list the files in a note for the user instead.
+- **R42 Deleting absorbed files.** Only when the Epic keeps proposals or other Markdown records
+  outside itself, and its authority lists their deletion: delete them by
+  skill:policy-records#deleting-absorbed-records, with a note naming the last commit that holds
+  each. Without that line in the authority, list the files in a note for the user instead.
 
 ### Workspace and shell
 

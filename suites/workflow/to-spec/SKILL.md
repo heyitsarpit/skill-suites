@@ -65,8 +65,9 @@ as a whole, such as how they are split, their change log and their check scripts
 
 5. **Record sources, open questions, and coverage in the Spec**, so a reader can trust the
    contract. When a Requirement or Invariant rests on a choice made while writing the Spec, write
-   the choice in its text as `Decision (agent|user, <date>): <choice>.`, then, for an agent's
-   choice, `Why:` and `Reverse:`; a user's choice quotes the user. Nothing checks the shape. Link
+   the choice in its text with a tag, `[decided: agent|user <date>] <choice>.`, then, for an
+   agent's choice, `Why:` and `Reverse:`; a user's choice quotes the user
+   (skill:policy-records#tags). Link
    cited code as
    `code:PATH#TEXT`, so `wk check` fails when the cited text no longer exists. Do not
    prescribe internal types, algorithms, module layouts, composition flows, or target

@@ -2,16 +2,17 @@
 name: wk
 description: >-
   Use the wk CLI (the Workflow command line tool) to find work, inspect blockers, create and
-  update Plans, Tasks, and Specs, link records, and validate changes.
+  update Plans, Tasks, Specs and Markdown records, tag decisions, deferrals and questions, link
+  records, and validate changes and commit messages.
 metadata:
   kind: procedure
 ---
 
 # wk CLI
 
-The `wk` command line tool reads and writes the project's Plans, Epics, Tasks, and Specs,
-links them together, and validates the result. Other skills decide what belongs in those records;
-this one covers the commands and the file syntax.
+The `wk` command line tool reads and writes the project's Plans, Epics, Tasks, Specs and
+Markdown records, links them together, and validates the result. Other skills decide what belongs
+in those records; this one covers the commands and the file syntax.
 
 ## First step
 
@@ -61,14 +62,21 @@ comments and Tasks. `list task` prints each Task with its phase and ends with `T
 Use `--why` to explain readiness and `--tree` to inspect hierarchy. Do not combine them.
 Find Specs with `wk list spec`.
 `wk status` is the home view: each Epic with its in-progress Tasks first, its loop skill and
-last three notes; warnings; a count of agent decisions (`Decision (agent, <date>):` leads); ready
-Tasks; and counts of dangling links and orphans. `wk status --decisions` prints each agent
-decision in full under the `file:line` of its lead.
+last three notes; warnings; a count of agent decisions (`decided: agent` tags, and older
+`Decision (agent, <date>):` leads); open questions; accepted proposals not yet merged; ready
+Tasks; and counts of dangling links and orphans. `wk status --decisions` prints one line per agent
+decision (address, judge, date, the start of its text; `wk show ADDRESS` prints it whole); `--by user`
+or `--by all` widens it to the user's decisions, and `--since DATE` (inclusive) and `--about REF` filter
+it. Its `--json` list is `decisions`.
+Text listings (`check`, `lint`, `list`, `refs`, `status --decisions`, `show --items`) stop at 50 rows and
+end with `… and N more (--limit N or --all)`; pass `--limit N` or `--all`. `--json` is complete unless
+`--limit` is given, then `total` sits beside the cut list.
 `wk brief @task.EPIC.T1` prints what a lead needs for one Task, in order: the Task as `show`
 prints it; its phase card; every Spec or Plan item it links, in full; the Epic's `## Constraints`
 bullets whose scope (after the last `;` in the bullet's final parenthesis: `whole run`, `P4`,
-`P3 to P10`) covers the Task's phase, plus any whose scope can't be read; and the notes that link
-the Task or those items. `--json` for programs; `--check` exits 1 when a linked record is missing.
+`P3 to P10`) covers the Task's phase, plus any whose scope can't be read; the notes that link
+the Task or those items; and the Markdown records it links, with the questions and decisions
+tagged about the Task. `--json` for programs; `--check` exits 1 when a linked record is missing.
 
 ### Links and backlinks
 
@@ -89,6 +97,45 @@ wk refs skill:policy-testing
 wk refs --dangling              # links to nothing; exits 1 when any
 wk refs --orphans               # objects nothing links to; a report only
 ```
+
+### Markdown records and tags
+
+Every `.md` file under `wiki/` is read: its links resolve as in any record, and a file with
+frontmatter is a Markdown record with a kind, a name and a status, linked as `@<kind>.<name>`.
+Kinds and their status lists are declared in `wiki/config.json`. Decisions, deferrals and questions
+are inline tags such as `[decided: user 2026-11-20]`. skill:policy-records says what they mean;
+[the syntax starter](syntax.md) shows them.
+
+```sh
+wk show @proposal.rules                # frontmatter, status steps, tags, commits, backlinks
+wk show @proposal.rules --items        # one row per tagged item
+wk show @proposal.rules#two-rule-kinds # one item: its tag, text, history and backlinks
+wk list proposal --status accepted --since 2026-11-15
+wk list question --open
+wk list defer
+wk edit @proposal.rules --status merged --into @plan.Rules
+wk edit @proposal.rules#two-rule-kinds --tag decided --by user
+wk edit @revisit.flow#bulk-starts --tag deferred --by user --reopen-if "a real app needs it"
+wk edit @proposal.rules#names --tag open --recommend A
+wk edit @proposal.rules#names --tag answered --by user --answer A
+wk edit @proposal.rules#retry --tag decided --by "agent builder" --why "a POST can charge twice" \
+  --reverse "retry every request"
+wk link @proposal.rules @proposal.rules-cohesion --type supersedes
+wk check --commit .git/COMMIT_EDITMSG  # area from the list; every Refs: link resolves
+wk migrate docs --kind proposal --dry-run wiki/proposals  # convert older Markdown and lead-ins
+```
+
+- A tag needs a heading or bold lead term on its line, except in `.log` and `.task` prose, where
+  the note or comment is the item (one tag per note). In the same file, link an item as `@#slug`.
+- `--tag` writes labels on their own line at the end of the item's paragraph, replaces a label
+  that is already there, and drops labels the new verb does not use. It refuses to retag a
+  `decided: user` item unless `--by user` (`EDIT_USER_DECISION`).
+- `wk migrate docs` converts what it can read, formats the files it changed, and reports every
+  line it left alone with file and line; a second run changes nothing. Run `--dry-run` first, one
+  `--kind` per run.
+- Item history comes from git, so commit before reading it. `wk lint` warns when an item tagged
+  `decided: user` was reworded since the commit that set its tag (`USER_DECISION_REWORDED`), and
+  when a `**Status (…):**` line is left in a record body (`STATUS_IN_BODY`).
 
 ### 2. Create records
 
@@ -205,7 +252,8 @@ wk link @task.Example.T1 @plan.Example.O1 --type satisfies
 wk link @spec.Example @task.Example.T1 --type spec-trace
 ```
 
-Use `parent` for Task grouping and `derives-from` for supported provenance.
+Use `parent` for Task grouping and `derives-from` for supported provenance. `supersedes` joins two
+Markdown records and is written into the newer one's frontmatter.
 Grouping and file order do not create blockers. `satisfies` targets Plan Outcomes.
 Use `wk unlink` with the same arguments to remove a relationship.
 Each call accepts one source-target pair; grouped-reference shorthand is not accepted.

@@ -10,15 +10,16 @@ It replaces the earlier `outline.md`, which remains in Git history.
 The user stays in the front seat. The user chooses what to run, or asks the router.
 An agent runs one playbook or one skill to its stated endpoint, then stops.
 
-| Kind      | Prefix        | What it is                                                                     | Who reads it                       |
-|-----------|---------------|--------------------------------------------------------------------------------|------------------------------------|
-| Router    | `workflow`    | Explains the library and recommends what to run                                | The user, when unsure what to run  |
-| Loop      | `build-a-loop`     | Entry point for long work: recommends the missing step, then writes the loop   | The user, for long work            |
-| Epic      | `to-epic`     | Writes the Epic from a Plan: phases and Tasks drawn from playbooks and skills  | The user, or an agent given a task |
-| Playbook  | `playbook-*`  | A unit of work you assign                                                      | The user, or an agent given it     |
-| Principle | `principle-*` | A belief that shapes judgment across all work                                  | Skills that declare it             |
-| Policy    | `policy-*`    | The standard for one kind of work                                              | Skills that declare it             |
-| Skill     | none          | One method that produces a result                                              | Playbooks, or the user directly    |
+| Kind      | Prefix          | What it is                                                                    | Who reads it                            |
+|-----------|-----------------|-------------------------------------------------------------------------------|-----------------------------------------|
+| Router    | `workflow`      | Explains the library and recommends what to run                               | The user, when unsure what to run       |
+| Loop      | `build-a-loop`  | Entry point for long work: recommends the missing step, then writes the loop  | The user, for long work                 |
+| Companion | `collaboration` | Entry point for attended work: rounds, proposals and their lifecycle          | The user, or an agent working with them |
+| Epic      | `to-epic`       | Writes the Epic from a Plan: phases and Tasks drawn from playbooks and skills | The user, or an agent given a task      |
+| Playbook  | `playbook-*`    | A unit of work you assign                                                     | The user, or an agent given it          |
+| Principle | `principle-*`   | A belief that shapes judgment across all work                                 | Skills that declare it                  |
+| Policy    | `policy-*`      | The standard for one kind of work                                             | Skills that declare it                  |
+| Skill     | none            | One method that produces a result                                             | Playbooks, or the user directly         |
 
 - A **principle** applies across many kinds of work, fits in one sentence, and has a trigger.
   It produces nothing by itself.
@@ -82,23 +83,24 @@ not by this split.
 
 ## Contents
 
-| Kind              | Names                                                                                                                                                                                                                                                                                            |
-|-------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Entry points      | `workflow`, `to-epic`, `build-a-loop`                                                                                                                                                                                                                                                                 |
-| Playbooks         | `playbook-prototype`, `playbook-plan`, `playbook-specify`, `playbook-build`, `playbook-fix`, `playbook-performance`, `playbook-reimagine`, `playbook-understand`, `playbook-ship`, `playbook-improve-skills`                                                                                     |
-| Principles        | `principle-design-for-verification`, `principle-claim-only-what-you-checked`, `principle-design-for-performance`, `principle-fix-root-causes`, `principle-explain-measurements`, `principle-enforce-with-structure`, `principle-make-work-rerunnable`, `principle-truth-is-a-compilation-target` |
-| Policies          | `policy-authority`, `policy-convergence`, `policy-testing`, `policy-verification`, `policy-delegation`, `policy-code-composition`, `policy-module-composition`, `policy-code-correctness`, `policy-records`, `policy-writing` |
-| Plan and specify  | `interview`, `to-plan`, `to-task`, `to-spec`, `to-design`, `change-impact`, `prototype`                                                                                                                                                                                                          |
-| Build and check   | `execute-task`, `check-task`, `check-spec`, `check-runtime`, `check-benchmark`, `review`                                                                                                                                                                                                         |
-| Fix and performance | `diagnose`, `performance`, `hillclimb` |
-| Explore           | `reimagine-speed`, `reimagine-altitude`, `reimagine-depth`, `reimagine-range` |
-| Understand        | `explain-how`, `explain-why`, `catch-up`                                                                                                                                                                                                                                                         |
-| Learn             | `reflect`, `eval`                                                                                                                                                                                                                                                                                |
-| Records | `wk`, `compact-records` |
+| Kind                | Names                                                                                                                                                                                                                                                                                            |
+|---------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Entry points        | `workflow`, `to-epic`, `build-a-loop`, `collaboration`                                                                                                                                                                                                                                           |
+| Playbooks           | `playbook-prototype`, `playbook-plan`, `playbook-specify`, `playbook-build`, `playbook-fix`, `playbook-performance`, `playbook-reimagine`, `playbook-understand`, `playbook-ship`, `playbook-improve-skills`                                                                                     |
+| Principles          | `principle-design-for-verification`, `principle-claim-only-what-you-checked`, `principle-design-for-performance`, `principle-fix-root-causes`, `principle-explain-measurements`, `principle-enforce-with-structure`, `principle-make-work-rerunnable`, `principle-truth-is-a-compilation-target` |
+| Policies            | `policy-authority`, `policy-convergence`, `policy-testing`, `policy-verification`, `policy-delegation`, `policy-code-composition`, `policy-module-composition`, `policy-code-correctness`, `policy-records`, `policy-writing`                                                                    |
+| Plan and specify    | `interview`, `to-plan`, `to-task`, `to-spec`, `to-design`, `change-impact`, `prototype`                                                                                                                                                                                                          |
+| Build and check     | `execute-task`, `check-task`, `check-spec`, `check-runtime`, `check-benchmark`, `review`                                                                                                                                                                                                         |
+| Fix and performance | `diagnose`, `performance`, `hillclimb`                                                                                                                                                                                                                                                           |
+| Explore             | `reimagine-speed`, `reimagine-altitude`, `reimagine-depth`, `reimagine-range`                                                                                                                                                                                                                    |
+| Understand          | `explain-how`, `explain-why`, `catch-up`                                                                                                                                                                                                                                                         |
+| Learn               | `reflect`, `eval`                                                                                                                                                                                                                                                                                |
+| Records             | `wk`, `compact-records`                                                                                                                                                                                                                                                                          |
 
 ## Codex invocation policy
 
-`workflow`, `to-epic`, `build-a-loop`, and `playbook-*` allow implicit invocation, so Codex can route
+`workflow`, `to-epic`, `build-a-loop`, `collaboration`, and `playbook-*` allow implicit
+invocation, so Codex can route
 to them.
 Every other package sets `allow_implicit_invocation: false` to keep Codex's skill list short.
 This does not affect correctness: delegated work receives paths (rule 4).
@@ -163,8 +165,9 @@ From the accepted proposal `design/to-epic-proposal.md` in the spec-lang reposit
   word for word, which the validator checks (`TERM_COPIES` in `scripts/validate-suite.py`).
 - **Decisions have one convention** (decided by the user, 2026-11-09): skill:policy-records's
   `Decision (agent|user, <date>)` with `Why` and `Reverse`, replacing the `agent-proposed:`
-  marker. skill:policy-records also describes the Epic record. The `User's read: pending|done`
-  field was dropped (decided by the user, 2026-11-10): the user skims records and expects the
+  marker; since 2026-11, an inline tag (see the 2026-11 wiki records decisions below).
+  skill:policy-records also describes the Epic record. The `User's read: pending|done` field was
+  dropped (decided by the user, 2026-11-10): the user skims records and expects the
   build to overturn decisions, so the field tracked a read that does not happen.
 - **Small public API changes are the orchestrator's** (decided by the user, 2026-11-09): a flag, a
   default, a member name, placement, noted for the user's read. Public entry-point names, new
@@ -198,6 +201,23 @@ From the accepted proposal `design/to-epic-proposal.md` in the spec-lang reposit
   no class or kind label: both are its phase card's. Its closing block (False pass, Gates, Stops,
   User's read) and its opening parts write a line only when it has something to say, never "none"
   or a placeholder.
+
+## Decisions from the 2026-11 wiki records proposal
+
+From the proposal `wiki/proposals/2026-11-20-wiki-records.md` in the spec-lang repository.
+
+- **Markdown files are records.** `wk` reads every `.md` under `wiki/`; a file with frontmatter
+  has a kind, a name and a status, and is linked as `@<kind>.<name>`. Kinds are the project's,
+  declared in `wiki/config.json`. skill:policy-records owns the syntax.
+- **Decisions, deferrals and questions are inline tags,** `[decided: user 2026-11-20]`, beside the
+  heading or bold term they are about; in `.log` and `.task` prose the note is the item. They
+  replace the `Decision (agent|user, <date>)` lead-in.
+- **Commits link records** with a `Refs:` git trailer; commits never hold state.
+- **`collaboration` is the attended entry point,** the companion to skill:build-a-loop. It owns how
+  an agent works with the user present: requests, decision rounds, the proposal lifecycle and
+  feature work end to end. skill:build-a-loop keeps R14, R16 and R42, now pointing at
+  skill:policy-records for the syntax and the deletion rule; R31 to R34 stay, since their owners
+  are skill:policy-authority and skill:policy-records.
 
 ## Review every change to the library
 

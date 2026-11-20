@@ -8,6 +8,8 @@ steps. An **Epic** is one record for the whole job: its phases, how each is veri
 work is run. `to-epic` writes it from your Plan. The **loop** is the part of the Epic that says how
 an orchestrator agent starts, resumes, reviews and stops the work; `build-a-loop` writes it into the
 Epic. `build-a-loop` is the entry point for long work: it checks what is missing and recommends it.
+`collaboration` is its companion for work you do with an agent while you are there: it puts
+decisions to you in numbered rounds and keeps proposals, deferrals and open questions in `wiki/`.
 
 Package names in records are written `skill:NAME`, such as `skill:to-epic`. It is a link to that
 package, resolved through the `skills` array in `wiki/config.json`; `wk refs skill:NAME`
@@ -126,8 +128,8 @@ Specs live under `wiki/specs/`; nothing outside the records folder is read.
 
 ## Decisions agents make
 
-Agents may make small decisions while work goes on. Each is written where it applies as
-`Decision (agent|user, date): ... Why: ... Reverse: ...`. Nothing waits for you to read them. To
+Agents may make small decisions while work goes on. Each is written where it applies as a tag,
+`[decided: agent <role> <date>] ... Why: ... Reverse: ...`. Nothing waits for you to read them. To
 overturn one, say what to change, and the agent reverses it as its `Reverse:` line says and
 records your decision in its place.
 
