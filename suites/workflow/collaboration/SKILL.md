@@ -106,6 +106,11 @@ Put every decision that is the user's in a round.
 The user replies `Q1 A`. Settled questions that are worth keeping become `decided: user` tags; the
 rest are dropped with the round.
 
+Before a round, run `wk agenda` and `wk list question --open`: an open question may already hold
+the answer or the recommendation. Write each decision once, as a tag in its one home record
+(skill:policy-records#tags); everywhere else a pointer (`wk log add --decision @item`). Never
+write "Decision (the user, …)" prose.
+
 ## Proposals
 
 Write a proposal when a change needs the user's decision and more than a few lines to show: a new
@@ -159,7 +164,8 @@ every change the proposal names; anything it does not name is listed for the use
 `status merged <date> [<links>]`, linking each record it landed in. A merged or rejected proposal
 is deleted once the records that absorbed it name the last commit holding it
 (skill:policy-records#deleting-absorbed-records). With the user present, deleting it is the
-user's call: list the files ready to delete and delete them on the user's yes.
+user's call: list the files ready to delete and delete them on the user's yes. Delete; never
+summarise a finished proposal in place of deleting it.
 
 ### Reviews and question lists
 
@@ -204,7 +210,8 @@ effort, how many agents at once). Tell the user about background agents once, wh
 ## Commits
 
 Commit only when asked, with explicit paths, in skill:policy-records#commits's format: a subject
-`<area>: <summary>` and a `Refs:` trailer listing the records the commit touches.
+`<area>: <summary>` and a `Refs:` trailer listing the records the commit touches; check the
+message with `wk check --commit FILE` first.
 
 ## Defaults and overrides
 
