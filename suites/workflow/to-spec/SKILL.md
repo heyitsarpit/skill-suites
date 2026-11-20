@@ -54,7 +54,10 @@ as a whole, such as how they are split, their change log and their check scripts
 3. **Derive the Invariants, exhaustively.** For every Requirement and every interaction between
    Requirements, ask what must always be true for it to hold, and write that down as a precise
    statement over domain state, ownership, identities, and lifetimes, at named points where it must
-   hold. Write a separate Invariant for each property that can fail independently. State timing,
+   hold. Write a separate Invariant for each property that can fail independently. Where several
+   Requirements act on the same state in one step, also write them as one transition table over
+   that state's inputs, with every combination's outcome decided; a combination no Requirement
+   decides is an open question, not a gap the code fills. State timing,
    failure, concurrency, and resource guarantees as behavior when they matter. Only require a
    private representation when it is an agreed constraint.
 

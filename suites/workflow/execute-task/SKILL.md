@@ -48,33 +48,58 @@ with the parts they do not affect.
 
 ## Steps
 
-1. **Build in small, complete slices.** Get a walking skeleton (one narrow path, end to end)
-   working early, and check it against the acceptance criteria before you widen it. Work against
-   the Task, the current contracts, any reproduction or cause findings, the allowed write paths,
-   and the exact base. For each new behavior, write its check first, with the expected value from
-   its cited Spec rule or acceptance criterion, and see it fail before you write the code that makes
-   it pass. Update the code that consumes your change, within scope. When several agents
-   work at once, one of them owns each shared file, record, or Git operation, so writes never
-   collide.
+1. **Design the whole Task at once.** Before any code, take every acceptance criterion, requirement,
+   concern and open finding together, and design one solution that meets all of them. Never build or
+   fix the Task one item after another down its list: rules that act on the same state, met one by
+   one, leave combinations nobody decided, and reviews then find them a few at a time.
+   - Start from a state inventory: each piece of state the Task changes (a timer, a queue entry, a
+     record, an issue), the states it can be in, and every input that can change it in one step.
+   - Where two or more rules or inputs write the same state, the requirement is one transition table
+     over their combinations, small in scope but complete, each row's expected outcome taken from
+     the Spec, never from running the code. A row the Spec does not decide is a question to settle
+     before the build, not a choice the code makes.
+   - Give each such state one owner: one function that decides its transitions, with a guard that
+     stops any other path from changing it (skill:principle-enforce-with-structure). Separate checks
+     that each update a shared state are an implicit state machine; replace them.
 
-2. **For a behavior-preserving refactor,** capture a baseline of current behavior first, or reuse
+   Use `to-design` when the shape needs deciding.
+
+2. **Commit the requirements as failing checks first.** Before building, commit the requirements:
+   each criterion and each table as a check that fails today for its stated reason, in the cheapest
+   form that fully covers it (a type that refuses the wrong code, a rule checked on every run, or a
+   scenario test). When the Task requires a requirements review, hand them to `check-task` in its
+   requirements mode and fold its findings in before any code.
+
+3. **Deliver the agreed design in small, complete slices.** Slices are how the design is delivered,
+   never how it is decided. Get a walking skeleton (one narrow path, end to end) working early, and
+   check it against the acceptance criteria before you widen it. Work against the Task, the current
+   contracts, any reproduction or cause findings, the allowed write paths, and the exact base. Each
+   check keeps the expected value from its cited Spec rule or acceptance criterion, and fails before
+   the code that makes it pass. A rule you invent while building becomes a requirement at once: a
+   failing check first, and a note of it for the review. Update the code that consumes your change,
+   within scope. When several agents work at once, one of them owns each shared file, record, or Git
+   operation, so writes never collide.
+
+4. **For a behavior-preserving refactor,** capture a baseline of current behavior first, or reuse
    one, and check it after each move. Type checks alone do not prove behavior was kept.
 
-3. **For an internal API replacement,** list every caller, migrate them all, and remove the old
+5. **For an internal API replacement,** list every caller, migrate them all, and remove the old
    path inside the migration's boundary. Keep external compatibility. A temporary adapter needs a
    condition for its removal, and that cleanup belongs in the acceptance. Declare which intermediate
    failures are permitted while callers migrate, so they are not mistaken for regressions, and
    require the final static and runtime checks to pass once the migration is complete.
 
-4. **For a repair,** fix the demonstrated cause where it lives. Use `diagnose` only when the cause
-   is still unknown, and reuse a reproduction that already exists. If two fixes built on the same
-   assumption have failed, question the assumption before trying a third.
+6. **For a repair,** fix the demonstrated cause where it lives. Use `diagnose` only when the cause
+   is still unknown, and reuse a reproduction that already exists. At the first repeat of a class
+   (the same root cause twice), stop fixing cases: name the freedom the class comes from and remove
+   it by structure, with tests for every known behavior of the part written first
+   (skill:policy-convergence).
 
-5. **Write the missing tests.** If assigned behavior tests are still missing, write them as part of
+7. **Write the missing tests.** If assigned behavior tests are still missing, write them as part of
    the work: repeatable, and through the public interfaces real consumers use. Run the assigned
    checks on the final code. A successful build does not prove the behavior.
 
-6. **Lint and format.** Read the lint and format commands from the project's own instruction files (for example AGENTS.md, CLAUDE.md) and package files (for example `package.json` scripts, a Makefile). Run the
+8. **Lint and format.** Read the lint and format commands from the project's own instruction files (for example AGENTS.md, CLAUDE.md) and package files (for example `package.json` scripts, a Makefile). Run the
    formatter (if the configured command only checks, run the formatter's write mode or apply the
    changes it reports, then read the diff), then lint,
    and fix every error and warning within your write scope. Run both again after repairs. Passing
@@ -83,22 +108,26 @@ with the parts they do not affect.
    next regression. Report failures outside your
    scope. If no commands are recorded, report lint and formatting as blocked.
 
-7. **Repair what the checks find.** When acceptance checking returns findings, fix product defects
+9. **Repair what the checks find.** When acceptance checking returns findings, fix product defects
    and missing assigned tests yourself, but raise contract gaps and objective conflicts instead of
-   working around them. Keep the acceptance as it is. If a defect slipped past existing checks,
-   strengthen those checks before trusting them again (skill:policy-verification). Rerun the
-   affected checks after every repair:
-   a changed patch, base, or dependency invalidates the results it touched, so the final verdicts
-   must come from the final code.
+   working around them. Keep the acceptance as it is. Take a review's findings together, never one
+   by one: group them by root cause, decide whether they share a state or a missing owner, and fix
+   each class with coverage for the whole class, failing first. If a defect slipped past existing
+   checks, strengthen those checks before trusting them again (skill:policy-verification). Rerun the
+   affected checks after every repair: a changed patch, base, or dependency invalidates the results
+   it touched, so the final verdicts must come from the final code. When you hand the work back,
+   list every check, planted fault or guard you changed, relaxed or moved, each with its reason.
 
-8. **Record it.** Put findings, the revision, commands, conditions, verdicts, and status in the
-   Task's supported fields. If a Plan procedure your change affects is now out of date, update it
-   through `to-plan` when it is within your scope; otherwise report the edit needed and where. For
-   each changed record, run `wk format PATH --write` with its real path, then
-   `wk check`, and read the diff.
+10. **Record it.** Put findings, the revision, commands, conditions, verdicts, and status in the
+    Task's supported fields. If a Plan procedure your change affects is now out of date, update it
+    through `to-plan` when it is within your scope; otherwise report the edit needed and where. For
+    each changed record, run `wk format PATH --write` with its real path, then
+    `wk check`, and read the diff.
 
 Mark the Task done only when every gate it requires has passed, including any independent
-acceptance, review, or integration it names. Until then, completion stays pending.
+acceptance, review, or integration it names. Until then, completion stays pending. Never hand a Task
+over for review while an acceptance criterion is unmet: finish it, or record it as a known-failing
+check owned by a named later Task, and say so.
 
 ## What to return
 

@@ -145,7 +145,7 @@ stay in Task comments.
 
 These are the defaults every loop follows; its `run` links them at the pinned library revision. A
 number in a rule is a default, with its reason: the Epic's `instructions` or `cadence` overrides it
-for that project. Rules are numbered R1 to R46 across all sections, and are cited by number and
+for that project. Rules are numbered R1 to R48 across all sections, and are cited by number and
 short name.
 
 ### Start or resume a run
@@ -237,6 +237,13 @@ short name.
   The orchestrator then notes "Phase <P> done", and compacts the phase's records with
   skill:compact-records before the next phase starts. The next phase starts only if the authority
   allows it; otherwise that is a stop.
+- **R48 Breakdown review at each phase's start.** Before a phase's first Task starts, one
+  independent lead reviews every Task in the phase, and the open and draft Tasks after it that the
+  phase's work touches, against skill:to-task step 1: boundaries along state ownership, every rule
+  that writes one state in one Task, splits only along disjoint state with a narrow seam, owners
+  before readers, and none of the signs of a wrong boundary. The orchestrator re-splits, merges or
+  reorders within its authority before the first Task starts, noting each change; a change to scope
+  is the user's.
 - **R19 Epic done.** After the last phase, a completion audit of the goal and every stage exit,
   and of every in-scope Plan outcome: each one delivered, or deferred in writing. On
   PASS, the orchestrator sets the Epic's `status closed`, removes the review cron, and appends a
@@ -325,8 +332,9 @@ short name.
 
 ### Review, convergence and verification
 
-- **R35 Converge at the threshold.** When the convergence threshold is reached, converge
-  (skill:policy-convergence); before that, patch. Converging code that already runs follows
+- **R35 Converge at the threshold.** When the convergence threshold is reached, or at the first
+  finding whose cause is structural (skill:policy-convergence#when-to-converge-and-when-to-patch),
+  converge (skill:policy-convergence); otherwise, patch. Converging code that already runs follows
   skill:policy-convergence#converging-live-code. `instructions` may set another threshold. Minor
   findings with different causes never count. A failure is a comment on the failing part's Task (a
   phase comment for a phase-wide part): `Failure (<date>): root cause: <class>. Count: <n>.
@@ -344,6 +352,14 @@ short name.
   part not readily verifiable until it is extended and proven again.
 - **R38 Cited checks still apply.** A Spec, audit or record that cites a check or a mutant is
   re-checked against today's code before it is relied on (skill:policy-verification).
+- **R47 The Task cycle.** Each Task runs one cycle, designed and solved as a whole, never item by
+  item: its requirements, starting from a state inventory with a transition table and one owner for
+  each shared state, committed as failing checks (skill:execute-task, steps 1 and 2); a requirements
+  review on them before any code (skill:check-task#at-the-requirements-review); the build
+  (skill:execute-task); a close review (skill:check-task); and, on ISSUES, one fix round that takes
+  the findings together by root cause, checked by the next review. Task boundaries follow state
+  ownership (skill:to-task, step 1). `instructions` may add to any step (sidecar angles, coverage
+  runs) or drop the requirements review for a Task with no state of its own.
 
 ### Prototypes
 
