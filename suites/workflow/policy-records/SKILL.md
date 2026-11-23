@@ -83,14 +83,17 @@ status merged 2026-11-20 [@plan.Rules, @task.V3.T106]
     accepted user 2026-11-20
     proposed 2026-11-19
 supersedes @proposal.rules-cohesion
+description Drafts 23 edits to 9 Workflow skill files for the 2026-11-23 wk, description, status and commit changes.
 ---
 # Rules on machines
 ```
 
 - **Frontmatter holds metadata only,** in spec-lang syntax: the first line `<kind> <name>`; then
   `status <value> [<judge>] <date> [<links>]`, the current status, with earlier steps indented
-  under it, newest first; then `supersedes <link>` when it replaces another record. The title is
-  the H1, never repeated in the frontmatter.
+  under it, newest first; then `supersedes <link>` when it replaces another record; then
+  `description <text>`, one line saying what the record decides or asks (set it with
+  `wk edit @<kind>.<name> --set description=TEXT`). Every proposal has one, written when it is
+  created. The title is the H1, never repeated in the frontmatter.
 - **Kinds** are the project's own, declared in `wiki/config.json` with each kind's status list:
   `"kinds": { "proposal": { "status": ["draft", "proposed", ...] }, "convention": {} }`. A kind
   with no list is a living document: no lifecycle and no `status` line. A kind never takes the name
@@ -102,9 +105,13 @@ supersedes @proposal.rules-cohesion
 - **File names:** a record of a point in time (proposal, review, question list) is named
   `YYYY-MM-DD-<slug>.md`, so a folder sorts by date; a living document is undated. The file name
   never appears in a link, so a file can move freely.
-- **Judge:** `user` or `agent <role>`. It is omitted where nobody decided (`proposed`, `merged`).
+- **Judge:** `user` or `agent <role>`. It is omitted where nobody decided (`proposed`);
+  `merged` names its judge.
 - **Changing status:** write the new step on the `status` line and move the old one down, or run
-  `wk edit @<kind>.<name> --status <value>`. Git keeps every version.
+  `wk edit @<kind>.<name> --status <value> [--by JUDGE] [--into LINK]`, in the same commit as the
+  change that earns it (a ruling, a merge; for example `--status merged --by user --into
+  @plan.Rules`). A stale status is a defect: `STATUS_DRIFT`, `STATUS_ITEMS_MISMATCH`. Git keeps
+  every version.
 - **Never let a Markdown record quietly become the contract.** If behaviour must hold, it belongs
   in a Spec; a decision that governs the project belongs in the Plan.
 
@@ -190,7 +197,8 @@ Every recorded decision names who made it, with a `decided` tag.
 - The judge separates an agent's decisions from the user's at a glance. Never credit the user with
   an agent's decision.
 - Work continues within agreed intent after an agent's decision; nothing waits for the user to
-  read it, and no field tracks whether the user has.
+  read it, and no field tracks whether the user has. A close review finds them with
+  `wk agenda --decisions` (or `wk status --decisions`); a plain `wk agenda` leaves them out.
 - An agent's decision does not override explicit human commitments, and later agents must not
   treat it as the user's: it stays open to a better solution, and the user may overturn it at any
   time.
@@ -202,8 +210,9 @@ Every recorded decision names who made it, with a `decided` tag.
 
 ## Commits
 
-Commit only on the user's explicit request (skill:policy-authority), with explicit paths. The
-message uses git's own trailers:
+Commit only on the user's explicit request (skill:policy-authority), with explicit paths:
+`git commit -- <paths>`. In a checkout shared by several agents a plain `git commit` takes every
+staged path, other agents' work included. The message uses git's own trailers:
 
 ```text
 <area>: <summary>

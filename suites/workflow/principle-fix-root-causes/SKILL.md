@@ -27,6 +27,10 @@ the real bug remains. Root-cause fixes can cost more upfront but reduce total de
   invariant may be the correct repair; prove why it belongs there.
 - **A long workaround explanation is a signal to investigate,** not proof that the code or comment
   is wrong. Preserve documented compatibility and operational constraints.
+- **Name the wrong side before a red becomes a fix.** Replay the failing case and say which side
+  is wrong, with evidence: the code breaks a cited rule, or the test, a test double or the
+  tooling does (skill:policy-verification#scope). An unknown side gets no default: find the
+  evidence, or ask.
 - **Check for the pattern, not just the instance.** Search related paths. Repair within agreed
   scope and record other affected paths, with their evidence, as follow-up work rather than silently
   expanding the task.
@@ -34,6 +38,24 @@ the real bug remains. Root-cause fixes can cost more upfront but reduce total de
 - **When something fails after a restart, suspect persistent state before code:** configuration,
   caches, lock files, serialized values. Never delete the user's state or treat a reset alone as
   proof of the cause.
+
+## Design for the family
+
+A bug is one member of a class. Trace it to where the behaviour originates (the code, a test,
+the tooling, or a dependency, checked at its installed source) before proposing a fix; a finding
+with no origin goes back. Then name the class: every state, path or caller that is free to fail
+the same way, here and in sibling parts. Remove the class, not the instance:
+
+- **By structure:** make the wrong state unrepresentable, give the state one owner with a guard,
+  or derive the second copy from the first (skill:principle-enforce-with-structure).
+- **By one point of handling:** handle the value or failure once, where it enters, so no caller
+  needs its own guard. Example: a dependency turned an invalid number into zero; tracing it to
+  its source settled the call (follow the dependency) and made the local guards needless.
+- **Prove it:** show each member of the class red on a planted violation, and keep the instance
+  as a regression test.
+
+Patch the instance only when its cause is local. A class that returns is converged on
+(skill:policy-convergence#converging-live-code).
 
 ## Question the premise
 

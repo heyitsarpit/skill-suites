@@ -324,8 +324,9 @@ short name.
   only for what the user kept.
 - **R33 Complete decisions.** An agent decision goes in a note or in the record it governs, in
   skill:policy-records's decision convention, linking what it is about. Never credit the user with
-  an agent's decision. An independent check reviews the agent decisions at each stage exit, and a
-  decision that narrows one of the user's own comes first.
+  an agent's decision. An independent check reviews the agent decisions at each stage exit
+  (`wk agenda --decisions --since <stage start>` lists them), and a decision that narrows one of
+  the user's own comes first. The user's agenda stays free of them.
 - **R34 Declining a ruling.** A builder may decline a ruling that breaks a decided rule, with the
   evidence, such as a ruling that would make legal what the design forbids. The orchestrator, as
   judge of its own calls, then rules again.
@@ -379,12 +380,14 @@ These apply only when the Epic uses prototypes, to a phase whose card says "Prot
 - **R42 Deleting absorbed files.** Only when the Epic keeps proposals or other Markdown records
   outside itself, and its authority lists their deletion: delete them by
   skill:policy-records#deleting-absorbed-records, with a note naming the last commit that holds
-  each. Without that line in the authority, list the files in a note for the user instead.
+  each. Their status is set in the commit that merges or rejects them. Without that line in the
+  authority, list the files in a note for the user instead.
 
 ### Workspace and shell
 
 - **R43 Checkouts, by default.** Serial work uses no worktree: one builder works in the main
-  checkout on the run's branch and commits only with explicit paths. It never uses `git stash`,
+  checkout on the run's branch and commits only with explicit paths (`git commit -- <paths>`; a
+  plain `git commit` takes every staged path). It never uses `git stash`,
   because the stash is shared with the user's own work in that repository. Parallel slices that
   write each get their own checkout or disjoint write paths
   (skill:policy-delegation#parallel-slices). `instructions` may set another default.

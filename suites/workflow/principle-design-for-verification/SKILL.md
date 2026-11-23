@@ -56,6 +56,19 @@ passes? Close that gap, or expose it. Judge the assembled result against every r
 the agreed scope and conditions, and accept only what the evidence covers. Limited coverage limits
 the claim you can make; it never lowers the agreed guarantee.
 
+A check that shares the code's blind spot passes when the code is wrong. Keep them apart:
+
+- **Walk the structure as the rule defines it,** never as the code traverses it: a check that
+  "every child is closed" lists the children from the rule's definition, not from the code's list.
+- **Derive a boundary oracle from the format's one declaration.** Where a writer, a reader and
+  the check can share one schema or codec, the check uses it instead of a hand-written copy
+  beside it; the declaration itself is checked against worked examples from the contract.
+- **Check both sides of a mirrored fact.** Where one component mirrors what another owns (a
+  timer, a lease, a subscription, a cache), compare both sides at every observation point, not
+  only the owner's.
+
+Related: skill:policy-testing#choose-inputs-and-expected-results.
+
 Choose checks that match the claim and the cost of being wrong, and reuse instruments that are still
 valid. Keep them representative, and maintain them as the behavior changes. When conditions or goals
 change, revisit the target and the evidence before relying on any comparison.

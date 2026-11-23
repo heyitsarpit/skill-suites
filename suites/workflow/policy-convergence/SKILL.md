@@ -107,7 +107,8 @@ So name the freedom before fixing anything, and look for the broad answer. Ask t
   pass), not fixed part by part.
 
 Prefer the answer that removes the most at once. A fix that closes only the traces in hand is a
-patch with a longer name.
+patch with a longer name. Tracing a finding to its source and naming its class comes first
+(skill:principle-fix-root-causes#design-for-the-family).
 
 Two examples:
 

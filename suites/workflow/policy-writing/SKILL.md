@@ -86,9 +86,8 @@ it is gone when the session ends.
 - Use a table to compare short values across the same few attributes. Keep it to about four
   columns, with cells of a few words.
 - When any cell needs a sentence, use a list or headed sections instead.
-- Table rows are exempt from the 100-character line limit: a row cannot wrap without breaking
-  the table. The exemption is not a license for long cells; if a row only fits by holding
-  sentences, the content wants to be a list.
+- A row cannot wrap without breaking the table. If a row only fits by holding sentences, the
+  content wants to be a list.
 
 ## Use precise language
 

@@ -75,7 +75,8 @@ rejected and why.
   new agent gets none of the parent's conversation) and a brief by [Briefs](#briefs), with the
   installed `SKILL.md` paths it needs and their `metadata.applies`, resolved by the delegator.
 - **Write scopes never overlap:** one owner per file, branch, runtime or Git operation; separate
-  checkouts or disjoint paths for parallel writers; a required independent check never by the
+  checkouts or disjoint paths for parallel writers, each committing with `git commit -- <paths>`
+  (a plain `git commit` takes every staged path); a required independent check never by the
   author.
 - **Consume results from evidence:** activity within a minute of starting; PASS, ISSUES or BLOCKED
   with changed paths, revision and checks run; re-run checks on the integrated version.
@@ -111,3 +112,15 @@ every attempt, and stop every agent you started.
 
 Each agent stops at a safe point, commits or notes its state, and records where to resume in the
 owning Task's comments or an Epic note.
+
+- **Rotate before the context runs out.** Replace a lead before its fourth compaction (the
+  project may set another count): it finishes its step, commits and leaves a resume note (what
+  is true, what is next, what is at risk); a fresh lead starts from the note.
+- **Fresh eyes per stage.** The lead that writes a Task's requirements stops after their fix
+  round; a fresh building lead takes the build and every later fix round. A fix round's review
+  goes back, by message, to the lead that wrote the verdict, so it re-runs its own probes; a
+  fresh reviewer starts only when that lead is gone or out of context.
+- **In a shared checkout, commit only your own paths:** `git commit -- <paths>`. A plain
+  `git commit` takes every staged path, other agents' work included. Never stash.
+
+Related: skill:build-a-loop R6, R7 and R43.

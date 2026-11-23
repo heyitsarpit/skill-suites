@@ -129,7 +129,8 @@ Specs live under `wiki/specs/`; nothing outside the records folder is read.
 ## Decisions agents make
 
 Agents may make small decisions while work goes on. Each is written where it applies as a tag,
-`[decided: agent <role> <date>] ... Why: ... Reverse: ...`. Nothing waits for you to read them. To
+`[decided: agent <role> <date>] ... Why: ... Reverse: ...`. Nothing waits for you to read them,
+and `wk agenda` leaves them out; `wk agenda --decisions` lists them. To
 overturn one, say what to change, and the agent reverses it as its `Reverse:` line says and
 records your decision in its place.
 

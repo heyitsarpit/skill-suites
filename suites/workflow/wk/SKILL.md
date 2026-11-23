@@ -68,12 +68,19 @@ Tasks; and counts of dangling links and orphans. `wk status --decisions` prints 
 decision (address, judge, date, the start of its text; `wk show ADDRESS` prints it whole); `--by user`
 or `--by all` widens it to the user's decisions, and `--since DATE` (inclusive) and `--about REF` filter
 it. Its `--json` list is `decisions`.
-Text listings (`check`, `lint`, `list`, `refs`, `status --decisions`, `show --items`) stop at 50 rows and
-end with `… and N more (--limit N or --all)`; pass `--limit N` or `--all`. `--json` is complete unless
-`--limit` is given, then `total` sits beside the cut list.
-`wk agenda [--since DATE]` is what needs a judge, grouped by record: every `[open]` item with its
-recommendation, every Markdown record at `proposed`, and agent decisions since DATE (default 7 days).
-Run it instead of collecting these by hand; `--json` for programs.
+Text listings (`list`, `refs`, `status --decisions`, `show --items`) stop at 50 rows and end with
+`… and N more (--limit N or --all)`; pass `--limit N` or `--all`. `agenda` counts records, not
+items. `check` and `lint` group findings by code: a `CODE (count)` line, 5 rows of it (`--limit N`
+sets the 5), then `… and N more`, and a last line naming the flags when a code was cut. `--json`
+is complete unless `--limit` is given, then `total` sits beside the cut list.
+`wk agenda` is what waits on the user, one line per record: its `[open]` items and whether it is
+`proposed`. Agent decisions show only with `--decisions` (dated since `--since DATE`, default 7
+days); the totals line counts the ones left out. `@ID` or a path (`wk agenda @proposal.rules`,
+`wk agenda wiki/tasks`) keeps those records and prints their items, each as its bold lead sentence
+and recommendation; `--open`, `--proposed` and `--decisions` keep one kind of entry; `--full` adds
+each item's text; `--limit N` and `--all` count records. A Task comment is `@task.E.T1`, a phase
+comment `@phase.E.P1`, an Epic note `@epic.E`. Run it instead of collecting these by hand;
+`--json` for programs.
 `wk brief @task.EPIC.T1` prints what a lead needs for one Task, in order: the Task as `show`
 prints it; its phase card; every Spec or Plan item it links, in full; the Epic's `## Constraints`
 bullets whose scope (after the last `;` in the bullet's final parenthesis: `whole run`, `P4`,
@@ -105,7 +112,9 @@ wk refs --orphans               # objects nothing links to; a report only
 
 Every `.md` file under `wiki/` is read: its links resolve as in any record, and a file with
 frontmatter is a Markdown record with a kind, a name and a status, linked as `@<kind>.<name>`.
-Kinds and their status lists are declared in `wiki/config.json`. Decisions, deferrals and questions
+Its `description` is one line saying what it decides or asks; every proposal has one, written when
+it is created. `wk list`, `wk show` and `wk agenda` print it in place of the title. Kinds and
+their status lists are declared in `wiki/config.json`. Decisions, deferrals and questions
 are inline tags such as `[decided: user 2026-11-20]`. skill:policy-records says what they mean;
 [the syntax starter](syntax.md) shows them.
 
@@ -116,7 +125,8 @@ wk show @proposal.rules#two-rule-kinds # one item: its tag, text, history and ba
 wk list proposal --status accepted --since 2026-11-15
 wk list question --open
 wk list defer
-wk edit @proposal.rules --status merged --into @plan.Rules
+wk edit @proposal.rules --status merged --by user --into @plan.Rules   # in the commit that merges it
+wk edit @proposal.rules --set description="Retries idempotent calls only; asks for the cap."
 wk edit @spec.Old --status superseded --into @proposal.spec-handover   # Plan, Task or Spec: writes superseded_by
 wk show @plan.Road --items             # tagged items in a Plan, Epic, phase, Task or Spec prose field
 wk edit @task.Road.T1#retry --tag decided --by user   # the same --tag, on an item inside that record
@@ -144,7 +154,9 @@ wk migrate docs --kind proposal --dry-run wiki/proposals  # convert older Markdo
   @proposal.rules#names --type blocked-by` (`unlink` removes it). It is not ready while the
   item is `open` and is ready once `answered`, `decided`, `accepted`, `rejected` or `dropped`.
 - `wk lint` reads across records: `STATUS_DRIFT` (a `proposed` record a Task, Plan or Spec says was
-  built, merged or accepted, or another record supersedes), `QUESTION_MAYBE_ANSWERED` (an `[open]`
+  built, merged or accepted, or another record supersedes), `STATUS_ITEMS_MISMATCH` (every tagged
+  item accepted or decided while the record is `proposed`), `RECORD_DESCRIPTION_MISSING` (info: a
+  proposal with no `description`), `QUESTION_MAYBE_ANSWERED` (an `[open]`
   item a newer record links by slug) and seams. A record lists `- **Offers** \`Name\`: ...` and
   `- **Needs** \`Name\` from @kind.name: ...`; `SEAM_UNMATCHED` is a Needs with no matching Offers,
   `SEAM_UNUSED` (info) an Offers nothing needs.

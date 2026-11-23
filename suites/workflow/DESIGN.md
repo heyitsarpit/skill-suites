@@ -225,4 +225,3 @@ From the proposal `wiki/proposals/2026-11-20-wiki-records.md` in the spec-lang r
 - Does every skill work when read alone, with only its declared `applies`?
 - Does every playbook state its endpoint and the records it reads and writes?
 - Did a trial in both harnesses confirm changed behavior?
-- Do lines stay within 100 characters, except tables?

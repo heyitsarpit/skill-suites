@@ -32,6 +32,10 @@ the evidence stops. Never let a plan, a design, or a passing proxy stand in for 
   that part. One successful case proves only that case. Do not weaken the agreed requirement to fit
   the evidence.
 - **Keep every gap visible.** Failed, blocked, skipped, pending, and unrun checks stay open.
+- **A claim of absence needs a mechanical check.** "No caller of X", "none left" and "never" are
+  shown by a search over the whole scope (a grep, a lint rule), not by reading what you
+  changed. Put the command in the close gates and report it with its hit count.
+  Related: skill:principle-design-for-verification (design the check before the claim).
 
 - **Separate facts from hypotheses.** Label predictions, inferences, and unmeasured estimates as
   such. Missing evidence limits the claim; do not replace it with a guessed explanation.

@@ -103,7 +103,7 @@ You may link other skills of your choosing and edit them; add `--skill NAME` for
      is built from and checked against.
 
    How to use it:
-   - Start with `wk status` and `wk next`. `wk show @id` reads any record.
+   - Start with `wk status`, `wk agenda` and `wk next`. `wk show @id` reads any record.
    - Treat the records as the source of truth over chat history: when they disagree, follow the
      record and say so.
    - Write down what you decide as you go: a decision or result goes in a note or comment on its

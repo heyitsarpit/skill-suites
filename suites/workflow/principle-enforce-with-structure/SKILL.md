@@ -56,6 +56,8 @@ automatically.
 
 Do not stop at acknowledging a correction, or at recording it without routing it to its owner, and
 do not repair one instance while a demonstrated recurring pattern goes unexplained.
+To trace a mistake to its class and remove the whole class, see
+skill:principle-fix-root-causes#design-for-the-family.
 This principle prevents future mistakes; rerunnable tooling for the current job is a separate need.
 
 To find and fix the mistakes agents keep repeating in a repository, follow
