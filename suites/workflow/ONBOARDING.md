@@ -160,8 +160,9 @@ These shape how every skill works. You rarely call them directly.
   `policy-delegation`, `policy-code-composition`, `policy-module-composition`, `policy-code-correctness`,
   `policy-records`, `policy-writing`.
 - `policy-verification` says how to choose, build, prove and maintain verification suites.
-- `policy-delegation` picks models by harness: Opus and Haiku on Claude Code, Sol and Luna on
-  Codex. Override them in your request or in an Epic's `instructions`.
+- `policy-delegation` picks models by harness: Opus 5.5 and Haiku on Claude Code, Gemini 4 Neon and
+  Gemini 4 Hydrogen on Antigravity, Sol and Luna on Codex. Override them in your request or in an
+  Epic's `instructions`.
 
 ## When something is missing
 

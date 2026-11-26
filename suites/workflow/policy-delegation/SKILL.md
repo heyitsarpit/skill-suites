@@ -14,7 +14,7 @@ metadata:
 
 Do bounded work yourself when you can. Delegate when work benefits from parallel slices, an
 independent check, or a capability you lack. A role label is not an agent: start a real one with
-the agent harness's tools (the tool that runs agents, such as Claude Code or Codex).
+the agent harness's tools (the tool that runs agents, such as Claude Code, Antigravity or Codex).
 
 A **lead** does the work that needs judgment. A **sidecar** does one bounded slice for the lead
 that started it. The tier sets the model; the role sets what an agent may do:
@@ -29,10 +29,11 @@ that started it. The tier sets the model; the role sets what an agent may do:
 
 ## Models
 
-| Agent harness | Lead (strongest model) | Sidecar (cheapest model) |
-|---------------|------------------------|--------------------------|
-| Claude Code   | Opus                   | Haiku                    |
-| Codex         | Sol                    | Luna                     |
+| Agent harness | Lead (build / review)  | Lead (requirements / audit) | Small fix re-review    | Review sidecar    | Sweep sidecar     | Harness notes                                                                                                                                                                     |
+|---------------|------------------------|-----------------------------|------------------------|-------------------|-------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Claude Code   | Opus 5.5 (medium)      | Opus 5.5 (high)             | Opus 5.5 (low)         | Haiku (high)      | Haiku (medium)    | Pass `effort` on every agent                                                                                                                                                      |
+| Antigravity   | Gemini 4 Neon (Medium) | Gemini 4 Neon (High)        | Gemini 4 Neon (Medium) | Gemini 4 Hydrogen | Gemini 4 Hydrogen | `invoke_subagent`: `pro` for leads (`EnableSubagentTools: true`), `flash` for review sidecars, `flash_lite` for sweeps (no per-call effort); `/swarm`: pin exact model and effort |
+| Codex         | Sol (medium)           | Sol (high)                  | Sol (low)              | Luna (high)       | Luna (medium)     | `fork_turns: none`; pass reasoning effort on every agent                                                                                                                          |
 
 Whoever delegates detects its agent harness and tells the user which pair it chose. Which wins,
 in order: the user's explicit choice (in the request, or in an Epic's `instructions`); then the
@@ -45,14 +46,14 @@ The building lead writes every line it commits. Sidecars never write committed c
 model picks patterns the lead then has to find and undo, and accepting a diff does not make it the
 pattern wanted. Sidecars save the lead's time on evidence, reading and checking instead.
 
-| Role                       | Does                                                                                                                                                                                | Never                                                | Reports to                        |
-|----------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|-----------------------------------|
-| Building lead              | Plans the iteration, cuts bounded tasks, writes every committed line, re-runs every check itself, logs each sidecar result as accepted, changed or rejected with why, alone commits | Accepts a result on a sidecar's word                 | Whoever started it, in one report |
-| Runner sidecar             | Gates, searches, traces, timings; returns the failing lines with evidence                                                                                                           | Fixes anything                                       | Its lead                          |
-| Reviewer sidecar           | One diff against one rule, returning findings with file:line evidence; one on every change to a check, a test harness or a core runtime                                             | Gives a verdict or edits what it reviews             | Its lead                          |
-| Locator sidecar            | For each rule or Invariant, the prior code, old tests and old mutants that bear on it, as file:line lists                                                                           | Edits anything                                       | Its lead                          |
-| Expectation sidecar        | Expected results for named cases, drafted from the Spec as prose, each citing its rule, before the code exists                                                                     | Reads the code under test or runs it                 | Its lead                          |
-| Adversary sidecar          | A wrong runtime or mutant written from the Spec alone, in scratch, to test whether a check catches it                                                                               | Sees the check it attacks, or commits; a kept mutant is rewritten by the lead | Its lead |
+| Role                | Does                                                                                                                                                                                | Never                                                                         | Reports to                        |
+|---------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------|-----------------------------------|
+| Building lead       | Plans the iteration, cuts bounded tasks, writes every committed line, re-runs every check itself, logs each sidecar result as accepted, changed or rejected with why, alone commits | Accepts a result on a sidecar's word                                          | Whoever started it, in one report |
+| Runner sidecar      | Gates, searches, traces, timings; returns the failing lines with evidence                                                                                                           | Fixes anything                                                                | Its lead                          |
+| Reviewer sidecar    | One diff against one rule, returning findings with file:line evidence; one on every change to a check, a test harness or a core runtime                                             | Gives a verdict or edits what it reviews                                      | Its lead                          |
+| Locator sidecar     | For each rule or Invariant, the prior code, old tests and old mutants that bear on it, as file:line lists                                                                           | Edits anything                                                                | Its lead                          |
+| Expectation sidecar | Expected results for named cases, drafted from the Spec as prose, each citing its rule, before the code exists                                                                      | Reads the code under test or runs it                                          | Its lead                          |
+| Adversary sidecar   | A wrong runtime or mutant written from the Spec alone, in scratch, to test whether a check catches it                                                                               | Sees the check it attacks, or commits; a kept mutant is rewritten by the lead | Its lead                          |
 
 ## Reviews
 
@@ -69,11 +70,13 @@ rejected and why.
 
 ## Every delegation
 
-- **Sidecars run at high effort,** up to 4 at once per lead.
+- **Up to 4 sidecars at once per lead,** using the model and effort from [Models](#models).
 - **Sidecars report only to their lead,** so their raw findings stay out of the delegator's context.
 - **Briefs stand alone.** Every agent starts with fresh context (in Codex, `fork_turns: none`: the
-  new agent gets none of the parent's conversation) and a brief by [Briefs](#briefs), with the
-  installed `SKILL.md` paths it needs and their `metadata.applies`, resolved by the delegator.
+  new agent gets none of the parent's conversation; in Antigravity, `invoke_subagent` starts fresh
+  and leads need `EnableSubagentTools: true` to run sidecars) and a brief by [Briefs](#briefs),
+  with the installed `SKILL.md` paths it needs and their `metadata.applies`, resolved by the
+  delegator.
 - **Write scopes never overlap:** one owner per file, branch, runtime or Git operation; separate
   checkouts or disjoint paths for parallel writers, each committing with `git commit -- <paths>`
   (a plain `git commit` takes every staged path); a required independent check never by the
@@ -119,7 +122,8 @@ owning Task's comments or an Epic note.
 - **Fresh eyes per stage.** The lead that writes a Task's requirements stops after their fix
   round; a fresh building lead takes the build and every later fix round. A fix round's review
   goes back, by message, to the lead that wrote the verdict, so it re-runs its own probes; a
-  fresh reviewer starts only when that lead is gone or out of context.
+  fresh reviewer starts only when that lead is gone or out of context, or for the re-review of a
+  small fix round (skill:build-a-loop R30).
 - **In a shared checkout, commit only your own paths:** `git commit -- <paths>`. A plain
   `git commit` takes every staged path, other agents' work included. Never stash.
 

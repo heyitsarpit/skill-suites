@@ -124,8 +124,9 @@ You may link other skills of your choosing and edit them; add `--skill NAME` for
    Commits, PRs, merges, and deploys happen only when you ask.
 
 Agents read the lint, format and test commands from your project's own instruction files and
-package files, and use the harness pair of models (Opus and Haiku in Claude Code, Sol and Luna in
-Codex) unless you override them in a request or in an Epic's `instructions`.
+package files, and use the harness pair of models (Opus 5.5 and Haiku in Claude Code, Gemini 4 Neon
+and Gemini 4 Hydrogen in Antigravity, Sol and Luna in Codex) unless you override them in a request
+or in an Epic's `instructions`.
 
 ## Working principles
 

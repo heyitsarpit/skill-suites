@@ -69,6 +69,9 @@ need several suites.
   does not remove them.
 - **One rerun command:** anyone can rerun the suite from a clean checkout with one command, with
   its setup stated.
+- **Run what the change affects at mid-work checkpoints:** the checks (lint, types, format) and
+  the tests the change affects. The full suite runs before the final checkpoint and at the close.
+  Running the full suite at every checkpoint was a major slowdown with no gain in rigour.
 
 ## Prove
 

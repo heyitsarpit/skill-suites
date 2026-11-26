@@ -164,10 +164,10 @@ Agents and the run:
   started it, never writing committed code (skill:policy-delegation). The **builder** is the
   building lead at work.
 - **Agent harness and test harness:** an **agent harness** is the tool that runs agents, such as
-  Claude Code or Codex. A **test harness** is the code that runs a test suite. In Codex, Sol and
-  Luna are the strongest and cheapest models.
+  Claude Code, Antigravity or Codex (see skill:policy-delegation#models for each harness's lead and
+  sidecar models). A **test harness** is the code that runs a test suite.
 - **Session cron:** a scheduled prompt that lives only in the agent session, such as Claude Code's
-  session cron, created with the harness's own scheduling tool.
+  session cron or Antigravity's schedule tool, created with the harness's own scheduling tool.
 - **Wake:** a moment the orchestrator acts: an agent finishes, a scheduled check fires, or the user
   returns.
 - **Independent:** done by an agent that did none of the work it checks, in a fresh context.
@@ -189,7 +189,8 @@ Agents and the run:
   allowance across all models, never a shorter window such as a 5-hour limit. The **usage
   reserve** is written as the weekly usage, in percent used, at which the run stops (for example
   "stop at 50 percent weekly"); reaching it stops the run. It is set in the Epic's Limits section,
-  and the user changes it as their planned work changes.
+  and the user changes it as their planned work changes. Where the harness has no readable usage
+  view, the run stops on quota errors or the user's pause.
 - **Cold read:** a fresh agent given only the named files, to prove they stand alone. It is a
   review, not a check.
 - **Root-cause class:** a group of findings with one shared cause (skill:policy-convergence); these

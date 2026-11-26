@@ -148,8 +148,9 @@ wk migrate docs --kind proposal --dry-run wiki/proposals  # convert older Markdo
   unique within the owner); a tag with no lead there is a `TAG_NO_ITEM` lint finding.
   `wk show OWNER --items` lists them and `wk edit OWNER#slug --tag` changes one, touching only its lines.
 - One home per decision: write a decision once, in the tagged item. To log it, `wk log add V3
-  --decision @proposal.rules#retry` writes a pointer from the item's own tag; a note that tags
-  `decided` or `accepted` and links an item that has one is `DUPLICATE_DECISION`.
+  --decision @proposal.rules#retry` writes a pointer from the item's own tag; it needs an item link
+  with its `#slug`, not a bare record. A note that tags `decided` or `accepted` and links an item
+  that has one is `DUPLICATE_DECISION`.
 - A Task may wait on a question: `--set blocked_by=[@proposal.rules#names]`, or `wk link @task.EPIC.T1
   @proposal.rules#names --type blocked-by` (`unlink` removes it). It is not ready while the
   item is `open` and is ready once `answered`, `decided`, `accepted`, `rejected` or `dropped`.
@@ -322,6 +323,16 @@ your assignment lets you change.
 - Use `wk export --output backup.json` for an artifact export.
   Preview import with `wk import --dry-run < backup.json` before applying it.
   Preview cleanup and reference migration with `--dry-run` too.
+
+## Known gaps
+
+- **No command moves a Task between phases.** Move it by editing both phase files by hand, fix the
+  short `@Tn` references the move breaks, then `wk format --write` and `wk check`.
+- **`wk format` can mangle a tag added in the middle of a wrapped paragraph,** for example by
+  wrapping `[decided:` and `user <date>]` onto two lines. Put a tag right after a heading or bold
+  lead term, or read the formatted result.
+- **Keep a deferral's `Reopen if:` whole on one line.** Split across a line wrap, the check does
+  not find it (`TAG_LABEL_MISSING`), or reads only the part before the wrap.
 
 ## What to return
 

@@ -188,9 +188,10 @@ From the accepted proposal `design/to-epic-proposal.md` in the spec-lang reposit
 - **Phases have three classes** (decided by the user, 2026-11-09): verifiable, not readily
   verifiable (split into a verification suite, then the work), and non-verifiable. Small tickets,
   features and performance are kinds of verifiable work.
-- **Models by harness.** Leads and sidecars: Opus and Haiku in Claude Code, Sol and Luna in Codex;
-  the orchestrator detects the harness, tells the user, and writes the pair into the Epic. The
-  pair applies by default; only the user's explicit choice overrides it.
+- **Models by harness.** Leads and sidecars: Opus 5.5 and Haiku in Claude Code, Gemini 4 Neon and
+  Gemini 4 Hydrogen in Antigravity, Sol and Luna in Codex (skill:policy-delegation#models); the
+  orchestrator detects the harness, tells the user, and writes the pair into the Epic. The pair
+  applies by default; only the user's explicit choice overrides it.
 - **No iteration budgets** (decided by the user, 2026-11-10: "giving a round budget is pointless").
   An Epic, a phase and a Task carry no budget of iterations, time or usage. A count guessed
   before the work is understood only stopped healthy runs. The failure limit and convergence
