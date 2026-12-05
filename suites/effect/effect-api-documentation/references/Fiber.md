@@ -21,7 +21,7 @@ Source: [Effect v4 `Fiber` API](https://www.effect.website/docs/v4/api/effect/Fi
 
 `TypeId`, `Variance`, `interruptAs`, `interruptAllAs`
 
-### [Fiber.join](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Fiber.ts:272)
+### [Fiber.join](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Fiber.ts#L272)
 
 Waits for a fiber and propagates its success or failure into the current effect.
 
@@ -32,7 +32,7 @@ const program = Effect.gen(function*() {
 });
 ```
 
-### [Fiber.await](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Fiber.ts:194)
+### [Fiber.await](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Fiber.ts#L194)
 
 Waits for a fiber and returns its outcome as an `Exit` without failing the current effect.
 
@@ -57,7 +57,7 @@ const supervised = Effect.gen(function*() {
 });
 ```
 
-### [Fiber.interrupt](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Fiber.ts:346)
+### [Fiber.interrupt](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Fiber.ts#L346)
 
 Interrupts a fiber and waits for its cleanup to finish.
 
@@ -68,7 +68,7 @@ const program = Effect.gen(function*() {
 });
 ```
 
-### [Fiber.interruptAll](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Fiber.ts:462)
+### [Fiber.interruptAll](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Fiber.ts#L462)
 
 Interrupts an iterable of fibers and waits for all of them to finish cleanup.
 
@@ -95,7 +95,7 @@ const program = Effect.scoped(
 );
 ```
 
-### [Fiber.awaitAll](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Fiber.ts:230)
+### [Fiber.awaitAll](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Fiber.ts#L230)
 
 Collects every fiber outcome as an ordered array of `Exit` values.
 
@@ -106,7 +106,7 @@ const program = Effect.gen(function*() {
 });
 ```
 
-### [Fiber.joinAll](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Fiber.ts:298)
+### [Fiber.joinAll](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Fiber.ts#L298)
 
 Joins all fibers and returns their values, failing if any fiber fails.
 
@@ -117,7 +117,7 @@ const program = Effect.gen(function*() {
 });
 ```
 
-### [Fiber.runIn](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Fiber.ts:629)
+### [Fiber.runIn](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Fiber.ts#L629)
 
 Registers a manually managed fiber with a scope so scope closure interrupts it.
 
@@ -130,7 +130,7 @@ const program = Effect.scoped(
 );
 ```
 
-### [Fiber.getCurrent](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Fiber.ts:605)
+### [Fiber.getCurrent](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Fiber.ts#L605)
 
 Returns the current fiber synchronously when called inside an active runtime fiber.
 
@@ -138,7 +138,7 @@ Returns the current fiber synchronously when called inside an active runtime fib
 const program = Effect.sync(() => Fiber.getCurrent()?.id);
 ```
 
-### [Fiber.isFiber](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Fiber.ts:571)
+### [Fiber.isFiber](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Fiber.ts#L571)
 
 Checks whether an unknown value carries the runtime fiber marker.
 
@@ -147,7 +147,7 @@ const value: unknown = Effect.runFork(Effect.succeed(1));
 const isRuntimeFiber = Fiber.isFiber(value);
 ```
 
-### [Fiber](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Fiber.ts:70)
+### [Fiber](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Fiber.ts#L70)
 
 `Fiber<A, E>` is a handle for running effect work that can be joined, observed, or interrupted.
 

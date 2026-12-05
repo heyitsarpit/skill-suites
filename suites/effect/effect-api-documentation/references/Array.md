@@ -53,7 +53,7 @@ const ids: Array.NonEmptyReadonlyArray<string> = ["a", "b"]
 const first: string = ids[0]
 ```
 
-### [Array.NonEmptyReadonlyArray](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Array.ts:84)
+### [Array.NonEmptyReadonlyArray](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Array.ts#L84)
 
 Represents a readonly array with at least one element. Use it when callers may safely access the first element without an empty case.
 
@@ -64,7 +64,7 @@ const ids: Array.NonEmptyReadonlyArray<string> = ["a", "b"]
 const first: string = ids[0]
 ```
 
-### [Array.NonEmptyArray](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Array.ts:115)
+### [Array.NonEmptyArray](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Array.ts#L115)
 
 Represents a mutable array with at least one element. Use it when a construction or transform guarantees non-emptiness and mutation is intentional.
 
@@ -75,7 +75,7 @@ const values: Array.NonEmptyArray<number> = [1]
 values.push(2)
 ```
 
-### [Array.ReadonlyArray.Infer](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Array.ts:3371)
+### [Array.ReadonlyArray.Infer](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Array.ts#L3371)
 
 Infers the element type from an array or other iterable type.
 
@@ -85,7 +85,7 @@ import type { Array } from "effect"
 type Element = Array.ReadonlyArray.Infer<readonly [string, number]> // string | number
 ```
 
-### [Array.ReadonlyArray.With](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Array.ts:3390)
+### [Array.ReadonlyArray.With](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Array.ts#L3390)
 
 Builds an output array type while preserving whether the input was non-empty.
 
@@ -95,7 +95,7 @@ import type { Array } from "effect"
 type Result = Array.ReadonlyArray.With<readonly [number], string> // NonEmptyArray<string>
 ```
 
-### [Array.ReadonlyArray.OrNonEmpty](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Array.ts:3412)
+### [Array.ReadonlyArray.OrNonEmpty](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Array.ts#L3412)
 
 Produces a non-empty result type when either input collection is known to be non-empty.
 
@@ -106,7 +106,7 @@ type Result = Array.ReadonlyArray.OrNonEmpty<readonly [number], string[], string
 // NonEmptyArray<string>
 ```
 
-### [Array.ReadonlyArray.AndNonEmpty](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Array.ts:3439)
+### [Array.ReadonlyArray.AndNonEmpty](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Array.ts#L3439)
 
 Produces a non-empty result type only when both input collections are known to be non-empty.
 
@@ -117,7 +117,7 @@ type Result = Array.ReadonlyArray.AndNonEmpty<readonly [number], readonly [boole
 // NonEmptyArray<string>
 ```
 
-### [Array.ReadonlyArray.Flatten](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Array.ts:3463)
+### [Array.ReadonlyArray.Flatten](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Array.ts#L3463)
 
 Computes the element type and non-empty result shape for nested readonly arrays.
 
@@ -127,7 +127,7 @@ import type { Array } from "effect"
 type Result = Array.ReadonlyArray.Flatten<ReadonlyArray<ReadonlyArray<number>>> // Array<number>
 ```
 
-### [Array.ReadonlyArrayTypeLambda](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Array.ts:57)
+### [Array.ReadonlyArrayTypeLambda](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Array.ts#L57)
 
 Provides the higher-kinded type encoding for `ReadonlyArray` when using generic typeclass utilities.
 
@@ -138,7 +138,7 @@ type Strings = HKT.Kind<Array.ReadonlyArrayTypeLambda, never, never, never, stri
 const values: Strings = ["a", "b"]
 ```
 
-### [Array.make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Array.ts:144)
+### [Array.make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Array.ts#L144)
 
 Creates a non-empty array from one or more values while preserving the element union.
 
@@ -148,7 +148,7 @@ import { Array } from "effect"
 const values = Array.make("draft", "published")
 ```
 
-### [Array.range](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Array.ts:241)
+### [Array.range](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Array.ts#L241)
 
 Creates an inclusive non-empty range of integers. When the start exceeds the end, the result contains the start value.
 
@@ -158,7 +158,7 @@ import { Array } from "effect"
 const pages = Array.range(1, 3) // [1, 2, 3]
 ```
 
-### [Array.fromIterable](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Array.ts:304)
+### [Array.fromIterable](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Array.ts#L304)
 
 Converts a `Set`, generator, or other iterable to an array. Existing arrays are returned by reference; use `copy` when a fresh array is required.
 
@@ -175,7 +175,7 @@ const users = Array.map(
 )
 ```
 
-### [Array.fromNullishOr](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Array.ts:4018)
+### [Array.fromNullishOr](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Array.ts#L4018)
 
 Converts one nullable value into zero or one array elements, which is useful when flattening optional results into array pipelines.
 
@@ -185,7 +185,7 @@ import { Array } from "effect"
 const values = Array.fromNullishOr<string | undefined>(undefined) // []
 ```
 
-### [Array.match](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Array.ts:422)
+### [Array.match](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Array.ts#L422)
 
 Branches on whether an array is empty and passes the complete non-empty array to the matching handler.
 
@@ -199,7 +199,7 @@ const describe = Array.match({
 const result = describe(["ready"]) // "first: ready"
 ```
 
-### [Array.matchLeft](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Array.ts:476)
+### [Array.matchLeft](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Array.ts#L476)
 
 Branches on whether an array is empty and splits a non-empty array into its head and remaining tail.
 
@@ -213,7 +213,7 @@ const describe = Array.matchLeft({
 const result = describe(["a", "b"]) // "a + 1 more"
 ```
 
-### [Array.matchRight](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Array.ts:530)
+### [Array.matchRight](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Array.ts#L530)
 
 Branches on whether an array is empty and splits a non-empty array into its initial elements and final element.
 
@@ -227,7 +227,7 @@ const describe = Array.matchRight({
 const result = describe(["a", "b"]) // "1 before b"
 ```
 
-### [Array.isReadonlyArrayNonEmpty](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Array.ts:892)
+### [Array.isReadonlyArrayNonEmpty](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Array.ts#L892)
 
 Narrows a readonly array to `NonEmptyReadonlyArray` after checking its length.
 
@@ -238,7 +238,7 @@ const values: ReadonlyArray<number> = [1, 2]
 if (Array.isReadonlyArrayNonEmpty(values)) console.log(values[0])
 ```
 
-### [Array.get](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Array.ts:951)
+### [Array.get](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Array.ts#L951)
 
 Reads an index safely and returns `Option.none()` instead of throwing for an out-of-bounds index.
 
@@ -252,7 +252,7 @@ const userId = pipe(
 )
 ```
 
-### [Array.head](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Array.ts:1085)
+### [Array.head](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Array.ts#L1085)
 
 Returns the first element as an `Option`, making empty-array handling explicit.
 
@@ -263,7 +263,7 @@ const first = Array.head(["a", "b"])
 console.log(Option.getOrElse(first, () => "missing"))
 ```
 
-### [Array.take](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Array.ts:1296)
+### [Array.take](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Array.ts#L1296)
 
 Keeps the first `n` values from an iterable and returns a new array.
 
@@ -273,7 +273,7 @@ import { Array } from "effect"
 const preview = Array.take([1, 2, 3, 4], 2) // [1, 2]
 ```
 
-### [Array.takeWhile](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Array.ts:1367)
+### [Array.takeWhile](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Array.ts#L1367)
 
 Keeps the leading prefix while a predicate or refinement succeeds.
 
@@ -283,7 +283,7 @@ import { Array } from "effect"
 const prefix = Array.takeWhile([2, 4, 5, 6], (n) => n % 2 === 0) // [2, 4]
 ```
 
-### [Array.findFirst](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Array.ts:1728)
+### [Array.findFirst](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Array.ts#L1728)
 
 Returns the first matching or mapped value as an `Option`, stopping at the first success.
 
@@ -293,7 +293,7 @@ import { Array } from "effect"
 const match = Array.findFirst([1, 3, 4], (n) => n % 2 === 0) // Some(4)
 ```
 
-### [Array.map](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Array.ts:3493)
+### [Array.map](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Array.ts#L3493)
 
 Transforms every element into a new array and passes the element index to the mapper.
 
@@ -303,7 +303,7 @@ import { Array } from "effect"
 const labels = Array.map(["a", "b"], (value, index) => `${index}:${value}`)
 ```
 
-### [Array.flatMap](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Array.ts:3527)
+### [Array.flatMap](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Array.ts#L3527)
 
 Maps each element to an iterable and concatenates the results into one array.
 
@@ -313,7 +313,7 @@ import { Array } from "effect"
 const expanded = Array.flatMap([1, 2], (n) => Array.range(1, n))
 ```
 
-### [Array.filterMap](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Array.ts:3710)
+### [Array.filterMap](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Array.ts#L3710)
 
 Maps with a `Result` and keeps only successful values, combining filtering and transformation in one pass.
 
@@ -323,7 +323,7 @@ import { Array, Result } from "effect"
 const even = Array.filterMap([1, 2, 3], (n) => n % 2 === 0 ? Result.succeed(n * 10) : Result.failVoid)
 ```
 
-### [Array.filter](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Array.ts:3752)
+### [Array.filter](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Array.ts#L3752)
 
 Keeps elements satisfying a predicate or refinement and returns a new array.
 
@@ -333,7 +333,7 @@ import { Array } from "effect"
 const positive = Array.filter([-1, 2, -3, 4], (n) => n > 0) // [2, 4]
 ```
 
-### [Array.partition](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Array.ts:3801)
+### [Array.partition](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Array.ts#L3801)
 
 Runs a `Result`-returning classifier and keeps failures and successes separately.
 
@@ -346,7 +346,7 @@ const [invalid, valid] = Array.partition(["18", "unknown", "21"], (input) => {
 })
 ```
 
-### [Array.zipWith](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Array.ts:2240)
+### [Array.zipWith](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Array.ts#L2240)
 
 Combines corresponding elements from two iterables, stopping at the shorter input.
 
@@ -356,7 +356,7 @@ import { Array } from "effect"
 const totals = Array.zipWith([10, 20], [2, 3], (price, count) => price * count)
 ```
 
-### [Array.reduce](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Array.ts:3893)
+### [Array.reduce](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Array.ts#L3893)
 
 Folds an iterable from left to right into one accumulated value.
 

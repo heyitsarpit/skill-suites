@@ -17,7 +17,7 @@ Source: installed declarations and JavaScript in `@effect/platform-node@4.1.4` (
 
 `NodeChildProcessSpawner`, `NodeFileSystem`, `NodePath`, `NodeStdio`, `NodeTerminal`, `NodeRuntime.runMain`
 
-### [NodeServices.layer](/Users/arpit/Developer/flow-state/node_modules/@effect/platform-node/dist/NodeServices.d.ts:35)
+### [NodeServices.layer](https://unpkg.com/@effect/platform-node@4.1.4/dist/NodeServices.d.ts#L35)
 
 Provides the default Node implementation of every service in `NodeServices`. Use it as `Effect.provide(NodeServices.layer)` on a program's top-level effect.
 
@@ -47,7 +47,7 @@ const main = Effect.gen(function*() {
 NodeRuntime.runMain(main)
 ```
 
-### [NodeServices.NodeServices](/Users/arpit/Developer/flow-state/node_modules/@effect/platform-node/dist/NodeServices.d.ts:26)
+### [NodeServices.NodeServices](https://unpkg.com/@effect/platform-node@4.1.4/dist/NodeServices.d.ts#L26)
 
 The union of the five services `layer` provides. Use it to type code that needs the Node platform without naming each service.
 

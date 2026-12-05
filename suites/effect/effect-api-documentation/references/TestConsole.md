@@ -18,7 +18,7 @@ Source: [Effect v4 `TestConsole` API](https://www.effect.website/docs/v4/api/eff
 
 `TestConsole`
 
-### [TestConsole.layer](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/testing/TestConsole.ts:289)
+### [TestConsole.layer](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/testing/TestConsole.ts#L289)
 
 Provides an in-memory console implementation so tests can assert on Effect console calls.
 
@@ -32,7 +32,7 @@ const program = Effect.gen(function*() {
 }).pipe(Effect.provide(TestConsole.layer))
 ```
 
-### [TestConsole.logLines](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/testing/TestConsole.ts:328)
+### [TestConsole.logLines](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/testing/TestConsole.ts#L328)
 
 Reads the arguments captured by `Console.log` in the provided test console.
 
@@ -46,7 +46,7 @@ const logs = Effect.gen(function*() {
 }).pipe(Effect.provide(TestConsole.layer))
 ```
 
-### [TestConsole.errorLines](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/testing/TestConsole.ts:367)
+### [TestConsole.errorLines](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/testing/TestConsole.ts#L367)
 
 Reads the arguments captured by `Console.error` in the provided test console.
 
@@ -60,7 +60,7 @@ const errors = Effect.gen(function*() {
 }).pipe(Effect.provide(TestConsole.layer))
 ```
 
-### [TestConsole.testConsoleWith](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/testing/TestConsole.ts:253)
+### [TestConsole.testConsoleWith](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/testing/TestConsole.ts#L253)
 
 Accesses the provided test console when a test needs its service-specific capture state.
 
@@ -73,7 +73,7 @@ const program = TestConsole.testConsoleWith((console) =>
 ).pipe(Effect.provide(TestConsole.layer))
 ```
 
-### [TestConsole.make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/testing/TestConsole.ts:178)
+### [TestConsole.make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/testing/TestConsole.ts#L178)
 
 Constructs an effect that yields an in-memory `TestConsole` value. Run it when
 custom test-layer composition needs the service implementation directly.
@@ -85,7 +85,7 @@ import { TestConsole } from "effect/testing"
 const testConsole = Effect.runSync(TestConsole.make)
 ```
 
-### [TestConsole.Entry](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/testing/TestConsole.ts:140)
+### [TestConsole.Entry](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/testing/TestConsole.ts#L140)
 
 Describes one captured console invocation by method name and parameters.
 
@@ -98,7 +98,7 @@ const entry: TestConsole.Entry = {
 }
 ```
 
-### [TestConsole.Method](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/testing/TestConsole.ts:113)
+### [TestConsole.Method](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/testing/TestConsole.ts#L113)
 
 Provides the union of console method names accepted by captured entries.
 

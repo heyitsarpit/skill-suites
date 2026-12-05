@@ -20,7 +20,7 @@ Source: [Effect v4 `Types` API](https://www.effect.website/docs/v4/api/effect/Ty
 
 `TupleOf`, `TupleOfAtLeast`, `EqualsWith`, `Has`, `MergeLeft`, `Mutable`, `DeepMutable`, `Invariant`, `Covariant`, `Contravariant`, `VoidIfEmpty`, `NotFunction`, `NoExcessProperties`, `unassigned`, `unhandled`, `IsUnion`, `ReasonOf`, `ReasonTags`, `ExtractReason`, `NarrowReason`, `OmitReason`, `ExcludeReason`, `RequiredKeys`
 
-### [Types.ExtractTag](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Types.ts:187)
+### [Types.ExtractTag](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Types.ts#L187)
 
 Selects one member of a tagged union by its `_tag`, keeping its payload type.
 
@@ -31,7 +31,7 @@ type Error = { _tag: "NotFound"; id: string } | { _tag: "Timeout"; ms: number }
 type Timeout = Types.ExtractTag<Error, "Timeout">
 ```
 
-### [Types.ExcludeTag](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Types.ts:154)
+### [Types.ExcludeTag](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Types.ts#L154)
 
 Removes one tagged variant from an error or state union.
 
@@ -42,7 +42,7 @@ type Error = { _tag: "NotFound" } | { _tag: "Timeout" }
 type WithoutTimeout = Types.ExcludeTag<Error, "Timeout">
 ```
 
-### [Types.Tags](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Types.ts:120)
+### [Types.Tags](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Types.ts#L120)
 
 Extracts the string-literal tag union used to constrain matching and recovery APIs.
 
@@ -53,7 +53,7 @@ type Error = { _tag: "NotFound" } | { _tag: "Timeout" }
 type ErrorTag = Types.Tags<Error>
 ```
 
-### [Types.MergeRight](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Types.ts:405)
+### [Types.MergeRight](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Types.ts#L405)
 
 Merges object types with the second type winning on overlapping keys.
 
@@ -63,7 +63,7 @@ import type { Types } from "effect"
 type Config = Types.MergeRight<{ port: number; host: string }, { port: 8080 }>
 ```
 
-### [Types.Simplify](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Types.ts:250)
+### [Types.Simplify](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Types.ts#L250)
 
 Flattens an intersection for readable editor output without changing its meaning.
 
@@ -73,7 +73,7 @@ import type { Types } from "effect"
 type Readable = Types.Simplify<{ id: string } & { active: boolean }>
 ```
 
-### [Types.NoInfer](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Types.ts:544)
+### [Types.NoInfer](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Types.ts#L544)
 
 Prevents a callback or fallback parameter from widening the type inferred from the primary value.
 
@@ -84,7 +84,7 @@ declare const withDefault: <A>(value: A, fallback: Types.NoInfer<A>) => A
 const value = withDefault<"draft" | "published">("draft", "published")
 ```
 
-### [Types.UnionToIntersection](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Types.ts:219)
+### [Types.UnionToIntersection](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Types.ts#L219)
 
 Combines a union of object capabilities into one type when composing descriptors or service fragments.
 
@@ -95,7 +95,7 @@ type Capability = { read: true } | { write: true }
 type AllCapabilities = Types.UnionToIntersection<Capability>
 ```
 
-### [Types.Concurrency](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Types.ts:440)
+### [Types.Concurrency](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Types.ts#L440)
 
 Names the supported concurrency options shared by Effect combinators.
 
@@ -106,7 +106,7 @@ const limit: Types.Concurrency = 8
 const inherited: Types.Concurrency = "inherit"
 ```
 
-### [Types.Equals](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Types.ts:282)
+### [Types.Equals](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Types.ts#L282)
 
 Produces a type-level boolean for exact equality checks in type tests and generic constraints.
 

@@ -22,7 +22,7 @@ Source: [Effect v4 `HttpApiBuilder` API](https://www.effect.website/docs/v4/api/
 
 `HttpApiBuilder.HandlerRuntime`, `HttpApiBuilder.Handlers.FromGroup`, `HttpApiBuilder.Handlers.ValidateReturn`, `HttpApiBuilder.Handlers.Error`, `HttpApiBuilder.Handlers.Context`, `HttpApiBuilder.handlerToRoute`
 
-### [HttpApiBuilder.group](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/httpapi/HttpApiBuilder.ts:121)
+### [HttpApiBuilder.group](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/httpapi/HttpApiBuilder.ts#L121)
 
 Creates a layer implementing every endpoint in one API group. The handler builder is checked so unhandled endpoints remain visible at compile time.
 
@@ -39,7 +39,7 @@ const health = HttpApiBuilder.group(api, "health", (handlers) =>
 )
 ```
 
-### [HttpApiBuilder.layer](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/httpapi/HttpApiBuilder.ts:64)
+### [HttpApiBuilder.layer](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/httpapi/HttpApiBuilder.ts#L64)
 
 Registers all group layers for an API with an `HttpRouter`; `openapiPath` optionally exposes the generated OpenAPI document.
 
@@ -51,7 +51,7 @@ const routes = HttpApiBuilder.layer(api, { openapiPath: "/openapi.json" }).pipe(
 )
 ```
 
-### [HttpApiBuilder.Handlers](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/httpapi/HttpApiBuilder.ts:261)
+### [HttpApiBuilder.Handlers](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/httpapi/HttpApiBuilder.ts#L261)
 
 `Handlers` is the mutable-looking, type-tracked collection used while implementing one group; its type records which endpoint identifiers are already handled.
 
@@ -61,7 +61,7 @@ import type { HttpApiBuilder } from "effect/unstable/httpapi"
 declare const handlers: HttpApiBuilder.Handlers<never>
 ```
 
-### [HttpApiBuilder.Handlers.handle](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/httpapi/HttpApiBuilder.ts:277)
+### [HttpApiBuilder.Handlers.handle](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/httpapi/HttpApiBuilder.ts#L277)
 
 Adds one decoded endpoint implementation and prevents handling the same identifier twice.
 
@@ -69,7 +69,7 @@ Adds one decoded endpoint implementation and prevents handling the same identifi
 const implemented = handlers.handle("check", () => Effect.succeed(HttpServerResponse.text("ok")))
 ```
 
-### [HttpApiBuilder.Handlers.handleAll](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/httpapi/HttpApiBuilder.ts:297)
+### [HttpApiBuilder.Handlers.handleAll](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/httpapi/HttpApiBuilder.ts#L297)
 
 Registers several endpoint handlers at once while checking the supplied keys against the group contract.
 
@@ -79,7 +79,7 @@ const implemented = handlers.handleAll({
 })
 ```
 
-### [HttpApiBuilder.Handlers.handleRaw](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/httpapi/HttpApiBuilder.ts:311)
+### [HttpApiBuilder.Handlers.handleRaw](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/httpapi/HttpApiBuilder.ts#L311)
 
 Implements an endpoint without automatic payload decoding, exposing the raw request for custom parsing.
 
@@ -89,7 +89,7 @@ const raw = handlers.handleRaw("check", ({ request }) =>
 )
 ```
 
-### [HttpApiBuilder.endpoint](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/httpapi/HttpApiBuilder.ts:436)
+### [HttpApiBuilder.endpoint](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/httpapi/HttpApiBuilder.ts#L436)
 
 Builds the server effect for one endpoint when a group-wide handler collection is unnecessary.
 
@@ -99,7 +99,7 @@ const check = HttpApiBuilder.endpoint(api, "health", "check", () =>
 )
 ```
 
-### [HttpApiBuilder.securityDecode](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/httpapi/HttpApiBuilder.ts:476)
+### [HttpApiBuilder.securityDecode](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/httpapi/HttpApiBuilder.ts#L476)
 
 Decodes bearer, API-key, or basic credentials from the current request into the security scheme's typed value.
 
@@ -110,7 +110,7 @@ declare const security: HttpApiSecurity.HttpApiSecurity
 const credentials = HttpApiBuilder.securityDecode(security)
 ```
 
-### [HttpApiBuilder.securitySetCookie](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/httpapi/HttpApiBuilder.ts:542)
+### [HttpApiBuilder.securitySetCookie](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/httpapi/HttpApiBuilder.ts#L542)
 
 Registers a pre-response handler that writes an API-key cookie, defaulting it to secure and HTTP-only behavior.
 

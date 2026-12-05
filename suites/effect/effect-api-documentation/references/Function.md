@@ -34,7 +34,7 @@ The package root re-exports `pipe`, `flow`, `identity`, `absurd`, `cast`, and `h
 
 ## Type-level APIs
 
-### [Function.FunctionTypeLambda](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Function.ts:35)
+### [Function.FunctionTypeLambda](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Function.ts#L35)
 
 `FunctionTypeLambda` represents ordinary function types in Effect's higher-kinded type operations.
 
@@ -45,7 +45,7 @@ type StringToNumber = HKT.Kind<Function.FunctionTypeLambda, string, never, never
 const length: StringToNumber = (value) => value.length
 ```
 
-### [Function.LazyArg](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Function.ts:204)
+### [Function.LazyArg](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Function.ts#L204)
 
 `LazyArg<A>` is a zero-argument function that produces an `A` when invoked.
 
@@ -55,7 +55,7 @@ import type { Function } from "effect"
 const loadMode: Function.LazyArg<"safe" | "fast"> = () => "safe"
 ```
 
-### [Function.FunctionN](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Function.ts:227)
+### [Function.FunctionN](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Function.ts#L227)
 
 `FunctionN<Args, Result>` describes a function whose parameters are represented by a tuple type.
 
@@ -67,7 +67,7 @@ const add: Function.FunctionN<readonly [number, number], number> = (a, b) => a +
 
 ## Root exports and function utilities
 
-### [root `pipe` / `Function.pipe`](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Function.ts:677)
+### [root `pipe` / `Function.pipe`](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Function.ts#L677)
 
 `pipe` applies unary functions from left to right and returns the final result. The root name is the usual form; `Function.pipe` is the namespaced form.
 
@@ -89,7 +89,7 @@ const validateSignup = (input: SignupInput) =>
 const result = validateSignup({ email: " Alice@Example.COM ", age: "21" })
 ```
 
-### [root `flow` / `Function.flow`](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Function.ts:1162)
+### [root `flow` / `Function.flow`](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Function.ts#L1162)
 
 `flow` builds a reusable left-to-right composition. The first function may accept multiple arguments; each later function receives the preceding result.
 
@@ -105,7 +105,7 @@ const toCacheKey = flow(
 console.log(toCacheKey(" Users ", 42)) // "cache/users:42"
 ```
 
-### [root `identity` / `Function.identity`](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Function.ts:248)
+### [root `identity` / `Function.identity`](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Function.ts#L248)
 
 `identity` returns its input unchanged while preserving its inferred type.
 
@@ -116,7 +116,7 @@ const value = identity({ id: "u1" as const })
 console.log(value.id) // u1
 ```
 
-### [root `absurd` / `Function.absurd`](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Function.ts:518)
+### [root `absurd` / `Function.absurd`](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Function.ts#L518)
 
 `absurd` handles an impossible `never` branch and returns the requested type. If it is called at runtime, it throws because the branch was not actually impossible.
 
@@ -133,7 +133,7 @@ const label = (state: State): string => {
 }
 ```
 
-### [root `cast` / `Function.cast`](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Function.ts:299)
+### [root `cast` / `Function.cast`](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Function.ts#L299)
 
 `cast` changes only the static type and returns the same runtime value. It does not validate or convert the value.
 
@@ -144,7 +144,7 @@ type UserId = string & { readonly UserId: unique symbol }
 const id = cast<string, UserId>("u1")
 ```
 
-### [root `hole` / `Function.hole`](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Function.ts:1356)
+### [root `hole` / `Function.hole`](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Function.ts#L1356)
 
 `hole` supplies a typed development placeholder. Evaluating the placeholder throws, so it should not remain in shipped code.
 
@@ -155,7 +155,7 @@ const buildName = (): string => hole<string>()
 // Calling buildName() throws because the placeholder is evaluated.
 ```
 
-### [Function.dual](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Function.ts:102)
+### [Function.dual](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Function.ts#L102)
 
 `dual` exposes one implementation in data-first and data-last forms. Pass the data-first arity, or pass a predicate when arity is ambiguous.
 
@@ -170,7 +170,7 @@ const add = Function.dual<
 console.log(add(2, 3), pipe(2, add(3))) // 5 5
 ```
 
-### [Function.compose](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Function.ts:486)
+### [Function.compose](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Function.ts#L486)
 
 `compose` combines two unary functions by applying the first and then the second. It also supports the data-last call form supplied by `dual`.
 
@@ -186,7 +186,7 @@ const toUserKey = Function.compose(
 console.log([" Alice ", "BOB"].map(toUserKey)) // ["user:alice", "user:bob"]
 ```
 
-### [Function.apply](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Function.ts:184)
+### [Function.apply](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Function.ts#L184)
 
 `apply(value)` adapts a unary function so that the value is supplied in a pipeline.
 
@@ -197,7 +197,7 @@ const length = pipe((text: string) => text.length, Function.apply("hello"))
 console.log(length) // 5
 ```
 
-### [Function.flip](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Function.ts:454)
+### [Function.flip](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Function.ts#L454)
 
 `flip` reverses the argument groups of a curried function.
 
@@ -208,7 +208,7 @@ const subtract = (a: number) => (b: number) => a - b
 console.log(Function.flip(subtract)(2)(10)) // 8
 ```
 
-### [Function.tupled](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Function.ts:545)
+### [Function.tupled](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Function.ts#L545)
 
 `tupled` adapts a multi-argument function to accept one tuple argument.
 
@@ -219,7 +219,7 @@ const addTupled = Function.tupled((a: number, b: number) => a + b)
 console.log(addTupled([2, 3])) // 5
 ```
 
-### [Function.untupled](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Function.ts:570)
+### [Function.untupled](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Function.ts#L570)
 
 `untupled` adapts a tuple-argument function back to ordinary positional arguments.
 
@@ -230,7 +230,7 @@ const add = Function.untupled((pair: readonly [number, number]) => pair[0] + pai
 console.log(add(2, 3)) // 5
 ```
 
-### [Function.satisfies](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Function.ts:279)
+### [Function.satisfies](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Function.ts#L279)
 
 `satisfies<A>()` checks assignability to `A` while preserving the narrower inferred type of the value.
 
@@ -240,7 +240,7 @@ import { Function } from "effect"
 const status = Function.satisfies<"draft" | "published">()("draft" as const)
 ```
 
-### [Function.constant](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Function.ts:324)
+### [Function.constant](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Function.ts#L324)
 
 `constant(value)` creates a lazy function that returns the same value on every call.
 
@@ -251,7 +251,7 @@ const retries = Function.constant(3)
 console.log(retries()) // 3
 ```
 
-### [Function constant thunks](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Function.ts:345)
+### [Function constant thunks](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Function.ts#L345)
 
 `constTrue`, `constFalse`, `constNull`, `constUndefined`, and `constVoid` are predefined `LazyArg` values for common constants.
 
@@ -261,9 +261,9 @@ import { Function } from "effect"
 console.log(Function.constTrue(), Function.constVoid()) // true undefined
 ```
 
-The declarations are [Function.constTrue](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Function.ts:345), [Function.constFalse](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Function.ts:366), [Function.constNull](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Function.ts:387), [Function.constUndefined](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Function.ts:408), and [Function.constVoid](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Function.ts:430).
+The declarations are [Function.constTrue](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Function.ts#L345), [Function.constFalse](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Function.ts#L366), [Function.constNull](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Function.ts#L387), [Function.constUndefined](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Function.ts#L408), and [Function.constVoid](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Function.ts#L430).
 
-### [Function.memoize](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Function.ts:1405)
+### [Function.memoize](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Function.ts#L1405)
 
 `memoize` caches synchronous results by object identity in a private `WeakMap`. Structurally equal objects do not share entries, and mutating an object does not invalidate its cached result.
 

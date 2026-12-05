@@ -17,7 +17,7 @@ The [official v4 API reference](https://www.effect.website/docs/v4/api/effect/un
 
 None
 
-### [findOneOption](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/sql/SqlSchema.ts:148)
+### [findOneOption](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/sql/SqlSchema.ts#L148)
 
 Builds a function that encodes a request, executes the SQL callback, decodes the first row, and returns `Option.none` when no row exists. Schema encoding and decoding services remain visible in the returned effect requirements.
 
@@ -33,7 +33,7 @@ const findUser = SqlSchema.findOneOption({
 })
 ```
 
-### [findOne](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/sql/SqlSchema.ts:115)
+### [findOne](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/sql/SqlSchema.ts#L115)
 
 Builds a function that decodes the first returned row and fails with `Cause.NoSuchElementError` when the SQL callback returns no rows.
 
@@ -49,7 +49,7 @@ const findUser = SqlSchema.findOne({
 })
 ```
 
-### [findAll](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/sql/SqlSchema.ts:33)
+### [findAll](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/sql/SqlSchema.ts#L33)
 
 Builds a function that decodes every returned row and represents an empty result set as an empty array. The SQL callback receives the request after request-schema encoding.
 
@@ -65,7 +65,7 @@ const findUsers = SqlSchema.findAll({
 })
 ```
 
-### [findNonEmpty](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/sql/SqlSchema.ts:65)
+### [findNonEmpty](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/sql/SqlSchema.ts#L65)
 
 Builds a function like `findAll` but turns an empty result set into `Cause.NoSuchElementError`. Successful results are typed as a non-empty array.
 
@@ -81,7 +81,7 @@ const requireUsers = SqlSchema.findNonEmpty({
 })
 ```
 
-### [void](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/sql/SqlSchema.ts:86)
+### [void](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/sql/SqlSchema.ts#L86)
 
 Builds a function that encodes the request, runs a side-effect-only SQL callback, and discards its result. The export is named `void` even though its implementation is internally named `void_`.
 

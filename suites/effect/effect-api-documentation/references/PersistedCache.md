@@ -14,7 +14,7 @@ The [official v4 API reference](https://www.effect.website/docs/v4/api/effect/un
 
 None
 
-### [make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/persistence/PersistedCache.ts:57)
+### [make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/persistence/PersistedCache.ts#L57)
 
 Creates a cache for a `Persistable` request type. It checks the scoped in-memory cache, then the named persistent store, stores the lookup `Exit` with the configured TTL, and supports separate in-memory capacity and TTL settings.
 
@@ -34,7 +34,7 @@ const cache = PersistedCache.make(
 )
 ```
 
-### [PersistedCache interface](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/persistence/PersistedCache.ts:29)
+### [PersistedCache interface](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/persistence/PersistedCache.ts#L29)
 
 Exposes `get`, `invalidate`, and the underlying in-memory `Cache`. `get` can fail with lookup, persistence, or schema errors; `invalidate` removes both persistent and in-memory entries.
 

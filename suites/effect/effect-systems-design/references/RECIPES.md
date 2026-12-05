@@ -90,9 +90,9 @@ const notified = notify.pipe(Effect.asVoid);
 ```
 
 **Source examples:** Effect v4
-[Effect.ts](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts)
+[Effect.ts](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts)
 and Phoenix
-[captureAndUpload](/Users/arpit/Developer/flow-state/codebases/phoenix/packages/design-capture/src/orchestrate.ts).
+[captureAndUpload](https://github.com/kamp-us/phoenix/blob/5226c492ab537d22619e5279b7bd54a0223c0fb4/packages/design-capture/src/orchestrate.ts).
 
 ## Option and Result
 
@@ -150,10 +150,10 @@ const captured = loadUser.pipe(Effect.result);
 ```
 
 **Source examples:** Effect v4
-[Option.ts](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Option.ts),
-[Result.ts](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Result.ts), and
+[Option.ts](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Option.ts),
+[Result.ts](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Result.ts), and
 Phoenix
-[decodeCaptureManifest](/Users/arpit/Developer/flow-state/codebases/phoenix/packages/fabrika-cli/src/eval/runner.ts).
+[decodeCaptureManifest](https://github.com/kamp-us/phoenix/blob/5226c492ab537d22619e5279b7bd54a0223c0fb4/packages/fabrika-cli/src/eval/runner.ts).
 
 ## Schema boundaries and data modeling
 
@@ -223,9 +223,9 @@ const outcomes = Effect.forEach(inputs, (input) => validateInput(input).pipe(Eff
 ```
 
 **Source examples:** Effect v4
-[Effect.test.ts](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/test/Effect.test.ts)
+[Effect.test.ts](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/test/Effect.test.ts)
 and Phoenix
-[peer.send](/Users/arpit/Developer/flow-state/codebases/phoenix/packages/pipeline-crew-mcp/src/peer/peer.ts).
+[peer.send](https://github.com/kamp-us/phoenix/blob/5226c492ab537d22619e5279b7bd54a0223c0fb4/packages/pipeline-crew-mcp/src/peer/peer.ts).
 
 ## Errors and outcomes
 

@@ -16,7 +16,7 @@ every accepted entry.
 6. [Add in-memory caching](#add-in-memory-caching)
 7. [Treat completion as a boundary contract](#treat-completion-as-a-boundary-contract)
 
-### [Choose a request constructor](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Request.ts:327)
+### [Choose a request constructor](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Request.ts#L327)
 
 Use `Request.tagged` for a generated constructor with a stable `_tag`. Use
 `Request.Class` when a domain class should control construction. Both retain
@@ -39,7 +39,7 @@ class GetAuditEntry extends Request.Class<{ id: string }, string, "not-found"> {
 }
 ```
 
-### [Execute a request through a resolver](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:8457)
+### [Execute a request through a resolver](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L8457)
 
 `Effect.request(request, resolver)` returns an effect with the request's
 success, error, and service requirements. The resolver may be a ready
@@ -55,7 +55,7 @@ const resolver = RequestResolver.fromFunction<GetUser>(
 const user = Effect.request(GetUser({ id: "user-1" }), resolver)
 ```
 
-### [Batch concurrent requests](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/RequestResolver.ts:377)
+### [Batch concurrent requests](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/RequestResolver.ts#L377)
 
 `fromFunctionBatched` receives a non-empty batch and must return results in the
 same order and length as the entries. Requests must overlap in execution and
@@ -77,7 +77,7 @@ For effectful backends, use `RequestResolver.make` or `fromEffect`; complete
 each entry after the backend result is available rather than returning a list
 that can be misaligned with the input entries.
 
-### [Group, delay, and bound batches](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/RequestResolver.ts:279)
+### [Group, delay, and bound batches](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/RequestResolver.ts#L279)
 
 `makeGrouped` or `grouped` gives each batch a calculated key, `setDelay` opens a
 coalescing window, and `batchN` caps the number of entries in one backend
@@ -101,7 +101,7 @@ const bounded = RequestResolver.batchN(
 )
 ```
 
-### [Carry requirements through Layers](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Request.ts:49)
+### [Carry requirements through Layers](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Request.ts#L49)
 
 The third `Request` type parameter is its service requirement. When the
 request is enqueued, the request entry carries the current context so the
@@ -130,7 +130,7 @@ If resolver construction itself needs services, pass an Effect that yields the
 resolver to `Effect.request` and provide its Layer. The request's requirements
 and the resolver-construction requirements remain distinct in the type.
 
-### [Add in-memory caching](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/RequestResolver.ts:1077)
+### [Add in-memory caching](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/RequestResolver.ts#L1077)
 
 `RequestResolver.withCache` returns an Effect that creates a resolver wrapper.
 The cache uses request equality as its key, stores completed successes and
@@ -147,7 +147,7 @@ const cachedProgram = Effect.gen(function*() {
 })
 ```
 
-### [Treat completion as a boundary contract](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/RequestResolver.ts:232)
+### [Treat completion as a boundary contract](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/RequestResolver.ts#L232)
 
 `RequestResolver.make` receives a non-empty batch and a batch key. The runner
 must complete every entry, even when the backend returns a partial result. A

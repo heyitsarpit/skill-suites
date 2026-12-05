@@ -77,7 +77,7 @@ Source: [Effect v4 `Layer` API](https://www.effect.website/docs/v4/api/effect/La
 
 ## Type-level concepts
 
-### [Layer.Layer](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:54)
+### [Layer.Layer](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L54)
 
 `Layer<ROut, E, RIn>` describes service construction: `ROut` is provided, `E` is the construction error, and `RIn` is required to build the layer. Acquired resources belong to its scope.
 
@@ -88,7 +88,7 @@ type Environment = { readonly database: unknown }
 declare const config: Layer.Layer<Config, ConfigError, Environment>
 ```
 
-### [Layer.Any](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:127)
+### [Layer.Any](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L127)
 
 `Layer.Any` constrains a generic value to a layer without fixing its output, error, or requirements.
 
@@ -98,7 +98,7 @@ const layers: Array<Layer.Any> = [
 ]
 ```
 
-### [Layer.Services](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:148)
+### [Layer.Services](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L148)
 
 Extracts the `RIn` service requirements from a layer type.
 
@@ -107,7 +107,7 @@ declare const database: Layer.Layer<"Database", never, "Config">
 type Requirements = Layer.Services<typeof database>
 ```
 
-### [Layer.Error](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:165)
+### [Layer.Error](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L165)
 
 Extracts the `E` construction error type from a layer.
 
@@ -116,7 +116,7 @@ declare const config: Layer.Layer<"Config", "ConfigError", never>
 type ConstructionError = Layer.Error<typeof config>
 ```
 
-### [Layer.Success](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:180)
+### [Layer.Success](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L180)
 
 Extracts the `ROut` services provided by a layer.
 
@@ -125,7 +125,7 @@ declare const config: Layer.Layer<"Config", never, never>
 type Provided = Layer.Success<typeof config>
 ```
 
-### [Layer.MemoMap](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:219)
+### [Layer.MemoMap](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L219)
 
 `Layer.MemoMap` tracks construction so the same layer value can share one acquired resource across dependent builds.
 
@@ -135,7 +135,7 @@ const memoMap: Layer.MemoMap = Layer.makeMemoMapUnsafe()
 
 ## Memoization, building, and scope
 
-### [Layer.isLayer](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:273)
+### [Layer.isLayer](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L273)
 
 Narrows an unknown value to a `Layer` by checking its runtime marker.
 
@@ -144,7 +144,7 @@ const value: unknown = Layer.empty
 if (Layer.isLayer(value)) Layer.build(value)
 ```
 
-### [Layer.fromBuild](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:327)
+### [Layer.fromBuild](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L327)
 
 Constructs a layer from a builder receiving the current `MemoMap` and `Scope` and returning a context effect.
 
@@ -154,7 +154,7 @@ const layer = Layer.fromBuild((_memoMap, _scope) =>
   Effect.succeed(Context.make(Port, 8080)))
 ```
 
-### [Layer.fromBuildMemo](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:371)
+### [Layer.fromBuildMemo](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L371)
 
 Constructs a custom layer like `fromBuild` while memoizing its construction through the supplied `MemoMap`.
 
@@ -164,7 +164,7 @@ const layer = Layer.fromBuildMemo((_memoMap, _scope) =>
   Effect.succeed(Context.make(Port, 8080)))
 ```
 
-### [Layer.makeMemoMapUnsafe](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:478)
+### [Layer.makeMemoMapUnsafe](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L478)
 
 Creates a `MemoMap` synchronously for manual layer building.
 
@@ -172,7 +172,7 @@ Creates a `MemoMap` synchronously for manual layer building.
 const memoMap = Layer.makeMemoMapUnsafe()
 ```
 
-### [Layer.forkMemoMapUnsafe](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:497)
+### [Layer.forkMemoMapUnsafe](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L497)
 
 Creates a child memo map that reuses parent entries while keeping new entries local.
 
@@ -181,7 +181,7 @@ const parent = Layer.makeMemoMapUnsafe()
 const child = Layer.forkMemoMapUnsafe(parent)
 ```
 
-### [Layer.makeMemoMap](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:528)
+### [Layer.makeMemoMap](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L528)
 
 Creates a `MemoMap` as an Effect value.
 
@@ -191,7 +191,7 @@ const program = Effect.gen(function*() {
 })
 ```
 
-### [Layer.forkMemoMap](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:547)
+### [Layer.forkMemoMap](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L547)
 
 Creates a child memo map effectfully, inheriting parent entries without adding child entries to the parent.
 
@@ -202,7 +202,7 @@ const program = Effect.gen(function*() {
 })
 ```
 
-### [Layer.CurrentMemoMap](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:567)
+### [Layer.CurrentMemoMap](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L567)
 
 `CurrentMemoMap` is the context service for the current layer-build memo map. `forkOrCreate` forks the current map or creates a root one.
 
@@ -210,7 +210,7 @@ const program = Effect.gen(function*() {
 const memoMap = Layer.CurrentMemoMap.forkOrCreate(Context.empty())
 ```
 
-### [Layer.buildWithMemoMap](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:622)
+### [Layer.buildWithMemoMap](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L622)
 
 Builds a layer with an explicit memo map and scope, returning its service context as an Effect.
 
@@ -224,7 +224,7 @@ const program = Effect.gen(function*() {
 })
 ```
 
-### [Layer.build](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:674)
+### [Layer.build](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L674)
 
 Builds a layer into an Effect that yields its service context using the current scope and a forked memo map.
 
@@ -233,7 +233,7 @@ const Port = Context.Service<number>("Port")
 const services = Layer.build(Layer.succeed(Port, 8080))
 ```
 
-### [Layer.buildWithScope](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:732)
+### [Layer.buildWithScope](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L732)
 
 Builds a layer with a caller-supplied scope, so acquired resources are released when that scope closes.
 
@@ -247,7 +247,7 @@ const program = Effect.gen(function*() {
 
 ## Common constructors
 
-### [Layer.succeed](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:775)
+### [Layer.succeed](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L775)
 
 Provides one service from an already-created value.
 
@@ -256,7 +256,7 @@ const Port = Context.Service<number>("Port")
 const live = Layer.succeed(Port, 8080)
 ```
 
-### [Layer.succeedContext](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:828)
+### [Layer.succeedContext](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L828)
 
 Provides every service in an existing context at once.
 
@@ -267,7 +267,7 @@ const services = Context.make(Port, 8080).pipe(Context.add(Host, "localhost"))
 const live = Layer.succeedContext(services)
 ```
 
-### [Layer.empty](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:856)
+### [Layer.empty](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L856)
 
 `Layer.empty` provides no services, cannot fail, and performs no construction or finalization work.
 
@@ -276,7 +276,7 @@ declare const enabled: boolean
 const startup = enabled ? Layer.effectDiscard(Effect.log("start")) : Layer.empty
 ```
 
-### [Layer.sync](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:890)
+### [Layer.sync](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L890)
 
 Lazily creates one service from a synchronous function when the layer is built.
 
@@ -285,7 +285,7 @@ const Port = Context.Service<number>("Port")
 const live = Layer.sync(Port, () => 8080)
 ```
 
-### [Layer.syncContext](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:935)
+### [Layer.syncContext](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L935)
 
 Lazily creates a complete context synchronously when the layer is built.
 
@@ -294,7 +294,7 @@ const Port = Context.Service<number>("Port")
 const live = Layer.syncContext(() => Context.make(Port, 8080))
 ```
 
-### [Layer.effect](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:974)
+### [Layer.effect](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L974)
 
 Creates one service from an Effect, supporting dependencies and scoped acquisition.
 
@@ -319,7 +319,7 @@ const connectionLayer = Layer.effect(
 )
 ```
 
-### [Layer.effectContext](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:1031)
+### [Layer.effectContext](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L1031)
 
 Creates all services in a context from an Effect run inside the layer scope.
 
@@ -328,7 +328,7 @@ const Port = Context.Service<number>("Port")
 const live = Layer.effectContext(Effect.succeed(Context.make(Port, 8080)))
 ```
 
-### [Layer.effectDiscard](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:1061)
+### [Layer.effectDiscard](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L1061)
 
 Runs an Effect during construction, discards its success value, and provides no services.
 
@@ -337,7 +337,7 @@ const initialize = Layer.effectDiscard(
   Effect.sync(() => console.log("initialize")))
 ```
 
-### [Layer.suspend](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:1091)
+### [Layer.suspend](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L1091)
 
 Defers choosing a layer until its first build and then uses normal layer memoization.
 
@@ -348,7 +348,7 @@ const live = Layer.suspend(() =>
   useLocal ? Layer.succeed(Port, 8080) : Layer.succeed(Port, 9090))
 ```
 
-### [Layer.unwrap](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:1126)
+### [Layer.unwrap](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L1126)
 
 Flattens an Effect that produces a Layer, combining the outer and inner failure and requirement types.
 
@@ -360,7 +360,7 @@ const live = Layer.unwrap(selected)
 
 ## Composition and provisioning
 
-### [Layer.mergeAll](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:1194)
+### [Layer.mergeAll](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L1194)
 
 Builds all supplied layers concurrently and merges their contexts, errors, and requirements.
 
@@ -371,7 +371,7 @@ const live = Layer.mergeAll(
   Layer.succeed(Port, 8080), Layer.succeed(Host, "localhost"))
 ```
 
-### [Layer.merge](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:1245)
+### [Layer.merge](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L1245)
 
 Merges one layer with another layer or an array while retaining all outputs.
 
@@ -382,7 +382,7 @@ const live = Layer.succeed(Port, 8080).pipe(
   Layer.merge(Layer.succeed(Host, "localhost")))
 ```
 
-### [Layer.provide](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:1375)
+### [Layer.provide](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L1375)
 
 Feeds a dependency layer's outputs into this layer's requirements and hides those dependency outputs.
 
@@ -393,7 +393,7 @@ const users = Layer.effect(Users, Effect.service(Database)).pipe(
   Layer.provide(Layer.succeed(Database, "db")))
 ```
 
-### [Layer.provideMerge](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:1490)
+### [Layer.provideMerge](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L1490)
 
 Provides dependencies while retaining both their services and this layer's services.
 
@@ -404,7 +404,7 @@ const users = Layer.effect(Users, Effect.service(Database)).pipe(
   Layer.provideMerge(Layer.succeed(Database, "db")))
 ```
 
-### [Layer.flatMap](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:1598)
+### [Layer.flatMap](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L1598)
 
 Builds a layer dynamically from the context produced by a previous layer.
 
@@ -416,7 +416,7 @@ const live = Layer.succeed(Port, 8080).pipe(
     Layer.succeed(Address, "localhost:" + Context.get(services, Port))))
 ```
 
-### [Layer.tap](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:1637)
+### [Layer.tap](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L1637)
 
 Runs an Effect after successful construction, discards its value, and preserves the original context.
 
@@ -428,7 +428,7 @@ const live = Layer.succeed(Port, 8080).pipe(
 
 ## Diagnostics and failure handling
 
-### [Layer.tapError](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:1676)
+### [Layer.tapError](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L1676)
 
 Runs an Effect for a typed construction error and then re-fails with the original error.
 
@@ -438,7 +438,7 @@ const observed = layer.pipe(
   Layer.tapError((error) => Effect.sync(() => console.error(error))))
 ```
 
-### [Layer.tapCause](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:1716)
+### [Layer.tapCause](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L1716)
 
 Runs an Effect for any construction `Cause`, then preserves the original cause.
 
@@ -448,7 +448,7 @@ const observed = layer.pipe(
   Layer.tapCause((cause) => Effect.sync(() => console.error(cause))))
 ```
 
-### [Layer.orDie](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:1782)
+### [Layer.orDie](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L1782)
 
 Converts typed construction failures into defects and removes them from the layer error type.
 
@@ -457,7 +457,7 @@ declare const layer: Layer.Layer<"App", "ConfigError", never>
 const unrecoverable = layer.pipe(Layer.orDie)
 ```
 
-### [Layer.catch](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:1819)
+### [Layer.catch](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L1819)
 
 Recovers from any typed construction error with a fallback layer selected by the error.
 
@@ -467,7 +467,7 @@ const recovered = primary.pipe(
   Layer.catch(() => Layer.succeed(Context.Service<string>("App"), "fallback")))
 ```
 
-### [Layer.catchTag](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:1854)
+### [Layer.catchTag](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L1854)
 
 Recovers only from selected tagged construction errors.
 
@@ -478,7 +478,7 @@ const recovered = primary.pipe(
     Layer.succeed(Context.Service<string>("App"), "fallback")))
 ```
 
-### [Layer.catchCause](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:1962)
+### [Layer.catchCause](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L1962)
 
 Recovers from any failure `Cause` by choosing a fallback layer, including defects and interruption.
 
@@ -489,7 +489,7 @@ const recovered = primary.pipe(
     Layer.succeed(Context.Service<string>("App"), "fallback")))
 ```
 
-### [Layer.updateService](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:1999)
+### [Layer.updateService](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L1999)
 
 Transforms an existing service during layer construction. The resulting layer requires that service.
 
@@ -501,7 +501,7 @@ const withPrefix = app.pipe(
     log: (message) => logger.log("[app] " + message)})))
 ```
 
-### [Layer.fresh](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:2100)
+### [Layer.fresh](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L2100)
 
 Creates a version with a new memo map, so resources are not shared with other uses of the original layer.
 
@@ -510,7 +510,7 @@ const shared = Layer.effectDiscard(Effect.log("connect"))
 const independent = Layer.merge(Layer.fresh(shared), Layer.fresh(shared))
 ```
 
-### [Layer.launch](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:2167)
+### [Layer.launch](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L2167)
 
 Builds a layer and keeps its scope alive until interruption, then runs its finalizers.
 
@@ -521,7 +521,7 @@ const application = Layer.effectDiscard(Effect.log("starting")).pipe(
 
 ## Testing and type constraints
 
-### [Layer.PartialEffectful](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:2190)
+### [Layer.PartialEffectful](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L2190)
 
 Makes Effect, Stream, Channel, and functions returning them optional while keeping non-effectful properties required.
 
@@ -533,7 +533,7 @@ type TestApi = Layer.PartialEffectful<{
 const mock: TestApi = { endpoint: "test" }
 ```
 
-### [Layer.mock](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:2262)
+### [Layer.mock](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L2262)
 
 Creates a service layer from a partial implementation; missing effectful members fail when exercised.
 
@@ -545,7 +545,7 @@ const Users = Context.Service<{
 const testUsers = Layer.mock(Users, { endpoint: "test" })
 ```
 
-### [Layer.satisfiesSuccessType](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:2350)
+### [Layer.satisfiesSuccessType](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L2350)
 
 Adds a compile-time constraint that the provided services extend the requested `ROut` type.
 
@@ -554,7 +554,7 @@ declare const layer: Layer.Layer<"Config", never, never>
 const checked = Layer.satisfiesSuccessType<"Config" | "Metrics">()(layer)
 ```
 
-### [Layer.satisfiesErrorType](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:2385)
+### [Layer.satisfiesErrorType](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L2385)
 
 Adds a compile-time constraint that the construction error extends the requested `E` type.
 
@@ -563,7 +563,7 @@ declare const layer: Layer.Layer<"Config", TypeError, never>
 const checked = Layer.satisfiesErrorType<Error>()(layer)
 ```
 
-### [Layer.satisfiesServicesType](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:2419)
+### [Layer.satisfiesServicesType](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L2419)
 
 Adds a compile-time constraint that requirements extend the requested `RIn` type.
 

@@ -19,7 +19,7 @@ Source: installed `effect@4.1.4`, module `effect/process` (`node_modules/effect/
 
 `ChildProcessSpawner.Reref`, `ChildProcessSpawner.makeHandle`, `ChildProcessSpawner.ChildProcessHandle` (expanded above as a member list), `NodeChildProcessSpawner.flattenCommand`, `NodeChildProcessSpawner.FlattenedPipeline`, `NodeServices.layer` (from `@effect/platform-node`)
 
-### [ChildProcessSpawner](/Users/arpit/Developer/flow-state/node_modules/effect/src/process/ChildProcessSpawner.ts:276)
+### [ChildProcessSpawner](https://unpkg.com/effect@4.1.4/src/process/ChildProcessSpawner.ts#L276)
 
 Context tag and service interface for running processes.
 
@@ -53,7 +53,7 @@ const exitOf = (command: ChildProcess.Command) =>
   })
 ```
 
-### [ChildProcessHandle](/Users/arpit/Developer/flow-state/node_modules/effect/src/process/ChildProcessSpawner.ts:86)
+### [ChildProcessHandle](https://unpkg.com/effect@4.1.4/src/process/ChildProcessSpawner.ts#L86)
 
 Handle to a running process, returned by `spawn`.
 
@@ -98,7 +98,7 @@ const run = Effect.gen(function*() {
 }).pipe(Effect.scoped)
 ```
 
-### [ExitCode](/Users/arpit/Developer/flow-state/node_modules/effect/src/process/ChildProcessSpawner.ts:31)
+### [ExitCode](https://unpkg.com/effect@4.1.4/src/process/ChildProcessSpawner.ts#L31)
 
 Branded number for a process exit code.
 
@@ -115,7 +115,7 @@ import { ChildProcessSpawner } from "effect/process"
 const ok = ChildProcessSpawner.ExitCode(0)
 ```
 
-### [ProcessId](/Users/arpit/Developer/flow-state/node_modules/effect/src/process/ChildProcessSpawner.ts:50)
+### [ProcessId](https://unpkg.com/effect@4.1.4/src/process/ChildProcessSpawner.ts#L50)
 
 Branded number for an OS process id.
 
@@ -138,7 +138,7 @@ const pidOf = (command: ChildProcess.Command) =>
   }).pipe(Effect.scoped)
 ```
 
-### [make](/Users/arpit/Developer/flow-state/node_modules/effect/src/process/ChildProcessSpawner.ts:237)
+### [make](https://unpkg.com/effect@4.1.4/src/process/ChildProcessSpawner.ts#L237)
 
 Builds a `ChildProcessSpawner` service from a `spawn` function. The helpers `exitCode`, `string`, `lines` and `streamLines` are derived from `spawn`.
 
@@ -163,7 +163,7 @@ const custom = ChildProcessSpawner.make((command: ChildProcess.Command) =>
 
 Use the platform layer for real processes, not this constructor.
 
-### [NodeChildProcessSpawner.layer](/Users/arpit/Developer/flow-state/node_modules/@effect/platform-node-shared/src/NodeChildProcessSpawner.ts:872)
+### [NodeChildProcessSpawner.layer](https://unpkg.com/@effect/platform-node-shared@4.1.4/src/NodeChildProcessSpawner.ts#L872)
 
 Layer providing the Node implementation of `ChildProcessSpawner`. Used by `NodeServices.layer` from `@effect/platform-node`.
 

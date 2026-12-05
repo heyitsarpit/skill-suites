@@ -22,7 +22,7 @@ Source: [Effect v4 `FiberMap` API](https://www.effect.website/docs/v4/api/effect
 
 `isFiberMap`, `makeRuntime`, `makeRuntimePromise`, `setUnsafe`, `getUnsafe`, `hasUnsafe`, `runtime`, `runtimePromise`
 
-### [FiberMap.FiberMap](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FiberMap.ts:58)
+### [FiberMap.FiberMap](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FiberMap.ts#L58)
 
 Represents a scoped map of keyed fibers; replacing or removing a key interrupts its current fiber.
 
@@ -30,7 +30,7 @@ Represents a scoped map of keyed fibers; replacing or removing a key interrupts 
 const jobs: FiberMap.FiberMap<string, string, Error> = yield* FiberMap.make();
 ```
 
-### [FiberMap.make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FiberMap.ts:155)
+### [FiberMap.make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FiberMap.ts#L155)
 
 Creates a scoped keyed fiber map that interrupts its fibers when the scope closes.
 
@@ -41,7 +41,7 @@ const program = Effect.scoped(Effect.gen(function*() {
 }));
 ```
 
-### [FiberMap.run](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FiberMap.ts:738)
+### [FiberMap.run](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FiberMap.ts#L738)
 
 Forks an effect under a key and replaces the previous fiber for that key unless `onlyIfMissing` is set.
 
@@ -49,7 +49,7 @@ Forks an effect under a key and replaces the previous fiber for that key unless 
 const fiber = yield* FiberMap.run(jobs, requestId, processRequest);
 ```
 
-### [FiberMap.set](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FiberMap.ts:427)
+### [FiberMap.set](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FiberMap.ts#L427)
 
 Registers an already-forked fiber under a key, interrupting the previous entry by default.
 
@@ -57,7 +57,7 @@ Registers an already-forked fiber under a key, interrupting the previous entry b
 yield* FiberMap.set(jobs, requestId, Effect.runFork(processRequest));
 ```
 
-### [FiberMap.get](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FiberMap.ts:534)
+### [FiberMap.get](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FiberMap.ts#L534)
 
 Looks up the fiber for a key and returns an `Option` inside `Effect`.
 
@@ -65,7 +65,7 @@ Looks up the fiber for a key and returns an `Option` inside `Effect`.
 const current = yield* FiberMap.get(jobs, requestId);
 ```
 
-### [FiberMap.has](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FiberMap.ts:602)
+### [FiberMap.has](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FiberMap.ts#L602)
 
 Checks whether a key currently has a tracked fiber.
 
@@ -73,7 +73,7 @@ Checks whether a key currently has a tracked fiber.
 const active = yield* FiberMap.has(jobs, requestId);
 ```
 
-### [FiberMap.remove](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FiberMap.ts:637)
+### [FiberMap.remove](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FiberMap.ts#L637)
 
 Removes and interrupts the fiber stored under a key, if present.
 
@@ -81,7 +81,7 @@ Removes and interrupts the fiber stored under a key, if present.
 yield* FiberMap.remove(jobs, requestId);
 ```
 
-### [FiberMap.clear](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FiberMap.ts:688)
+### [FiberMap.clear](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FiberMap.ts#L688)
 
 Interrupts every tracked fiber and clears the map.
 
@@ -89,7 +89,7 @@ Interrupts every tracked fiber and clears the map.
 yield* FiberMap.clear(jobs);
 ```
 
-### [FiberMap.awaitEmpty](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FiberMap.ts:1025)
+### [FiberMap.awaitEmpty](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FiberMap.ts#L1025)
 
 Waits until all currently tracked fibers have completed.
 
@@ -97,7 +97,7 @@ Waits until all currently tracked fibers have completed.
 yield* FiberMap.awaitEmpty(jobs);
 ```
 
-### [FiberMap.join](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FiberMap.ts:993)
+### [FiberMap.join](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FiberMap.ts#L993)
 
 Waits for the map to fail or close, propagating the first non-ignored fiber failure.
 
@@ -105,7 +105,7 @@ Waits for the map to fail or close, propagating the first non-ignored fiber fail
 yield* FiberMap.join(jobs);
 ```
 
-### [FiberMap.size](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FiberMap.ts:963)
+### [FiberMap.size](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FiberMap.ts#L963)
 
 Reads the number of currently tracked keys.
 

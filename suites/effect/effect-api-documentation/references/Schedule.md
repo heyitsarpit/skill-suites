@@ -32,7 +32,7 @@ Source: [Effect v4 `Schedule` API](https://www.effect.website/docs/v4/api/effect
 
 `fromStep`, `fromStepWithMetadata`, `toStep`, `toStepWithMetadata`, `toStepWithSleep`, `andThenResult`, `passthrough`, `identity`, `while`, `setInputType`
 
-### [Schedule.Schedule](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schedule.ts:78)
+### [Schedule.Schedule](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schedule.ts#L78)
 
 Represents a policy that consumes inputs and either stops or emits an output with the delay before the next step.
 
@@ -40,7 +40,7 @@ Represents a policy that consumes inputs and either stops or emits an output wit
 const retryPolicy: Schedule.Schedule<number> = Schedule.recurs(3);
 ```
 
-### [Schedule.fixed](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schedule.ts:1436)
+### [Schedule.fixed](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schedule.ts#L1436)
 
 Repeats on a fixed cadence, aligning recurrences to the interval rather than adding the delay after each action.
 
@@ -48,7 +48,7 @@ Repeats on a fixed cadence, aligning recurrences to the interval rather than add
 const retry = Effect.retry(request, Schedule.fixed("1 second"));
 ```
 
-### [Schedule.spaced](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schedule.ts:1823)
+### [Schedule.spaced](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schedule.ts#L1823)
 
 Repeats with the configured delay starting after the previous action completes.
 
@@ -56,7 +56,7 @@ Repeats with the configured delay starting after the previous action completes.
 const poll = Effect.repeat(refreshCache, Schedule.spaced("10 seconds"));
 ```
 
-### [Schedule.exponential](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schedule.ts:1270)
+### [Schedule.exponential](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schedule.ts#L1270)
 
 Produces exponentially increasing delays for backoff policies.
 
@@ -75,7 +75,7 @@ const retryPolicy = Schedule.exponential("100 millis").pipe(
 const resilientRequest = Effect.retry(request, retryPolicy);
 ```
 
-### [Schedule.recurs](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schedule.ts:1763)
+### [Schedule.recurs](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schedule.ts#L1763)
 
 Limits a counter schedule to a fixed number of recurrences, with no added delay.
 
@@ -83,7 +83,7 @@ Limits a counter schedule to a fixed number of recurrences, with no added delay.
 const retry = Effect.retry(request, Schedule.recurs(3));
 ```
 
-### [Schedule.upTo](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schedule.ts:1968)
+### [Schedule.upTo](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schedule.ts#L1968)
 
 Caps an existing schedule by elapsed duration, recurrence count, or both.
 
@@ -91,7 +91,7 @@ Caps an existing schedule by elapsed duration, recurrence count, or both.
 const bounded = Schedule.spaced("1 second").pipe(Schedule.upTo({ times: 10 }));
 ```
 
-### [Schedule.during](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schedule.ts:1116)
+### [Schedule.during](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schedule.ts#L1116)
 
 Continues a schedule only while the configured amount of time has elapsed.
 
@@ -99,7 +99,7 @@ Continues a schedule only while the configured amount of time has elapsed.
 const fiveMinutePoll = Schedule.spaced("10 seconds").pipe(Schedule.during("5 minutes"));
 ```
 
-### [Schedule.jittered](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schedule.ts:1645)
+### [Schedule.jittered](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schedule.ts#L1645)
 
 Adds bounded random variation to recurrence delays, reducing synchronized retries.
 
@@ -107,7 +107,7 @@ Adds bounded random variation to recurrence delays, reducing synchronized retrie
 const resilientRetry = Schedule.exponential("100 millis").pipe(Schedule.jittered);
 ```
 
-### [Schedule.andThen](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schedule.ts:631)
+### [Schedule.andThen](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schedule.ts#L631)
 
 Runs one schedule to completion and then starts another, merging their outputs.
 
@@ -118,7 +118,7 @@ const retry = Schedule.andThen(
 );
 ```
 
-### [Schedule.max](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schedule.ts:794)
+### [Schedule.max](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schedule.ts#L794)
 
 Combines schedules while all continue, choosing the greatest next delay.
 
@@ -129,7 +129,7 @@ const conservative = Schedule.max([
 ]);
 ```
 
-### [Schedule.map](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schedule.ts:1530)
+### [Schedule.map](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schedule.ts#L1530)
 
 Transforms schedule outputs while preserving the schedule’s timing and stopping behavior.
 
@@ -139,7 +139,7 @@ const labels = Schedule.recurs(3).pipe(
 );
 ```
 
-### [Schedule.tap](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schedule.ts:1862)
+### [Schedule.tap](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schedule.ts#L1862)
 
 Runs an effect for each schedule decision without changing its output or timing.
 
@@ -149,7 +149,7 @@ const observed = Schedule.exponential("100 millis").pipe(
 );
 ```
 
-### [Schedule.cron](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schedule.ts:969)
+### [Schedule.cron](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schedule.ts#L969)
 
 Creates a schedule from a cron expression and emits the delay until the next occurrence.
 
@@ -157,7 +157,7 @@ Creates a schedule from a cron expression and emits the delay until the next occ
 const hourly = Schedule.cron("0 * * * *");
 ```
 
-### [Schedule.duration](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schedule.ts:1014)
+### [Schedule.duration](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schedule.ts#L1014)
 
 Creates a schedule that recurs once after the supplied duration and then stops.
 
@@ -165,7 +165,7 @@ Creates a schedule that recurs once after the supplied duration and then stops.
 const onceLater = Effect.repeat(task, Schedule.duration("5 minutes"));
 ```
 
-### [Schedule.forever](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schedule.ts:2130)
+### [Schedule.forever](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schedule.ts#L2130)
 
 Repeats forever and emits the current recurrence count.
 
@@ -173,7 +173,7 @@ Repeats forever and emits the current recurrence count.
 const limitedDemo = Schedule.forever.pipe(Schedule.upTo({ times: 3 }));
 ```
 
-### [Schedule.isSchedule](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schedule.ts:258)
+### [Schedule.isSchedule](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schedule.ts#L258)
 
 Checks whether an unknown value is a `Schedule` and narrows it to the schedule type.
 
@@ -185,7 +185,7 @@ if (Schedule.isSchedule(input)) {
 }
 ```
 
-### [Schedule.addDelay](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schedule.ts:572)
+### [Schedule.addDelay](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schedule.ts#L572)
 
 Adds an effectfully computed delay to each delay already produced by a schedule.
 
@@ -197,7 +197,7 @@ const delayed = Schedule.recurs(3).pipe(
 yield* Effect.retry(Effect.fail("temporary"), delayed);
 ```
 
-### [Schedule.min](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schedule.ts:1174)
+### [Schedule.min](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schedule.ts#L1174)
 
 Combines schedules and continues while at least one continues, choosing the shortest next delay.
 
@@ -210,7 +210,7 @@ const earliest = Schedule.min([
 yield* Effect.repeat(Effect.log("poll"), earliest);
 ```
 
-### [Schedule.fibonacci](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schedule.ts:1350)
+### [Schedule.fibonacci](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schedule.ts#L1350)
 
 Produces delays that grow according to the Fibonacci sequence from the supplied initial duration.
 
@@ -219,7 +219,7 @@ const backoff = Schedule.fibonacci("100 millis");
 yield* Effect.retry(Effect.fail("temporary"), backoff);
 ```
 
-### [Schedule.modifyDelay](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schedule.ts:1595)
+### [Schedule.modifyDelay](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schedule.ts#L1595)
 
 Replaces each schedule delay with an effectfully computed duration based on its metadata.
 
@@ -233,7 +233,7 @@ const adaptive = Schedule.exponential("100 millis").pipe(
 yield* Effect.retry(Effect.fail("temporary"), adaptive);
 ```
 
-### [Schedule.windowed](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schedule.ts:2090)
+### [Schedule.windowed](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schedule.ts#L2090)
 
 Aligns recurrences to fixed time windows instead of delaying from the previous completion.
 
@@ -244,5 +244,5 @@ yield* Effect.repeat(Effect.log("refresh"), everyMinute);
 
 ### Changes since 4.0.5
 
-- `cron(expression, tz?, { onDstOverlap? })` ([Schedule.d.ts:627](/Users/arpit/Developer/flow-state/node_modules/effect/dist/Schedule.d.ts:627)); `Cron.prev` changes near DST (4.1.0).
+- `cron(expression, tz?, { onDstOverlap? })` ([Schedule.d.ts:627](https://unpkg.com/effect@4.1.4/dist/Schedule.d.ts#L627)); `Cron.prev` changes near DST (4.1.0).
 - `fixed`, `windowed` and `cron` no longer return a zero delay near the next run (4.1.2, #10251).

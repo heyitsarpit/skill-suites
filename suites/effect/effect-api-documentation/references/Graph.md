@@ -25,7 +25,7 @@ Source: [Effect v4 `Graph` API](https://www.effect.website/docs/v4/api/effect/Gr
 
 `NodeIndex`, `EdgeIndex`, `Edge`, `Kind`, `MutableGraph`, `DirectedGraph`, `UndirectedGraph`, `MutableDirectedGraph`, `MutableUndirectedGraph`, `GraphError`, `isGraph`, `beginMutation`, `endMutation`, `mutate`, `getNode`, `hasNode`, `nodeCount`, `findNode`, `findNodes`, `findEdge`, `findEdges`, `updateNode`, `updateEdge`, `mapEdges`, `reverse`, `filterMapNodes`, `filterMapEdges`, `filterNodes`, `filterEdges`, `removeNode`, `removeEdge`, `getEdge`, `edgeCount`, `successors`, `predecessors`, `neighborsDirected`, `toGraphViz`, `toMermaid`, `isBipartite`, `stronglyConnectedComponents`, `floydWarshall`, `astar`, `bellmanFord`, `indices`, `values`, `entries`, `dfs`, `dfsPostOrder`, `externals`
 
-### [Graph.Graph](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Graph.ts:148)
+### [Graph.Graph](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Graph.ts#L148)
 
 Represents an immutable directed or undirected graph whose nodes and edges carry data.
 
@@ -33,7 +33,7 @@ Represents an immutable directed or undirected graph whose nodes and edges carry
 const graph: Graph.Graph<string, number> = Graph.directed();
 ```
 
-### [Graph.directed](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Graph.ts:396)
+### [Graph.directed](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Graph.ts#L396)
 
 Creates a directed graph and can populate it inside one mutation callback.
 
@@ -45,7 +45,7 @@ const graph = Graph.directed<string, number>((mutable) => {
 });
 ```
 
-### [Graph.undirected](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Graph.ts:438)
+### [Graph.undirected](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Graph.ts#L438)
 
 Creates a graph where each edge connects both endpoints.
 
@@ -57,7 +57,7 @@ const graph = Graph.undirected<string, void>((mutable) => {
 });
 ```
 
-### [Graph.addNode](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Graph.ts:623)
+### [Graph.addNode](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Graph.ts#L623)
 
 Adds node data to a mutable graph and returns its numeric index.
 
@@ -67,7 +67,7 @@ const graph = Graph.mutate(Graph.directed<string, never>(), (mutable) => {
 });
 ```
 
-### [Graph.addEdge](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Graph.ts:1411)
+### [Graph.addEdge](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Graph.ts#L1411)
 
 Connects two existing node indexes with edge data.
 
@@ -79,7 +79,7 @@ const graph = Graph.directed<string, number>((mutable) => {
 });
 ```
 
-### [Graph.neighbors](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Graph.ts:1815)
+### [Graph.neighbors](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Graph.ts#L1815)
 
 Returns adjacent node indexes, following outgoing edges for directed graphs.
 
@@ -92,7 +92,7 @@ const graph = Graph.directed<string, void>((mutable) => {
 const next = Graph.neighbors(graph, 0);
 ```
 
-### [Graph.mapNodes](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Graph.ts:1018)
+### [Graph.mapNodes](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Graph.ts#L1018)
 
 Transforms every node value while preserving graph topology.
 
@@ -100,7 +100,7 @@ Transforms every node value while preserving graph topology.
 const labeled = Graph.mapNodes(Graph.directed<number, void>(), (value) => `node:${value}`);
 ```
 
-### [Graph.isAcyclic](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Graph.ts:2658)
+### [Graph.isAcyclic](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Graph.ts#L2658)
 
 Checks whether a graph contains no cycles.
 
@@ -109,7 +109,7 @@ const graph = Graph.directed<string, void>();
 const acyclic = Graph.isAcyclic(graph);
 ```
 
-### [Graph.connectedComponents](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Graph.ts:2924)
+### [Graph.connectedComponents](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Graph.ts#L2924)
 
 Finds connected node groups in an undirected graph.
 
@@ -118,7 +118,7 @@ const graph = Graph.undirected<string, void>();
 const components = Graph.connectedComponents(graph);
 ```
 
-### [Graph.dijkstra](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Graph.ts:3207)
+### [Graph.dijkstra](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Graph.ts#L3207)
 
 Finds a lowest-cost path using non-negative edge costs.
 
@@ -126,7 +126,7 @@ Finds a lowest-cost path using non-negative edge costs.
 const result = Graph.dijkstra(graph, { source: 0, target: 1, cost: (weight) => weight });
 ```
 
-### [Graph.bfs](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Graph.ts:4351)
+### [Graph.bfs](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Graph.ts#L4351)
 
 Creates a breadth-first node walker from optional starting indexes.
 
@@ -135,7 +135,7 @@ const walker = Graph.bfs(graph, { start: [0] });
 for (const node of Graph.values(walker)) console.log(node);
 ```
 
-### [Graph.topo](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Graph.ts:4480)
+### [Graph.topo](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Graph.ts#L4480)
 
 Creates a topological walker for an acyclic directed graph.
 
@@ -144,7 +144,7 @@ const order = Graph.topo(graph);
 for (const node of Graph.indices(order)) console.log(node);
 ```
 
-### [Graph.getNode](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Graph.ts:665)
+### [Graph.getNode](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Graph.ts#L665)
 
 Safely retrieves node data as an `Option`.
 
@@ -152,7 +152,7 @@ Safely retrieves node data as an `Option`.
 const node = Graph.getNode(graph, 0);
 ```
 
-### [Graph.hasEdge](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Graph.ts:1691)
+### [Graph.hasEdge](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Graph.ts#L1691)
 
 Checks whether an edge exists between two node indexes.
 

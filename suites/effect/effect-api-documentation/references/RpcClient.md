@@ -21,7 +21,7 @@ RpcClient API](https://www.effect.website/docs/v4/api/effect/unstable/rpc/RpcCli
 
 `RpcClient`, `RpcClient.From`, `RpcClient.Flat`, `FromGroup`, `makeProtocolHttp`, `makeProtocolSocket`, `makeProtocolWorker`, `CurrentHeaders`, `Protocol`, `ConnectionHooks`, `RpcClientError`, `RpcClientDefect`, `layerProtocolSocket`, `layerProtocolWorker`, `withHeaders`, `supportsAck`, `supportsTransferables`
 
-### [RpcClient.make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/rpc/RpcClient.ts:627)
+### [RpcClient.make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/rpc/RpcClient.ts#L627)
 
 Creates a schema-aware client whose methods are derived from an RPC group and return typed `Effect` or `Stream` values.
 
@@ -36,7 +36,7 @@ const program = Effect.gen(function*() {
 });
 ```
 
-### [RpcClient.withHeaders](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/rpc/RpcClient.ts:823)
+### [RpcClient.withHeaders](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/rpc/RpcClient.ts#L823)
 
 Adds headers to one effect and merges them with the current client header context.
 
@@ -47,7 +47,7 @@ const request = RpcClient.withHeaders(
 );
 ```
 
-### [RpcClient.layerProtocolHttp](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/rpc/RpcClient.ts:985)
+### [RpcClient.layerProtocolHttp](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/rpc/RpcClient.ts#L985)
 
 Provides an HTTP client protocol layer for an RPC endpoint; the surrounding application supplies the `HttpClient` and serialization services.
 
@@ -56,7 +56,7 @@ const transport = RpcClient.layerProtocolHttp({ url: "https://api.example.com/rp
 const program = clientEffect.pipe(Effect.provide(transport));
 ```
 
-### [RpcClient.layerProtocolSocket](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/rpc/RpcClient.ts:1175)
+### [RpcClient.layerProtocolSocket](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/rpc/RpcClient.ts#L1175)
 
 Provides a socket-backed protocol with optional transient-error retry behavior.
 
@@ -65,7 +65,7 @@ const transport = RpcClient.layerProtocolSocket({ retryTransientErrors: true });
 const program = clientEffect.pipe(Effect.provide(transport));
 ```
 
-### [RpcClient.layerProtocolWorker](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/rpc/RpcClient.ts:1356)
+### [RpcClient.layerProtocolWorker](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/rpc/RpcClient.ts#L1356)
 
 Provides a worker-pool protocol for parallel RPC work and transferable values.
 
@@ -74,7 +74,7 @@ const transport = RpcClient.layerProtocolWorker({ size: 4, concurrency: 2 });
 const program = clientEffect.pipe(Effect.provide(transport));
 ```
 
-### [RpcClient.makeNoSerialization](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/rpc/RpcClient.ts:217)
+### [RpcClient.makeNoSerialization](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/rpc/RpcClient.ts#L217)
 
 Creates a client over an already-decoded message channel, useful for custom transports, tests, or an in-process boundary.
 
@@ -84,7 +84,7 @@ const client = RpcClient.makeNoSerialization(group, {
 });
 ```
 
-### [RpcClient.Protocol.make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/rpc/RpcClient.ts:844)
+### [RpcClient.Protocol.make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/rpc/RpcClient.ts#L844)
 
 Builds a custom client transport service around encoded message sending and response delivery.
 
@@ -98,7 +98,7 @@ const protocol = RpcClient.Protocol.make((writeResponse) =>
 );
 ```
 
-### [RpcClient.ConnectionHooks](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/rpc/RpcClient.ts:1386)
+### [RpcClient.ConnectionHooks](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/rpc/RpcClient.ts#L1386)
 
 Provides optional connection and disconnection effects for transport setup, metrics, or cleanup.
 

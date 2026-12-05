@@ -15,7 +15,7 @@ Flow State package's `effect@4.0.0-rc.112` dependency.
 6. [Use application ownership as a service](#use-application-ownership-as-a-service)
 7. [Keep v4 and Effect 3 names separate](#keep-v4-and-effect-3-names-separate)
 
-### [Define required service keys](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:200)
+### [Define required service keys](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L200)
 
 `Context.Service` has two confirmed construction forms. The function form
 creates a key directly; the two-stage form creates a class-style key whose
@@ -42,7 +42,7 @@ const loggerContext = Logger.context(logger)
 const databaseLayer = Layer.succeed(Database, database)
 ```
 
-### [Consume required and optional services](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:6030)
+### [Consume required and optional services](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L6030)
 
 Yielding a service key or calling `Effect.service` adds that identifier to the
 effect's `R` channel. `Service.use` is the effectful callback form and
@@ -64,7 +64,7 @@ const manyServices = required.pipe(
 )
 ```
 
-### [Build a dependency graph with Layers](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:974)
+### [Build a dependency graph with Layers](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L974)
 
 `Layer.succeed` wraps an existing value. `Layer.effect` builds a service from
 an Effect and can capture other services as dependencies. Use `Layer.provide`
@@ -107,7 +107,7 @@ const ConnectionLive = Layer.effect(
 )
 ```
 
-### [Give the graph one runtime owner](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/ManagedRuntime.ts:273)
+### [Give the graph one runtime owner](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/ManagedRuntime.ts#L273)
 
 `ManagedRuntime.make` builds a Layer lazily, caches its context, and owns the
 scope of resources acquired by that Layer. Host code can call `runPromise`
@@ -128,7 +128,7 @@ When a whole application is already expressed as an Effect, use
 ownership is separate from request-scoped overrides: the runtime owns the
 long-lived graph, while a single effect can temporarily replace one service.
 
-### [Override services per request or test](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:6221)
+### [Override services per request or test](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L6221)
 
 Keep live implementations in Layers and replace only the boundary value for a
 request or test. A test Layer can replace the entire graph; `provideService`
@@ -154,7 +154,7 @@ test Layer and dispose it in the test teardown. `Layer.fresh` is for an
 independent Layer instance, not a substitute for disposing the runtime that
 owns it.
 
-### [Use application ownership as a service](/Users/arpit/Developer/flow-state/packages/flow-state/src/core/orchestrator/app-ownership.ts:217)
+### [Use application ownership as a service](https://github.com/heyitsarpit/flow-state/blob/8bbb7a8337ba533900b2d46cafd94fcee67f833a/packages/flow-state/src/core/orchestrator/app-ownership.ts#L217)
 
 Flow State's `FlowAppOwnership` is a real application-owned service. Its live
 constructor uses `FlowAppOwnership.of(...)` to create the typed implementation
@@ -174,7 +174,7 @@ const ownership = FlowAppOwnership.of({
 const ownershipLayer = Layer.succeed(FlowAppOwnership, ownership)
 ```
 
-### [Keep v4 and Effect 3 names separate](/Users/arpit/Developer/flow-state/codebases/accountability/repos/effect/packages/effect/src/Layer.ts:727)
+### [Keep v4 and Effect 3 names separate](https://github.com/mikearnaldi/accountability/blob/c07a6eac1bff48e350b558891e97710132a24806/repos/effect/packages/effect/src/Layer.ts#L727)
 
 Accountability's vendored Effect 3 package exposes `Context.Tag` and
 `Context.GenericTag`, and its Layer module exposes `Layer.scoped`. Flow State

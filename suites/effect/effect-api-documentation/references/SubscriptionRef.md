@@ -21,7 +21,7 @@ Source: [Effect v4 `SubscriptionRef` API](https://www.effect.website/docs/v4/api
 
 `isSubscriptionRef`, `getUnsafe`, `getAndSet`, `getAndUpdate`, `getAndUpdateEffect`, `getAndUpdateSome`, `getAndUpdateSomeEffect`, `modifySome`, `modifySomeEffect`, `updateAndGet`, `updateAndGetEffect`, `updateSome`, `updateSomeEffect`, `updateSomeAndGet`, `updateSomeAndGetEffect`
 
-### [SubscriptionRef.SubscriptionRef](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/SubscriptionRef.ts:37)
+### [SubscriptionRef.SubscriptionRef](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/SubscriptionRef.ts#L37)
 
 Combines mutable state with a stream of the current value and every subsequent update.
 
@@ -29,7 +29,7 @@ Combines mutable state with a stream of the current value and every subsequent u
 const state: SubscriptionRef.SubscriptionRef<number> = yield* SubscriptionRef.make(0);
 ```
 
-### [SubscriptionRef.make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/SubscriptionRef.ts:111)
+### [SubscriptionRef.make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/SubscriptionRef.ts#L111)
 
 Creates a subscription ref and publishes its initial value to new subscribers.
 
@@ -37,7 +37,7 @@ Creates a subscription ref and publishes its initial value to new subscribers.
 const state = yield* SubscriptionRef.make("idle");
 ```
 
-### [SubscriptionRef.changes](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/SubscriptionRef.ts:160)
+### [SubscriptionRef.changes](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/SubscriptionRef.ts#L160)
 
 Returns a stream beginning with the current value followed by future changes.
 
@@ -45,7 +45,7 @@ Returns a stream beginning with the current value followed by future changes.
 const updates = SubscriptionRef.changes(state);
 ```
 
-### [SubscriptionRef.get](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/SubscriptionRef.ts:213)
+### [SubscriptionRef.get](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/SubscriptionRef.ts#L213)
 
 Reads the current value.
 
@@ -53,7 +53,7 @@ Reads the current value.
 const current = yield* SubscriptionRef.get(state);
 ```
 
-### [SubscriptionRef.set](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/SubscriptionRef.ts:662)
+### [SubscriptionRef.set](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/SubscriptionRef.ts#L662)
 
 Replaces the value and publishes the new value to subscribers.
 
@@ -61,7 +61,7 @@ Replaces the value and publishes the new value to subscribers.
 yield* SubscriptionRef.set(state, "ready");
 ```
 
-### [SubscriptionRef.update](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/SubscriptionRef.ts:721)
+### [SubscriptionRef.update](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/SubscriptionRef.ts#L721)
 
 Applies a pure update and publishes the resulting value.
 
@@ -69,7 +69,7 @@ Applies a pure update and publishes the resulting value.
 yield* SubscriptionRef.update(state, (status) => status.toUpperCase());
 ```
 
-### [SubscriptionRef.updateEffect](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/SubscriptionRef.ts:752)
+### [SubscriptionRef.updateEffect](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/SubscriptionRef.ts#L752)
 
 Derives the next value effectfully, then publishes it when the update succeeds.
 
@@ -77,7 +77,7 @@ Derives the next value effectfully, then publishes it when the update succeeds.
 yield* SubscriptionRef.updateEffect(state, (value) => Effect.succeed(`${value}!`));
 ```
 
-### [SubscriptionRef.modify](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/SubscriptionRef.ts:464)
+### [SubscriptionRef.modify](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/SubscriptionRef.ts#L464)
 
 Atomically returns a result and stores a new value, publishing the new value.
 
@@ -85,7 +85,7 @@ Atomically returns a result and stores a new value, publishing the new value.
 const previous = yield* SubscriptionRef.modify(state, (value) => [value, "next"]);
 ```
 
-### [SubscriptionRef.modifyEffect](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/SubscriptionRef.ts:504)
+### [SubscriptionRef.modifyEffect](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/SubscriptionRef.ts#L504)
 
 Performs an effectful atomic modification and publishes the resulting state.
 
@@ -93,7 +93,7 @@ Performs an effectful atomic modification and publishes the resulting state.
 const result = yield* SubscriptionRef.modifyEffect(state, (value) => Effect.succeed([value, "next"]));
 ```
 
-### [SubscriptionRef.setAndGet](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/SubscriptionRef.ts:690)
+### [SubscriptionRef.setAndGet](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/SubscriptionRef.ts#L690)
 
 Sets a value, publishes it, and returns the new value.
 

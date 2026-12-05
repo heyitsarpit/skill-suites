@@ -24,7 +24,7 @@ RpcServer API](https://www.effect.website/docs/v4/api/effect/unstable/rpc/RpcSer
 
 `RpcServer`, `Protocol`, `Protocol.make`, `makeProtocolSocketServer`, `makeProtocolWithHttpEffect`, `makeProtocolWithHttpEffectWebsocket`, `makeProtocolHttp`, `makeProtocolWebsocket`, `makeProtocolStdio`, `makeProtocolWorkerRunner`, `supportsAck`, `supportsTransferables`, `supportsSpanPropagation`, `disconnects`, `clientIds`, `initialMessage`, `write`, `disconnect`
 
-### [RpcServer.layerHttp](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/rpc/RpcServer.ts:797)
+### [RpcServer.layerHttp](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/rpc/RpcServer.ts#L797)
 
 Starts a scoped RPC server and registers it on an HTTP router using HTTP or WebSocket transport.
 
@@ -36,7 +36,7 @@ const server = RpcServer.layerHttp({
 });
 ```
 
-### [RpcServer.make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/rpc/RpcServer.ts:489)
+### [RpcServer.make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/rpc/RpcServer.ts#L489)
 
 Runs handlers for an RPC group through the current server protocol, decoding requests and encoding responses.
 
@@ -45,7 +45,7 @@ const server = RpcServer.make(group, { concurrency: 16 });
 const program = server.pipe(Effect.provide(handlerLayer), Effect.scoped);
 ```
 
-### [RpcServer.layer](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/rpc/RpcServer.ts:768)
+### [RpcServer.layer](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/rpc/RpcServer.ts#L768)
 
 Provides a scoped layer that starts the RPC server in the background and keeps it tied to the caller's lifetime.
 
@@ -54,7 +54,7 @@ const serverLayer = RpcServer.layer(group, { concurrency: 16 });
 const app = Effect.never.pipe(Effect.provide(serverLayer));
 ```
 
-### [RpcServer.toHttpEffect](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/rpc/RpcServer.ts:1171)
+### [RpcServer.toHttpEffect](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/rpc/RpcServer.ts#L1171)
 
 Returns an HTTP effect for serving RPC requests when the host application owns route registration and server lifecycle.
 
@@ -62,7 +62,7 @@ Returns an HTTP effect for serving RPC requests when the host application owns r
 const httpHandler = RpcServer.toHttpEffect(group);
 ```
 
-### [RpcServer.toHttpEffectWebsocket](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/rpc/RpcServer.ts:1212)
+### [RpcServer.toHttpEffectWebsocket](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/rpc/RpcServer.ts#L1212)
 
 Returns an HTTP upgrade effect for serving the WebSocket RPC protocol through an existing HTTP server.
 
@@ -70,7 +70,7 @@ Returns an HTTP upgrade effect for serving the WebSocket RPC protocol through an
 const upgradeHandler = RpcServer.toHttpEffectWebsocket(group);
 ```
 
-### [RpcServer.layerProtocolHttp](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/rpc/RpcServer.ts:1158)
+### [RpcServer.layerProtocolHttp](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/rpc/RpcServer.ts#L1158)
 
 Provides a server protocol that receives RPC messages through HTTP POST routes registered on the current router.
 
@@ -78,7 +78,7 @@ Provides a server protocol that receives RPC messages through HTTP POST routes r
 const protocol = RpcServer.layerProtocolHttp({ path: "/rpc" });
 ```
 
-### [RpcServer.layerProtocolWebsocket](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/rpc/RpcServer.ts:953)
+### [RpcServer.layerProtocolWebsocket](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/rpc/RpcServer.ts#L953)
 
 Provides a WebSocket protocol and registers its upgrade route on the current HTTP router.
 
@@ -86,7 +86,7 @@ Provides a WebSocket protocol and registers its upgrade route on the current HTT
 const protocol = RpcServer.layerProtocolWebsocket({ path: "/rpc" });
 ```
 
-### [RpcServer.layerProtocolSocketServer](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/rpc/RpcServer.ts:886)
+### [RpcServer.layerProtocolSocketServer](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/rpc/RpcServer.ts#L886)
 
 Provides a protocol backed by the current `SocketServer`, including connection and disconnection tracking.
 
@@ -94,7 +94,7 @@ Provides a protocol backed by the current `SocketServer`, including connection a
 const protocol = RpcServer.layerProtocolSocketServer;
 ```
 
-### [RpcServer.layerProtocolStdio](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/rpc/RpcServer.ts:1314)
+### [RpcServer.layerProtocolStdio](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/rpc/RpcServer.ts#L1314)
 
 Provides a stdio protocol for RPC servers driven by stdin and stdout, useful for local tools and process integrations.
 
@@ -102,7 +102,7 @@ Provides a stdio protocol for RPC servers driven by stdin and stdout, useful for
 const protocol = RpcServer.layerProtocolStdio;
 ```
 
-### [RpcServer.layerProtocolWorkerRunner](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/rpc/RpcServer.ts:1385)
+### [RpcServer.layerProtocolWorkerRunner](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/rpc/RpcServer.ts#L1385)
 
 Provides a worker-runner protocol that routes worker messages to the server and supports transferable values.
 
@@ -110,7 +110,7 @@ Provides a worker-runner protocol that routes worker messages to the server and 
 const protocol = RpcServer.layerProtocolWorkerRunner;
 ```
 
-### [RpcServer.makeNoSerialization](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/rpc/RpcServer.ts:84)
+### [RpcServer.makeNoSerialization](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/rpc/RpcServer.ts#L84)
 
 Runs a server over already-decoded messages, which is useful for tests and custom transports that own serialization.
 

@@ -26,7 +26,7 @@ Source: [Effect v4 `HashSet` API](https://www.effect.website/docs/v4/api/effect/
 
 `empty`, `isHashSet`, `size`, `isEmpty`
 
-### [HashSet.HashSet](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/HashSet.ts:51)
+### [HashSet.HashSet](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/HashSet.ts#L51)
 
 Represents an immutable hash-based set with structural value equality.
 
@@ -34,7 +34,7 @@ Represents an immutable hash-based set with structural value equality.
 const ids: HashSet.HashSet<string> = HashSet.empty();
 ```
 
-### [HashSet.make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/HashSet.ts:149)
+### [HashSet.make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/HashSet.ts#L149)
 
 Creates a set from values and removes duplicates.
 
@@ -42,7 +42,7 @@ Creates a set from values and removes duplicates.
 const ids = HashSet.make("u1", "u2", "u1");
 ```
 
-### [HashSet.fromIterable](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/HashSet.ts:174)
+### [HashSet.fromIterable](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/HashSet.ts#L174)
 
 Creates a set from any iterable.
 
@@ -50,7 +50,7 @@ Creates a set from any iterable.
 const ids = HashSet.fromIterable(["u1", "u2", "u1"]);
 ```
 
-### [HashSet.add](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/HashSet.ts:223)
+### [HashSet.add](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/HashSet.ts#L223)
 
 Returns a new set containing a value.
 
@@ -58,7 +58,7 @@ Returns a new set containing a value.
 const updated = HashSet.add(HashSet.make("u1"), "u2");
 ```
 
-### [HashSet.has](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/HashSet.ts:265)
+### [HashSet.has](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/HashSet.ts#L265)
 
 Checks membership using the set's equality and hashing behavior.
 
@@ -66,7 +66,7 @@ Checks membership using the set's equality and hashing behavior.
 const present = HashSet.has(HashSet.make("u1"), "u1");
 ```
 
-### [HashSet.remove](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/HashSet.ts:296)
+### [HashSet.remove](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/HashSet.ts#L296)
 
 Returns a new set without a value.
 
@@ -74,7 +74,7 @@ Returns a new set without a value.
 const remaining = HashSet.remove(HashSet.make("u1", "u2"), "u1");
 ```
 
-### [HashSet.union](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/HashSet.ts:366)
+### [HashSet.union](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/HashSet.ts#L366)
 
 Combines all values from two sets.
 
@@ -82,7 +82,7 @@ Combines all values from two sets.
 const all = HashSet.union(HashSet.make("a"), HashSet.make("b", "a"));
 ```
 
-### [HashSet.intersection](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/HashSet.ts:393)
+### [HashSet.intersection](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/HashSet.ts#L393)
 
 Keeps only values present in both sets.
 
@@ -90,7 +90,7 @@ Keeps only values present in both sets.
 const common = HashSet.intersection(HashSet.make("a", "b"), HashSet.make("b", "c"));
 ```
 
-### [HashSet.difference](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/HashSet.ts:420)
+### [HashSet.difference](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/HashSet.ts#L420)
 
 Keeps values in the first set that are absent from the second.
 
@@ -98,7 +98,7 @@ Keeps values in the first set that are absent from the second.
 const onlyA = HashSet.difference(HashSet.make("a", "b"), HashSet.make("b"));
 ```
 
-### [HashSet.isSubset](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/HashSet.ts:449)
+### [HashSet.isSubset](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/HashSet.ts#L449)
 
 Checks whether every value in one set is contained by another.
 
@@ -106,7 +106,7 @@ Checks whether every value in one set is contained by another.
 const subset = HashSet.isSubset(HashSet.make("a"), HashSet.make("a", "b"));
 ```
 
-### [HashSet.map](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/HashSet.ts:480)
+### [HashSet.map](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/HashSet.ts#L480)
 
 Transforms values into a new set; collisions are deduplicated.
 
@@ -114,7 +114,7 @@ Transforms values into a new set; collisions are deduplicated.
 const lengths = HashSet.map(HashSet.make("a", "bb"), (value) => value.length);
 ```
 
-### [HashSet.filter](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/HashSet.ts:506)
+### [HashSet.filter](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/HashSet.ts#L506)
 
 Keeps values that satisfy a predicate.
 
@@ -122,7 +122,7 @@ Keeps values that satisfy a predicate.
 const evens = HashSet.filter(HashSet.make(1, 2, 3), (value) => value % 2 === 0);
 ```
 
-### [HashSet.some](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/HashSet.ts:542)
+### [HashSet.some](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/HashSet.ts#L542)
 
 Checks whether at least one value satisfies a predicate.
 
@@ -130,7 +130,7 @@ Checks whether at least one value satisfies a predicate.
 const hasLarge = HashSet.some(HashSet.make(1, 2, 3), (value) => value > 2);
 ```
 
-### [HashSet.every](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/HashSet.ts:570)
+### [HashSet.every](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/HashSet.ts#L570)
 
 Checks whether every value satisfies a predicate.
 
@@ -138,7 +138,7 @@ Checks whether every value satisfies a predicate.
 const allPositive = HashSet.every(HashSet.make(1, 2, 3), (value) => value > 0);
 ```
 
-### [HashSet.reduce](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/HashSet.ts:599)
+### [HashSet.reduce](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/HashSet.ts#L599)
 
 Folds set values into one result.
 

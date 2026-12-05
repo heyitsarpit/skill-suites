@@ -29,7 +29,7 @@ Source: [Effect v4 `Sink` API](https://www.effect.website/docs/v4/api/effect/Sin
 
 `isSink`, `fromTransform`, `make`, `fromEffectEnd`, `fromQueue`, `fromPubSub`, `succeed`, `sync`, `suspend`, `fail`, `failSync`, `failCause`, `failCauseSync`, `die`, `never`, `foldArray`, `foldUntil`, `mapInput`, `mapInputEffect`, `mapInputArray`, `mapInputArrayEffect`, `mapEnd`, `mapEffectEnd`, `mapEffect`, `mapError`, `mapLeftover`, `reduceWhile`, `reduceWhileEffect`, `reduceWhileArray`, `reduceWhileArrayEffect`, `reduceArray`, `reduceEffect`, `findEffect`, `sum`, `count`, `takeWhileFilter`, `takeWhileEffect`, `takeWhileFilterEffect`, `takeUntil`, `takeUntilEffect`, `forEachArray`, `forEachWhile`, `forEachWhileArray`, `unwrap`, `summarized`, `withDuration`, `timed`, `provideContext`, `provideService`, `orElse`, `catchCause`, `onExit`, `ensuring`
 
-### [Sink.collect](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Sink.ts:1539)
+### [Sink.collect](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Sink.ts#L1539)
 
 Collects every input element into an array when the stream should be consumed completely.
 
@@ -37,7 +37,7 @@ Collects every input element into an array when the stream should be consumed co
 const values = Stream.run(Stream.make(1, 2, 3), Sink.collect<number>());
 ```
 
-### [Sink.fold](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Sink.ts:723)
+### [Sink.fold](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Sink.ts#L723)
 
 Accumulates input with an effectful step and can stop early, returning unconsumed values as leftovers.
 
@@ -62,7 +62,7 @@ const totalUnderLimit = Stream.run(
 );
 ```
 
-### [Sink.reduce](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Sink.ts:1358)
+### [Sink.reduce](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Sink.ts#L1358)
 
 Reduces all input elements into a value with a pure accumulator.
 
@@ -70,7 +70,7 @@ Reduces all input elements into a value with a pure accumulator.
 const total = Sink.reduce(() => 0, (sum, value: number) => sum + value);
 ```
 
-### [Sink.take](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Sink.ts:1121)
+### [Sink.take](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Sink.ts#L1121)
 
 Consumes at most `n` elements and preserves any over-read elements as leftovers.
 
@@ -78,7 +78,7 @@ Consumes at most `n` elements and preserves any over-read elements as leftovers.
 const firstTwo = Stream.run(Stream.make(1, 2, 3), Sink.take<number>(2));
 ```
 
-### [Sink.find](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Sink.ts:1464)
+### [Sink.find](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Sink.ts#L1464)
 
 Stops at the first matching input and returns it as an `Option`.
 
@@ -86,7 +86,7 @@ Stops at the first matching input and returns it as an `Option`.
 const match = Sink.find((value: number) => value > 10);
 ```
 
-### [Sink.takeWhile](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Sink.ts:1557)
+### [Sink.takeWhile](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Sink.ts#L1557)
 
 Collects the longest prefix satisfying a predicate and leaves the rest available to the next consumer.
 
@@ -94,7 +94,7 @@ Collects the longest prefix satisfying a predicate and leaves the rest available
 const prefix = Sink.takeWhile((value: number) => value < 3);
 ```
 
-### [Sink.head](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Sink.ts:1415)
+### [Sink.head](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Sink.ts#L1415)
 
 Returns the first input as an `Option`, or `None` for an empty stream.
 
@@ -102,7 +102,7 @@ Returns the first input as an `Option`, or `None` for an empty stream.
 const first = Stream.run(Stream.make("a", "b"), Sink.head<string>());
 ```
 
-### [Sink.last](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Sink.ts:1442)
+### [Sink.last](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Sink.ts#L1442)
 
 Consumes the stream to completion and returns its final input as an `Option`.
 
@@ -110,7 +110,7 @@ Consumes the stream to completion and returns its final input as an `Option`.
 const last = Stream.run(Stream.make("a", "b"), Sink.last<string>());
 ```
 
-### [Sink.forEach](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Sink.ts:1779)
+### [Sink.forEach](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Sink.ts#L1779)
 
 Runs an effect for every input element and completes with `void`.
 
@@ -127,7 +127,7 @@ const program = Stream.run(
 );
 ```
 
-### [Sink.drain](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Sink.ts:694)
+### [Sink.drain](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Sink.ts#L694)
 
 Consumes all input when neither the values nor an aggregate result are needed.
 
@@ -135,7 +135,7 @@ Consumes all input when neither the values nor an aggregate result are needed.
 const consumed = Stream.run(Stream.fromIterable([1, 2, 3]), Sink.drain);
 ```
 
-### [Sink.map](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Sink.ts:871)
+### [Sink.map](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Sink.ts#L871)
 
 Transforms a sink result without changing how it consumes input or handles leftovers.
 
@@ -143,7 +143,7 @@ Transforms a sink result without changing how it consumes input or handles lefto
 const count = Sink.collect<number>().pipe(Sink.map((values) => values.length));
 ```
 
-### [Sink.flatMap](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Sink.ts:1174)
+### [Sink.flatMap](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Sink.ts#L1174)
 
 Uses one sink's result to choose the next sink and feeds its leftovers into that sink first.
 
@@ -153,7 +153,7 @@ const rest = Sink.take<number>(1).pipe(
 );
 ```
 
-### [Sink.ignoreLeftover](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Sink.ts:677)
+### [Sink.ignoreLeftover](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Sink.ts#L677)
 
 Discards leftovers when a sink is the final consumer and no downstream stage will use them.
 
@@ -161,7 +161,7 @@ Discards leftovers when a sink is the final consumer and no downstream stage wil
 const firstTwoOnly = Sink.take<number>(2).pipe(Sink.ignoreLeftover);
 ```
 
-### [Sink.every](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Sink.ts:824)
+### [Sink.every](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Sink.ts#L824)
 
 Returns `true` only when every consumed input satisfies a pure predicate.
 
@@ -169,7 +169,7 @@ Returns `true` only when every consumed input satisfies a pure predicate.
 const allPositive = Sink.every((value: number) => value > 0);
 ```
 
-### [Sink.some](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Sink.ts:844)
+### [Sink.some](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Sink.ts#L844)
 
 Returns `true` when any consumed input satisfies a pure predicate.
 
@@ -177,7 +177,7 @@ Returns `true` when any consumed input satisfies a pure predicate.
 const hasError = Sink.some((line: string) => line.includes("ERROR"));
 ```
 
-### [Sink.fromEffect](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Sink.ts:449)
+### [Sink.fromEffect](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Sink.ts#L449)
 
 Creates a sink whose result comes from an effect and which does not consume upstream input.
 
@@ -185,7 +185,7 @@ Creates a sink whose result comes from an effect and which does not consume upst
 const version = Sink.fromEffect(Effect.succeed("v1"));
 ```
 
-### [Sink.toChannel](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Sink.ts:281)
+### [Sink.toChannel](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Sink.ts#L281)
 
 Exposes a sink as a low-level `Channel` for composition with channel pipelines.
 
@@ -193,7 +193,7 @@ Exposes a sink as a low-level `Channel` for composition with channel pipelines.
 const channel = Sink.toChannel(Sink.collect<number>());
 ```
 
-### [Sink.fromChannel](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Sink.ts:224)
+### [Sink.fromChannel](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Sink.ts#L224)
 
 Adapts a compatible `Channel` into a sink while preserving its result and leftovers.
 

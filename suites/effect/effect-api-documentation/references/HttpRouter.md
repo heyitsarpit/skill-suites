@@ -28,7 +28,7 @@ Source: [Effect v4 `HttpRouter` API](https://www.effect.website/docs/v4/api/effe
 
 `HttpRouter.RouteContext`, `HttpRouter.RouterConfig`, `HttpRouter.PathInput`, `HttpRouter.schemaPathParams`, `HttpRouter.prefixRoute`, `HttpRouter.use`, `HttpRouter.layer`, `HttpRouter.provideRequest`, `HttpRouter.disableLogger`, `HttpRouter.addGlobalMiddleware`
 
-### [HttpRouter.HttpRouter](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/http/HttpRouter.ts:47)
+### [HttpRouter.HttpRouter](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/http/HttpRouter.ts#L47)
 
 The router service stores routes, global middleware, and the effect that dispatches the current request.
 
@@ -38,7 +38,7 @@ import { HttpRouter } from "effect/unstable/http"
 const router = HttpRouter.HttpRouter
 ```
 
-### [HttpRouter.make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/http/HttpRouter.ts:118)
+### [HttpRouter.make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/http/HttpRouter.ts#L118)
 
 Constructs an empty router that can later be provided to route and middleware layers.
 
@@ -48,7 +48,7 @@ import { HttpRouter } from "effect/unstable/http"
 const router = HttpRouter.make
 ```
 
-### [HttpRouter.add](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/http/HttpRouter.ts:486)
+### [HttpRouter.add](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/http/HttpRouter.ts#L486)
 
 Creates a layer registering one route with a static response, response effect, or request-aware handler.
 
@@ -63,7 +63,7 @@ const health = HttpRouter.add(
 )
 ```
 
-### [HttpRouter.addAll](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/http/HttpRouter.ts:520)
+### [HttpRouter.addAll](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/http/HttpRouter.ts#L520)
 
 Registers a collection of routes together and can apply one path prefix to all of them.
 
@@ -73,7 +73,7 @@ const routes = HttpRouter.addAll([
 ], { prefix: "/v1" })
 ```
 
-### [HttpRouter.route](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/http/HttpRouter.ts:652)
+### [HttpRouter.route](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/http/HttpRouter.ts#L652)
 
 Builds a reusable `Route` value before registering it with `addAll` or another router.
 
@@ -85,7 +85,7 @@ const healthRoute = HttpRouter.route(
 )
 ```
 
-### [HttpRouter.schemaJson](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/http/HttpRouter.ts:305)
+### [HttpRouter.schemaJson](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/http/HttpRouter.ts#L305)
 
 Decodes request metadata and a JSON body with a `Schema`, failing on invalid JSON or schema input.
 
@@ -95,7 +95,7 @@ import { Schema } from "effect"
 const input = HttpRouter.schemaJson(Schema.Struct({ body: Schema.String }))
 ```
 
-### [HttpRouter.schemaNoBody](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/http/HttpRouter.ts:360)
+### [HttpRouter.schemaNoBody](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/http/HttpRouter.ts#L360)
 
 Decodes method, URL, headers, cookies, path parameters, and search parameters without reading the body.
 
@@ -105,7 +105,7 @@ import { Schema } from "effect"
 const request = HttpRouter.schemaNoBody(Schema.Struct({ method: Schema.String }))
 ```
 
-### [HttpRouter.schemaParams](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/http/HttpRouter.ts:411)
+### [HttpRouter.schemaParams](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/http/HttpRouter.ts#L411)
 
 Decodes path and search parameters together, with path values taking precedence when keys overlap.
 
@@ -115,7 +115,7 @@ import { Schema } from "effect"
 const params = HttpRouter.schemaParams(Schema.Struct({ id: Schema.String }))
 ```
 
-### [HttpRouter.params](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/http/HttpRouter.ts:287)
+### [HttpRouter.params](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/http/HttpRouter.ts#L287)
 
 Reads the captured path parameters for the current matched route.
 
@@ -123,7 +123,7 @@ Reads the captured path parameters for the current matched route.
 const id = Effect.map(HttpRouter.params, (params) => params.id)
 ```
 
-### [HttpRouter.middleware](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/http/HttpRouter.ts:919)
+### [HttpRouter.middleware](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/http/HttpRouter.ts#L919)
 
 Creates typed route middleware that can provide request services or handle route errors.
 
@@ -131,7 +131,7 @@ Creates typed route middleware that can provide request services or handle route
 const withRequestId = HttpRouter.middleware((effect) => effect)
 ```
 
-### [HttpRouter.cors](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/http/HttpRouter.ts:1153)
+### [HttpRouter.cors](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/http/HttpRouter.ts#L1153)
 
 Adds global CORS middleware with explicit origins, methods, headers, and credentials policy.
 
@@ -142,7 +142,7 @@ const cors = HttpRouter.cors({
 })
 ```
 
-### [HttpRouter.prefixPath](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/http/HttpRouter.ts:699)
+### [HttpRouter.prefixPath](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/http/HttpRouter.ts#L699)
 
 Combines a route path with a prefix while handling root and wildcard paths consistently.
 
@@ -150,7 +150,7 @@ Combines a route path with a prefix while handling root and wildcard paths consi
 const path = HttpRouter.prefixPath("/users", "/v1")
 ```
 
-### [HttpRouter.toHttpEffect](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/http/HttpRouter.ts:563)
+### [HttpRouter.toHttpEffect](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/http/HttpRouter.ts#L563)
 
 Builds the request-handling effect from an application layer, preserving router and request dependencies.
 
@@ -158,7 +158,7 @@ Builds the request-handling effect from an application layer, preserving router 
 const handler = HttpRouter.toHttpEffect(health)
 ```
 
-### [HttpRouter.serve](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/http/HttpRouter.ts:1219)
+### [HttpRouter.serve](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/http/HttpRouter.ts#L1219)
 
 Runs an application layer through an HTTP server, with optional server-wide middleware and router configuration.
 
@@ -166,7 +166,7 @@ Runs an application layer through an HTTP server, with optional server-wide midd
 const server = HttpRouter.serve(health)
 ```
 
-### [HttpRouter.toWebHandler](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/http/HttpRouter.ts:1283)
+### [HttpRouter.toWebHandler](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/http/HttpRouter.ts#L1283)
 
 Builds a Fetch-compatible handler and disposal function for serverless, worker, and test environments.
 

@@ -19,7 +19,7 @@ Source: installed declarations and JavaScript in `effect@4.1.4` (`node_modules/e
 
 `Terminal` (interface), `Size`, `Key`, `UserInput`
 
-### [Terminal.Terminal](/Users/arpit/Developer/flow-state/node_modules/effect/dist/Terminal.d.ts:180)
+### [Terminal.Terminal](https://unpkg.com/effect@4.1.4/dist/Terminal.d.ts#L180)
 
 The service tag for terminal capabilities. Yield it to get a `Terminal`, or provide one with `Layer.succeed(Terminal.Terminal, impl)`.
 
@@ -59,7 +59,7 @@ export const dims = Effect.gen(function*() {
 })
 ```
 
-### [Terminal.make](/Users/arpit/Developer/flow-state/node_modules/effect/dist/Terminal.d.ts:200)
+### [Terminal.make](https://unpkg.com/effect@4.1.4/dist/Terminal.d.ts#L200)
 
 Creates a `Terminal` service implementation from the members of the interface. The result is a `Terminal` value, so it can be passed to `Layer.succeed(Terminal.Terminal, ...)`.
 
@@ -90,7 +90,7 @@ export const stub = Terminal.make({
 export const TerminalStub = Layer.succeed(Terminal.Terminal, stub)
 ```
 
-### [Terminal.QuitError](/Users/arpit/Developer/flow-state/node_modules/effect/dist/Terminal.d.ts:140)
+### [Terminal.QuitError](https://unpkg.com/effect@4.1.4/dist/Terminal.d.ts#L140)
 
 The error `readLine` fails with when the user cancels, usually with Ctrl+C. It is a `Schema.Error("QuitError")` class with `_tag: "QuitError"` (`Terminal.js:21`).
 
@@ -119,7 +119,7 @@ export const ask = Effect.gen(function*() {
 })
 ```
 
-### [Terminal.isQuitError](/Users/arpit/Developer/flow-state/node_modules/effect/dist/Terminal.d.ts:167)
+### [Terminal.isQuitError](https://unpkg.com/effect@4.1.4/dist/Terminal.d.ts#L167)
 
 Returns `true` for a `QuitError`, and narrows an unknown failure to it.
 

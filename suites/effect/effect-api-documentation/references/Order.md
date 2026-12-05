@@ -25,7 +25,7 @@ Source: [Effect v4 `Order` API](https://www.effect.website/docs/v4/api/effect/Or
 
 `make`, `Boolean`, `BigInt`, `Date`, `alwaysEqual`, `combineAll`, `Array`, `isLessThanOrEqualTo`, `isGreaterThanOrEqualTo`, `isBetween`, `makeReducer`
 
-### [Order.Order](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Order.ts:53)
+### [Order.Order](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Order.ts#L53)
 
 Represents a total ordering that returns `-1`, `0`, or `1`.
 
@@ -33,7 +33,7 @@ Represents a total ordering that returns `-1`, `0`, or `1`.
 const byLength: Order.Order<string> = (a, b) => Order.Number(a.length, b.length);
 ```
 
-### [Order.mapInput](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Order.ts:444)
+### [Order.mapInput](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Order.ts#L444)
 
 Orders a larger value by mapping it to a value with an existing order.
 
@@ -41,7 +41,7 @@ Orders a larger value by mapping it to a value with an existing order.
 const byAge = Order.mapInput(Order.Number, (user: { age: number }) => user.age);
 ```
 
-### [Order.combine](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Order.ts:315)
+### [Order.combine](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Order.ts#L315)
 
 Uses the second order only when the first order reports equality.
 
@@ -51,7 +51,7 @@ const byAge = Order.mapInput(Order.Number, (user: { age: number }) => user.age);
 const byNameThenAge = Order.combine(byName, byAge);
 ```
 
-### [Order.Struct](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Order.ts:618)
+### [Order.Struct](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Order.ts#L618)
 
 Builds lexicographic ordering for object fields in declaration order.
 
@@ -60,7 +60,7 @@ const byUser = Order.Struct({ name: Order.String, age: Order.Number });
 const result = byUser({ name: "Ada", age: 30 }, { name: "Ada", age: 31 });
 ```
 
-### [Order.Tuple](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Order.ts:513)
+### [Order.Tuple](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Order.ts#L513)
 
 Orders fixed-length tuples position by position.
 
@@ -69,7 +69,7 @@ const byPair = Order.Tuple([Order.Number, Order.String]);
 const result = byPair([1, "b"], [1, "a"]);
 ```
 
-### [Order.Number](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Order.ts:177)
+### [Order.Number](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Order.ts#L177)
 
 Orders numbers numerically.
 
@@ -77,7 +77,7 @@ Orders numbers numerically.
 const result = Order.Number(2, 10);
 ```
 
-### [Order.String](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Order.ts:144)
+### [Order.String](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Order.ts#L144)
 
 Orders strings lexicographically.
 
@@ -85,7 +85,7 @@ Orders strings lexicographically.
 const result = Order.String("apple", "banana");
 ```
 
-### [Order.flip](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Order.ts:269)
+### [Order.flip](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Order.ts#L269)
 
 Reverses an existing order.
 
@@ -94,7 +94,7 @@ const descending = Order.flip(Order.Number);
 const result = descending(1, 2);
 ```
 
-### [Order.clamp](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Order.ts:873)
+### [Order.clamp](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Order.ts#L873)
 
 Restricts a value to an inclusive minimum and maximum.
 
@@ -103,7 +103,7 @@ const clamp = Order.clamp(Order.Number)({ minimum: 0, maximum: 10 });
 const value = clamp(12);
 ```
 
-### [Order.min](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Order.ts:800)
+### [Order.min](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Order.ts#L800)
 
 Selects the smaller of two values according to an order.
 
@@ -111,7 +111,7 @@ Selects the smaller of two values according to an order.
 const value = Order.min(Order.Number)(3, 8);
 ```
 
-### [Order.max](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Order.ts:835)
+### [Order.max](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Order.ts#L835)
 
 Selects the larger of two values according to an order.
 
@@ -119,7 +119,7 @@ Selects the larger of two values according to an order.
 const value = Order.max(Order.Number)(3, 8);
 ```
 
-### [Order.isBetween](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Order.ts:926)
+### [Order.isBetween](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Order.ts#L926)
 
 Checks whether a value falls inside an inclusive range.
 
@@ -128,7 +128,7 @@ const inRange = Order.isBetween(Order.Number)({ minimum: 1, maximum: 5 });
 const accepted = inRange(3);
 ```
 
-### [Order.isLessThan](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Order.ts:662)
+### [Order.isLessThan](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Order.ts#L662)
 
 Turns an order into a strict less-than predicate.
 
@@ -137,7 +137,7 @@ const isEarlier = Order.isLessThan(Order.Number);
 const accepted = isEarlier(1, 2);
 ```
 
-### [Order.isGreaterThan](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Order.ts:696)
+### [Order.isGreaterThan](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Order.ts#L696)
 
 Turns an order into a strict greater-than predicate.
 

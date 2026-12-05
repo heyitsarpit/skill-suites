@@ -18,7 +18,7 @@ Source: [Effect v4 `HttpApiClient` API](https://www.effect.website/docs/v4/api/e
 
 `HttpApiClient.makeClient`, `HttpApiClient.Client.Group`, `HttpApiClient.Client.Method`, `HttpApiClient.ForApi`, `HttpApiClient.UrlBuilder`
 
-### [HttpApiClient.make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/httpapi/HttpApiClient.ts:476)
+### [HttpApiClient.make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/httpapi/HttpApiClient.ts#L476)
 
 Builds a client for every group and endpoint using the `HttpClient` service from the environment.
 
@@ -31,7 +31,7 @@ const client = Effect.gen(function*() {
 })
 ```
 
-### [HttpApiClient.makeWith](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/httpapi/HttpApiClient.ts:504)
+### [HttpApiClient.makeWith](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/httpapi/HttpApiClient.ts#L504)
 
 Builds a typed client from an explicitly supplied `HttpClient`, which is useful for custom transports, retries, tracing, and tests.
 
@@ -43,7 +43,7 @@ declare const httpClient: HttpClient.HttpClient
 const client = HttpApiClient.makeWith(api, { httpClient, baseUrl: "https://api.example.com" })
 ```
 
-### [HttpApiClient.group](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/httpapi/HttpApiClient.ts:542)
+### [HttpApiClient.group](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/httpapi/HttpApiClient.ts#L542)
 
 Builds only one group's typed client methods, reducing the dependency and surface area of a focused consumer.
 
@@ -55,7 +55,7 @@ declare const httpClient: HttpClient.HttpClient
 const users = HttpApiClient.group(api, { group: "users", httpClient })
 ```
 
-### [HttpApiClient.endpoint](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/httpapi/HttpApiClient.ts:592)
+### [HttpApiClient.endpoint](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/httpapi/HttpApiClient.ts#L592)
 
 Builds a client method for one endpoint, useful when a consumer should not construct a full API client.
 
@@ -71,7 +71,7 @@ const getUser = HttpApiClient.endpoint(api, {
 })
 ```
 
-### [HttpApiClient.urlBuilder](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/httpapi/HttpApiClient.ts:657)
+### [HttpApiClient.urlBuilder](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/httpapi/HttpApiClient.ts#L657)
 
 Creates a typed URL builder that encodes path parameters and query values according to endpoint schemas.
 
@@ -80,7 +80,7 @@ const buildUrl = HttpApiClient.urlBuilder(api, { baseUrl: "https://api.example.c
 const url = buildUrl.users.getUser({ params: { id: "u1" } })
 ```
 
-### [HttpApiClient.Client](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/httpapi/HttpApiClient.ts:50)
+### [HttpApiClient.Client](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/httpapi/HttpApiClient.ts#L50)
 
 `Client` is the generated type-level shape of an API client, preserving group and endpoint request signatures.
 

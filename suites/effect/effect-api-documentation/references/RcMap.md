@@ -18,7 +18,7 @@ Source: [Effect v4 `RcMap` API](https://www.effect.website/docs/v4/api/effect/Rc
 
 `State`
 
-### [RcMap.RcMap](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/RcMap.ts:73)
+### [RcMap.RcMap](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/RcMap.ts#L73)
 
 Represents a scoped, reference-counted map of resources keyed by application values.
 
@@ -28,7 +28,7 @@ const resources: RcMap.RcMap<string, string, never> = yield* RcMap.make({
 });
 ```
 
-### [RcMap.make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/RcMap.ts:235)
+### [RcMap.make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/RcMap.ts#L235)
 
 Creates a resource map whose lookup effect runs once per key and whose entries close when no longer referenced.
 
@@ -43,7 +43,7 @@ const resources = yield* RcMap.make({
 });
 ```
 
-### [RcMap.get](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/RcMap.ts:326)
+### [RcMap.get](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/RcMap.ts#L326)
 
 Acquires or retains the resource for a key and releases that reference with the current scope.
 
@@ -51,7 +51,7 @@ Acquires or retains the resource for a key and releases that reference with the 
 const connection = yield* RcMap.get(resources, "primary");
 ```
 
-### [RcMap.has](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/RcMap.ts:541)
+### [RcMap.has](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/RcMap.ts#L541)
 
 Checks whether a key is currently stored without acquiring a missing resource.
 
@@ -59,7 +59,7 @@ Checks whether a key is currently stored without acquiring a missing resource.
 const cached = yield* RcMap.has(resources, "primary");
 ```
 
-### [RcMap.keys](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/RcMap.ts:454)
+### [RcMap.keys](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/RcMap.ts#L454)
 
 Returns the keys currently stored in the map.
 
@@ -67,7 +67,7 @@ Returns the keys currently stored in the map.
 const keys = yield* RcMap.keys(resources);
 ```
 
-### [RcMap.invalidate](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/RcMap.ts:500)
+### [RcMap.invalidate](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/RcMap.ts#L500)
 
 Removes a key so its next access runs the lookup again, releasing it when no scope still uses it.
 
@@ -75,7 +75,7 @@ Removes a key so its next access runs the lookup again, releasing it when no sco
 yield* RcMap.invalidate(resources, "primary");
 ```
 
-### [RcMap.touch](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/RcMap.ts:594)
+### [RcMap.touch](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/RcMap.ts#L594)
 
 Resets the idle lifetime for a stored resource without acquiring another reference.
 

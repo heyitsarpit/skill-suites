@@ -58,7 +58,7 @@ Source: [Effect v4 `Effect` API](https://www.effect.website/docs/v4/api/effect/E
 
 `isEffect`, `partition`, `validate`, `findFirst`, `findFirstFilter`, `forEach`, `whileLoop`, `succeedNone`, `succeedSome`, `Do`, `bindTo`, `bind`, `failSync`, `failCause`, `failCauseSync`, `die`, `dieSync`, `yieldNow`, `never`, `fromResult`, `fromOption`, `fromNullishOr`, `transposeOption`, `flatten`, `andThen`, `result`, `option`, `exit`, `as`, `asSome`, `asVoid`, `flip`, `catchTags`, `catchReason`, `catchReasons`, `catchCause`, `catchDefect`, `catchIf`, `mapBoth`, `orDie`, `tapError`, `retryOrElse`, `eventually`, `ignore`, `ignoreCause`, `orElseSucceed`, `firstSuccessOf`, `timeoutOption`, `timeoutOrElse`, `delay`, `timed`, `raceFirst`, `raceAll`, `raceAllFirst`, `filter`, `filterMap`, `filterOrElse`, `filterOrFail`, `when`, `context`, `setContext`, `updateContext`, `updateService`, `provideServiceEffect`, `withConcurrency`, `scopedWith`, `acquireDisposable`, `onError`, `cached`, `cachedWithTTL`, `interrupt`, `interruptible`, `onInterrupt`, `uninterruptible`, `uninterruptibleMask`, `forever`, `repeat`, `replicate`, `schedule`, `tracer`, `withTracer`, `makeSpan`, `withSpan`, `forkScoped`, `forkDetach`, `awaitAllChildren`, `fiber`, `fiberId`, `runFork`, `runCallback`
 
-### [Effect.Effect](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:116)
+### [Effect.Effect](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L116)
 
 `Effect<A, E, R>` describes a computation that may succeed with `A`, fail with `E`, and require services `R`.
 
@@ -66,7 +66,7 @@ Source: [Effect v4 `Effect` API](https://www.effect.website/docs/v4/api/effect/E
 const program: Effect.Effect<string, never, never> = Effect.succeed("ready");
 ```
 
-### [Effect.Success](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:173)
+### [Effect.Success](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L173)
 
 Extracts `A`, the success type, from an `Effect` type.
 
@@ -75,7 +75,7 @@ declare const program: Effect.Effect<number, Error, never>;
 type A = Effect.Success<typeof program>; // number
 ```
 
-### [Effect.Error](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:194)
+### [Effect.Error](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L194)
 
 Extracts `E`, the typed failure type, from an `Effect` type.
 
@@ -84,9 +84,9 @@ declare const program: Effect.Effect<number, Error, never>;
 type E = Effect.Error<typeof program>; // Error
 ```
 
-### [Effect.Services](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:211)
+### [Effect.Services](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L211)
 
-Extracts `R`, the required services type, from an `Effect` type. The [Effect type recipe](/Users/arpit/Developer/flow-state/codebases/effect-website/apps/web/src/content/docs/v4/getting-started/the-effect-type.mdx) demonstrates extracting `A`, `E`, and `R` together.
+Extracts `R`, the required services type, from an `Effect` type. The [Effect type recipe](https://github.com/Effect-TS/website/blob/6ee985b191a6e9135fb9853853f300b25ea587ad/apps/web/src/content/docs/v4/getting-started/the-effect-type.mdx) demonstrates extracting `A`, `E`, and `R` together.
 
 ```ts
 const Logger = Context.Service<{ readonly log: (message: string) => void }>("Logger");
@@ -94,7 +94,7 @@ declare const program: Effect.Effect<number, Error, typeof Logger>;
 type R = Effect.Services<typeof program>; // typeof Logger
 ```
 
-### [Effect.sync](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:1141)
+### [Effect.sync](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L1141)
 
 Creates a lazy effect from a synchronous computation that does not reject through the typed error channel.
 
@@ -102,7 +102,7 @@ Creates a lazy effect from a synchronous computation that does not reject throug
 const now = Effect.sync(() => Date.now());
 ```
 
-### [Effect.suspend](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:1101)
+### [Effect.suspend](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L1101)
 
 Defers construction of an effect until the effect runs, which is useful for branching or recursive effect definitions.
 
@@ -112,7 +112,7 @@ const divide = (a: number, b: number) => Effect.suspend(() =>
 );
 ```
 
-### [Effect.gen](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:1405)
+### [Effect.gen](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L1405)
 
 Builds a readable sequential workflow by yielding `Effect` values.
 
@@ -123,7 +123,7 @@ const program = Effect.gen(function*() {
 });
 ```
 
-### [Effect.map](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:2356)
+### [Effect.map](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L2356)
 
 Transforms a successful value while preserving the effect's failure and service requirements.
 
@@ -131,7 +131,7 @@ Transforms a successful value while preserving the effect's failure and service 
 const length = Effect.succeed("hello").pipe(Effect.map((value) => value.length));
 ```
 
-### [Effect.flatMap](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:1958)
+### [Effect.flatMap](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L1958)
 
 Sequences an effectful function without nesting effects.
 
@@ -141,7 +141,7 @@ const user = Effect.succeed("u1").pipe(
 );
 ```
 
-### [Effect.tap](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:2135)
+### [Effect.tap](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L2135)
 
 Runs an effectful observation after success while preserving the original success value.
 
@@ -151,7 +151,7 @@ const observed = Effect.succeed(42).pipe(
 );
 ```
 
-### [Effect.all](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:514)
+### [Effect.all](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L514)
 
 Runs a collection or record of effects and combines their successful values.
 
@@ -159,7 +159,7 @@ Runs a collection or record of effects and combines their successful values.
 const config = Effect.all({ host: Effect.succeed("localhost"), port: Effect.succeed(8080) });
 ```
 
-### [Effect.zip](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:2543)
+### [Effect.zip](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L2543)
 
 Runs two effects and combines their successful values into a tuple.
 
@@ -167,7 +167,7 @@ Runs two effects and combines their successful values into a tuple.
 const pair = Effect.zip(Effect.succeed(1), Effect.succeed("one"));
 ```
 
-### [Effect.zipWith](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:2602)
+### [Effect.zipWith](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L2602)
 
 Runs two effects and combines their successful values with a function.
 
@@ -175,7 +175,7 @@ Runs two effects and combines their successful values with a function.
 const total = Effect.zipWith(Effect.succeed(2), Effect.succeed(3), (a, b) => a + b);
 ```
 
-### [Effect.tryPromise](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:943)
+### [Effect.tryPromise](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L943)
 
 Lifts a rejecting or throwing promise computation into the typed error channel.
 
@@ -183,7 +183,7 @@ Lifts a rejecting or throwing promise computation into the typed error channel.
 const fetchUser = (id: string) => Effect.tryPromise(() => fetch(`/users/${id}`));
 ```
 
-### [Effect.promise](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:869)
+### [Effect.promise](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L869)
 
 Lifts an asynchronous computation known not to reject into an `Effect`.
 
@@ -191,7 +191,7 @@ Lifts an asynchronous computation known not to reject into an `Effect`.
 const now = Effect.promise(() => Promise.resolve(Date.now()));
 ```
 
-### [Effect.succeed](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:973)
+### [Effect.succeed](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L973)
 
 Creates an effect that succeeds with a value.
 
@@ -199,7 +199,7 @@ Creates an effect that succeeds with a value.
 const ready = Effect.succeed({ status: "ready" as const });
 ```
 
-### [Effect.fail](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:1478)
+### [Effect.fail](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L1478)
 
 Creates an effect that fails with a recoverable, typed error.
 
@@ -207,7 +207,7 @@ Creates an effect that fails with a recoverable, typed error.
 const missing = Effect.fail({ _tag: "MissingUser" as const, id: "u1" });
 ```
 
-### [Effect.catch](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:2656)
+### [Effect.catch](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L2656)
 
 Recovers from any typed failure with a fallback effect while leaving defects outside the typed error channel.
 
@@ -215,7 +215,7 @@ Recovers from any typed failure with a fallback effect while leaving defects out
 const recovered = Effect.catch(Effect.fail("missing"), () => Effect.succeed("fallback"));
 ```
 
-### [Effect.catchTag](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:2703)
+### [Effect.catchTag](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L2703)
 
 Recovers from one tagged error while preserving exhaustive typed error handling.
 
@@ -225,7 +225,7 @@ const recovered = missing.pipe(
 );
 ```
 
-### [Effect.mapError](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:3533)
+### [Effect.mapError](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L3533)
 
 Transforms the typed failure channel while preserving success and service requirements.
 
@@ -233,7 +233,7 @@ Transforms the typed failure channel while preserving success and service requir
 const typed = Effect.fail("missing").pipe(Effect.mapError((message) => new Error(message)));
 ```
 
-### [Effect.retry](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:4040)
+### [Effect.retry](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L4040)
 
 Retries failures according to a `Schedule` policy.
 
@@ -241,7 +241,7 @@ Retries failures according to a `Schedule` policy.
 const retried = Effect.fail("temporary").pipe(Effect.retry(Schedule.recurs(3)));
 ```
 
-### [Effect.timeout](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:4494)
+### [Effect.timeout](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L4494)
 
 Interrupts an effect that does not complete before the supplied duration and adds a timeout failure.
 
@@ -249,7 +249,7 @@ Interrupts an effect that does not complete before the supplied duration and add
 const bounded = Effect.succeed("ready").pipe(Effect.timeout("1 second"));
 ```
 
-### [Effect.sleep](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:4682)
+### [Effect.sleep](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L4682)
 
 Suspends the current effect for a duration.
 
@@ -257,7 +257,7 @@ Suspends the current effect for a duration.
 const wait = Effect.sleep("250 millis");
 ```
 
-### [Effect.race](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:4827)
+### [Effect.race](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L4827)
 
 Runs two effects and returns the first successful result, interrupting the loser.
 
@@ -268,7 +268,7 @@ const first = Effect.race(
 );
 ```
 
-### [Effect.match](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:5318)
+### [Effect.match](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L5318)
 
 Handles success and typed failure with pure functions and returns an effect that cannot fail through its typed error channel.
 
@@ -279,7 +279,7 @@ const label = Effect.match(Effect.fail("missing"), {
 });
 ```
 
-### [Effect.matchEffect](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:5641)
+### [Effect.matchEffect](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L5641)
 
 Handles success and typed failure with effectful branches.
 
@@ -290,7 +290,7 @@ const handled = Effect.matchEffect(Effect.succeed(1), {
 });
 ```
 
-### [Effect.provide](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:5862)
+### [Effect.provide](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L5862)
 
 Provides a `Layer` to an effect and removes the layer's services from the effect requirements.
 
@@ -301,7 +301,7 @@ const program = Effect.service(Logger).pipe(
 );
 ```
 
-### [Effect.provideContext](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:5950)
+### [Effect.provideContext](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L5950)
 
 Supplies several services from a `Context` and removes them from the effect's requirements.
 
@@ -312,7 +312,7 @@ const program = Effect.service(Logger).pipe(
 );
 ```
 
-### [Effect.service](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:6030)
+### [Effect.service](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L6030)
 
 Reads one required service from the current context.
 
@@ -324,7 +324,7 @@ const program = Effect.gen(function*() {
 });
 ```
 
-### [Effect.serviceOption](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:6072)
+### [Effect.serviceOption](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L6072)
 
 Reads a service when it is present and returns `Option.none()` when it is absent. Unlike `Effect.service`, the resulting effect has no service requirement, so it is appropriate for optional host capabilities.
 
@@ -333,7 +333,7 @@ const Metrics = Context.Service<{ readonly count: (name: string) => void }>("Met
 const maybeMetrics = Effect.serviceOption(Metrics)
 ```
 
-### [Effect.contextWith](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:5824)
+### [Effect.contextWith](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L5824)
 
 Derives an effect from the complete current service context.
 
@@ -342,7 +342,7 @@ const Counter = Context.Service<number>("Counter");
 const current = Effect.contextWith((services) => Effect.succeed(Context.get(services, Counter)));
 ```
 
-### [Effect.provideService](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:6221)
+### [Effect.provideService](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L6221)
 
 Provides one concrete service implementation directly to an effect.
 
@@ -353,7 +353,7 @@ const program = Effect.service(Logger).pipe(
 );
 ```
 
-### [Effect.request](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:8457)
+### [Effect.request](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L8457)
 
 Enqueues a typed `Request` through a `RequestResolver`. The returned effect preserves the request success, error, and service requirement types; batching and completion are owned by the resolver.
 
@@ -370,7 +370,7 @@ declare const resolver: RequestResolver.RequestResolver<GetUser>
 const user = Effect.request(GetUser({ id: "user-1" }), resolver)
 ```
 
-### [Effect.acquireRelease](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:6545)
+### [Effect.acquireRelease](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L6545)
 
 Acquires a resource and registers its release action with the current scope.
 
@@ -382,7 +382,7 @@ const connection = Effect.acquireRelease(
 const program = Effect.scoped(connection);
 ```
 
-### [Effect.acquireUseRelease](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:6677)
+### [Effect.acquireUseRelease](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L6677)
 
 Acquires a resource, uses it, and runs release logic whether use succeeds or fails.
 
@@ -394,7 +394,7 @@ const program = Effect.acquireUseRelease(
 );
 ```
 
-### [Effect.ensuring](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:6777)
+### [Effect.ensuring](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L6777)
 
 Runs a finalizer when an effect that starts execution succeeds, fails, or is interrupted.
 
@@ -402,7 +402,7 @@ Runs a finalizer when an effect that starts execution succeeds, fails, or is int
 const safe = Effect.ensuring(Effect.succeed("done"), Effect.log("cleanup"));
 ```
 
-### [Effect.onExit](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:6941)
+### [Effect.onExit](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L6941)
 
 Runs an effectful cleanup or observation with the source effect's `Exit` value.
 
@@ -410,7 +410,7 @@ Runs an effectful cleanup or observation with the source effect's `Exit` value.
 const observed = Effect.onExit(Effect.succeed(42), (exit) => Effect.sync(() => console.log(exit)));
 ```
 
-### [Effect.addFinalizer](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:6731)
+### [Effect.addFinalizer](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L6731)
 
 Registers cleanup in the current scope without tying it to a specific resource value.
 
@@ -423,7 +423,7 @@ const program = Effect.scoped(
 );
 ```
 
-### [Effect.scoped](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:6432)
+### [Effect.scoped](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L6432)
 
 Creates a scope around an effect and closes it when the effect exits.
 
@@ -433,7 +433,7 @@ const program = Effect.scoped(
 );
 ```
 
-### [Effect.forkChild](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:8546)
+### [Effect.forkChild](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L8546)
 
 Starts child work in a fiber that remains owned by the parent workflow.
 
@@ -444,7 +444,7 @@ const program = Effect.gen(function*() {
 });
 ```
 
-### [Effect.runPromise](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:9020)
+### [Effect.runPromise](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L9020)
 
 Executes an effect and returns its successful result as a Promise; failures reject.
 
@@ -452,7 +452,7 @@ Executes an effect and returns its successful result as a Promise; failures reje
 const result = Effect.runPromise(Effect.succeed(1));
 ```
 
-### [Effect.runPromiseExit](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:9111)
+### [Effect.runPromiseExit](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L9111)
 
 Executes an effect and resolves with an `Exit` so success and failure remain data.
 
@@ -460,7 +460,7 @@ Executes an effect and resolves with an `Exit` so success and failure remain dat
 const result = Effect.runPromiseExit(Effect.fail("missing"));
 ```
 
-### [Effect.runSync](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:9219)
+### [Effect.runSync](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L9219)
 
 Executes an effect synchronously; failure or asynchronous work throws.
 
@@ -468,7 +468,7 @@ Executes an effect synchronously; failure or asynchronous work throws.
 const result = Effect.runSync(Effect.succeed(1));
 ```
 
-### [Effect.runForkWith](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:8880)
+### [Effect.runForkWith](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L8880)
 
 Runs an effect with an explicit service context and returns its running fiber.
 
@@ -478,7 +478,7 @@ const services = Context.make(Logger, { log: console.log });
 const fiber = Effect.runForkWith(services)(Effect.service(Logger));
 ```
 
-### [Effect.fn](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:13682)
+### [Effect.fn](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L13682)
 
 Defines a reusable traced function whose body yields an `Effect` workflow.
 
@@ -501,7 +501,7 @@ const formatLength = Effect.fn("formatLength")(
 );
 ```
 
-### [Effect.fnUntraced](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:13563)
+### [Effect.fnUntraced](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L13563)
 
 Defines the same reusable generator-style function without tracing metadata.
 
@@ -511,7 +511,7 @@ const getLength = Effect.fnUntraced(function*(value: string) {
 });
 ```
 
-### [Effect.callback](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:1200)
+### [Effect.callback](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L1200)
 
 Lifts callback-based APIs into an interruptible effect and lets registration return cleanup.
 
@@ -524,7 +524,7 @@ const delay = (ms: number) => Effect.callback<void>((resume) => {
 
 ### Changes since 4.0.5
 
-- `catchIf` takes `Refinement<NoInfer<E>, EB>` ([Effect.d.ts:5673](/Users/arpit/Developer/flow-state/node_modules/effect/dist/Effect.d.ts:5673)).
+- `catchIf` takes `Refinement<NoInfer<E>, EB>` ([Effect.d.ts:5673](https://unpkg.com/effect@4.1.4/dist/Effect.d.ts#L5673)).
 - `ignore` and `ignoreCause` accept `log: "Unhandled"` (4.1.0).
 - `fnUntraced` and `fnUntracedEager` accept `({ self }, body)` (4.1.0).
 - `race`, `raceFirst`, `raceAll`, `raceAllFirst` and `timeoutOption` no longer drop a loser's result (4.1.3, #10367).

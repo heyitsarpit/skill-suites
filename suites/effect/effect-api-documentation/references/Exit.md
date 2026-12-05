@@ -21,7 +21,7 @@ Source: [Effect v4 `Exit` API](https://www.effect.website/docs/v4/api/effect/Exi
 
 `TypeId`, `Proto`, `Success`, `Failure`, `isExit`, `failCause`, `die`, `interrupt`, `hasFails`, `hasDies`, `hasInterrupts`, `filterSuccess`, `filterValue`, `filterFailure`, `filterCause`, `findError`, `findDefect`, `mapBoth`, `asVoid`, `asVoidAll`, `findErrorOption`
 
-### [Exit.match](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Exit.ts:787)
+### [Exit.match](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Exit.ts#L787)
 
 Handles success and failure branches while keeping the `Cause` visible in the failure branch.
 
@@ -32,7 +32,7 @@ const message = Exit.match(Exit.succeed(42), {
 });
 ```
 
-### [Exit.succeed](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Exit.ts:219)
+### [Exit.succeed](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Exit.ts#L219)
 
 Creates a successful `Exit` containing a value.
 
@@ -40,7 +40,7 @@ Creates a successful `Exit` containing a value.
 const success = Exit.succeed({ status: "ok" as const });
 ```
 
-### [Exit.fail](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Exit.ts:282)
+### [Exit.fail](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Exit.ts#L282)
 
 Creates a failed `Exit` containing a typed error as a `Cause.Fail`.
 
@@ -48,7 +48,7 @@ Creates a failed `Exit` containing a typed error as a `Cause.Fail`.
 const failure = Exit.fail("invalid input");
 ```
 
-### [Exit.isSuccess](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Exit.ts:403)
+### [Exit.isSuccess](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Exit.ts#L403)
 
 Narrows an `Exit` to its successful branch.
 
@@ -57,7 +57,7 @@ const exit = Exit.succeed(42);
 if (Exit.isSuccess(exit)) console.log(exit.value);
 ```
 
-### [Exit.isFailure](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Exit.ts:431)
+### [Exit.isFailure](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Exit.ts#L431)
 
 Narrows an `Exit` to its failed branch and exposes its `Cause`.
 
@@ -66,7 +66,7 @@ const exit = Exit.fail("invalid");
 if (Exit.isFailure(exit)) console.log(exit.cause);
 ```
 
-### [Exit.map](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Exit.ts:830)
+### [Exit.map](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Exit.ts#L830)
 
 Transforms a success value while preserving failure causes.
 
@@ -74,7 +74,7 @@ Transforms a success value while preserving failure causes.
 const doubled = Exit.map(Exit.succeed(21), (value) => value * 2);
 ```
 
-### [Exit.mapError](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Exit.ts:871)
+### [Exit.mapError](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Exit.ts#L871)
 
 Transforms typed errors inside a failed `Exit` without changing its success value.
 
@@ -82,7 +82,7 @@ Transforms typed errors inside a failed `Exit` without changing its success valu
 const renamed = Exit.mapError(Exit.fail("bad"), (error) => new Error(error));
 ```
 
-### [Exit.getSuccess](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Exit.ts:1020)
+### [Exit.getSuccess](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Exit.ts#L1020)
 
 Extracts the success value as an `Option`, returning `None` for failure.
 
@@ -90,7 +90,7 @@ Extracts the success value as an `Option`, returning `None` for failure.
 const value = Exit.getSuccess(Exit.succeed(42));
 ```
 
-### [Exit.getCause](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Exit.ts:1049)
+### [Exit.getCause](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Exit.ts#L1049)
 
 Extracts the failure `Cause` as an `Option`, returning `None` for success.
 
@@ -98,7 +98,7 @@ Extracts the failure `Cause` as an `Option`, returning `None` for success.
 const cause = Exit.getCause(Exit.fail("bad"));
 ```
 
-### [Exit](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Exit.ts:59)
+### [Exit](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Exit.ts#L59)
 
 `Exit<A, E>` is the data representation of an effect's success or structured failure.
 
@@ -108,4 +108,4 @@ const result: Exit.Exit<number, string> = Exit.succeed(42);
 
 ### Changes since 4.0.5
 
-- `hasFails`, `hasDies` and `hasInterrupts` return `boolean`, no longer a type guard ([Exit.d.ts:448](/Users/arpit/Developer/flow-state/node_modules/effect/dist/Exit.d.ts:448)); narrow with `Exit.isFailure` instead.
+- `hasFails`, `hasDies` and `hasInterrupts` return `boolean`, no longer a type guard ([Exit.d.ts:448](https://unpkg.com/effect@4.1.4/dist/Exit.d.ts#L448)); narrow with `Exit.isFailure` instead.

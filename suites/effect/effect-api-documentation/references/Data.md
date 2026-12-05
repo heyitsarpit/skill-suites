@@ -24,7 +24,7 @@ Examples omit `readonly` because `Data` already provides immutable value types.
 
 `TaggedEnum.ConstructorFrom`, `TaggedEnum.GenericMatchers`
 
-### [Data.Class](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Data.ts:51)
+### [Data.Class](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Data.ts#L51)
 
 Defines an immutable data class with structural equality and hashing.
 
@@ -33,7 +33,7 @@ class User extends Data.Class<{ id: string }> {}
 const user = new User({ id: "u1" });
 ```
 
-### [Data.TaggedClass](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Data.ts:96)
+### [Data.TaggedClass](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Data.ts#L96)
 
 Creates a `Data.Class` variant with a literal `_tag` discriminator.
 
@@ -42,7 +42,7 @@ class Admin extends Data.TaggedClass("Admin")<{ id: string }> {}
 const admin = new Admin({ id: "u1" });
 ```
 
-### [Data.TaggedEnum](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Data.ts:149)
+### [Data.TaggedEnum](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Data.ts#L149)
 
 Provides the type-level shape for a discriminated union of immutable variants.
 Each key becomes the variant's immutable `_tag`; variant records must not define
@@ -55,7 +55,7 @@ type State = Data.TaggedEnum<{
 }>;
 ```
 
-### [Data.TaggedEnum.WithGenerics](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Data.ts:224)
+### [Data.TaggedEnum.WithGenerics](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Data.ts#L224)
 
 Defines a generic tagged-enum shape. `Count` declares how many type parameters
 the shape uses, from one through four, and `this["A"]` through `this["D"]`
@@ -72,7 +72,7 @@ interface BoxDefinition extends Data.TaggedEnum.WithGenerics<1> {
 }
 ```
 
-### [Data.TaggedEnum.Kind](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Data.ts:265)
+### [Data.TaggedEnum.Kind](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Data.ts#L265)
 
 Applies concrete type arguments to a `WithGenerics` definition and produces the
 corresponding tagged union type.
@@ -91,7 +91,7 @@ type StringBox = Data.TaggedEnum.Kind<BoxDefinition, string>;
 // { _tag: "Empty" } | { _tag: "Value"; value: string }
 ```
 
-### [Data.TaggedEnum.Args](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Data.ts:312)
+### [Data.TaggedEnum.Args](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Data.ts#L312)
 
 Extracts the constructor fields for one variant, excluding `_tag`. It resolves
 to `void` for a variant with no other fields.
@@ -105,7 +105,7 @@ type OkArgs = Data.TaggedEnum.Args<Result, "Ok">;
 // { value: number }
 ```
 
-### [Data.TaggedEnum.Value](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Data.ts:346)
+### [Data.TaggedEnum.Value](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Data.ts#L346)
 
 Selects the complete variant type, including its `_tag`, from a tagged union.
 
@@ -118,7 +118,7 @@ type Ok = Data.TaggedEnum.Value<Result, "Ok">;
 // { _tag: "Ok"; value: number }
 ```
 
-### [Data.TaggedEnum.Constructor](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Data.ts:398)
+### [Data.TaggedEnum.Constructor](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Data.ts#L398)
 
 Describes the constructor bundle returned by `taggedEnum`. It contains one
 constructor per tag, `$is` for tag-based narrowing, and `$match` for exhaustive
@@ -139,7 +139,7 @@ const area = Shape.$match({
 const value = area(Shape.Circle({ radius: 5 }));
 ```
 
-### [Data.taggedEnum](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Data.ts:590)
+### [Data.taggedEnum](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Data.ts#L590)
 
 Generates plain-object constructors and matchers for a `TaggedEnum` definition.
 `$is` checks the `_tag` only; use `Schema` to validate untrusted input.
@@ -159,7 +159,7 @@ const message = Result.$match(result, {
 });
 ```
 
-### [Data.Error](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Data.ts:723)
+### [Data.Error](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Data.ts#L723)
 
 Creates a yieldable error class with structural data behavior.
 
@@ -168,7 +168,7 @@ class DecodeError extends Data.Error<{ input: string }> {}
 const error = new DecodeError({ input: "?" });
 ```
 
-### [Data.TaggedError](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Data.ts:770)
+### [Data.TaggedError](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Data.ts#L770)
 
 Creates a yieldable error class with a stable `_tag` for tag-based recovery.
 

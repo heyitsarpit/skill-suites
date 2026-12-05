@@ -2,7 +2,7 @@
 
 Use the error channel to model expected failures, recover only the cases you
 understand, retry transient work, and keep validation failures together. This
-guide follows the local [expected-errors](/Users/arpit/Developer/flow-state/codebases/effect-website/apps/web/src/content/docs/v4/error-management/expected-errors.mdx:20), [matching](/Users/arpit/Developer/flow-state/codebases/effect-website/apps/web/src/content/docs/v4/error-management/matching.mdx:10), [retrying](/Users/arpit/Developer/flow-state/codebases/effect-website/apps/web/src/content/docs/v4/error-management/retrying.mdx:8), and [error accumulation](/Users/arpit/Developer/flow-state/codebases/effect-website/apps/web/src/content/docs/v4/error-management/error-accumulation.mdx:8) recipes. Official references: [expected errors](https://www.effect.website/docs/v4/error-management/expected-errors), [matching](https://www.effect.website/docs/v4/error-management/matching), [retrying](https://www.effect.website/docs/v4/error-management/retrying).
+guide follows the local [expected-errors](https://github.com/Effect-TS/website/blob/6ee985b191a6e9135fb9853853f300b25ea587ad/apps/web/src/content/docs/v4/error-management/expected-errors.mdx#L20), [matching](https://github.com/Effect-TS/website/blob/6ee985b191a6e9135fb9853853f300b25ea587ad/apps/web/src/content/docs/v4/error-management/matching.mdx#L10), [retrying](https://github.com/Effect-TS/website/blob/6ee985b191a6e9135fb9853853f300b25ea587ad/apps/web/src/content/docs/v4/error-management/retrying.mdx#L8), and [error accumulation](https://github.com/Effect-TS/website/blob/6ee985b191a6e9135fb9853853f300b25ea587ad/apps/web/src/content/docs/v4/error-management/error-accumulation.mdx#L8) recipes. Official references: [expected errors](https://www.effect.website/docs/v4/error-management/expected-errors), [matching](https://www.effect.website/docs/v4/error-management/matching), [retrying](https://www.effect.website/docs/v4/error-management/retrying).
 
 ## Recipe index
 
@@ -16,11 +16,11 @@ Use `Schema.TaggedError` when the error itself has a schema-backed encoding or d
 use `Data.TaggedError` for internal expected errors that do not cross such a boundary. Both keep
 expected failure tagged and recoverable; choose based on the boundary contract, not preference.
 
-### [Model typed errors as a union](/Users/arpit/Developer/flow-state/codebases/effect-website/apps/web/src/content/docs/v4/error-management/expected-errors.mdx:20)
+### [Model typed errors as a union](https://github.com/Effect-TS/website/blob/6ee985b191a6e9135fb9853853f300b25ea587ad/apps/web/src/content/docs/v4/error-management/expected-errors.mdx#L20)
 
 Use `Data.TaggedError` for expected domain failures. Sequential composition
 preserves the union and stops at the first failure; the `Effect<A, E, R>` model
-keeps success, error, and service requirements separate ([Effect.ts:116](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:116)).
+keeps success, error, and service requirements separate ([Effect.ts:116](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L116)).
 
 ```ts
 import { Data, Effect } from "effect"
@@ -39,10 +39,10 @@ const program = Effect.gen(function*() {
 })
 ```
 
-### [Recover one tagged error](/Users/arpit/Developer/flow-state/codebases/effect-website/apps/web/src/content/docs/v4/error-management/expected-errors.mdx:123)
+### [Recover one tagged error](https://github.com/Effect-TS/website/blob/6ee985b191a6e9135fb9853853f300b25ea587ad/apps/web/src/content/docs/v4/error-management/expected-errors.mdx#L123)
 
 `Effect.catchTag` handles one member of a tagged union and leaves unmatched
-errors in the error channel ([Effect.ts:2703](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:2703)). Use `catchTags` when several tags share one recovery boundary.
+errors in the error channel ([Effect.ts:2703](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L2703)). Use `catchTags` when several tags share one recovery boundary.
 
 ```ts
 import { Data, Effect } from "effect"
@@ -62,11 +62,11 @@ const recovered = request.pipe(
 )
 ```
 
-### [Retry only transient failures](/Users/arpit/Developer/flow-state/codebases/effect-website/apps/web/src/content/docs/v4/error-management/retrying.mdx:39)
+### [Retry only transient failures](https://github.com/Effect-TS/website/blob/6ee985b191a6e9135fb9853853f300b25ea587ad/apps/web/src/content/docs/v4/error-management/retrying.mdx#L39)
 
 Retry only errors that are safe to repeat. `while` stops retrying when the
 failure is permanent; defects and interruption are not typed retry failures
-([Effect.ts:4040](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:4040)).
+([Effect.ts:4040](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L4040)).
 
 ```ts
 import { Data, Effect } from "effect"
@@ -86,10 +86,10 @@ const program = request.pipe(
 )
 ```
 
-### [Fall back after a retry schedule](/Users/arpit/Developer/flow-state/codebases/effect-website/apps/web/src/content/docs/v4/error-management/retrying.mdx:96)
+### [Fall back after a retry schedule](https://github.com/Effect-TS/website/blob/6ee985b191a6e9135fb9853853f300b25ea587ad/apps/web/src/content/docs/v4/error-management/retrying.mdx#L96)
 
 Use a `Schedule` for backoff or retry limits, then make the exhausted case an
-explicit success or a new typed failure ([Effect.ts:4119](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:4119)).
+explicit success or a new typed failure ([Effect.ts:4119](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L4119)).
 
 ```ts
 import { Effect, Schedule } from "effect"
@@ -104,11 +104,11 @@ const program = Effect.retryOrElse(
 Effect.runSync(program) // "unavailable after 2 retries"
 ```
 
-### [Accumulate validation failures](/Users/arpit/Developer/flow-state/codebases/effect-website/apps/web/src/content/docs/v4/error-management/error-accumulation.mdx:8)
+### [Accumulate validation failures](https://github.com/Effect-TS/website/blob/6ee985b191a6e9135fb9853853f300b25ea587ad/apps/web/src/content/docs/v4/error-management/error-accumulation.mdx#L8)
 
 Use `Effect.validate` when every input must be checked and all failures should
 be reported together. Use ordinary `Effect.all` or `forEach` when fail-fast
-execution is the desired behavior ([Effect.ts:606](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:606)).
+execution is the desired behavior ([Effect.ts:606](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L606)).
 
 ```ts
 import { Effect } from "effect"

@@ -19,7 +19,7 @@ Source: [Effect v4 `Request` API](https://www.effect.website/docs/v4/api/effect/
 
 `Request`, `Any`, `Error`, `Success`, `Services`, `Result`, `Constructor`, `complete`, `failCause`, `makeEntry`, `Entry`
 
-### [Request.tagged](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Request.ts:327)
+### [Request.tagged](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Request.ts#L327)
 
 Creates a typed request constructor that adds a stable `_tag`, making mixed request unions easy to dispatch in a resolver.
 
@@ -32,7 +32,7 @@ const GetUser = Request.tagged<GetUser>("GetUser");
 const request = GetUser({ id: "user-1" });
 ```
 
-### [Request.Class](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Request.ts:363)
+### [Request.Class](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Request.ts#L363)
 
 Creates a class base for request values. Subclasses call `super` with their data fields, which keeps class-based domain requests compatible with the resolver protocol without adding a tag automatically.
 
@@ -46,7 +46,7 @@ class GetUser extends Request.Class<{ id: number }, string, Error> {
 const request = new GetUser(123)
 ```
 
-### [Request.TaggedClass](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Request.ts:401)
+### [Request.TaggedClass](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Request.ts#L401)
 
 Defines a class-based request with a fixed tag and typed fields for domain models that benefit from constructors and tagged unions.
 
@@ -59,7 +59,7 @@ class GetUserById extends Request.TaggedClass("GetUserById")<
 const request = new GetUserById({ id: "user-1" });
 ```
 
-### [Request.completeEffect](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Request.ts:462)
+### [Request.completeEffect](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Request.ts#L462)
 
 Completes a resolver entry from an effect, translating its success or typed failure into the request result.
 
@@ -71,7 +71,7 @@ declare const entry: Request.Entry<Request.Request<string, Error>>;
 const completeUser = Request.completeEffect(entry, Effect.succeed("Ada"));
 ```
 
-### [Request.succeed](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Request.ts:539)
+### [Request.succeed](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Request.ts#L539)
 
 Completes a pending request entry with its successful value.
 
@@ -80,7 +80,7 @@ declare const entry: Request.Entry<Request.Request<string, Error>>;
 const completeUser = Request.succeed(entry, "Ada");
 ```
 
-### [Request.fail](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Request.ts:490)
+### [Request.fail](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Request.ts#L490)
 
 Completes a pending request entry with its typed request error.
 
@@ -89,7 +89,7 @@ declare const entry: Request.Entry<Request.Request<string, Error>>;
 const failUser = Request.fail(entry, new Error("user not found"));
 ```
 
-### [Request.of](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Request.ts:282)
+### [Request.of](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Request.ts#L282)
 
 Creates a constructor for an untagged request type when the request shape itself is the useful identity.
 
@@ -101,7 +101,7 @@ const GetSettings = Request.of<GetSettings>();
 const request = GetSettings({ accountId: "acct-1" });
 ```
 
-### [Request.isRequest](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Request.ts:251)
+### [Request.isRequest](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Request.ts#L251)
 
 Checks and narrows unknown input before passing it to request-aware infrastructure.
 

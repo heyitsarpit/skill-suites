@@ -47,7 +47,7 @@ import { Iterable } from "effect"
 const doubled: globalThis.Iterable<number> = Iterable.map([1, 2], (n) => n * 2)
 ```
 
-### [Iterable.makeBy](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Iterable.ts:55)
+### [Iterable.makeBy](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Iterable.ts#L55)
 
 Creates a lazy iterable from an index-based function. Omit `length` only when a downstream consumer will bound the sequence.
 
@@ -58,7 +58,7 @@ const squares = Iterable.makeBy((n) => n * n, { length: 3 })
 console.log(globalThis.Array.from(squares)) // [0, 1, 4]
 ```
 
-### [Iterable.range](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Iterable.ts:95)
+### [Iterable.range](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Iterable.ts#L95)
 
 Creates an inclusive integer iterable, or an unbounded sequence when no end is supplied.
 
@@ -69,7 +69,7 @@ const pages = Iterable.range(1, 3)
 console.log(globalThis.Array.from(pages)) // [1, 2, 3]
 ```
 
-### [Iterable.replicate](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Iterable.ts:123)
+### [Iterable.replicate](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Iterable.ts#L123)
 
 Creates a lazy iterable that repeats one value a bounded number of times.
 
@@ -80,7 +80,7 @@ const retries = Iterable.replicate("retry", 3)
 console.log(globalThis.Array.from(retries)) // ["retry", "retry", "retry"]
 ```
 
-### [Iterable.repeat](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Iterable.ts:145)
+### [Iterable.repeat](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Iterable.ts#L145)
 
 Repeats an iterable's contents a fixed number of times and obtains a fresh iterator for each repetition.
 
@@ -91,7 +91,7 @@ const repeated = Iterable.repeat([1, 2], 2)
 console.log(globalThis.Array.from(repeated)) // [1, 2, 1, 2]
 ```
 
-### [Iterable.take](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Iterable.ts:586)
+### [Iterable.take](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Iterable.ts#L586)
 
 Bounds an iterable by keeping only its first `n` values, which is essential before materializing an unbounded sequence.
 
@@ -102,7 +102,7 @@ const firstTen = Iterable.take(Iterable.range(0), 10)
 console.log(globalThis.Array.from(firstTen).length) // 10
 ```
 
-### [Iterable.drop](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Iterable.ts:693)
+### [Iterable.drop](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Iterable.ts#L693)
 
 Skips the first `n` values and yields the remaining values lazily.
 
@@ -113,7 +113,7 @@ const rest = Iterable.drop(["header", "a", "b"], 1)
 console.log(globalThis.Array.from(rest)) // ["a", "b"]
 ```
 
-### [Iterable.head](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Iterable.ts:506)
+### [Iterable.head](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Iterable.ts#L506)
 
 Returns the first value as an `Option` without throwing on an empty iterable.
 
@@ -124,7 +124,7 @@ const first = Iterable.head(new Set(["ready"]))
 console.log(Option.getOrElse(first, () => "missing"))
 ```
 
-### [Iterable.findFirst](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Iterable.ts:755)
+### [Iterable.findFirst](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Iterable.ts#L755)
 
 Finds the first matching or mapped value and returns it as an `Option`.
 
@@ -134,7 +134,7 @@ import { Iterable } from "effect"
 const user = Iterable.findFirst([{ id: 1 }, { id: 2 }], (item) => item.id === 2)
 ```
 
-### [Iterable.zip](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Iterable.ts:879)
+### [Iterable.zip](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Iterable.ts#L879)
 
 Pairs corresponding values and stops when either input is exhausted.
 
@@ -145,7 +145,7 @@ const pairs = Iterable.zip([1, 2], ["a", "b"])
 console.log(globalThis.Array.from(pairs)) // [[1, "a"], [2, "b"]]
 ```
 
-### [Iterable.zipWith](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Iterable.ts:934)
+### [Iterable.zipWith](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Iterable.ts#L934)
 
 Combines corresponding values directly instead of allocating tuple pairs.
 
@@ -156,7 +156,7 @@ const totals = Iterable.zipWith([1, 2], [10, 20], (a, b) => a + b)
 console.log(globalThis.Array.from(totals)) // [11, 22]
 ```
 
-### [Iterable.map](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Iterable.ts:1487)
+### [Iterable.map](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Iterable.ts#L1487)
 
 Lazily transforms each value and passes the zero-based index to the mapper.
 
@@ -166,7 +166,7 @@ import { Iterable } from "effect"
 const labels = Iterable.map(["a", "b"], (value, index) => `${index}:${value}`)
 ```
 
-### [Iterable.flatMap](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Iterable.ts:1546)
+### [Iterable.flatMap](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Iterable.ts#L1546)
 
 Maps each value to an iterable and concatenates the results lazily.
 
@@ -176,7 +176,7 @@ import { Iterable } from "effect"
 const expanded = Iterable.flatMap([1, 2], (n) => Iterable.range(1, n))
 ```
 
-### [Iterable.flatten](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Iterable.ts:1589)
+### [Iterable.flatten](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Iterable.ts#L1589)
 
 Flattens one level of nested iterables without recursively flattening deeper values.
 
@@ -187,7 +187,7 @@ const values = Iterable.flatten([[1, 2], [3]])
 console.log(globalThis.Array.from(values)) // [1, 2, 3]
 ```
 
-### [Iterable.filter](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Iterable.ts:1918)
+### [Iterable.filter](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Iterable.ts#L1918)
 
 Lazily keeps values matching a predicate or refinement and preserves the narrowed element type for refinements.
 
@@ -198,7 +198,7 @@ const positives = Iterable.filter([-1, 2, -3, 4], (n) => n > 0)
 console.log(globalThis.Array.from(positives)) // [2, 4]
 ```
 
-### [Iterable.groupBy](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Iterable.ts:1351)
+### [Iterable.groupBy](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Iterable.ts#L1351)
 
 Consumes an iterable and groups all elements into non-empty record buckets by a computed string or symbol key. Matching elements do not need to be adjacent.
 
@@ -214,7 +214,7 @@ const byKind = Iterable.groupBy(events, (event) => event.kind)
 console.log(byKind.audit) // [{ id: "e1", kind: "audit" }, { id: "e3", kind: "audit" }]
 ```
 
-### [Iterable.filterMap](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Iterable.ts:1660)
+### [Iterable.filterMap](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Iterable.ts#L1660)
 
 Maps values to `Result`s and yields only successful results, skipping failures lazily.
 
@@ -228,7 +228,7 @@ const numbers = Iterable.filterMap(["1", "bad", "3"], (text) => {
 console.log(globalThis.Array.from(numbers)) // [1, 3]
 ```
 
-### [Iterable.flatMapNullishOr](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Iterable.ts:1990)
+### [Iterable.flatMapNullishOr](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Iterable.ts#L1990)
 
 Maps values to nullable results and drops `null` and `undefined` values without an intermediate `Option`.
 
@@ -238,7 +238,7 @@ import { Iterable } from "effect"
 const values = Iterable.flatMapNullishOr(["a", "x"], (key) => new Map([["a", 1]]).get(key))
 ```
 
-### [Iterable.getSomes](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Iterable.ts:1765)
+### [Iterable.getSomes](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Iterable.ts#L1765)
 
 Extracts present values from an iterable of `Option`s and skips `None` values.
 
@@ -248,7 +248,7 @@ import { Iterable, Option } from "effect"
 const values = Iterable.getSomes([Option.some(1), Option.none(), Option.some(2)])
 ```
 
-### [Iterable.some](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Iterable.ts:2043)
+### [Iterable.some](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Iterable.ts#L2043)
 
 Checks whether any element satisfies a predicate and stops at the first match.
 
@@ -258,7 +258,7 @@ import { Iterable } from "effect"
 const hasFailure = Iterable.some(["ok", "failed"], (value) => value === "failed")
 ```
 
-### [Iterable.forEach](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Iterable.ts:2154)
+### [Iterable.forEach](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Iterable.ts#L2154)
 
 Consumes an iterable and invokes a callback for each value with its zero-based index.
 
@@ -271,7 +271,7 @@ Iterable.forEach(["a", "b"], (value, index) => {
 })
 ```
 
-### [Iterable.unfold](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Iterable.ts:2099)
+### [Iterable.unfold](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Iterable.ts#L2099)
 
 Generates a lazy iterable from a state transition that returns `Option.some([value, nextState])` or `Option.none()` to stop.
 
@@ -281,7 +281,7 @@ import { Iterable, Option } from "effect"
 const countdown = Iterable.unfold(3, (n) => n > 0 ? Option.some([n, n - 1] as const) : Option.none())
 ```
 
-### [Iterable.reduce](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Iterable.ts:2215)
+### [Iterable.reduce](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Iterable.ts#L2215)
 
 Folds an iterable from left to right into an accumulated value while exposing each index.
 

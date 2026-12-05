@@ -24,7 +24,7 @@ Source: [Effect v4 `RequestResolver` API](https://www.effect.website/docs/v4/api
 
 `isRequestResolver`, `fromEffectTagged`, `setDelayEffect`, `never`, `withSpan`, `asCache`, `persisted`
 
-### [RequestResolver.RequestResolver](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/RequestResolver.ts:77)
+### [RequestResolver.RequestResolver](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/RequestResolver.ts#L77)
 
 Describes how batched requests are grouped, delayed, executed, and completed for `Effect.request`.
 
@@ -34,7 +34,7 @@ const resolver: RequestResolver.RequestResolver<MyRequest> = RequestResolver.fro
 );
 ```
 
-### [RequestResolver.make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/RequestResolver.ts:232)
+### [RequestResolver.make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/RequestResolver.ts#L232)
 
 Builds a resolver from a function that receives a non-empty batch and completes every entry. The returned effect may fail with the request's error type. A successful resolver run that leaves an entry incomplete is a boundary failure for the waiting request, so every accepted entry must be completed with `Request.complete`, `entry.completeUnsafe`, or another completion helper.
 
@@ -46,7 +46,7 @@ const resolver = RequestResolver.make<MyRequest>((entries) =>
 );
 ```
 
-### [RequestResolver.makeWith](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/RequestResolver.ts:181)
+### [RequestResolver.makeWith](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/RequestResolver.ts#L181)
 
 Builds a resolver with explicit batching controls: `batchKey`, optional `preCheck`, a delay effect, `collectWhile`, and the `runAll` batch runner. Use it when the simpler constructors cannot express admission or collection rules.
 
@@ -61,7 +61,7 @@ const resolver = RequestResolver.makeWith<MyRequest>({
 })
 ```
 
-### [RequestResolver.makeGrouped](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/RequestResolver.ts:279)
+### [RequestResolver.makeGrouped](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/RequestResolver.ts#L279)
 
 Builds a resolver that groups entries by a key before invoking the resolver function.
 
@@ -74,7 +74,7 @@ const resolver = RequestResolver.makeGrouped<MyRequest, string>({
 });
 ```
 
-### [RequestResolver.fromFunction](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/RequestResolver.ts:333)
+### [RequestResolver.fromFunction](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/RequestResolver.ts#L333)
 
 Creates a resolver from a pure function evaluated once per request entry.
 
@@ -82,7 +82,7 @@ Creates a resolver from a pure function evaluated once per request entry.
 const resolver = RequestResolver.fromFunction<MyRequest>((entry) => entry.request.id);
 ```
 
-### [RequestResolver.fromFunctionBatched](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/RequestResolver.ts:377)
+### [RequestResolver.fromFunctionBatched](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/RequestResolver.ts#L377)
 
 Creates a resolver from a pure function that returns results aligned with the batch entries.
 
@@ -92,7 +92,7 @@ const resolver = RequestResolver.fromFunctionBatched<MyRequest>((entries) =>
 );
 ```
 
-### [RequestResolver.fromEffect](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/RequestResolver.ts:428)
+### [RequestResolver.fromEffect](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/RequestResolver.ts#L428)
 
 Creates a resolver from an effectful function evaluated for each request.
 
@@ -102,7 +102,7 @@ const resolver = RequestResolver.fromEffect<MyRequest>((entry) =>
 );
 ```
 
-### [RequestResolver.setDelay](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/RequestResolver.ts:609)
+### [RequestResolver.setDelay](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/RequestResolver.ts#L609)
 
 Adds a duration-based delay before a batch is resolved, allowing nearby requests to coalesce.
 
@@ -110,7 +110,7 @@ Adds a duration-based delay before a batch is resolved, allowing nearby requests
 const delayed = RequestResolver.setDelay(resolver, "5 millis");
 ```
 
-### [RequestResolver.around](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/RequestResolver.ts:662)
+### [RequestResolver.around](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/RequestResolver.ts#L662)
 
 Runs effects before and after each resolver batch, carrying a value from the first effect to the second.
 
@@ -122,7 +122,7 @@ const instrumented = RequestResolver.around(
 );
 ```
 
-### [RequestResolver.batchN](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/RequestResolver.ts:750)
+### [RequestResolver.batchN](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/RequestResolver.ts#L750)
 
 Limits the maximum number of requests handled in one resolver batch.
 
@@ -130,7 +130,7 @@ Limits the maximum number of requests handled in one resolver batch.
 const bounded = RequestResolver.batchN(resolver, 50);
 ```
 
-### [RequestResolver.grouped](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/RequestResolver.ts:810)
+### [RequestResolver.grouped](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/RequestResolver.ts#L810)
 
 Adds grouping to an existing resolver using a function over request entries.
 
@@ -138,7 +138,7 @@ Adds grouping to an existing resolver using a function over request entries.
 const byTenant = RequestResolver.grouped(resolver, ({ request }) => request.tenantId);
 ```
 
-### [RequestResolver.race](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/RequestResolver.ts:869)
+### [RequestResolver.race](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/RequestResolver.ts#L869)
 
 Runs two resolvers for a batch and uses the resolver that completes first.
 
@@ -146,7 +146,7 @@ Runs two resolvers for a batch and uses the resolver that completes first.
 const fastest = RequestResolver.race(cacheResolver, databaseResolver);
 ```
 
-### [RequestResolver.withCache](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/RequestResolver.ts:1077)
+### [RequestResolver.withCache](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/RequestResolver.ts#L1077)
 
 Adds an in-memory LRU or FIFO cache around a resolver while preserving the resolver interface. The function returns an Effect because the cache is created when that effect runs; repeated equal request values reuse completed success or failure results up to `capacity`.
 

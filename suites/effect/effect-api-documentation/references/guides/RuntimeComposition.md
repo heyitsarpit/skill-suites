@@ -3,7 +3,7 @@
 Use a `Layer` to build services, a `ManagedRuntime` to reuse that graph across
 host calls, and `NodeRuntime.runMain` at the process boundary. Keep resources
 inside the owning scope, model expected failures in the error channel, and
-replace time or services in tests. This guide follows the local [runtime](/Users/arpit/Developer/flow-state/codebases/effect-website/apps/web/src/content/docs/v4/runtime.mdx:193), [platform runtime](/Users/arpit/Developer/flow-state/codebases/effect-website/apps/web/src/content/docs/v4/platform/runtime.mdx:8), [terminal](/Users/arpit/Developer/flow-state/codebases/effect-website/apps/web/src/content/docs/v4/platform/terminal.mdx:64), and [TestClock](/Users/arpit/Developer/flow-state/codebases/effect-website/apps/web/src/content/docs/v4/testing/testclock.mdx:59) recipes. Official references: [runtime](https://www.effect.website/docs/v4/runtime), [platform runtime](https://www.effect.website/docs/v4/platform/runtime), [terminal](https://www.effect.website/docs/v4/platform/terminal), [TestClock](https://www.effect.website/docs/v4/testing/testclock).
+replace time or services in tests. This guide follows the local [runtime](https://github.com/Effect-TS/website/blob/6ee985b191a6e9135fb9853853f300b25ea587ad/apps/web/src/content/docs/v4/runtime.mdx#L193), [platform runtime](https://github.com/Effect-TS/website/blob/6ee985b191a6e9135fb9853853f300b25ea587ad/apps/web/src/content/docs/v4/platform/runtime.mdx#L8), [terminal](https://github.com/Effect-TS/website/blob/6ee985b191a6e9135fb9853853f300b25ea587ad/apps/web/src/content/docs/v4/platform/terminal.mdx#L64), and [TestClock](https://github.com/Effect-TS/website/blob/6ee985b191a6e9135fb9853853f300b25ea587ad/apps/web/src/content/docs/v4/testing/testclock.mdx#L59) recipes. Official references: [runtime](https://www.effect.website/docs/v4/runtime), [platform runtime](https://www.effect.website/docs/v4/platform/runtime), [terminal](https://www.effect.website/docs/v4/platform/terminal), [TestClock](https://www.effect.website/docs/v4/testing/testclock).
 
 ## Recipe index
 
@@ -12,11 +12,11 @@ replace time or services in tests. This guide follows the local [runtime](/Users
 3. [Keep resources and errors inside the main effect](#keep-resources-and-errors-inside-the-main-effect)
 4. [Run the same workflow with deterministic time](#run-the-same-workflow-with-deterministic-time)
 
-### [Build one reusable application runtime](/Users/arpit/Developer/flow-state/codebases/effect-website/apps/web/src/content/docs/v4/runtime.mdx:193)
+### [Build one reusable application runtime](https://github.com/Effect-TS/website/blob/6ee985b191a6e9135fb9853853f300b25ea587ad/apps/web/src/content/docs/v4/runtime.mdx#L193)
 
 Build the service graph once when an external host needs to call Effect from
 multiple entry points. `ManagedRuntime` owns the Layer-built context and its
-resources until disposal ([ManagedRuntime.ts:273](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/ManagedRuntime.ts:273)).
+resources until disposal ([ManagedRuntime.ts:273](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/ManagedRuntime.ts#L273)).
 
 ```ts
 import { Console, Context, Effect, Layer, ManagedRuntime } from "effect"
@@ -38,11 +38,11 @@ await runtime.runPromise(Notifications.pipe(
 await runtime.dispose()
 ```
 
-### [Use runMain as the process boundary](/Users/arpit/Developer/flow-state/codebases/effect-website/apps/web/src/content/docs/v4/platform/runtime.mdx:8)
+### [Use runMain as the process boundary](https://github.com/Effect-TS/website/blob/6ee985b191a6e9135fb9853853f300b25ea587ad/apps/web/src/content/docs/v4/platform/runtime.mdx#L8)
 
 `NodeRuntime.runMain` owns process-level error reporting, interruption, exit
 codes, and teardown. Give it the fully provided application effect rather than
-calling a runner at every internal boundary ([NodeRuntime.ts:39](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/platform-node/src/NodeRuntime.ts:39)).
+calling a runner at every internal boundary ([NodeRuntime.ts:39](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/platform-node/src/NodeRuntime.ts#L39)).
 
 ```ts
 import { Data, Effect } from "effect"
@@ -59,11 +59,11 @@ const main = Effect.gen(function*() {
 NodeRuntime.runMain(main)
 ```
 
-### [Keep resources and errors inside the main effect](/Users/arpit/Developer/flow-state/codebases/effect-website/apps/web/src/content/docs/v4/resource-management/introduction.mdx:230)
+### [Keep resources and errors inside the main effect](https://github.com/Effect-TS/website/blob/6ee985b191a6e9135fb9853853f300b25ea587ad/apps/web/src/content/docs/v4/resource-management/introduction.mdx#L230)
 
 Compose the resource bracket and typed recovery before the host runner. The
 runner then sees one effect whose resource lifetime and expected failures are
-already explicit ([Effect.ts:6677](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:6677), [Effect.ts:2703](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Effect.ts:2703)).
+already explicit ([Effect.ts:6677](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L6677), [Effect.ts:2703](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Effect.ts#L2703)).
 
 ```ts
 import { Data, Effect } from "effect"
@@ -79,11 +79,11 @@ const app = Effect.acquireUseRelease(
 )
 ```
 
-### [Run the same workflow with deterministic time](/Users/arpit/Developer/flow-state/codebases/effect-website/apps/web/src/content/docs/v4/testing/testclock.mdx:59)
+### [Run the same workflow with deterministic time](https://github.com/Effect-TS/website/blob/6ee985b191a6e9135fb9853853f300b25ea587ad/apps/web/src/content/docs/v4/testing/testclock.mdx#L59)
 
 Fork time-dependent work, advance `TestClock`, and assert without sleeping in
 real time. The same replacement pattern applies to service Layers and Console
-implementations ([TestClock.ts:379](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/testing/TestClock.ts:379), [TestClock.ts:445](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/testing/TestClock.ts:445)).
+implementations ([TestClock.ts:379](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/testing/TestClock.ts#L379), [TestClock.ts:445](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/testing/TestClock.ts#L445)).
 
 ```ts
 import { Effect, Queue } from "effect"

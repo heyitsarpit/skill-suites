@@ -17,7 +17,7 @@ Source: [Effect v4 `Runtime` API](https://www.effect.website/docs/v4/api/effect/
 
 `Teardown`
 
-### [Runtime.makeRunMain](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Runtime.ts:201)
+### [Runtime.makeRunMain](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Runtime.ts#L201)
 
 Builds a host-specific main runner around a forked fiber, teardown policy, and optional automatic error reporting.
 
@@ -28,7 +28,7 @@ const runMain = Runtime.makeRunMain(({ fiber, teardown }) => {
 runMain(Effect.succeed("started"));
 ```
 
-### [Runtime.defaultTeardown](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Runtime.ts:117)
+### [Runtime.defaultTeardown](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Runtime.ts#L117)
 
 Maps success, interruption, and failure exits to conventional process exit codes.
 
@@ -36,7 +36,7 @@ Maps success, interruption, and failure exits to conventional process exit codes
 Runtime.defaultTeardown(Exit.succeed("ok"), (code) => console.log(code));
 ```
 
-### [Runtime.errorExitCode](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Runtime.ts:307)
+### [Runtime.errorExitCode](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Runtime.ts#L307)
 
 Marks an error with the exit code that the default teardown should use.
 
@@ -46,7 +46,7 @@ const error = Object.assign(new Error("invalid input"), {
 });
 ```
 
-### [Runtime.getErrorExitCode](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Runtime.ts:333)
+### [Runtime.getErrorExitCode](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Runtime.ts#L333)
 
 Reads a custom exit code from unknown error data and falls back to `1` when no valid marker exists.
 
@@ -54,7 +54,7 @@ Reads a custom exit code from unknown error data and falls back to `1` when no v
 const code = Runtime.getErrorExitCode({ [Runtime.errorExitCode]: 2 });
 ```
 
-### [Runtime.errorReported](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Runtime.ts:399)
+### [Runtime.errorReported](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Runtime.ts#L399)
 
 Marks an error as already reported so a main runner can avoid logging it again.
 
@@ -64,7 +64,7 @@ const error = Object.assign(new Error("already logged"), {
 });
 ```
 
-### [Runtime.getErrorReported](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Runtime.ts:424)
+### [Runtime.getErrorReported](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Runtime.ts#L424)
 
 Reads the reporting marker from unknown error data; missing or invalid markers default to `true`.
 

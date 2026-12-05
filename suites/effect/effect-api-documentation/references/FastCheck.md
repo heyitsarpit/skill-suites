@@ -12,7 +12,7 @@ Source: [Effect v4 `FastCheck` API](https://www.effect.website/docs/v4/api/effec
 
 `property`, `assert`, `check`, `integer`, `float`, `boolean`, `string`, `array`, `tuple`, `record`, `oneof`, `constant`
 
-### [FastCheck.FastCheck](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/testing/FastCheck.ts:89)
+### [FastCheck.FastCheck](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/testing/FastCheck.ts#L89)
 
 Re-exports `fast-check` for property-based tests that generate many inputs and shrink failures to small counterexamples.
 

@@ -16,7 +16,7 @@ Source: [Effect v4 `Resource` API](https://www.effect.website/docs/v4/api/effect
 
 `Resource`
 
-### [Resource.manual](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Resource.ts:99)
+### [Resource.manual](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Resource.ts#L99)
 
 Creates a scoped resource whose acquisition runs once and refreshes only when requested.
 
@@ -46,7 +46,7 @@ const client = Effect.scoped(
 );
 ```
 
-### [Resource.get](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Resource.ts:154)
+### [Resource.get](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Resource.ts#L154)
 
 Reads the latest acquisition result. A failed acquisition is returned as an effect failure until a later refresh succeeds.
 
@@ -55,7 +55,7 @@ const readClient = (resource: Resource.Resource<string>) =>
   Resource.get(resource);
 ```
 
-### [Resource.refresh](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Resource.ts:183)
+### [Resource.refresh](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Resource.ts#L183)
 
 Reacquires a resource and replaces the previous scoped value; a failed refresh leaves the previous result available to `get`.
 
@@ -90,7 +90,7 @@ const current = Effect.scoped(
 );
 ```
 
-### [Resource.auto](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Resource.ts:128)
+### [Resource.auto](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Resource.ts#L128)
 
 Creates a resource that refreshes in the background according to a `Schedule` for the lifetime of its scope.
 
@@ -124,7 +124,7 @@ const token = Effect.scoped(
 );
 ```
 
-### [Resource.isResource](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Resource.ts:62)
+### [Resource.isResource](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Resource.ts#L62)
 
 Checks an unknown value and narrows it to a `Resource` at a runtime boundary.
 

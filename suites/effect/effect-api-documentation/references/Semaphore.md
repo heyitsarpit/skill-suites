@@ -19,7 +19,7 @@ Source: [Effect v4 `Semaphore` API](https://www.effect.website/docs/v4/api/effec
 
 `makeUnsafe`, `releaseAll`, `takeScoped`
 
-### [Semaphore.Semaphore](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Semaphore.ts:55)
+### [Semaphore.Semaphore](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Semaphore.ts#L55)
 
 Represents a pool of permits for limiting concurrent work.
 
@@ -27,7 +27,7 @@ Represents a pool of permits for limiting concurrent work.
 const semaphore: Semaphore.Semaphore = yield* Semaphore.make(4);
 ```
 
-### [Semaphore.make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Semaphore.ts:329)
+### [Semaphore.make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Semaphore.ts#L329)
 
 Creates a semaphore with the given number of permits.
 
@@ -35,7 +35,7 @@ Creates a semaphore with the given number of permits.
 const semaphore = yield* Semaphore.make(4);
 ```
 
-### [Semaphore.withPermits](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Semaphore.ts:378)
+### [Semaphore.withPermits](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Semaphore.ts#L378)
 
 Runs an effect after acquiring a number of permits and releases them when the effect exits.
 
@@ -43,7 +43,7 @@ Runs an effect after acquiring a number of permits and releases them when the ef
 const result = yield* Semaphore.withPermits(semaphore, 2, Effect.succeed("work"));
 ```
 
-### [Semaphore.withPermit](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Semaphore.ts:403)
+### [Semaphore.withPermit](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Semaphore.ts#L403)
 
 Runs an effect while holding exactly one permit.
 
@@ -51,7 +51,7 @@ Runs an effect while holding exactly one permit.
 const result = yield* Semaphore.withPermit(semaphore, Effect.succeed("work"));
 ```
 
-### [Semaphore.withPermitsIfAvailable](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Semaphore.ts:432)
+### [Semaphore.withPermitsIfAvailable](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Semaphore.ts#L432)
 
 Runs an effect only when the requested permits are immediately available, returning an `Option` otherwise.
 
@@ -59,7 +59,7 @@ Runs an effect only when the requested permits are immediately available, return
 const result = yield* Semaphore.withPermitsIfAvailable(semaphore, 1, Effect.succeed("work"));
 ```
 
-### [Semaphore.take](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Semaphore.ts:464)
+### [Semaphore.take](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Semaphore.ts#L464)
 
 Acquires permits manually, waiting when none are available.
 
@@ -67,7 +67,7 @@ Acquires permits manually, waiting when none are available.
 yield* Semaphore.take(semaphore, 2);
 ```
 
-### [Semaphore.release](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Semaphore.ts:497)
+### [Semaphore.release](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Semaphore.ts#L497)
 
 Returns permits acquired with `take` to the semaphore.
 
@@ -75,7 +75,7 @@ Returns permits acquired with `take` to the semaphore.
 yield* Semaphore.release(semaphore, 2);
 ```
 
-### [Semaphore.resize](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Semaphore.ts:351)
+### [Semaphore.resize](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Semaphore.ts#L351)
 
 Changes the semaphore's total permit capacity.
 

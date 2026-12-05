@@ -55,7 +55,7 @@ Source: [Effect v4 `Context` API](https://www.effect.website/docs/v4/api/effect/
 
 ## Type-level concepts
 
-### [Context.Context](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:456)
+### [Context.Context](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L456)
 
 `Context<Services>` is the immutable service map used by Effect programs. Its type parameter records the service identifiers available for typed access, while runtime entries are stored by each key's string `key`.
 
@@ -64,7 +64,7 @@ const Port = Context.Service<number>("Port")
 const services: Context.Context<number> = Context.make(Port, 8080)
 ```
 
-### [Context.Key](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:65)
+### [Context.Key](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L65)
 
 `Context.Key<Identifier, Shape>` is the typed handle for a service. `Identifier` is the environment requirement recorded by an Effect, and `Shape` is the implementation retrieved from the context. A key is also an Effect value, so it can be yielded from `Effect.gen`.
 
@@ -73,7 +73,7 @@ const Database = Context.Service<{ query: (sql: string) => string }>("Database")
 const key: Context.Key<Context.Service.Identifier<typeof Database>, Context.Service.Shape<typeof Database>> = Database
 ```
 
-### [Context.Service (interface)](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:99)
+### [Context.Service (interface)](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L99)
 
 The `Context.Service<Identifier, Shape>` interface extends `Key` with helpers: `context` creates a one-service context, `use` and `useSync` read the service from the current Effect environment, and `of` returns a value with the service shape.
 
@@ -83,7 +83,7 @@ const logEffect = Logger.useSync((logger) => logger.log("ready"))
 const loggerContext = Logger.context({ log: console.log })
 ```
 
-### [Context.ServiceClass](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:124)
+### [Context.ServiceClass](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L124)
 
 `ServiceClass<Self, Identifier, Shape>` is the class-style service-key contract. The class value is itself the key, and its `key` property carries the string identifier used at runtime.
 
@@ -92,7 +92,7 @@ class Config extends Context.Service<Config, { readonly port: number }>()("Confi
 const config = Context.make(Config, { port: 8080 })
 ```
 
-### [Context.ServiceClass.Shape](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:145)
+### [Context.ServiceClass.Shape](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L145)
 
 `Context.ServiceClass.Shape<Identifier, Service>` describes the metadata carried by a class-style service key: its service type marker, string key, and implementation shape.
 
@@ -100,7 +100,7 @@ const config = Context.make(Config, { port: 8080 })
 type ConfigClassShape = Context.ServiceClass.Shape<"Config", { readonly port: number }>
 ```
 
-### [Context.Service.Any](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:376)
+### [Context.Service.Any](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L376)
 
 `Context.Service.Any` is a type for a service key when the identifier and implementation shape are intentionally unknown. It is useful for heterogeneous key collections and generic helpers.
 
@@ -111,7 +111,7 @@ const keys: Array<Context.Service.Any> = [
 ]
 ```
 
-### [Context.Service.Shape](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:399)
+### [Context.Service.Shape](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L399)
 
 Extracts the implementation type carried by a service key.
 
@@ -120,7 +120,7 @@ const Database = Context.Service<{ query: (sql: string) => string }>("Database")
 type DatabaseShape = Context.Service.Shape<typeof Database>
 ```
 
-### [Context.Service.Identifier](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:422)
+### [Context.Service.Identifier](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L422)
 
 Extracts the environment requirement associated with a service key. For a class-style key, this is the class type; for a function-style key, it is the identifier inferred by `Context.Service`.
 
@@ -129,7 +129,7 @@ class Config extends Context.Service<Config, { readonly port: number }>()("Confi
 type ConfigRequirement = Context.Service.Identifier<typeof Config>
 ```
 
-### [Context.Reference (interface)](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:328)
+### [Context.Reference (interface)](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L328)
 
 `Context.Reference<Shape>` is a service key with a lazily computed default. A missing reference can resolve to its cached default instead of failing, while an explicitly stored context value still overrides it.
 
@@ -140,7 +140,7 @@ const requestId = Context.get(Context.empty(), RequestId)
 
 ## Common construction and access
 
-### [Context.Service (constructor)](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:200)
+### [Context.Service (constructor)](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L200)
 
 Creates a required service key with `Context.Service("Key")`, or a class-style key with the two-stage `Context.Service<Self, Shape>()("Key")` form. The string key is the runtime identity, so unrelated services should not reuse it.
 
@@ -149,7 +149,7 @@ const Database = Context.Service<{ query: (sql: string) => string }>("Database")
 class Config extends Context.Service<Config, { readonly port: number }>()("Config") {}
 ```
 
-### [Context.Service.of](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:99)
+### [Context.Service.of](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L99)
 
 `Service.of` is a type-level helper that accepts an implementation with the service shape inferred from the key. It is useful when a class-style service implementation is passed to `Layer.succeed`.
 
@@ -162,7 +162,7 @@ const flags = FeatureFlags.of({ enabled: (name) => name === "new-ui" })
 const layer = Layer.succeed(FeatureFlags, flags)
 ```
 
-### [Context.Service.context](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:99)
+### [Context.Service.context](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L99)
 
 `Service.context` turns one implementation into a one-service `Context`. Use it when a host boundary already owns a concrete implementation and needs to provide a context directly.
 
@@ -174,7 +174,7 @@ const program = Logger.useSync((logger) => logger.log("started")).pipe(
 )
 ```
 
-### [Context.Service.use](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:99)
+### [Context.Service.use](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L99)
 
 `Service.use` reads the service and applies an effectful function to it. The returned effect keeps the service identifier in its requirements until a Layer or context supplies it.
 
@@ -185,7 +185,7 @@ const Database = Context.Service<{
 const rows = Database.use((database) => database.query("select id from users"))
 ```
 
-### [Context.Service.useSync](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:99)
+### [Context.Service.useSync](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L99)
 
 `Service.useSync` reads the service and maps it with an ordinary synchronous function. It is still an Effect and still requires the service identifier.
 
@@ -194,7 +194,7 @@ const Config = Context.Service<{ readonly region: string }>("Config")
 const region = Config.useSync((config) => config.region)
 ```
 
-### [Context.Reference (constructor)](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:1335)
+### [Context.Reference (constructor)](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L1335)
 
 Creates a service key with a lazily computed, cached default value. Use it for an overridable default dependency such as a logger or clock.
 
@@ -205,7 +205,7 @@ const Logger = Context.Reference("Logger", {
 const logger = Context.get(Context.empty(), Logger)
 ```
 
-### [Context.empty](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:621)
+### [Context.empty](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L621)
 
 Returns the shared empty context, which has no services and has the type `Context<never>`.
 
@@ -214,7 +214,7 @@ const services = Context.empty()
 const missing = Context.getOption(services, Context.Service<number>("Port"))
 ```
 
-### [Context.make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:643)
+### [Context.make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L643)
 
 Creates a context containing one implementation associated with a key.
 
@@ -223,7 +223,7 @@ const Port = Context.Service<number>("Port")
 const services = Context.make(Port, 8080)
 ```
 
-### [Context.add](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:685)
+### [Context.add](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L685)
 
 Adds or replaces one service. It supports both the data-first form and the pipeable `Context.add(key, value)` form.
 
@@ -233,7 +233,7 @@ const Host = Context.Service<string>("Host")
 const services = Context.make(Port, 8080).pipe(Context.add(Host, "localhost"))
 ```
 
-### [Context.addOrOmit](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:737)
+### [Context.addOrOmit](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L737)
 
 Adds a service for `Option.some(value)` and removes its key for `Option.none()`. This is useful when optional configuration should directly control context membership.
 
@@ -245,7 +245,7 @@ const services = Context.empty().pipe(Context.addOrOmit(Port, Option.some(8080))
 const withoutPort = services.pipe(Context.addOrOmit(Port, Option.none()))
 ```
 
-### [Context.get](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:927)
+### [Context.get](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L927)
 
 Gets a service when the context type proves that the key is present. For a `Reference`, an absent override resolves to its default.
 
@@ -255,7 +255,7 @@ const services = Context.make(Port, 8080)
 const port = Context.get(services, Port)
 ```
 
-### [Context.getOption](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:1047)
+### [Context.getOption](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L1047)
 
 Gets a service as an `Option`. Stored values and reference defaults produce `Option.some`; an absent non-reference key produces `Option.none`.
 
@@ -267,7 +267,7 @@ const port = Context.getOption(Context.empty(), Port)
 const isMissing = Option.isNone(port)
 ```
 
-### [Context.getOrElse](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:809)
+### [Context.getOrElse](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L809)
 
 Gets a service or evaluates a fallback for an absent non-reference key. A reference's default takes precedence over the fallback.
 
@@ -276,7 +276,7 @@ const Port = Context.Service<number>("Port")
 const port = Context.getOrElse(Context.empty(), Port, () => 8080)
 ```
 
-### [Context.getOrUndefined](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:838)
+### [Context.getOrUndefined](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L838)
 
 Returns the raw stored value or `undefined`. Unlike `get`, `getOrElse`, and `getOption`, it does not resolve a `Context.Reference` default.
 
@@ -287,7 +287,7 @@ const stored = Context.getOrUndefined(Context.empty(), Logger) // undefined
 
 ## Composition, guards, and low-level utilities
 
-### [Context.merge](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:1092)
+### [Context.merge](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L1092)
 
 Combines two contexts. If both contain the same service key, the right-hand context wins.
 
@@ -298,7 +298,7 @@ const right = Context.make(Port, 9090)
 const services = Context.merge(left, right)
 ```
 
-### [Context.mergeAll](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:1145)
+### [Context.mergeAll](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L1145)
 
 Combines a variadic list of contexts, keeping the last value for duplicate keys.
 
@@ -308,7 +308,7 @@ const Port = Context.Service<number>("Port")
 const services = Context.mergeAll(Context.make(Host, "localhost"), Context.make(Port, 8080))
 ```
 
-### [Context.pick](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:1192)
+### [Context.pick](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L1192)
 
 Returns a context containing only an allowlisted set of keys.
 
@@ -319,7 +319,7 @@ const services = Context.make(Port, 8080).pipe(Context.add(Secret, "token"))
 const publicServices = services.pipe(Context.pick(Port))
 ```
 
-### [Context.omit](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:1239)
+### [Context.omit](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L1239)
 
 Returns a context with the selected keys removed, which is useful before passing a context across a boundary that must not receive a secret.
 
@@ -329,7 +329,7 @@ const services = Context.make(Secret, "token")
 const safeServices = services.pipe(Context.omit(Secret))
 ```
 
-### [Context.isContext](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:565)
+### [Context.isContext](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L565)
 
 Narrows an unknown value to `Context<never>`. It confirms the runtime context marker, not the presence of any particular service.
 
@@ -340,7 +340,7 @@ if (Context.isContext(value)) {
 }
 ```
 
-### [Context.isKey](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:582)
+### [Context.isKey](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L582)
 
 Narrows an unknown value to a `Context.Key`, allowing generic code to recognize service keys before using key-specific operations.
 
@@ -351,7 +351,7 @@ if (Context.isKey(value)) {
 }
 ```
 
-### [Context.isReference](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:604)
+### [Context.isReference](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L604)
 
 Narrows a key to `Context.Reference`, distinguishing keys that carry a default value from required keys.
 
@@ -362,7 +362,7 @@ if (Context.isReference(Logger)) {
 }
 ```
 
-### [Context.makeUnsafe](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:494)
+### [Context.makeUnsafe](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L494)
 
 Creates a context directly from a service map. It is unsafe because later mutation of the supplied map can affect the context; prefer `empty`, `make`, `add`, or `merge` for normal construction.
 
@@ -371,7 +371,7 @@ const map = new Map([["Port", 8080]])
 const services = Context.makeUnsafe(map)
 ```
 
-### [Context.getUnsafe](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:882)
+### [Context.getUnsafe](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L882)
 
 Gets a service without requiring the context type to prove its presence. It throws for a missing non-reference key and resolves a missing reference default.
 
@@ -382,7 +382,7 @@ const services = Context.empty()
 const port = Context.getUnsafe(services, Port)
 ```
 
-### [Context.getReferenceUnsafe](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:973)
+### [Context.getReferenceUnsafe](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L973)
 
 Gets a `Context.Reference` value from a context, using the reference's cached default when no override is stored.
 
@@ -391,7 +391,7 @@ const Logger = Context.Reference("Logger", { defaultValue: () => "default" })
 const logger = Context.getReferenceUnsafe(Context.empty(), Logger)
 ```
 
-### [Context.mutate](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:1267)
+### [Context.mutate](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L1267)
 
 Applies several context transformations through one callback while copying the underlying map only once. The returned context is immutable again after the callback completes.
 
@@ -406,4 +406,4 @@ const services = Context.empty().pipe(
 
 ### Changes since 4.0.5
 
-- `makeUnsafe(map, options?: { maxDepth?: number })` ([Context.d.ts:577](/Users/arpit/Developer/flow-state/node_modules/effect/dist/Context.d.ts:577)); `pick` keeps `maxDepth` (4.1.0).
+- `makeUnsafe(map, options?: { maxDepth?: number })` ([Context.d.ts:577](https://unpkg.com/effect@4.1.4/dist/Context.d.ts#L577)); `pick` keeps `maxDepth` (4.1.0).

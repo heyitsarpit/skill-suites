@@ -31,7 +31,7 @@ Source: [Effect v4 `Result` API](https://www.effect.website/docs/v4/api/effect/R
 
 `Failure`, `Success`, `failVoid`, `makeEquivalence`, `filterOrFail`, `getOrNull`, `getOrUndefined`, `getOrThrowWith`, `getOrThrow`, `andThen`, `flip`, `gen`, `Do`, `bindTo`, `bind`, `tap`, `transposeOption`, `transposeMapOption`, `succeedNone`, `succeedSome`
 
-### [Result.Result](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Result.ts:70)
+### [Result.Result](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Result.ts#L70)
 
 Represents either a successful value or a failure value without throwing.
 
@@ -39,7 +39,7 @@ Represents either a successful value or a failure value without throwing.
 const result: Result.Result<number, string> = Result.succeed(42);
 ```
 
-### [Result.match](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Result.ts:905)
+### [Result.match](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Result.ts#L905)
 
 Handles success and failure explicitly and returns one plain value.
 
@@ -50,7 +50,7 @@ const message = Result.match(Result.succeed(42), {
 });
 ```
 
-### [Result.flatMap](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Result.ts:1337)
+### [Result.flatMap](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Result.ts#L1337)
 
 Sequences a function that returns another `Result`, short-circuiting on failure.
 
@@ -60,7 +60,7 @@ const parsed = Result.succeed("42").pipe(
 );
 ```
 
-### [Result.orElse](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Result.ts:1292)
+### [Result.orElse](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Result.ts#L1292)
 
 Recovers a failure by lazily producing another `Result`.
 
@@ -70,7 +70,7 @@ const recovered = Result.fail("cache miss").pipe(
 );
 ```
 
-### [Result.getOrElse](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Result.ts:1105)
+### [Result.getOrElse](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Result.ts#L1105)
 
 Extracts the success value or computes a fallback from the failure.
 
@@ -78,7 +78,7 @@ Extracts the success value or computes a fallback from the failure.
 const value = Result.fail("missing").pipe(Result.getOrElse(() => "default"));
 ```
 
-### [Result.map](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Result.ts:859)
+### [Result.map](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Result.ts#L859)
 
 Transforms only a successful value and preserves failures.
 
@@ -86,7 +86,7 @@ Transforms only a successful value and preserves failures.
 const doubled = Result.succeed(21).pipe(Result.map((value) => value * 2));
 ```
 
-### [Result.fromNullishOr](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Result.ts:415)
+### [Result.fromNullishOr](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Result.ts#L415)
 
 Converts `null` or `undefined` into a caller-defined failure.
 
@@ -94,7 +94,7 @@ Converts `null` or `undefined` into a caller-defined failure.
 const userId = Result.fromNullishOr(undefined, () => "missing user id");
 ```
 
-### [Result.all](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Result.ts:1454)
+### [Result.all](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Result.ts#L1454)
 
 Combines results in a tuple, iterable, or record; the first failure stops the combination.
 
@@ -105,7 +105,7 @@ const config = Result.all({
 });
 ```
 
-### [Result.liftPredicate](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Result.ts:959)
+### [Result.liftPredicate](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Result.ts#L959)
 
 Builds a `Result` from a raw value and a predicate with an explicit failure.
 
@@ -114,7 +114,7 @@ const positive = Result.liftPredicate((n: number) => n > 0, (n) => `${n} is not 
 const result = positive(3);
 ```
 
-### [Result.succeed](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Result.ts:284)
+### [Result.succeed](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Result.ts#L284)
 
 Constructs a successful result.
 
@@ -122,7 +122,7 @@ Constructs a successful result.
 const ok = Result.succeed({ id: "user-1" });
 ```
 
-### [Result.fail](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Result.ts:314)
+### [Result.fail](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Result.ts#L314)
 
 Constructs a failed result carrying a typed error value.
 
@@ -130,7 +130,7 @@ Constructs a failed result carrying a typed error value.
 const failure = Result.fail({ reason: "invalid input" });
 ```
 
-### [Result.fromOption](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Result.ts:459)
+### [Result.fromOption](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Result.ts#L459)
 
 Converts `Option.some` to success and `Option.none` to a supplied failure.
 
@@ -140,7 +140,7 @@ import { Option, Result } from "effect";
 const result = Result.fromOption(Option.some("cached"), () => "cache miss");
 ```
 
-### [Result.getSuccess](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Result.ts:658)
+### [Result.getSuccess](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Result.ts#L658)
 
 Keeps a success value as an `Option` and turns failures into `None`.
 
@@ -148,7 +148,7 @@ Keeps a success value as an `Option` and turns failures into `None`.
 const value = Result.getSuccess(Result.succeed(42));
 ```
 
-### [Result.getFailure](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Result.ts:691)
+### [Result.getFailure](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Result.ts#L691)
 
 Keeps a failure value as an `Option` and turns successes into `None`.
 
@@ -156,7 +156,7 @@ Keeps a failure value as an `Option` and turns successes into `None`.
 const error = Result.getFailure(Result.fail("timeout"));
 ```
 
-### [Result.mapError](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Result.ts:816)
+### [Result.mapError](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Result.ts#L816)
 
 Transforms only the failure channel while preserving successful values.
 
@@ -164,7 +164,7 @@ Transforms only the failure channel while preserving successful values.
 const normalized = Result.fail("timeout").pipe(Result.mapError((error) => new Error(error)));
 ```
 
-### [Result.isResult](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Result.ts:559)
+### [Result.isResult](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Result.ts#L559)
 
 Checks whether an unknown value is a `Result` and narrows it to the result type.
 
@@ -177,7 +177,7 @@ if (Result.isResult(input)) {
 }
 ```
 
-### [Result.isFailure](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Result.ts:592)
+### [Result.isFailure](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Result.ts#L592)
 
 Narrows a `Result` to its failure variant so code can read the `.failure` value.
 
@@ -191,7 +191,7 @@ if (Result.isFailure(result)) {
 }
 ```
 
-### [Result.isSuccess](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Result.ts:625)
+### [Result.isSuccess](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Result.ts#L625)
 
 Narrows a `Result` to its success variant so code can read the `.success` value.
 
@@ -203,7 +203,7 @@ if (Result.isSuccess(result)) {
 }
 ```
 
-### [Result.mapBoth](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Result.ts:768)
+### [Result.mapBoth](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Result.ts#L768)
 
 Transforms both channels while preserving whether the result is a success or a failure.
 
@@ -216,7 +216,7 @@ const result = Result.fail("unavailable").pipe(
 );
 ```
 
-### [Result.merge](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Result.ts:1069)
+### [Result.merge](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Result.ts#L1069)
 
 Unwraps either channel directly as a union when both values can be handled the same way.
 

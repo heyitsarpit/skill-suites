@@ -2,7 +2,7 @@
 
 Effect requirements are the `R` channel of `Effect<A, E, R>`: services are
 declared as typed context keys, implemented by Layers, and removed from an
-effect when the graph is provided. These recipes follow the local [services](/Users/arpit/Developer/flow-state/codebases/effect-website/apps/web/src/content/docs/v4/requirements-management/services.mdx:84), [layers](/Users/arpit/Developer/flow-state/codebases/effect-website/apps/web/src/content/docs/v4/requirements-management/layers.mdx:421), [layer memoization](/Users/arpit/Developer/flow-state/codebases/effect-website/apps/web/src/content/docs/v4/requirements-management/layer-memoization.mdx:10), and [test dependency](/Users/arpit/Developer/flow-state/codebases/effect-website/apps/web/src/content/docs/v4/requirements-management/layers.mdx:1094) recipes. Official references: [services](https://www.effect.website/docs/v4/requirements-management/services), [layers](https://www.effect.website/docs/v4/requirements-management/layers), [layer memoization](https://www.effect.website/docs/v4/requirements-management/layer-memoization).
+effect when the graph is provided. These recipes follow the local [services](https://github.com/Effect-TS/website/blob/6ee985b191a6e9135fb9853853f300b25ea587ad/apps/web/src/content/docs/v4/requirements-management/services.mdx#L84), [layers](https://github.com/Effect-TS/website/blob/6ee985b191a6e9135fb9853853f300b25ea587ad/apps/web/src/content/docs/v4/requirements-management/layers.mdx#L421), [layer memoization](https://github.com/Effect-TS/website/blob/6ee985b191a6e9135fb9853853f300b25ea587ad/apps/web/src/content/docs/v4/requirements-management/layer-memoization.mdx#L10), and [test dependency](https://github.com/Effect-TS/website/blob/6ee985b191a6e9135fb9853853f300b25ea587ad/apps/web/src/content/docs/v4/requirements-management/layers.mdx#L1094) recipes. Official references: [services](https://www.effect.website/docs/v4/requirements-management/services), [layers](https://www.effect.website/docs/v4/requirements-management/layers), [layer memoization](https://www.effect.website/docs/v4/requirements-management/layer-memoization).
 
 ## Recipe index
 
@@ -11,10 +11,10 @@ effect when the graph is provided. These recipes follow the local [services](/Us
 3. [Choose shared or fresh layer instances](#choose-shared-or-fresh-layer-instances)
 4. [Replace the graph in tests](#replace-the-graph-in-tests)
 
-### [Declare a service and track A/E/R](/Users/arpit/Developer/flow-state/codebases/effect-website/apps/web/src/content/docs/v4/requirements-management/services.mdx:84)
+### [Declare a service and track A/E/R](https://github.com/Effect-TS/website/blob/6ee985b191a6e9135fb9853853f300b25ea587ad/apps/web/src/content/docs/v4/requirements-management/services.mdx#L84)
 
 `Context.Service` creates a stable key and a typed service shape
-([Context.ts:200](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Context.ts:200)). A program can then yield the key as an effect; its `R` requirement records the missing service.
+([Context.ts:200](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Context.ts#L200)). A program can then yield the key as an effect; its `R` requirement records the missing service.
 
 ```ts
 import { Context, Effect, Layer } from "effect"
@@ -30,11 +30,11 @@ const runnable = Effect.provide(program, Layer.succeed(Config, { prefix: "app" }
 Effect.runSync(runnable) // "app:ready"
 ```
 
-### [Compose a dependency graph with Layers](/Users/arpit/Developer/flow-state/codebases/effect-website/apps/web/src/content/docs/v4/requirements-management/layers.mdx:421)
+### [Compose a dependency graph with Layers](https://github.com/Effect-TS/website/blob/6ee985b191a6e9135fb9853853f300b25ea587ad/apps/web/src/content/docs/v4/requirements-management/layers.mdx#L421)
 
 Use `Layer.effect` for a service whose construction needs another service,
 then provide that dependency and merge the resulting outputs
-([Layer.ts:974](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:974), [Layer.ts:1245](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:1245), [Layer.ts:1375](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:1375)).
+([Layer.ts:974](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L974), [Layer.ts:1245](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L1245), [Layer.ts:1375](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L1375)).
 
 ```ts
 import { Console, Context, Effect, Layer } from "effect"
@@ -51,11 +51,11 @@ const LoggerLive = Layer.effect(Logger, Effect.gen(function*() {
 const AppLive = Layer.merge(ConfigLive, Layer.provide(LoggerLive, ConfigLive))
 ```
 
-### [Choose shared or fresh layer instances](/Users/arpit/Developer/flow-state/codebases/effect-website/apps/web/src/content/docs/v4/requirements-management/layer-memoization.mdx:25)
+### [Choose shared or fresh layer instances](https://github.com/Effect-TS/website/blob/6ee985b191a6e9135fb9853853f300b25ea587ad/apps/web/src/content/docs/v4/requirements-management/layer-memoization.mdx#L25)
 
 Globally provided layers are memoized by reference, so dependent services can
 share one acquisition. Wrap a layer with `Layer.fresh` when each branch needs
-an independent instance ([Layer.ts:2100](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Layer.ts:2100)).
+an independent instance ([Layer.ts:2100](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Layer.ts#L2100)).
 
 ```ts
 import { Context, Effect, Layer } from "effect"
@@ -89,7 +89,7 @@ await Effect.runPromise(Effect.provide(
 initCount // 3: each Layer.fresh builds a new A
 ```
 
-### [Replace the graph in tests](/Users/arpit/Developer/flow-state/codebases/effect-website/apps/web/src/content/docs/v4/requirements-management/layers.mdx:1094)
+### [Replace the graph in tests](https://github.com/Effect-TS/website/blob/6ee985b191a6e9135fb9853853f300b25ea587ad/apps/web/src/content/docs/v4/requirements-management/layers.mdx#L1094)
 
 Keep production construction in a live Layer and replace either a dependency
 or the whole service at the test boundary. This keeps application code

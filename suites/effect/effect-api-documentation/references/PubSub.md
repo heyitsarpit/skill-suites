@@ -21,7 +21,7 @@ Source: [Effect v4 `PubSub` API](https://www.effect.website/docs/v4/api/effect/P
 
 `make`, `sliding`, `dropping`, `makeAtomicBounded`, `makeAtomicUnbounded`, `capacity`, `size`, `sizeUnsafe`, `isFull`, `isEmpty`, `isShutdown`, `isShutdownUnsafe`, `awaitShutdown`, `publishUnsafe`, `remaining`, `remainingUnsafe`, `BackPressureStrategy`, `DroppingStrategy`, `SlidingStrategy`
 
-### [PubSub.PubSub](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/PubSub.ts:63)
+### [PubSub.PubSub](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/PubSub.ts#L63)
 
 Represents a broadcast hub where each subscriber receives the publications made after it subscribes.
 
@@ -29,7 +29,7 @@ Represents a broadcast hub where each subscriber receives the publications made 
 const hub: PubSub.PubSub<string> = yield* PubSub.unbounded();
 ```
 
-### [PubSub.unbounded](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/PubSub.ts:472)
+### [PubSub.unbounded](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/PubSub.ts#L472)
 
 Creates a pub-sub with no fixed capacity; use when losing messages is worse than unbounded buffering.
 
@@ -37,7 +37,7 @@ Creates a pub-sub with no fixed capacity; use when losing messages is worse than
 const hub = yield* PubSub.unbounded<string>();
 ```
 
-### [PubSub.bounded](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/PubSub.ts:322)
+### [PubSub.bounded](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/PubSub.ts#L322)
 
 Creates a backpressured pub-sub with a fixed capacity.
 
@@ -45,7 +45,7 @@ Creates a backpressured pub-sub with a fixed capacity.
 const hub = yield* PubSub.bounded<string>(100);
 ```
 
-### [PubSub.publish](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/PubSub.ts:905)
+### [PubSub.publish](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/PubSub.ts#L905)
 
 Publishes one value to every current subscriber.
 
@@ -53,7 +53,7 @@ Publishes one value to every current subscriber.
 yield* PubSub.publish(hub, "updated");
 ```
 
-### [PubSub.publishAll](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/PubSub.ts:1023)
+### [PubSub.publishAll](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/PubSub.ts#L1023)
 
 Publishes an iterable of values to all current subscribers.
 
@@ -61,7 +61,7 @@ Publishes an iterable of values to all current subscribers.
 yield* PubSub.publishAll(hub, ["created", "updated"]);
 ```
 
-### [PubSub.subscribe](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/PubSub.ts:1092)
+### [PubSub.subscribe](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/PubSub.ts#L1092)
 
 Creates a scoped subscription that receives future publications.
 
@@ -69,7 +69,7 @@ Creates a scoped subscription that receives future publications.
 const subscription = yield* PubSub.subscribe(hub);
 ```
 
-### [PubSub.take](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/PubSub.ts:1160)
+### [PubSub.take](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/PubSub.ts#L1160)
 
 Waits for and removes the next value from a subscription.
 
@@ -77,7 +77,7 @@ Waits for and removes the next value from a subscription.
 const event = yield* PubSub.take(subscription);
 ```
 
-### [PubSub.takeAll](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/PubSub.ts:1208)
+### [PubSub.takeAll](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/PubSub.ts#L1208)
 
 Waits for one value, then drains the values currently available to a subscription.
 
@@ -85,7 +85,7 @@ Waits for one value, then drains the values currently available to a subscriptio
 const events = yield* PubSub.takeAll(subscription);
 ```
 
-### [PubSub.takeUpTo](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/PubSub.ts:1287)
+### [PubSub.takeUpTo](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/PubSub.ts#L1287)
 
 Takes up to a maximum number of currently available values from a subscription.
 
@@ -93,7 +93,7 @@ Takes up to a maximum number of currently available values from a subscription.
 const events = yield* PubSub.takeUpTo(subscription, 50);
 ```
 
-### [PubSub.shutdown](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/PubSub.ts:757)
+### [PubSub.shutdown](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/PubSub.ts#L757)
 
 Shuts down the pub-sub and its subscriptions.
 

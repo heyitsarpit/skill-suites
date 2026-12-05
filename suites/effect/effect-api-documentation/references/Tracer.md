@@ -19,7 +19,7 @@ Source: [Effect v4 `Tracer` API](https://www.effect.website/docs/v4/api/effect/T
 
 `EffectPrimitive`, `SpanStatus`, `AnySpan`, `ParentSpanKey`, `ExternalSpan`, `SpanOptions`, `SpanOptionsNoTrace`, `TraceOptions`, `SpanKind`, `SpanLink`, `TracerKey`, `NativeSpan`
 
-### [Tracer.Tracer](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Tracer.ts:585)
+### [Tracer.Tracer](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Tracer.ts#L585)
 
 The context reference for the active tracing backend. Effect uses its default native tracer unless another `Tracer` service is provided.
 
@@ -29,7 +29,7 @@ const current = Effect.gen(function*() {
 });
 ```
 
-### [Tracer.externalSpan](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Tracer.ts:447)
+### [Tracer.externalSpan](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Tracer.ts#L447)
 
 Creates a span value from identifiers supplied by another tracing system, so it can become a parent or link for Effect spans.
 
@@ -40,7 +40,7 @@ const child = Effect.succeed("ok").pipe(
 );
 ```
 
-### [Tracer.ParentSpan](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Tracer.ts:168)
+### [Tracer.ParentSpan](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Tracer.ts#L168)
 
 Provides the current parent span as a context service for code that needs to inspect or propagate span identity.
 
@@ -50,7 +50,7 @@ const parentId = Effect.gen(function*() {
 });
 ```
 
-### [Tracer.make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Tracer.ts:419)
+### [Tracer.make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Tracer.ts#L419)
 
 Wraps a tracing implementation that creates a `Span` for each span request. Use it when integrating a custom tracing backend.
 
@@ -60,7 +60,7 @@ const tracer = Tracer.make({
 });
 ```
 
-### [Tracer.Span](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Tracer.ts:349)
+### [Tracer.Span](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Tracer.ts#L349)
 
 Represents an Effect-created span with identity, parent information, attributes, links, status, and lifecycle methods.
 
@@ -71,7 +71,7 @@ const annotate = (span: Tracer.Span) => {
 };
 ```
 
-### [Tracer.DisablePropagation](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Tracer.ts:491)
+### [Tracer.DisablePropagation](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Tracer.ts#L491)
 
 Disables trace-context propagation for the provided scope, causing new spans there to avoid inheriting a parent.
 
@@ -81,7 +81,7 @@ const isolated = Effect.succeed("background work").pipe(
 );
 ```
 
-### [Tracer.MinimumTraceLevel](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Tracer.ts:543)
+### [Tracer.MinimumTraceLevel](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Tracer.ts#L543)
 
 Sets the minimum trace level whose spans are sampled by default. Explicit `sampled` span options take precedence over this threshold.
 
@@ -91,7 +91,7 @@ const sampled = Effect.succeed("ok").pipe(
 );
 ```
 
-### [Tracer.CurrentTraceLevel](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Tracer.ts:514)
+### [Tracer.CurrentTraceLevel](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Tracer.ts#L514)
 
 Sets the current default trace level used when a span does not specify its own level.
 

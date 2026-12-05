@@ -18,7 +18,7 @@ Source: [Effect v4 `ManagedRuntime` API](https://www.effect.website/docs/v4/api/
 
 `TypeId`, `isManagedRuntime`, `ManagedRuntime.Services`, `ManagedRuntime.Error`, `ManagedRuntime.runSyncExit`, `ManagedRuntime.runCallback`, `ManagedRuntime.memoMap`, `ManagedRuntime.contextEffect`
 
-### [ManagedRuntime.make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/ManagedRuntime.ts:273)
+### [ManagedRuntime.make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/ManagedRuntime.ts#L273)
 
 Builds a reusable runtime from a layer and owns that layer's resources until disposal. Layer construction is lazy, so the first run or `context()` call performs the build.
 
@@ -42,7 +42,7 @@ const first = await runtime.runPromise(Effect.flatMap(Counter, (counter) => coun
 await runtime.dispose()
 ```
 
-### [ManagedRuntime.runPromise](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/ManagedRuntime.ts:185)
+### [ManagedRuntime.runPromise](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/ManagedRuntime.ts#L185)
 
 Runs an effect against the runtime's cached services and rejects its promise on failure.
 
@@ -52,7 +52,7 @@ const runtime = ManagedRuntime.make(Layer.succeed(Port, 8080));
 const port = await runtime.runPromise(Effect.service(Port));
 ```
 
-### [ManagedRuntime.runFork](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/ManagedRuntime.ts:132)
+### [ManagedRuntime.runFork](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/ManagedRuntime.ts#L132)
 
 Starts an effect in the managed runtime and returns its fiber.
 
@@ -61,7 +61,7 @@ const runtime = ManagedRuntime.make(Layer.empty);
 const fiber = runtime.runFork(Effect.succeed("started"));
 ```
 
-### [ManagedRuntime.runPromiseExit](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/ManagedRuntime.ts:196)
+### [ManagedRuntime.runPromiseExit](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/ManagedRuntime.ts#L196)
 
 Runs an effect and resolves with its `Exit` instead of rejecting on failure.
 
@@ -70,7 +70,7 @@ const runtime = ManagedRuntime.make(Layer.empty);
 const exit = runtime.runPromiseExit(Effect.fail("bad input"));
 ```
 
-### [ManagedRuntime.runSync](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/ManagedRuntime.ts:155)
+### [ManagedRuntime.runSync](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/ManagedRuntime.ts#L155)
 
 Runs a synchronous effect against the managed runtime and returns its value.
 
@@ -79,7 +79,7 @@ const runtime = ManagedRuntime.make(Layer.empty);
 const value = runtime.runSync(Effect.succeed(42));
 ```
 
-### [ManagedRuntime.dispose](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/ManagedRuntime.ts:208)
+### [ManagedRuntime.dispose](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/ManagedRuntime.ts#L208)
 
 Releases the runtime's layer resources from Promise-based host code. Disposal closes the runtime-owned scope; the same runtime must not be used for later runs.
 
@@ -88,7 +88,7 @@ const runtime = ManagedRuntime.make(Layer.empty);
 await runtime.dispose();
 ```
 
-### [ManagedRuntime.context](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/ManagedRuntime.ts:116)
+### [ManagedRuntime.context](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/ManagedRuntime.ts#L116)
 
 Materializes the runtime's service context, building the layer lazily on first access.
 
@@ -97,7 +97,7 @@ const runtime = ManagedRuntime.make(Layer.empty);
 const services = await runtime.context();
 ```
 
-### [ManagedRuntime.disposeEffect](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/ManagedRuntime.ts:217)
+### [ManagedRuntime.disposeEffect](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/ManagedRuntime.ts#L217)
 
 Provides disposal as an `Effect` for workflows that already run inside Effect.
 
@@ -106,7 +106,7 @@ const runtime = ManagedRuntime.make(Layer.empty);
 const program = Effect.ensuring(Effect.succeed("work"), runtime.disposeEffect);
 ```
 
-### [ManagedRuntime](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/ManagedRuntime.ts:112)
+### [ManagedRuntime](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/ManagedRuntime.ts#L112)
 
 Represents a reusable runtime whose layer-built context and resource scope are cached together.
 

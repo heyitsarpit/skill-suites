@@ -20,7 +20,7 @@ Source: [Effect v4 `FiberHandle` API](https://www.effect.website/docs/v4/api/eff
 
 `isFiberHandle`, `makeRuntime`, `makeRuntimePromise`, `setUnsafe`, `getUnsafe`, `runtimePromise`
 
-### [FiberHandle.FiberHandle](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FiberHandle.ts:55)
+### [FiberHandle.FiberHandle](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FiberHandle.ts#L55)
 
 Represents a scoped slot for one managed fiber; starting a new fiber interrupts the previous one by default.
 
@@ -28,7 +28,7 @@ Represents a scoped slot for one managed fiber; starting a new fiber interrupts 
 const current: FiberHandle.FiberHandle<string, Error> = yield* FiberHandle.make();
 ```
 
-### [FiberHandle.make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FiberHandle.ts:138)
+### [FiberHandle.make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FiberHandle.ts#L138)
 
 Creates a scoped handle whose current fiber is interrupted when the scope closes.
 
@@ -39,7 +39,7 @@ const program = Effect.scoped(Effect.gen(function*() {
 }));
 ```
 
-### [FiberHandle.run](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FiberHandle.ts:556)
+### [FiberHandle.run](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FiberHandle.ts#L556)
 
 Forks an effect into the handle, replacing the current fiber unless `onlyIfMissing` is set.
 
@@ -47,7 +47,7 @@ Forks an effect into the handle, replacing the current fiber unless `onlyIfMissi
 const fiber = yield* FiberHandle.run(handle, refresh);
 ```
 
-### [FiberHandle.get](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FiberHandle.ts:468)
+### [FiberHandle.get](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FiberHandle.ts#L468)
 
 Reads the current fiber as an `Option` inside `Effect`.
 
@@ -55,7 +55,7 @@ Reads the current fiber as an `Option` inside `Effect`.
 const current = yield* FiberHandle.get(handle);
 ```
 
-### [FiberHandle.set](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FiberHandle.ts:377)
+### [FiberHandle.set](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FiberHandle.ts#L377)
 
 Stores an already-forked fiber in the handle and interrupts the previous one by default.
 
@@ -63,7 +63,7 @@ Stores an already-forked fiber in the handle and interrupts the previous one by 
 yield* FiberHandle.set(handle, Effect.runFork(refresh));
 ```
 
-### [FiberHandle.clear](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FiberHandle.ts:499)
+### [FiberHandle.clear](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FiberHandle.ts#L499)
 
 Interrupts the current fiber, if any, and leaves the handle empty.
 
@@ -71,7 +71,7 @@ Interrupts the current fiber, if any, and leaves the handle empty.
 yield* FiberHandle.clear(handle);
 ```
 
-### [FiberHandle.awaitEmpty](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FiberHandle.ts:809)
+### [FiberHandle.awaitEmpty](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FiberHandle.ts#L809)
 
 Waits for the current fiber to complete without propagating its failure as the handle’s join signal.
 
@@ -79,7 +79,7 @@ Waits for the current fiber to complete without propagating its failure as the h
 yield* FiberHandle.awaitEmpty(handle);
 ```
 
-### [FiberHandle.join](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FiberHandle.ts:782)
+### [FiberHandle.join](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FiberHandle.ts#L782)
 
 Waits for the managed fiber to fail or for the handle to close.
 
@@ -87,7 +87,7 @@ Waits for the managed fiber to fail or for the handle to close.
 yield* FiberHandle.join(handle);
 ```
 
-### [FiberHandle.runtime](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FiberHandle.ts:641)
+### [FiberHandle.runtime](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FiberHandle.ts#L641)
 
 Captures the current environment and returns a direct runner for replacing the handle’s fiber.
 

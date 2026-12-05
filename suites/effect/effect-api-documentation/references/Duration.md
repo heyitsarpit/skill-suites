@@ -51,7 +51,7 @@ Source: [Effect v4 `Duration` API](https://www.effect.website/docs/v4/api/effect
 
 `isZero`, `isNegative`, `isPositive`, `micros`, `days`, `weeks`, `toHours`, `toDays`, `toWeeks`, `toNanosUnsafe`, `matchPair`, `divideUnsafe`, `isGreaterThan`, `isGreaterThanOrEqualTo`, `ReducerSum`, `CombinerMax`, `CombinerMin`, `toMicros`, `formatIso`, `fromIso`
 
-### [Duration.Duration](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:70)
+### [Duration.Duration](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L70)
 
 Represents an immutable finite or infinite span of time for delays, timeouts, intervals, and TTLs.
 
@@ -59,7 +59,7 @@ Represents an immutable finite or infinite span of time for delays, timeouts, in
 const timeout: Duration.Duration = Duration.seconds(30);
 ```
 
-### [Duration.DurationValue](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:96)
+### [Duration.DurationValue](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L96)
 
 Describes the tagged representation stored in `Duration.value`, including millisecond, nanosecond, and infinite values.
 
@@ -67,7 +67,7 @@ Describes the tagged representation stored in `Duration.value`, including millis
 const value: Duration.DurationValue = Duration.seconds(1).value;
 ```
 
-### [Duration.Unit](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:115)
+### [Duration.Unit](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L115)
 
 Names the units accepted by string duration input.
 
@@ -75,7 +75,7 @@ Names the units accepted by string duration input.
 const unit: Duration.Unit = "seconds";
 ```
 
-### [Duration.Input](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:158)
+### [Duration.Input](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L158)
 
 Describes the duration-like inputs accepted by constructors and conversions.
 
@@ -84,7 +84,7 @@ const input: Duration.Input = { minutes: 1, seconds: 30 };
 const duration = Duration.fromInputUnsafe(input);
 ```
 
-### [Duration.DurationObject](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:189)
+### [Duration.DurationObject](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L189)
 
 Represents an object-shaped duration input with additive time-unit fields.
 
@@ -92,7 +92,7 @@ Represents an object-shaped duration input with additive time-unit fields.
 const input: Duration.DurationObject = { minutes: 1, seconds: 30 };
 ```
 
-### [Duration.fromInput](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:330)
+### [Duration.fromInput](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L330)
 
 Decodes duration-like input safely, returning an `Option` for invalid input instead of throwing.
 
@@ -100,7 +100,7 @@ Decodes duration-like input safely, returning an `Option` for invalid input inst
 const parsed = Duration.fromInput("250 millis");
 ```
 
-### [Duration.fromInputUnsafe](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:228)
+### [Duration.fromInputUnsafe](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L228)
 
 Decodes trusted duration-like input and throws when the input is invalid.
 
@@ -108,7 +108,7 @@ Decodes trusted duration-like input and throws when the input is invalid.
 const timeout = Duration.fromInputUnsafe({ seconds: 30 });
 ```
 
-### [Duration.isDuration](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:413)
+### [Duration.isDuration](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L413)
 
 Guards an unknown value to the `Duration` type.
 
@@ -117,7 +117,7 @@ const value: unknown = Duration.seconds(1);
 if (Duration.isDuration(value)) console.log(value.value);
 ```
 
-### [Duration.isFinite](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:430)
+### [Duration.isFinite](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L430)
 
 Checks that a duration is neither positive nor negative infinity.
 
@@ -125,7 +125,7 @@ Checks that a duration is neither positive nor negative infinity.
 const finite = Duration.isFinite(Duration.seconds(1));
 ```
 
-### [Duration.abs](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:533)
+### [Duration.abs](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L533)
 
 Returns the absolute value of a duration.
 
@@ -133,7 +133,7 @@ Returns the absolute value of a duration.
 const positive = Duration.abs(Duration.seconds(-5));
 ```
 
-### [Duration.negate](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:560)
+### [Duration.negate](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L560)
 
 Negates a duration, including swapping positive and negative infinity.
 
@@ -141,7 +141,7 @@ Negates a duration, including swapping positive and negative infinity.
 const negative = Duration.negate(Duration.seconds(5));
 ```
 
-### [Duration.millis](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:670)
+### [Duration.millis](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L670)
 
 Creates a duration from milliseconds.
 
@@ -149,7 +149,7 @@ Creates a duration from milliseconds.
 const debounce = Duration.millis(250);
 ```
 
-### [Duration.seconds](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:687)
+### [Duration.seconds](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L687)
 
 Creates a duration from seconds.
 
@@ -157,7 +157,7 @@ Creates a duration from seconds.
 const lease = Duration.seconds(30);
 ```
 
-### [Duration.minutes](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:704)
+### [Duration.minutes](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L704)
 
 Creates a duration from minutes.
 
@@ -165,7 +165,7 @@ Creates a duration from minutes.
 const retention = Duration.minutes(15);
 ```
 
-### [Duration.hours](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:721)
+### [Duration.hours](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L721)
 
 Creates a duration from hours.
 
@@ -173,7 +173,7 @@ Creates a duration from hours.
 const lease = Duration.hours(2);
 ```
 
-### [Duration.nanos](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:636)
+### [Duration.nanos](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L636)
 
 Creates a duration from a bigint nanosecond count.
 
@@ -181,7 +181,7 @@ Creates a duration from a bigint nanosecond count.
 const precise = Duration.nanos(1000n);
 ```
 
-### [Duration.toMillis](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:772)
+### [Duration.toMillis](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L772)
 
 Converts duration input to milliseconds for APIs that require a number.
 
@@ -189,7 +189,7 @@ Converts duration input to milliseconds for APIs that require a number.
 const milliseconds = Duration.toMillis("2 seconds");
 ```
 
-### [Duration.toSeconds](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:795)
+### [Duration.toSeconds](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L795)
 
 Converts duration input to seconds.
 
@@ -197,7 +197,7 @@ Converts duration input to seconds.
 const seconds = Duration.toSeconds(Duration.millis(1500));
 ```
 
-### [Duration.toMinutes](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:818)
+### [Duration.toMinutes](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L818)
 
 Converts duration input to minutes.
 
@@ -205,7 +205,7 @@ Converts duration input to minutes.
 const minutes = Duration.toMinutes("2 hours");
 ```
 
-### [Duration.toNanos](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:962)
+### [Duration.toNanos](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L962)
 
 Safely converts duration input to a bigint nanosecond count, returning an `Option` when conversion fails.
 
@@ -213,7 +213,7 @@ Safely converts duration input to a bigint nanosecond count, returning an `Optio
 const nanos = Duration.toNanos(Duration.millis(2));
 ```
 
-### [Duration.toHrTime](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:980)
+### [Duration.toHrTime](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L980)
 
 Converts duration input to a Node-style seconds/nanoseconds tuple.
 
@@ -221,7 +221,7 @@ Converts duration input to a Node-style seconds/nanoseconds tuple.
 const [seconds, nanos] = Duration.toHrTime("1500 millis");
 ```
 
-### [Duration.sum](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:1494)
+### [Duration.sum](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L1494)
 
 Adds two duration values while preserving the duration representation.
 
@@ -229,7 +229,7 @@ Adds two duration values while preserving the duration representation.
 const total = Duration.sum("1 second", "250 millis");
 ```
 
-### [Duration.subtract](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:1450)
+### [Duration.subtract](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L1450)
 
 Subtracts one duration from another.
 
@@ -237,7 +237,7 @@ Subtracts one duration from another.
 const remaining = Duration.subtract(Duration.seconds(1), Duration.millis(250));
 ```
 
-### [Duration.times](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:1412)
+### [Duration.times](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L1412)
 
 Scales a duration by a number.
 
@@ -245,7 +245,7 @@ Scales a duration by a number.
 const backoff = Duration.times("100 millis", 3);
 ```
 
-### [Duration.between](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:1193)
+### [Duration.between](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L1193)
 
 Returns the absolute difference between two durations.
 
@@ -253,7 +253,7 @@ Returns the absolute difference between two durations.
 const gap = Duration.between(Duration.seconds(2), Duration.seconds(5));
 ```
 
-### [Duration.Order](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:1141)
+### [Duration.Order](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L1141)
 
 Provides an `Order` instance for comparing durations.
 
@@ -261,7 +261,7 @@ Provides an `Order` instance for comparing durations.
 const ordered = Duration.Order(Duration.seconds(1), Duration.seconds(2));
 ```
 
-### [Duration.Equivalence](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:1213)
+### [Duration.Equivalence](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L1213)
 
 Provides an `Equivalence` instance for checking duration equality.
 
@@ -269,7 +269,7 @@ Provides an `Equivalence` instance for checking duration equality.
 const same = Duration.Equivalence(Duration.seconds(1), Duration.millis(1000));
 ```
 
-### [Duration.min](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:1235)
+### [Duration.min](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L1235)
 
 Returns the shorter of two durations.
 
@@ -277,7 +277,7 @@ Returns the shorter of two durations.
 const shorter = Duration.min(Duration.seconds(1), Duration.millis(250));
 ```
 
-### [Duration.max](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:1255)
+### [Duration.max](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L1255)
 
 Returns the longer of two durations.
 
@@ -285,7 +285,7 @@ Returns the longer of two durations.
 const longer = Duration.max(Duration.seconds(1), Duration.millis(250));
 ```
 
-### [Duration.clamp](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:1278)
+### [Duration.clamp](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L1278)
 
 Constrains a duration between an inclusive minimum and maximum.
 
@@ -296,7 +296,7 @@ const bounded = Duration.clamp(Duration.seconds(5), {
 });
 ```
 
-### [Duration.divide](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:1306)
+### [Duration.divide](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L1306)
 
 Safely divides a duration and returns an `Option` for invalid divisors.
 
@@ -304,7 +304,7 @@ Safely divides a duration and returns an `Option` for invalid divisors.
 const half = Duration.divide(Duration.seconds(1), 2);
 ```
 
-### [Duration.isLessThan](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:1531)
+### [Duration.isLessThan](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L1531)
 
 Checks whether one duration is shorter than another.
 
@@ -312,7 +312,7 @@ Checks whether one duration is shorter than another.
 const isShort = Duration.isLessThan("250 millis", "1 second");
 ```
 
-### [Duration.isLessThanOrEqualTo](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:1554)
+### [Duration.isLessThanOrEqualTo](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L1554)
 
 Checks whether one duration is no longer than another.
 
@@ -320,7 +320,7 @@ Checks whether one duration is no longer than another.
 const fits = Duration.isLessThanOrEqualTo(Duration.seconds(1), Duration.seconds(1));
 ```
 
-### [Duration.equals](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:1617)
+### [Duration.equals](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L1617)
 
 Checks duration equality after normalizing the inputs.
 
@@ -328,7 +328,7 @@ Checks duration equality after normalizing the inputs.
 const same = Duration.equals(Duration.seconds(1), Duration.millis(1000));
 ```
 
-### [Duration.match](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:1019)
+### [Duration.match](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L1019)
 
 Handles finite and infinite duration representations without inspecting the internal tag directly.
 
@@ -341,7 +341,7 @@ const label = Duration.match(Duration.infinity, {
 });
 ```
 
-### [Duration.parts](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:1671)
+### [Duration.parts](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L1671)
 
 Extracts normalized duration parts for inspection or serialization.
 
@@ -349,7 +349,7 @@ Extracts normalized duration parts for inspection or serialization.
 const value = Duration.parts(Duration.seconds(1));
 ```
 
-### [Duration.format](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:1735)
+### [Duration.format](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L1735)
 
 Formats a duration as a human-readable string.
 
@@ -357,7 +357,7 @@ Formats a duration as a human-readable string.
 const label = Duration.format(Duration.millis(1500));
 ```
 
-### [Duration.zero](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:587)
+### [Duration.zero](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L587)
 
 Provides the canonical zero duration for immediate schedules and neutral arithmetic.
 
@@ -365,7 +365,7 @@ Provides the canonical zero duration for immediate schedules and neutral arithme
 const immediate = Duration.zero;
 ```
 
-### [Duration.infinity](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:603)
+### [Duration.infinity](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L603)
 
 Provides the canonical positive-infinity duration.
 
@@ -373,7 +373,7 @@ Provides the canonical positive-infinity duration.
 const unbounded: Duration.Duration = Duration.infinity;
 ```
 
-### [Duration.negativeInfinity](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Duration.ts:619)
+### [Duration.negativeInfinity](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Duration.ts#L619)
 
 Provides the canonical negative-infinity duration.
 

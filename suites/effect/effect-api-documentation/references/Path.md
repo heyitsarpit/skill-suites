@@ -25,7 +25,7 @@ Source: [Effect v4 `Path` API](https://www.effect.website/docs/v4/api/effect/Pat
 
 `TypeId`, `sep`, `toNamespacedPath`, `Path.Parsed`
 
-### [Path.Path](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Path.ts:258)
+### [Path.Path](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Path.ts#L258)
 
 The service tag provides portable path operations through the effect environment instead of a process-global platform module.
 
@@ -36,7 +36,7 @@ const program = Effect.gen(function*() {
 }).pipe(Effect.provide(Path.layer));
 ```
 
-### [Path.join](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Path.ts:93)
+### [Path.join](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Path.ts#L93)
 
 Joins path segments with the platform service's separator and normalizes the result.
 
@@ -46,7 +46,7 @@ const program = Effect.gen(function*() {
 }).pipe(Effect.provide(Path.layer));
 ```
 
-### [Path.resolve](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Path.ts:97)
+### [Path.resolve](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Path.ts#L97)
 
 Resolves path segments into a normalized absolute path according to the active implementation.
 
@@ -56,7 +56,7 @@ const program = Effect.gen(function*() {
 }).pipe(Effect.provide(Path.layer));
 ```
 
-### [Path.normalize](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Path.ts:94)
+### [Path.normalize](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Path.ts#L94)
 
 Collapses `.` and `..` segments while preserving the implementation's path semantics.
 
@@ -66,7 +66,7 @@ const program = Effect.gen(function*() {
 }).pipe(Effect.provide(Path.layer));
 ```
 
-### [Path.parse](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Path.ts:95)
+### [Path.parse](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Path.ts#L95)
 
 Splits a path into root, directory, base, extension, and name fields.
 
@@ -76,7 +76,7 @@ const program = Effect.gen(function*() {
 }).pipe(Effect.provide(Path.layer));
 ```
 
-### [Path.format](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Path.ts:90)
+### [Path.format](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Path.ts#L90)
 
 Builds a path from the structured fields returned by `Path.parse`.
 
@@ -86,7 +86,7 @@ const program = Effect.gen(function*() {
 }).pipe(Effect.provide(Path.layer));
 ```
 
-### [Path.relative](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Path.ts:96)
+### [Path.relative](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Path.ts#L96)
 
 Computes the path needed to move from one location to another.
 
@@ -96,7 +96,7 @@ const program = Effect.gen(function*() {
 }).pipe(Effect.provide(Path.layer));
 ```
 
-### [Path.isAbsolute](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Path.ts:92)
+### [Path.isAbsolute](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Path.ts#L92)
 
 Checks whether a path is absolute under the active path implementation.
 
@@ -106,7 +106,7 @@ const program = Effect.gen(function*() {
 }).pipe(Effect.provide(Path.layer));
 ```
 
-### [Path.basename](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Path.ts:87)
+### [Path.basename](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Path.ts#L87)
 
 Returns the final path component, optionally removing a matching suffix.
 
@@ -116,7 +116,7 @@ const program = Effect.gen(function*() {
 }).pipe(Effect.provide(Path.layer));
 ```
 
-### [Path.dirname](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Path.ts:88)
+### [Path.dirname](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Path.ts#L88)
 
 Returns the directory portion of a path.
 
@@ -126,7 +126,7 @@ const program = Effect.gen(function*() {
 }).pipe(Effect.provide(Path.layer));
 ```
 
-### [Path.extname](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Path.ts:89)
+### [Path.extname](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Path.ts#L89)
 
 Returns the extension of the final path component.
 
@@ -136,7 +136,7 @@ const program = Effect.gen(function*() {
 }).pipe(Effect.provide(Path.layer));
 ```
 
-### [Path.toFileUrl](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Path.ts:98)
+### [Path.toFileUrl](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Path.ts#L98)
 
 Converts a path to a `file:` URL and reports invalid arguments through the effect error channel.
 
@@ -146,7 +146,7 @@ const url = Effect.gen(function*() {
 }).pipe(Effect.provide(Path.layer));
 ```
 
-### [Path.fromFileUrl](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Path.ts:91)
+### [Path.fromFileUrl](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Path.ts#L91)
 
 Converts a `file:` URL back to a path while rejecting unsupported schemes.
 
@@ -156,7 +156,7 @@ const path = Effect.gen(function*() {
 }).pipe(Effect.provide(Path.layer));
 ```
 
-### [Path.layer](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Path.ts:870)
+### [Path.layer](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Path.ts#L870)
 
 Provides the built-in POSIX path implementation to effects that require `Path.Path`.
 

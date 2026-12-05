@@ -25,7 +25,7 @@ Source: [Effect v4 `HashMap` API](https://www.effect.website/docs/v4/api/effect/
 
 `isHashMap`, `isEmpty`, `getHash`, `getUnsafe`, `hasHash`, `hasBy`, `keys`, `values`, `toValues`, `entries`, `toEntries`, `size`, `beginMutation`, `endMutation`, `mutate`, `modifyHash`, `modify`, `removeMany`, `setMany`, `flatMap`, `forEach`, `compact`, `filterMap`, `some`, `every`
 
-### [HashMap.HashMap](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/HashMap.ts:51)
+### [HashMap.HashMap](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/HashMap.ts#L51)
 
 Represents an immutable hash-based map with structural key equality.
 
@@ -33,7 +33,7 @@ Represents an immutable hash-based map with structural key equality.
 const users: HashMap.HashMap<string, number> = HashMap.empty();
 ```
 
-### [HashMap.make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/HashMap.ts:264)
+### [HashMap.make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/HashMap.ts#L264)
 
 Creates a map from key/value tuples.
 
@@ -41,7 +41,7 @@ Creates a map from key/value tuples.
 const users = HashMap.make(["ada", 1], ["grace", 2]);
 ```
 
-### [HashMap.fromIterable](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/HashMap.ts:288)
+### [HashMap.fromIterable](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/HashMap.ts#L288)
 
 Creates a map from an iterable of key/value tuples.
 
@@ -49,7 +49,7 @@ Creates a map from an iterable of key/value tuples.
 const users = HashMap.fromIterable([["ada", 1], ["grace", 2]] as const);
 ```
 
-### [HashMap.get](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/HashMap.ts:332)
+### [HashMap.get](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/HashMap.ts#L332)
 
 Looks up a key safely and returns an `Option`.
 
@@ -57,7 +57,7 @@ Looks up a key safely and returns an `Option`.
 const user = HashMap.get(HashMap.make(["ada", 1]), "ada");
 ```
 
-### [HashMap.set](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/HashMap.ts:523)
+### [HashMap.set](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/HashMap.ts#L523)
 
 Returns a new map with a key associated to a value.
 
@@ -65,7 +65,7 @@ Returns a new map with a key associated to a value.
 const updated = HashMap.set(HashMap.make(["ada", 1]), "grace", 2);
 ```
 
-### [HashMap.has](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/HashMap.ts:440)
+### [HashMap.has](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/HashMap.ts#L440)
 
 Checks whether a key is present.
 
@@ -73,7 +73,7 @@ Checks whether a key is present.
 const present = HashMap.has(HashMap.make(["ada", 1]), "ada");
 ```
 
-### [HashMap.modifyAt](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/HashMap.ts:805)
+### [HashMap.modifyAt](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/HashMap.ts#L805)
 
 Updates or removes a key based on its current `Option` value.
 
@@ -84,7 +84,7 @@ const increment = HashMap.modifyAt(HashMap.make(["count", 1]), "count", (current
   Option.map(current, (value) => value + 1));
 ```
 
-### [HashMap.remove](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/HashMap.ts:937)
+### [HashMap.remove](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/HashMap.ts#L937)
 
 Returns a new map without a key.
 
@@ -92,7 +92,7 @@ Returns a new map without a key.
 const remaining = HashMap.remove(HashMap.make(["ada", 1], ["grace", 2]), "ada");
 ```
 
-### [HashMap.union](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/HashMap.ts:912)
+### [HashMap.union](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/HashMap.ts#L912)
 
 Combines maps, with entries from the right-hand map winning duplicate keys.
 
@@ -100,7 +100,7 @@ Combines maps, with entries from the right-hand map winning duplicate keys.
 const merged = HashMap.union(HashMap.make(["a", 1]), HashMap.make(["a", 2], ["b", 3]));
 ```
 
-### [HashMap.map](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/HashMap.ts:1009)
+### [HashMap.map](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/HashMap.ts#L1009)
 
 Transforms each value while retaining its key.
 
@@ -108,7 +108,7 @@ Transforms each value while retaining its key.
 const labels = HashMap.map(HashMap.make(["a", 1]), (value, key) => `${key}:${value}`);
 ```
 
-### [HashMap.filter](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/HashMap.ts:1113)
+### [HashMap.filter](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/HashMap.ts#L1113)
 
 Keeps entries that satisfy a predicate.
 
@@ -116,7 +116,7 @@ Keeps entries that satisfy a predicate.
 const large = HashMap.filter(HashMap.make(["a", 1], ["b", 2]), (value) => value > 1);
 ```
 
-### [HashMap.reduce](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/HashMap.ts:1088)
+### [HashMap.reduce](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/HashMap.ts#L1088)
 
 Folds entries into one accumulated value.
 
@@ -124,7 +124,7 @@ Folds entries into one accumulated value.
 const total = HashMap.reduce(HashMap.make(["a", 1], ["b", 2]), 0, (sum, value) => sum + value);
 ```
 
-### [HashMap.findFirst](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/HashMap.ts:1189)
+### [HashMap.findFirst](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/HashMap.ts#L1189)
 
 Finds the first matching key/value entry as an `Option`.
 
@@ -132,7 +132,7 @@ Finds the first matching key/value entry as an `Option`.
 const found = HashMap.findFirst(HashMap.make(["a", 1], ["b", 2]), (value) => value > 1);
 ```
 
-### [HashMap.empty](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/HashMap.ts:246)
+### [HashMap.empty](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/HashMap.ts#L246)
 
 Creates an empty map with inferred or explicit key and value types.
 

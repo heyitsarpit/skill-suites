@@ -18,7 +18,7 @@ Source: [Effect v4 `TestClock` API](https://www.effect.website/docs/v4/api/effec
 
 `TestClock.Options`, `TestClock.State`, `currentTimeMillis`, `currentTimeNanos`, `sleep`
 
-### [TestClock.TestClock](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/testing/TestClock.ts:90)
+### [TestClock.TestClock](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/testing/TestClock.ts#L90)
 
 Provides a controllable `Clock` for deterministic tests of sleeps, timeouts, retries, and schedules.
 
@@ -26,7 +26,7 @@ Provides a controllable `Clock` for deterministic tests of sleeps, timeouts, ret
 const clock = yield* TestClock.testClockWith(Effect.succeed);
 ```
 
-### [TestClock.layer](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/testing/TestClock.ts:379)
+### [TestClock.layer](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/testing/TestClock.ts#L379)
 
 Provides a `TestClock` layer so time-based effects can be driven without real waiting.
 
@@ -36,7 +36,7 @@ const test = Effect.timeout(work, "1 minute").pipe(
 );
 ```
 
-### [TestClock.adjust](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/testing/TestClock.ts:445)
+### [TestClock.adjust](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/testing/TestClock.ts#L445)
 
 Advances the test clock by a duration and runs sleeps scheduled up to the new time.
 
@@ -44,7 +44,7 @@ Advances the test clock by a duration and runs sleeps scheduled up to the new ti
 yield* TestClock.adjust("5 minutes");
 ```
 
-### [TestClock.setTime](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/testing/TestClock.ts:479)
+### [TestClock.setTime](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/testing/TestClock.ts#L479)
 
 Moves the test clock to an absolute millisecond timestamp and runs due sleeps.
 
@@ -52,7 +52,7 @@ Moves the test clock to an absolute millisecond timestamp and runs due sleeps.
 yield* TestClock.setTime(60_000);
 ```
 
-### [TestClock.testClockWith](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/testing/TestClock.ts:410)
+### [TestClock.testClockWith](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/testing/TestClock.ts#L410)
 
 Accesses the current test clock when a test needs its service-level operations.
 
@@ -60,7 +60,7 @@ Accesses the current test clock when a test needs its service-level operations.
 const now = yield* TestClock.testClockWith((clock) => clock.currentTimeMillis);
 ```
 
-### [TestClock.make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/testing/TestClock.ts:225)
+### [TestClock.make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/testing/TestClock.ts#L225)
 
 Constructs a test clock with an optional warning delay for tests that use time without advancing it.
 
@@ -68,7 +68,7 @@ Constructs a test clock with an optional warning delay for tests that use time w
 const clock = yield* TestClock.make({ warningDelay: "2 seconds" });
 ```
 
-### [TestClock.withLive](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/testing/TestClock.ts:513)
+### [TestClock.withLive](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/testing/TestClock.ts#L513)
 
 Runs one effect against the real clock while the surrounding test continues using the test clock.
 

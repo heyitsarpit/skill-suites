@@ -32,7 +32,7 @@ Source: [Effect v4 `Stream` API](https://www.effect.website/docs/v4/api/effect/S
 
 `TypeId`, `isStream`, `DefaultChunkSize`, `fromChannel`, `service`, `serviceOption`, `fromEffectDrain`, `fromEffectRepeat`, `fromEffectSchedule`, `tick`, `fromPull`, `toChannel`, `callback`, `sync`, `suspend`, `fail`, `failSync`, `failCause`, `die`, `fromIteratorSucceed`, `fromArray`, `fromArrayEffect`, `fromArrays`, `fromPubSub`, `fromReadableStream`, `fromAsyncIterable`, `fromSchedule`, `fromSubscription`, `fromEventListener`, `unfold`, `paginate`, `iterate`, `range`, `never`, `unwrap`, `scoped`, `mapBoth`, `mapArray`, `flattenEffect`, `tap`, `tapBoth`, `tapSink`, `result`, `switchMap`, `flatten`, `drainFork`, `repeat`, `schedule`, `timeout`, `timeoutOrElse`, `forever`, `flattenIterable`, `flattenTake`, `prepend`, `mergeEffect`, `mergeResult`, `mergeLeft`, `mergeRight`, `mergeAll`, `cross`, `crossWith`, `zipWithArray`, `zip`, `zipLeft`, `zipRight`, `zipFlatten`, `zipWithIndex`, `zipWithNext`, `zipWithPrevious`, `zipWithPreviousAndNext`, `zipLatest`, `zipLatestWith`, `raceAll`, `race`, `filterMap`, `filterEffect`, `filterMapEffect`, `partitionQueue`, `partitionEffect`, `partition`, `when`, `peel`, `buffer`, `bufferArray`, `mapError`, `tapCause`, `tapError`, `run`, `runSum`, `runFold`, `runFoldEffect`, `runLast`, `runForEachWhile`, `runForEachArray`, `toPubSub`, `toPubSubTake`, `toQueue`, `runIntoPubSub`, `runIntoQueue`
 
-### [Stream.Stream](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Stream.ts:126)
+### [Stream.Stream](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Stream.ts#L126)
 
 Represents a lazy, effectful sequence of values that may fail or require services.
 
@@ -40,7 +40,7 @@ Represents a lazy, effectful sequence of values that may fail or require service
 const numbers: Stream.Stream<number> = Stream.make(1, 2, 3);
 ```
 
-### [Stream.fromIterable](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Stream.ts:1102)
+### [Stream.fromIterable](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Stream.ts#L1102)
 
 Creates a stream from any iterable, preserving its values as stream elements.
 
@@ -48,7 +48,7 @@ Creates a stream from any iterable, preserving its values as stream elements.
 const numbers = Stream.fromIterable([1, 2, 3]);
 ```
 
-### [Stream.fromEffect](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Stream.ts:364)
+### [Stream.fromEffect](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Stream.ts#L364)
 
 Creates a single-element stream from an effect; the effect failure becomes the stream failure.
 
@@ -56,7 +56,7 @@ Creates a single-element stream from an effect; the effect failure becomes the s
 const user = Stream.fromEffect(Effect.succeed({ id: "u1" }));
 ```
 
-### [Stream.map](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Stream.ts:1878)
+### [Stream.map](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Stream.ts#L1878)
 
 Transforms each emitted element while preserving the stream's effects and failures.
 
@@ -64,7 +64,7 @@ Transforms each emitted element while preserving the stream's effects and failur
 const doubled = Stream.make(1, 2, 3).pipe(Stream.map((n) => n * 2));
 ```
 
-### [Stream.mapEffect](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Stream.ts:2020)
+### [Stream.mapEffect](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Stream.ts#L2020)
 
 Transforms elements with an effectful function, including its services, failures, and concurrency options.
 
@@ -88,7 +88,7 @@ const users = Stream.fromIterable(["u1", "u2", "u3"]).pipe(
 const activeUsers = yield* Stream.runCollect(users);
 ```
 
-### [Stream.flatMap](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Stream.ts:2436)
+### [Stream.flatMap](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Stream.ts#L2436)
 
 Replaces each element with a stream and flattens the resulting streams into one stream.
 
@@ -98,7 +98,7 @@ const expanded = Stream.make(1, 2).pipe(
 );
 ```
 
-### [Stream.filter](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Stream.ts:4306)
+### [Stream.filter](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Stream.ts#L4306)
 
 Keeps only elements accepted by a predicate or refinement.
 
@@ -106,7 +106,7 @@ Keeps only elements accepted by a predicate or refinement.
 const even = Stream.fromIterable([1, 2, 3, 4]).pipe(Stream.filter((n) => n % 2 === 0));
 ```
 
-### [Stream.merge](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Stream.ts:3128)
+### [Stream.merge](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Stream.ts#L3128)
 
 Runs two streams concurrently and emits values from both as they arrive.
 
@@ -114,7 +114,7 @@ Runs two streams concurrently and emits values from both as they arrive.
 const events = Stream.merge(Stream.make("cache"), Stream.make("network"));
 ```
 
-### [Stream.zipWith](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Stream.ts:3514)
+### [Stream.zipWith](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Stream.ts#L3514)
 
 Pairs corresponding elements from two streams and combines each pair with a function.
 
@@ -126,7 +126,7 @@ const labels = Stream.zipWith(
 );
 ```
 
-### [Stream.runCollect](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Stream.ts:10618)
+### [Stream.runCollect](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Stream.ts#L10618)
 
 Runs a stream and collects all emitted elements into an array.
 
@@ -134,7 +134,7 @@ Runs a stream and collects all emitted elements into an array.
 const values = yield* Stream.runCollect(Stream.make(1, 2, 3));
 ```
 
-### [Stream.runForEach](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Stream.ts:10866)
+### [Stream.runForEach](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Stream.ts#L10866)
 
 Runs an effect for every emitted element and completes when the stream completes.
 
@@ -157,7 +157,7 @@ yield* Stream.fromIterable([
 );
 ```
 
-### [Stream.runDrain](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Stream.ts:11005)
+### [Stream.runDrain](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Stream.ts#L11005)
 
 Runs a stream for its effects while discarding all emitted values.
 
@@ -165,7 +165,7 @@ Runs a stream for its effects while discarding all emitted values.
 yield* Stream.runDrain(Stream.fromEffect(Effect.log("warm cache")));
 ```
 
-### [Stream.succeed](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Stream.ts:827)
+### [Stream.succeed](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Stream.ts#L827)
 
 Creates a pure stream that emits one value and then completes.
 
@@ -175,7 +175,7 @@ const values = yield* Stream.runCollect(stream);
 console.log(values); // ["ready"]
 ```
 
-### [Stream.make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Stream.ts:850)
+### [Stream.make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Stream.ts#L850)
 
 Creates a pure stream from a variadic sequence of values.
 
@@ -184,7 +184,7 @@ const values = yield* Stream.runCollect(Stream.make(1, 2, 3));
 console.log(values); // [1, 2, 3]
 ```
 
-### [Stream.empty](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Stream.ts:805)
+### [Stream.empty](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Stream.ts#L805)
 
 Creates a stream that completes without emitting any values.
 
@@ -193,7 +193,7 @@ const values = yield* Stream.runCollect(Stream.empty);
 console.log(values); // []
 ```
 
-### [Stream.fromQueue](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Stream.ts:1293)
+### [Stream.fromQueue](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Stream.ts#L1293)
 
 Creates a stream that pulls values from a queue until the queue completes or fails.
 
@@ -208,7 +208,7 @@ const program = Effect.gen(function*() {
 });
 ```
 
-### [Stream.concat](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Stream.ts:3059)
+### [Stream.concat](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Stream.ts#L3059)
 
 Runs one stream to completion and then emits the values from the next stream.
 
@@ -219,7 +219,7 @@ const values = yield* Stream.runCollect(
 console.log(values); // [1, 2, 3, 4]
 ```
 
-### [Stream.drain](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Stream.ts:2624)
+### [Stream.drain](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Stream.ts#L2624)
 
 Runs a stream while discarding its emitted values, preserving its effects and failures.
 
@@ -228,7 +228,7 @@ const warmed = Stream.make("cache", "index").pipe(Stream.drain);
 yield* Stream.runDrain(warmed);
 ```
 
-### [Stream.take](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Stream.ts:6328)
+### [Stream.take](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Stream.ts#L6328)
 
 Keeps at most the first `n` emitted values and then ends the stream.
 
@@ -239,7 +239,7 @@ const values = yield* Stream.runCollect(
 console.log(values); // [1, 2, 3]
 ```
 
-### [Stream.runHead](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Stream.ts:10813)
+### [Stream.runHead](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Stream.ts#L10813)
 
 Runs a stream and returns its first value as an `Option`.
 
@@ -252,7 +252,7 @@ if (Option.isSome(head)) {
 }
 ```
 
-### [Stream.runCount](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Stream.ts:10652)
+### [Stream.runCount](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Stream.ts#L10652)
 
 Runs a stream and returns the number of values it emitted.
 

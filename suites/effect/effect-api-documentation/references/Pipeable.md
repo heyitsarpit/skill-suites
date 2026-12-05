@@ -19,7 +19,7 @@ None. All confirmed public exports in this module are expanded below.
 
 ## Type-level and implementation contract
 
-### [Pipeable.Pipeable](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Pipeable.ts:43)
+### [Pipeable.Pipeable](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Pipeable.ts#L43)
 
 `Pipeable` overloads `.pipe` for zero or more unary functions, carrying each function's output type into the next function and returning the final output type. A custom abstraction can implement this contract while choosing its own value representation.
 
@@ -42,7 +42,7 @@ const request = new SearchQuery("  effects  ", 2).pipe(
 console.log(request) // { q: "effects", page: 2 }
 ```
 
-### [Pipeable.pipeArguments](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Pipeable.ts:563)
+### [Pipeable.pipeArguments](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Pipeable.ts#L563)
 
 `pipeArguments(self, args)` applies the functions in a JavaScript `arguments` object from left to right. With no functions it returns `self`; the helper leaves the custom method responsible for choosing its initial value and public overloads.
 
@@ -60,7 +60,7 @@ class NumberBox {
 console.log(new NumberBox(5).pipe((n) => n + 2, (n) => n * 3)) // 21
 ```
 
-### [Pipeable.Prototype](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Pipeable.ts:606)
+### [Pipeable.Prototype](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Pipeable.ts#L606)
 
 `Prototype` is a reusable prototype object whose `pipe` method delegates to `pipeArguments`. Assign it to a compatible object prototype when a base class is unnecessary.
 
@@ -72,7 +72,7 @@ value.value = 5
 console.log(value.pipe((box) => box.value + 1)) // 6
 ```
 
-### [Pipeable.Class](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Pipeable.ts:624)
+### [Pipeable.Class](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Pipeable.ts#L624)
 
 `Class` is a base constructor whose instances inherit the standard `.pipe` implementation.
 
@@ -88,7 +88,7 @@ class NumberBox extends Pipeable.Class {
 console.log(new NumberBox(5).pipe((box) => box.value + 1)) // 6
 ```
 
-### [Pipeable.PipeableConstructor](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Pipeable.ts:645)
+### [Pipeable.PipeableConstructor](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Pipeable.ts#L645)
 
 `PipeableConstructor` describes the constructor side of a class whose instances implement `Pipeable`.
 
@@ -99,7 +99,7 @@ const acceptsPipeable = (constructor: Pipeable.PipeableConstructor): Pipeable.Pi
   new constructor()
 ```
 
-### [Pipeable.Mixin](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Pipeable.ts:668)
+### [Pipeable.Mixin](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Pipeable.ts#L668)
 
 `Mixin` returns a subclass of an existing constructor with `.pipe` support while preserving the original constructor and instance members.
 

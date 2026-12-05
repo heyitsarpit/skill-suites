@@ -32,7 +32,7 @@ Source: [Effect v4 `Queue` API](https://www.effect.website/docs/v4/api/effect/Qu
 
 `isEnqueue`, `isDequeue`, `asEnqueue`, `asDequeue`, `make`, `offerUnsafe`, `offerAllUnsafe`, `failCause`, `failCauseUnsafe`, `endUnsafe`, `collect`, `takeUnsafe`, `sizeUnsafe`, `isFullUnsafe`, `into`
 
-### [Queue.Queue](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Queue.ts:296)
+### [Queue.Queue](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Queue.ts#L296)
 
 Combines enqueue and dequeue capabilities into a concurrent message queue.
 
@@ -40,7 +40,7 @@ Combines enqueue and dequeue capabilities into a concurrent message queue.
 const queue: Queue.Queue<string> = yield* Queue.bounded<string>(10);
 ```
 
-### [Queue.bounded](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Queue.ts:491)
+### [Queue.bounded](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Queue.ts#L491)
 
 Creates a fixed-capacity queue that applies backpressure when full.
 
@@ -68,7 +68,7 @@ const program = Effect.gen(function*() {
 });
 ```
 
-### [Queue.unbounded](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Queue.ts:599)
+### [Queue.unbounded](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Queue.ts#L599)
 
 Creates a queue without a capacity limit; producers do not wait for space.
 
@@ -76,7 +76,7 @@ Creates a queue without a capacity limit; producers do not wait for space.
 const queue = yield* Queue.unbounded<Uint8Array>();
 ```
 
-### [Queue.offer](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Queue.ts:632)
+### [Queue.offer](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Queue.ts#L632)
 
 Adds one message, suspending or applying the configured strategy when capacity is reached.
 
@@ -84,7 +84,7 @@ Adds one message, suspending or applying the configured strategy when capacity i
 const accepted = yield* Queue.offer(queue, "job-1");
 ```
 
-### [Queue.offerAll](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Queue.ts:746)
+### [Queue.offerAll](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Queue.ts#L746)
 
 Offers many messages and returns the messages that could not be accepted.
 
@@ -92,7 +92,7 @@ Offers many messages and returns the messages that could not be accepted.
 const remaining = yield* Queue.offerAll(queue, ["job-1", "job-2"]);
 ```
 
-### [Queue.take](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Queue.ts:1396)
+### [Queue.take](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Queue.ts#L1396)
 
 Removes the next message, waiting until one is available or the queue terminates.
 
@@ -100,7 +100,7 @@ Removes the next message, waiting until one is available or the queue terminates
 const job = yield* Queue.take(queue);
 ```
 
-### [Queue.takeAll](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Queue.ts:1218)
+### [Queue.takeAll](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Queue.ts#L1218)
 
 Removes all currently available messages, waiting for at least one message.
 
@@ -108,7 +108,7 @@ Removes all currently available messages, waiting for at least one message.
 const batch = yield* Queue.takeAll(queue);
 ```
 
-### [Queue.poll](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Queue.ts:1434)
+### [Queue.poll](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Queue.ts#L1434)
 
 Attempts a non-blocking take and returns an `Option` for the result.
 
@@ -116,7 +116,7 @@ Attempts a non-blocking take and returns an `Option` for the result.
 const maybeJob = yield* Queue.poll(queue);
 ```
 
-### [Queue.size](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Queue.ts:1630)
+### [Queue.size](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Queue.ts#L1630)
 
 Reads the current number of buffered messages.
 
@@ -124,7 +124,7 @@ Reads the current number of buffered messages.
 const pending = yield* Queue.size(queue);
 ```
 
-### [Queue.shutdown](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Queue.ts:1114)
+### [Queue.shutdown](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Queue.ts#L1114)
 
 Shuts down the queue and interrupts waiting producers and consumers.
 
@@ -132,7 +132,7 @@ Shuts down the queue and interrupts waiting producers and consumers.
 yield* Queue.shutdown(queue);
 ```
 
-### [Queue.isQueue](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Queue.ts:45)
+### [Queue.isQueue](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Queue.ts#L45)
 
 Checks whether an unknown value is a queue and narrows it to the combined enqueue/dequeue interface.
 
@@ -144,7 +144,7 @@ if (Queue.isQueue(input)) {
 }
 ```
 
-### [Queue.sliding](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Queue.ts:526)
+### [Queue.sliding](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Queue.ts#L526)
 
 Creates a bounded queue that drops the oldest buffered values when a new offer arrives at capacity.
 
@@ -156,7 +156,7 @@ const values = yield* Queue.takeAll(queue);
 console.log(values); // [2, 3]
 ```
 
-### [Queue.dropping](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Queue.ts:562)
+### [Queue.dropping](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Queue.ts#L562)
 
 Creates a bounded queue that rejects new offers when it is full instead of suspending the producer.
 
@@ -168,7 +168,7 @@ const accepted = yield* Queue.offer(queue, 3);
 console.log(accepted); // false
 ```
 
-### [Queue.fail](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Queue.ts:854)
+### [Queue.fail](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Queue.ts#L854)
 
 Terminates a queue with a typed error so future takes fail with that error.
 
@@ -180,7 +180,7 @@ const error = yield* Effect.flip(Queue.take(queue));
 console.log(error); // "worker stopped"
 ```
 
-### [Queue.end](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Queue.ts:982)
+### [Queue.end](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Queue.ts#L982)
 
 Completes a queue after its buffered values are consumed, causing later takes to observe `Cause.Done`.
 
@@ -194,7 +194,7 @@ yield* Queue.end(queue);
 console.log(yield* Queue.take(queue)); // 1
 ```
 
-### [Queue.interrupt](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Queue.ts:1077)
+### [Queue.interrupt](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Queue.ts#L1077)
 
 Stops new offers while allowing already buffered values to be drained before the queue finishes.
 
@@ -206,7 +206,7 @@ yield* Queue.interrupt(queue);
 console.log(yield* Queue.take(queue)); // 1
 ```
 
-### [Queue.clear](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Queue.ts:1171)
+### [Queue.clear](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Queue.ts#L1171)
 
 Removes and returns all currently buffered values without waiting for another offer.
 
@@ -218,7 +218,7 @@ const values = yield* Queue.clear(queue);
 console.log(values); // ["a", "b"]
 ```
 
-### [Queue.takeN](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Queue.ts:1304)
+### [Queue.takeN](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Queue.ts#L1304)
 
 Takes up to the requested number of values as one array.
 
@@ -230,7 +230,7 @@ const firstTwo = yield* Queue.takeN(queue, 2);
 console.log(firstTwo); // [1, 2]
 ```
 
-### [Queue.takeBetween](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Queue.ts:1346)
+### [Queue.takeBetween](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Queue.ts#L1346)
 
 Takes at least `min` and at most `max` values, waiting when the minimum is not yet available.
 
@@ -242,7 +242,7 @@ const batch = yield* Queue.takeBetween(queue, 2, 5);
 console.log(batch); // [1, 2, 3]
 ```
 
-### [Queue.peek](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Queue.ts:1471)
+### [Queue.peek](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Queue.ts#L1471)
 
 Reads the next value without removing it from the queue.
 
@@ -255,7 +255,7 @@ const stillQueued = yield* Queue.take(queue);
 console.log(next, stillQueued); // "job-1" "job-1"
 ```
 
-### [Queue.isFull](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Queue.ts:1655)
+### [Queue.isFull](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Queue.ts#L1655)
 
 Checks whether a bounded queue currently has no remaining capacity.
 

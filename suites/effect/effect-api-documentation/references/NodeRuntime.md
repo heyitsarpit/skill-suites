@@ -12,7 +12,7 @@ Source: [Effect v4 Node runtime guide](https://www.effect.website/docs/v4/platfo
 
 `NodeRuntime`
 
-### [NodeRuntime.runMain](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/platform-node/src/NodeRuntime.ts:39)
+### [NodeRuntime.runMain](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/platform-node/src/NodeRuntime.ts#L39)
 
 Runs an Effect as a Node.js process entrypoint with interruption for `SIGINT`/`SIGTERM`, failure reporting, exit codes, and final teardown.
 

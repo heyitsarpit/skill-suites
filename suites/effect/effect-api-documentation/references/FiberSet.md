@@ -20,7 +20,7 @@ Source: [Effect v4 `FiberSet` API](https://www.effect.website/docs/v4/api/effect
 
 `isFiberSet`, `makeRuntime`, `makeRuntimePromise`, `addUnsafe`, `runtimePromise`
 
-### [FiberSet.FiberSet](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FiberSet.ts:52)
+### [FiberSet.FiberSet](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FiberSet.ts#L52)
 
 Represents a scoped collection of fibers that removes completed fibers and interrupts remaining fibers when its scope closes.
 
@@ -28,7 +28,7 @@ Represents a scoped collection of fibers that removes completed fibers and inter
 const workers: FiberSet.FiberSet<string, Error> = yield* FiberSet.make();
 ```
 
-### [FiberSet.make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FiberSet.ts:144)
+### [FiberSet.make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FiberSet.ts#L144)
 
 Creates a scoped set whose fibers are interrupted when the owning scope closes.
 
@@ -39,7 +39,7 @@ const program = Effect.scoped(Effect.gen(function*() {
 }));
 ```
 
-### [FiberSet.run](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FiberSet.ts:459)
+### [FiberSet.run](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FiberSet.ts#L459)
 
 Forks an effect and registers the resulting fiber so completion and scope shutdown are managed by the set.
 
@@ -47,7 +47,7 @@ Forks an effect and registers the resulting fiber so completion and scope shutdo
 const fiber = yield* FiberSet.run(workers, sendHeartbeat);
 ```
 
-### [FiberSet.awaitEmpty](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FiberSet.ts:708)
+### [FiberSet.awaitEmpty](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FiberSet.ts#L708)
 
 Waits until all currently tracked fibers have completed.
 
@@ -55,7 +55,7 @@ Waits until all currently tracked fibers have completed.
 yield* FiberSet.awaitEmpty(workers);
 ```
 
-### [FiberSet.join](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FiberSet.ts:680)
+### [FiberSet.join](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FiberSet.ts#L680)
 
 Waits for the set to fail or close, propagating the first non-ignored fiber failure.
 
@@ -63,7 +63,7 @@ Waits for the set to fail or close, propagating the first non-ignored fiber fail
 yield* FiberSet.join(workers);
 ```
 
-### [FiberSet.clear](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FiberSet.ts:414)
+### [FiberSet.clear](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FiberSet.ts#L414)
 
 Interrupts every tracked fiber and clears the set.
 
@@ -71,7 +71,7 @@ Interrupts every tracked fiber and clears the set.
 yield* FiberSet.clear(workers);
 ```
 
-### [FiberSet.add](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FiberSet.ts:362)
+### [FiberSet.add](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FiberSet.ts#L362)
 
 Registers an already-forked fiber in the set and removes it after completion.
 
@@ -80,7 +80,7 @@ const fiber = Effect.runFork(work);
 yield* FiberSet.add(workers, fiber);
 ```
 
-### [FiberSet.size](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FiberSet.ts:656)
+### [FiberSet.size](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FiberSet.ts#L656)
 
 Reads the number of currently tracked fibers.
 
@@ -88,7 +88,7 @@ Reads the number of currently tracked fibers.
 const active = yield* FiberSet.size(workers);
 ```
 
-### [FiberSet.runtime](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FiberSet.ts:531)
+### [FiberSet.runtime](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FiberSet.ts#L531)
 
 Captures the current environment and returns a direct runner for adding effects to the set.
 

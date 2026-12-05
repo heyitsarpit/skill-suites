@@ -24,7 +24,7 @@ Rpc API](https://www.effect.website/docs/v4/api/effect/unstable/rpc/Rpc).
 
 `Rpc`, `Any`, `AnyWithProps`, `DefectSchema`, `Handler`, `ServerClient`, `Custom`, `Custom.Out`, `Custom.OutDefault`, `Custom.Kind`, `Tag`, `PayloadSchema`, `PayloadConstructor`, `Payload`, `SuccessSchema`, `Success`, `SuccessEncoded`, `SuccessExitSchema`, `SuccessExit`, `SuccessChunk`, `ErrorSchema`, `Error`, `ErrorExitSchema`, `ErrorExit`, `Exit`, `Services`, `ServicesClient`, `ServicesServer`, `Middleware`, `MiddlewareClient`, `AddError`, `AddMiddleware`, `ToHandler`, `ToHandlerFn`, `IsStream`, `ExtractTag`, `ExtractProvides`, `ExtractRequires`, `ExcludeProvides`, `ResultFrom`, `Prefixed`, `Wrapper`, `WrapperOr`, `isWrapper`, `wrap`, `unwrap`, `wrapMap`, `annotate`, `annotateMerge`, `setPayload`, `setSuccess`, `setError`, `middleware`
 
-### [Rpc.make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/rpc/Rpc.ts:902)
+### [Rpc.make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/rpc/Rpc.ts#L902)
 
 Defines one schema-backed procedure. Payload fields, success, failure, defects, streaming, and a primary key become shared client/server contract metadata.
 
@@ -39,7 +39,7 @@ const getUser = Rpc.make("getUser", {
 });
 ```
 
-### [Rpc.setPayload](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/rpc/Rpc.ts:72)
+### [Rpc.setPayload](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/rpc/Rpc.ts#L72)
 
 Adds or replaces the request schema while preserving the procedure tag and response schemas.
 
@@ -47,7 +47,7 @@ Adds or replaces the request schema while preserving the procedure tag and respo
 const getUser = Rpc.make("getUser").setPayload({ id: Schema.String });
 ```
 
-### [Rpc.setSuccess](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/rpc/Rpc.ts:72)
+### [Rpc.setSuccess](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/rpc/Rpc.ts#L72)
 
 Replaces the success schema without changing the request or failure contract.
 
@@ -55,7 +55,7 @@ Replaces the success schema without changing the request or failure contract.
 const health = Rpc.make("health").setSuccess(Schema.String);
 ```
 
-### [Rpc.setError](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/rpc/Rpc.ts:72)
+### [Rpc.setError](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/rpc/Rpc.ts#L72)
 
 Replaces the typed failure schema that clients and handlers share.
 
@@ -63,7 +63,7 @@ Replaces the typed failure schema that clients and handlers share.
 const getUser = Rpc.make("getUser").setError(Schema.Struct({ code: Schema.String }));
 ```
 
-### [Rpc.middleware](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/rpc/Rpc.ts:72)
+### [Rpc.middleware](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/rpc/Rpc.ts#L72)
 
 Attaches typed middleware requirements and middleware errors to a procedure contract.
 
@@ -72,7 +72,7 @@ declare const AuthMiddleware: import("effect/unstable/rpc").RpcMiddleware.AnySer
 const protectedRpc = getUser.middleware(AuthMiddleware);
 ```
 
-### [Rpc.custom](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/rpc/Rpc.ts:1000)
+### [Rpc.custom](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/rpc/Rpc.ts#L1000)
 
 Builds a reusable RPC constructor that transforms the success and error schemas, useful for conventions such as pagination or envelopes.
 
@@ -84,7 +84,7 @@ const paginated = Rpc.custom((schemas) => ({
 const listUsers = paginated("listUsers", { success: Schema.String });
 ```
 
-### [Rpc.exitSchema](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/rpc/Rpc.ts:1121)
+### [Rpc.exitSchema](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/rpc/Rpc.ts#L1121)
 
 Builds the cached schema used to encode and decode an RPC exit, including typed errors, middleware failures, stream failures, and defects.
 
@@ -92,7 +92,7 @@ Builds the cached schema used to encode and decode an RPC exit, including typed 
 const response = Rpc.exitSchema(getUser);
 ```
 
-### [Rpc.prefix](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/rpc/Rpc.ts:72)
+### [Rpc.prefix](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/rpc/Rpc.ts#L72)
 
 Namespaces a procedure tag without changing its payload or response schemas.
 
@@ -100,7 +100,7 @@ Namespaces a procedure tag without changing its payload or response schemas.
 const adminGetUser = getUser.prefix("admin.");
 ```
 
-### [Rpc.fork](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/rpc/Rpc.ts:1246)
+### [Rpc.fork](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/rpc/Rpc.ts#L1246)
 
 Marks a handler result for concurrent execution, bypassing the server concurrency gate.
 
@@ -108,7 +108,7 @@ Marks a handler result for concurrent execution, bypassing the server concurrenc
 const handler = Rpc.fork(Effect.succeed({ accepted: true }));
 ```
 
-### [Rpc.uninterruptible](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/rpc/Rpc.ts:1254)
+### [Rpc.uninterruptible](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/rpc/Rpc.ts#L1254)
 
 Marks a handler result to run in an uninterruptible region.
 
@@ -116,7 +116,7 @@ Marks a handler result to run in an uninterruptible region.
 const handler = Rpc.uninterruptible(Effect.succeed({ committed: true }));
 ```
 
-### [Rpc.isRpc](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/rpc/Rpc.ts:40)
+### [Rpc.isRpc](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/rpc/Rpc.ts#L40)
 
 Checks an unknown value before treating it as an RPC definition at a dynamic boundary.
 

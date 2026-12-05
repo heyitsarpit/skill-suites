@@ -1,6 +1,6 @@
 # `ScopedCache`
 
-Source: [installed Effect rc.112 `ScopedCache` source](/Users/arpit/Developer/flow-state/node_modules/effect/src/ScopedCache.ts). Examples assume `import { Effect, ScopedCache } from "effect"` and an enclosing scoped `Effect` program.
+Source: [installed Effect rc.112 `ScopedCache` source](https://unpkg.com/effect@4.1.4/src/ScopedCache.ts). Examples assume `import { Effect, ScopedCache } from "effect"` and an enclosing scoped `Effect` program.
 
 `ScopedCache` memoizes effectful lookups while giving each cached entry its own Scope so resources are released on expiry, eviction, invalidation, or close.
 
@@ -20,11 +20,11 @@ Source: [installed Effect rc.112 `ScopedCache` source](/Users/arpit/Developer/fl
 
 `State`, `Entry`, `invalidateWhen`
 
-### [ScopedCache.ScopedCache](/Users/arpit/Developer/flow-state/node_modules/effect/src/ScopedCache.ts:32)
+### [ScopedCache.ScopedCache](https://unpkg.com/effect@4.1.4/src/ScopedCache.ts#L32)
 
 Represents a bounded cache whose each entry owns a child `Scope`. Entry resources are released when the entry expires, is evicted, is invalidated, or the owning Scope closes.
 
-### [ScopedCache.make](/Users/arpit/Developer/flow-state/node_modules/effect/src/ScopedCache.ts:174)
+### [ScopedCache.make](https://unpkg.com/effect@4.1.4/src/ScopedCache.ts#L174)
 
 Creates a scoped cache with one optional fixed TTL. The lookup must require `Scope.Scope` when it acquires scoped resources.
 
@@ -38,7 +38,7 @@ const cache = yield* ScopedCache.make({
 });
 ```
 
-### [ScopedCache.makeWith](/Users/arpit/Developer/flow-state/node_modules/effect/src/ScopedCache.ts:110)
+### [ScopedCache.makeWith](https://unpkg.com/effect@4.1.4/src/ScopedCache.ts#L110)
 
 Creates a scoped cache with a TTL function that receives the lookup `Exit` and key, allowing success and failure to have different lifetimes.
 
@@ -50,7 +50,7 @@ const cache = yield* ScopedCache.makeWith({
 });
 ```
 
-### [ScopedCache.get](/Users/arpit/Developer/flow-state/node_modules/effect/src/ScopedCache.ts:231)
+### [ScopedCache.get](https://unpkg.com/effect@4.1.4/src/ScopedCache.ts#L231)
 
 Returns a cached value or runs the lookup. Concurrent misses for the same key share one in-flight lookup, and successful or failed exits are cached according to TTL.
 
@@ -58,7 +58,7 @@ Returns a cached value or runs the lookup. Concurrent misses for the same key sh
 const resource = yield* ScopedCache.get(cache, "primary");
 ```
 
-### [ScopedCache.getOption](/Users/arpit/Developer/flow-state/node_modules/effect/src/ScopedCache.ts:435)
+### [ScopedCache.getOption](https://unpkg.com/effect@4.1.4/src/ScopedCache.ts#L435)
 
 Reads only an unexpired existing entry; it returns `Option.none` without starting a lookup for a missing key.
 
@@ -66,7 +66,7 @@ Reads only an unexpired existing entry; it returns `Option.none` without startin
 const cached = yield* ScopedCache.getOption(cache, "primary");
 ```
 
-### [ScopedCache.getSuccess](/Users/arpit/Developer/flow-state/node_modules/effect/src/ScopedCache.ts:517)
+### [ScopedCache.getSuccess](https://unpkg.com/effect@4.1.4/src/ScopedCache.ts#L517)
 
 Returns `Option.some` only for a resolved successful entry; missing, failed, expired, and pending entries return `Option.none`.
 
@@ -74,7 +74,7 @@ Returns `Option.some` only for a resolved successful entry; missing, failed, exp
 const success = yield* ScopedCache.getSuccess(cache, "primary");
 ```
 
-### [ScopedCache.invalidate](/Users/arpit/Developer/flow-state/node_modules/effect/src/ScopedCache.ts:825)
+### [ScopedCache.invalidate](https://unpkg.com/effect@4.1.4/src/ScopedCache.ts#L825)
 
 Removes one entry and closes its child Scope.
 
@@ -82,7 +82,7 @@ Removes one entry and closes its child Scope.
 yield* ScopedCache.invalidate(cache, "primary");
 ```
 
-### [ScopedCache.refresh](/Users/arpit/Developer/flow-state/node_modules/effect/src/ScopedCache.ts:987)
+### [ScopedCache.refresh](https://unpkg.com/effect@4.1.4/src/ScopedCache.ts#L987)
 
 Always runs the lookup and replaces the existing entry.
 
@@ -90,7 +90,7 @@ Always runs the lookup and replaces the existing entry.
 const refreshed = yield* ScopedCache.refresh(cache, "primary");
 ```
 
-### [ScopedCache.invalidateAll](/Users/arpit/Developer/flow-state/node_modules/effect/src/ScopedCache.ts:1124)
+### [ScopedCache.invalidateAll](https://unpkg.com/effect@4.1.4/src/ScopedCache.ts#L1124)
 
 Removes every entry and closes every child Scope.
 

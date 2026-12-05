@@ -46,7 +46,7 @@ if (Tuple.isTupleOf(values, 2)) {
 }
 ```
 
-### [Tuple.make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Tuple.ts:47)
+### [Tuple.make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Tuple.ts#L47)
 
 Creates a tuple from arguments while preserving the inferred element positions and literal types.
 
@@ -56,7 +56,7 @@ import { Tuple } from "effect"
 const point = Tuple.make(10, 20, "red")
 ```
 
-### [Tuple.get](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Tuple.ts:76)
+### [Tuple.get](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Tuple.ts#L76)
 
 Reads a valid tuple index while constraining the index to the tuple's known positions.
 
@@ -66,7 +66,7 @@ import { Tuple } from "effect"
 const label = Tuple.get([10, 20, "red"] as const, 2) // "red"
 ```
 
-### [Tuple.pick](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Tuple.ts:122)
+### [Tuple.pick](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Tuple.ts#L122)
 
 Selects tuple positions and preserves the selected element types in the result.
 
@@ -78,7 +78,7 @@ const cacheKey = Tuple.pick(row, [0, 2] as const)
 console.log(cacheKey) // ["user-1", true]
 ```
 
-### [Tuple.omit](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Tuple.ts:166)
+### [Tuple.omit](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Tuple.ts#L166)
 
 Removes tuple positions while preserving the order and types of the remaining elements.
 
@@ -88,7 +88,7 @@ import { Tuple } from "effect"
 const withoutCount = Tuple.omit(["id", 42, true] as const, [1] as const)
 ```
 
-### [Tuple.appendElement](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Tuple.ts:210)
+### [Tuple.appendElement](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Tuple.ts#L210)
 
 Appends one element and extends the tuple type with that element at the end.
 
@@ -98,7 +98,7 @@ import { Tuple } from "effect"
 const request = Tuple.appendElement(["users", 1] as const, "json")
 ```
 
-### [Tuple.appendElements](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Tuple.ts:240)
+### [Tuple.appendElements](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Tuple.ts#L240)
 
 Concatenates two tuples and preserves both tuple shapes in the result.
 
@@ -108,7 +108,7 @@ import { Tuple } from "effect"
 const combined = Tuple.appendElements(["users"] as const, [1, true] as const)
 ```
 
-### [Tuple.evolve](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Tuple.ts:291)
+### [Tuple.evolve](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Tuple.ts#L291)
 
 Applies position-specific transformations while leaving positions without a transformer unchanged.
 
@@ -123,7 +123,7 @@ const normalized = Tuple.evolve(raw, [
 ])
 ```
 
-### [Tuple.renameIndices](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Tuple.ts:334)
+### [Tuple.renameIndices](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Tuple.ts#L334)
 
 Reorders tuple elements by mapping each destination position to a stringified source index.
 
@@ -133,7 +133,7 @@ import { Tuple } from "effect"
 const reversed = Tuple.renameIndices(["a", 1, true] as const, ["2", "1", "0"] as const)
 ```
 
-### [Tuple.map](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Tuple.ts:389)
+### [Tuple.map](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Tuple.ts#L389)
 
 Applies one `Struct.Lambda` to every tuple position while deriving each output type.
 
@@ -148,7 +148,7 @@ const box = Struct.lambda<Box>((value) => ({ value }))
 const result = Tuple.map([1, "a"] as const, box)
 ```
 
-### [Tuple.mapPick](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Tuple.ts:438)
+### [Tuple.mapPick](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Tuple.ts#L438)
 
 Applies one `Struct.Lambda` only to selected positions and leaves the other positions unchanged.
 
@@ -163,7 +163,7 @@ const box = Struct.lambda<Box>((value) => ({ value }))
 const result = Tuple.mapPick([1, "a", true] as const, [0, 2] as const, box)
 ```
 
-### [Tuple.mapOmit](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Tuple.ts:494)
+### [Tuple.mapOmit](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Tuple.ts#L494)
 
 Applies one `Struct.Lambda` to every position except the selected ones.
 
@@ -178,7 +178,7 @@ const box = Struct.lambda<Box>((value) => ({ value }))
 const result = Tuple.mapOmit([1, "a", true] as const, [1] as const, box)
 ```
 
-### [Tuple.isTupleOf](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Tuple.ts:617)
+### [Tuple.isTupleOf](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Tuple.ts#L617)
 
 Checks exact length and narrows an array to a fixed-length tuple. It does not validate element types.
 
@@ -189,7 +189,7 @@ const values: Array<number> = [1, 2]
 if (Tuple.isTupleOf(values, 2)) console.log(values[1])
 ```
 
-### [Tuple.isTupleOfAtLeast](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Tuple.ts:652)
+### [Tuple.isTupleOfAtLeast](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Tuple.ts#L652)
 
 Checks minimum length and narrows an array to a tuple with a required prefix.
 
@@ -200,7 +200,7 @@ const values: Array<number> = [1, 2, 3]
 if (Tuple.isTupleOfAtLeast(values, 2)) console.log(values[1])
 ```
 
-### [Tuple.makeEquivalence](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Tuple.ts:549)
+### [Tuple.makeEquivalence](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Tuple.ts#L549)
 
 Builds element-by-element equality for tuples from one `Equivalence` per position.
 
@@ -214,7 +214,7 @@ const equal = Tuple.makeEquivalence([
 const same = equal(["a", 1], ["a", 1])
 ```
 
-### [Tuple.makeOrder](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Tuple.ts:580)
+### [Tuple.makeOrder](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Tuple.ts#L580)
 
 Builds lexicographic ordering for tuples from one `Order` per position.
 
@@ -225,7 +225,7 @@ const order = Tuple.makeOrder([String.Order, Number.Order])
 const comparison = order(["a", 1], ["b", 1])
 ```
 
-### [Tuple.makeCombiner](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Tuple.ts:683)
+### [Tuple.makeCombiner](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Tuple.ts#L683)
 
 Builds a tuple combiner from one `Combiner` per position.
 
@@ -239,7 +239,7 @@ const combine = Tuple.makeCombiner<readonly [number, string]>([
 const result = combine.combine([1, "a"], [2, "b"])
 ```
 
-### [Tuple.makeReducer](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Tuple.ts:728)
+### [Tuple.makeReducer](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Tuple.ts#L728)
 
 Builds a tuple reducer from one `Reducer` per position and derives its initial tuple value.
 

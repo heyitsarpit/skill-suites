@@ -15,7 +15,7 @@ Source: [Effect v4 `Clock` API](https://www.effect.website/docs/v4/api/effect/Cl
 
 `currentTimeMillisUnsafe`, `currentTimeNanosUnsafe`, `sleep`
 
-### [Clock.Clock](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Clock.ts:40)
+### [Clock.Clock](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Clock.ts#L40)
 
 Defines the time service used for current-time reads and sleeping; provide a test implementation to make time deterministic.
 
@@ -24,7 +24,7 @@ const clock = yield* Clock.Clock;
 const now = clock.currentTimeMillisUnsafe();
 ```
 
-### [Clock.currentTimeMillis](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Clock.ts:169)
+### [Clock.currentTimeMillis](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Clock.ts#L169)
 
 Reads the current time in milliseconds from the active `Clock` service.
 
@@ -32,7 +32,7 @@ Reads the current time in milliseconds from the active `Clock` service.
 const now = yield* Clock.currentTimeMillis;
 ```
 
-### [Clock.currentTimeNanos](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Clock.ts:194)
+### [Clock.currentTimeNanos](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Clock.ts#L194)
 
 Reads the current time in nanoseconds from the active `Clock` service.
 
@@ -40,7 +40,7 @@ Reads the current time in nanoseconds from the active `Clock` service.
 const now = yield* Clock.currentTimeNanos;
 ```
 
-### [Clock.clockWith](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Clock.ts:141)
+### [Clock.clockWith](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Clock.ts#L141)
 
 Accesses the full clock service when a workflow needs multiple time operations or its unsafe accessors.
 

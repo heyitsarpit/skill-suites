@@ -162,7 +162,7 @@ export class FlowAppOwnership extends Context.Service<
 }
 ```
 
-See the live source at [`app-ownership.ts`](/Users/arpit/Developer/flow-state/packages/flow-state/src/core/orchestrator/app-ownership.ts:203).
+See the live source at [`app-ownership.ts`](https://github.com/heyitsarpit/flow-state/blob/8bbb7a8337ba533900b2d46cafd94fcee67f833a/packages/flow-state/src/core/orchestrator/app-ownership.ts#L203).
 The app descriptor then feeds `FlowAppOwnership.fromApp(app)` into the service Layer that builds
 `ResourceStore` and `OrchestratorSystem`.
 

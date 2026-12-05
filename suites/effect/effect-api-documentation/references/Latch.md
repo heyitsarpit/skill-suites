@@ -1,6 +1,6 @@
 # `Latch`
 
-Source: [installed Effect rc.112 `Latch` source](/Users/arpit/Developer/flow-state/node_modules/effect/src/Latch.ts). Examples assume `import { Effect, Fiber, Latch } from "effect"`.
+Source: [installed Effect rc.112 `Latch` source](https://unpkg.com/effect@4.1.4/src/Latch.ts). Examples assume `import { Effect, Fiber, Latch } from "effect"`.
 
 `Latch` is a reusable fiber gate: it can open for current and future waiters, release only current waiters, and close to suspend later work again.
 
@@ -17,7 +17,7 @@ Source: [installed Effect rc.112 `Latch` source](/Users/arpit/Developer/flow-sta
 
 `Latch`, `makeUnsafe`, `openUnsafe`, `closeUnsafe`
 
-### [Latch.make](/Users/arpit/Developer/flow-state/node_modules/effect/src/Latch.ts:164)
+### [Latch.make](https://unpkg.com/effect@4.1.4/src/Latch.ts#L164)
 
 Creates a latch inside `Effect`. It starts closed unless `true` is passed.
 
@@ -25,7 +25,7 @@ Creates a latch inside `Effect`. It starts closed unless `true` is passed.
 const latch = yield* Latch.make(false);
 ```
 
-### [Latch.await](/Users/arpit/Developer/flow-state/node_modules/effect/src/Latch.ts:266)
+### [Latch.await](https://unpkg.com/effect@4.1.4/src/Latch.ts#L266)
 
 Suspends until the latch is open or the current waiters are released. An open latch completes immediately.
 
@@ -33,7 +33,7 @@ Suspends until the latch is open or the current waiters are released. An open la
 const waiter = latch.await.pipe(Effect.as("ready"));
 ```
 
-### [Latch.open](/Users/arpit/Developer/flow-state/node_modules/effect/src/Latch.ts:198)
+### [Latch.open](https://unpkg.com/effect@4.1.4/src/Latch.ts#L198)
 
 Opens the latch and releases current and future waiters. The result is `true` only when the state changed.
 
@@ -41,7 +41,7 @@ Opens the latch and releases current and future waiters. The result is `true` on
 yield* Latch.open(latch);
 ```
 
-### [Latch.release](/Users/arpit/Developer/flow-state/node_modules/effect/src/Latch.ts:241)
+### [Latch.release](https://unpkg.com/effect@4.1.4/src/Latch.ts#L241)
 
 Releases the current waiters without opening the latch; later waiters still suspend.
 
@@ -49,7 +49,7 @@ Releases the current waiters without opening the latch; later waiters still susp
 yield* Latch.release(latch);
 ```
 
-### [Latch.close](/Users/arpit/Developer/flow-state/node_modules/effect/src/Latch.ts:293)
+### [Latch.close](https://unpkg.com/effect@4.1.4/src/Latch.ts#L293)
 
 Closes an open latch so future `await` calls suspend again.
 
@@ -57,7 +57,7 @@ Closes an open latch so future `await` calls suspend again.
 yield* Latch.close(latch);
 ```
 
-### [Latch.whenOpen](/Users/arpit/Developer/flow-state/node_modules/effect/src/Latch.ts:338)
+### [Latch.whenOpen](https://unpkg.com/effect@4.1.4/src/Latch.ts#L338)
 
 Gates another effect behind the latch while preserving that effect's success, failure, and requirements.
 

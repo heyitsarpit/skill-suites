@@ -16,7 +16,7 @@ Source: [Effect v4 `Redacted` API](https://www.effect.website/docs/v4/api/effect
 
 `Redacted.Value`, `Redacted.Variance`
 
-### [Redacted.make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Redacted.ts:185)
+### [Redacted.make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Redacted.ts#L185)
 
 Wraps a sensitive value so string, JSON, and inspection output shows a redacted placeholder instead of the value.
 
@@ -25,7 +25,7 @@ const apiKey = Redacted.make("secret-key", { label: "api-key" });
 console.log(String(apiKey)); // <redacted:api-key>
 ```
 
-### [Redacted.value](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Redacted.ts:244)
+### [Redacted.value](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Redacted.ts#L244)
 
 Recovers the underlying value at a trusted boundary; keep this operation close to the code that must use the secret.
 
@@ -34,7 +34,7 @@ const apiKey = Redacted.make("secret-key");
 const authorization = `Bearer ${Redacted.value(apiKey)}`;
 ```
 
-### [Redacted.makeEquivalence](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Redacted.ts:313)
+### [Redacted.makeEquivalence](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Redacted.ts#L313)
 
 Builds an equality relation for wrapped values without exposing their contents at each comparison site.
 
@@ -43,7 +43,7 @@ const equals = Redacted.makeEquivalence(Equivalence.strictEqual<string>());
 const same = equals(Redacted.make("a"), Redacted.make("a"));
 ```
 
-### [Redacted.isRedacted](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Redacted.ts:158)
+### [Redacted.isRedacted](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Redacted.ts#L158)
 
 Checks and narrows an unknown value before trusted code retrieves its sensitive contents.
 
@@ -54,7 +54,7 @@ if (Redacted.isRedacted(candidate)) {
 }
 ```
 
-### [Redacted.wipeUnsafe](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Redacted.ts:282)
+### [Redacted.wipeUnsafe](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Redacted.ts#L282)
 
 Removes the wrapped value from the internal registry so later retrieval through that wrapper fails. It does not zero memory or erase other references.
 

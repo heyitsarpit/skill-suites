@@ -45,8 +45,8 @@ Source: [Effect v4 `Schema` API](https://www.effect.website/docs/v4/api/effect/S
 ## Encoding and decoding practices
 
 These practices were checked against lint-bomb's pinned Effect 4.0.5 source.
-The [getting-started recipe](/Users/arpit/Developer/flow-state/codebases/effect-website/apps/web/src/content/docs/v4/schema/getting-started.mdx)
-and [transformations recipe](/Users/arpit/Developer/flow-state/codebases/effect-website/apps/web/src/content/docs/v4/schema/transformations.mdx)
+The [getting-started recipe](https://github.com/Effect-TS/website/blob/6ee985b191a6e9135fb9853853f300b25ea587ad/apps/web/src/content/docs/v4/schema/getting-started.mdx)
+and [transformations recipe](https://github.com/Effect-TS/website/blob/6ee985b191a6e9135fb9853853f300b25ea587ad/apps/web/src/content/docs/v4/schema/transformations.mdx)
 provide examples. Installed declarations remain the authority when reference versions disagree.
 
 - Declare each codec once. Derive only the parsers consumers need and reuse them at boundaries.
@@ -90,7 +90,7 @@ Wire round trips may normalize defaults, absence, formatting, or other represent
 Do not require byte-identical JSON unless the protocol explicitly guarantees it.
 Preserve distinct omission and null meanings before converting them into a shared `None`.
 
-### [Schema.Schema](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schema.ts:825)
+### [Schema.Schema](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schema.ts#L825)
 
 Describes a typed value together with decoding, encoding, and validation behavior.
 
@@ -98,9 +98,9 @@ Describes a typed value together with decoding, encoding, and validation behavio
 const UserId: Schema.Schema<string> = Schema.String;
 ```
 
-### [Schema.Type](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schema.ts:792)
+### [Schema.Type](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schema.ts#L792)
 
-Extracts a schema's decoded `Type`; the schema also exposes that type through its `Type` field. The [Schema getting-started recipe](/Users/arpit/Developer/flow-state/codebases/effect-website/apps/web/src/content/docs/v4/schema/getting-started.mdx) shows both forms.
+Extracts a schema's decoded `Type`; the schema also exposes that type through its `Type` field. The [Schema getting-started recipe](https://github.com/Effect-TS/website/blob/6ee985b191a6e9135fb9853853f300b25ea587ad/apps/web/src/content/docs/v4/schema/getting-started.mdx) shows both forms.
 
 ```ts
 const Person = Schema.Struct({ name: Schema.String, age: Schema.Number });
@@ -108,7 +108,7 @@ type PersonType = Schema.Schema.Type<typeof Person>;
 type PersonTypeDirect = typeof Person.Type;
 ```
 
-### [Schema.Codec.Encoded](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schema.ts:852)
+### [Schema.Codec.Encoded](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schema.ts#L852)
 
 Extracts a schema's encoded representation, which can differ from its decoded `Type`.
 
@@ -118,9 +118,9 @@ type Encoded = Schema.Codec.Encoded<typeof NumberFromString>; // string
 type EncodedDirect = typeof NumberFromString.Encoded; // string
 ```
 
-### [Schema.Codec.DecodingServices](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schema.ts:870)
+### [Schema.Codec.DecodingServices](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schema.ts#L870)
 
-Extracts the services required while decoding a schema. Decoding and encoding requirements are tracked separately; the [Schema transformations recipe](/Users/arpit/Developer/flow-state/codebases/effect-website/apps/web/src/content/docs/v4/schema/transformations.mdx) demonstrates direction-specific requirements.
+Extracts the services required while decoding a schema. Decoding and encoding requirements are tracked separately; the [Schema transformations recipe](https://github.com/Effect-TS/website/blob/6ee985b191a6e9135fb9853853f300b25ea587ad/apps/web/src/content/docs/v4/schema/transformations.mdx) demonstrates direction-specific requirements.
 
 ```ts
 const Person = Schema.Struct({ name: Schema.String });
@@ -128,7 +128,7 @@ type DecodingServices = Schema.Codec.DecodingServices<typeof Person>; // never
 type DecodingServicesDirect = typeof Person.DecodingServices; // never
 ```
 
-### [Schema.Codec.EncodingServices](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schema.ts:888)
+### [Schema.Codec.EncodingServices](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schema.ts#L888)
 
 Extracts the services required while encoding a schema.
 
@@ -138,7 +138,7 @@ type EncodingServices = Schema.Codec.EncodingServices<typeof Person>; // never
 type EncodingServicesDirect = typeof Person.EncodingServices; // never
 ```
 
-### [Schema.toType](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schema.ts:2514)
+### [Schema.toType](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schema.ts#L2514)
 
 Creates a type-side schema view that sets `Encoded` to the decoded `Type` and discards the encoding transformation path.
 
@@ -148,7 +148,7 @@ type Type = typeof TypeView.Type; // number
 type Encoded = typeof TypeView.Encoded; // number
 ```
 
-### [Schema.toEncoded](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schema.ts:2556)
+### [Schema.toEncoded](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schema.ts#L2556)
 
 Creates an encoded-side schema view that sets `Type` to the original `Encoded` type and discards the decoding transformation path.
 
@@ -158,7 +158,7 @@ type Type = typeof EncodedView.Type; // string
 type Encoded = typeof EncodedView.Encoded; // string
 ```
 
-### [Schema.TaggedStruct](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schema.ts:6070)
+### [Schema.TaggedStruct](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schema.ts#L6070)
 
 Creates a struct schema with a literal `_tag`; `make` fills the tag, while decoding and encoding require it in the input.
 
@@ -168,7 +168,7 @@ const constructed = User.make({ name: "Ada" });
 const decoded = Schema.decodeUnknownSync(User)({ _tag: "User", name: "Ada" });
 ```
 
-### [Schema.Opaque](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schema.ts:6324)
+### [Schema.Opaque](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schema.ts#L6324)
 
 Wraps a schema so its decoded `Type` is a nominal `Self` type while retaining the base schema's encoded and service views.
 
@@ -178,7 +178,7 @@ const person = Schema.decodeUnknownSync(Person)({ name: "Alice" });
 type PersonType = Schema.Schema.Type<typeof Person>; // Person
 ```
 
-### [Schema.Struct](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schema.ts:3452)
+### [Schema.Struct](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schema.ts#L3452)
 
 Builds an object schema from named field schemas and derives its decoded type.
 
@@ -187,7 +187,7 @@ const User = Schema.Struct({ id: Schema.String, age: Schema.Number });
 const user = Schema.decodeUnknownSync(User)({ id: "u1", age: 30 });
 ```
 
-### [Schema.decodeUnknownEffect](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schema.ts:1368)
+### [Schema.decodeUnknownEffect](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schema.ts#L1368)
 
 Decodes unknown input into an `Effect` that fails with `SchemaError` when validation fails.
 
@@ -215,7 +215,7 @@ const handle = (input: unknown) =>
   );
 ```
 
-### [Schema.decodeUnknownSync](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schema.ts:1767)
+### [Schema.decodeUnknownSync](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schema.ts#L1767)
 
 Decodes unknown input synchronously and throws when the schema rejects it.
 
@@ -223,7 +223,7 @@ Decodes unknown input synchronously and throws when the schema rejects it.
 const value = Schema.decodeUnknownSync(Schema.Number)(42);
 ```
 
-### [Schema.encodeEffect](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schema.ts:1868)
+### [Schema.encodeEffect](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schema.ts#L1868)
 
 Encodes a value already typed by the schema into an `Effect` result.
 
@@ -234,7 +234,7 @@ const program = Schema.encodeEffect(Schema.NumberFromString)(42);
 Effect.runPromise(program).then(console.log);
 ```
 
-### [Schema.String](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schema.ts:3017)
+### [Schema.String](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schema.ts#L3017)
 
 Validates string values and supplies the string type to combinators.
 
@@ -242,7 +242,7 @@ Validates string values and supplies the string type to combinators.
 const value = Schema.decodeUnknownSync(Schema.String)("hello");
 ```
 
-### [Schema.Number](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schema.ts:3041)
+### [Schema.Number](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schema.ts#L3041)
 
 Validates number values.
 
@@ -250,7 +250,7 @@ Validates number values.
 const value = Schema.decodeUnknownSync(Schema.Number)(42);
 ```
 
-### [Schema.Literal](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schema.ts:2656)
+### [Schema.Literal](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schema.ts#L2656)
 
 Accepts exactly one literal value and narrows the decoded type to that literal.
 
@@ -259,7 +259,7 @@ const Ok = Schema.Literal("ok");
 const value = Schema.decodeUnknownSync(Ok)("ok");
 ```
 
-### [Schema.Union](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schema.ts:4804)
+### [Schema.Union](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schema.ts#L4804)
 
 Accepts input matching any member schema.
 
@@ -268,7 +268,7 @@ const Id = Schema.Union([Schema.String, Schema.Number]);
 const value = Schema.decodeUnknownSync(Id)("user-1");
 ```
 
-### [Schema.TaggedUnion](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schema.ts:6259)
+### [Schema.TaggedUnion](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schema.ts#L6259)
 
 Builds a discriminated union from cases and adds tag-based guards and matching.
 
@@ -295,7 +295,7 @@ const handleEvent = (input: unknown) =>
   );
 ```
 
-### [Schema.Array](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schema.ts:4534)
+### [Schema.Array](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schema.ts#L4534)
 
 Builds a readonly array schema from an element schema.
 
@@ -304,7 +304,7 @@ const Tags = Schema.Array(Schema.String);
 const tags = Schema.decodeUnknownSync(Tags)(["api", "v4"]);
 ```
 
-### [Schema.Record](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schema.ts:3829)
+### [Schema.Record](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schema.ts#L3829)
 
 Builds a record schema with validated dynamic keys and values.
 
@@ -313,7 +313,7 @@ const Scores = Schema.Record(Schema.String, Schema.Number);
 const scores = Schema.decodeUnknownSync(Scores)({ alice: 10 });
 ```
 
-### [Schema.Tuple](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schema.ts:4291)
+### [Schema.Tuple](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schema.ts#L4291)
 
 Builds a fixed-length tuple schema with per-position schemas.
 
@@ -322,7 +322,7 @@ const Entry = Schema.Tuple([Schema.String, Schema.Number]);
 const entry = Schema.decodeUnknownSync(Entry)(["attempts", 3]);
 ```
 
-### [Schema.optional](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schema.ts:2386)
+### [Schema.optional](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schema.ts#L2386)
 
 Allows a struct field to be absent or explicitly `undefined`.
 
@@ -331,7 +331,7 @@ const User = Schema.Struct({ name: Schema.String, nickname: Schema.optional(Sche
 const user = Schema.decodeUnknownSync(User)({ name: "Ada" });
 ```
 
-### [Schema.brand](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schema.ts:5120)
+### [Schema.brand](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schema.ts#L5120)
 
 Adds a nominal TypeScript brand to an existing schema without changing runtime checks.
 
@@ -340,7 +340,7 @@ const UserId = Schema.String.pipe(Schema.brand("UserId"));
 const id = Schema.decodeUnknownSync(UserId)("u1");
 ```
 
-### [Schema.DateFromString](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schema.ts:10532)
+### [Schema.DateFromString](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schema.ts#L10532)
 
 Decodes string-encoded dates into JavaScript `Date` values.
 
@@ -348,7 +348,7 @@ Decodes string-encoded dates into JavaScript `Date` values.
 const date = Schema.decodeUnknownSync(Schema.DateFromString)("2024-01-01");
 ```
 
-### [Schema.OptionFromOptionalNullOr](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schema.ts:8786)
+### [Schema.OptionFromOptionalNullOr](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schema.ts#L8786)
 
 Transforms an optional, nullable field into a required `Option` field. Available since
 v4.0.0; verified against installed `effect@4.0.0-rc.112`.
@@ -380,7 +380,7 @@ Use this transformation at the schema boundary when these absence forms have the
 domain meaning. If omission and explicit null mean different operations, model that
 distinction before normalizing them into one `None` case.
 
-### [Schema.makeFilter](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schema.ts:6448)
+### [Schema.makeFilter](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schema.ts#L6448)
 
 Creates a custom check over decoded data. Return `true` for success or `{ path, issue }`
 to attach a relational failure to a field. An array of issues reports multiple failures;
@@ -397,7 +397,7 @@ Decoding with `{ errors: "all" }` collects available failures. The optional thir
 `abort: true`, stops subsequent checks when this filter fails. Choose accumulation or ordered
 failure deliberately; neither replaces algorithm-specific admission phases.
 
-### [Schema.Struct.mapFields](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schema.ts:3395)
+### [Schema.Struct.mapFields](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schema.ts#L3395)
 
 Derives a struct by transforming its field definitions. Selected fields retain their own
 schemas, but parent-level checks are dropped by default. Rebuild relational checks that the
@@ -412,7 +412,7 @@ const UserIdentity = UserFields.mapFields(Struct.pick(["id"]));
 Use `Schema.toType` instead when you need the decoded representation of the whole schema,
 including required Option fields, without replaying its input transformations.
 
-### [Schema.withDecodingDefaultKey](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schema.ts:5772)
+### [Schema.withDecodingDefaultKey](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schema.ts#L5772)
 
 Provides an encoded default for a missing struct key during decoding. The decoded field
 is required. Present `undefined` does not activate this default, and malformed present
@@ -429,7 +429,7 @@ The optional `encodingStrategy` is `"passthrough"` by default; `"omit"` omits th
 when encoding. Choose a default only when omission has that concrete domain meaning;
 represent meaningful absence with Option instead.
 
-### [Schema.withConstructorDefault](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Schema.ts:5695)
+### [Schema.withConstructorDefault](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Schema.ts#L5695)
 
 Provides a default to the schema's constructor. It does not make missing encoded input
 valid during decoding. This example permits `RetryConstruction.make({})`, while its decoder
@@ -442,7 +442,7 @@ const RetryConstruction = Schema.Struct({
 });
 ```
 
-### [Schema.fromJsonString](/Users/arpit/Developer/workflow/lint-bomb/node_modules/effect/src/Schema.ts:9828)
+### [Schema.fromJsonString](https://unpkg.com/effect@4.0.5/src/Schema.ts#L9828)
 
 ```ts
 function fromJsonString<S extends Schema.Constraint>(
@@ -473,7 +473,7 @@ const json = encode({ id: "r1" });     // Effect<string, SchemaError>
 Keep the codec private if consumers only need its parser functions.
 Omit the encoder when the module only reads JSON; omit the decoder when it only writes JSON.
 
-### [Schema.toCodecJson](/Users/arpit/Developer/workflow/lint-bomb/node_modules/effect/src/Schema.ts:17103)
+### [Schema.toCodecJson](https://unpkg.com/effect@4.0.5/src/Schema.ts#L17103)
 
 ```ts
 const toCodecJson: <S extends Schema.Constraint>(schema: S) => Schema.toCodecJson<S>;

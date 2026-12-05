@@ -21,7 +21,7 @@ Source: [Effect v4 `Deferred` API](https://www.effect.website/docs/v4/api/effect
 
 `TypeId`, `Variance`, `isDeferred`, `makeUnsafe`, `done`, `failSync`, `failCause`, `failCauseSync`, `die`, `dieSync`, `interrupt`, `interruptWith`, `isDoneUnsafe`, `sync`, `doneUnsafe`
 
-### [Deferred.make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Deferred.ts:183)
+### [Deferred.make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Deferred.ts#L183)
 
 Allocates an empty one-shot promise that can be completed by another fiber.
 
@@ -33,7 +33,7 @@ const program = Effect.gen(function*() {
 });
 ```
 
-### [Deferred.await](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Deferred.ts:230)
+### [Deferred.await](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Deferred.ts#L230)
 
 Suspends until the deferred is completed, then resumes with its success or failure.
 
@@ -53,7 +53,7 @@ const program = Effect.gen(function*() {
 });
 ```
 
-### [Deferred.complete](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Deferred.ts:267)
+### [Deferred.complete](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Deferred.ts#L267)
 
 Runs an effect once and memoizes its `Exit` result for all awaiters.
 
@@ -75,7 +75,7 @@ const program = Effect.gen(function*() {
 });
 ```
 
-### [Deferred.succeed](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Deferred.ts:772)
+### [Deferred.succeed](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Deferred.ts#L772)
 
 Completes a deferred successfully; later completion attempts return `false`.
 
@@ -88,7 +88,7 @@ const program = Effect.gen(function*() {
 });
 ```
 
-### [Deferred.fail](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Deferred.ts:392)
+### [Deferred.fail](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Deferred.ts#L392)
 
 Completes a deferred with a typed failure that is observed by awaiters.
 
@@ -100,7 +100,7 @@ const program = Effect.gen(function*() {
 });
 ```
 
-### [Deferred.into](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Deferred.ts:905)
+### [Deferred.into](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Deferred.ts#L905)
 
 Attempts to complete a deferred with the full `Exit` produced by an effect.
 
@@ -112,7 +112,7 @@ const program = Effect.gen(function*() {
 });
 ```
 
-### [Deferred.isDone](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Deferred.ts:691)
+### [Deferred.isDone](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Deferred.ts#L691)
 
 Checks completion status inside an effect.
 
@@ -123,7 +123,7 @@ const program = Effect.gen(function*() {
 });
 ```
 
-### [Deferred.poll](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Deferred.ts:738)
+### [Deferred.poll](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Deferred.ts#L738)
 
 Inspects completion without waiting, returning the stored effect when present.
 
@@ -135,7 +135,7 @@ const program = Effect.gen(function*() {
 });
 ```
 
-### [Deferred.completeWith](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Deferred.ts:315)
+### [Deferred.completeWith](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Deferred.ts#L315)
 
 Stores an already environment-free effect as the deferred completion without running it.
 
@@ -147,7 +147,7 @@ const program = Effect.gen(function*() {
 });
 ```
 
-### [Deferred](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Deferred.ts:71)
+### [Deferred](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Deferred.ts#L71)
 
 `Deferred<A, E>` is a one-shot synchronization cell containing a future success or failure.
 

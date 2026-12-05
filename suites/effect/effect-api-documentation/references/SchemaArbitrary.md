@@ -23,7 +23,7 @@ Note: there is no `Arbitrary.make` in 4.1.4. The schema-to-generator bridge is `
 `Arbitrary.GlobalOptions`, `Arbitrary.Replay`, `Arbitrary.CheckResult`, `Arbitrary.Passed`, `Arbitrary.Falsified`,
 `Arbitrary.Exhausted`, `Arbitrary.ReplayMismatch`, `Arbitrary.ReturnedFalse`, `Arbitrary.PropertyError`, `Arbitrary.PropertyFailure`
 
-### [Arbitrary.schema](/Users/arpit/Developer/flow-state/node_modules/effect/src/Arbitrary.ts:423)
+### [Arbitrary.schema](https://unpkg.com/effect@4.1.4/src/Arbitrary.ts#L423)
 
 Creates an `Arbitrary` for the type of a `Schema`.
 
@@ -53,7 +53,7 @@ const User = Schema.Struct({
 const users = Arbitrary.schema(User)
 ```
 
-### [Arbitrary.checkEffect](/Users/arpit/Developer/flow-state/node_modules/effect/src/Arbitrary.ts:855)
+### [Arbitrary.checkEffect](https://unpkg.com/effect@4.1.4/src/Arbitrary.ts#L855)
 
 Checks a pure or effectful property. Returns a `CheckResult` value rather than failing, so failures are data.
 
@@ -109,7 +109,7 @@ const program = Effect.gen(function*() {
 // program => Effect<"Passed" | "Falsified" | "Exhausted" | "ReplayMismatch">
 ```
 
-### [Arbitrary.sampleEffect](/Users/arpit/Developer/flow-state/node_modules/effect/src/Arbitrary.ts:820)
+### [Arbitrary.sampleEffect](https://unpkg.com/effect@4.1.4/src/Arbitrary.ts#L820)
 
 Draws values directly from an `Arbitrary` for inspection or fixtures.
 
@@ -135,7 +135,7 @@ const samples = Effect.gen(function*() {
 })
 ```
 
-### [Arbitrary.configureGlobal](/Users/arpit/Developer/flow-state/node_modules/effect/src/Arbitrary.ts:240)
+### [Arbitrary.configureGlobal](https://unpkg.com/effect@4.1.4/src/Arbitrary.ts#L240)
 
 Sets defaults used by `checkEffect` and `sampleEffect`.
 

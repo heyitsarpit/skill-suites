@@ -16,7 +16,7 @@ Source: [Effect v4 `Pool` API](https://www.effect.website/docs/v4/api/effect/Poo
 
 `Pool`, `Config`, `State`, `PoolItem`, `Strategy`, `makeWithStrategy`, `Stats`, `stats`
 
-### [Pool.make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Pool.ts:220)
+### [Pool.make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Pool.ts#L220)
 
 Creates a fixed-size scoped pool with bounded per-item concurrency. Closing the surrounding scope releases the pooled items and shuts down the pool.
 
@@ -32,7 +32,7 @@ const usePool = Effect.scoped(
 );
 ```
 
-### [Pool.makeWithTTL](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Pool.ts:285)
+### [Pool.makeWithTTL](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Pool.ts#L285)
 
 Creates an elastic pool with minimum and maximum sizes that can reclaim unused excess items after a time-to-live.
 
@@ -45,7 +45,7 @@ const pool = Pool.makeWithTTL({
 });
 ```
 
-### [Pool.get](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Pool.ts:421)
+### [Pool.get](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Pool.ts#L421)
 
 Borrows an item for the current scope; releasing the borrow returns it to the pool for reuse.
 
@@ -53,7 +53,7 @@ Borrows an item for the current scope; releasing the borrow returns it to the po
 const borrow = <E>(pool: Pool.Pool<string, E>) => Pool.get(pool);
 ```
 
-### [Pool.invalidate](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Pool.ts:509)
+### [Pool.invalidate](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Pool.ts#L509)
 
 Marks a borrowed item unusable so the pool removes it and reallocates a replacement when needed.
 
@@ -62,7 +62,7 @@ const discardConnection = <E>(pool: Pool.Pool<string, E>, connection: string) =>
   Pool.invalidate(pool, connection);
 ```
 
-### [Pool.isPool](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Pool.ts:190)
+### [Pool.isPool](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Pool.ts#L190)
 
 Checks and narrows unknown input at a runtime integration boundary.
 

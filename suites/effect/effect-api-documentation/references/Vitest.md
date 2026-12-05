@@ -21,7 +21,7 @@ Note: there is no `it.scoped` in 4.1.4. The `it` object has `effect`, `live`, `l
 
 `addEqualityTesters`, `beforeAll`, `beforeEach`, `describeWrapped`, `Vitest.Tester`, `Vitest.Methods`, `Vitest.MethodsNonLive`, `Vitest.Arbitraries`, `Vitest.TestFunction`, `API`, `it.each`, `it.skipIf`, `it.runIf`, `it.only`, `it.fails`, `it.skip`, `it.for`
 
-### [it.effect](/Users/arpit/Developer/flow-state/node_modules/@effect/vitest/src/index.ts:259)
+### [it.effect](https://unpkg.com/@effect/vitest@4.1.4/src/index.ts#L259)
 
 Registers an Effect test. The Effect runs with a `Scope`, `TestClock` and `TestConsole` provided, and the test fails if the Effect fails or dies.
 
@@ -50,7 +50,7 @@ it.effect("sleep finishes only when the test clock is advanced", () =>
   }))
 ```
 
-### [it.live](/Users/arpit/Developer/flow-state/node_modules/@effect/vitest/src/index.ts:268)
+### [it.live](https://unpkg.com/@effect/vitest@4.1.4/src/index.ts#L268)
 
 Same as `it.effect` but without `TestClock` and `TestConsole`. The Effect runs in a `Scope` with live services.
 
@@ -75,7 +75,7 @@ it.live("reads the real clock", () =>
   }))
 ```
 
-### [it.prop and it.effect.prop](/Users/arpit/Developer/flow-state/node_modules/@effect/vitest/src/index.ts:396)
+### [it.prop and it.effect.prop](https://unpkg.com/@effect/vitest@4.1.4/src/index.ts#L396)
 
 Property tests over `Schema` or `Arbitrary` inputs. `it.prop` takes a synchronous callback. `it.effect.prop` takes an Effect callback.
 
@@ -119,7 +119,7 @@ it.prop("reversing twice is identity", [Schema.Array(Schema.Int)], ([values]) =>
 }, { arbitrary: { runs: 200 } })
 ```
 
-### [layer and it.layer](/Users/arpit/Developer/flow-state/node_modules/@effect/vitest/src/index.ts:363)
+### [layer and it.layer](https://unpkg.com/@effect/vitest@4.1.4/src/index.ts#L363)
 
 Shares a `Layer` between the tests of a block. `it.layer(layer, options)` is the nested form on the `it` object; `layer(layer, options)` is the top-level form. Both return a function that takes an optional name and a callback receiving a restricted `it`.
 
@@ -189,7 +189,7 @@ layer(Layer.empty)("per test", (it) => {
 })
 ```
 
-### [flakyTest](/Users/arpit/Developer/flow-state/node_modules/@effect/vitest/src/index.ts:384)
+### [flakyTest](https://unpkg.com/@effect/vitest@4.1.4/src/index.ts#L384)
 
 Retries a scoped Effect to tolerate intermittent failures, dying when retries run out.
 
@@ -217,7 +217,7 @@ it.effect("tolerates a flaky probe", () =>
   }))
 ```
 
-### [makeMethods](/Users/arpit/Developer/flow-state/node_modules/@effect/vitest/src/index.ts:442)
+### [makeMethods](https://unpkg.com/@effect/vitest@4.1.4/src/index.ts#L442)
 
 Builds the Effect test helpers around a Vitest test API that already has fixtures.
 

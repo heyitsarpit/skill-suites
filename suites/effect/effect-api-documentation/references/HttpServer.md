@@ -22,7 +22,7 @@ Source: [Effect v4 `HttpServer` API](https://www.effect.website/docs/v4/api/effe
 
 `HttpServer.Address`, `HttpServer.TcpAddress`, `HttpServer.UnixAddress`, `HttpServer.logAddress`
 
-### [HttpServer.HttpServer](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/http/HttpServer.ts:38)
+### [HttpServer.HttpServer](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/http/HttpServer.ts#L38)
 
 `HttpServer` is the injectable service that supplies the server's `serve` operation and bound address.
 
@@ -33,7 +33,7 @@ import { HttpServer } from "effect/unstable/http"
 const server = HttpServer
 ```
 
-### [HttpServer.make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/http/HttpServer.ts:100)
+### [HttpServer.make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/http/HttpServer.ts#L100)
 
 Creates an `HttpServer` implementation from a transport-specific serving function and address.
 
@@ -46,7 +46,7 @@ const server = HttpServer.make({
 })
 ```
 
-### [HttpServer.serve](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/http/HttpServer.ts:123)
+### [HttpServer.serve](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/http/HttpServer.ts#L123)
 
 Creates a layer that runs an HTTP response effect with the current server and request service.
 
@@ -59,7 +59,7 @@ const serverLayer = HttpServer.serve(
 )
 ```
 
-### [HttpServer.serveEffect](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/http/HttpServer.ts:172)
+### [HttpServer.serveEffect](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/http/HttpServer.ts#L172)
 
 Runs the serving operation as an effect when the application controls the surrounding scope directly.
 
@@ -70,7 +70,7 @@ import { HttpServer, HttpServerResponse } from "effect/unstable/http"
 const serve = HttpServer.serveEffect(Effect.succeed(HttpServerResponse.text("ok")))
 ```
 
-### [HttpServer.formatAddress](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/http/HttpServer.ts:216)
+### [HttpServer.formatAddress](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/http/HttpServer.ts#L216)
 
 Formats TCP and Unix server addresses for logs and diagnostics.
 
@@ -82,7 +82,7 @@ const address = HttpServer.formatAddress({
 })
 ```
 
-### [HttpServer.addressFormattedWith](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/http/HttpServer.ts:232)
+### [HttpServer.addressFormattedWith](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/http/HttpServer.ts#L232)
 
 Reads and formats the current server address before passing it to an effectful callback.
 
@@ -92,7 +92,7 @@ import { Effect } from "effect"
 const log = HttpServer.addressFormattedWith((address) => Effect.log(`Listening on ${address}`))
 ```
 
-### [HttpServer.withLogAddress](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/http/HttpServer.ts:256)
+### [HttpServer.withLogAddress](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/http/HttpServer.ts#L256)
 
 Adds startup address logging to a layer that provides an `HttpServer`.
 
@@ -100,7 +100,7 @@ Adds startup address logging to a layer that provides an `HttpServer`.
 const loggedServer = HttpServer.withLogAddress(serverLayer)
 ```
 
-### [HttpServer.makeTestClient](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/http/HttpServer.ts:278)
+### [HttpServer.makeTestClient](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/http/HttpServer.ts#L278)
 
 Builds a client pointed at the current TCP test server, avoiding hard-coded ports in integration tests.
 
@@ -108,7 +108,7 @@ Builds a client pointed at the current TCP test server, avoiding hard-coded port
 const testClient = HttpServer.makeTestClient
 ```
 
-### [HttpServer.layerTestClient](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/http/HttpServer.ts:300)
+### [HttpServer.layerTestClient](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/http/HttpServer.ts#L300)
 
 Provides the test client as a layer for tests that run against a live in-process server.
 
@@ -116,7 +116,7 @@ Provides the test client as a layer for tests that run against a live in-process
 const testClientLayer = HttpServer.layerTestClient
 ```
 
-### [HttpServer.layerServices](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/http/HttpServer.ts:318)
+### [HttpServer.layerServices](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/http/HttpServer.ts#L318)
 
 Provides the common platform services needed by HTTP server tests, including a no-op file system.
 

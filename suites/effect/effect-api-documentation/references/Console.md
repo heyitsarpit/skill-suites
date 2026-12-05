@@ -19,7 +19,7 @@ Source: [Effect v4 `Console` API](https://www.effect.website/docs/v4/api/effect/
 
 `Console`, `assert`, `clear`, `count`, `countReset`, `debug`, `dir`, `dirxml`, `groupEnd`, `info`, `table`, `timeLog`, `trace`
 
-### [Console.log](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Console.ts:406)
+### [Console.log](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Console.ts#L406)
 
 Writes an ordinary log through the current console service, keeping output inside the Effect program.
 
@@ -31,7 +31,7 @@ const program = Effect.gen(function*() {
 })
 ```
 
-### [Console.error](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Console.ts:311)
+### [Console.error](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Console.ts#L311)
 
 Writes error-level output through the active console implementation.
 
@@ -41,7 +41,7 @@ import { Console, Effect } from "effect"
 const program = Console.error("request failed", { status: 503 })
 ```
 
-### [Console.consoleWith](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Console.ts:97)
+### [Console.consoleWith](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Console.ts#L97)
 
 Runs an effect against the console implementation currently installed in the fiber context.
 
@@ -53,7 +53,7 @@ const program = Console.consoleWith((console) =>
 )
 ```
 
-### [Console.withGroup](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Console.ts:584)
+### [Console.withGroup](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Console.ts#L584)
 
 Opens a console group around an effect and closes it on success, failure, or interruption.
 
@@ -66,7 +66,7 @@ const program = Console.withGroup(
 )
 ```
 
-### [Console.withTime](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Console.ts:638)
+### [Console.withTime](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Console.ts#L638)
 
 Times an effect and stops the timer when the effect completes.
 
@@ -76,7 +76,7 @@ import { Console, Effect } from "effect"
 const program = Console.withTime(Effect.sleep("100 millis"), "database call")
 ```
 
-### [Console.group](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Console.ts:341)
+### [Console.group](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Console.ts#L341)
 
 Opens a scoped console group; the matching `groupEnd` runs when the scope closes.
 
@@ -91,7 +91,7 @@ const program = Effect.scoped(
 )
 ```
 
-### [Console.time](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Console.ts:465)
+### [Console.time](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Console.ts#L465)
 
 Starts a scoped timer that is automatically ended by resource finalization.
 
@@ -106,7 +106,7 @@ const program = Effect.scoped(
 )
 ```
 
-### [Console.warn](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Console.ts:554)
+### [Console.warn](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Console.ts#L554)
 
 Writes warning-level output through the active console service.
 

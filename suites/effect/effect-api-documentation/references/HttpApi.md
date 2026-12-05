@@ -22,7 +22,7 @@ Source: [Effect v4 `HttpApi` API](https://www.effect.website/docs/v4/api/effect/
 
 `HttpApi.Constraint`, `HttpApi.Top`, `HttpApi.annotateMerge`, `HttpApi.AdditionalSchemas`, `RedactedNames`
 
-### [HttpApi.HttpApi](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/httpapi/HttpApi.ts:54)
+### [HttpApi.HttpApi](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/httpapi/HttpApi.ts#L54)
 
 An `HttpApi` is a typed collection of groups and endpoints. Its metadata is shared by server builders, clients, reflection, and OpenAPI generation.
 
@@ -32,7 +32,7 @@ import type { HttpApi } from "effect/unstable/httpapi"
 declare const api: HttpApi.HttpApi<"App">
 ```
 
-### [HttpApi.make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/httpapi/HttpApi.ts:229)
+### [HttpApi.make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/httpapi/HttpApi.ts#L229)
 
 Creates an empty API with a stable identifier. Add groups to this value before building routes or clients.
 
@@ -42,7 +42,7 @@ import { HttpApi } from "effect/unstable/httpapi"
 const api = HttpApi.make("App")
 ```
 
-### [HttpApi.add](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/httpapi/HttpApi.ts:67)
+### [HttpApi.add](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/httpapi/HttpApi.ts#L67)
 
 Adds one or more `HttpApiGroup` values while preserving their endpoint types.
 
@@ -52,7 +52,7 @@ import { HttpApi, HttpApiGroup } from "effect/unstable/httpapi"
 const api = HttpApi.make("App").add(HttpApiGroup.make("users"))
 ```
 
-### [HttpApi.addHttpApi](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/httpapi/HttpApi.ts:87)
+### [HttpApi.addHttpApi](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/httpapi/HttpApi.ts#L87)
 
 Flattens another API's groups into the current API and keeps annotations scoped to the groups being added.
 
@@ -63,7 +63,7 @@ const users = HttpApi.make("Users").add(HttpApiGroup.make("users"))
 const app = HttpApi.make("App").addHttpApi(users)
 ```
 
-### [HttpApi.prefix](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/httpapi/HttpApi.ts:94)
+### [HttpApi.prefix](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/httpapi/HttpApi.ts#L94)
 
 Prefixes every endpoint path in an API, which is useful for mounting a complete API under a version or service prefix.
 
@@ -71,7 +71,7 @@ Prefixes every endpoint path in an API, which is useful for mounting a complete 
 const versioned = api.prefix("/v1")
 ```
 
-### [HttpApi.middleware](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/httpapi/HttpApi.ts:103)
+### [HttpApi.middleware](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/httpapi/HttpApi.ts#L103)
 
 Adds middleware to endpoints that already exist in the API. Endpoints added later are not changed by this call.
 
@@ -82,7 +82,7 @@ declare const RequestId: Context.Key<"RequestId", unknown>
 const instrumented = api.middleware(RequestId)
 ```
 
-### [HttpApi.annotate](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/httpapi/HttpApi.ts:110)
+### [HttpApi.annotate](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/httpapi/HttpApi.ts#L110)
 
 Attaches typed metadata to the API for builders, middleware, documentation, or reflection consumers.
 
@@ -93,7 +93,7 @@ const Title = Context.Service<string>("api-title")
 const documented = api.annotate(Title, "Public API")
 ```
 
-### [HttpApi.reflect](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/httpapi/HttpApi.ts:247)
+### [HttpApi.reflect](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/httpapi/HttpApi.ts#L247)
 
 Visits groups and endpoints with merged annotations, middleware, and response schemas grouped by status code.
 
@@ -104,7 +104,7 @@ HttpApi.reflect(api, {
 })
 ```
 
-### [HttpApi.isHttpApi](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/httpapi/HttpApi.ts:33)
+### [HttpApi.isHttpApi](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/httpapi/HttpApi.ts#L33)
 
 Checks an unknown value at a runtime boundary and narrows it to an API description.
 

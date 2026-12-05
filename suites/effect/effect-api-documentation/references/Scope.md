@@ -19,7 +19,7 @@ Source: [Effect v4 `Scope` API](https://www.effect.website/docs/v4/api/effect/Sc
 
 `TypeId`, `Closeable`, `State.Empty`, `State.Open`, `State.Closed`, `makeUnsafe`, `forkUnsafe`, `closeUnsafe`
 
-### [Scope.make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Scope.ts:251)
+### [Scope.make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Scope.ts#L251)
 
 Creates a closeable scope that runs registered finalizers sequentially or in parallel.
 
@@ -30,7 +30,7 @@ const program = Effect.gen(function*() {
 });
 ```
 
-### [Scope.addFinalizer](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Scope.ts:402)
+### [Scope.addFinalizer](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Scope.ts#L402)
 
 Registers an effect to run when the scope closes.
 
@@ -42,7 +42,7 @@ const program = Effect.gen(function*() {
 });
 ```
 
-### [Scope.addFinalizerExit](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Scope.ts:366)
+### [Scope.addFinalizerExit](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Scope.ts#L366)
 
 Registers cleanup that can inspect whether the scope closed successfully or with failure.
 
@@ -56,7 +56,7 @@ const program = Effect.gen(function*() {
 });
 ```
 
-### [Scope.close](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Scope.ts:520)
+### [Scope.close](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Scope.ts#L520)
 
 Closes a scope and runs all registered finalizers with the supplied `Exit`.
 
@@ -68,7 +68,7 @@ const program = Effect.gen(function*() {
 });
 ```
 
-### [Scope.use](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Scope.ts:569)
+### [Scope.use](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Scope.ts#L569)
 
 Runs an effect with a supplied closeable scope and closes that scope when the effect exits.
 
@@ -98,7 +98,7 @@ const request = Effect.gen(function*() {
 });
 ```
 
-### [Scope.provide](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Scope.ts:317)
+### [Scope.provide](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Scope.ts#L317)
 
 Provides an existing scope to an effect without closing it automatically.
 
@@ -110,7 +110,7 @@ const scoped = Effect.gen(function*() {
 });
 ```
 
-### [Scope.fork](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Scope.ts:439)
+### [Scope.fork](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Scope.ts#L439)
 
 Creates a child scope whose lifetime is attached to its parent.
 
@@ -135,7 +135,7 @@ const parentOwnsChild = Effect.gen(function*() {
 });
 ```
 
-### [Scope](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Scope.ts:224)
+### [Scope](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Scope.ts#L224)
 
 `Scope` is the service representing a resource lifetime and its finalizer strategy.
 

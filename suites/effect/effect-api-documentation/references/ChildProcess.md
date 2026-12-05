@@ -23,7 +23,7 @@ Source: installed `effect@4.1.4`, module `effect/process` (`node_modules/effect/
 `ChildProcess.CommandOutput`, `ChildProcess.Signal`, `ChildProcess.Encoding`, `ChildProcess.StdinConfig`,
 `ChildProcess.StdoutConfig`, `ChildProcess.StderrConfig`, `ChildProcess.AdditionalFdConfig`
 
-### [ChildProcess.make](/Users/arpit/Developer/flow-state/node_modules/effect/src/process/ChildProcess.ts:731)
+### [ChildProcess.make](https://unpkg.com/effect@4.1.4/src/process/ChildProcess.ts#L731)
 
 Creates a `StandardCommand` from a template literal, from a program name with an array of arguments, or from an options object followed by a template.
 
@@ -63,7 +63,7 @@ const first = [fromTemplate.args[0], withOptions.options.cwd, fromArray.args[0]]
 // first => ["hello world", "/tmp", "status"]
 ```
 
-### [ChildProcess.pipeTo](/Users/arpit/Developer/flow-state/node_modules/effect/src/process/ChildProcess.ts:1024)
+### [ChildProcess.pipeTo](https://unpkg.com/effect@4.1.4/src/process/ChildProcess.ts#L1024)
 
 Pipes the output of one command into another, returning a `PipedCommand`. Dual: works data-last inside `.pipe` or data-first.
 
@@ -87,7 +87,7 @@ const pipeline = ChildProcess.make`my-program`.pipe(
 // pipeline._tag => "PipedCommand"; pipeline.options.from => "stderr"
 ```
 
-### [ChildProcess.KillOptions](/Users/arpit/Developer/flow-state/node_modules/effect/src/process/ChildProcess.ts:258)
+### [ChildProcess.KillOptions](https://unpkg.com/effect@4.1.4/src/process/ChildProcess.ts#L258)
 
 Options for terminating a child process. Used by `ChildProcessHandle.kill` and as part of `CommandOptions`.
 
@@ -111,7 +111,7 @@ const cmd = ChildProcess.make("my-server", [], {
 })
 ```
 
-### [ChildProcess.CommandOptions](/Users/arpit/Developer/flow-state/node_modules/effect/src/process/ChildProcess.ts:443)
+### [ChildProcess.CommandOptions](https://unpkg.com/effect@4.1.4/src/process/ChildProcess.ts#L443)
 
 Options accepted by `make`. Extends `KillOptions`.
 
@@ -137,7 +137,7 @@ const cmd = ChildProcess.make("node", ["script.js"], {
 })
 ```
 
-### [ChildProcess.Command](/Users/arpit/Developer/flow-state/node_modules/effect/src/process/ChildProcess.ts:37)
+### [ChildProcess.Command](https://unpkg.com/effect@4.1.4/src/process/ChildProcess.ts#L37)
 
 Union type of the two command shapes built by this module. Each member is an `Effect<ChildProcessHandle, PlatformError, ChildProcessSpawner | Scope>`.
 
@@ -160,7 +160,7 @@ const run = (command: ChildProcess.Command) =>
   })
 ```
 
-### [ChildProcess.isCommand](/Users/arpit/Developer/flow-state/node_modules/effect/src/process/ChildProcess.ts:636)
+### [ChildProcess.isCommand](https://unpkg.com/effect@4.1.4/src/process/ChildProcess.ts#L636)
 
 Guard for `Command`.
 

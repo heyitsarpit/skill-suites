@@ -17,7 +17,7 @@ The [official v4 API reference](https://www.effect.website/docs/v4/api/effect/un
 
 `MigratorOptions`, `Loader`, `ResolvedMigration`, `Migration`, `fromBabelGlob`
 
-### [make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/sql/Migrator.ts:99)
+### [make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/sql/Migrator.ts#L99)
 
 Creates a migrator that ensures the migrations table exists, runs only pending migrations in a transaction, and optionally dumps the schema after a successful run. The result contains the newly applied `[id, name]` pairs and can fail with `MigrationError` or `SqlError`.
 
@@ -32,7 +32,7 @@ const migrate = Migrator.make({})({
 })
 ```
 
-### [fromRecord](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/sql/Migrator.ts:383)
+### [fromRecord](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/sql/Migrator.ts#L383)
 
 Creates a loader from effects keyed by `<id>_<name>`, discarding keys that do not match that form and sorting the remaining migrations by numeric id.
 
@@ -46,7 +46,7 @@ const loader = Migrator.fromRecord({
 })
 ```
 
-### [fromGlob](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/sql/Migrator.ts:336)
+### [fromGlob](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/sql/Migrator.ts#L336)
 
 Creates a loader from dynamic-import functions keyed by migration filenames such as `001_create_users.ts`. Matching migrations are sorted by id before loading.
 
@@ -58,7 +58,7 @@ const loader = Migrator.fromGlob({
 })
 ```
 
-### [fromFileSystem](/Users/arpit/Developer/flow-state/node_modules/effect/dist/sql/MigratorFileSystem.d.ts:20)
+### [fromFileSystem](https://unpkg.com/effect@4.1.4/dist/sql/MigratorFileSystem.d.ts#L20)
 
 Moved in 4.1.0 from `Migrator` to its own `MigratorFileSystem` module. Creates a loader that reads a directory through the `FileSystem` service and dynamically imports matching migration files. Files must use the supported `<id>_<name>.js|ts|mjs|mts` naming form.
 
@@ -68,9 +68,9 @@ import * as MigratorFileSystem from "effect/sql/MigratorFileSystem"
 const loader = MigratorFileSystem.fromFileSystem("./migrations")
 ```
 
-Since 4.1.1, `Migrator.make` takes `{ transformWrites?, dumpSchema }` ([Migrator.d.ts:86](/Users/arpit/Developer/flow-state/node_modules/effect/dist/sql/Migrator.d.ts:86)).
+Since 4.1.1, `Migrator.make` takes `{ transformWrites?, dumpSchema }` ([Migrator.d.ts:86](https://unpkg.com/effect@4.1.4/dist/sql/Migrator.d.ts#L86)).
 
-### [MigrationError](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/sql/Migrator.ts:79)
+### [MigrationError](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/sql/Migrator.ts#L79)
 
 Represents loading, validation, lock, and execution failures with a `kind` of `BadState`, `ImportError`, `Failed`, `Duplicates`, or `Locked`.
 

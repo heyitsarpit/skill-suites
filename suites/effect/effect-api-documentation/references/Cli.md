@@ -34,7 +34,7 @@ Source: installed declarations and JavaScript in `effect@4.1.4` (`node_modules/e
 
 `Command.Command`, `Command.Config`, `Command.Error`, `Command.Services`, `Command.Example`, `Command.isCommand`, `Command.validate`, `Command.withShortDescription`, `Command.withAlias`, `Command.withExamples`, `Command.withSharedFlags`, `Command.withGlobalFlags`, `Command.unlisted`, `Command.annotate`, `Command.annotateMerge`, `Command.provideSync`, `Command.provideEffect`, `Command.provideEffectDiscard`, `Command.wizard`, `Command.CommandContext`, `Command.ParsedTokens`, `Command.Variance`, `Flag.Flag`, `Flag.Int`, `Flag.Finite`, `Flag.Date`, `Flag.ChoiceWithValue`, `Flag.Literals`, `Flag.Path`, `Flag.File`, `Flag.Directory`, `Flag.Redacted`, `Flag.FileText`, `Flag.FileParse`, `Flag.FileSchema`, `Flag.KeyValuePair`, `Flag.Never`, `Flag.withOptionalValue`, `Flag.withNegation`, `Flag.withoutNegation`, `Flag.withFallbackConfig`, `Flag.withFallbackPrompt`, `Flag.map`, `Flag.mapEffect`, `Flag.mapTryCatch`, `Flag.filter`, `Flag.filterMap`, `Flag.atLeast`, `Flag.atMost`, `Flag.between`, `Flag.orElse`, `Flag.orElseResult`, `Flag.withSchema`, `Argument.Argument`, `Argument.Int`, `Argument.Finite`, `Argument.Date`, `Argument.Literals`, `Argument.File`, `Argument.Directory`, `Argument.Path`, `Argument.Redacted`, `Argument.FileText`, `Argument.FileParse`, `Argument.FileSchema`, `Argument.Never`, `Argument.optional`, `Argument.map`, `Argument.mapEffect`, `Argument.mapTryCatch`, `Argument.atLeast`, `Argument.atMost`, `Argument.between`, `Argument.filter`, `Argument.filterMap`, `Argument.orElse`, `Argument.orElseResult`, `Argument.withSchema`, `Argument.withMetavar`, `Argument.withFallbackConfig`, `Argument.withFallbackPrompt`, `Argument.ChoiceWithValue`, `GlobalFlag.Help`, `GlobalFlag.Version`, `GlobalFlag.Wizard`, `GlobalFlag.Completions`, `GlobalFlag.LogLevel`, `GlobalFlag.Action`, `GlobalFlag.Setting`, `CliError.CliError`, `CliError.isCliError`, `CliError.userMessage`, `CliError.getUserMessage`, `CliError.UnrecognizedOption`, `CliError.DuplicateOption`, `CliError.MissingOption`, `CliError.MissingArgument`, `CliError.UnexpectedArgument`, `CliError.InvalidValue`, `CliError.UnknownSubcommand`, `CliError.ValidationError`, `CliError.UserError`, `CliError.NonShowHelpErrors`, `CliConfig`, `CliOutput`, `Completions`, `HelpDoc`, `Param`, `Primitive`, `Prompt`, `TerminalCapabilities`, `CommandSpec`
 
-### [Command.make](/Users/arpit/Developer/flow-state/node_modules/effect/dist/cli/Command.d.ts:568)
+### [Command.make](https://unpkg.com/effect@4.1.4/dist/cli/Command.d.ts#L568)
 
 Creates a `Command` from a name, an optional configuration record, and an optional handler. Each key of the configuration is a `Flag` or `Argument`; the handler receives the parsed values.
 
@@ -62,7 +62,7 @@ const greet = Command.make("greet", {
 }, (config) => Console.log(config.loud ? `HELLO ${config.name}` : `hello ${config.name}`))
 ```
 
-### [Command.withDescription](/Users/arpit/Developer/flow-state/node_modules/effect/dist/cli/Command.d.ts:1806)
+### [Command.withDescription](https://unpkg.com/effect@4.1.4/dist/cli/Command.d.ts#L1806)
 
 Sets the help description of a command and keeps its type unchanged.
 
@@ -86,7 +86,7 @@ const list = Command.make("list", {}, () => Effect.void).pipe(
 )
 ```
 
-### [Command.withSubcommands](/Users/arpit/Developer/flow-state/node_modules/effect/dist/cli/Command.d.ts:1522)
+### [Command.withSubcommands](https://unpkg.com/effect@4.1.4/dist/cli/Command.d.ts#L1522)
 
 Adds subcommands to a command, creating a hierarchy. Subcommands can be listed plainly or in groups (`Command.SubcommandEntry`).
 
@@ -113,7 +113,7 @@ const story = Command.make("story").pipe(Command.withSubcommands([run]))
 const flow = Command.make("flow").pipe(Command.withSubcommands([story]))
 ```
 
-### [Command.withHandler](/Users/arpit/Developer/flow-state/node_modules/effect/dist/cli/Command.d.ts:902)
+### [Command.withHandler](https://unpkg.com/effect@4.1.4/dist/cli/Command.d.ts#L902)
 
 Adds or replaces a command's handler. The command keeps its existing error type; a replaced handler's errors stay in the type.
 
@@ -138,7 +138,7 @@ const version = Command.make("version").pipe(
 )
 ```
 
-### [Command.provide](/Users/arpit/Developer/flow-state/node_modules/effect/dist/cli/Command.d.ts:2386)
+### [Command.provide](https://unpkg.com/effect@4.1.4/dist/cli/Command.d.ts#L2386)
 
 Provides a command's handler with the services from a layer. The layer can be a function of the parsed input, so the services depend on the flags.
 
@@ -173,7 +173,7 @@ const show = Command.make("show", { env: Flag.String("env") }, (config) =>
 )
 ```
 
-### [Command.run](/Users/arpit/Developer/flow-state/node_modules/effect/dist/cli/Command.d.ts:2764)
+### [Command.run](https://unpkg.com/effect@4.1.4/dist/cli/Command.d.ts#L2764)
 
 Runs a command with the arguments read from the `Stdio` service (`Stdio.args`), instead of an explicit array.
 
@@ -207,7 +207,7 @@ const greet = Command.make("greet", { name: Flag.String("name") }, (c) => Consol
 NodeRuntime.runMain(Command.run(greet, { version: "1.0.0" }).pipe(Effect.provide(NodeServices.layer)))
 ```
 
-### [Command.runWith](/Users/arpit/Developer/flow-state/node_modules/effect/dist/cli/Command.d.ts:2970)
+### [Command.runWith](https://unpkg.com/effect@4.1.4/dist/cli/Command.d.ts#L2970)
 
 Runs a command against an explicit array of arguments. Tests and embedding code use it; `main` in `src/host/cli/main.ts:129` does the same with its own `argv`.
 
@@ -238,7 +238,7 @@ export const test = Command.runWith(greet, { version: "1.0.0" })(["--name", "Ali
 // Effect<void, ..., Environment>: provide the platform layers before running it
 ```
 
-### [Command.Environment](/Users/arpit/Developer/flow-state/node_modules/effect/dist/cli/Command.d.ts:355)
+### [Command.Environment](https://unpkg.com/effect@4.1.4/dist/cli/Command.d.ts#L355)
 
 The union of services a command runner requires: `FileSystem`, `Path`, `Terminal`, `ChildProcessSpawner` and `Stdio`. The runners add it to their requirement types (`Command.d.ts:2830` onward).
 
@@ -261,7 +261,7 @@ const needsPath: Effect.Effect<void, never, Command.Environment> = Effect.gen(fu
 })
 ```
 
-### [Flag.String](/Users/arpit/Developer/flow-state/node_modules/effect/dist/cli/Flag.d.ts:53)
+### [Flag.String](https://unpkg.com/effect@4.1.4/dist/cli/Flag.d.ts#L53)
 
 Creates a required string flag, given as `--name value`.
 
@@ -283,7 +283,7 @@ import { Command, Flag } from "effect/cli"
 const greet = Command.make("greet", { name: Flag.String("name") }, (c) => Console.log(`hello ${c.name}`))
 ```
 
-### [Flag.Boolean](/Users/arpit/Developer/flow-state/node_modules/effect/dist/cli/Flag.d.ts:72)
+### [Flag.Boolean](https://unpkg.com/effect@4.1.4/dist/cli/Flag.d.ts#L72)
 
 Creates a boolean flag. `--name` sets it to `true`.
 
@@ -305,7 +305,7 @@ import { Command, Flag } from "effect/cli"
 const list = Command.make("list", { verbose: Flag.Boolean("verbose") }, (c) => Console.log(String(c.verbose)))
 ```
 
-### [Flag.withDefault](/Users/arpit/Developer/flow-state/node_modules/effect/dist/cli/Flag.d.ts:1071)
+### [Flag.withDefault](https://unpkg.com/effect@4.1.4/dist/cli/Flag.d.ts#L1071)
 
 Provides a default value for a flag when it is not given. The default can be a value or an `Effect` that yields one.
 
@@ -330,7 +330,7 @@ const repeat = Command.make("repeat", {
 }, (c) => Console.log(`count ${c.count}`))
 ```
 
-### [Flag.withAlias](/Users/arpit/Developer/flow-state/node_modules/effect/dist/cli/Flag.d.ts:441)
+### [Flag.withAlias](https://unpkg.com/effect@4.1.4/dist/cli/Flag.d.ts#L441)
 
 Adds a short alias to a flag.
 
@@ -355,7 +355,7 @@ const run = Command.make("run", {
 }, (c) => Console.log(String(c.verbose)))
 ```
 
-### [Flag.withDescription](/Users/arpit/Developer/flow-state/node_modules/effect/dist/cli/Flag.d.ts:517)
+### [Flag.withDescription](https://unpkg.com/effect@4.1.4/dist/cli/Flag.d.ts#L517)
 
 Adds help text to a flag.
 
@@ -379,7 +379,7 @@ const deploy = Command.make("deploy", {
 }, (c) => Console.log(c.env))
 ```
 
-### [Flag.optional](/Users/arpit/Developer/flow-state/node_modules/effect/dist/cli/Flag.d.ts:1046)
+### [Flag.optional](https://unpkg.com/effect@4.1.4/dist/cli/Flag.d.ts#L1046)
 
 Makes a flag optional; its value becomes an `Option`.
 
@@ -403,7 +403,7 @@ const story = Command.make("story", {
 }, (c) => Console.log(Option.getOrElse(c.tag, () => "-")))
 ```
 
-### [Argument.String](/Users/arpit/Developer/flow-state/node_modules/effect/dist/cli/Argument.d.ts:55)
+### [Argument.String](https://unpkg.com/effect@4.1.4/dist/cli/Argument.d.ts#L55)
 
 Creates a required positional string argument.
 
@@ -425,7 +425,7 @@ import { Argument, Command } from "effect/cli"
 const show = Command.make("show", { id: Argument.String("id") }, (c) => Console.log(c.id))
 ```
 
-### [Argument.withDefault](/Users/arpit/Developer/flow-state/node_modules/effect/dist/cli/Argument.d.ts:371)
+### [Argument.withDefault](https://unpkg.com/effect@4.1.4/dist/cli/Argument.d.ts#L371)
 
 Provides a default value for a positional argument that is not given.
 
@@ -450,7 +450,7 @@ const open = Command.make("open", {
 }, (c) => Console.log(c.file))
 ```
 
-### [Argument.variadic](/Users/arpit/Developer/flow-state/node_modules/effect/dist/cli/Argument.d.ts:569)
+### [Argument.variadic](https://unpkg.com/effect@4.1.4/dist/cli/Argument.d.ts#L569)
 
 Makes a positional argument accept many values, returned as a `ReadonlyArray`.
 
@@ -475,7 +475,7 @@ const cat = Command.make("cat", {
 }, (c) => Console.log(c.files.join(",")))
 ```
 
-### [Argument.withDescription](/Users/arpit/Developer/flow-state/node_modules/effect/dist/cli/Argument.d.ts:315)
+### [Argument.withDescription](https://unpkg.com/effect@4.1.4/dist/cli/Argument.d.ts#L315)
 
 Adds help text to a positional argument.
 
@@ -499,7 +499,7 @@ const show = Command.make("show", {
 }, (c) => Console.log(c.id))
 ```
 
-### [CliError.ShowHelp](/Users/arpit/Developer/flow-state/node_modules/effect/dist/cli/CliError.d.ts:667)
+### [CliError.ShowHelp](https://unpkg.com/effect@4.1.4/dist/cli/CliError.d.ts#L667)
 
 The error a runner fails with when it has shown help. It carries `commandPath` and `errors`; an empty `errors` means help was implicit (a parent with no subcommand, or `--help`). Its `_tag` is `"ShowHelp"`.
 

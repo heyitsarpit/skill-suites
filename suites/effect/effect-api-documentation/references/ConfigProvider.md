@@ -24,7 +24,7 @@ Source: [Effect v4 `ConfigProvider` API](https://www.effect.website/docs/v4/api/
 
 `Node`, `Path`, `SourceError`, `makeValue`, `makeRecord`, `makeArray`, `ConfigProvider`, `load`
 
-### [ConfigProvider.fromEnv](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/ConfigProvider.ts:848)
+### [ConfigProvider.fromEnv](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/ConfigProvider.ts#L848)
 
 Creates a provider backed by environment variables. Pass an `env` record to make tests deterministic or to support non-Node runtimes.
 
@@ -34,7 +34,7 @@ const provider = ConfigProvider.fromEnv({
 });
 ```
 
-### [ConfigProvider.fromUnknown](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/ConfigProvider.ts:739)
+### [ConfigProvider.fromUnknown](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/ConfigProvider.ts#L739)
 
 Creates a provider from an in-memory object, array, or primitive value. It is useful for embedded configuration and tests.
 
@@ -44,7 +44,7 @@ const provider = ConfigProvider.fromUnknown({
 });
 ```
 
-### [ConfigProvider.fromDotEnvContents](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/ConfigProvider.ts:967)
+### [ConfigProvider.fromDotEnvContents](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/ConfigProvider.ts#L967)
 
 Parses `.env` contents supplied as a string, with optional variable expansion and empty-string preservation.
 
@@ -68,7 +68,7 @@ const program = Effect.gen(function*() {
 );
 ```
 
-### [ConfigProvider.fromDotEnv](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/ConfigProvider.ts:1110)
+### [ConfigProvider.fromDotEnv](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/ConfigProvider.ts#L1110)
 
 Creates an effect that reads and parses a `.env` file using the `FileSystem` service.
 
@@ -87,7 +87,7 @@ const config = Effect.gen(function*() {
 });
 ```
 
-### [ConfigProvider.fromDir](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/ConfigProvider.ts:1166)
+### [ConfigProvider.fromDir](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/ConfigProvider.ts#L1166)
 
 Creates an effect that reads configuration from a directory tree where files are leaf values and directories are containers.
 
@@ -95,7 +95,7 @@ Creates an effect that reads configuration from a directory tree where files are
 const provider = ConfigProvider.fromDir({ rootPath: "/etc/myapp" });
 ```
 
-### [ConfigProvider.orElse](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/ConfigProvider.ts:442)
+### [ConfigProvider.orElse](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/ConfigProvider.ts#L442)
 
 Uses the second provider only when the first provider has no value for a path. Source errors from the first provider propagate.
 
@@ -106,7 +106,7 @@ const provider = ConfigProvider.orElse(
 );
 ```
 
-### [ConfigProvider.nested](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/ConfigProvider.ts:579)
+### [ConfigProvider.nested](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/ConfigProvider.ts#L579)
 
 Prefixes every lookup with a path, allowing a provider to be reused for a namespaced config subtree.
 
@@ -116,7 +116,7 @@ const provider = ConfigProvider.fromUnknown({ app: { port: 8080 } }).pipe(
 );
 ```
 
-### [ConfigProvider.constantCase](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/ConfigProvider.ts:535)
+### [ConfigProvider.constantCase](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/ConfigProvider.ts#L535)
 
 Converts string path segments to constant case, bridging schema keys such as `databaseHost` to environment names such as `DATABASE_HOST`.
 
@@ -126,7 +126,7 @@ const provider = ConfigProvider.fromEnv({
 }).pipe(ConfigProvider.constantCase);
 ```
 
-### [ConfigProvider.mapInput](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/ConfigProvider.ts:488)
+### [ConfigProvider.mapInput](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/ConfigProvider.ts#L488)
 
 Transforms lookup paths before they reach the backing source.
 
@@ -136,7 +136,7 @@ const provider = ConfigProvider.fromEnv().pipe(
 );
 ```
 
-### [ConfigProvider.layer](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/ConfigProvider.ts:631)
+### [ConfigProvider.layer](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/ConfigProvider.ts#L631)
 
 Installs a provider as the active `ConfigProvider`, replacing the current one for downstream effects.
 
@@ -163,7 +163,7 @@ const testPort = port.pipe(
 );
 ```
 
-### [ConfigProvider.layerAdd](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/ConfigProvider.ts:672)
+### [ConfigProvider.layerAdd](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/ConfigProvider.ts#L672)
 
 Adds a provider to the active provider as a fallback, or makes it primary with `asPrimary: true`.
 
@@ -192,7 +192,7 @@ const config = Effect.gen(function*() {
 }).pipe(Effect.provide(withDefaults));
 ```
 
-### [ConfigProvider.make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/ConfigProvider.ts:400)
+### [ConfigProvider.make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/ConfigProvider.ts#L400)
 
 Creates a provider backed by a custom lookup function that returns a `Node`, `undefined`, or a `SourceError`.
 
@@ -202,7 +202,7 @@ const provider = ConfigProvider.make((path) =>
 );
 ```
 
-### [ConfigProvider.ConfigProvider](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/ConfigProvider.ts:296)
+### [ConfigProvider.ConfigProvider](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/ConfigProvider.ts#L296)
 
 The context reference for the active provider. `Config` values resolve this service automatically when yielded in an Effect.
 

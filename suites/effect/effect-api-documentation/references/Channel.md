@@ -25,7 +25,7 @@ Source: [Effect v4 `Channel` API](https://www.effect.website/docs/v4/api/effect/
 
 `TypeId`, `isChannel`, `fromTransform`, `transformPull`, `fromPull`, `fromTransformBracket`, `toTransform`, `DefaultChunkSize`, `callback`, `callbackArray`, `suspend`, `acquireUseRelease`, `acquireRelease`, `fromIterator`, `fromArray`, `fromChunk`, `fromIteratorArray`, `fromIterableArray`, `succeed`, `end`, `endSync`, `sync`, `empty`, `never`, `fail`, `failSync`, `failCause`, `failCauseSync`, `die`, `fromEffect`, `fromEffectDone`, `fromEffectDrain`, `fromEffectTake`, `fromQueue`, `fromQueueArray`, `identity`, `fromSubscription`, `fromSubscriptionArray`, `fromPubSub`, `fromPubSubArray`, `fromPubSubTake`, `fromSchedule`, `fromAsyncIterable`, `fromAsyncIterableArray`, `mapDone`, `mapDoneEffect`, `mapInput`, `mapInputError`, `tap`, `flatten`, `flattenArray`, `flattenTake`, `drain`, `repeat`, `forever`, `schedule`, `filterMap`, `filterEffect`, `filterMapEffect`, `filterArray`, `filterMapArray`, `filterArrayEffect`, `filterMapArrayEffect`, `mapAccum`, `scan`, `scanEffect`, `catchCause`, `tapCause`, `catchCauseIf`, `catchCauseFilter`, `tapError`, `catchIf`, `catchFilter`, `catchTag`, `catchReason`, `catchReasons`, `unwrapReason`, `orElseIfEmpty`, `mergeAll`, `mergeEffect`, `pipeToOrFail`, `embedInput`, `bufferArray`, `haltWhen`, `onError`, `onExit`, `onStart`, `onFirst`, `onEnd`, `provideContext`, `provideService`, `provideServiceEffect`, `provide`, `updateContext`, `updateService`, `withSpan`, `Do`, `bindTo`, `let`, `bind`, `runDrain`, `runForEachWhile`, `runDone`, `runHead`, `runLast`, `runFoldEffect`, `toPull`, `runIntoQueue`, `runIntoQueueArray`, `toQueue`, `toQueueArray`, `toPubSub`, `runIntoPubSub`, `runIntoPubSubArray`, `toPubSubTake`
 
-### [Channel.fromIterable](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Channel.ts:778)
+### [Channel.fromIterable](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Channel.ts#L778)
 
 Creates a channel from an iterable, making a finite source available to low-level pipelines.
 
@@ -33,7 +33,7 @@ Creates a channel from an iterable, making a finite source available to low-leve
 const source = Channel.fromIterable([1, 2, 3]);
 ```
 
-### [Channel.map](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Channel.ts:1762)
+### [Channel.map](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Channel.ts#L1762)
 
 Transforms each emitted element while preserving the channel's completion value and errors.
 
@@ -43,7 +43,7 @@ const doubled = Channel.fromIterable([1, 2, 3]).pipe(
 );
 ```
 
-### [Channel.mapEffect](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Channel.ts:1904)
+### [Channel.mapEffect](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Channel.ts#L1904)
 
 Transforms elements with effects and can bound or reorder concurrent work.
 
@@ -53,7 +53,7 @@ const enriched = Channel.fromIterable([1, 2, 3]).pipe(
 );
 ```
 
-### [Channel.flatMap](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Channel.ts:2215)
+### [Channel.flatMap](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Channel.ts#L2215)
 
 Expands each output into another channel, with explicit concurrency and buffer controls for advanced pipelines.
 
@@ -63,7 +63,7 @@ const expanded = Channel.fromIterable([1, 2]).pipe(
 );
 ```
 
-### [Channel.filter](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Channel.ts:3164)
+### [Channel.filter](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Channel.ts#L3164)
 
 Keeps only emitted elements that satisfy a predicate, including type-refinement support.
 
@@ -73,7 +73,7 @@ const even = Channel.fromIterable([1, 2, 3, 4]).pipe(
 );
 ```
 
-### [Channel.concat](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Channel.ts:2530)
+### [Channel.concat](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Channel.ts#L2530)
 
 Runs one channel to completion before starting the next channel.
 
@@ -84,7 +84,7 @@ const ordered = Channel.concat(
 );
 ```
 
-### [Channel.merge](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Channel.ts:6130)
+### [Channel.merge](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Channel.ts#L6130)
 
 Runs two channels concurrently and makes the halt strategy explicit when either side ends or fails.
 
@@ -96,7 +96,7 @@ const merged = Channel.merge(
 );
 ```
 
-### [Channel.pipeTo](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Channel.ts:6515)
+### [Channel.pipeTo](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Channel.ts#L6515)
 
 Connects a channel's outputs to another channel's inputs for reusable low-level stages.
 
@@ -124,7 +124,7 @@ const normalized = Channel.fromIterable([" a ", "", "b "]).pipe(
 );
 ```
 
-### [Channel.buffer](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Channel.ts:6747)
+### [Channel.buffer](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Channel.ts#L6747)
 
 Buffers output elements so a faster producer can progress independently of a slower consumer.
 
@@ -134,7 +134,7 @@ const buffered = Channel.fromIterable([1, 2, 3]).pipe(
 );
 ```
 
-### [Channel.interruptWhen](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Channel.ts:6869)
+### [Channel.interruptWhen](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Channel.ts#L6869)
 
 Stops a channel when a separate effect completes, useful for cancellation and external shutdown signals.
 
@@ -154,7 +154,7 @@ const program = Effect.gen(function*() {
 });
 ```
 
-### [Channel.scoped](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Channel.ts:6648)
+### [Channel.scoped](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Channel.ts#L6648)
 
 Provides a scope for channel execution and removes the channel's `Scope` requirement from its environment.
 
@@ -164,7 +164,7 @@ const resourceful = Channel.scoped(
 );
 ```
 
-### [Channel.ensuring](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Channel.ts:7132)
+### [Channel.ensuring](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Channel.ts#L7132)
 
 Attaches a finalizer that runs when channel execution exits, including failure and interruption.
 
@@ -174,7 +174,7 @@ const cleaned = Channel.fromIterable([1, 2]).pipe(
 );
 ```
 
-### [Channel.runForEach](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Channel.ts:7755)
+### [Channel.runForEach](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Channel.ts#L7755)
 
 Executes an effect for every output element and returns the channel's done value.
 
@@ -185,7 +185,7 @@ const logged = Channel.runForEach(
 );
 ```
 
-### [Channel.runCollect](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Channel.ts:7834)
+### [Channel.runCollect](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Channel.ts#L7834)
 
 Runs a channel and collects all emitted elements into an array.
 
@@ -193,7 +193,7 @@ Runs a channel and collects all emitted elements into an array.
 const values = Channel.runCollect(Channel.fromIterable([1, 2, 3]));
 ```
 
-### [Channel.runFold](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Channel.ts:7935)
+### [Channel.runFold](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Channel.ts#L7935)
 
 Runs a channel while folding its outputs into a pure accumulator.
 
@@ -205,7 +205,7 @@ const total = Channel.runFold(
 );
 ```
 
-### [Channel.toPullScoped](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Channel.ts:8102)
+### [Channel.toPullScoped](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Channel.ts#L8102)
 
 Converts a channel into a serialized low-level pull that remains valid while the supplied scope is open.
 

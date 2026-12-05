@@ -23,7 +23,7 @@ Source: [Effect v4 `Match` API](https://www.effect.website/docs/v4/api/effect/Ma
 
 `Matcher`, `TypeMatcher`, `ValueMatcher`, `Case`, `Not`, `valueTags`, `typeTags`, `whenOr`, `whenAnd`, `discriminatorStartsWith`, `discriminators`, `tagStartsWith`, `tags`, `tagsExhaustive`, `orElseAbsurd`, `string`, `number`, `boolean`, `bigint`, `symbol`, `date`, `record`, `instanceOf`, `instanceOfUnsafe`, `nonEmptyString`, `is`, `any`, `defined`, `literals`, `literalsExhaustive`
 
-### [Match.type](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Match.ts:281)
+### [Match.type](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Match.ts#L281)
 
 Starts a type-driven matcher that accumulates cases and can be finalized explicitly.
 
@@ -34,7 +34,7 @@ const describe = Match.type<unknown>().pipe(
 );
 ```
 
-### [Match.when](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Match.ts:530)
+### [Match.when](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Match.ts#L530)
 
 Adds a predicate or pattern case to a matcher.
 
@@ -45,7 +45,7 @@ const classify = Match.type<number>().pipe(
 );
 ```
 
-### [Match.discriminator](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Match.ts:706)
+### [Match.discriminator](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Match.ts#L706)
 
 Matches a value by one discriminator property and a literal case.
 
@@ -56,7 +56,7 @@ const message = Match.type<{ kind: "ok" | "error"; value: string }>().pipe(
 );
 ```
 
-### [Match.tag](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Match.ts:939)
+### [Match.tag](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Match.ts#L939)
 
 Matches the conventional `_tag` discriminator on tagged values.
 
@@ -67,7 +67,7 @@ const label = Match.type<{ _tag: "Ready" | "Loading" }>().pipe(
 );
 ```
 
-### [Match.value](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Match.ts:327)
+### [Match.value](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Match.ts#L327)
 
 Starts a matcher for one concrete input value.
 
@@ -78,7 +78,7 @@ const label = Match.value("ok").pipe(
 );
 ```
 
-### [Match.exhaustive](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Match.ts:2003)
+### [Match.exhaustive](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Match.ts#L2003)
 
 Evaluates a matcher only after all remaining cases have been handled.
 
@@ -90,7 +90,7 @@ const label = Match.value<"ok" | "no">("ok").pipe(
 );
 ```
 
-### [Match.orElse](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Match.ts:1825)
+### [Match.orElse](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Match.ts#L1825)
 
 Provides a fallback for unmatched inputs.
 
@@ -101,7 +101,7 @@ const label = Match.value(3).pipe(
 );
 ```
 
-### [Match.option](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Match.ts:1967)
+### [Match.option](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Match.ts#L1967)
 
 Evaluates a matcher into an `Option` instead of requiring a fallback.
 
@@ -112,7 +112,7 @@ const result = Match.value("ok").pipe(
 );
 ```
 
-### [Match.result](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Match.ts:1918)
+### [Match.result](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Match.ts#L1918)
 
 Evaluates a matcher into a `Result`, preserving an unmatched case as failure.
 
@@ -123,7 +123,7 @@ const result = Match.value("ok").pipe(
 );
 ```
 
-### [Match.not](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Match.ts:1146)
+### [Match.not](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Match.ts#L1146)
 
 Adds a case for values that do not match a supplied pattern.
 
@@ -134,7 +134,7 @@ const label = Match.type<unknown>().pipe(
 );
 ```
 
-### [Match.withReturnType](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Match.ts:474)
+### [Match.withReturnType](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Match.ts#L474)
 
 Constrains the output type of a matcher before cases are added.
 
@@ -146,7 +146,7 @@ const label = Match.type<number>().pipe(
 );
 ```
 
-### [Match.discriminatorsExhaustive](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Match.ts:880)
+### [Match.discriminatorsExhaustive](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Match.ts#L880)
 
 Builds an exhaustive matcher for multiple discriminator fields.
 

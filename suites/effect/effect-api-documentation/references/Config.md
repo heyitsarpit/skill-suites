@@ -24,7 +24,7 @@ Source: [Effect v4 `Config` API](https://www.effect.website/docs/v4/api/effect/C
 
 `Config`, `ConfigError`, `isConfig`, `mapOrFail`, `succeed`, `fail`, `unwrap`, `Success`, `Wrap`, `Boolean`, `Port`, `LogLevel`, `Record`, `nonEmptyString`, `finite`, `int`, `literal`, `literals`, `port`, `logLevel`, `date`
 
-### [Config.schema](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Config.ts:642)
+### [Config.schema](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Config.ts#L642)
 
 Builds a typed config from a `Schema` codec, decoding raw provider values into the desired domain type.
 
@@ -60,7 +60,7 @@ const test = program.pipe(
 );
 ```
 
-### [Config.string](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Config.ts:904)
+### [Config.string](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Config.ts#L904)
 
 Reads one string value from the active `ConfigProvider`.
 
@@ -68,7 +68,7 @@ Reads one string value from the active `ConfigProvider`.
 const host = Config.string("HOST");
 ```
 
-### [Config.number](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Config.ts:947)
+### [Config.number](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Config.ts#L947)
 
 Reads a numeric value and decodes it from the provider's string representation.
 
@@ -76,7 +76,7 @@ Reads a numeric value and decodes it from the provider's string representation.
 const port = Config.number("PORT");
 ```
 
-### [Config.boolean](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Config.ts:1090)
+### [Config.boolean](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Config.ts#L1090)
 
 Reads a boolean flag from common string representations such as `true`, `yes`, `on`, `1`, and their false equivalents.
 
@@ -84,7 +84,7 @@ Reads a boolean flag from common string representations such as `true`, `yes`, `
 const enabled = Config.boolean("FEATURE_ENABLED");
 ```
 
-### [Config.all](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Config.ts:270)
+### [Config.all](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Config.ts#L270)
 
 Combines configs into a tuple, iterable, or named record while preserving the input shape.
 
@@ -109,7 +109,7 @@ const AppConfig = Config.all({
 });
 ```
 
-### [Config.withDefault](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Config.ts:357)
+### [Config.withDefault](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Config.ts#L357)
 
 Uses a fallback only when the config fails because data is missing; validation errors still fail.
 
@@ -117,7 +117,7 @@ Uses a fallback only when the config fails because data is missing; validation e
 const port = Config.number("PORT").pipe(Config.withDefault(3000));
 ```
 
-### [Config.option](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Config.ts:401)
+### [Config.option](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Config.ts#L401)
 
 Turns missing config data into `Option.none()` and successful data into `Option.some(value)`.
 
@@ -125,7 +125,7 @@ Turns missing config data into `Option.none()` and successful data into `Option.
 const region = Config.option(Config.string("REGION"));
 ```
 
-### [Config.orElse](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Config.ts:231)
+### [Config.orElse](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Config.ts#L231)
 
 Tries another config when the first one fails, including failures beyond missing data.
 
@@ -135,7 +135,7 @@ const host = Config.string("HOST").pipe(
 );
 ```
 
-### [Config.map](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Config.ts:165)
+### [Config.map](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Config.ts#L165)
 
 Transforms a parsed config value with a pure function.
 
@@ -143,7 +143,7 @@ Transforms a parsed config value with a pure function.
 const host = Config.string("HOST").pipe(Config.map((value) => value.trim()));
 ```
 
-### [Config.nested](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Config.ts:1418)
+### [Config.nested](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Config.ts#L1418)
 
 Scopes a config under a path prefix, such as `DATABASE_HOST` or `{ database: { host } }`.
 
@@ -151,7 +151,7 @@ Scopes a config under a path prefix, such as `DATABASE_HOST` or `{ database: { h
 const host = Config.string("HOST").pipe(Config.nested("DATABASE"));
 ```
 
-### [Config.duration](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Config.ts:1136)
+### [Config.duration](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Config.ts#L1136)
 
 Reads a human-readable duration for settings such as timeouts, intervals, and TTLs.
 
@@ -159,7 +159,7 @@ Reads a human-readable duration for settings such as timeouts, intervals, and TT
 const timeout = Config.duration("REQUEST_TIMEOUT");
 ```
 
-### [Config.redacted](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Config.ts:1268)
+### [Config.redacted](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Config.ts#L1268)
 
 Reads a secret string into a `Redacted` value that avoids exposing the secret in logs and string output.
 
@@ -167,7 +167,7 @@ Reads a secret string into a `Redacted` value that avoids exposing the secret in
 const apiKey = Config.redacted("API_KEY");
 ```
 
-### [Config.url](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Config.ts:1328)
+### [Config.url](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Config.ts#L1328)
 
 Reads and validates a URL value from a string config source.
 
@@ -177,4 +177,4 @@ const endpoint = Config.url("API_URL");
 
 ### Changes since 4.0.5
 
-- `Config.Record` options add `trim?` and `keepEmptyValues?` ([Config.d.ts:935](/Users/arpit/Developer/flow-state/node_modules/effect/dist/Config.d.ts:935)).
+- `Config.Record` options add `trim?` and `keepEmptyValues?` ([Config.d.ts:935](https://unpkg.com/effect@4.1.4/dist/Config.d.ts#L935)).

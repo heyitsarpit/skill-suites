@@ -20,7 +20,7 @@ The [official v4 API reference](https://www.effect.website/docs/v4/api/effect/un
 
 `MakeOptions`, `MakeStringOptions`, `KeyValueStoreError`, `makeStringOnly`, `LayerSqlOptions`, `SchemaStore`, `clearPrefix`, `keys`
 
-### [KeyValueStore service](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/persistence/KeyValueStore.ts:38)
+### [KeyValueStore service](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/persistence/KeyValueStore.ts#L38)
 
 `KeyValueStore` provides effectful string and binary reads, writes, removal, clearing, size checks, and conditional modification. Missing keys are represented as `undefined`, while operational failures use `KeyValueStoreError`.
 
@@ -35,7 +35,7 @@ const program = Effect.gen(function*() {
 })
 ```
 
-### [layerMemory](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/persistence/KeyValueStore.ts:317)
+### [layerMemory](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/persistence/KeyValueStore.ts#L317)
 
 Provides a process-local store backed by a `Map`. It is useful for tests and volatile state; values do not survive process restarts.
 
@@ -48,7 +48,7 @@ const program = Effect.succeed("ready").pipe(
 )
 ```
 
-### [layerSql](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/persistence/KeyValueStore.ts:472)
+### [layerSql](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/persistence/KeyValueStore.ts#L472)
 
 Provides a SQL-backed store and creates its configured table when needed. It requires the active `SqlClient` and stores both strings and binary values.
 
@@ -58,7 +58,7 @@ import * as KeyValueStore from "effect/unstable/persistence/KeyValueStore"
 const storeLayer = KeyValueStore.layerSql({ table: "app_kv" })
 ```
 
-### [toSchemaStore](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/persistence/KeyValueStore.ts:745)
+### [toSchemaStore](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/persistence/KeyValueStore.ts#L745)
 
 Adapts a string/binary store to a JSON-encoded schema store. Reads decode to `Option`, writes encode the schema value, and schema failures remain typed.
 
@@ -73,7 +73,7 @@ const settings = KeyValueStore.toSchemaStore(
 )
 ```
 
-### [prefix](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/persistence/KeyValueStore.ts:297)
+### [prefix](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/persistence/KeyValueStore.ts#L297)
 
 Returns a view that prepends a fixed string to every key while delegating operations to the original store. This isolates namespaces without creating another backend.
 
@@ -84,7 +84,7 @@ declare const store: KeyValueStore.KeyValueStore
 const tenantStore = KeyValueStore.prefix(store, "tenant:42:")
 ```
 
-### [make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/persistence/KeyValueStore.ts:224)
+### [make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/persistence/KeyValueStore.ts#L224)
 
 Constructs a store from required primitive operations and derives `has`, `isEmpty`, `modify`, and `modifyUint8Array` unless overrides are supplied.
 
@@ -102,7 +102,7 @@ const store = KeyValueStore.make({
 })
 ```
 
-### [layerFileSystem](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/persistence/KeyValueStore.ts:349)
+### [layerFileSystem](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/persistence/KeyValueStore.ts#L349)
 
 Provides a file-backed store rooted at the supplied directory, creating the directory when needed. The layer requires `FileSystem` and `Path` services, and `clear` removes and recreates that directory.
 
@@ -112,7 +112,7 @@ import * as KeyValueStore from "effect/unstable/persistence/KeyValueStore"
 const storeLayer = KeyValueStore.layerFileSystem("./var/kv")
 ```
 
-### [layerStorage](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/persistence/KeyValueStore.ts:802)
+### [layerStorage](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/persistence/KeyValueStore.ts#L802)
 
 Provides a store backed by a Web `Storage` object such as `localStorage` or `sessionStorage`. The storage object is evaluated when the layer is built.
 

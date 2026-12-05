@@ -24,7 +24,7 @@ Source: [Effect v4 `HttpApiEndpoint` API](https://www.effect.website/docs/v4/api
 
 `HttpApiEndpoint.Constraint`, `HttpApiEndpoint.ConstraintRequest`, `HttpApiEndpoint.Top`, `HttpApiEndpoint.Request`, `HttpApiEndpoint.RequestRaw`, `HttpApiEndpoint.ClientRequest`, `HttpApiEndpoint.Handler`, `HttpApiEndpoint.HandlerRaw`, `HttpApiEndpoint.put`, `HttpApiEndpoint.patch`, `HttpApiEndpoint.delete`, `HttpApiEndpoint.head`, `HttpApiEndpoint.options`, `HttpApiEndpoint.annotateMerge`
 
-### [HttpApiEndpoint.HttpApiEndpoint](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/httpapi/HttpApiEndpoint.ts:140)
+### [HttpApiEndpoint.HttpApiEndpoint](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/httpapi/HttpApiEndpoint.ts#L140)
 
 An endpoint declaration carries the type-level request and response contract used by both server handlers and generated clients.
 
@@ -34,7 +34,7 @@ import type { HttpApiEndpoint } from "effect/unstable/httpapi"
 declare const endpoint: HttpApiEndpoint.HttpApiEndpoint<"health", "GET", "/health">
 ```
 
-### [HttpApiEndpoint.get](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/httpapi/HttpApiEndpoint.ts:1309)
+### [HttpApiEndpoint.get](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/httpapi/HttpApiEndpoint.ts#L1309)
 
 Declares a `GET` endpoint and infers path, query, header, success, and error types from its schemas.
 
@@ -48,7 +48,7 @@ const getUser = HttpApiEndpoint.get("getUser", "/users/:id", {
 })
 ```
 
-### [HttpApiEndpoint.post](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/httpapi/HttpApiEndpoint.ts:1317)
+### [HttpApiEndpoint.post](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/httpapi/HttpApiEndpoint.ts#L1317)
 
 Declares a `POST` endpoint with a schema-encoded request payload.
 
@@ -62,7 +62,7 @@ const createUser = HttpApiEndpoint.post("createUser", "/users", {
 })
 ```
 
-### [HttpApiEndpoint.make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/httpapi/HttpApiEndpoint.ts:964)
+### [HttpApiEndpoint.make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/httpapi/HttpApiEndpoint.ts#L964)
 
 Creates a constructor for a chosen HTTP method when the built-in method helpers are not enough.
 
@@ -72,7 +72,7 @@ import { HttpApiEndpoint } from "effect/unstable/httpapi"
 const trace = HttpApiEndpoint.make("TRACE")("trace", "/trace")
 ```
 
-### [HttpApiEndpoint.prefix](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/httpapi/HttpApiEndpoint.ts:181)
+### [HttpApiEndpoint.prefix](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/httpapi/HttpApiEndpoint.ts#L181)
 
 Returns an endpoint with its path prefixed while retaining its request and response contract.
 
@@ -80,7 +80,7 @@ Returns an endpoint with its path prefixed while retaining its request and respo
 const versioned = getUser.prefix("/v1")
 ```
 
-### [HttpApiEndpoint.middleware](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/httpapi/HttpApiEndpoint.ts:200)
+### [HttpApiEndpoint.middleware](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/httpapi/HttpApiEndpoint.ts#L200)
 
 Attaches a typed API middleware requirement to one endpoint.
 
@@ -91,7 +91,7 @@ declare const Auth: Context.Key<"Auth", unknown>
 const protectedUser = getUser.middleware(Auth)
 ```
 
-### [HttpApiEndpoint.annotate](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/httpapi/HttpApiEndpoint.ts:217)
+### [HttpApiEndpoint.annotate](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/httpapi/HttpApiEndpoint.ts#L217)
 
 Adds endpoint-local metadata that can be consumed by builders, clients, or reflection.
 
@@ -102,7 +102,7 @@ const Operation = Context.Service<string>("operation")
 const documented = getUser.annotate(Operation, "Get user")
 ```
 
-### [HttpApiEndpoint.getPayloadSchemas](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/httpapi/HttpApiEndpoint.ts:255)
+### [HttpApiEndpoint.getPayloadSchemas](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/httpapi/HttpApiEndpoint.ts#L255)
 
 Returns the payload schemas declared by an endpoint, which is useful for tooling and custom documentation.
 
@@ -110,7 +110,7 @@ Returns the payload schemas declared by an endpoint, which is useful for tooling
 const payloads = HttpApiEndpoint.getPayloadSchemas(createUser)
 ```
 
-### [HttpApiEndpoint.getSuccessSchemas](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/httpapi/HttpApiEndpoint.ts:264)
+### [HttpApiEndpoint.getSuccessSchemas](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/httpapi/HttpApiEndpoint.ts#L264)
 
 Returns the endpoint's success schemas, including buffered and streaming responses.
 
@@ -118,7 +118,7 @@ Returns the endpoint's success schemas, including buffered and streaming respons
 const successes = HttpApiEndpoint.getSuccessSchemas(getUser)
 ```
 
-### [HttpApiEndpoint.getErrorSchemas](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/httpapi/HttpApiEndpoint.ts:270)
+### [HttpApiEndpoint.getErrorSchemas](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/httpapi/HttpApiEndpoint.ts#L270)
 
 Returns the declared error schemas for response mapping, OpenAPI tooling, or custom validation.
 
@@ -126,7 +126,7 @@ Returns the declared error schemas for response mapping, OpenAPI tooling, or cus
 const errors = HttpApiEndpoint.getErrorSchemas(getUser)
 ```
 
-### [HttpApiEndpoint.isHttpApiEndpoint](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/httpapi/HttpApiEndpoint.ts:45)
+### [HttpApiEndpoint.isHttpApiEndpoint](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/httpapi/HttpApiEndpoint.ts#L45)
 
 Checks an unknown value and narrows it to an endpoint declaration.
 

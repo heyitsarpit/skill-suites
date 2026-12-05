@@ -28,7 +28,7 @@ Source: [Effect v4 `Metric` API](https://www.effect.website/docs/v4/api/effect/M
 
 `Metric`, `Counter`, `CounterState`, `Frequency`, `FrequencyState`, `Gauge`, `GaugeState`, `Histogram`, `HistogramState`, `Summary`, `SummaryState`, `isMetric`, `summaryWithTimestamp`, `withConstantInput`, `boundariesFromIterable`, `snapshotUnsafe`, `CurrentMetricAttributesKey`, `CurrentMetricAttributes`, `MetricRegistry`, `FiberRuntimeMetricsKey`, `FiberRuntimeMetrics`, `FiberRuntimeMetricsImpl`, `enableRuntimeMetricsLayer`, `disableRuntimeMetricsLayer`, `Registration`, `remove`, `removeUnsafe`, `registerUnsafe`
 
-### [Metric.counter](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Metric.ts:2174)
+### [Metric.counter](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Metric.ts#L2174)
 
 Creates a counter that accumulates numeric or `bigint` increments. Use `incremental: true` when the metric represents a delta stream rather than an absolute total.
 
@@ -37,7 +37,7 @@ const requests = Metric.counter("http_requests_total");
 const record = Metric.update(requests, 1);
 ```
 
-### [Metric.update](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Metric.ts:2792)
+### [Metric.update](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Metric.ts#L2792)
 
 Records an input in a metric. Counters add, gauges replace, and distribution metrics record an observation.
 
@@ -46,7 +46,7 @@ const active = Metric.gauge("active_users");
 const setActive = Metric.update(active, 42);
 ```
 
-### [Metric.value](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Metric.ts:2679)
+### [Metric.value](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Metric.ts#L2679)
 
 Reads the current state of a metric inside the current Effect context.
 
@@ -57,7 +57,7 @@ const count = Metric.update(requests, 1).pipe(
 );
 ```
 
-### [Metric.gauge](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Metric.ts:2261)
+### [Metric.gauge](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Metric.ts#L2261)
 
 Creates a metric for an instantaneous numeric value, such as queue depth, memory, or CPU usage.
 
@@ -66,7 +66,7 @@ const queueDepth = Metric.gauge("queue_depth");
 const record = Metric.update(queueDepth, 12);
 ```
 
-### [Metric.histogram](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Metric.ts:2430)
+### [Metric.histogram](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Metric.ts#L2430)
 
 Records numeric observations into configured buckets, making distributions and percentiles available from the metric state.
 
@@ -76,7 +76,7 @@ const latency = Metric.histogram("request_latency_ms", {
 });
 ```
 
-### [Metric.timer](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Metric.ts:2622)
+### [Metric.timer](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Metric.ts#L2622)
 
 Creates a histogram for `Duration` values and records them in milliseconds with a time-unit attribute.
 
@@ -85,7 +85,7 @@ const latency = Metric.timer("request_latency");
 const record = Metric.update(latency, Duration.millis(120));
 ```
 
-### [Metric.frequency](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Metric.ts:2351)
+### [Metric.frequency](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Metric.ts#L2351)
 
 Counts occurrences of string values, such as status codes, event names, or error categories.
 
@@ -94,7 +94,7 @@ const statuses = Metric.frequency("http_status");
 const record = Metric.update(statuses, "200");
 ```
 
-### [Metric.withAttributes](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Metric.ts:2972)
+### [Metric.withAttributes](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Metric.ts#L2972)
 
 Adds attributes to every operation on a metric. Each distinct attribute set is tracked as a separate metric series.
 
@@ -104,7 +104,7 @@ const requests = Metric.counter("http_requests").pipe(
 );
 ```
 
-### [Metric.snapshot](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Metric.ts:3042)
+### [Metric.snapshot](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Metric.ts#L3042)
 
 Captures all registered metric metadata and state from the current context.
 
@@ -114,7 +114,7 @@ const report = Metric.snapshot.pipe(
 );
 ```
 
-### [Metric.summary](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Metric.ts:2518)
+### [Metric.summary](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Metric.ts#L2518)
 
 Creates a time-bounded summary that retains observations and calculates configured quantiles.
 
@@ -126,7 +126,7 @@ const latency = Metric.summary("latency", {
 });
 ```
 
-### [Metric.modify](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Metric.ts:2729)
+### [Metric.modify](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Metric.ts#L2729)
 
 Modifies a metric by its type-specific accumulation behavior; for a gauge it adds to the current value, while for a counter it increments.
 
@@ -135,7 +135,7 @@ const depth = Metric.gauge("queue_depth");
 const increase = Metric.modify(depth, 1);
 ```
 
-### [Metric.mapInput](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Metric.ts:2843)
+### [Metric.mapInput](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Metric.ts#L2843)
 
 Creates a metric view that accepts another input type and transforms it before updating the underlying metric.
 
@@ -145,7 +145,7 @@ const millis = Metric.timer("latency").pipe(
 );
 ```
 
-### [Metric.linearBoundaries](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Metric.ts:3395)
+### [Metric.linearBoundaries](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Metric.ts#L3395)
 
 Builds normalized histogram boundaries from a linear sequence and appends positive infinity.
 
@@ -153,7 +153,7 @@ Builds normalized histogram boundaries from a linear sequence and appends positi
 const boundaries = Metric.linearBoundaries({ start: 0, width: 100, count: 5 });
 ```
 
-### [Metric.exponentialBoundaries](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Metric.ts:3455)
+### [Metric.exponentialBoundaries](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Metric.ts#L3455)
 
 Builds histogram boundaries that grow by a factor, which is useful for values spanning multiple orders of magnitude.
 
@@ -161,7 +161,7 @@ Builds histogram boundaries that grow by a factor, which is useful for values sp
 const boundaries = Metric.exponentialBoundaries({ start: 1, factor: 2, count: 6 });
 ```
 
-### [Metric.dump](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Metric.ts:3104)
+### [Metric.dump](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Metric.ts#L3104)
 
 Renders the current metric registry as a human-readable table for diagnostics.
 
@@ -169,7 +169,7 @@ Renders the current metric registry as a human-readable table for diagnostics.
 const textReport = Metric.dump;
 ```
 
-### [Metric.enableRuntimeMetrics](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Metric.ts:3910)
+### [Metric.enableRuntimeMetrics](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Metric.ts#L3910)
 
 Enables automatic metrics for fibers created while the wrapped effect runs.
 
@@ -177,7 +177,7 @@ Enables automatic metrics for fibers created while the wrapped effect runs.
 const measured = Metric.enableRuntimeMetrics(Effect.sleep("10 millis"));
 ```
 
-### [Metric.disableRuntimeMetrics](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Metric.ts:3997)
+### [Metric.disableRuntimeMetrics](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Metric.ts#L3997)
 
 Disables automatic fiber runtime metrics for a specific effect, even when they are enabled elsewhere.
 

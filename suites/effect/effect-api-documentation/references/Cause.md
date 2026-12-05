@@ -32,7 +32,7 @@ Source: [Effect v4 `Cause` API](https://www.effect.website/docs/v4/api/effect/Ca
 
 `TypeId`, `ReasonTypeId`, `Fail`, `Die`, `Interrupt`, `fromReasons`, `makeFailReason`, `makeDieReason`, `makeInterruptReason`, `findError`, `hasInterrupts`, `interruptors`, `filterInterruptors`, `prettyErrors`, `isFailReason`, `isDieReason`, `isInterruptReason`, `annotate`, `reasonAnnotations`, `annotations`, `NoSuchElementError`, `TimeoutError`, `UnknownError`
 
-### [Cause.fail](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Cause.ts:490)
+### [Cause.fail](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Cause.ts#L490)
 
 Creates a cause containing one expected, typed failure.
 
@@ -40,7 +40,7 @@ Creates a cause containing one expected, typed failure.
 const cause = Cause.fail({ _tag: "NotFound" as const });
 ```
 
-### [Cause.die](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Cause.ts:516)
+### [Cause.die](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Cause.ts#L516)
 
 Creates a cause containing an unexpected defect that is not part of the typed error channel.
 
@@ -48,7 +48,7 @@ Creates a cause containing an unexpected defect that is not part of the typed er
 const cause = Cause.die(new Error("invariant violated"));
 ```
 
-### [Cause.interrupt](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Cause.ts:538)
+### [Cause.interrupt](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Cause.ts#L538)
 
 Creates a cause representing interruption by an optional fiber ID.
 
@@ -56,7 +56,7 @@ Creates a cause representing interruption by an optional fiber ID.
 const cause = Cause.interrupt(42);
 ```
 
-### [Cause.combine](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Cause.ts:712)
+### [Cause.combine](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Cause.ts#L712)
 
 Combines two structured causes while retaining their individual reasons.
 
@@ -64,7 +64,7 @@ Combines two structured causes while retaining their individual reasons.
 const combined = Cause.combine(Cause.fail("first"), Cause.fail("second"));
 ```
 
-### [Cause.map](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Cause.ts:676)
+### [Cause.map](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Cause.ts#L676)
 
 Transforms only typed `Fail` errors; defects and interruptions pass through unchanged.
 
@@ -72,7 +72,7 @@ Transforms only typed `Fail` errors; defects and interruptions pass through unch
 const mapped = Cause.map(Cause.fail("bad"), (error) => error.toUpperCase());
 ```
 
-### [Cause.findErrorOption](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Cause.ts:869)
+### [Cause.findErrorOption](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Cause.ts#L869)
 
 Extracts the first typed error as an `Option`, discarding the rest of the cause.
 
@@ -80,7 +80,7 @@ Extracts the first typed error as an `Option`, discarding the rest of the cause.
 const error = Cause.findErrorOption(Cause.fail("bad"));
 ```
 
-### [Cause.findDefect](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Cause.ts:952)
+### [Cause.findDefect](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Cause.ts#L952)
 
 Extracts the first defect as a `Result`, preserving the original cause when none exists.
 
@@ -88,7 +88,7 @@ Extracts the first defect as a `Result`, preserving the original cause when none
 const defect = Cause.findDefect(Cause.die("bug"));
 ```
 
-### [Cause.hasFails](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Cause.ts:781)
+### [Cause.hasFails](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Cause.ts#L781)
 
 Checks whether a cause contains at least one typed failure.
 
@@ -96,7 +96,7 @@ Checks whether a cause contains at least one typed failure.
 const hasExpectedError = Cause.hasFails(Cause.fail("bad"));
 ```
 
-### [Cause.hasDies](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Cause.ts:894)
+### [Cause.hasDies](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Cause.ts#L894)
 
 Checks whether a cause contains at least one defect.
 
@@ -104,7 +104,7 @@ Checks whether a cause contains at least one defect.
 const hasDefect = Cause.hasDies(Cause.die("bug"));
 ```
 
-### [Cause.hasInterrupts](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Cause.ts:973)
+### [Cause.hasInterrupts](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Cause.ts#L973)
 
 Checks whether a cause contains at least one interruption reason.
 
@@ -112,7 +112,7 @@ Checks whether a cause contains at least one interruption reason.
 const interrupted = Cause.hasInterrupts(Cause.interrupt(42));
 ```
 
-### [Cause.squash](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Cause.ts:756)
+### [Cause.squash](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Cause.ts#L756)
 
 Collapses a structured cause into the single value used by throwing runners.
 
@@ -120,7 +120,7 @@ Collapses a structured cause into the single value used by throwing runners.
 const thrown = Cause.squash(Cause.fail("bad"));
 ```
 
-### [Cause.pretty](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Cause.ts:1159)
+### [Cause.pretty](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Cause.ts#L1159)
 
 Renders a cause as a human-readable string for logs and diagnostics.
 
@@ -128,7 +128,7 @@ Renders a cause as a human-readable string for logs and diagnostics.
 const message = Cause.pretty(Cause.fail(new Error("request failed")));
 ```
 
-### [Cause](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Cause.ts:77)
+### [Cause](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Cause.ts#L77)
 
 `Cause<E>` is the structured failure value that can preserve typed errors, defects, and interruptions together.
 
@@ -136,7 +136,7 @@ const message = Cause.pretty(Cause.fail(new Error("request failed")));
 const cause: Cause.Cause<string> = Cause.fail("invalid");
 ```
 
-### [Cause.Reason](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Cause.ts:146)
+### [Cause.Reason](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Cause.ts#L146)
 
 Represents one structured reason: a typed failure, an unexpected defect, or an interruption.
 
@@ -148,7 +148,7 @@ if (Cause.isFailReason(reason)) {
 }
 ```
 
-### [Cause.isCause](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Cause.ts:97)
+### [Cause.isCause](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Cause.ts#L97)
 
 Checks whether an unknown value is a `Cause` and narrows it to the structured cause type.
 
@@ -160,7 +160,7 @@ if (Cause.isCause(input)) {
 }
 ```
 
-### [Cause.isReason](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Cause.ts:115)
+### [Cause.isReason](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Cause.ts#L115)
 
 Checks whether an unknown value is one of the public reason variants carried by a cause.
 
@@ -172,7 +172,7 @@ if (Cause.isReason(reason)) {
 }
 ```
 
-### [Cause.empty](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Cause.ts:464)
+### [Cause.empty](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Cause.ts#L464)
 
 Provides the empty cause, which contains no failure, defect, or interruption reasons.
 
@@ -181,7 +181,7 @@ const cause = Cause.empty;
 console.log(cause.reasons.length); // 0
 ```
 
-### [Cause.hasInterruptsOnly](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Cause.ts:642)
+### [Cause.hasInterruptsOnly](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Cause.ts#L642)
 
 Checks whether every reason in a cause is an interruption and there are no typed failures or defects.
 
@@ -191,7 +191,7 @@ console.log(Cause.hasInterruptsOnly(interrupted)); // true
 console.log(Cause.hasInterruptsOnly(Cause.fail("stop"))); // false
 ```
 
-### [Cause.findFail](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Cause.ts:811)
+### [Cause.findFail](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Cause.ts#L811)
 
 Finds the first typed failure and returns the remaining cause as the failure channel when none is found.
 
@@ -204,7 +204,7 @@ if (Result.isSuccess(found)) {
 }
 ```
 
-### [Cause.findDie](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Cause.ts:923)
+### [Cause.findDie](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Cause.ts#L923)
 
 Finds the first defect in a cause and preserves the original cause when no defect exists.
 
@@ -217,7 +217,7 @@ if (Result.isSuccess(found)) {
 }
 ```
 
-### [Cause.findInterrupt](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Cause.ts:1001)
+### [Cause.findInterrupt](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Cause.ts#L1001)
 
 Finds the first interruption reason in a cause and reports the cause if none is present.
 

@@ -21,7 +21,7 @@ Source: [Effect v4 `SynchronizedRef` API](https://www.effect.website/docs/v4/api
 
 `makeUnsafe`, `getUnsafe`, `setAndGet`, `getAndUpdate`, `getAndUpdateEffect`, `getAndUpdateSome`, `getAndUpdateSomeEffect`, `modifySome`, `modifySomeEffect`, `updateSome`, `updateSomeEffect`, `updateSomeAndGet`, `updateSomeAndGetEffect`
 
-### [SynchronizedRef.SynchronizedRef](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/SynchronizedRef.ts:37)
+### [SynchronizedRef.SynchronizedRef](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/SynchronizedRef.ts#L37)
 
 Represents mutable state whose reads and updates are serialized by an internal semaphore.
 
@@ -29,7 +29,7 @@ Represents mutable state whose reads and updates are serialized by an internal s
 const state: SynchronizedRef.SynchronizedRef<number> = yield* SynchronizedRef.make(0);
 ```
 
-### [SynchronizedRef.make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/SynchronizedRef.ts:91)
+### [SynchronizedRef.make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/SynchronizedRef.ts#L91)
 
 Creates a synchronized ref initialized with a value.
 
@@ -37,7 +37,7 @@ Creates a synchronized ref initialized with a value.
 const state = yield* SynchronizedRef.make(0);
 ```
 
-### [SynchronizedRef.get](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/SynchronizedRef.ts:122)
+### [SynchronizedRef.get](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/SynchronizedRef.ts#L122)
 
 Reads the current value as an effect.
 
@@ -45,7 +45,7 @@ Reads the current value as an effect.
 const value = yield* SynchronizedRef.get(state);
 ```
 
-### [SynchronizedRef.set](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/SynchronizedRef.ts:410)
+### [SynchronizedRef.set](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/SynchronizedRef.ts#L410)
 
 Replaces the current value while serializing the write.
 
@@ -53,7 +53,7 @@ Replaces the current value while serializing the write.
 yield* SynchronizedRef.set(state, 10);
 ```
 
-### [SynchronizedRef.update](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/SynchronizedRef.ts:458)
+### [SynchronizedRef.update](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/SynchronizedRef.ts#L458)
 
 Applies a pure state transition while holding the synchronization permit.
 
@@ -61,7 +61,7 @@ Applies a pure state transition while holding the synchronization permit.
 yield* SynchronizedRef.update(state, (value) => value + 1);
 ```
 
-### [SynchronizedRef.updateEffect](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/SynchronizedRef.ts:485)
+### [SynchronizedRef.updateEffect](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/SynchronizedRef.ts#L485)
 
 Runs an effectful state transition while holding the synchronization permit.
 
@@ -69,7 +69,7 @@ Runs an effectful state transition while holding the synchronization permit.
 yield* SynchronizedRef.updateEffect(state, (value) => Effect.succeed(value + 1));
 ```
 
-### [SynchronizedRef.modify](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/SynchronizedRef.ts:282)
+### [SynchronizedRef.modify](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/SynchronizedRef.ts#L282)
 
 Atomically stores a new state and returns a separate result.
 
@@ -77,7 +77,7 @@ Atomically stores a new state and returns a separate result.
 const previous = yield* SynchronizedRef.modify(state, (value) => [value, value + 1]);
 ```
 
-### [SynchronizedRef.modifyEffect](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/SynchronizedRef.ts:306)
+### [SynchronizedRef.modifyEffect](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/SynchronizedRef.ts#L306)
 
 Performs an effectful atomic modification and stores its resulting state.
 
@@ -85,7 +85,7 @@ Performs an effectful atomic modification and stores its resulting state.
 const previous = yield* SynchronizedRef.modifyEffect(state, (value) => Effect.succeed([value, value + 1]));
 ```
 
-### [SynchronizedRef.getAndSet](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/SynchronizedRef.ts:140)
+### [SynchronizedRef.getAndSet](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/SynchronizedRef.ts#L140)
 
 Sets a value and returns the previous value.
 
@@ -93,7 +93,7 @@ Sets a value and returns the previous value.
 const previous = yield* SynchronizedRef.getAndSet(state, 0);
 ```
 
-### [SynchronizedRef.updateAndGet](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/SynchronizedRef.ts:514)
+### [SynchronizedRef.updateAndGet](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/SynchronizedRef.ts#L514)
 
 Updates the state and returns the new value.
 

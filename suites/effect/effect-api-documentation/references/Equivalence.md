@@ -22,7 +22,7 @@ Source: [Effect v4 `Equivalence` API](https://www.effect.website/docs/v4/api/eff
 
 `Boolean`, `BigInt`, `combineAll`, `Array`, `makeReducer`
 
-### [Equivalence.Equivalence](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Equivalence.ts:60)
+### [Equivalence.Equivalence](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Equivalence.ts#L60)
 
 Represents a symmetric, transitive equality relation for values of one type.
 
@@ -30,7 +30,7 @@ Represents a symmetric, transitive equality relation for values of one type.
 const same: Equivalence.Equivalence<number> = (a, b) => a === b;
 ```
 
-### [Equivalence.make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Equivalence.ts:147)
+### [Equivalence.make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Equivalence.ts#L147)
 
 Builds an equivalence from a comparison function while preserving reflexivity.
 
@@ -38,7 +38,7 @@ Builds an equivalence from a comparison function while preserving reflexivity.
 const close = Equivalence.make<number>((a, b) => Math.abs(a - b) < 0.01);
 ```
 
-### [Equivalence.strictEqual](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Equivalence.ts:199)
+### [Equivalence.strictEqual](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Equivalence.ts#L199)
 
 Creates an equivalence using JavaScript strict equality.
 
@@ -47,7 +47,7 @@ const same = Equivalence.strictEqual<number>();
 const equal = same(1, 1);
 ```
 
-### [Equivalence.mapInput](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Equivalence.ts:476)
+### [Equivalence.mapInput](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Equivalence.ts#L476)
 
 Compares a larger value by mapping both inputs into a value with an existing equivalence.
 
@@ -55,7 +55,7 @@ Compares a larger value by mapping both inputs into a value with an existing equ
 const byId = Equivalence.mapInput(Equivalence.String, (user: { id: string }) => user.id);
 ```
 
-### [Equivalence.combine](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Equivalence.ts:337)
+### [Equivalence.combine](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Equivalence.ts#L337)
 
 Requires two equivalences to agree before values are considered equal.
 
@@ -66,7 +66,7 @@ const samePoint = Equivalence.combine(
 );
 ```
 
-### [Equivalence.Struct](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Equivalence.ts:693)
+### [Equivalence.Struct](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Equivalence.ts#L693)
 
 Compares selected object fields with their corresponding equivalences.
 
@@ -75,7 +75,7 @@ const eq = Equivalence.Struct({ id: Equivalence.String, age: Equivalence.Number 
 const same = eq({ id: "u1", age: 30 }, { id: "u1", age: 30 });
 ```
 
-### [Equivalence.Record](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Equivalence.ts:757)
+### [Equivalence.Record](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Equivalence.ts#L757)
 
 Compares record keys and values with one shared equivalence.
 
@@ -84,7 +84,7 @@ const eq = Equivalence.Record(Equivalence.Number);
 const same = eq({ a: 1 }, { a: 1 });
 ```
 
-### [Equivalence.Tuple](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Equivalence.ts:543)
+### [Equivalence.Tuple](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Equivalence.ts#L543)
 
 Compares fixed tuple positions with per-position equivalences.
 
@@ -93,7 +93,7 @@ const eq = Equivalence.Tuple([Equivalence.String, Equivalence.Number]);
 const same = eq(["a", 1], ["a", 1]);
 ```
 
-### [Equivalence.String](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Equivalence.ts:220)
+### [Equivalence.String](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Equivalence.ts#L220)
 
 Provides strict equality for strings.
 
@@ -101,7 +101,7 @@ Provides strict equality for strings.
 const same = Equivalence.String("a", "a");
 ```
 
-### [Equivalence.Number](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Equivalence.ts:242)
+### [Equivalence.Number](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Equivalence.ts#L242)
 
 Provides numeric equality with `NaN` treated as equal to `NaN`.
 
@@ -109,7 +109,7 @@ Provides numeric equality with `NaN` treated as equal to `NaN`.
 const same = Equivalence.Number(1, 1);
 ```
 
-### [Equivalence.Date](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Equivalence.ts:867)
+### [Equivalence.Date](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Equivalence.ts#L867)
 
 Compares dates by their timestamps.
 

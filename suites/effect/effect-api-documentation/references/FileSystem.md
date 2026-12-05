@@ -25,7 +25,7 @@ Source: [Effect v4 `FileSystem` API](https://www.effect.website/docs/v4/api/effe
 
 `TypeId`, `access`, `copy`, `copyFile`, `chmod`, `chown`, `glob`, `link`, `makeTempDirectory`, `makeTempDirectoryScoped`, `makeTempFile`, `readDirectory`, `readLink`, `realPath`, `rename`, `stat`, `symlink`, `truncate`, `utimes`, `Size`, `SizeInput`, `KiB`, `MiB`, `GiB`, `TiB`, `PiB`, `make`, `makeNoop`, `FileTypeId`, `isFile`, `File`, `FileDescriptor`, `SeekMode`, `WatchEvent`, `WatchBackend`, `lstat`, `readDirectoryEntries`, `DirectoryEntry`
 
-### [FileSystem.FileSystem](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FileSystem.ts:751)
+### [FileSystem.FileSystem](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FileSystem.ts#L751)
 
 The service tag supplies injectable file-system operations, keeping production, tests, and platform implementations behind one boundary.
 
@@ -36,7 +36,7 @@ const program = Effect.gen(function*() {
 });
 ```
 
-### [FileSystem.readFileString](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FileSystem.ts:243)
+### [FileSystem.readFileString](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FileSystem.ts#L243)
 
 Reads a file and decodes it to text while preserving platform failures in the effect error channel.
 
@@ -47,7 +47,7 @@ const config = Effect.gen(function*() {
 });
 ```
 
-### [FileSystem.writeFileString](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FileSystem.ts:361)
+### [FileSystem.writeFileString](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FileSystem.ts#L361)
 
 Encodes and writes text to a path with optional file flags and permissions.
 
@@ -58,7 +58,7 @@ const save = Effect.gen(function*() {
 });
 ```
 
-### [FileSystem.readFile](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FileSystem.ts:237)
+### [FileSystem.readFile](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FileSystem.ts#L237)
 
 Reads raw bytes when the caller needs to control decoding or binary processing.
 
@@ -69,7 +69,7 @@ const bytes = Effect.gen(function*() {
 });
 ```
 
-### [FileSystem.writeFile](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FileSystem.ts:350)
+### [FileSystem.writeFile](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FileSystem.ts#L350)
 
 Writes raw bytes to a path without coupling the operation to a text encoding.
 
@@ -81,7 +81,7 @@ const save = Effect.gen(function*() {
 });
 ```
 
-### [FileSystem.stream](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FileSystem.ts:312)
+### [FileSystem.stream](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FileSystem.ts#L312)
 
 Creates a readable byte stream for large files, with chunk size, offset, and byte-limit controls.
 
@@ -92,7 +92,7 @@ const chunks = Effect.gen(function*() {
 });
 ```
 
-### [FileSystem.sink](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FileSystem.ts:285)
+### [FileSystem.sink](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FileSystem.ts#L285)
 
 Creates a writable byte sink for streaming output directly to a file.
 
@@ -103,7 +103,7 @@ const copy = Effect.gen(function*() {
 });
 ```
 
-### [FileSystem.open](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FileSystem.ts:213)
+### [FileSystem.open](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FileSystem.ts#L213)
 
 Opens a file as a scoped handle that closes automatically when the surrounding scope ends.
 
@@ -115,7 +115,7 @@ const read = Effect.scoped(Effect.gen(function*() {
 }));
 ```
 
-### [FileSystem.makeTempFileScoped](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FileSystem.ts:201)
+### [FileSystem.makeTempFileScoped](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FileSystem.ts#L201)
 
 Creates a temporary file and registers its deletion with the current scope.
 
@@ -128,7 +128,7 @@ const temp = Effect.scoped(Effect.gen(function*() {
 }));
 ```
 
-### [FileSystem.watch](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FileSystem.ts:346)
+### [FileSystem.watch](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FileSystem.ts#L346)
 
 Produces a stream of create, update, and remove events for a file or directory.
 
@@ -139,7 +139,7 @@ const changes = Effect.gen(function*() {
 });
 ```
 
-### [FileSystem.exists](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FileSystem.ts:134)
+### [FileSystem.exists](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FileSystem.ts#L134)
 
 Checks for path existence without forcing callers to interpret a not-found failure.
 
@@ -150,7 +150,7 @@ const present = Effect.gen(function*() {
 });
 ```
 
-### [FileSystem.makeDirectory](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FileSystem.ts:148)
+### [FileSystem.makeDirectory](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FileSystem.ts#L148)
 
 Creates a directory and can recursively create missing parent directories.
 
@@ -161,7 +161,7 @@ const prepare = Effect.gen(function*() {
 });
 ```
 
-### [FileSystem.remove](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FileSystem.ts:262)
+### [FileSystem.remove](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FileSystem.ts#L262)
 
 Removes a file or directory with explicit recursive and force behavior.
 
@@ -172,7 +172,7 @@ const cleanup = Effect.gen(function*() {
 });
 ```
 
-### [FileSystem.layerNoop](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/FileSystem.ts:1040)
+### [FileSystem.layerNoop](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/FileSystem.ts#L1040)
 
 Provides a no-op or partially overridden file system layer for deterministic tests.
 

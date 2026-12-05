@@ -26,7 +26,7 @@ Source: [Effect v4 `Predicate` API](https://www.effect.website/docs/v4/api/effec
 
 `Refinement`, `PredicateTypeLambda`, `mapInput`, `isTupleOf`, `isTupleOfAtLeast`, `isTruthy`, `isSet`, `isMap`, `isBoolean`, `isBigInt`, `isSymbol`, `isPropertyKey`, `isFunction`, `isUndefined`, `isNotUndefined`, `isNull`, `isNotNull`, `isNever`, `isUnknown`, `isObjectOrArray`, `isObject`, `isReadonlyObject`, `isObjectKeyword`, `isError`, `isUint8Array`, `isDate`, `isIterable`, `isPromise`, `isPromiseLike`, `isRegExp`, `xor`, `eqv`, `implies`, `nor`, `nand`
 
-### [Predicate.Predicate](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Predicate.ts:46)
+### [Predicate.Predicate](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Predicate.ts#L46)
 
 Represents a boolean test that can be composed and, when refined, narrow a TypeScript type.
 
@@ -34,7 +34,7 @@ Represents a boolean test that can be composed and, when refined, narrow a TypeS
 const isPositive: Predicate.Predicate<number> = (value) => value > 0;
 ```
 
-### [Predicate.isString](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Predicate.ts:539)
+### [Predicate.isString](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Predicate.ts#L539)
 
 Narrows an unknown value to `string`.
 
@@ -43,7 +43,7 @@ const input: unknown = "ready";
 if (Predicate.isString(input)) input.toUpperCase();
 ```
 
-### [Predicate.isNumber](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Predicate.ts:572)
+### [Predicate.isNumber](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Predicate.ts#L572)
 
 Narrows an unknown value to `number`.
 
@@ -52,7 +52,7 @@ const input: unknown = 42;
 const valid = Predicate.isNumber(input);
 ```
 
-### [Predicate.isNullish](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Predicate.ts:893)
+### [Predicate.isNullish](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Predicate.ts#L893)
 
 Tests whether a value is `null` or `undefined`.
 
@@ -60,7 +60,7 @@ Tests whether a value is `null` or `undefined`.
 const missing = Predicate.isNullish(undefined);
 ```
 
-### [Predicate.isNotNullish](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Predicate.ts:926)
+### [Predicate.isNotNullish](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Predicate.ts#L926)
 
 Narrows a value to `NonNullable<A>`.
 
@@ -69,7 +69,7 @@ const input: string | undefined = "ok";
 if (Predicate.isNotNullish(input)) input.length;
 ```
 
-### [Predicate.hasProperty](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Predicate.ts:1131)
+### [Predicate.hasProperty](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Predicate.ts#L1131)
 
 Checks for an own or inherited property and narrows the object shape.
 
@@ -78,7 +78,7 @@ const input: unknown = { id: "u1" };
 if (Predicate.hasProperty(input, "id")) input.id;
 ```
 
-### [Predicate.isTagged](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Predicate.ts:1166)
+### [Predicate.isTagged](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Predicate.ts#L1166)
 
 Checks whether a value has a matching `_tag` discriminator.
 
@@ -87,7 +87,7 @@ const isReady = Predicate.isTagged("Ready");
 const ready = isReady({ _tag: "Ready", value: 1 });
 ```
 
-### [Predicate.and](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Predicate.ts:1621)
+### [Predicate.and](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Predicate.ts#L1621)
 
 Requires both predicates to pass, preserving refinement narrowing when available.
 
@@ -98,7 +98,7 @@ const isNonEmptyString = Predicate.and(
 );
 ```
 
-### [Predicate.or](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Predicate.ts:1577)
+### [Predicate.or](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Predicate.ts#L1577)
 
 Accepts a value when either predicate passes.
 
@@ -107,7 +107,7 @@ const isTextOrNumber = Predicate.or(Predicate.isString, Predicate.isNumber);
 const valid = isTextOrNumber(42);
 ```
 
-### [Predicate.not](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Predicate.ts:1545)
+### [Predicate.not](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Predicate.ts#L1545)
 
 Negates a predicate.
 
@@ -116,7 +116,7 @@ const isMissing = Predicate.not(Predicate.isNotNullish);
 const absent = isMissing(null);
 ```
 
-### [Predicate.compose](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Predicate.ts:1411)
+### [Predicate.compose](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Predicate.ts#L1411)
 
 Chains a refinement with a predicate or a narrower refinement.
 
@@ -127,7 +127,7 @@ const isLongString = Predicate.compose(
 );
 ```
 
-### [Predicate.Tuple](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Predicate.ts:1450)
+### [Predicate.Tuple](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Predicate.ts#L1450)
 
 Builds a predicate that validates each tuple position with its corresponding predicate.
 
@@ -136,7 +136,7 @@ const isPair = Predicate.Tuple([Predicate.isString, Predicate.isNumber]);
 const valid = isPair(["id", 1]);
 ```
 
-### [Predicate.Struct](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Predicate.ts:1499)
+### [Predicate.Struct](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Predicate.ts#L1499)
 
 Builds a predicate that validates named object fields.
 
@@ -145,7 +145,7 @@ const isUser = Predicate.Struct({ id: Predicate.isString, age: Predicate.isNumbe
 const valid = isUser({ id: "u1", age: 30 });
 ```
 
-### [Predicate.every](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Predicate.ts:1825)
+### [Predicate.every](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Predicate.ts#L1825)
 
 Builds a predicate that requires every predicate in a collection to pass.
 
@@ -154,7 +154,7 @@ const isValid = Predicate.every([Predicate.isNumber, (n: number) => n > 0]);
 const valid = isValid(3);
 ```
 
-### [Predicate.some](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/Predicate.ts:1863)
+### [Predicate.some](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/Predicate.ts#L1863)
 
 Builds a predicate that passes when any predicate in a collection passes.
 

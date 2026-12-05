@@ -20,7 +20,7 @@ The [official v4 API reference](https://www.effect.website/docs/v4/api/effect/un
 
 `TypeId`, `layer`, `ErrorTypeId`, `RateLimitExceeded`, `RateLimitStoreError`, `RateLimiterErrorReason`, `ConsumeResult`, `AdaptivePhase`, `AdaptiveConsumeOptions`, `AdaptiveConsumeResult`, `AdaptiveFeedbackOptions`, `makeStoreRedis`, `layerStoreRedisConfig`
 
-### [makeWithRateLimiter](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/persistence/RateLimiter.ts:261)
+### [makeWithRateLimiter](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/persistence/RateLimiter.ts#L261)
 
 Provides a function that consumes tokens and wraps an effect, delaying it only when the returned `ConsumeResult.delay` is non-zero. The wrapper propagates the original effect error alongside `RateLimiterError`.
 
@@ -36,7 +36,7 @@ const program = Effect.gen(function*() {
 })
 ```
 
-### [RateLimiter service](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/persistence/RateLimiter.ts:45)
+### [RateLimiter service](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/persistence/RateLimiter.ts#L45)
 
 The service consumes tokens for a key using `fixed-window` or `token-bucket` algorithms. `onExceeded: "fail"` returns a `RateLimiterError`; `onExceeded: "delay"` returns the wait duration in `ConsumeResult`.
 
@@ -48,7 +48,7 @@ const check = RateLimiter.RateLimiter.use((limiter) =>
 )
 ```
 
-### [makeSleep](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/persistence/RateLimiter.ts:308)
+### [makeSleep](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/persistence/RateLimiter.ts#L308)
 
 Provides a function that uses the delay strategy and sleeps until the requested consumption is allowed. It returns the resulting rate-limit metadata after sleeping when necessary.
 
@@ -62,7 +62,7 @@ const waitForQuota = Effect.gen(function*() {
 })
 ```
 
-### [make](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/persistence/RateLimiter.ts:86)
+### [make](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/persistence/RateLimiter.ts#L86)
 
 Builds a `RateLimiter` from the current `RateLimiterStore`. The limiter defaults to a fixed window, one token, and the fail-on-exceeded strategy unless the consume options override them.
 
@@ -72,7 +72,7 @@ import * as RateLimiter from "effect/unstable/persistence/RateLimiter"
 const limiter = RateLimiter.make
 ```
 
-### [layerStoreMemory](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/persistence/RateLimiter.ts:661)
+### [layerStoreMemory](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/persistence/RateLimiter.ts#L661)
 
 Provides a process-local store for fixed-window counters, token buckets, and adaptive state. It is volatile and suitable for tests or single-process throttling.
 
@@ -82,7 +82,7 @@ import * as RateLimiter from "effect/unstable/persistence/RateLimiter"
 const storeLayer = RateLimiter.layerStoreMemory
 ```
 
-### [RateLimiterStore](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/persistence/RateLimiter.ts:581)
+### [RateLimiterStore](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/persistence/RateLimiter.ts#L581)
 
 Defines the low-level fixed-window, token-bucket, and adaptive feedback operations used by `RateLimiter`. Provide this service to choose or implement the backing state store.
 
@@ -92,7 +92,7 @@ import * as RateLimiter from "effect/unstable/persistence/RateLimiter"
 const storeTag = RateLimiter.RateLimiterStore
 ```
 
-### [RateLimiterError](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/persistence/RateLimiter.ts:418)
+### [RateLimiterError](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/persistence/RateLimiter.ts#L418)
 
 Wraps either a `RateLimitExceeded` reason or a `RateLimitStoreError` reason. Inspect `error.reason._tag` to distinguish quota rejection from a backing-store failure.
 
@@ -110,7 +110,7 @@ const error = new RateLimiter.RateLimiterError({
 })
 ```
 
-### [layerStoreRedis](/Users/arpit/Developer/flow-state/codebases/effect-v4/packages/effect/src/unstable/persistence/RateLimiter.ts:1321)
+### [layerStoreRedis](https://github.com/Effect-TS/effect-smol/blob/3a1128c7684e04d34d9f541f77adaac38a513056/packages/effect/src/unstable/persistence/RateLimiter.ts#L1321)
 
 Provides a Redis-backed store that executes the fixed-window, token-bucket, and adaptive algorithms through Redis scripts. The optional prefix namespaces its keys.
 
