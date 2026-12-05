@@ -1,4 +1,4 @@
-# Skills
+# skill-suites
 
 Engineering skills for Codex, Claude Code and other Agent Skills-compatible tools, grouped into separately
 installable suites.
@@ -12,11 +12,19 @@ installable suites.
 | Engineering | API design, modeling, practices and review | [Engineering](suites/engineering/README.md) |
 
 Specialist skills in Effect and Engineering were copied from Flow State without changing their instructions. Some
-retain Flow State paths, policies or toolchain assumptions, so they are not all project-neutral.
+retain Flow State policies or toolchain assumptions, so they are not all project-neutral.
 `flow-state-module-refactor` remains project-local; there is no Flow State suite. Retired skills are deleted; Git
 history keeps them.
 
 > Do not install the repository root with a wildcard. Select a suite directory to exclude the other suites.
+
+## Getting started
+
+To set up these skills together with the `wk` CLI from
+[project-wiki](https://github.com/heyitsarpit/project-wiki), follow
+[mesa-harness](https://github.com/heyitsarpit/mesa-harness). It also shows how to call
+`collaboration` and `build-a-loop`, the Workflow suite's two entry points. The sections below
+cover installing single suites.
 
 ## Install
 
@@ -27,16 +35,16 @@ only one agent. The installer links Claude Code to the same project-local copies
 
 ```sh
 # Workflow: link only `workflow` and `wk`; the rest are read from the checkout by path
-npx skills@1.7.2 add /Users/arpit/Developer/workflow/skills/suites/workflow --skill workflow --skill wk --agent codex claude-code
+npx skills@1.7.2 add ~/workflow/skill-suites/suites/workflow --skill workflow --skill wk --agent codex claude-code
 
 # Effect
-npx skills@1.7.2 add /Users/arpit/Developer/workflow/skills/suites/effect --skill '*' --agent codex claude-code
+npx skills@1.7.2 add ~/workflow/skill-suites/suites/effect --skill '*' --agent codex claude-code
 
 # Engineering
-npx skills@1.7.2 add /Users/arpit/Developer/workflow/skills/suites/engineering --skill '*' --agent codex claude-code
+npx skills@1.7.2 add ~/workflow/skill-suites/suites/engineering --skill '*' --agent codex claude-code
 ```
 
-Run several commands to install several suites. Replace the path with your checkout's location.
+Run several commands to install several suites. Replace `~/workflow/skill-suites` with your checkout's location.
 
 ### From GitHub
 
@@ -44,7 +52,7 @@ Replace `workflow` with `effect` or `engineering` to select another suite. For W
 (see the [Workflow guide](suites/workflow/README.md#install)).
 
 ```sh
-npx skills@1.7.2 add https://github.com/heyitsarpit/workflow/tree/main/suites/workflow --skill workflow --skill wk --agent codex claude-code
+npx skills@1.7.2 add https://github.com/heyitsarpit/skill-suites/tree/main/suites/workflow --skill workflow --skill wk --agent codex claude-code
 ```
 
 This installs the published revision. Use the local commands for unpublished changes.
@@ -87,3 +95,7 @@ rename:
 ```sh
 git log --follow -- suites/workflow/to-spec/SKILL.md
 ```
+
+## License
+
+MIT; see [LICENSE](LICENSE).

@@ -88,7 +88,7 @@ description Drafts 23 edits to 9 Workflow skill files for the 2026-11-23 wk, des
 # Rules on machines
 ```
 
-- **Frontmatter holds metadata only,** in spec-lang syntax: the first line `<kind> <name>`; then
+- **Frontmatter holds metadata only,** in project-wiki syntax: the first line `<kind> <name>`; then
   `status <value> [<judge>] <date> [<links>]`, the current status, with earlier steps indented
   under it, newest first; then `supersedes <link>` when it replaces another record; then
   `description <text>`, one line saying what the record decides or asks (set it with

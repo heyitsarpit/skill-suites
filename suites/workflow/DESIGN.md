@@ -148,7 +148,7 @@ These were removed on purpose. An inventory check should mark them dropped, not 
 
 ## Decisions from the 2026-11 split
 
-From the accepted proposal `design/to-epic-proposal.md` in the spec-lang repository.
+From the accepted proposal `design/to-epic-proposal.md` in the project-wiki repository.
 
 - **The Epic has two writers.** skill:to-epic writes the task list (the Epic, its phases and
   its Tasks, every Task through skill:to-task); skill:build-a-loop writes the loop into the Epic file and
@@ -205,7 +205,7 @@ From the accepted proposal `design/to-epic-proposal.md` in the spec-lang reposit
 
 ## Decisions from the 2026-11 wiki records proposal
 
-From the proposal `wiki/proposals/2026-11-20-wiki-records.md` in the spec-lang repository.
+From the proposal `wiki/proposals/2026-11-20-wiki-records.md` in the project-wiki repository.
 
 - **Markdown files are records.** `wk` reads every `.md` under `wiki/`; a file with frontmatter
   has a kind, a name and a status, and is linked as `@<kind>.<name>`. Kinds are the project's,

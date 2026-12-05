@@ -46,18 +46,18 @@ Link these two, and no others to start with:
 Run from your project's root. Node.js and npm are required.
 
 ```sh
-npx skills@1.7.2 add /Users/arpit/Developer/workflow/skills/suites/workflow --skill workflow --skill wk --agent codex claude-code
+npx skills@1.7.2 add ~/workflow/skill-suites/suites/workflow --skill workflow --skill wk --agent codex claude-code
 ```
 
 From GitHub (the published revision; local unpublished edits need the local command):
 
 ```sh
-npx skills@1.7.2 add https://github.com/heyitsarpit/workflow/tree/main/suites/workflow --skill workflow --skill wk --agent codex claude-code
+npx skills@1.7.2 add https://github.com/heyitsarpit/skill-suites/tree/main/suites/workflow --skill workflow --skill wk --agent codex claude-code
 ```
 
-Replace the local path with your checkout's location. Remove an agent name to target only one.
-Installing the skills does not install the [wk CLI](https://github.com/heyitsarpit/spec-lang); build it from
-that repository.
+Replace `~/workflow/skill-suites` with your checkout's location. Remove an agent name to target only one.
+Installing the skills does not install the [wk CLI](https://github.com/heyitsarpit/project-wiki); build it from
+that repository, as [mesa-harness](https://github.com/heyitsarpit/mesa-harness) shows.
 
 You may link other skills of your choosing and edit them; add `--skill NAME` for each. Common picks:
 
@@ -81,7 +81,7 @@ You may link other skills of your choosing and edit them; add `--skill NAME` for
    search them in order.
 
    ```json
-   { "skills": ["/Users/arpit/Developer/workflow/skills/suites/workflow"] }
+   { "skills": ["/home/you/workflow/skill-suites/suites/workflow"] }
    ```
 
 2. Add this section to the project's agent instructions (`AGENTS.md`, or `CLAUDE.md` in Claude
@@ -181,7 +181,7 @@ installation, not agent behavior; run trials with `eval` before claiming behavio
 
 The main credit goes to [Poteto](https://x.com/poteto) and pstack. This project began with the
 intent of forking Poteto's skills, whose engineering principles and procedures provided its
-starting point. It evolved into a full rewrite around the wk CLI and spec-lang, with
+starting point. It evolved into a full rewrite around the wk CLI and project-wiki, with
 verifiability at the core of building any project: define what correctness means, make it
 checkable, and gather evidence throughout development.
 
