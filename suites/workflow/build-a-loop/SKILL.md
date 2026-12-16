@@ -126,13 +126,16 @@ Write the loop into the `draft` Epic, after the user confirmed its summary.
    and the quiet rule (R23), so a fresh orchestrator re-creates the same cron.
 7. **Write `stops`:** the stops this Epic adds to the stop list (R20), such as decisions the user
    kept, each as a short sentence.
-8. **Validate.** Edit the Epic with the Edit tool or `wk edit @epic.<EPIC> --file run=PATH`,
+8. **Create the log file.** When you create a new loop, create its append-only log file beside the
+   Epic (`wiki/tasks/<EPIC>/<EPIC>.log`, header `log <EPIC>`) if it does not exist yet, so
+   memories, rulings, agent decisions, and stops can be stored with `wk log add <EPIC>`.
+9. **Validate.** Edit the Epic with the Edit tool or `wk edit @epic.<EPIC> --file run=PATH`,
    then `wk format wiki/tasks/<EPIC>/epic.task --write` and `wk check`. Fix every
    diagnostic, including dangling links.
-9. **Check it cold.** Give a fresh agent only the Epic file and the packages its `run` links. It
+10. **Check it cold.** Give a fresh agent only the Epic file and the packages its `run` links. It
    must say what it does first, how it judges a result, when it stops, what it may not do, and
    which of the user's instructions apply. Fix what it got wrong.
-10. **Show the user the loop,** or its difference from the confirmed loop headline, with the
+11. **Show the user the loop,** or its difference from the confirmed loop headline, with the
     reasons, for approval together with the Epic (skill:to-epic, section 4, step 13). Return the
     Epic path, the chosen models and why, the stops, and the cold-read result. Then stop. The Epic
     stays `draft` until the user approves both.
